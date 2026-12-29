@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="405" viewBox="0 0 1160 405" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>写出一段代码，离交付还有多远？</title>
+<rect x="0" y="0" width="1160" height="405" fill="#f6f3e9" rx="0"/>
+<rect x="0" y="0" width="1160" height="98" fill="#102f39" rx="0"/>
+<text x="39" y="63" fill="#fffdf6" font-size="34" font-weight="650">写出一段代码，离交付还有多远？</text>
+<rect x="36" y="126" width="350" height="174" fill="#fffdf6" rx="12"/>
+<text x="56" y="167" fill="#b64729" font-size="24" font-weight="700">01</text>
+<text x="56" y="219" fill="#102f39" font-size="29" font-weight="700">读项目</text>
+<text x="56" y="268" fill="#455e65" font-size="22" font-weight="400">找出真正需要修改的文件</text>
+<rect x="403" y="126" width="350" height="174" fill="#fffdf6" rx="12"/>
+<text x="423" y="167" fill="#b64729" font-size="24" font-weight="700">02</text>
+<text x="423" y="219" fill="#102f39" font-size="29" font-weight="700">做改动</text>
+<text x="423" y="268" fill="#455e65" font-size="22" font-weight="400">让人看见差异并控制权限</text>
+<rect x="770" y="126" width="350" height="174" fill="#fffdf6" rx="12"/>
+<text x="790" y="167" fill="#b64729" font-size="24" font-weight="700">03</text>
+<text x="790" y="219" fill="#102f39" font-size="29" font-weight="700">验证结果</text>
+<text x="790" y="268" fill="#455e65" font-size="22" font-weight="400">运行检查，交给人复核</text>
+<rect x="36" y="323" width="1084" height="59" fill="#f8e6bf" rx="9"/>
+<text x="54" y="362" fill="#102f39" font-size="24" font-weight="500">如果测试遗漏关键要求，检查全绿也可能交付了错误的功能。</text>
+</svg>

@@ -83,3 +83,13 @@
 | [雷士照明](cases/48-nvc.md) | [京东采销实测三款雷士吸顶灯 · 哔哩哔哩](https://www.bilibili.com/video/BV1iu4y1t78W/) | 从产品端观察经销商需要向顾客解释的规格和安装差异。 |
 | [GoPro](cases/49-gopro.md) | [GoPro 的 Karma 发布演示 · YouTube](https://www.youtube.com/watch?v=vlDzYIIOYmM) | 看看产品怎样展示新视角，再读召回公告，比较发布时承诺的体验和实际交付要求。 |
 | [Under Armour](cases/50-ua.md) | [CNBC 回顾 Under Armour 的增长困境 · YouTube](https://www.youtube.com/watch?v=hTjUyXB67mg) | 把报道中关于运动休闲潮流的判断和财报中的品类数据对照起来。 |
+
+## 人工智能与算力
+
+| 案例 | 视频 | 观看提示 |
+| --- | --- | --- |
+| [NVIDIA](cases/51-nvidia.md) | [斯坦福商学院对话黄仁勋 · YouTube](https://www.youtube.com/watch?v=lXLBTBBil2U) | 听黄仁勋如何回顾公司的早期选择，再对照当年的产品时间线。 |
+| [OpenAI](cases/52-openai.md) | [布罗克曼演示 GPT-4 · YouTube](https://www.youtube.com/watch?v=outcGtbnMuQ) | 区分模型生成的内容、演示者提供的上下文和最后由人确认的结果。 |
+| [Anthropic](cases/53-anthropic.md) | [切尔尼讲述 Claude Code 的演进 · YouTube](https://www.youtube.com/watch?v=Lue8K2jqfKk) | 留意开发者在哪几个环节仍要看差异、下判断、决定能否继续。 |
+| [DeepMind](cases/54-deepmind.md) | [纪录片《AlphaGo》完整版 · YouTube](https://www.youtube.com/watch?v=WXuK6gekU1Y) | 把第二局的第三十七手和第四局的第七十八手连起来看，观察研究人员对意外的反应。 |
+| [AMD](cases/55-amd.md) | [AMD 介绍第一代 Ryzen · YouTube](https://www.youtube.com/watch?v=wO33ndw5WkE) | 把厂商面向玩家的性能主张，改写成机房采购员可以验收的三项测试。 |

@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="1930" viewBox="0 0 1360 1930" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>图解商业帝国 · 五十家公司的商业全景</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="1930" viewBox="0 0 1360 1930" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>图解商业帝国 · 五十五家公司的商业全景</title>
 <rect x="0" y="0" width="1360" height="1930" fill="#f6f3e9" rx="0"/>
 <rect x="0" y="0" width="1360" height="171" fill="#102f39" rx="0"/>
 <text x="53" y="82" fill="#fffdf6" font-size="54" font-weight="700">商业全景图</text>
 <text x="55" y="133" fill="#a8dbd0" font-size="28" font-weight="400">一家公司，靠解决哪一个问题占住位置？</text>
-<text x="999" y="84" fill="#ffd07a" font-size="32" font-weight="650">50 家  /  8 个视角</text>
+<text x="999" y="84" fill="#ffd07a" font-size="32" font-weight="650">55 家  /  8 个视角</text>
 <text x="999" y="132" fill="#fffdf6" font-size="24" font-weight="400">编号对应全书目录</text>
 <rect x="38" y="203" width="622" height="407" fill="#fffdf6" rx="14"/>
 <rect x="38" y="203" width="622" height="91" fill="#b64729" rx="12"/>
@@ -40,33 +40,45 @@
 <rect x="700" y="203" width="622" height="91" fill="#006b75" rx="12"/>
 <rect x="700" y="277" width="622" height="17" fill="#006b75" rx="0"/>
 <path transform="translate(722 222)" d="M3 7h42v30H3Z M15 44h18 M24 37v7 M12 16l7 6-7 6 M25 28h10" fill="none" stroke="#fffdf6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="792" y="242" fill="#fffdf6" font-size="29" font-weight="700">数字入口</text>
-<text x="792" y="275" fill="#fffdf6" font-size="22" font-weight="400">谁决定用户先看到什么？</text>
+<text x="792" y="242" fill="#fffdf6" font-size="29" font-weight="700">数字入口与模型</text>
+<text x="792" y="275" fill="#fffdf6" font-size="22" font-weight="400">谁把计算能力交到用户手里？</text>
 <rect x="733" y="323" width="3" height="257" fill="#006b75" rx="0"/>
 <circle cx="734" cy="323" r="8" fill="#006b75"/>
 <text x="755" y="330" fill="#006b75" font-size="18" font-weight="700">02</text>
 <text x="792" y="331" fill="#102f39" font-size="23" font-weight="700">谷歌</text>
 <text x="1004" y="330" fill="#455e65" font-size="21" font-weight="500">搜索排序与意图广告</text>
-<circle cx="734" cy="374" r="8" fill="#006b75"/>
-<text x="755" y="381" fill="#006b75" font-size="18" font-weight="700">03</text>
-<text x="792" y="382" fill="#102f39" font-size="23" font-weight="700">苹果</text>
-<text x="1004" y="381" fill="#455e65" font-size="21" font-weight="500">软硬件整合与应用分发</text>
-<circle cx="734" cy="425" r="8" fill="#006b75"/>
-<text x="755" y="432" fill="#006b75" font-size="18" font-weight="700">04</text>
-<text x="792" y="433" fill="#102f39" font-size="23" font-weight="700">Facebook</text>
-<text x="1004" y="432" fill="#455e65" font-size="21" font-weight="500">社交关系与信息流广告</text>
-<circle cx="734" cy="477" r="8" fill="#006b75"/>
-<text x="755" y="484" fill="#006b75" font-size="18" font-weight="700">05</text>
-<text x="792" y="485" fill="#102f39" font-size="23" font-weight="700">腾讯</text>
-<text x="1004" y="484" fill="#455e65" font-size="21" font-weight="500">通讯、社交与支付入口</text>
-<circle cx="734" cy="528" r="8" fill="#006b75"/>
-<text x="755" y="535" fill="#006b75" font-size="18" font-weight="700">08</text>
-<text x="792" y="536" fill="#102f39" font-size="23" font-weight="700">英特尔</text>
-<text x="1004" y="535" fill="#455e65" font-size="21" font-weight="500">通用处理器与芯片制造</text>
+<circle cx="734" cy="355" r="8" fill="#006b75"/>
+<text x="755" y="362" fill="#006b75" font-size="18" font-weight="700">03</text>
+<text x="792" y="363" fill="#102f39" font-size="23" font-weight="700">苹果</text>
+<text x="1004" y="362" fill="#455e65" font-size="21" font-weight="500">软硬件整合与应用分发</text>
+<circle cx="734" cy="387" r="8" fill="#006b75"/>
+<text x="755" y="394" fill="#006b75" font-size="18" font-weight="700">04</text>
+<text x="792" y="395" fill="#102f39" font-size="23" font-weight="700">Facebook</text>
+<text x="1004" y="394" fill="#455e65" font-size="21" font-weight="500">社交关系与信息流广告</text>
+<circle cx="734" cy="419" r="8" fill="#006b75"/>
+<text x="755" y="426" fill="#006b75" font-size="18" font-weight="700">05</text>
+<text x="792" y="427" fill="#102f39" font-size="23" font-weight="700">腾讯</text>
+<text x="1004" y="426" fill="#455e65" font-size="21" font-weight="500">通讯、社交与支付入口</text>
+<circle cx="734" cy="451" r="8" fill="#006b75"/>
+<text x="755" y="458" fill="#006b75" font-size="18" font-weight="700">08</text>
+<text x="792" y="459" fill="#102f39" font-size="23" font-weight="700">英特尔</text>
+<text x="1004" y="458" fill="#455e65" font-size="21" font-weight="500">通用处理器与芯片制造</text>
+<circle cx="734" cy="483" r="8" fill="#006b75"/>
+<text x="755" y="490" fill="#006b75" font-size="18" font-weight="700">10</text>
+<text x="792" y="491" fill="#102f39" font-size="23" font-weight="700">微软</text>
+<text x="1004" y="490" fill="#455e65" font-size="21" font-weight="500">企业软件与云服务</text>
+<circle cx="734" cy="515" r="8" fill="#006b75"/>
+<text x="755" y="522" fill="#006b75" font-size="18" font-weight="700">52</text>
+<text x="792" y="523" fill="#102f39" font-size="23" font-weight="700">OpenAI</text>
+<text x="1004" y="522" fill="#455e65" font-size="21" font-weight="500">通用模型、开发接口与助手</text>
+<circle cx="734" cy="547" r="8" fill="#006b75"/>
+<text x="755" y="554" fill="#006b75" font-size="18" font-weight="700">53</text>
+<text x="792" y="555" fill="#102f39" font-size="23" font-weight="700">Anthropic</text>
+<text x="1004" y="554" fill="#455e65" font-size="21" font-weight="500">模型可靠性与编程工具</text>
 <circle cx="734" cy="580" r="8" fill="#006b75"/>
-<text x="755" y="587" fill="#006b75" font-size="18" font-weight="700">10</text>
-<text x="792" y="588" fill="#102f39" font-size="23" font-weight="700">微软</text>
-<text x="1004" y="587" fill="#455e65" font-size="21" font-weight="500">企业软件与云服务</text>
+<text x="755" y="587" fill="#006b75" font-size="18" font-weight="700">54</text>
+<text x="792" y="588" fill="#102f39" font-size="23" font-weight="700">DeepMind</text>
+<text x="1004" y="587" fill="#455e65" font-size="21" font-weight="500">人工智能研究与模型开发</text>
 <rect x="38" y="628" width="622" height="407" fill="#fffdf6" rx="14"/>
 <rect x="38" y="628" width="622" height="91" fill="#715395" rx="12"/>
 <rect x="38" y="702" width="622" height="17" fill="#715395" rx="0"/>
@@ -245,21 +257,29 @@
 <text x="755" y="1605" fill="#505899" font-size="18" font-weight="700">26</text>
 <text x="792" y="1606" fill="#102f39" font-size="23" font-weight="700">保时捷</text>
 <text x="1004" y="1605" fill="#455e65" font-size="21" font-weight="500">跑车工程与高端整车</text>
-<circle cx="734" cy="1662" r="8" fill="#505899"/>
-<text x="755" y="1669" fill="#505899" font-size="18" font-weight="700">42</text>
-<text x="792" y="1670" fill="#102f39" font-size="23" font-weight="700">特斯拉</text>
-<text x="1004" y="1669" fill="#455e65" font-size="21" font-weight="500">电动车、软件与充电网络</text>
+<circle cx="734" cy="1640" r="8" fill="#505899"/>
+<text x="755" y="1647" fill="#505899" font-size="18" font-weight="700">42</text>
+<text x="792" y="1648" fill="#102f39" font-size="23" font-weight="700">特斯拉</text>
+<text x="1004" y="1647" fill="#455e65" font-size="21" font-weight="500">电动车、软件与充电网络</text>
+<circle cx="734" cy="1683" r="8" fill="#505899"/>
+<text x="755" y="1690" fill="#505899" font-size="18" font-weight="700">43</text>
+<text x="792" y="1691" fill="#102f39" font-size="23" font-weight="700">SpaceX</text>
+<text x="1004" y="1690" fill="#455e65" font-size="21" font-weight="500">商业发射与航天运输</text>
 <circle cx="734" cy="1726" r="8" fill="#505899"/>
-<text x="755" y="1733" fill="#505899" font-size="18" font-weight="700">43</text>
-<text x="792" y="1734" fill="#102f39" font-size="23" font-weight="700">SpaceX</text>
-<text x="1004" y="1733" fill="#455e65" font-size="21" font-weight="500">商业发射与航天运输</text>
-<circle cx="734" cy="1790" r="8" fill="#505899"/>
-<text x="755" y="1797" fill="#505899" font-size="18" font-weight="700">48</text>
-<text x="792" y="1798" fill="#102f39" font-size="23" font-weight="700">雷士照明</text>
-<text x="1004" y="1797" fill="#455e65" font-size="21" font-weight="500">商业照明与工程经销网络</text>
+<text x="755" y="1733" fill="#505899" font-size="18" font-weight="700">48</text>
+<text x="792" y="1734" fill="#102f39" font-size="23" font-weight="700">雷士照明</text>
+<text x="1004" y="1733" fill="#455e65" font-size="21" font-weight="500">商业照明与工程经销网络</text>
+<circle cx="734" cy="1769" r="8" fill="#505899"/>
+<text x="755" y="1776" fill="#505899" font-size="18" font-weight="700">49</text>
+<text x="792" y="1777" fill="#102f39" font-size="23" font-weight="700">GoPro</text>
+<text x="1004" y="1776" fill="#455e65" font-size="21" font-weight="500">第一视角拍摄与安装配件</text>
+<circle cx="734" cy="1812" r="8" fill="#505899"/>
+<text x="755" y="1819" fill="#505899" font-size="18" font-weight="700">51</text>
+<text x="792" y="1820" fill="#102f39" font-size="23" font-weight="700">NVIDIA</text>
+<text x="1004" y="1819" fill="#455e65" font-size="21" font-weight="500">图形芯片与并行计算平台</text>
 <circle cx="734" cy="1855" r="8" fill="#505899"/>
-<text x="755" y="1862" fill="#505899" font-size="18" font-weight="700">49</text>
-<text x="792" y="1863" fill="#102f39" font-size="23" font-weight="700">GoPro</text>
-<text x="1004" y="1862" fill="#455e65" font-size="21" font-weight="500">第一视角拍摄与安装配件</text>
+<text x="755" y="1862" fill="#505899" font-size="18" font-weight="700">55</text>
+<text x="792" y="1863" fill="#102f39" font-size="23" font-weight="700">AMD</text>
+<text x="1004" y="1862" fill="#455e65" font-size="21" font-weight="500">兼容处理器与计算加速器</text>
 <text x="48" y="1910" fill="#455e65" font-size="21" font-weight="400">每篇选取一个观察角度  /  同一家公司可能跨越多个市场</text>
 </svg>

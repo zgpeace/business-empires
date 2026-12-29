@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="405" viewBox="0 0 1160 405" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>开发者留下来，下一代芯片为什么更好卖？</title>
+<rect x="0" y="0" width="1160" height="405" fill="#f6f3e9" rx="0"/>
+<rect x="0" y="0" width="1160" height="98" fill="#102f39" rx="0"/>
+<text x="39" y="63" fill="#fffdf6" font-size="34" font-weight="650">开发者留下来，下一代芯片为什么更好卖？</text>
+<rect x="36" y="126" width="350" height="174" fill="#fffdf6" rx="12"/>
+<text x="56" y="167" fill="#b64729" font-size="24" font-weight="700">01</text>
+<text x="56" y="219" fill="#102f39" font-size="29" font-weight="700">游戏玩家买显卡</text>
+<text x="56" y="268" fill="#455e65" font-size="22" font-weight="400">芯片有了第一批用户</text>
+<rect x="403" y="126" width="350" height="174" fill="#fffdf6" rx="12"/>
+<text x="423" y="167" fill="#b64729" font-size="24" font-weight="700">02</text>
+<text x="423" y="219" fill="#102f39" font-size="28" font-weight="700">研究者用 CUDA 写程序</text>
+<text x="423" y="268" fill="#455e65" font-size="22" font-weight="400">代码、工具和经验逐渐积累</text>
+<rect x="770" y="126" width="350" height="174" fill="#fffdf6" rx="12"/>
+<text x="790" y="167" fill="#b64729" font-size="24" font-weight="700">03</text>
+<text x="790" y="219" fill="#102f39" font-size="29" font-weight="700">新项目沿用原有工具</text>
+<text x="790" y="268" fill="#455e65" font-size="22" font-weight="400">采购时优先测试熟悉的硬件</text>
+<rect x="36" y="323" width="1084" height="59" fill="#f8e6bf" rx="9"/>
+<text x="54" y="362" fill="#102f39" font-size="24" font-weight="500">如果同一份程序能低成本跨平台运行，迁移的顾虑就会减轻。</text>
+</svg>
