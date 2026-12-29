@@ -7,8 +7,28 @@ root = Path(__file__).resolve().parents[1]
 articles = sorted((root / "cases").glob("*.md"))
 index = (root / "atlas/README.md").read_text()
 assert len(articles) >= 55
+product_rows = 0
 for p in articles:
     s = p.read_text()
+    heading = "## 拳头产品与竞争对手"
+    assert s.count(heading) == 1, p
+    intro, section = s.split(heading)
+    assert "[拳头产品与竞争对手](#拳头产品与竞争对手)" in intro.split("\n## ", 1)[0], p
+    section = section.split("\n## ", 1)[0].strip()
+    lead, separator, rest = section.partition("\n\n")
+    table = rest.partition("\n\n")[0]
+    assert separator and lead and not lead.startswith("|"), p
+    lines = table.splitlines()
+    assert len(lines) >= 3 and lines[0].startswith("| 产品或业务 |") and "对手" in lines[0], p
+    assert lines[1] == "| --- | --- | --- |", p
+    products = set()
+    for line in lines[2:]:
+        assert line.startswith("|") and line.endswith("|"), (p, line)
+        cells = [cell.strip() for cell in line[1:-1].split("|")]
+        assert len(cells) == 3 and all(cells), (p, line)
+        assert cells[0] not in products, (p, line)
+        products.add(cells[0])
+    product_rows += len(products)
     for page in ("README.md", "outline.md", "videos.md", "atlas/README.md"):
         assert f"cases/{p.name}" in (root / page).read_text(), (page, p)
     assert f"../cases/{p.name}" in index, p
@@ -32,4 +52,4 @@ for p in root.rglob("*.md"):
             continue
         assert (p.parent / url.split("#")[0]).is_file(), (p, url)
         links += 1
-print(f"Verified {len(articles)} cases, {len(svgs)} route and overview diagrams, {links} local links")
+print(f"Verified {len(articles)} cases, {product_rows} product and competition rows, {len(svgs)} route and overview diagrams, {links} local links")
