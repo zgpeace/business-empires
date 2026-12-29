@@ -1,6 +1,42 @@
 # 古驰｜为什么增发股票能改变收购战？
 
-[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手)
+[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md)
+
+## 公司档案
+
+<img src="https://opticapopularhn.com/files/brand/images/detail/68cd7e29385ef-gucci.jpg" alt="Gucci 古驰 品牌或历史标志参考" width="120">
+
+*品牌或历史标志参考 · [标志来源](https://opticapopularhn.com/)。商标归相应权利人所有。*
+
+**Gucci 古驰**　｜　**起点：1921 年**　｜　意大利｜高端皮具、鞋履与时装
+
+古驰奥·古驰在佛罗伦萨创业，以旅行皮具和配件建立品牌，后经历家族控制权及集团治理变化。
+
+### 主要产品与服务
+
+<img src="https://media.gucci.com/style/DarkGray_Center_0_0_1200x1200/1758528005/840725_0GQ00_1000_012_100_0000_Light-horsebit-damenloafer.jpg" alt="Horsebit 马衔扣乐福鞋（展示版本不一定为首次推出版本）" width="460">
+
+*Horsebit 马衔扣乐福鞋（展示版本不一定为首次推出版本） · 品牌官网产品宣传图（外链） · [图片来源](https://www.gucci.com/gr/de/pr/women/shoes-for-women/moccasins-lace-ups-for-women/flat-loafers-for-women/womens-loafer-with-horsebit-p-8407250GQ001000)。*
+
+代表产品：Horsebit 马衔扣乐福鞋。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
+
+### 关键时间点
+
+- 1921 创立
+- 1947 Bamboo
+- 1953 Horsebit 乐福鞋
+- 1990 年代品牌重塑
+- 1999 PPR 入股
+
+### 商业亮点
+
+标志性材料与设计可以跨季复用；授权、零售控制及股权结构会改变品牌经营。
+
+*档案与时间点依据：[原有发展路线图](../atlas/31-gucci.svg) · [本篇参考资料](#参考资料) · [古驰品牌史](https://www.gucci.com/hr/en_gb/nst/history-of-gucci)。*
+
+---
+
+## 案例正文
 
 假定你有一家公司的三十股，今天一股也没卖，晚上回到家，却发现自己能说上话的分量少了三分之一。钱没进你的口袋，股票也还在，少掉的那一截去了哪儿？
 

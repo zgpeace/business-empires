@@ -1,6 +1,42 @@
 # 迪士尼｜一档电视节目怎样帮忙建起乐园？
 
-[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手)
+[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md)
+
+## 公司档案
+
+<img src="https://thewaltdisneycompany.eu/app/uploads/2020/12/Disney-1612-1024x1024-1.jpg" alt="The Walt Disney Company 迪士尼 品牌或历史标志参考" width="120">
+
+*品牌或历史标志参考 · [标志来源](https://thewaltdisneycompany.eu/the-walt-disney-company-sets-2030-environmental-goals/)。商标归相应权利人所有。*
+
+**The Walt Disney Company 迪士尼**　｜　**起点：1923 年**　｜　美国｜影视内容、乐园与授权
+
+沃尔特和罗伊·迪士尼建立动画工作室，发展角色、影视、主题乐园、消费品授权和流媒体。
+
+### 主要产品与服务
+
+<img src="https://lumiere-a.akamaihd.net/v1/images/dlr_webpage_herowithcurve_mobile_ddab056a.png" alt="迪士尼乐园（展示版本不一定为首次推出版本）" width="460">
+
+*迪士尼乐园（展示版本不一定为首次推出版本） · 品牌官网产品宣传图（外链） · [图片来源](https://www.disney.com.au/disneyland-resort)。*
+
+代表产品：迪士尼乐园。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
+
+### 关键时间点
+
+- 1928 米奇动画
+- 1937 白雪公主
+- 1954 电视合作
+- 1955 Disneyland
+- 2019 Disney+
+
+### 商业亮点
+
+同一故事和角色能够延伸到影院、乐园、授权产品，但每种载体有不同固定成本和交付条件。
+
+*档案与时间点依据：[原有发展路线图](../atlas/16-disney.svg) · [本篇参考资料](#参考资料) · [迪士尼档案里的白雪公主](https://thewaltdisneycompany.com/news/snow-white-director-marc-webb/) · [补充产品／历史资料](https://disneyland.disney.go.com/attractions/disneyland/sleeping-beauty-castle-walkthrough/)。*
+
+---
+
+## 案例正文
 
 有一座乐园，孩子们每星期都能去一趟，去的时候连家门也不用出。更奇怪的是，那时真正的乐园还没开门。
 

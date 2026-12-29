@@ -1,6 +1,42 @@
 # 伯克希尔·哈撒韦｜巴菲特为什么关掉了起家的纺织厂？
 
-[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手)
+[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md)
+
+## 公司档案
+
+<img src="https://www.insurancejournal.com/app/uploads/2024/10/berkshire-hathaway-inc-logo.png" alt="Berkshire Hathaway 伯克希尔·哈撒韦 品牌或历史标志参考" width="120">
+
+*品牌或历史标志参考 · [标志来源](https://www.insurancejournal.com/news/national/2024/11/04/799871.htm)。商标归相应权利人所有。*
+
+**Berkshire Hathaway 伯克希尔·哈撒韦**　｜　**起点：1955 年**　｜　美国｜保险、铁路、能源及多元控股
+
+1955 年纺织企业合并形成现名，巴菲特后来取得控制权，逐步转向多元资本配置。
+
+### 主要产品与服务
+
+<img src="https://iide-media.blr1.cdn.digitaloceanspaces.com/production/swot-analysis-of-geico-range-of-insurance-products-41df627046ff3eebc2bdf938ad1bb49f.jpg" alt="旗下 GEICO 车险服务页面（非控股公司自营单一产品）" width="460">
+
+*旗下 GEICO 车险服务页面（非控股公司自营单一产品） · 产品／服务视觉参考（第三方外链） · [图片来源](https://iide.co/case-studies/swot-analysis-of-geico/)。*
+
+代表产品：GEICO 车险（旗下业务）。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
+
+### 关键时间点
+
+- 1955 合并
+- 1965 巴菲特取得控制
+- 1967 收购 National Indemnity
+- 1985 关闭纺织
+- 2010 收购 BNSF
+
+### 商业亮点
+
+保险浮存金可以支持投资但附有理赔义务；资本应比较不同业务的长期投入回报。
+
+*档案与时间点依据：[原有发展路线图](../atlas/39-berkshire.svg) · [本篇参考资料](#参考资料) · [伯克希尔年报](https://berkshirehathaway.com/2025ar/2025ar.pdf#page=151)。*
+
+---
+
+## 案例正文
 
 巴菲特做过一笔挺贵的赌气买卖。惹他生气的钱有多少呢？摊到一股上，十二点五美分。
 

@@ -1,6 +1,42 @@
 # 微软｜Office 从卖一套软件到按月收费
 
-[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手)
+[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md)
+
+## 公司档案
+
+<img src="../logos/microsoft.svg" alt="Microsoft 微软 单色品牌标志" width="120">
+
+*单色品牌标志 · [标志来源](https://github.com/simple-icons/simple-icons/blob/11.0.0/icons/microsoft.svg)。商标归相应权利人所有。*
+
+**Microsoft 微软**　｜　**起点：1975 年**　｜　美国｜软件、云计算与游戏
+
+比尔·盖茨和保罗·艾伦创办的软件公司，从编程工具、操作系统扩展到生产力软件、云、游戏和 AI。
+
+### 主要产品与服务
+
+<img src="https://cdn.mos.cms.futurecdn.net/DKk5CMUecjCJfUWEWCyf4f.jpg" alt="Microsoft 365（展示版本不一定为首次推出版本）" width="460">
+
+*Microsoft 365（展示版本不一定为首次推出版本） · 产品／服务视觉参考（第三方外链） · [图片来源](https://www.tomshardware.com/news/microsoft-office-rebrand-microsoft-365)。*
+
+代表产品：Microsoft 365。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
+
+### 关键时间点
+
+- 1975 BASIC
+- 1981 MS-DOS
+- 1985 Windows
+- 2010 Azure 商用
+- 2011 Office 365
+
+### 商业亮点
+
+与整机厂合作扩大软件市场；订阅和云把一次性销售变成持续服务，同时要求稳定交付。
+
+*档案与时间点依据：[原有发展路线图](../atlas/10-microsoft.svg) · [本篇参考资料](#参考资料) · [微软产品大事记](https://news.microsoft.com/facts-about-microsoft/)。*
+
+---
+
+## 案例正文
 
 财务部有一张祖传的表格。做表的人早就离职了，每到月底，新同事只要改几个数字，几十个人的奖金就算出来了。今天有人来推销一套免费办公软件，你敢不敢换？
 

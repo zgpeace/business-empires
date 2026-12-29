@@ -1,6 +1,42 @@
 # AMD｜第二家供应商，怎样让客户主动换掉第一家？
 
-[目录](../README.md) · [五家公司关系图](../atlas/README.md#ai) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手)
+[目录](../README.md) · [五家公司关系图](../atlas/README.md#ai) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md)
+
+## 公司档案
+
+<img src="../logos/amd.svg" alt="AMD 超威半导体 单色品牌标志" width="120">
+
+*单色品牌标志 · [标志来源](https://github.com/simple-icons/simple-icons/blob/develop/icons/amd.svg)。商标归相应权利人所有。*
+
+**AMD 超威半导体**　｜　**起点：1969 年**　｜　美国｜CPU、GPU 与计算平台
+
+杰瑞·桑德斯等创办半导体公司，持续发展兼容处理器、图形计算、数据中心和加速器产品。
+
+### 主要产品与服务
+
+<img src="https://www.firstshop.co.za/cdn/shop/files/pcb-upk-22-computer-components-1220084124.jpg?v=1770741054&amp;width=1000" alt="AMD Ryzen 处理器产品图" width="460">
+
+*AMD Ryzen 处理器产品图 · 产品／服务视觉参考（第三方外链） · [图片来源](https://www.firstshop.co.za/products/pcbuilder-amd-ryzen-5-5600xt-level-up-core-upgrade-kit-pcb_upk_22-379430)。*
+
+代表产品：Ryzen 锐龙处理器。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
+
+### 关键时间点
+
+- 1969 创立
+- 2003 Opteron
+- 2006 收购 ATI
+- 2017 Ryzen、EPYC
+- 2022 收购 Xilinx
+
+### 商业亮点
+
+兼容生态让客户有替代供应商选择，芯粒设计与成本性能改善需结合软件、供应及部署验证。
+
+*档案与时间点依据：[原有发展路线图](../atlas/55-amd.svg) · [本篇参考资料](#参考资料) · [AMD 业务年报](https://ir.amd.com/financial-information/sec-filings/content/0000002488-26-000018/amd-20251227.htm)。*
+
+---
+
+## 案例正文
 
 假设你负责一家公司的机房，有人送来一台新服务器。同一笔预算，它跑完的任务更多。销售员把测试结果摆在桌上，等你签字。你却想起上次采购的一个细节。周五晚上系统出了故障，值班工程师只用了十分钟，就从旧笔记里找到了处理办法。如果换了机器，下一次谁来接电话？
 

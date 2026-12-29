@@ -1,6 +1,41 @@
 # 好市多｜为什么消费者愿意先付钱再逛超市？
 
-[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手)
+[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md)
+
+## 公司档案
+
+<img src="https://2.img-dpreview.com/files/p/E~C127x0S759x759T1200x1200~articles/1270164160/CostCo.jpeg" alt="Costco 好市多 品牌或历史标志参考" width="120">
+
+*品牌或历史标志参考 · [标志来源](https://www.dpreview.com/news/1270164160/costco-says-it-will-close-the-photo-departments-at-several-stores-in-april)。商标归相应权利人所有。*
+
+**Costco 好市多**　｜　**起点：1983 年**　｜　美国｜会员制仓储零售
+
+詹姆斯·辛格尔与杰弗里·布罗特曼成立会员仓储店，整合会员费、精选商品和自有品牌。
+
+### 主要产品与服务
+
+<img src="https://www.costco.es/medias/sys_master/images/h24/hdb/486200528142366.jpg" alt="Kirkland Signature 系列（展示版本不一定为首次推出版本）" width="460">
+
+*Kirkland Signature 系列（展示版本不一定为首次推出版本） · 品牌官网产品宣传图（外链） · [图片来源](https://www.costco.es/kirkland-signature)。*
+
+代表产品：Kirkland Signature 系列。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
+
+### 关键时间点
+
+- 1976 Price Club 前身模式
+- 1983 Costco 首店
+- 1993 合并
+- 1995 Kirkland Signature
+
+### 商业亮点
+
+会员费让商家有动力争取续费，精选 SKU 及大包装降低运营复杂度。
+
+*档案与时间点依据：[原有发展路线图](../atlas/33-costco.svg) · [本篇参考资料](#参考资料)。*
+
+---
+
+## 案例正文
 
 第一次到好市多，购物车还是空的，先得掏钱办张卡。你心里大概会嘀咕，东西都还没看见，怎么知道这一年能省回多少钱？
 

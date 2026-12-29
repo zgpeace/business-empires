@@ -1,6 +1,42 @@
 # 任天堂｜一台游戏机怎样接住两种生活？
 
-[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手)
+[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md)
+
+## 公司档案
+
+<img src="../logos/nintendo.svg" alt="Nintendo 任天堂 单色品牌标志" width="120">
+
+*单色品牌标志 · [标志来源](https://github.com/simple-icons/simple-icons/blob/11.0.0/icons/nintendo.svg)。商标归相应权利人所有。*
+
+**Nintendo 任天堂**　｜　**起点：1889 年**　｜　日本｜游戏主机、游戏软件与 IP
+
+山内房治郎从花札纸牌起家，经玩具转向电子游戏，经营自有主机、软件和角色体系。
+
+### 主要产品与服务
+
+<img src="../photos/nintendo.jpg" alt="2017 年推出的初代 Switch" width="460">
+
+*2017 年推出的初代 Switch · 已授权档案／产品照片 · [图片来源](../credits.md)。*
+
+代表产品：Nintendo Switch。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
+
+### 关键时间点
+
+- 1889 创办
+- 1983 红白机
+- 1989 Game Boy
+- 2006 Wii
+- 2017 Switch
+
+### 商业亮点
+
+硬件玩法与自有游戏相互促进，Switch 兼顾电视与携带场景，扩展单机的使用时间。
+
+*档案与时间点依据：[原有发展路线图](../atlas/37-nintendo.svg) · [本篇参考资料](#参考资料) · [任天堂 NES 档案](https://www.nintendo.com/en-gb/Hardware/Nintendo-History/Nintendo-Entertainment-System/Nintendo-Entertainment-System-627024.html)。*
+
+---
+
+## 案例正文
 
 球赛开场了，家里人拿着遥控器站在你旁边。偏偏你手里这局游戏再过十分钟就能打完。过去你俩只好商量谁让一让。任天堂倒想了个办法，让你把游戏拿走，电视留下。
 

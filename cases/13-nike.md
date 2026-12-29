@@ -1,6 +1,42 @@
 # 耐克｜一台华夫饼机怎样启发跑鞋设计？
 
-[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手)
+[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md)
+
+## 公司档案
+
+<img src="../logos/nike.svg" alt="Nike 耐克 单色品牌标志" width="120">
+
+*单色品牌标志 · [标志来源](https://github.com/simple-icons/simple-icons/blob/develop/icons/nike.svg)。商标归相应权利人所有。*
+
+**Nike 耐克**　｜　**起点：1964 年**　｜　美国｜运动鞋、服装与装备
+
+菲尔·奈特与比尔·鲍尔曼从代理跑鞋起步，转向自主运动产品设计、运动员合作和品牌零售。
+
+### 主要产品与服务
+
+<img src="https://static.nike.com/a/images/t_PDP_1728_v1/f_auto%2Cq_auto%3Aeco%2Cc_scale%2Cw_300%2Cu_126ab356-44d8-4a06-89b4-fcdcc8df0245%2Cc_scale%2Cfl_relative%2Cw_1.0%2Ch_1.0%2Cfl_layer_apply/b22b9c17-950c-4e1b-be4d-76b140711a9e/AIR%2BJORDAN%2B1%2BMID.png" alt="Air Jordan 1（展示版本不一定为首次推出版本）" width="460">
+
+*Air Jordan 1（展示版本不一定为首次推出版本） · 品牌官网产品宣传图（外链） · [图片来源](https://www.nike.com/il/t/air-jordan-1-mid-shoes-F1bLwW)。*
+
+代表产品：Air Jordan 1。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
+
+### 关键时间点
+
+- 1964 Blue Ribbon Sports
+- 1971 Nike 品牌
+- 1970 年代 Waffle 系列
+- 1984 签约乔丹
+- 1987 Air Max
+
+### 商业亮点
+
+用运动员反馈改进产品，再以品牌叙事和渠道扩大需求；库存和折扣仍决定盈利质量。
+
+*档案与时间点依据：[原有发展路线图](../atlas/13-nike.svg) · [本篇参考资料](#参考资料) · [Jordan 品牌设计](https://about.nike.com/en/newsroom/releases/jordan-brand-basketball-design/)。*
+
+---
+
+## 案例正文
 
 今天讲耐克，咱们先把运动鞋翻个面。鞋帮上那个钩子谁都认得，鞋底下一格一格的橡胶，你有没有想过，它们究竟管什么用？
 

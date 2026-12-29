@@ -1,6 +1,42 @@
 # PayPal｜拍卖结束后，卖家为什么愿意用 PayPal？
 
-[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手)
+[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md)
+
+## 公司档案
+
+<img src="../logos/paypal.svg" alt="PayPal 单色品牌标志" width="120">
+
+*单色品牌标志 · [标志来源](https://github.com/simple-icons/simple-icons/blob/develop/icons/paypal.svg)。商标归相应权利人所有。*
+
+**PayPal**　｜　**起点：1998 年**　｜　美国｜数字钱包、商户收款与支付网络
+
+前身 Confinity 从设备转账切入，与 X.com 合并后服务线上付款，后与 eBay 分拆独立。
+
+### 主要产品与服务
+
+<img src="https://www.paypalobjects.com/digitalassets/c/website/marketing/latam/shared/accept-payments-online/2018_redesign/context/img_omni-checkout_context.png" alt="PayPal 商户收款（展示版本不一定为首次推出版本）" width="460">
+
+*PayPal 商户收款（展示版本不一定为首次推出版本） · 品牌官网产品宣传图（外链） · [图片来源](https://www.paypal.com/pe/webapps/mpp/accept-payments-online?locale.x=en_PE)。*
+
+代表产品：PayPal 商户收款。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
+
+### 关键时间点
+
+- 1998 Confinity
+- 2000 与 X.com 合并
+- 2002 eBay 收购
+- 2013 收购 Braintree
+- 2015 独立上市
+
+### 商业亮点
+
+支付信任、买卖双方接入与风险管理形成网络；每笔交易的手续费与欺诈损失都需衡量。
+
+*档案与时间点依据：[原有发展路线图](../atlas/21-paypal.svg) · [本篇参考资料](#参考资料) · [Braintree 支付文档](https://developer.paypal.com/braintree/articles/guides/payment-methods/venmo)。*
+
+---
+
+## 案例正文
 
 拍卖网站上，倒计时归零。你惦记了半个月的旧相机终于拍到了。正要问卖家什么时候发货，对方给你发来一串邮政编码，请把支票寄到这里。
 

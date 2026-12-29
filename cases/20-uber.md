@@ -1,6 +1,42 @@
 # Uber｜下雨时叫车，为什么价格会变？
 
-[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手)
+[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md)
+
+## 公司档案
+
+<img src="../logos/uber.svg" alt="Uber 单色品牌标志" width="120">
+
+*单色品牌标志 · [标志来源](https://github.com/simple-icons/simple-icons/blob/develop/icons/uber.svg)。商标归相应权利人所有。*
+
+**Uber**　｜　**起点：2009 年**　｜　美国｜网约车、外卖与配送平台
+
+从智能手机高端叫车切入，逐步将定位、匹配、支付用于不同价位出行及餐饮配送。
+
+### 主要产品与服务
+
+<img src="https://i.nextmedia.com.au/Utils/ImageResizer.ashx?c=0&amp;h=420&amp;n=https%3A%2F%2Fi.nextmedia.com.au%2FNews%2F20220629095237_uber.png&amp;s=0&amp;w=748" alt="Uber 叫车界面（展示版本不一定为首次推出版本）" width="460">
+
+*Uber 叫车界面（展示版本不一定为首次推出版本） · 产品／服务视觉参考（第三方外链） · [图片来源](https://www.itnews.com.au/news/uber-agrees-to-australia-minimum-pay-body-after-similar-moves-in-britain-canada-581977)。*
+
+代表产品：Uber 叫车界面。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
+
+### 关键时间点
+
+- 2009 创业
+- 2010 服务上线
+- 2012 UberX
+- 2014 Uber Pool
+- 2019 上市
+
+### 商业亮点
+
+实时匹配供需，提高车辆利用机会；高峰动态定价会同时改变供给和乘客需求。
+
+*档案与时间点依据：[原有发展路线图](../atlas/20-uber.svg) · [本篇参考资料](#参考资料) · [UberX 早期价格与定位](https://www.uber.com/us/en/newsroom/introducing-uberx-better-than-a-taxi-for-the-same-price/)。*
+
+---
+
+## 案例正文
 
 司机说还有五分钟到。过了五分钟，你再打电话，他说快了，再等五分钟。你最生气的是等了十分钟，还是早知道要等这么久，刚才那班公交车就不该放走？
 

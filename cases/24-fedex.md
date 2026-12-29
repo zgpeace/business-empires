@@ -1,6 +1,41 @@
 # 联邦快递｜为什么把包裹送到孟菲斯再转一圈？
 
-[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手)
+[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md)
+
+## 公司档案
+
+<img src="../logos/fedex.svg" alt="FedEx 联邦快递 单色品牌标志" width="120">
+
+*单色品牌标志 · [标志来源](https://github.com/simple-icons/simple-icons/blob/develop/icons/fedex.svg)。商标归相应权利人所有。*
+
+**FedEx 联邦快递**　｜　**起点：1971 年**　｜　美国｜快递、航空货运与物流
+
+弗雷德里克·史密斯创办，以隔夜快递和集中航空枢纽切入时间敏感型货运市场。
+
+### 主要产品与服务
+
+<img src="https://www.stattimes.com/h-upload/2024/02/21/63052-fedexb777-plane-1.webp" alt="FedEx Express 货机（展示版本不一定为首次推出版本）" width="460">
+
+*FedEx Express 货机（展示版本不一定为首次推出版本） · 产品／服务视觉参考（第三方外链） · [图片来源](https://www.stattimes.com/logistics/fedex-to-invest-350-million-for-new-hub-in-dubai-1351261)。*
+
+代表产品：FedEx Express 货机。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
+
+### 关键时间点
+
+- 1971 创办
+- 1973 孟菲斯枢纽起运
+- 1980 年代发展电子追踪
+- 1998 收购 Caliber System
+
+### 商业亮点
+
+中心辐射式网络使小城市共享航班资源，规模密度、时效和异常处理共同影响成本。
+
+*档案与时间点依据：[原有发展路线图](../atlas/24-fedex.svg) · [本篇参考资料](#参考资料) · [联邦快递四十年回顾](https://newsroom.fedex.com/newsroom/global-english/fedex-marks-40th-anniversary-with-community-service-eye-to-the-future)。*
+
+---
+
+## 案例正文
 
 从甲城寄一只零件到隔壁的乙城。第二天早晨，零件按时到了。你一查路线，吓一跳，它昨晚居然先坐飞机去了老远的孟菲斯。
 

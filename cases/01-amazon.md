@@ -1,6 +1,42 @@
 # 亚马逊｜为什么让对手在自己的货架上卖得更便宜？
 
-[目录](../README.md) · [历年股东信导读](../letters.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手)
+[目录](../README.md) · [历年股东信导读](../letters.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md)
+
+## 公司档案
+
+<img src="../logos/amazon.svg" alt="Amazon 亚马逊 单色品牌标志" width="120">
+
+*单色品牌标志 · [标志来源](https://github.com/simple-icons/simple-icons/blob/11.0.0/icons/amazon.svg)。商标归相应权利人所有。*
+
+**Amazon 亚马逊**　｜　**起点：1994 年**　｜　美国｜电子商务、物流与云计算
+
+杰夫·贝索斯创办的网上书店，逐渐把商品交易、会员配送、商家履约和计算基础设施做成不同业务。
+
+### 主要产品与服务
+
+<img src="https://m.media-amazon.com/images/I/71QwOdXQZHL._AC_SL1500_.jpg" alt="Kindle 电子书阅读器（展示版本不一定为首次推出版本）" width="460">
+
+*Kindle 电子书阅读器（展示版本不一定为首次推出版本） · 产品／服务视觉参考（第三方外链） · [图片来源](https://www.salutbonjour.ca/2026/04/24/les-5-meilleures-liseuses-electroniques-en-2026-et-pourquoi-tout-le-monde-les-adore)。*
+
+代表产品：Kindle 电子书阅读器。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
+
+### 关键时间点
+
+- 1995 网上书店上线
+- 2000 Marketplace
+- 2005 Prime
+- 2006 FBA、S3、EC2
+- 2007 Kindle
+
+### 商业亮点
+
+同一商品页容纳第三方报价，物流规模与会员复购相互作用；AWS 将原本需要自建的基础设施变成可按需采购的服务。
+
+*档案与时间点依据：[原有发展路线图](../atlas/01-amazon.svg) · [本篇参考资料](#参考资料) · [亚马逊回看 FBA 的来路](https://sellingpartners.aboutamazon.com/twenty-years-of-fulfillment-by-amazon)。*
+
+---
+
+## 案例正文
 
 今天我们来逛一家有点奇怪的书店。你挑好一本书，正要付钱，书架旁边贴着一张纸条，提醒你这一版错字多，插图也印得不清楚。你把书放了回去。
 

@@ -1,6 +1,42 @@
 # 英特尔｜电脑里的零件怎么有了自己的品牌？
 
-[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手)
+[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md)
+
+## 公司档案
+
+<img src="../logos/intel.svg" alt="Intel 英特尔 单色品牌标志" width="120">
+
+*单色品牌标志 · [标志来源](https://github.com/simple-icons/simple-icons/blob/develop/icons/intel.svg)。商标归相应权利人所有。*
+
+**Intel 英特尔**　｜　**起点：1968 年**　｜　美国｜处理器、半导体与制造
+
+罗伯特·诺伊斯、戈登·摩尔创办半导体公司，从存储器转向微处理器，并在个人电脑与服务器生态中发展。
+
+### 主要产品与服务
+
+<img src="../photos/intel.jpg" alt="386 与 387 芯片（历史产品；非当代 Core）" width="460">
+
+*386 与 387 芯片（历史产品；非当代 Core） · 已授权档案／产品照片 · [图片来源](../credits.md)。*
+
+代表产品：Intel Core 处理器。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
+
+### 关键时间点
+
+- 1971 4004
+- 1978 8086
+- 1985 386
+- 1991 Intel Inside
+- 1993 Pentium
+
+### 商业亮点
+
+指令集兼容、软件生态与整机渠道让芯片成为用户可辨认的品牌；制造和产品路线需要同步迭代。
+
+*档案与时间点依据：[原有发展路线图](../atlas/08-intel.svg) · [本篇参考资料](#参考资料) · [英特尔芯片时间线](https://www.intel.com/content/dam/www/public/us/en/documents/corporate-information/history-intel-chips-timeline-poster.pdf#page=1)。*
+
+---
+
+## 案例正文
 
 你买过那么多台电器，能说出冰箱里的压缩机是哪家做的吗？洗衣机的电机呢？可换成一台电脑，许多人连机箱都没打开过，就能说出里面那颗处理器的牌子。
 

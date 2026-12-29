@@ -53,3 +53,21 @@ for p in root.rglob("*.md"):
         assert (p.parent / url.split("#")[0]).is_file(), (p, url)
         links += 1
 print(f"Verified {len(articles)} cases, {product_rows} product and competition rows, {len(svgs)} route and overview diagrams, {links} local links")
+
+# Company profiles and gallery: all cases have the same minimum information.
+gallery = (root / "companies/README.md").read_text()
+profiles = 0
+for p in articles:
+    s = p.read_text()
+    assert s.count("## 公司档案") == 1, p
+    profile = s.split("## 公司档案", 1)[1].split("## 案例正文", 1)[0]
+    for heading in ("### 主要产品与服务", "### 关键时间点", "### 商业亮点"):
+        assert heading in profile, (p, heading)
+    assert "**起点：" in profile, p
+    assert profile.count('<img src="') == 2, p
+    assert "标志来源" in profile and "图片来源" in profile, p
+    assert f"../cases/{p.name}" in gallery, p
+    profiles += 1
+for p in (root / "logos").glob("*.svg"):
+    ElementTree.parse(p)
+print(f"Verified {profiles} company profiles and gallery entries")

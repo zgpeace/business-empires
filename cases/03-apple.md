@@ -1,6 +1,43 @@
 # 苹果｜董事会曾让乔布斯靠边站，十二年后为什么又把公司交给他？
 
-[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手)
+[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md)
+
+## 公司档案
+
+<img src="../logos/apple.svg" alt="Apple 苹果 单色品牌标志" width="120">
+
+*单色品牌标志 · [标志来源](https://github.com/simple-icons/simple-icons/blob/develop/icons/apple.svg)。商标归相应权利人所有。*
+
+**Apple 苹果**　｜　**起点：1976 年**　｜　美国｜消费电子、软件与服务
+
+史蒂夫·乔布斯、史蒂夫·沃兹尼亚克等创办，围绕个人计算设备、操作系统、应用和服务建立软硬件协同体系。
+
+### 主要产品与服务
+
+<img src="https://store.storeimages.cdn-apple.com/4982/as-images.apple.com/is/iphone-og-image-202502?.v=1739291283495&amp;fmt=jpeg&amp;hei=630&amp;qlt=95&amp;wid=1200" alt="iPhone 系列（展示版本不一定为首次推出版本）" width="460">
+
+*iPhone 系列（展示版本不一定为首次推出版本） · 品牌官网产品宣传图（外链） · [图片来源](https://www.apple.com/ca-edu/shop/buy-iphone)。*
+
+代表产品：iPhone 系列。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
+
+### 关键时间点
+
+- 1977 Apple II
+- 1984 Macintosh
+- 1997 乔布斯回归
+- 2001 iPod
+- 2007 iPhone
+- 2008 App Store
+
+### 商业亮点
+
+软硬件一体化减少用户配置成本；应用商店引入第三方开发者，形成设备和服务之间的互补。
+
+*档案与时间点依据：[原有发展路线图](../atlas/03-apple.svg) · [本篇参考资料](#参考资料)。*
+
+---
+
+## 案例正文
 
 今天讲苹果，咱们从一场嘘声讲起。先请你猜一猜，乔布斯好不容易又站上苹果的舞台，会请哪位老相识跟台下的观众打个招呼？
 

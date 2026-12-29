@@ -1,6 +1,42 @@
 # Netflix｜只有一千部片，为什么敢推在线播放？
 
-[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手)
+[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md)
+
+## 公司档案
+
+<img src="../logos/netflix.svg" alt="Netflix 单色品牌标志" width="120">
+
+*单色品牌标志 · [标志来源](https://github.com/simple-icons/simple-icons/blob/develop/icons/netflix.svg)。商标归相应权利人所有。*
+
+**Netflix**　｜　**起点：1997 年**　｜　美国｜流媒体订阅、影视内容
+
+里德·哈斯廷斯和马克·兰道夫创立邮寄 DVD 服务，之后转向网络播放，并投资独家影视内容。
+
+### 主要产品与服务
+
+<img src="https://m-cdn.phonearena.com/images/article/145500-wide-two_1200/Netflixs-crackdown-on-password-sharing-extends-to-more-countries.jpg" alt="流媒体跨设备播放（展示版本不一定为首次推出版本）" width="460">
+
+*流媒体跨设备播放（展示版本不一定为首次推出版本） · 产品／服务视觉参考（第三方外链） · [图片来源](https://www.phonearena.com/news/netflix-password-sharing-changes-rolling-out-now_id145500)。*
+
+代表产品：流媒体跨设备播放。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
+
+### 关键时间点
+
+- 1998 DVD 邮租上线
+- 1999 月租模式
+- 2007 流媒体
+- 2013 纸牌屋
+- 2023 DVD 业务结束
+
+### 商业亮点
+
+即时观看消除了邮寄等待；原创内容能拉新和续订，但需要承担提前投入及内容命中风险。
+
+*档案与时间点依据：[原有发展路线图](../atlas/18-netflix.svg) · [本篇参考资料](#参考资料) · [Netflix 告别 DVD](https://about.netflix.com/en/news/netflix-dvd-the-final-season)。*
+
+---
+
+## 案例正文
 
 今天是星期五。晚饭吃完，孩子睡了，你跟家里人终于商量好看哪部电影。好消息是，租碟网站上有。坏消息是，邮差今天已经来过了。
 

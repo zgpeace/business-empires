@@ -1,6 +1,42 @@
 # 特斯拉｜想让更多人买电动车，为什么先做跑车？
 
-[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手)
+[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md)
+
+## 公司档案
+
+<img src="../logos/tesla.svg" alt="Tesla 特斯拉 单色品牌标志" width="120">
+
+*单色品牌标志 · [标志来源](https://github.com/simple-icons/simple-icons/blob/develop/icons/tesla.svg)。商标归相应权利人所有。*
+
+**Tesla 特斯拉**　｜　**起点：2003 年**　｜　美国｜电动汽车、充电与储能
+
+马丁·埃伯哈德和马克·塔彭宁创办，马斯克于次年参与早期融资，后发展多型电动车、充电和储能。
+
+### 主要产品与服务
+
+<img src="https://www.electrive.net/media/2024/10/tesla-model-3-us-standard-range-2024.jpg" alt="Model 3（展示版本不一定为首次推出版本）" width="460">
+
+*Model 3（展示版本不一定为首次推出版本） · 产品／服务视觉参考（第三方外链） · [图片来源](https://www.electrive.net/2024/10/04/tesla-nimmt-model-3-mit-lfp-batterie-vom-us-markt/)。*
+
+代表产品：Model 3。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
+
+### 关键时间点
+
+- 2008 Roadster
+- 2012 Model S
+- 2012 Supercharger
+- 2017 Model 3
+- 2020 Model Y
+
+### 商业亮点
+
+先通过高价跑车验证电驱，再拓展更大众的车型；产能、成本与充电网络是增长约束。
+
+*档案与时间点依据：[原有发展路线图](../atlas/42-tesla.svg) · [本篇参考资料](#参考资料) · [特斯拉历次总体规划](https://www.tesla.com/master-plans)。*
+
+---
+
+## 案例正文
 
 有人说要让普通人开上电动车，转身却先做了一辆大多数人买不起的跑车。要是你当时就坐在台下，大概忍不住要问，既然想让车便宜，怎么头一辆就往贵里做？
 

@@ -1,6 +1,42 @@
 # 保时捷｜大众到底买下了哪一家保时捷？
 
-[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手)
+[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md)
+
+## 公司档案
+
+<img src="../logos/porsche.svg" alt="Porsche 保时捷 单色品牌标志" width="120">
+
+*单色品牌标志 · [标志来源](https://github.com/simple-icons/simple-icons/blob/develop/icons/porsche.svg)。商标归相应权利人所有。*
+
+**Porsche 保时捷**　｜　**起点：1931 年**　｜　德国｜跑车、高端 SUV 与电动车
+
+费迪南德·保时捷创办汽车设计事务所，后家族企业发展自主车型；汽车业务与控股公司须区分。
+
+### 主要产品与服务
+
+<img src="https://cdn-s3.autocarindia.com/legacy/cdni/mmv_images/colors/20250423042746_Porsche_911_Guards_Red_copy%5B1%5D.jpg?w=1200" alt="Porsche 911（展示版本不一定为首次推出版本）" width="460">
+
+*Porsche 911（展示版本不一定为首次推出版本） · 产品／服务视觉参考（第三方外链） · [图片来源](https://www.autocarindia.com/cars/porsche/911/colours/carmine-red)。*
+
+代表产品：Porsche 911。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
+
+### 关键时间点
+
+- 1931 设计公司
+- 1948 356
+- 1963 911 原型
+- 2002 Cayenne
+- 2019 Taycan
+
+### 商业亮点
+
+借标志性跑车建立品牌，再向更多使用场景扩展；需守住性能定位和研发制造能力。
+
+*档案与时间点依据：[原有发展路线图](../atlas/26-porsche.svg) · [本篇参考资料](#参考资料) · [保时捷车型命名史](https://newsroom.porsche.com/en/products/porsche-model-name-type-number-12087.html)。*
+
+---
+
+## 案例正文
 
 你要是先读到保时捷想买下大众，隔了一阵子又读到大众把保时捷买了，恐怕会以为有一家报纸把主语和宾语印反了。
 

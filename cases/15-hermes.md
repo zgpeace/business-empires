@@ -1,6 +1,41 @@
 # 爱马仕｜铂金包最早想解决什么麻烦？
 
-[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手)
+[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md)
+
+## 公司档案
+
+<img src="../logos/hermes.svg" alt="Hermès 爱马仕 单色品牌标志" width="120">
+
+*单色品牌标志 · [标志来源](https://github.com/simple-icons/simple-icons/blob/develop/icons/hermes.svg)。商标归相应权利人所有。*
+
+**Hermès 爱马仕**　｜　**起点：1837 年**　｜　法国｜高端皮具、时装及配饰
+
+蒂埃里·爱马仕创立马具工坊，随着出行方式变化转向旅行用品、手袋、丝巾和其他工艺产品。
+
+### 主要产品与服务
+
+<img src="../photos/hermes.jpg" alt="粉色 Birkin 铂金包" width="460">
+
+*粉色 Birkin 铂金包 · 已授权档案／产品照片 · [图片来源](../credits.md)。*
+
+代表产品：Birkin 铂金包。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
+
+### 关键时间点
+
+- 1837 马具坊
+- 1937 方形丝巾
+- 1956 Kelly 命名传播
+- 1984 Birkin
+
+### 商业亮点
+
+长期工艺、维修能力及有限产能支撑品牌识别；扩张受工匠培养与质量控制约束。
+
+*档案与时间点依据：[原有发展路线图](../atlas/15-hermes.svg) · [本篇参考资料](#参考资料) · [爱马仕家族与工艺史](https://assets-finance.hermes.com/s3fs-public/node/pdf_file/2020-06/hermes_2015_rapportannuel_en.pdf#page=19)。*
+
+---
+
+## 案例正文
 
 一家靠做马具吃饭的铺子，门前经过的马车一年比一年少。偏巧，抢走它生意的汽车上，有一样小东西，让这家人觉得值得带回工坊。
 

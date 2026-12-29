@@ -1,6 +1,42 @@
 # GoPro｜运动相机做得好，为什么无人机仍要召回？
 
-[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手)
+[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md)
+
+## 公司档案
+
+<img src="https://static.otta.com/uploads/images/company-favicons/-CyMv2b75B9Eo-9O2P-rkFCrol2iRw8qQZeLOEVM13c.png" alt="GoPro 品牌或历史标志参考" width="120">
+
+*品牌或历史标志参考 · [标志来源](https://app.welcometothejungle.com/companies/GoPro)。商标归相应权利人所有。*
+
+**GoPro**　｜　**起点：2002 年**　｜　美国｜运动影像设备、软件及订阅
+
+尼克·伍德曼从冲浪记录需求切入，发展便携运动相机、防水设备及编辑服务。
+
+### 主要产品与服务
+
+<img src="https://www.fotonordic.fi/tuotekuvat/1200x1200/79779.jpg" alt="GoPro HERO 运动相机（展示版本不一定为首次推出版本）" width="460">
+
+*GoPro HERO 运动相机（展示版本不一定为首次推出版本） · 产品／服务视觉参考（第三方外链） · [图片来源](https://www.fotonordic.fi/product/127567/gopro-hero--actionkamera)。*
+
+代表产品：GoPro HERO 运动相机。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
+
+### 关键时间点
+
+- 2002 创业
+- 2004 胶片 HERO
+- 2014 上市
+- 2016 Karma 召回
+- 2019 MAX
+
+### 商业亮点
+
+第一人称拍摄让设备融入运动场景；从相机走向无人机需要新的安全、控制和测试能力。
+
+*档案与时间点依据：[原有发展路线图](../atlas/49-gopro.svg) · [本篇参考资料](#参考资料) · [GoPro MAX 操作手册](https://gopro.com/content/dam/help/max/manuals/MAX_UM_ENG_REVB.pdf#page=20)。*
+
+---
+
+## 案例正文
 
 海浪起来了，岸上的朋友端起相机，等你从浪尖滑下来。你回到岸边一看，照片真漂亮。可刚才迎面那堵水墙有多高，站在板上往下看有多吓人，照片里怎么一点也看不出来？
 

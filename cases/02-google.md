@@ -1,6 +1,43 @@
 # 谷歌｜雅虎为什么把搜索框交给了日后的对手？
 
-[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手)
+[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md)
+
+## 公司档案
+
+<img src="../logos/google.svg" alt="Google 谷歌 单色品牌标志" width="120">
+
+*单色品牌标志 · [标志来源](https://github.com/simple-icons/simple-icons/blob/develop/icons/google.svg)。商标归相应权利人所有。*
+
+**Google 谷歌**　｜　**起点：1998 年**　｜　美国｜搜索、广告、云计算与 AI
+
+拉里·佩奇和谢尔盖·布林创建搜索公司。其业务覆盖信息检索、数字广告、移动生态、办公工具和云计算；2015 年起为 Alphabet 旗下主要公司。
+
+### 主要产品与服务
+
+<img src="https://ares.shiftdelete.net/2024/12/google-pixel-1.png" alt="Pixel 手机（展示版本不一定为首次推出版本）" width="460">
+
+*Pixel 手机（展示版本不一定为首次推出版本） · 产品／服务视觉参考（第三方外链） · [图片来源](https://shiftdelete.net/urun-detay/google-pixel)。*
+
+代表产品：Pixel 手机。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
+
+### 关键时间点
+
+- 1998 搜索公司成立
+- 2000 AdWords
+- 2004 Gmail
+- 2008 Android、Chrome
+- 2015 Alphabet 重组
+- 2023 Gemini 发布
+
+### 商业亮点
+
+用搜索意图连接广告主；Android、Chrome 等扩大入口；云和 AI 需要另外赢得企业客户。
+
+*档案与时间点依据：[原有发展路线图](../atlas/02-google.svg) · [本篇参考资料](#参考资料)。*
+
+---
+
+## 案例正文
 
 2000 年 6 月 26 日，雅虎和一家创办还不到两年的公司[一起宣布了一件事](https://googlepress.blogspot.com/2000/06/yahoo-selects-google-as-its-default.html)。以后，你在雅虎找网页，替你把结果排好队的，默认是这家叫 Google 的公司。
 

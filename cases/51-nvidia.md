@@ -1,6 +1,42 @@
 # NVIDIA｜一家显卡公司，为什么要替不会画图的人写软件？
 
-[目录](../README.md) · [五家公司关系图](../atlas/README.md#ai) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手)
+[目录](../README.md) · [五家公司关系图](../atlas/README.md#ai) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md)
+
+## 公司档案
+
+<img src="../logos/nvidia.svg" alt="NVIDIA 英伟达 单色品牌标志" width="120">
+
+*单色品牌标志 · [标志来源](https://github.com/simple-icons/simple-icons/blob/develop/icons/nvidia.svg)。商标归相应权利人所有。*
+
+**NVIDIA 英伟达**　｜　**起点：1993 年**　｜　美国｜GPU、并行计算、AI 基础设施
+
+黄仁勋、克里斯·马拉乔斯基与柯蒂斯·普里姆创立，发展图形处理器、CUDA、数据中心系统及网络互联。
+
+### 主要产品与服务
+
+<img src="https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6521/6521431cv13d.jpg" alt="GeForce GPU（展示版本不一定为首次推出版本）" width="460">
+
+*GeForce GPU（展示版本不一定为首次推出版本） · 产品／服务视觉参考（第三方外链） · [图片来源](https://www.bestbuy.com/site/reviews/nvidia-geforce-rtx-4080-16gb-gddr6x-graphics-card-titanium-black/6521431)。*
+
+代表产品：GeForce GPU。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
+
+### 关键时间点
+
+- 1993 创立
+- 1999 GeForce 256
+- 2006 CUDA
+- 2016 DGX-1
+- 2020 收购 Mellanox
+
+### 商业亮点
+
+软硬件、开发工具和网络协同降低开发者迁移成本；不仅比较芯片峰值，还要比较任务端到端成本。
+
+*档案与时间点依据：[原有发展路线图](../atlas/51-nvidia.svg) · [本篇参考资料](#参考资料) · [补充产品／历史资料](https://www.nvidia.com/en-us/geforce/graphics-cards/)。*
+
+---
+
+## 案例正文
 
 今天讲英伟达，我想先请你替一家实验室报销一笔经费。发票上写着游戏显卡，一买就是两块。老师问起来，难道说这学期的研究课题是打游戏？
 

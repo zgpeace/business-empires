@@ -1,6 +1,41 @@
 # 携程｜订房时没付钱，携程怎么赚钱？
 
-[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手)
+[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md)
+
+## 公司档案
+
+<img src="../logos/ctrip.svg" alt="Ctrip / Trip.com Group 携程 单色品牌标志" width="120">
+
+*单色品牌标志 · [标志来源](https://github.com/simple-icons/simple-icons/blob/develop/icons/tripdotcom.svg)。商标归相应权利人所有。*
+
+**Ctrip / Trip.com Group 携程**　｜　**起点：1999 年**　｜　中国上海｜在线旅游与商旅服务
+
+由梁建章等创立的酒店预订平台，扩展机票、度假、商旅及全球在线旅游服务。
+
+### 主要产品与服务
+
+<img src="https://cdn.i-scmp.com/sites/default/files/styles/1020x680/public/d8/images/canvas/2025/12/29/4975f4be-4364-429c-86f0-abfc63072c36_451f5e01.jpg?itok=itL6A1XW&amp;v=1767011500" alt="Trip.com App 商店页面（集团旗下全球品牌）" width="460">
+
+*Trip.com App 商店页面（集团旗下全球品牌） · 产品／服务视觉参考（第三方外链） · [图片来源](https://www.scmp.com/news/china-future-tech/article/3338060/tripcom-tests-stablecoin-payments-overseas-offering-usdt-and-usdc-prepaid-bookings)。*
+
+代表产品：Trip.com 旅行预订。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
+
+### 关键时间点
+
+- 1999 创立
+- 2003 纳斯达克上市
+- 2016 收购 Skyscanner
+- 2019 更名 Trip.com Group
+
+### 商业亮点
+
+聚合酒店、航司等供应并处理预订和变更，核心是可用库存、价格与售后协调。
+
+*档案与时间点依据：[原有发展路线图](../atlas/23-ctrip.svg) · [本篇参考资料](#参考资料) · [携程集团业务介绍](https://investors.trip.com/zh-hans/about-the-company/corporate-profile)。*
+
+---
+
+## 案例正文
 
 夜里十一点，你拖着行李到酒店，前台翻了半天，说今天满房了。你掏出手机，预订成功的短信还好好地躺在那儿。现在你打给谁？
 

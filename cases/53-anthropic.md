@@ -1,6 +1,41 @@
 # Anthropic｜一个聊天助手，怎样走进程序员的终端？
 
-[目录](../README.md) · [五家公司关系图](../atlas/README.md#ai) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手)
+[目录](../README.md) · [五家公司关系图](../atlas/README.md#ai) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md)
+
+## 公司档案
+
+<img src="../logos/anthropic.svg" alt="Anthropic 单色品牌标志" width="120">
+
+*单色品牌标志 · [标志来源](https://github.com/simple-icons/simple-icons/blob/develop/icons/anthropic.svg)。商标归相应权利人所有。*
+
+**Anthropic**　｜　**起点：2021 年**　｜　美国｜人工智能模型与开发工具
+
+由达里奥·阿莫代伊、丹妮拉·阿莫代伊等创立，研究可靠、可控人工智能，推出 Claude 模型和面向编程的工具。
+
+### 主要产品与服务
+
+<img src="https://substackcdn.com/image/fetch/%24s_%21Ryln%21%2Cw_1200%2Ch_675%2Cc_fill%2Cf_jpg%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Cg_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F85a37689-c9e6-430a-a852-c38cebe4abd5_1600x1151.png" alt="Claude Code 终端工具（界面版本可能变化）" width="460">
+
+*Claude Code 终端工具（界面版本可能变化） · 产品／服务视觉参考（第三方外链） · [图片来源](https://www.ai-supremacy.com/p/claude-code-is-growing-crazy-fast-vibe-coding)。*
+
+代表产品：Claude Code。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
+
+### 关键时间点
+
+- 2021 创立
+- 2023 Claude
+- 2024 Claude 3、Artifacts、MCP
+- 2025 Claude Code
+
+### 商业亮点
+
+从聊天到实际工作环境，编程工具需要理解项目、调用工具、验证结果，并处理权限边界。
+
+*档案与时间点依据：[原有发展路线图](../atlas/53-anthropic.svg) · [本篇参考资料](#参考资料) · [Claude 与 Artifacts 发布说明](https://www.anthropic.com/news/claude-3-5-sonnet)。*
+
+---
+
+## 案例正文
 
 鲍里斯·切尔尼回忆，自己试着给模型接上一件能在电脑里执行命令的工具，随后问了个有点离题的问题，能不能告诉我正在听什么音乐？令他吃惊的是，模型自己写了代码，试图从本机找到答案。
 

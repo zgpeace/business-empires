@@ -1,6 +1,42 @@
 # 麦当劳｜一份汉堡的钱，怎样分到总部和加盟商？
 
-[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手)
+[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md)
+
+## 公司档案
+
+<img src="../logos/mcdonalds.svg" alt="McDonald's 麦当劳 单色品牌标志" width="120">
+
+*单色品牌标志 · [标志来源](https://github.com/simple-icons/simple-icons/blob/develop/icons/mcdonalds.svg)。商标归相应权利人所有。*
+
+**McDonald's 麦当劳**　｜　**起点：1940 年**　｜　美国｜快餐与加盟经营
+
+麦当劳兄弟的餐厅通过精简菜单和标准化厨房提高效率，雷·克罗克将其扩展为加盟餐饮网络。
+
+### 主要产品与服务
+
+<img src="https://s7d1.scene7.com/is/image/mcdonalds/DC_202302_0005-999_BigMac_1564x1564-1%3Anutrition-calculator-tile?fmt=png-alpha" alt="巨无霸汉堡（展示版本不一定为首次推出版本）" width="460">
+
+*巨无霸汉堡（展示版本不一定为首次推出版本） · 品牌官网产品宣传图（外链） · [图片来源](https://www.mcdonalds.com/us/en-us/full-menu/burgers.html)。*
+
+代表产品：巨无霸汉堡。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
+
+### 关键时间点
+
+- 1940 餐厅开业
+- 1948 Speedee Service System
+- 1955 克罗克开店
+- 1961 收购权利
+- 1968 巨无霸全国推广
+
+### 商业亮点
+
+把高频制作流程标准化，并通过加盟费、租金及门店经济联结总部和经营者。
+
+*档案与时间点依据：[原有发展路线图](../atlas/12-mcdonalds.svg) · [本篇参考资料](#参考资料) · [麦当劳回忆麦满分](https://corporate.mcdonalds.com/corpmcd/our-stories/article/celebrating50-golden-years-egg-mcmuffin.html)。*
+
+---
+
+## 案例正文
 
 假如你开了一家麦当劳，星期一到星期四都挺好，一到星期五，熟客就成群结队地上隔壁吃饭去了。你站在柜台后头干着急，汉堡做得比人家快，价钱也不贵，怎么就没人来呢？
 

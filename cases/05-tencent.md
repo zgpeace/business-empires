@@ -1,6 +1,42 @@
 # 腾讯｜一个微信群红包怎样教人用支付？
 
-[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手)
+[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md)
+
+## 公司档案
+
+<img src="https://i.pinimg.com/736x/6a/d0/1e/6ad01eb05c9a07ff00adde3de22d483c.jpg" alt="Tencent 腾讯 品牌或历史标志参考" width="120">
+
+*品牌或历史标志参考 · [标志来源](https://in.pinterest.com/pin/tencent-logo-vector-in-eps-svg-pdf-cdr-free-download-brandlogosnet--783556035193571024/)。商标归相应权利人所有。*
+
+**Tencent 腾讯**　｜　**起点：1998 年**　｜　中国深圳｜社交、游戏、支付与数字服务
+
+马化腾等创办，从即时通讯发展出社交、数字内容、游戏、金融科技及企业服务。
+
+### 主要产品与服务
+
+<img src="https://media.invisioncic.com/Mmalware/monthly_2019_08/image.png.effe48d0d1466859e77b0c51288a0f54.png" alt="微信产品与界面（展示版本不一定为首次推出版本）" width="460">
+
+*微信产品与界面（展示版本不一定为首次推出版本） · 产品／服务视觉参考（第三方外链） · [图片来源](https://forums.malwarebytes.com/topic/250752-wechat/)。*
+
+代表产品：微信产品与界面。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
+
+### 关键时间点
+
+- 1999 OICQ
+- 2011 微信
+- 2014 微信红包
+- 2015 王者荣耀
+- 2017 小程序
+
+### 商业亮点
+
+微信把通讯、支付及服务触达串在同一关系链上；游戏和内容提供差异化变现。
+
+*档案与时间点依据：[原有发展路线图](../atlas/05-tencent.svg) · [本篇参考资料](#参考资料) · [腾讯产品与服务](https://www.tencent.com/zh-cn/what-we-create/everything-we-create/)。*
+
+---
+
+## 案例正文
 
 过年亲戚聚餐，你给小侄子塞了一百块钱，他妈妈跟你推让了好一阵。换到微信群里，你把同样的一百块分成五份，刚才还在推让的那个人，手倒比谁都快。
 

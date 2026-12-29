@@ -1,6 +1,42 @@
 # Airbnb｜为什么第一批房客愿意睡在陌生人家里？
 
-[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手)
+[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md)
+
+## 公司档案
+
+<img src="../logos/airbnb.svg" alt="Airbnb 单色品牌标志" width="120">
+
+*单色品牌标志 · [标志来源](https://github.com/simple-icons/simple-icons/blob/develop/icons/airbnb.svg)。商标归相应权利人所有。*
+
+**Airbnb**　｜　**起点：2008 年**　｜　美国｜短租住宿及体验服务
+
+布莱恩·切斯基、乔·格比亚、内森·布莱查斯克将陌生人间的住宿匹配做成在线平台。
+
+### 主要产品与服务
+
+<img src="https://a0.muscache.com/im/pictures/canvas/Canvas-1746043814383/original/da7ddaf6-95f4-413e-94ca-258d2176628f.jpeg" alt="Airbnb Experiences（展示版本不一定为首次推出版本）" width="460">
+
+*Airbnb Experiences（展示版本不一定为首次推出版本） · 品牌官网产品宣传图（外链） · [图片来源](https://www.airbnb.com.au/host/experiences)。*
+
+代表产品：Airbnb Experiences。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
+
+### 关键时间点
+
+- 2007 首次出租气垫床
+- 2008 公司成立
+- 2009 加入 YC
+- 2016 Experiences
+- 2020 上市
+
+### 商业亮点
+
+照片、评价、支付和保障有助于降低双方信息不对称；供应仍受当地合规和房东意愿影响。
+
+*档案与时间点依据：[原有发展路线图](../atlas/22-airbnb.svg) · [本篇参考资料](#参考资料)。*
+
+---
+
+## 案例正文
 
 有间卧室，朝南，早晨阳光能一直照到床脚。你举起相机对着窗户一拍，窗外倒是挺亮，床和衣柜却黑成了一团。现在把这张照片放在酒店精心拍过的客房旁边，今晚你订哪间？
 

@@ -1,6 +1,42 @@
 # 迪奥｜一套 1947 年的衣服怎样影响后来的设计师？
 
-[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手)
+[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md)
+
+## 公司档案
+
+<img src="../logos/dior.svg" alt="Dior 迪奥 单色品牌标志" width="120">
+
+*单色品牌标志 · [标志来源](https://github.com/simple-icons/simple-icons/blob/develop/icons/dior.svg)。商标归相应权利人所有。*
+
+**Dior 迪奥**　｜　**起点：1946 年**　｜　法国｜高级时装、美妆与皮具
+
+克里斯汀·迪奥创办高级时装屋，以设计作品发展成时装、香水、美妆和皮具品牌。
+
+### 主要产品与服务
+
+<img src="https://assets.christiandior.com/is/image/diorprod/M0565OGWHM900_SBG_E01-2?%24r9x10_raw%24=&amp;crop=0%2C0%2C4000%2C5000&amp;hei=2000&amp;scale=1&amp;wid=1850" alt="Lady Dior 手袋（展示版本不一定为首次推出版本）" width="460">
+
+*Lady Dior 手袋（展示版本不一定为首次推出版本） · 品牌官网产品宣传图（外链） · [图片来源](https://www.dior.com/en_us/fashion/products/M0565OGWH_M900)。*
+
+代表产品：Lady Dior 手袋。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
+
+### 关键时间点
+
+- 1946 创立
+- 1947 New Look、Miss Dior
+- 1957 创办人去世
+- 1990 年代 Lady Dior
+- 1999 Saddle 设计
+
+### 商业亮点
+
+设计档案为后继设计师提供可辨认的造型语言，品牌需在重复与创新之间取得平衡。
+
+*档案与时间点依据：[原有发展路线图](../atlas/30-dior.svg) · [本篇参考资料](#参考资料) · [迪奥回顾新风貌](https://www.dior.com/en_int/one/the-new-look)。*
+
+---
+
+## 案例正文
 
 要是给你看一张黑白老照片，把脸遮住，商标也挡上，你还能认出照片里的人穿的是哪家衣服吗？
 

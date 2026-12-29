@@ -1,6 +1,41 @@
 # 沃尔玛｜门店开得越多，为什么越需要配送中心？
 
-[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手)
+[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md)
+
+## 公司档案
+
+<img src="../logos/walmart.svg" alt="Walmart 沃尔玛 单色品牌标志" width="120">
+
+*单色品牌标志 · [标志来源](https://github.com/simple-icons/simple-icons/blob/11.0.0/icons/walmart.svg)。商标归相应权利人所有。*
+
+**Walmart 沃尔玛**　｜　**起点：1962 年**　｜　美国｜大众零售、会员仓储与电商
+
+山姆·沃尔顿创办折扣零售店，以区域密集布店和配送体系提高商品周转。
+
+### 主要产品与服务
+
+<img src="https://static.brightspot.com/dims4/default/f62597d/2147483647/strip/true/crop/1600x1200%2B0%2B0/resize/1440x1080%21/format/webp/quality/90/?url=https%3A%2F%2Fstatic.brightspot.com%2F33%2F33%2Fe37203ee464aaf0d3edca3b02c00%2Fwalmart-case-study-hero.webp" alt="Walmart 门店（展示版本不一定为首次推出版本）" width="460">
+
+*Walmart 门店（展示版本不一定为首次推出版本） · 产品／服务视觉参考（第三方外链） · [图片来源](https://www.brightspot.com/customers/case-studies/walmart)。*
+
+代表产品：Walmart 门店。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
+
+### 关键时间点
+
+- 1962 首家 Walmart
+- 1970 配送中心
+- 1983 Sam's Club
+- 1988 Supercenter
+
+### 商业亮点
+
+配送中心服务密集门店，采购与补货规模支持低价；门店也能成为线上自提节点。
+
+*档案与时间点依据：[原有发展路线图](../atlas/32-walmart.svg) · [本篇参考资料](#参考资料) · [山姆会员店的发展](https://corporate.walmart.com/about/samsclub/sams-club-history)。*
+
+---
+
+## 案例正文
 
 两座小镇都想请你开超市。一座镇子大，客人多，离你现有的店有一天车程。另一座小得多，倒是每天早晨送货的卡车，恰好从它门口经过。你先开哪家？
 

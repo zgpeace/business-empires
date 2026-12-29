@@ -1,6 +1,42 @@
 # 阿里巴巴｜27 家商户怎样办出第一届双十一？
 
-[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手)
+[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md)
+
+## 公司档案
+
+<img src="../logos/alibaba.svg" alt="Alibaba 阿里巴巴 单色品牌标志" width="120">
+
+*单色品牌标志 · [标志来源](https://github.com/simple-icons/simple-icons/blob/develop/icons/alibabadotcom.svg)。商标归相应权利人所有。*
+
+**Alibaba 阿里巴巴**　｜　**起点：1999 年**　｜　中国杭州｜电商平台、云计算与物流协同
+
+马云等创立企业间信息平台，随后扩展消费者电商、企业技术服务与物流协同；支付宝后归蚂蚁集团体系。
+
+### 主要产品与服务
+
+<img src="https://cdn.i-scmp.com/sites/default/files/styles/1020x680/public/d8/images/canvas/2025/08/06/ceef7fdc-9236-46ba-90fb-82016aad859c_0abd18a0.jpg?itok=tcnwwb-t&amp;v=1754474577" alt="淘宝 App（非 2003 年初版）" width="460">
+
+*淘宝 App（非 2003 年初版） · 产品／服务视觉参考（第三方外链） · [图片来源](https://www.scmp.com/tech/big-tech/article/3320969/alibabas-taobao-debuts-multi-tier-loyalty-scheme-offering-shopping-discounts-hotel-perks)。*
+
+代表产品：淘宝电商界面。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
+
+### 关键时间点
+
+- 1999 Alibaba.com
+- 2003 淘宝
+- 2008 淘宝商城
+- 2009 首届双十一、阿里云
+- 2012 淘宝商城更名天猫
+
+### 商业亮点
+
+让商家接触消费者，平台提供交易规则及工具；双十一检验支付、库存和物流协同。
+
+*档案与时间点依据：[原有发展路线图](../atlas/07-alibaba.svg) · [本篇参考资料](#参考资料) · [阿里巴巴介绍淘宝](https://www.alibabagroup.com/en-US/about-alibaba-businesses-1744508703945523200)。*
+
+---
+
+## 案例正文
 
 你在网上看中一台二手相机，价钱谈好了。卖家说，钱到账我就寄。你说，机器到了我就付。假如你俩都是老实人，这笔生意是不是就一定做得成？
 

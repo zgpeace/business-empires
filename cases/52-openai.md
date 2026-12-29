@@ -1,6 +1,42 @@
 # OpenAI｜已经有人付钱调用模型，为什么还要做一个聊天框？
 
-[目录](../README.md) · [五家公司关系图](../atlas/README.md#ai) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手)
+[目录](../README.md) · [五家公司关系图](../atlas/README.md#ai) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md)
+
+## 公司档案
+
+<img src="../logos/openai.svg" alt="OpenAI 单色品牌标志" width="120">
+
+*单色品牌标志 · [标志来源](https://github.com/simple-icons/simple-icons/blob/11.0.0/icons/openai.svg)。商标归相应权利人所有。*
+
+**OpenAI**　｜　**起点：2015 年**　｜　美国｜人工智能研究、模型及开发者产品
+
+从人工智能研究组织发展出模型、API 与通用助手，面向个人、企业及开发者交付人工智能能力。
+
+### 主要产品与服务
+
+<img src="https://visuallightbox.com/content/data/upload/2024/10/chatgpt-ai-website-builder.jpg" alt="ChatGPT 界面（示意历史版本，非当前功能清单）" width="460">
+
+*ChatGPT 界面（示意历史版本，非当前功能清单） · 产品／服务视觉参考（第三方外链） · [图片来源](https://visuallightbox.com/content/15-best-ai-website-makers-and-generators-generate-your-website-instantly-with-4493.html)。*
+
+代表产品：ChatGPT。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
+
+### 关键时间点
+
+- 2015 创立
+- 2018 GPT
+- 2020 API
+- 2022 ChatGPT
+- 2023 GPT-4
+
+### 商业亮点
+
+API 和聊天入口服务不同客户：开发者需要稳定能力和接口，最终用户需要可用任务结果；安全和可靠性贯穿部署。
+
+*档案与时间点依据：[原有发展路线图](../atlas/52-openai.svg) · [本篇参考资料](#参考资料) · [补充产品／历史资料](https://openai.com/index/chatgpt/)。*
+
+---
+
+## 案例正文
 
 咱们做个小试验。请一个同事替你写封回信，等他写好，你读了一遍，说，意思都对，就是太客气了。要是他把笔一放，说那你怎么不早说，你大概会觉得冤枉。没见到这封信以前，我哪知道自己嫌它太客气呢？
 

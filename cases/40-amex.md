@@ -1,6 +1,41 @@
 # 美国运通｜一张旅行支票怎样让陌生人敢收钱？
 
-[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手)
+[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md)
+
+## 公司档案
+
+<img src="../logos/amex.svg" alt="American Express 美国运通 单色品牌标志" width="120">
+
+*单色品牌标志 · [标志来源](https://github.com/simple-icons/simple-icons/blob/develop/icons/americanexpress.svg)。商标归相应权利人所有。*
+
+**American Express 美国运通**　｜　**起点：1850 年**　｜　美国｜支付、卡产品与旅行服务
+
+从跨地快递发展出旅行支票、签账卡和支付网络，连接持卡人及商家。
+
+### 主要产品与服务
+
+<img src="https://pgw.worldjournal.com/gw/photo.php?exp=3600&amp;fw=800&amp;q=75&amp;sh=0&amp;sl=W&amp;sw=0&amp;u=https%3A%2F%2Fuc.udn.com.tw%2Fphoto%2Fwj%2Frealtime%2F2025%2F09%2F19%2F33175355.jpg&amp;x=0&amp;y=0" alt="American Express 白金卡（展示版本不一定为首次推出版本）" width="460">
+
+*American Express 白金卡（展示版本不一定为首次推出版本） · 产品／服务视觉参考（第三方外链） · [图片来源](https://www.worldjournal.com/wj/story/122985/9015095)。*
+
+代表产品：American Express 白金卡。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
+
+### 关键时间点
+
+- 1850 创立
+- 1891 旅行支票
+- 1958 签账卡
+- 1984 白金卡
+
+### 商业亮点
+
+通过支付受理与用户权益建立双边网络；消费频率、费用和信用风险影响收益。
+
+*档案与时间点依据：[原有发展路线图](../atlas/40-amex.svg) · [本篇参考资料](#参考资料) · [美国运通旅行支票服务](https://travelers-cheques.americanexpress.com/)。*
+
+---
+
+## 案例正文
 
 到了国外，钱包里有一张支票，签字的人在家乡大名鼎鼎。你递过去，柜台后面的人看了看，又原样递回来。他倒也没说你是骗子，只是没听过这个名字。
 

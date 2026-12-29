@@ -1,6 +1,42 @@
 # Facebook｜用户搬到手机上，广告怎么办？
 
-[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手)
+[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md)
+
+## 公司档案
+
+<img src="../logos/facebook.svg" alt="Meta / Facebook 单色品牌标志" width="120">
+
+*单色品牌标志 · [标志来源](https://github.com/simple-icons/simple-icons/blob/develop/icons/facebook.svg)。商标归相应权利人所有。*
+
+**Meta / Facebook**　｜　**起点：2004 年**　｜　美国｜社交网络、数字广告与沉浸式技术
+
+最初是大学校园社交网站，后来发展为 Facebook、Instagram、WhatsApp 等产品组合；2021 年母公司更名 Meta。
+
+### 主要产品与服务
+
+<img src="https://tm.ibxk.com.br/2014/05/15/15120912224325.jpg?ims=1200x1200" alt="Facebook 2014 年信息流示例（历史界面）" width="460">
+
+*Facebook 2014 年信息流示例（历史界面） · 产品／服务视觉参考（第三方外链） · [图片来源](https://www.tecmundo.com.br/redes-sociais/54650-facebook-comeca-testar-funcao-similar-cards-google-now.htm)。*
+
+代表产品：Facebook 信息流。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
+
+### 关键时间点
+
+- 2004 Facebook 创立
+- 2006 News Feed
+- 2012 收购 Instagram
+- 2014 收购 WhatsApp
+- 2021 更名 Meta
+
+### 商业亮点
+
+社会关系网络增强留存，移动信息流广告把商业化迁移到手机；须平衡广告负载与用户体验。
+
+*档案与时间点依据：[原有发展路线图](../atlas/04-facebook.svg) · [本篇参考资料](#参考资料) · [Instagram 发布 Reels](https://about.fb.com/news/2020/08/introducing-instagram-reels/)。*
+
+---
+
+## 案例正文
 
 你有没有遇到过这种事？朋友说，孩子满月的照片早就发出来了，你翻了半天，果然找到了。奇怪，自己每天都打开 Facebook，怎么偏偏漏了这一条？
 

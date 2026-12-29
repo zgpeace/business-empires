@@ -1,6 +1,42 @@
 # 乐高｜一块积木为什么要有空心管？
 
-[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手)
+[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md)
+
+## 公司档案
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/LEGO_logo.svg/3840px-LEGO_logo.svg.png" alt="LEGO 乐高 品牌或历史标志参考" width="120">
+
+*品牌或历史标志参考 · [标志来源](https://commons.wikimedia.org/wiki/File%3ALEGO_logo.svg)。商标归相应权利人所有。*
+
+**LEGO 乐高**　｜　**起点：1932 年**　｜　丹麦｜积木玩具与主题娱乐
+
+奥勒·柯克·克里斯蒂安森的木工业务演变为积木系统，以可反复组合的玩具连接家庭、玩家及授权主题。
+
+### 主要产品与服务
+
+<img src="https://images.stockx.com/images/LEGO-Classic-Basic-Brick-Set-Set-11002.jpg?auto=compress&amp;bg=FFFFFF&amp;dpr=2&amp;fit=fill&amp;fm=webp&amp;h=500&amp;q=90&amp;trim=color&amp;updated_at=1647883709&amp;w=700" alt="LEGO Classic 积木（展示版本不一定为首次推出版本）" width="460">
+
+*LEGO Classic 积木（展示版本不一定为首次推出版本） · 产品／服务视觉参考（第三方外链） · [图片来源](https://stockx.com/lego-classic-basic-brick-set-set-11002)。*
+
+代表产品：LEGO Classic 积木。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
+
+### 关键时间点
+
+- 1932 木制玩具
+- 1958 凸点与空心管结构
+- 1969 DUPLO
+- 1978 小人仔
+- 1999 星球大战套装
+
+### 商业亮点
+
+标准接口让新旧积木跨年代组合；同一系统上的主题与角色可以持续扩展。
+
+*档案与时间点依据：[原有发展路线图](../atlas/09-lego.svg) · [本篇参考资料](#参考资料) · [乐高积木系统的发展](https://www.lego.com/en-es/history/articles/e-further-development-of-the-system)。*
+
+---
+
+## 案例正文
 
 家里有两盒积木，一盒是你小时候玩的，一盒是刚送给孩子的生日礼物。孩子把新车的轮子拆下来，往你那座旧城堡底下一摁。城堡长出了四个轮子。
 

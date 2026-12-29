@@ -1,6 +1,42 @@
 # 星巴克｜从卖咖啡豆到卖一杯现做的咖啡
 
-[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手)
+[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md)
+
+## 公司档案
+
+<img src="../logos/starbucks.svg" alt="Starbucks 星巴克 单色品牌标志" width="120">
+
+*单色品牌标志 · [标志来源](https://github.com/simple-icons/simple-icons/blob/develop/icons/starbucks.svg)。商标归相应权利人所有。*
+
+**Starbucks 星巴克**　｜　**起点：1971 年**　｜　美国｜咖啡饮品、食品与门店零售
+
+从西雅图烘焙咖啡豆与器具零售起步，随后以现制意式咖啡、门店体验、会员和数字点单扩大业务。
+
+### 主要产品与服务
+
+<img src="https://tb-static.uber.com/prod/image-proc/processed_images/fff425c44e398eb57754915c21088d35/a19bb09692310dfd41e49a96c424b3a6.jpeg" alt="星冰乐（展示版本不一定为首次推出版本）" width="460">
+
+*星冰乐（展示版本不一定为首次推出版本） · 产品／服务视觉参考（第三方外链） · [图片来源](https://www.ubereats.com/cr-en/brand-city/san-francisco-heredia/starbucks)。*
+
+代表产品：星冰乐。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
+
+### 关键时间点
+
+- 1971 首店
+- 1985 舒尔茨创办 Il Giornale
+- 1987 收购星巴克
+- 1995 Frappuccino
+- 2008 经营调整
+
+### 商业亮点
+
+门店不仅销售饮品，也提供可重复的空间和服务体验；过度扩张可能削弱门店品质。
+
+*档案与时间点依据：[原有发展路线图](../atlas/11-starbucks.svg) · [本篇参考资料](#参考资料) · [星巴克公司时间线](https://about.starbucks.com/uploads/2023/02/AboutUs-Company-Timeline-2.6.23.pdf#page=2)。*
+
+---
+
+## 案例正文
 
 假如你是西雅图一家咖啡店的老板，店员劝你把最好的豆子拆包，磨碎，当场冲给客人喝。一位老顾客原本每两周来买一大袋，现在每回来只买一小杯。你乐意吗？
 
