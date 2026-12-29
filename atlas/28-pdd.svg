@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="642" viewBox="0 0 1160 642" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>拼多多 · 社交拼单与需求聚合</title>
+<rect x="0" y="0" width="1160" height="642" fill="#f6f3e9" rx="0"/>
+<rect x="0" y="0" width="1160" height="163" fill="#102f39" rx="0"/>
+<path transform="translate(47 32)" d="M4 8h40l-4 12H8Z M9 20v23h30V20 M19 43V29h10v14" fill="none" stroke="#ffd07a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="114" y="65" fill="#fffdf6" font-size="42" font-weight="700">拼多多</text>
+<text x="114" y="119" fill="#a8dbd0" font-size="27" font-weight="500">社交拼单与需求聚合</text>
+<text x="830" y="64" fill="#ffd07a" font-size="23" font-weight="600">图解商业帝国   /   28</text>
+<text x="830" y="119" fill="#fffdf6" font-size="28" font-weight="600">零售与货架</text>
+<rect x="0" y="163" width="1160" height="92" fill="#f8e6bf" rx="0"/>
+<text x="48" y="220" fill="#7a4418" font-size="25" font-weight="700">市场缺口</text>
+<text x="211" y="221" fill="#102f39" font-size="30" font-weight="650">零散买家各买一份，商家很难提前安排一批货</text>
+<rect x="195" y="309" width="4" height="264" fill="#b64729" rx="0"/>
+<circle cx="197" cy="309" r="15" fill="#b64729"/>
+<circle cx="197" cy="309" r="7" fill="#fffdf6"/>
+<text x="36" y="318" fill="#b64729" font-size="25" font-weight="700">2015</text>
+<text x="243" y="319" fill="#102f39" font-size="29" font-weight="700">黄峥创办拼多多</text>
+<text x="656" y="319" fill="#b64729" font-size="31" font-weight="600">→</text>
+<text x="709" y="318" fill="#455e65" font-size="27" font-weight="500">让买家邀请熟人一起下单</text>
+<rect x="239" y="353" width="870" height="1" fill="#cccfc6" rx="0"/>
+<circle cx="197" cy="397" r="15" fill="#b64729"/>
+<circle cx="197" cy="397" r="7" fill="#fffdf6"/>
+<text x="36" y="406" fill="#b64729" font-size="25" font-weight="700">拼单</text>
+<text x="243" y="407" fill="#102f39" font-size="29" font-weight="700">两种价格放在同一页</text>
+<text x="656" y="407" fill="#b64729" font-size="31" font-weight="600">→</text>
+<text x="709" y="406" fill="#455e65" font-size="27" font-weight="500">用折扣换取买家主动分享</text>
+<rect x="239" y="441" width="870" height="1" fill="#cccfc6" rx="0"/>
+<circle cx="197" cy="485" r="15" fill="#b64729"/>
+<circle cx="197" cy="485" r="7" fill="#fffdf6"/>
+<text x="36" y="494" fill="#b64729" font-size="25" font-weight="700">2018</text>
+<text x="243" y="495" fill="#102f39" font-size="29" font-weight="700">在美国上市</text>
+<text x="656" y="495" fill="#b64729" font-size="31" font-weight="600">→</text>
+<text x="709" y="494" fill="#455e65" font-size="27" font-weight="500">商家与订单规模扩大</text>
+<rect x="239" y="529" width="870" height="1" fill="#cccfc6" rx="0"/>
+<circle cx="197" cy="573" r="15" fill="#b64729"/>
+<text x="36" y="582" fill="#b64729" font-size="25" font-weight="700">2022</text>
+<text x="243" y="583" fill="#102f39" font-size="29" font-weight="700">Temu上线</text>
+<text x="656" y="583" fill="#b64729" font-size="31" font-weight="600">→</text>
+<text x="709" y="582" fill="#455e65" font-size="27" font-weight="500">低价模式遇到跨境履约考验</text>
+<rect x="0" y="632" width="1160" height="10" fill="#b64729" rx="0"/>
+</svg>

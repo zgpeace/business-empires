@@ -2,7 +2,7 @@
 
 [回到首页](README.md)
 
-封面与各篇的商业图解为本书原创。以下照片及档案图片来自 Wikimedia Commons，保留各自的署名和许可。仓库中的图片为缩放或转为 JPEG 的副本。点击来源可查看原图及完整版权说明。
+封面、[全景图和发展路线图](atlas/README.md)与各篇的商业图解为本书原创。以下照片及档案图片来自 Wikimedia Commons，保留各自的署名和许可。仓库中保留原图或缩放、转为 JPEG 的副本。点击来源可查看原图及完整版权说明。
 
 | 案例 | 图片内容 | 作者、来源与许可 |
 | --- | --- | --- |
@@ -34,3 +34,5 @@
 | [美国运通](cases/40-amex.md) | 美国运通 1865 年发行的股票凭证 | 作者不详，EDHAC e.V. 扫描 · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:American_Express_Company_1865.JPG) · [Public domain](https://commons.wikimedia.org/wiki/File:American_Express_Company_1865.JPG) |
 | [SpaceX](cases/43-spacex.md) | 2012 年 10 月 10 日，执行 CRS-1 任务的龙飞船接近国际空间站 | NASA · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:SpaceX_CRS-1_approaches_ISS-cropped.jpg) · [Public domain](https://commons.wikimedia.org/wiki/File:SpaceX_CRS-1_approaches_ISS-cropped.jpg) |
 | [GoPro](cases/49-gopro.md) | 搭载运动相机的 Karma 无人机 | dronepicr · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Gopro_Karma_drone_hero_5_%2829720865912%29.jpg) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
+| [亚马逊](cases/01-amazon.md) | 2005 年 3 月演讲中的贝索斯 | James Duncan Davidson · [Wikimedia Commons，公有领域](https://commons.wikimedia.org/wiki/File:Jeff_Bezos_2005.jpg) |
+| [苹果](cases/03-apple.md) | 2007 年 1 月 9 日乔布斯介绍 iPhone | Blake Patterson · [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Steve_Jobs_presents_iPhone.jpg) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
