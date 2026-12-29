@@ -1,6 +1,6 @@
 # 逐段严审 Issues
 
-扩写稿依据提交 [`eff0568`](https://github.com/zgpeace/business-empires/commit/eff0568330865c79cb59df5bc7ef10ae9ab5e26d)。50 篇文章共有 559 个叙述段落，每段都有行号锚点和对应审阅意见。每篇一条 Issue，另外汇总该篇特有的事实、数据、因果、图解、视频及读者收获问题。
+扩写稿依据提交 [`eff0568`](https://github.com/zgpeace/business-empires/commit/eff0568330865c79cb59df5bc7ef10ae9ab5e26d)。50 篇文章共有 559 个审阅项（含正文、图注和视频导读等），链接固定在当时的稿件，后续长篇改写不在这轮审阅范围内。每篇一条 Issue，另外汇总该篇特有的事实、数据、因果、图解、视频及读者收获问题。
 
 这些 Issues 是远程持久的工作记录。本机关闭后仍可从 GitHub 查看和继续处理。Issue 不会自动调用模型完成修订，实际改稿仍需作者或协作者提交。GitHub Actions 会在文章变更时运行中文叙述字符数检查。
 
