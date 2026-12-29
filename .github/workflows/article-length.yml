@@ -1,0 +1,26 @@
+name: Article length check
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'cases/**.md'
+      - 'scripts/check_article_length.py'
+      - '.github/workflows/article-length.yml'
+  pull_request:
+    paths:
+      - 'cases/**.md'
+      - 'scripts/check_article_length.py'
+      - '.github/workflows/article-length.yml'
+  workflow_dispatch:
+
+jobs:
+  narrative-length:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check every case
+        run: python scripts/check_article_length.py
