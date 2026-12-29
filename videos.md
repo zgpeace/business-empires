@@ -1,0 +1,85 @@
+# 视频索引
+
+[回到首页](README.md) · [全书大纲](outline.md)
+
+点击片名到视频平台观看。访谈和宣传片呈现当事人的视角，历史数据和交易细节可回到正文核对原始资料。
+
+## 技术如何改变生意
+
+| 案例 | 视频 | 观看提示 |
+| --- | --- | --- |
+| [亚马逊](cases/01-amazon.md) | [贝索斯谈亚马逊的扩张计划 · YouTube](https://www.youtube.com/watch?v=GltlJO56S1g)<br>[《60 分钟》回顾贝索斯 1999 年访谈 · 哔哩哔哩](https://www.bilibili.com/video/BV1DD7GzmEZr/) | CNBC 的 1999 年访谈里，留意他怎样把客户服务和规模放在一起谈。 |
+| [谷歌](cases/02-google.md) | [Google 官方五分钟搜索课 · YouTube](https://www.youtube.com/watch?v=0eKVizvYSUQ) | 看清抓取、建索引和排序分别发生在哪一步。 |
+| [苹果](cases/03-apple.md) | [2007 年初代 iPhone 发布会 · YouTube](https://www.youtube.com/watch?v=VKpaK670U7s)<br>[初代 iPhone 发布会中文版 · 哔哩哔哩](https://www.bilibili.com/video/BV1C441187qa/) | 留意乔布斯介绍三项用途和演示滑动解锁之间的节奏。 |
+| [Facebook](cases/04-facebook.md) | [扎克伯格在 TechCrunch Disrupt 的访谈 · YouTube](https://www.youtube.com/watch?v=o2wPzjH2xwA) | 先听 2012 年管理层如何谈移动端，再对照一年后的财报。 |
+| [腾讯](cases/05-tencent.md) | [微信红包的竞争故事 · 哔哩哔哩](https://www.bilibili.com/video/BV1C14y1V7oK/) | 把视频里的竞争叙事和腾讯介绍的群红包玩法对照着看。 |
+| [京东](cases/06-jd.md) | [京东亚洲一号无人仓 · 哔哩哔哩](https://www.bilibili.com/video/BV1yU4y1a7JV/) | 跟着包裹看它怎么从货架到打包台，再想想哪一步最容易排队。 |
+| [阿里巴巴](cases/07-alibaba.md) | [《72 小时》里的双十一 · 哔哩哔哩](https://www.bilibili.com/video/BV1Ex411L7VM/) | 从杭州总部的交易大屏转到发货现场，看同一波订单对不同岗位意味着什么。 |
+| [英特尔](cases/08-intel.md) | [1993 年 Intel Inside 广告 · YouTube](https://www.youtube.com/watch?v=FiVgM8-JgB8) | 看看几秒钟的广告怎样让一个看不见的部件被记住。 |
+| [乐高](cases/09-lego.md) | [乐高官方品牌短片 · YouTube](https://www.youtube.com/watch?v=qr_dTySMl7s)<br>[纪录片《走进乐高的圣诞世界》 · 哔哩哔哩](https://www.bilibili.com/bangumi/media/md28220806/) | 观察从木制玩具到塑料积木的转变，再回头看底部圆管的设计。 |
+| [微软](cases/10-microsoft.md) | [鲍尔默发布 Office 365 · YouTube](https://www.youtube.com/watch?v=jTvw94O5RYQ) | 看发布现场怎样把办公软件、云服务和价格放在一起介绍。 |
+
+## 品牌、产品与内容
+
+| 案例 | 视频 | 观看提示 |
+| --- | --- | --- |
+| [星巴克](cases/11-starbucks.md) | [舒尔茨回忆米兰之行 · YouTube](https://www.youtube.com/watch?v=24UXYQ6OfrE) | 他记住了什么样的服务细节？把这些细节和今天的外带窗口放在一起看。 |
+| [麦当劳](cases/12-mcdonalds.md) | [麦当劳与地产的关系 · YouTube](https://www.youtube.com/watch?v=8pRPnxWss0E)<br>[小Lin 讲麦当劳的地产生意 · 哔哩哔哩](https://www.bilibili.com/video/BV1Cm421E7zU/) | 看完视频，回到年报核对哪些收入来自直营销售，哪些来自加盟合同。 |
+| [耐克](cases/13-nike.md) | [《耐克商业史》第一集 · 哔哩哔哩](https://www.bilibili.com/video/BV1bDiKeSE5Q/) | 跟着早期的跑者和经销商，看看一双鞋从试穿到销售还要经过哪些人。 |
+| [无印良品](cases/14-muji.md) | [无印良品介绍其三项原则 · YouTube](https://www.youtube.com/watch?v=dKIFYE_X_Nw) | 把片中的产品和家中一件同类商品摆在一起，找出最明显的工序差异。 |
+| [爱马仕](cases/15-hermes.md) | [《60 分钟》走进爱马仕工坊 · YouTube](https://www.youtube.com/watch?v=ah2eAynWzEg) | 看工匠怎样处理皮革边缘，以及品牌如何解释手工制作的时间成本。 |
+| [迪士尼](cases/16-disney.md) | [《迪士尼乐园》首集片段 · YouTube](https://www.youtube.com/watch?v=rIrq3RFUQPU) | 留意主持人怎样用地图和故事介绍当时还在建造中的乐园。 |
+| [皮克斯](cases/17-pixar.md) | [RenderMan 24 技术演示 · YouTube](https://www.youtube.com/watch?v=vFLqvLzg3Us) | 比较画面里的玻璃、皮肤和金属，想想三者对光线的要求有什么不同。 |
+| [Netflix](cases/18-netflix.md) | [联合创始人谈邮寄租片的起点 · YouTube](https://www.youtube.com/watch?v=wEMPbG__R8A)<br>[Netflix 的流媒体业务与财报分析 · 哔哩哔哩](https://www.bilibili.com/video/BV1sR4y1L7Ni/) | 听马克·兰道夫讲最早的服务，再比较邮寄和在线播放各自替顾客省了什么。 |
+
+## 平台、交易与运输
+
+| 案例 | 视频 | 观看提示 |
+| --- | --- | --- |
+| [Y Combinator](cases/19-yc.md) | [杰西卡·利文斯顿回忆 YC 创立过程 · YouTube](https://www.youtube.com/watch?v=6u4JVz7iQTY) | 留意最初的资金安排和后来形成的批次制度之间有哪些意外收获。 |
+| [Uber](cases/20-uber.md) | [Uber 研究人员讲司机与乘客的匹配 · YouTube](https://www.youtube.com/watch?v=GyPq2joHZv4) | 听研究者解释等待时间，想想给你派最近的车是否总能让所有人等得更短。 |
+| [PayPal](cases/21-paypal.md) | [联合创始人马克斯·列夫琴谈创业 · YouTube](https://www.youtube.com/watch?v=sqWJsSoWJ5w) | 听他解释怎样在已有的信用卡网络之上做出新的支付体验。 |
+| [Airbnb](cases/22-airbnb.md) | [乔·格比亚的 TED 演讲 · YouTube](https://www.youtube.com/watch?v=16cM-RFid9U) | 注意他怎样用现场演示说明陌生人之间建立信任的难度。 |
+| [携程](cases/23-ctrip.md) | [携程联合创始人梁建章专访 · 哔哩哔哩](https://www.bilibili.com/video/BV1nd4y1p7PK/) | 从创业者的回顾里找出携程如何处理服务和规模之间的关系。 |
+| [联邦快递](cases/24-fedex.md) | [CBS 采访创始人弗雷德·史密斯 · YouTube](https://www.youtube.com/watch?v=xrLN7xcx67g) | 找出货机、夜间分拣和次日送达之间如何衔接。 |
+| [健力宝](cases/25-jianlibao.md) | [1985 年的健力宝电视广告 · 哔哩哔哩](https://www.bilibili.com/video/BV1Gf4y127KH/) | 看看奥运会之后，品牌选择把运动、味道和日常饮用中的哪一项放在前面。 |
+| [保时捷](cases/26-porsche.md) | [大众收购保时捷的汽车新闻 · YouTube](https://www.youtube.com/watch?v=mGx8ZIWZt-Y) | 听报道里的公司名称和交易对象，再对照年报中的合并范围。 |
+| [西南航空](cases/27-southwest.md) | [1982 年的西南航空广告 · YouTube](https://www.youtube.com/watch?v=gnFfFRDMd_0) | 看西南航空如何把内部作业速度讲成旅客可以理解的好处。 |
+| [拼多多](cases/28-pdd.md) | [黄峥谈社交电商 · 哔哩哔哩](https://www.bilibili.com/video/BV1NJ411B7wA) | 注意他怎样描述朋友的推荐和主动搜索之间的区别。 |
+
+## 奢侈品、零售与游戏
+
+| 案例 | 视频 | 观看提示 |
+| --- | --- | --- |
+| [路易威登](cases/29-lv.md) | [阿涅尔工坊的旅行箱展览 · YouTube](https://www.youtube.com/watch?v=amLXi8sNHP8) | 观察箱体四角、金属包边和锁扣，找出哪些部件最容易在运输中受力。 |
+| [迪奥](cases/30-dior.md) | [维多利亚与阿尔伯特博物馆拆解 Bar 套装 · YouTube](https://www.youtube.com/watch?v=K8ch2Ixxf2M) | 沿着外套的接缝看一圈，留意内部结构怎样托住外部轮廓。 |
+| [古驰](cases/31-gucci.md) | [古驰的汤姆·福特时代 · YouTube](https://www.youtube.com/watch?v=K3Gk2GJpapw) | 看看设计团队和管理层为何会在争夺控制权时受到关注。 |
+| [沃尔玛](cases/32-walmart.md) | [沃尔玛区域配送中心的自动化 · YouTube](https://www.youtube.com/watch?v=pF1tEo8R9EI) | 留意成箱商品从入库到重新组装成托盘的过程。 |
+| [好市多](cases/33-costco.md) | [好市多管理层谈高销量 · YouTube](https://www.youtube.com/watch?v=qC8Abk2atrM)<br>[年报其语解读会员续费率 · 哔哩哔哩](https://www.bilibili.com/video/BV1DgCcYTEDy/) | 听管理层解释销量和员工薪资之间的关系，再想想顾客排队时最希望门店改善什么。 |
+| [宝洁](cases/34-pg.md) | [汰渍早期晾衣绳广告 · YouTube](https://www.youtube.com/watch?v=twL2iDerDy8) | 观察广告用什么画面把化学配方转换成家庭能判断的效果。 |
+| [Dollar Shave Club](cases/35-dsc.md) | [创始人出镜的首支品牌广告 · YouTube](https://www.youtube.com/watch?v=ZUG9qYTJMsI) | 观察他怎样在仓库里解释产品、价格和送货方式。 |
+| [雅达利](cases/36-atari.md) | [2014 年填埋场挖掘现场 · YouTube](https://www.youtube.com/watch?v=ALHSZA9MrbA) | 辨认挖出的实物，再读博物馆怎样解释它在行业衰退中的位置。 |
+| [任天堂](cases/37-nintendo.md) | [Switch 首次亮相演示 · YouTube](https://www.youtube.com/watch?v=XjYtYtMEPQg) | 留意画面怎样从客厅切到户外，比较玩家的动作和机器的变化。 |
+| [索尼](cases/38-sony.md) | [PlayStation 2 的演进史 · YouTube](https://www.youtube.com/watch?v=Hvcps5dFzfc) | 看早期产品展示中，索尼如何介绍游戏之外的功能。 |
+
+## 资本与长期投入
+
+| 案例 | 视频 | 观看提示 |
+| --- | --- | --- |
+| [伯克希尔·哈撒韦](cases/39-berkshire.md) | [巴菲特回顾收购伯克希尔 · YouTube](https://www.youtube.com/watch?v=6jLGsa77xcY) | 把他回忆购买公司时的动机和 1985 年关厂时的判断对照起来。 |
+| [美国运通](cases/40-amex.md) | [1979 年美国运通旅行支票广告 · YouTube](https://www.youtube.com/watch?v=BIXs35Tbl0c) | 留意广告如何描述丢失现金的麻烦，以及它承诺为旅客提供什么帮助。 |
+| [可口可乐](cases/41-coke.md) | [1985 年配方争议的新闻档案 · YouTube](https://www.youtube.com/watch?v=StbMF_lQ558) | 听顾客怎样描述他们失去的东西，比较这些说法和试饮问卷能记录的信息。 |
+| [特斯拉](cases/42-tesla.md) | [Model S 首批交付活动 · YouTube](https://www.youtube.com/watch?v=SLio4A13Ric) | 看现场怎样介绍这辆车的乘坐空间和使用场景，再与最早的双座跑车比较。 |
+| [SpaceX](cases/43-spacex.md) | [CRS-1 发射现场 · YouTube](https://www.youtube.com/watch?v=tRTYh71D9P0) | 从起飞到火箭离开画面后，再回到 NASA 的任务说明看靠站和返回的安排。 |
+| [美团](cases/44-meituan.md) | [短片《外卖骑手：城市的浪潮》 · 哔哩哔哩](https://www.bilibili.com/video/BV1xp4y1v7za/) | 跟随三位骑手，留意地图上的一条路线到了现实中会遇到哪些阻碍。 |
+
+## 增长遇到的难题
+
+| 案例 | 视频 | 观看提示 |
+| --- | --- | --- |
+| [易到用车](cases/45-yidao.md) | [易到用车的竞争历程 · YouTube](https://www.youtube.com/watch?v=Ddfs06Df47o) | 对照同时期报道，观察补贴之后，司机和乘客各自遇到了什么问题。 |
+| [盛大](cases/46-shanda.md) | [盛大从网游走向家庭娱乐的回顾 · 哔哩哔哩](https://www.bilibili.com/video/BV14Q4y1A7PC/) | 把视频里的盛大盒子和当年公告中的易宝分开看，辨认两种产品对硬件的要求。 |
+| [太子奶](cases/47-taizi.md) | [《中国商业史》太子奶旧案回顾 · 哔哩哔哩](https://www.bilibili.com/video/BV17f4y1x7h1/) | 把视频讲述的企业历史与公告列出的三家公司逐一对照。 |
+| [雷士照明](cases/48-nvc.md) | [京东采销实测三款雷士吸顶灯 · 哔哩哔哩](https://www.bilibili.com/video/BV1iu4y1t78W/) | 从产品端观察经销商需要向顾客解释的规格和安装差异。 |
+| [GoPro](cases/49-gopro.md) | [GoPro 的 Karma 发布演示 · YouTube](https://www.youtube.com/watch?v=vlDzYIIOYmM) | 看看产品怎样展示新视角，再读召回公告，比较发布时承诺的体验和实际交付要求。 |
+| [Under Armour](cases/50-ua.md) | [CNBC 回顾 Under Armour 的增长困境 · YouTube](https://www.youtube.com/watch?v=hTjUyXB67mg) | 把报道中关于运动休闲潮流的判断和财报中的品类数据对照起来。 |
