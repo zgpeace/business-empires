@@ -1,14 +1,14 @@
 # 图解阅读室：先看图，再读企业故事
 
-[全书目录](../README.md) · [公司图鉴](../companies/README.md) · [335项产品故事](../products/README.md) · [全景路线图](../atlas/README.md)
+[全书目录](../README.md) · [公司图鉴](../companies/README.md) · [375项产品故事](../products/README.md) · [全景路线图](../atlas/README.md)
 
-**从案例提炼方法：** [六种商业思维模型、55家公司对应表和SMART工作表](../frameworks/README.md)，以真实案例检验适用条件及反例。
+**从案例提炼方法：** [六种商业思维模型、67家公司对应表和SMART工作表](../frameworks/README.md)，以真实案例检验适用条件及反例。
 
 **跨企业对照：** [5篇专题、19张图解与真实数据](../comparisons/README.md)，对比云计算、AI、芯片、零售及成败路径。
 
 这里不是另一份企业数据清单。选择一张图，从一笔订单、一件产品或一个关键取舍看进一家企业。图中**机制示意**与**历史实测数据**、**算术假设**分开标注；箭头要结合标题理解，相关不是因果证明。完整来源和企业档案在原章。
 
-**继续深入产品：** [85张产品决策图与10张计算专题图](../product-visuals/README.md)，将企业级机制深入到逐个产品的取舍、成长、资金流与竞争。
+**继续深入产品：** [125张产品决策图与10张计算专题图](../product-visuals/README.md)，将企业级机制深入到逐个产品的取舍、成长、资金流与竞争。
 
 ## 先从三个生活场景开始
 
@@ -30,7 +30,7 @@
 
 [对象储存 S3](../products/01-amazon.md#p05) · [计算实例 EC2](../products/01-amazon.md#p06) · [事件函数 Lambda](../products/01-amazon.md#p08)
 
-## 55 家公司：按问题而不是术语阅读
+## 67 家公司：按问题而不是术语阅读
 
 | 公司 | 图解关键问题 | 图解 | 原章 |
 | --- | --- | --- | --- |
@@ -89,6 +89,18 @@
 | Anthropic | 为什么让助手进入程序员的终端？ | [成长路径](53-anthropic.svg) | [故事](../cases/53-anthropic.md#图解开场) |
 | DeepMind | 围棋赢了以后，谁给AI判分？ | [机制对照](54-deepmind.svg) | [故事](../cases/54-deepmind.md#图解开场) |
 | AMD | 怎样让客户敢替换原来的处理器？ | [成长路径](55-amd.svg) | [故事](../cases/55-amd.md#图解开场) |
+| 标准石油 Standard Oil | 为什么洛克菲勒先控制炼油而不是赌油井？ | [成长路径](56-standard-oil.svg) | [故事](../cases/56-standard-oil.md#图解开场) |
+| 贝尔电话体系 Bell System / AT&T | 为什么电话不是卖出一部就结束？ | [成长路径](57-bell-system.svg) | [故事](../cases/57-bell-system.md#图解开场) |
+| 通用电气 General Electric | 一盏电灯怎样变成工业系统生意？ | [成长路径](58-general-electric.svg) | [故事](../cases/58-general-electric.md#图解开场) |
+| 福特汽车 Ford | 为什么便宜一辆车，比发明一辆车更难？ | [成长路径](59-ford.svg) | [故事](../cases/59-ford.md#图解开场) |
+| 博尔顿与瓦特 Boulton & Watt | 蒸汽机为什么不只是一项发明？ | [成长路径](60-boulton-watt.svg) | [故事](../cases/60-boulton-watt.md#图解开场) |
+| 杜邦 DuPont | 为什么一家制造化学品的企业愿意投资长期实验室？ | [成长路径](61-dupont.svg) | [故事](../cases/61-dupont.md#图解开场) |
+| 西门子 Siemens | 从传一条电报到控制整座工厂，能力怎样复用？ | [成长路径](62-siemens.svg) | [故事](../cases/62-siemens.md#图解开场) |
+| 宾夕法尼亚铁路 Pennsylvania Railroad | 铁路公司怎样成为全国性基础设施帝国，又为何破产？ | [成长路径](63-pennsylvania-railroad.svg) | [故事](../cases/63-pennsylvania-railroad.md#图解开场) |
+| 卡内基钢铁 / 美国钢铁 U.S. Steel | 钢铁为何成为铁路、城市和汽车的共同底座？ | [成长路径](64-us-steel.svg) | [故事](../cases/64-us-steel.md#图解开场) |
+| 通用汽车 General Motors | 为什么通用汽车不只造一种车？ | [成长路径](65-general-motors.svg) | [故事](../cases/65-general-motors.md#图解开场) |
+| 国际商业机器 IBM | 为什么IBM愿意赌上公司，把互不兼容的机器变成一个平台？ | [成长路径](66-ibm.svg) | [故事](../cases/66-ibm.md#图解开场) |
+| 丰田汽车 Toyota | 为什么丰田不只是造汽车，还改变了工厂组织？ | [成长路径](67-toyota.svg) | [故事](../cases/67-toyota.md#图解开场) |
 
 ## 算一算：十个最值得用数字画出来的问题
 
@@ -119,3 +131,13 @@
 2. 看企业选择：它减少了谁的麻烦，新增了谁的成本？图上的箭头为何成立，在哪种情况下会断掉？
 3. 找证据：历史实际数字来自原章出处；假设演算只用来解释机制；不把公司披露、自报样本或相关性冒充独立因果。
 4. 读完正文后试着用自己的话复述。从一个真实决策出发，到可以验证的指标结束，再读详细档案、产品历史、文化与薪酬。
+
+
+## 工业时代的四张实证专题图
+
+| 图解 | 证据边界 | 阅读原章 |
+| --- | --- | --- |
+| [标准石油信托和拆分：9名受托人与34家独立公司](56-standard-breakup.svg) | 不同数量对象，不能算比例。 | [原章](../cases/56-standard-oil.md#案例正文) |
+| [贝尔体系1984年拆分与2005年的AT&T](57-bell-breakup.svg) | 按不同经营实体追踪网络与品牌谱系。 | [原章](../cases/57-bell-system.md#案例正文) |
+| [通用电气2023—2024拆分为三家独立上市公司](58-ge-separation.svg) | 不同法人的经营、薪资、收入不能混用。 | [原章](../cases/58-general-electric.md#案例正文) |
+| [福特1914年历史日工资和标准工作日](59-ford-wage.svg) | 两panel分别计量美元/日和小时，不年化。 | [原章](../cases/59-ford.md#案例正文) |

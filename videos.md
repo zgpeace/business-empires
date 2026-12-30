@@ -93,3 +93,20 @@
 | [Anthropic](cases/53-anthropic.md) | [切尔尼讲述 Claude Code 的演进 · YouTube](https://www.youtube.com/watch?v=Lue8K2jqfKk) | 留意开发者在哪几个环节仍要看差异、下判断、决定能否继续。 |
 | [DeepMind](cases/54-deepmind.md) | [纪录片《AlphaGo》完整版 · YouTube](https://www.youtube.com/watch?v=WXuK6gekU1Y) | 把第二局的第三十七手和第四局的第七十八手连起来看，观察研究人员对意外的反应。 |
 | [AMD](cases/55-amd.md) | [AMD 介绍第一代 Ryzen · YouTube](https://www.youtube.com/watch?v=wO33ndw5WkE) | 把厂商面向玩家的性能主张，改写成机房采购员可以验收的三项测试。 |
+
+## 工业革命以来 · 真实馆藏与影像档案（不是视频）
+
+| 案例 | 档案入口 | 阅读提示 |
+| --- | --- | --- |
+| [标准石油 Standard Oil](cases/56-standard-oil.md) | [1889年克利夫兰第一炼油厂档案照片](https://commons.wikimedia.org/wiki/File:Standard_Oil.jpg) | 为什么洛克菲勒先控制炼油而不是赌油井？ |
+| [贝尔电话体系 Bell System / AT&T](cases/57-bell-system.md) | [1877年贝尔箱式电话（开盖）](https://commons.wikimedia.org/wiki/File:Bell_box_telephone_with_thumper_1877.jpg) | 为什么电话不是卖出一部就结束？ |
+| [通用电气 General Electric](cases/58-general-electric.md) | [美国航空航天博物馆CF6发动机剖面](https://commons.wikimedia.org/wiki/File:National_Air_and_Space_Museum_-_Washington_DC_-_General_Electric_CF6_-_Compressor_and_Combustor_Cut_Out.jpg) | 一盏电灯怎样变成工业系统生意？ |
+| [福特汽车 Ford](cases/59-ford.md) | [1910年Model T历史照片](https://commons.wikimedia.org/wiki/File:1910Ford-T.jpg) | 为什么便宜一辆车，比发明一辆车更难？ |
+| [博尔顿与瓦特 Boulton & Watt](cases/60-boulton-watt.md) | [1785年建成蒸汽机（悉尼博物馆2014年馆藏照片）](https://commons.wikimedia.org/wiki/File:Boulton_%26_Watt_steam_engine%2C_Sydney_Powerhouse_Museum%2C_2014_%2815243331353%29.jpg) | 蒸汽机为什么不只是一项发明？ |
+| [杜邦 DuPont](cases/61-dupont.md) | [1940年世博会化学材料展示“Test Tube Girl”档案](https://commons.wikimedia.org/wiki/File:%22The_Test_Tube_Girl%22_-_DPLA_-_68c2fc423819db8cc8b48649ab5d33cf.jpg) | 为什么一家制造化学品的企业愿意投资长期实验室？ |
+| [西门子 Siemens](cases/62-siemens.md) | [西门子指针电报馆藏（Commons图片）](https://commons.wikimedia.org/wiki/File:Zeigertelegraf_Siemens_denis_apel_cc.jpg) | 从传一条电报到控制整座工厂，能力怎样复用？ |
+| [宾夕法尼亚铁路 Pennsylvania Railroad](cases/63-pennsylvania-railroad.md) | [PRR GG1 4800电力机车馆藏实拍](https://commons.wikimedia.org/wiki/File:Pennsylvania_Railroad_-_4800_electric_locomotive_%28GG-1%29_6_%2826735095474%29.jpg) | 铁路公司怎样成为全国性基础设施帝国，又为何破产？ |
+| [卡内基钢铁 / 美国钢铁 U.S. Steel](cases/64-us-steel.md) | [1905年出版物中的Homestead钢厂40吨平炉照片](https://commons.wikimedia.org/wiki/File:NIE_1905_Iron_and_Steel_-_open-hearth_furnace.jpg) | 钢铁为何成为铁路、城市和汽车的共同底座？ |
+| [通用汽车 General Motors](cases/65-general-motors.md) | [1953 Chevrolet Corvette车型照片](https://commons.wikimedia.org/wiki/File:1953_Chevrolet_Corvette_front.jpg) | 为什么通用汽车不只造一种车？ |
+| [国际商业机器 IBM](cases/66-ibm.md) | [IBM System/360大型计算机照片](https://commons.wikimedia.org/wiki/File:IBM_System360_Mainframe.jpg) | 为什么IBM愿意赌上公司，把互不兼容的机器变成一个平台？ |
+| [丰田汽车 Toyota](cases/67-toyota.md) | [第一代Toyota Prius（NHW10）车型照片](https://commons.wikimedia.org/wiki/File:Toyota_PRIUS_%28NHW10%29_front.JPG) | 为什么丰田不只是造汽车，还改变了工厂组织？ |

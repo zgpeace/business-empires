@@ -1,10 +1,12 @@
-# 55 家公司：中美薪酬体系、工作强度与晋升横向研究
+# 67 家公司：中美薪酬体系、工作强度与晋升横向研究
 
 [全书目录](../README.md) · [文化与员工发展](../culture/README.md) · [公司图鉴](../companies/README.md) · [可下载/筛选原始数据 CSV](data.csv) · [42组中美同职级软件工程师对照](same-role-benchmark.md) · [工作强度与晋升实证](work-and-promotion.md) · [职业指标CSV](career-metrics.csv)
 
-**更新核对：2026-12-30（北京时间）。** 已建立55家公司的独立薪酬专题。共 324 条薪酬/奖励观测（含历史报价、同职级不同源快照、原始币种分表、前线个案；不是员工样本数）。53 家至少有一地数值；美国 50 家、中国大陆 34 家、两地各有数据 31 家。两地都有数字不代表存在同岗数据。未核实有效薪资的易到及太子奶保留专页和历史风险。全量来源、职位、地点、单位、奖金与股权的可核实分项见CSV和各章。
+**更新核对：2026-12-30（北京时间）。** 已建立67家公司的独立薪酬专题。共 334 条薪酬/奖励观测（含历史报价、同职级不同源快照、原始币种分表、前线个案；不是员工样本数）。55 家至少有一地数值；美国 52 家、中国大陆 34 家、两地各有数据 31 家。两地都有数字不代表存在同岗数据。未核实有效薪资的易到、太子奶和本次若干历史企业保留专页和历史风险。全量来源、职位、地点、单位、奖金与股权的可核实分项见CSV和各章。
 
 **第二轮更新：** 新增54条独立薪酬观测，强化中国职级、基础工资/奖金/股权拆分与AI基础设施官方职位报价；形成42组同公司同职级的中美软件工程师对照、8组近似零售岗位对照与34条职业发展及工时/股权覆盖指标。 [独立对照](same-role-benchmark.md) · [工时与晋升专章](work-and-promotion.md)。
+
+**工业史扩展：** 增加福特、GM 的10条历史日工资及合同小时薪档观测，以及2条合同工资阶梯指标（共36条职业指标）。合同工资阶梯≠实际晋升时间；缺乏同岗中国数据，暂不做强行横比。
 
 ## 统计口径（先选可比组，再比较数字）
 
@@ -167,7 +169,7 @@
 
 没有可靠的逐职级平均晋升时间、通过率或实际周均工时的公司，一律保留缺失；尤其不把年资或内部提拔比率加工成晋升年限。请使用各章的风险、工时来源、福利和SMART核验证据，不做无依据的强度评分或公司好坏排名。
 
-## 55 家企业逐项薪酬与成长研究
+## 67 家企业逐项薪酬与成长研究
 
 | 公司 | 美国薪酬观测 | 中国大陆薪酬观测 | 薪酬/福利/晋升详解 |
 | --- | ---: | ---: | --- |
@@ -226,6 +228,18 @@
 | [Anthropic](../cases/53-anthropic.md) | 6 | 未核实 | [薪酬专题](53-anthropic.md) · [文化](../culture/53-anthropic.md) |
 | [DeepMind](../cases/54-deepmind.md) | 2 | 未核实 | [薪酬专题](54-deepmind.md) · [文化](../culture/54-deepmind.md) |
 | [AMD](../cases/55-amd.md) | 5 | 9 | [薪酬专题](55-amd.md) · [文化](../culture/55-amd.md) |
+| [标准石油 Standard Oil](../cases/56-standard-oil.md) | 0 | 0 | [薪酬专题](56-standard-oil.md) · [文化](../culture/56-standard-oil.md) |
+| [贝尔电话体系 Bell System / AT&T](../cases/57-bell-system.md) | 0 | 0 | [薪酬专题](57-bell-system.md) · [文化](../culture/57-bell-system.md) |
+| [通用电气 General Electric](../cases/58-general-electric.md) | 0 | 0 | [薪酬专题](58-general-electric.md) · [文化](../culture/58-general-electric.md) |
+| [福特汽车 Ford](../cases/59-ford.md) | 6 | 0 | [薪酬专题](59-ford.md) · [文化](../culture/59-ford.md) |
+| [博尔顿与瓦特 Boulton & Watt](../cases/60-boulton-watt.md) | 0 | 0 | [薪酬专题](60-boulton-watt.md) · [文化](../culture/60-boulton-watt.md) |
+| [杜邦 DuPont](../cases/61-dupont.md) | 0 | 0 | [薪酬专题](61-dupont.md) · [文化](../culture/61-dupont.md) |
+| [西门子 Siemens](../cases/62-siemens.md) | 0 | 0 | [薪酬专题](62-siemens.md) · [文化](../culture/62-siemens.md) |
+| [宾夕法尼亚铁路 Pennsylvania Railroad](../cases/63-pennsylvania-railroad.md) | 0 | 0 | [薪酬专题](63-pennsylvania-railroad.md) · [文化](../culture/63-pennsylvania-railroad.md) |
+| [卡内基钢铁 / 美国钢铁 U.S. Steel](../cases/64-us-steel.md) | 0 | 0 | [薪酬专题](64-us-steel.md) · [文化](../culture/64-us-steel.md) |
+| [通用汽车 General Motors](../cases/65-general-motors.md) | 4 | 0 | [薪酬专题](65-general-motors.md) · [文化](../culture/65-general-motors.md) |
+| [国际商业机器 IBM](../cases/66-ibm.md) | 0 | 0 | [薪酬专题](66-ibm.md) · [文化](../culture/66-ibm.md) |
+| [丰田汽车 Toyota](../cases/67-toyota.md) | 0 | 0 | [薪酬专题](67-toyota.md) · [文化](../culture/67-toyota.md) |
 
 ## 数据维护
 
@@ -233,3 +247,4 @@
 - 依次按 market、role、level、location、unit、kind、date 筛选；只有同薪酬定义、同工种、相近资历及地点，才考虑横向比较。
 - 申请前向HR核实最近两周期的实际奖金、股票发放与变现、社保/401(k)等福利、过去一年实际工时及晋升候选分母。美国或中国子公司的政策必须单独取得。
 - 报价会失效；下次更新保留观察日期及历史，不能无依据改成当前政策。各章节保留可点击来源；原页面变更或失效时尽量查历史版本或最新招聘并标明新日期。
+

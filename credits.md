@@ -117,3 +117,22 @@
 ## 产品图解第二阶段
 
 [产品图解阅读室](product-visuals/README.md)收录 85 张原创产品决策与成长 SVG 及 10 张专题计算或数据 SVG。使用原创线形示意和图表，不仿制品牌实物、商标或专有软件界面；原产品照片、图片外链及原权利人的标注继续保留。历史数据、教学假设及混合演算分别注明，新增官方出处见各产品正文。
+
+## 工业革命档案与品牌图（远程引用）
+
+各图为 Wikimedia Commons 的源文件外链，作者、原始来源、版权与许可见文件页；商标归权利人，非合作或背书。历史图不是宣传图。若远程资源受限，可用资料页与本书原创图；不将档案照伪称当时广告。博尔顿瓦特使用原创资料识别牌（非官方标志）。
+
+| 公司 | 标志出处 | 档案图片及许可 |
+| --- | --- | --- |
+| 标准石油 Standard Oil | [品牌标志](https://commons.wikimedia.org/wiki/File:Standard_Oil_Logo_1911.png) | [1889年克利夫兰第一炼油厂档案照片](https://commons.wikimedia.org/wiki/File:Standard_Oil.jpg) |
+| 贝尔电话体系 Bell System / AT&T | [品牌标志](https://commons.wikimedia.org/wiki/File:Bell_System_hires_1921_logo.PNG) | [1877年贝尔箱式电话（开盖）](https://commons.wikimedia.org/wiki/File:Bell_box_telephone_with_thumper_1877.jpg) |
+| 通用电气 General Electric | [品牌标志](https://commons.wikimedia.org/wiki/File:General_Electric_logo.svg) | [美国航空航天博物馆CF6发动机剖面](https://commons.wikimedia.org/wiki/File:National_Air_and_Space_Museum_-_Washington_DC_-_General_Electric_CF6_-_Compressor_and_Combustor_Cut_Out.jpg) |
+| 福特汽车 Ford | [品牌标志](https://commons.wikimedia.org/wiki/File:Ford-Logo-Vector.svg) | [1910年Model T历史照片](https://commons.wikimedia.org/wiki/File:1910Ford-T.jpg) |
+| 博尔顿与瓦特 Boulton & Watt | [原创文字识别牌名称资料](https://collection.sciencemuseumgroup.org.uk/people/cp1232/boulton-watt-company) | [1785年建成蒸汽机（悉尼博物馆2014年馆藏照片）](https://commons.wikimedia.org/wiki/File:Boulton_%26_Watt_steam_engine%2C_Sydney_Powerhouse_Museum%2C_2014_%2815243331353%29.jpg) |
+| 杜邦 DuPont | [品牌标志](https://commons.wikimedia.org/wiki/File:DuPont_logo.svg) | [1940年世博会化学材料展示“Test Tube Girl”档案](https://commons.wikimedia.org/wiki/File:%22The_Test_Tube_Girl%22_-_DPLA_-_68c2fc423819db8cc8b48649ab5d33cf.jpg) |
+| 西门子 Siemens | [品牌标志](https://commons.wikimedia.org/wiki/File:Siemens-logo.svg) | [西门子指针电报馆藏（Commons图片）](https://commons.wikimedia.org/wiki/File:Zeigertelegraf_Siemens_denis_apel_cc.jpg) |
+| 宾夕法尼亚铁路 Pennsylvania Railroad | [品牌标志](https://commons.wikimedia.org/wiki/File:Pennsylvania_Railroad_logo.jpg) | [PRR GG1 4800电力机车馆藏实拍](https://commons.wikimedia.org/wiki/File:Pennsylvania_Railroad_-_4800_electric_locomotive_%28GG-1%29_6_%2826735095474%29.jpg) |
+| 卡内基钢铁 / 美国钢铁 U.S. Steel | [品牌标志](https://commons.wikimedia.org/wiki/File:USS.svg) | [1905年出版物中的Homestead钢厂40吨平炉照片](https://commons.wikimedia.org/wiki/File:NIE_1905_Iron_and_Steel_-_open-hearth_furnace.jpg) |
+| 通用汽车 General Motors | [品牌标志](https://commons.wikimedia.org/wiki/File:General_motors_logo_with_wordmark.svg) | [1953 Chevrolet Corvette车型照片](https://commons.wikimedia.org/wiki/File:1953_Chevrolet_Corvette_front.jpg) |
+| 国际商业机器 IBM | [品牌标志](https://commons.wikimedia.org/wiki/File:IBM_Logo_1967-1972.svg) | [IBM System/360大型计算机照片](https://commons.wikimedia.org/wiki/File:IBM_System360_Mainframe.jpg) |
+| 丰田汽车 Toyota | [品牌标志](https://commons.wikimedia.org/wiki/File:Toyota_Logo.svg) | [第一代Toyota Prius（NHW10）车型照片](https://commons.wikimedia.org/wiki/File:Toyota_PRIUS_%28NHW10%29_front.JPG) |

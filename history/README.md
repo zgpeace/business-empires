@@ -1,0 +1,146 @@
+# 工业革命以来的企业帝国 · 历史地图
+
+[全书目录](../README.md) · [公司图鉴](../companies/README.md) · [产品成长史](../products/README.md) · [生态位](../atlas/README.md)
+
+**先看产业，再看企业：** 蒸汽机释放动力，铁路扩大市场，钢铁/石油/电气成为共同底座，汽车使量产进入家庭，计算机和通信降低信息处理与连接成本，互联网及AI进一步发展。它们相互作用，并非只有一条发展路径。
+
+![从蒸汽动力到AI的六个历史阶段](../images/industrial-timeline.svg)
+
+本页按案例起点组织全部 **67** 家已写企业（含优先补充的12家、40个新增产品或业务故事），时间段用于导航，不代表每家公司只属于该时代。工业革命以来的企业没有统一、可穷尽的名单；下方另外列出拟建设主题。历史上存在特许经营、殖民剥削或垄断等情况，应结合制度、劳工、环境及竞争责任分析，而非只讲成功。
+
+## 先读12家新增企业：从工业底座到计算与汽车
+
+| 企业与成立起点 | 商业问题 | 详细产品故事 | 最近核实节点 |
+| --- | --- | --- | --- |
+| [博尔顿与瓦特 Boulton & Watt · 1775](../cases/60-boulton-watt.md) | 蒸汽机为什么不只是一项发明？ | [3项](../products/60-boulton-watt.md) | 1800 原合伙期结束；2026核对科学博物馆档案 |
+| [杜邦 DuPont · 1802](../cases/61-dupont.md) | 为什么一家制造化学品的企业愿意投资长期实验室？ | [3项](../products/61-dupont.md) | 2026-11-03 Q3净销售19亿美元（现杜邦集团，Qnity已独立） |
+| [宾夕法尼亚铁路 Pennsylvania Railroad · 1846](../cases/63-pennsylvania-railroad.md) | 铁路公司怎样成为全国性基础设施帝国，又为何破产？ | [3项](../products/63-pennsylvania-railroad.md) | 1976 重组后Conrail开始运营；原PRR于1968结束独立经营 |
+| [西门子 Siemens · 1847](../cases/62-siemens.md) | 从传一条电报到控制整座工厂，能力怎样复用？ | [3项](../products/62-siemens.md) | 2026-11-12 FY2026 Q4集团收入237亿欧元（集团季度口径） |
+| [标准石油 Standard Oil · 1870](../cases/56-standard-oil.md) | 为什么洛克菲勒先控制炼油而不是赌油井？ | [3项](../products/56-standard-oil.md) | 1911 原标准石油拆分为34家公司；2026核对历史主体边界 |
+| [贝尔电话体系 Bell System / AT&T · 1877](../cases/57-bell-system.md) | 为什么电话不是卖出一部就结束？ | [4项](../products/57-bell-system.md) | 2026-10-21 现AT&T第三季度业绩（继承谱系，非原贝尔体系） |
+| [通用电气 General Electric · 1892](../cases/58-general-electric.md) | 一盏电灯怎样变成工业系统生意？ | [4项](../products/58-general-electric.md) | 2026 Q3 GE Aerospace（独立航空公司，非旧集团） |
+| [卡内基钢铁 / 美国钢铁 U.S. Steel · 1901](../cases/64-us-steel.md) | 钢铁为何成为铁路、城市和汽车的共同底座？ | [3项](../products/64-us-steel.md) | 2026-10-30 阿肯色DRI新设施破土动工（宣布投资，非投产） |
+| [福特汽车 Ford · 1903](../cases/59-ford.md) | 为什么便宜一辆车，比发明一辆车更难？ | [4项](../products/59-ford.md) | 2026-10-28 Q3财报与投资人会议；2025美国F-Series销量828,832辆 |
+| [通用汽车 General Motors · 1908](../cases/65-general-motors.md) | 为什么通用汽车不只造一种车？ | [3项](../products/65-general-motors.md) | 2026 Q3财报（2009年重整后的GM主体） |
+| [国际商业机器 IBM · 1911](../cases/66-ibm.md) | 为什么IBM愿意赌上公司，把互不兼容的机器变成一个平台？ | [4项](../products/66-ibm.md) | 2026-10-21 Q3财报；软件和基础设施为增长驱动 |
+| [丰田汽车 Toyota · 1937](../cases/67-toyota.md) | 为什么丰田不只是造汽车，还改变了工厂组织？ | [3项](../products/67-toyota.md) | 2026-11 FY2027半年度财报（截至9月30日） |
+
+## 全部67家：按创立时代浏览
+
+### 1760–1849 · 蒸汽、机械化与早期工业（6 家）
+
+关键产业：纺织、机械动力、运河、早期铁路。
+
+- 1775 · [博尔顿与瓦特 Boulton & Watt](../cases/60-boulton-watt.md) — 蒸汽动力与工业设备
+- 1802 · [杜邦 DuPont](../cases/61-dupont.md) — 化学工业、聚合物与先进材料
+- 1837 · [Hermès 爱马仕](../cases/15-hermes.md) — 高端皮具、时装及配饰
+- 1837 · [Procter & Gamble 宝洁](../cases/34-pg.md) — 家用清洁、个人护理与消费品
+- 1846 · [宾夕法尼亚铁路 Pennsylvania Railroad](../cases/63-pennsylvania-railroad.md) — 货运铁路、客运与车站工程
+- 1847 · [西门子 Siemens](../cases/62-siemens.md) — 电气工程、工业自动化与轨道交通
+
+### 1850–1913 · 钢铁、石油、电气与量产（11 家）
+
+关键产业：铁路、重工业、电力通信、城市与汽车。
+
+- 1850 · [American Express 美国运通](../cases/40-amex.md) — 支付、卡产品与旅行服务
+- 1854 · [Louis Vuitton 路易威登](../cases/29-lv.md) — 奢侈皮具、旅行及时装
+- 1870 · [标准石油 Standard Oil](../cases/56-standard-oil.md) — 炼油、运输和石油分销
+- 1877 · [贝尔电话体系 Bell System / AT&T](../cases/57-bell-system.md) — 通信网络、交换设备与研发
+- 1889 · [Nintendo 任天堂](../cases/37-nintendo.md) — 游戏主机、游戏软件与 IP
+- 1892 · [Coca-Cola 可口可乐](../cases/41-coke.md) — 非酒精饮料与品牌授权
+- 1892 · [通用电气 General Electric](../cases/58-general-electric.md) — 电气、能源、航空、医疗
+- 1901 · [卡内基钢铁 / 美国钢铁 U.S. Steel](../cases/64-us-steel.md) — 钢铁制造、板材与一体化工厂
+- 1903 · [福特汽车 Ford](../cases/59-ford.md) — 汽车生产、皮卡与车队服务
+- 1908 · [通用汽车 General Motors](../cases/65-general-motors.md) — 汽车多品牌、汽车金融及电动化
+- 1911 · [国际商业机器 IBM](../cases/66-ibm.md) — 数据处理、计算平台与混合云
+
+### 1914–1945 · 规模制造与组织革命（6 家）
+
+关键产业：企业管理、汽车、通信、材料与消费品牌。
+
+- 1921 · [Gucci 古驰](../cases/31-gucci.md) — 高端皮具、鞋履与时装
+- 1923 · [The Walt Disney Company 迪士尼](../cases/16-disney.md) — 影视内容、乐园与授权
+- 1931 · [Porsche 保时捷](../cases/26-porsche.md) — 跑车、高端 SUV 与电动车
+- 1932 · [LEGO 乐高](../cases/09-lego.md) — 积木玩具与主题娱乐
+- 1937 · [丰田汽车 Toyota](../cases/67-toyota.md) — 汽车、生产系统与混合动力
+- 1940 · [McDonald's 麦当劳](../cases/12-mcdonalds.md) — 快餐与加盟经营
+
+### 1946–1979 · 战后消费、电子与计算机（13 家）
+
+关键产业：供应链、家电、航空、电视、半导体与计算。
+
+- 1946 · [Dior 迪奥](../cases/30-dior.md) — 高级时装、美妆与皮具
+- 1946 · [Sony 索尼](../cases/38-sony.md) — 电子产品、游戏与娱乐
+- 1955 · [Berkshire Hathaway 伯克希尔·哈撒韦](../cases/39-berkshire.md) — 保险、铁路、能源及多元控股
+- 1962 · [Walmart 沃尔玛](../cases/32-walmart.md) — 大众零售、会员仓储与电商
+- 1964 · [Nike 耐克](../cases/13-nike.md) — 运动鞋、服装与装备
+- 1967 · [Southwest Airlines 西南航空](../cases/27-southwest.md) — 民航客运
+- 1968 · [Intel 英特尔](../cases/08-intel.md) — 处理器、半导体与制造
+- 1969 · [AMD 超威半导体](../cases/55-amd.md) — CPU、GPU 与计算平台
+- 1971 · [FedEx 联邦快递](../cases/24-fedex.md) — 快递、航空货运与物流
+- 1971 · [Starbucks 星巴克](../cases/11-starbucks.md) — 咖啡饮品、食品与门店零售
+- 1972 · [Atari 雅达利](../cases/36-atari.md) — 电子游戏与游戏硬件
+- 1975 · [Microsoft 微软](../cases/10-microsoft.md) — 软件、云计算与游戏
+- 1976 · [Apple 苹果](../cases/03-apple.md) — 消费电子、软件与服务
+
+### 1980–1999 · 全球化与数字入口（17 家）
+
+关键产业：PC、企业软件、互联网、移动通信。
+
+- 1980 · [MUJI 无印良品](../cases/14-muji.md) — 生活用品、服装与食品
+- 1983 · [Costco 好市多](../cases/33-costco.md) — 会员制仓储零售
+- 1984 · [健力宝](../cases/25-jianlibao.md) — 运动饮料与饮品
+- 1986 · [Pixar 皮克斯](../cases/17-pixar.md) — 计算机动画与影视制作
+- 1993 · [NVIDIA 英伟达](../cases/51-nvidia.md) — GPU、并行计算、AI 基础设施
+- 1994 · [Amazon 亚马逊](../cases/01-amazon.md) — 电子商务、物流与云计算
+- 1996 · [Under Armour 安德玛](../cases/50-ua.md) — 运动服装、鞋履与配件
+- 1996 · [太子奶](../cases/47-taizi.md) — 历史案例：乳酸菌饮料
+- 1997 · [Netflix](../cases/18-netflix.md) — 流媒体订阅、影视内容
+- 1998 · [Google 谷歌](../cases/02-google.md) — 搜索、广告、云计算与 AI
+- 1998 · [JD.com 京东](../cases/06-jd.md) — 自营零售、平台与供应链物流
+- 1998 · [NVC 雷士照明](../cases/48-nvc.md) — 商业、家居及工程照明
+- 1998 · [PayPal](../cases/21-paypal.md) — 数字钱包、商户收款与支付网络
+- 1998 · [Tencent 腾讯](../cases/05-tencent.md) — 社交、游戏、支付与数字服务
+- 1999 · [Alibaba 阿里巴巴](../cases/07-alibaba.md) — 电商平台、云计算与物流协同
+- 1999 · [Ctrip / Trip.com Group 携程](../cases/23-ctrip.md) — 在线旅游与商旅服务
+- 1999 · [Shanda 盛大网络](../cases/46-shanda.md) — 历史案例：互联网娱乐与游戏运营
+
+### 2000–至今 · 互联网、平台与人工智能（14 家）
+
+关键产业：云、移动生态、AI、能源转型。
+
+- 2002 · [GoPro](../cases/49-gopro.md) — 运动影像设备、软件及订阅
+- 2002 · [SpaceX](../cases/43-spacex.md) — 运载火箭、航天运输与卫星通信
+- 2003 · [Tesla 特斯拉](../cases/42-tesla.md) — 电动汽车、充电与储能
+- 2004 · [Meta / Facebook](../cases/04-facebook.md) — 社交网络、数字广告与沉浸式技术
+- 2005 · [Y Combinator（YC）](../cases/19-yc.md) — 创业孵化与早期投资
+- 2008 · [Airbnb](../cases/22-airbnb.md) — 短租住宿及体验服务
+- 2009 · [Uber](../cases/20-uber.md) — 网约车、外卖与配送平台
+- 2010 · [Google DeepMind](../cases/54-deepmind.md) — 人工智能研究与模型
+- 2010 · [Meituan 美团](../cases/44-meituan.md) — 本地生活服务及即时配送
+- 2010 · [易到用车](../cases/45-yidao.md) — 历史案例：网约车平台
+- 2011 · [Dollar Shave Club](../cases/35-dsc.md) — 剃须刀片订阅与个人护理
+- 2015 · [OpenAI](../cases/52-openai.md) — 人工智能研究、模型及开发者产品
+- 2015 · [PDD / Pinduoduo 拼多多](../cases/28-pdd.md) — 电商平台与跨境零售
+- 2021 · [Anthropic](../cases/53-anthropic.md) — 人工智能模型与开发工具
+
+## 下一批建设队列（尚未完成独立案例，部分已有公司需深化）
+
+按产业链和地域覆盖推进，不重复建立同一法人/品牌，也不将关联集团视作同一企业；具体成立年份和主体历史以正式开展时的档案核对为准。此处按主要发展阶段归类，不是严格按成立年份。
+
+| 重点年代 | 待研究的企业或产业谱系（含部分既有公司扩展主题） |
+| --- | --- |
+| 1760–1849 | Arkwright机械纺纱体系、Wedgwood陶瓷、Cockerill、Vickers前身、Jardine Matheson、P&O、Cunard、B&O Railroad、John Deere、Procter & Gamble（已写） |
+| 1850–1913 | Krupp、Westinghouse、BASF、Bayer、Shell谱系、Royal Dutch、BP前身、Rothschild银行网络（起源较早，工业融资专题）、J.P. Morgan、Coca-Cola（已写）、Kodak、Sears、Woolworth、NCR、Tata、Mitsubishi、Mitsui、住友工业谱系、Hitachi、Nippon Steel前身、Boeing前史、南满铁路（殖民历史须独立审慎处理）、招商局、开平矿务局、汉冶萍、张謇大生纱厂 |
+| 1914–1945 | Boeing、RCA、Rolls-Royce（1906创办，航空扩张主要在此阶段）、Chrysler、Volkswagen、BMW、Panasonic、Toshiba谱系、Canon、Unilever、Nestlé（起源1866，全球整合）、3M（1902成立，工业创新）、Disney（已写）、Mercedes-Benz谱系、China Resources华润 |
+| 1946–1979 | Samsung（三星1938起步，电子扩张）、Honda、Hyundai、LG、Airbus、Nokia（1865起步，电信转型）、Ericsson（1876起步，电信扩张）、Motorola、Xerox、HP（1939起步）、Texas Instruments、Fairchild Semiconductor、Maersk（1904起步，集装箱化）、DHL、中国石油工业体系、中国一汽、海尔前史 |
+| 1980–1999 | TSMC、ASML、Cisco、Oracle（1977起步）、SAP（1972起步）、Dell、Qualcomm、Adobe、ARM、Samsung Electronics、联想、华为、中兴、海尔、格力、比亚迪、台达电子、中芯国际前史、Alibaba（已写）、Amazon（已写） |
+| 2000–至今 | 中芯国际、宁德时代（CATL）、字节跳动、滴滴、Zoom、Salesforce（1999创办，SaaS扩张）、ServiceNow、Palantir、Stripe、Shopify、Mercado Libre、Spotify、ARM与ASML后续产品扩展、Microsoft/Azure（已写，后续深化）、DeepMind（已写）、OpenAI（已写） |
+
+## 收录与验收标准
+
+- **Specific：** 有清晰的公司/产品主体、原始需求与关键决策；对早期特许组织、现代继承者各自标记。
+- **Measurable：** 尽量找可核对的成立、销量/产能/客户/财务、监管和员工数据，区分单位、年份和统计范围。
+- **Achievable：** 每批12家左右，找档案来源后绘图、展开产品和文化薪酬，不填充无依据的数据。
+- **Relevant：** 先补产业底座、重要区域与变革性企业，包括衰落、合并、拆分的案例，不只选择赢家。
+- **Time-bound：** 每批更新时标记核对日期；现存主体采用最近可核实披露，历史主体以历史终点为界。

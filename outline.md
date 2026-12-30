@@ -2,7 +2,7 @@
 
 [图解阅读室](visuals/README.md) · [重量级产品图解](product-visuals/README.md) · 每篇先读图解开场，再读案例故事；公司档案、产品成长史及员工专题后置保留。
 
-**从案例提炼方法：** [六种商业思维模型、55家公司对应表和SMART工作表](frameworks/README.md)，以真实案例检验适用条件及反例。
+**从案例提炼方法：** [六种商业思维模型、67家公司对应表和SMART工作表](frameworks/README.md)，以真实案例检验适用条件及反例。
 
 **跨企业对照：** [5篇专题、19张图解与真实数据](comparisons/README.md)，对比云计算、AI、芯片、零售及成败路径。
 
@@ -113,3 +113,20 @@
 | [Anthropic](cases/53-anthropic.md) | 一个聊天助手，怎样走进程序员的终端？ | 原则与反馈 → 合作试用 → 终端开发 |
 | [DeepMind](cases/54-deepmind.md) | 赢下围棋比赛之后，谁来出下一道题？ | 游戏得分 → 独立评测 → 用户任务 |
 | [AMD](cases/55-amd.md) | 第二家供应商，怎样让客户主动换掉第一家？ | 兼容旧软件 → Zen 核心 → 多芯片封装 |
+
+## 工业革命以来的产业帝国
+
+| 案例 | 问题 | 核心能力 |
+| --- | --- | --- |
+| [标准石油 Standard Oil](cases/56-standard-oil.md) | 为什么洛克菲勒先控制炼油而不是赌油井？ | 把易波动的原油变成稳定的煤油供应 |
+| [贝尔电话体系 Bell System / AT&T](cases/57-bell-system.md) | 为什么电话不是卖出一部就结束？ | 双边通话网络、长途连接与统一技术体系 |
+| [通用电气 General Electric](cases/58-general-electric.md) | 一盏电灯怎样变成工业系统生意？ | 发电、用电设备与服务的工程体系 |
+| [福特汽车 Ford](cases/59-ford.md) | 为什么便宜一辆车，比发明一辆车更难？ | 大众汽车、流水线与规模制造 |
+| [博尔顿与瓦特 Boulton & Watt](cases/60-boulton-watt.md) | 蒸汽机为什么不只是一项发明？ | 把节煤技术变成可交付的工厂动力 |
+| [杜邦 DuPont](cases/61-dupont.md) | 为什么一家制造化学品的企业愿意投资长期实验室？ | 化学研发、材料工程及客户应用 |
+| [西门子 Siemens](cases/62-siemens.md) | 从传一条电报到控制整座工厂，能力怎样复用？ | 电气基础设施与工业数字化 |
+| [宾夕法尼亚铁路 Pennsylvania Railroad](cases/63-pennsylvania-railroad.md) | 铁路公司怎样成为全国性基础设施帝国，又为何破产？ | 线路、枢纽与运输服务组成的铁路网络 |
+| [卡内基钢铁 / 美国钢铁 U.S. Steel](cases/64-us-steel.md) | 钢铁为何成为铁路、城市和汽车的共同底座？ | 大宗材料、一体化制造与资本密集生产 |
+| [通用汽车 General Motors](cases/65-general-motors.md) | 为什么通用汽车不只造一种车？ | 多个品牌和车型服务不同人生阶段 |
+| [国际商业机器 IBM](cases/66-ibm.md) | 为什么IBM愿意赌上公司，把互不兼容的机器变成一个平台？ | 数据处理技术、系统兼容和企业服务 |
+| [丰田汽车 Toyota](cases/67-toyota.md) | 为什么丰田不只是造汽车，还改变了工厂组织？ | 精益生产、质量反馈与多代汽车 |

@@ -33,3 +33,5 @@
 "51-nvidia","unspecified","2026-12核对","self_report_workday_gt12","13","%","Comparably自选受访者","国别、岗位、该问题样本量与调查期未明，不能代表实际全员平均。","https://www.comparably.com/companies/nvidia/work-culture","B·员工自选调查"
 "02-google","us","2026-12核对","local_self_report_workday","8","小时/天","Comparably旧金山办公地点自选评价","平台总结，问卷级样本/日期未明；不是全球平均。","https://www.comparably.com/companies/google/culture/san-francisco","B·员工自选调查"
 "10-microsoft","us","2026-12核对","local_self_report_workday","8","小时/天","Comparably洛杉矶办公地点自选评价","平台总结，问卷级样本/日期未明；不是全球平均。","https://www.comparably.com/companies/microsoft/culture/los-angeles","B·员工自选调查"
+"59-ford","us","2023合同","contract_wage_progression","156","周","适用生产岗位达到本职分类最高工资率","合同规则，非实际平均晋升、非管理职级","https://uaw.org/wp-content/uploads/2023/11/HourlyHighlighter-Ford_FINAL.pdf#page=5","A·工会协议"
+"65-general-motors","us","2023合同","contract_wage_progression","52","工作周","协议适用非技工生产工工资进级每档","合同规则，非实际晋升时间；每档累计工作周","https://uaw.org/wp-content/uploads/2025/01/2023-UAW-GM-National-Agreement.pdf#page=282","A·工会协议"

@@ -1,12 +1,12 @@
 # 产品图解阅读室｜从普通人的问题看产品如何长大
 
-[首页](../README.md) · [全部335项产品故事](../products/README.md) · [55家公司机制图](../visuals/README.md)
+[首页](../README.md) · [全部375项产品故事](../products/README.md) · [67家公司机制图](../visuals/README.md)
 
-**从案例提炼方法：** [六种商业思维模型、55家公司对应表和SMART工作表](../frameworks/README.md)，以真实案例检验适用条件及反例。
+**从案例提炼方法：** [六种商业思维模型、67家公司对应表和SMART工作表](../frameworks/README.md)，以真实案例检验适用条件及反例。
 
 **跨企业对照：** [5篇专题、19张图解与真实数据](../comparisons/README.md)，对比云计算、AI、芯片、零售及成败路径。
 
-这一阶段为 **85 项代表产品、业务、失败项目和研究系统** 单独制作决策与演进图，覆盖全部 55 家公司。每张图先问一个具体问题，画出原先的解决方式和新的选择，再以三个关键节点展示扩张过程。原档案中的产品实物、服务或历史照片全部保留；这些新图是原创机制或数据示意，不是历史实物照片、真实界面截图或公司宣传画。
+这一阶段为 **125 项代表产品、业务、失败项目和研究系统** 单独制作决策与演进图，覆盖全部 67 家公司。每张图先问一个具体问题，画出原先的解决方式和新的选择，再以三个关键节点展示扩张过程。原档案中的产品实物、服务或历史照片全部保留；这些新图是原创机制或数据示意，不是历史实物照片、真实界面截图或公司宣传画。
 
 ## 读图示范
 
@@ -26,7 +26,7 @@
 
 [图解 RDS](01-amazon-p07.svg) · [图解 Bedrock](01-amazon-p13.svg) · [图解 CUDA](51-nvidia-p03.svg) · [图解 DGX](51-nvidia-p05.svg) · [图解 MCP](53-anthropic-p06.svg)
 
-## 按产品查找：85张产品决策与成长图
+## 按产品查找：125张产品决策与成长图
 
 | 公司 | 产品或业务 | 先问一个问题 | 读图 | 读完整故事 |
 | --- | --- | --- | --- | --- |
@@ -115,6 +115,46 @@
 | DeepMind | AlphaFold DB | 数据库为什么能改变研究方式？ | [图解](54-deepmind-p04.svg) | [故事](../products/54-deepmind.md#p04) |
 | AMD | EPYC 霄龙 | 服务器客户为什么愿意换CPU供应商？ | [图解](55-amd-p05.svg) | [故事](../products/55-amd.md#p05) |
 | AMD | ROCm | 为什么有了AI芯片还需要软件栈？ | [图解](55-amd-p08.svg) | [故事](../products/55-amd.md#p08) |
+| 标准石油 Standard Oil | 煤油炼制与标准化灯油 | 杂货店进了十桶油，有的冒烟，有的品质稳定，买家愿意为可靠性换供应商。 | [图解](56-standard-oil-p01.svg) | [故事](../products/56-standard-oil.md#p01) |
+| 标准石油 Standard Oil | 管道、油罐与运输网络 | 两家炼厂报价相同，一家每次能按期把油送到码头，另一家却要重新讨铁路车皮。 | [图解](56-standard-oil-p02.svg) | [故事](../products/56-standard-oil.md#p02) |
+| 标准石油 Standard Oil | 汽油及后来的燃料市场 | 灯泡逐渐进入城市，原来为照明炼出的产品不再是唯一赚钱机会；汽车却需要燃料。 | [图解](56-standard-oil-p03.svg) | [故事](../products/56-standard-oil.md#p03) |
+| 贝尔电话体系 Bell System / AT&T | 有线电话与本地交换网络 | 假设一条街只有你家装了电话；多接进一家商店、一家医院，这部电话马上变得更有用。 | [图解](57-bell-system-p01.svg) | [故事](../products/57-bell-system.md#p01) |
+| 贝尔电话体系 Bell System / AT&T | 长途电话 | 外地客户打来一通电话，如果必须通过多家交换台、线路又易失真，服务价值会打折。 | [图解](57-bell-system-p02.svg) | [故事](../products/57-bell-system.md#p02) |
+| 贝尔电话体系 Bell System / AT&T | Bell Labs 晶体管（研发成果） | 一座交换站依靠大量元件，元件容易失效时维修成本变成网络的长期负担。 | [图解](57-bell-system-p03.svg) | [故事](../products/57-bell-system.md#p03) |
+| 贝尔电话体系 Bell System / AT&T | 光纤与5G（现代AT&T） | 一家家庭在家视频、办公、手机出门接续连接，希望网络慢的时候不必找三家服务商。 | [图解](57-bell-system-p04.svg) | [故事](../products/57-bell-system.md#p04) |
+| 通用电气 General Electric | 发电与输配电系统 | 工厂买了一台电动机，还得找到能全天按负载供电的发电和配电设施。 | [图解](58-general-electric-p01.svg) | [故事](../products/58-general-electric.md#p01) |
+| 通用电气 General Electric | CF6 航空发动机及服务 | 航司既要把飞机买下来，也要确保远洋航班不能因发动机检查拖延。 | [图解](58-general-electric-p02.svg) | [故事](../products/58-general-electric.md#p02) |
+| 通用电气 General Electric | CT医学影像 | 医院希望在不做侵入手术的情况下定位病变，设备还必须能被医生和技师稳定操作。 | [图解](58-general-electric-p03.svg) | [故事](../products/58-general-electric.md#p03) |
+| 通用电气 General Electric | 工业金融 GE Capital（历史业务） | 一个设备客户希望先安装生产线，未来再分期偿还；融资能帮助成交，却聚集信用风险。 | [图解](58-general-electric-p04.svg) | [故事](../products/58-general-electric.md#p04) |
+| 福特汽车 Ford | Model T 大众汽车 | 一位普通家庭想用汽车代替马车，但车价、维修和零件供应都可能超过预算。 | [图解](59-ford-p01.svg) | [故事](../products/59-ford.md#p01) |
+| 福特汽车 Ford | 移动装配线（生产系统） | 四位工人都在找工具，某道慢工序让其他人在旁边等；新的安排让产品流经不同工位。 | [图解](59-ford-p02.svg) | [故事](../products/59-ford.md#p02) |
+| 福特汽车 Ford | F-Series 皮卡 | 农场、工地和小企业买车，关注载重、维护、停工和车辆能不能接着干活。 | [图解](59-ford-p03.svg) | [故事](../products/59-ford.md#p03) |
+| 福特汽车 Ford | Mustang 个性化汽车 | 有买家不只想从A点到B点，还希望汽车表达自己愿意过怎样的生活。 | [图解](59-ford-p04.svg) | [故事](../products/59-ford.md#p04) |
+| 博尔顿与瓦特 Boulton & Watt | 独立冷凝器蒸汽机 | 矿井要不停排水，煤烧得越多，排出同一吨水所花的钱越多。 | [图解](60-boulton-watt-p01.svg) | [故事](../products/60-boulton-watt.md#p01) |
+| 博尔顿与瓦特 Boulton & Watt | 旋转式蒸汽机 | 磨坊需要齿轮和轴连续旋转，而不是只能上下拉动水泵。 | [图解](60-boulton-watt-p02.svg) | [故事](../products/60-boulton-watt.md#p02) |
+| 博尔顿与瓦特 Boulton & Watt | Soho Foundry制造与工程交付 | 外部供应商突然不能交付汽缸，最好的发明也要停在设计纸上。 | [图解](60-boulton-watt-p03.svg) | [故事](../products/60-boulton-watt.md#p03) |
+| 杜邦 DuPont | 工业化学制造（历史业务） | 客户采购工业化学材料，收到的每批成品都需要符合规格，否则下游会停止生产。 | [图解](61-dupont-p01.svg) | [故事](../products/61-dupont.md#p01) |
+| 杜邦 DuPont | Nylon 尼龙（历史产品） | 一位纺织品顾客需要轻、结实、价格可承受的纤维，购买时并不关心实验室的分子名字。 | [图解](61-dupont-p02.svg) | [故事](../products/61-dupont.md#p02) |
+| 杜邦 DuPont | Kevlar 高强芳纶材料 | 保护装备用的材料要在可接受重量内提供适当强度，不能只靠增加厚度。 | [图解](61-dupont-p03.svg) | [故事](../products/61-dupont.md#p03) |
+| 西门子 Siemens | 指针电报与长距离电报线 | 一家工厂等外地发来的采购消息，快马带信要几天，电报却能把等待压到线路传输时间。 | [图解](62-siemens-p01.svg) | [故事](../products/62-siemens.md#p01) |
+| 西门子 Siemens | 发电机与电气铁路 | 一座车站需要能量驱动车辆，必须在电机、供电和轨道之间解决接口。 | [图解](62-siemens-p02.svg) | [故事](../products/62-siemens.md#p02) |
+| 西门子 Siemens | SIMATIC与工业自动化 | 工厂每天要生产多种产品，若每次换规格就重新布线，灵活性会非常昂贵。 | [图解](62-siemens-p03.svg) | [故事](../products/62-siemens.md#p03) |
+| 宾夕法尼亚铁路 Pennsylvania Railroad | 干线货运网络 | 钢厂收不到煤，仓库就停工。铁路客户愿意付钱购买准时、可预测的大批量运输。 | [图解](63-pennsylvania-railroad-p01.svg) | [故事](../products/63-pennsylvania-railroad.md#p01) |
+| 宾夕法尼亚铁路 Pennsylvania Railroad | Penn Station及纽约客运接入 | 旅客进纽约前要下火车再换轮渡，直达城市核心可以节省一次不必要的转换。 | [图解](63-pennsylvania-railroad-p02.svg) | [故事](../products/63-pennsylvania-railroad.md#p02) |
+| 宾夕法尼亚铁路 Pennsylvania Railroad | GG1电力机车与电气化运营 | 繁忙铁路走廊需要车辆反复运行，供能一致性和设备可用性比单次最高速度更关键。 | [图解](63-pennsylvania-railroad-p03.svg) | [故事](../products/63-pennsylvania-railroad.md#p03) |
+| 卡内基钢铁 / 美国钢铁 U.S. Steel | 钢轨与结构钢 | 铁路运营商新铺线路，一吨材料的价格很重要，实际能稳定承载多少年则更重要。 | [图解](64-us-steel-p01.svg) | [故事](../products/64-us-steel.md#p01) |
+| 卡内基钢铁 / 美国钢铁 U.S. Steel | 一体化钢厂与板材业务 | 从矿料到下游汽车板，任何一段停产都会让昂贵设备闲置并使客户缺货。 | [图解](64-us-steel-p02.svg) | [故事](../products/64-us-steel.md#p02) |
+| 卡内基钢铁 / 美国钢铁 U.S. Steel | Big River 2 电炉新产能 | 客户希望得到合格板材，也希望采购材料的碳排放数据可追踪。 | [图解](64-us-steel-p03.svg) | [故事](../products/64-us-steel.md#p03) |
+| 通用汽车 General Motors | 多品牌车型阶梯（经营体系） | 一个顾客第一次买车只想省钱，收入增加以后希望换更舒适或豪华的车型。 | [图解](65-general-motors-p01.svg) | [故事](../products/65-general-motors.md#p01) |
+| 通用汽车 General Motors | Chevrolet Corvette | 量产车解决代步，有些客户愿意为轻量、性能和造型购买专门车型。 | [图解](65-general-motors-p02.svg) | [故事](../products/65-general-motors.md#p02) |
+| 通用汽车 General Motors | 电动车及共享平台（现代新GM） | 客户考虑换电动车时，还必须看充电便利、价格、冬季续航和售后，不能只看展示车。 | [图解](65-general-motors-p03.svg) | [故事](../products/65-general-motors.md#p03) |
+| 国际商业机器 IBM | 打孔卡与制表设备 | 一位统计人员要把数十万张记录分类，手工抄写每一栏既慢又容易出错。 | [图解](66-ibm-p01.svg) | [故事](../products/66-ibm.md#p01) |
+| 国际商业机器 IBM | System/360 大型机平台 | 银行买了新机，旧系统却不能直接运行；硬件更强，改写软件反而耗费几年。 | [图解](66-ibm-p02.svg) | [故事](../products/66-ibm.md#p02) |
+| 国际商业机器 IBM | IBM PC 5150 | 个人希望在办公室自己处理文档和数据，不想排队申请昂贵主机的计算时间。 | [图解](66-ibm-p03.svg) | [故事](../products/66-ibm.md#p03) |
+| 国际商业机器 IBM | Red Hat与混合云 | 一家银行有本地系统，同时要部署部分云上服务，希望开发工具和操作方式尽量一致。 | [图解](66-ibm-p04.svg) | [故事](../products/66-ibm.md#p04) |
+| 丰田汽车 Toyota | Toyota Production System 生产系统 | 库存放满仓库，表面上工厂不停，一旦某个部件有问题就可能影响几百台车。 | [图解](67-toyota-p01.svg) | [故事](../products/67-toyota.md#p01) |
+| 丰田汽车 Toyota | Corolla 全球家庭汽车 | 城市家庭希望一辆车能上班、购物、养护成本可控；不同国家对大小、价格和法规要求又不同。 | [图解](67-toyota-p02.svg) | [故事](../products/67-toyota.md#p02) |
+| 丰田汽车 Toyota | Prius 混合动力 | 城市司机频繁起停，单纯在高速省油的方案未必满足他的通勤路线。 | [图解](67-toyota-p03.svg) | [故事](../products/67-toyota.md#p03) |
 
 ## 算清楚一笔账：10张专题图
 
@@ -140,3 +180,4 @@
 5. **Time-bound（有时限）**：新软件或AI可先用四周真实任务验收，实体产品使用一个完整业务周期，科研用可重复基准和实验。先写明停止或继续条件。这里是读者复盘框架，不代表企业历史内部 KPI。
 
 各产品的背景、竞争者、数据口径及证据链接见原文。虚构的通俗场景用于说明商业原理，不应当作有文字记录的真实事件；没有可核实的单品财务数据时如实注明，不以集团数据代替。
+

@@ -4,33 +4,41 @@
 
 为什么麦当劳要向加盟商收租？Netflix 的在线播放片库只有一千部时，为什么敢把它推向用户？这本书从一个具体问题出发，沿着一笔交易、一件产品或一次决策，看清一家公司怎样做生意。**先看图，再读故事，最后查数据。**
 
-全书收录 **55 篇案例**，每篇都有原创图解、视频和可供核对的资料。全书共选入 61 个视频和 30 张历史照片、产品照片与档案图片。55 份公司档案包含品牌标志、主要业务、代表产品图、关键时间点与商业亮点。新增 **55 篇重量级产品成长史与 SMART 复盘，并拆成 335 项独立产品和业务故事**（资料核对截至 2026-12-30）：逐项讲解选择背景、成长故事、关键数据、竞争差异，配有产品视觉和资料入口；从产品诞生讲到它最近可核实的进展。
+全书收录 **67 篇案例**，每篇都有原创图解与可核对的资料。原55章含61个视频与30张照片，本次新增12章各含可核对馆藏档案图片。67 份公司档案包含品牌标志或明确注明的历史识别牌、主要业务、代表产品图、关键时间点与商业亮点。新增 **67 篇重量级产品成长史与 SMART 复盘，并拆成 375 项独立产品和业务故事**（资料核对截至 2026-12-30）：逐项讲解选择背景、成长故事、关键数据、竞争差异，配有产品视觉和资料入口；从产品诞生讲到它最近可核实的进展。
 
-新增 **55 篇中美薪酬体系、福利、工作强度与晋升研究**：324 条带出处的薪酬或奖励观测，53 家有一地或两地数值、31 家覆盖中美两地（不必然是同岗），逐级拆分底薪、奖金、股权、总包与招聘报价，保留未披露的工时与平均晋升时间。
+新增 **67 篇中美薪酬体系、福利、工作强度与晋升研究**：334 条带出处的薪酬或奖励观测，55 家有一地或两地数值、31 家覆盖中美两地（不必然是同岗），逐级拆分底薪、奖金、股权、总包与招聘报价，保留未披露的工时与平均晋升时间。
 
-[薪酬总览与数据下载](compensation/README.md) · [CSV数据](compensation/data.csv) · [42组中美同职级工程师对照](compensation/same-role-benchmark.md) · [34条工时与晋升指标](compensation/work-and-promotion.md)
+[薪酬总览与数据下载](compensation/README.md) · [CSV数据](compensation/data.csv) · [42组中美同职级工程师对照](compensation/same-role-benchmark.md) · [36条工时、晋升及合同工资阶梯指标](compensation/work-and-promotion.md)
 
-新增 **55 篇企业文化、商业地位与员工发展研究**：将公司为何用人与价值观、员工福利、职级、晋升条件、实际工作风险及劳资争议结合分析，区分公开事实与待核实信息。
+新增 **67 篇企业文化、商业地位与员工发展研究**：将公司为何用人与价值观、员工福利、职级、晋升条件、实际工作风险及劳资争议结合分析，区分公开事实与待核实信息。
 
-[55 家公司的员工文化与晋升研究](culture/README.md) · [55 家公司图鉴（Logo、产品、时间点）](companies/README.md) · [335 项独立产品故事与最新进展](products/README.md) · [按生态位查找公司](atlas/README.md) · [全书大纲](outline.md) · [视频索引](videos.md) · [图片来源与许可](credits.md) · [怎样写好一家公司](#怎样写好一家公司) · [逐段审稿 Issues](reviews/README.md)
+[67 家公司的员工文化与晋升研究](culture/README.md) · [67 家公司图鉴（Logo、产品、时间点）](companies/README.md) · [375 项独立产品故事与最新进展](products/README.md) · [按生态位查找公司](atlas/README.md) · [全书大纲](outline.md) · [视频索引](videos.md) · [图片来源与许可](credits.md) · [怎样写好一家公司](#怎样写好一家公司) · [逐段审稿 Issues](reviews/README.md)
 
 每篇开头都能跳到「拳头产品与竞争对手」。想看一家企业怎样从对手留下的空隙里长大，可以从[谷歌的 16 项产品与业务](cases/02-google.md#拳头产品与竞争对手)读起，再看[微软怎样借整机厂扩张](cases/10-microsoft.md#拳头产品与竞争对手)和[苹果怎样让开发者进场](cases/03-apple.md#拳头产品与竞争对手)。
 
 ## 网页版 · 交互式图解阅读
 
-[企业、产品、图解、时间轴与数据的交互式网站](https://zgpeace.github.io/business-empires/)（GitHub Pages 启用并部署后访问） · [本地运行与自动发布说明](site/README.md)。源文档、原创 SVG 和 CSV 自动生成网页；支持筛选、图解放大、中美薪酬按同口径对照以及 SMART 学习工作表。
+[企业、产品、图解、时间轴与数据的交互式网站](https://zgpeace.github.io/business-empires/)（GitHub Pages 交互版） · [本地运行与自动发布说明](site/README.md)。源文档、原创 SVG 和 CSV 自动生成网页；支持筛选、图解放大、中美薪酬按同口径对照以及 SMART 学习工作表。
+
+## 工业革命以来的企业帝国历史地图
+
+[按时代阅读全部企业与后续建设清单](history/README.md) · 从蒸汽机到 AI，理解新技术如何变成大型组织，以及帝国为何拆分、衰落或重生。
+
+![工业革命后产业接力](images/industrial-timeline.svg)
+
+**第一批历史扩展：** 12 家新增企业、40 项独立产品与业务故事；新增4张拆分谱系与历史劳动实证专题图。所列公司是代表性研究与扩展清单，不是全球企业的穷尽统计。
 
 ## 先看图 · 一分钟理解一家企业
 
-[进入图解阅读室：55张企业机制图、10张数字推导图和4张AWS产品图](visuals/README.md)。每家公司先用一个具体问题和一张原创图展示最重要的交易关系、选择或风险，再讲人物与故事；公司档案、产品成长史、文化和薪酬研究保留在后面，以免打断主线。
+[进入图解阅读室：67张企业机制图、10张数字推导图和4张AWS产品图](visuals/README.md)。每家公司先用一个具体问题和一张原创图展示最重要的交易关系、选择或风险，再讲人物与故事；公司档案、产品成长史、文化和薪酬研究保留在后面，以免打断主线。
 
 ![麦当劳一份汉堡如何连接两本账](visuals/12-mcdonalds.svg)
 
-[汉堡背后的商业模式](cases/12-mcdonalds.md#图解开场) · [亚马逊商业飞轮](cases/01-amazon.md#图解开场) · [英伟达的三层能力](cases/51-nvidia.md#图解开场) · [全部55家图解](visuals/README.md)
+[汉堡背后的商业模式](cases/12-mcdonalds.md#图解开场) · [亚马逊商业飞轮](cases/01-amazon.md#图解开场) · [英伟达的三层能力](cases/51-nvidia.md#图解开场) · [全部67家图解](visuals/README.md)
 
 ## 产品图解 · 产品为什么会成为重量级业务
 
-[进入产品图解阅读室：85张产品决策与成长图＋10张专题图](product-visuals/README.md)。覆盖全部55家公司，具体解释每个产品在什么情境下诞生、取舍什么、经过哪些关键节点扩张，以及如何与替代方案比较。部分真实历史数字有新增官方证据；其余保留原有资料、数据口径与限制。
+[进入产品图解阅读室：125张产品决策与成长图＋10张专题图](product-visuals/README.md)。覆盖全部67家公司，具体解释每个产品在什么情境下诞生、取舍什么、经过哪些关键节点扩张，以及如何与替代方案比较。部分真实历史数字有新增官方证据；其余保留原有资料、数据口径与限制。
 
 ![Netflix 的即时观看目录与DVD目录对比](product-visuals/netflix-catalog.svg)
 
@@ -46,7 +54,7 @@
 
 ## 商业思维模型 · 把故事变成可复用的方法
 
-[六大商业模型阅读室：6篇专题、18张原创图解、58条带来源的公开观测](frameworks/README.md) · [55家公司对应表](frameworks/case-map.md) · [SMART决策工作表](frameworks/worksheet.md)。在增长、护城河、人才、资金与风险之间建立可查证的经营判断，不把模拟成本当成公司真实业绩。
+[六大商业模型阅读室：6篇专题、18张原创图解、58条带来源的公开观测](frameworks/README.md) · [67家公司对应表](frameworks/case-map.md) · [SMART决策工作表](frameworks/worksheet.md)。在增长、护城河、人才、资金与风险之间建立可查证的经营判断，不把模拟成本当成公司真实业绩。
 
 ![资本配置先保生存、再选增量项目](frameworks/figures/capital-waterfall.svg)
 
@@ -58,11 +66,11 @@
 - [EC2：把买机器改成开实例](products/01-amazon.md#p06)
 - [Lambda：把服务器再拆到一次函数执行](products/01-amazon.md#p08)
 - [亚马逊全部 28 项产品与业务（含 AWS 数据库、容器、芯片、AI）](products/01-amazon.md)
-- [查看 55 家公司的全部 335 项产品故事](products/README.md)
+- [查看 67 家公司的全部 375 项产品故事](products/README.md)
 
 ## 从员工视角读商业帝国
 
-- [55家公司薪酬与中美横向对照](compensation/README.md)：一线时薪、技术职级及奖金股票，另列福利、工时、晋升时间证据。
+- [67家公司薪酬与中美横向对照](compensation/README.md)：一线时薪、技术职级及奖金股票，另列福利、工时、晋升时间证据。
 
 - [星巴克：伙伴文化、Bean Stock、门店升职与美国/中国制度差异](culture/11-starbucks.md)
 - [沃尔玛](culture/32-walmart.md) 和 [Costco](culture/33-costco.md)：一线员工的工资、培养与晋升
@@ -70,7 +78,7 @@
 - [Netflix](culture/18-netflix.md) 和 [微软](culture/10-microsoft.md)：绩效、反馈与员工职业发展
 - [携程](culture/23-ctrip.md)：以随机试验检验混合办公和留任
 - [NVIDIA](culture/51-nvidia.md)、[OpenAI](culture/52-openai.md)、[Anthropic](culture/53-anthropic.md)：前沿技术岗位、人才成长与风险
-- [查看 55 家企业文化与晋升专题](culture/README.md)
+- [查看 67 家企业文化与晋升专题](culture/README.md)
 
 ## 专题 · 人工智能与算力
 
@@ -80,7 +88,7 @@
 
 ## 五十五家公司，八个观察角度
 
-[进入公司图鉴，快速对照 55 家公司的品牌、代表产品、创立时间和经营特点](companies/README.md)。
+[进入公司图鉴，快速对照 67 家公司的品牌、代表产品、创立时间和经营特点](companies/README.md)。
 
 ![商业全景图，按零售、数字入口、内容、消费、品牌、资金、交付和制造展示五十五家公司](atlas/map.svg)
 
@@ -177,6 +185,23 @@
 53. [Anthropic｜一个聊天助手，怎样走进程序员的终端？](cases/53-anthropic.md)
 54. [DeepMind｜赢下围棋比赛之后，谁来出下一道题？](cases/54-deepmind.md)
 55. [AMD｜第二家供应商，怎样让客户主动换掉第一家？](cases/55-amd.md)
+
+### 工业革命以来的产业帝国（第一批新增）
+
+[按历史时代阅读](history/README.md)
+
+56. [标准石油 Standard Oil｜为什么洛克菲勒先控制炼油而不是赌油井？](cases/56-standard-oil.md)
+57. [贝尔电话体系 Bell System / AT&T｜为什么电话不是卖出一部就结束？](cases/57-bell-system.md)
+58. [通用电气 General Electric｜一盏电灯怎样变成工业系统生意？](cases/58-general-electric.md)
+59. [福特汽车 Ford｜为什么便宜一辆车，比发明一辆车更难？](cases/59-ford.md)
+60. [博尔顿与瓦特 Boulton & Watt｜蒸汽机为什么不只是一项发明？](cases/60-boulton-watt.md)
+61. [杜邦 DuPont｜为什么一家制造化学品的企业愿意投资长期实验室？](cases/61-dupont.md)
+62. [西门子 Siemens｜从传一条电报到控制整座工厂，能力怎样复用？](cases/62-siemens.md)
+63. [宾夕法尼亚铁路 Pennsylvania Railroad｜铁路公司怎样成为全国性基础设施帝国，又为何破产？](cases/63-pennsylvania-railroad.md)
+64. [卡内基钢铁 / 美国钢铁 U.S. Steel｜钢铁为何成为铁路、城市和汽车的共同底座？](cases/64-us-steel.md)
+65. [通用汽车 General Motors｜为什么通用汽车不只造一种车？](cases/65-general-motors.md)
+66. [国际商业机器 IBM｜为什么IBM愿意赌上公司，把互不兼容的机器变成一个平台？](cases/66-ibm.md)
+67. [丰田汽车 Toyota｜为什么丰田不只是造汽车，还改变了工厂组织？](cases/67-toyota.md)
 
 ## 怎样写好一家公司
 

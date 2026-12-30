@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Smoke-test the real built site in Chromium, including responsive layouts."""
 import functools
+import json
 import os
 import shutil
 import threading
@@ -45,7 +46,12 @@ try:
         expect(page.locator("#cards .company-illustration").first).to_be_visible()
         page.locator("#clear-company").click()
         expect(page.locator("#company-q")).to_have_value("")
-        expect(page.locator("#results")).to_contain_text("55")
+        expect(page.locator("#results")).to_contain_text(str(len(json.loads((ROOT / "_site/assets/book.json").read_text())["companies"])))
+        page.select_option("#era", label="1760–1849 蒸汽与机械化")
+        expect(page.locator("#cards")).to_contain_text("博尔顿与瓦特")
+        page.select_option("#company-sort", "chronological")
+        expect(page.locator("#cards article").first).to_contain_text("博尔顿与瓦特")
+        page.locator("#clear-company").click()
         page.locator("#company-q").fill("AWS")
         page.locator("#cards a[href='#company/01-amazon']").first.click()
         expect(page.locator("h1")).to_contain_text("Amazon")

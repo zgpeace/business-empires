@@ -1,8 +1,8 @@
-# 55家公司 × 六种经营模型：读完一家公司之后读什么？
+# 67家公司 × 六种经营模型：读完一家公司之后读什么？
 
 [模型目录](README.md) · [公司案例](../README.md) · [生态位地图](../atlas/README.md)
 
-本索引给55家公司各选择两个具有教学价值的观察角度和一个具体检查问题。它不是客观企业分类、得分、排名、或公司声称的战略。部分问题针对历史失败、产品或一段业务，不是集团当前状态。沿链接回到原公司故事、产品、员工资料，再找能回答问题的证据。
+本索引给67家公司各选择两个具有教学价值的观察角度和一个具体检查问题。它不是客观企业分类、得分、排名、或公司声称的战略。部分问题针对历史失败、产品或一段业务，不是集团当前状态。沿链接回到原公司故事、产品、员工资料，再找能回答问题的证据。
 
 | 公司 | 首选模型 | 交叉模型 | 带着这个问题读 |
 | --- | --- | --- | --- |
@@ -61,3 +61,15 @@
 | [53 Anthropic](../cases/53-anthropic.md) | [护城河](03-moat.md) | [组织能力](04-organization.md) | Claude、Claude Code、MCP：开放接口与可靠工作流如何兼顾？ |
 | [54 DeepMind](../cases/54-deepmind.md) | [第二增长曲线](02-second-curve.md) | [组织能力](04-organization.md) | AlphaGo、AlphaFold到Gemini：研究成果怎样转化为可验收应用？ |
 | [55 AMD](../cases/55-amd.md) | [护城河](03-moat.md) | [第二增长曲线](02-second-curve.md) | EPYC、Instinct及ROCm：兼容和第二供应源怎样降低替换成本？ |
+| [56 标准石油 Standard Oil](../cases/56-standard-oil.md) | [护城河](03-moat.md) | [衰败与恢复](06-decline.md) | 为什么洛克菲勒先控制炼油而不是赌油井？ |
+| [57 贝尔电话体系 Bell System / AT&T](../cases/57-bell-system.md) | [商业飞轮](01-flywheel.md) | [护城河](03-moat.md) | 为什么电话不是卖出一部就结束？ |
+| [58 通用电气 General Electric](../cases/58-general-electric.md) | [第二增长曲线](02-second-curve.md) | [资本配置](05-capital.md) | 一盏电灯怎样变成工业系统生意？ |
+| [59 福特汽车 Ford](../cases/59-ford.md) | [组织能力](04-organization.md) | [护城河](03-moat.md) | 为什么便宜一辆车，比发明一辆车更难？ |
+| [60 博尔顿与瓦特 Boulton & Watt](../cases/60-boulton-watt.md) | [护城河](03-moat.md) | [组织能力](04-organization.md) | 蒸汽机为什么不只是一项发明？ |
+| [61 杜邦 DuPont](../cases/61-dupont.md) | [第二增长曲线](02-second-curve.md) | [组织能力](04-organization.md) | 为什么一家制造化学品的企业愿意投资长期实验室？ |
+| [62 西门子 Siemens](../cases/62-siemens.md) | [第二增长曲线](02-second-curve.md) | [组织能力](04-organization.md) | 从传一条电报到控制整座工厂，能力怎样复用？ |
+| [63 宾夕法尼亚铁路 Pennsylvania Railroad](../cases/63-pennsylvania-railroad.md) | [商业飞轮](01-flywheel.md) | [衰败与恢复](06-decline.md) | 铁路公司怎样成为全国性基础设施帝国，又为何破产？ |
+| [64 卡内基钢铁 / 美国钢铁 U.S. Steel](../cases/64-us-steel.md) | [资本配置](05-capital.md) | [衰败与恢复](06-decline.md) | 钢铁为何成为铁路、城市和汽车的共同底座？ |
+| [65 通用汽车 General Motors](../cases/65-general-motors.md) | [组织能力](04-organization.md) | [资本配置](05-capital.md) | 为什么通用汽车不只造一种车？ |
+| [66 国际商业机器 IBM](../cases/66-ibm.md) | [护城河](03-moat.md) | [第二增长曲线](02-second-curve.md) | 为什么IBM愿意赌上公司，把互不兼容的机器变成一个平台？ |
+| [67 丰田汽车 Toyota](../cases/67-toyota.md) | [组织能力](04-organization.md) | [第二增长曲线](02-second-curve.md) | 为什么丰田不只是造汽车，还改变了工厂组织？ |

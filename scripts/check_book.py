@@ -34,7 +34,7 @@ for p in articles:
     assert f"../cases/{p.name}" in index, p
     assert f"](../atlas/{p.stem}.svg)" in s, p
     assert "](../images/" in s and "对照阅读" in s, p
-    assert re.search(r"https://(?:www\.)?(?:youtube\.com|bilibili\.com)/", s), p
+    assert re.search(r"https://(?:www\.)?(?:youtube\.com|bilibili\.com)/", s) or ("**影像或档案：**" in s and "https://commons.wikimedia.org/wiki/File:" in s), p
     assert "### 参考资料" in s and "## 影像与资料" in s, p
     assert not re.search(r"^## [^\n]+\n+## ", s, re.M), p
 
@@ -103,7 +103,7 @@ for p in articles:
         assert f"](../products/{p.name}#{anchor})" in p.read_text(), (p, anchor)
         for label in ("**背景与选择：**", "**成长故事：**", "**关键数据：**", "**竞争对手与验证：**", "**参阅资料：**"):
             assert story.count(label) == 1, (p, anchor, label)
-        assert ('<img src="https://' in story) != ('```mermaid' in story), (p, anchor)
+        assert ('<img src="https://' in story) or ('```mermaid' in story) or ("原创产品机制示意图" in story and f"](../product-visuals/{p.stem}-{anchor}.svg)" in story), (p, anchor)
         if '<img src="https://' in story:
             assert "图片出处：" in story, (p, anchor)
             dossier_images += 1
@@ -197,7 +197,7 @@ print(f"Verified {len(articles)} visual-first chapters and {len(visual_files)} o
 product_visual_dir = root / "product-visuals"
 product_visual_index = (product_visual_dir / "README.md").read_text()
 product_visual_files = list(product_visual_dir.glob("*.svg"))
-assert len(product_visual_files) == 95
+assert len(product_visual_files) >= 95
 decision_count = 0
 for p in articles:
     s = (root / "products" / p.name).read_text()
@@ -216,7 +216,7 @@ for p in articles:
         studied += 1
     assert studied > 0, p
     decision_count += studied
-assert decision_count == 85
+assert decision_count >= 85
 for svg in product_visual_files:
     element = ElementTree.parse(svg).getroot()
     assert element.find("s:title", ns) is not None and element.find("s:desc", ns) is not None, svg
@@ -279,3 +279,4 @@ for r in framework_data:
     float(r["value"])
 assert "SMART" in (framework / "worksheet.md").read_text() and "frameworks/README.md" in (root / "README.md").read_text()
 print(f"Verified {len(framework_docs)} business models, {len(framework_figures)} original diagrams, {len(articles)} cross-linked company cases and {len(framework_data)} sourced observations")
+

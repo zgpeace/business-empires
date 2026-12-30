@@ -1,16 +1,16 @@
-# 重量级产品成长史 · 55 家公司 / 335 项产品与业务
+# 重量级产品成长史 · 67 家公司 / 375 项产品与业务
 
 [全书目录](../README.md) · [企业文化与员工发展](../culture/README.md) · [公司图鉴](../companies/README.md) · [生态位全景](../atlas/README.md)
 
-**从案例提炼方法：** [六种商业思维模型、55家公司对应表和SMART工作表](../frameworks/README.md)，以真实案例检验适用条件及反例。
+**从案例提炼方法：** [六种商业思维模型、67家公司对应表和SMART工作表](../frameworks/README.md)，以真实案例检验适用条件及反例。
 
 **跨企业对照：** [5篇专题、19张图解与真实数据](../comparisons/README.md)，对比云计算、AI、芯片、零售及成败路径。
 
 **资料核对截止：2026-12-30（北京时间）。** 原案例延续到最近有可靠公开证据的产品或经营节点；上市、预览、正式商用、交付、财务结果及未来计划分别标注。公司未公开的产品级营收、利润、市场份额不拿集团数据冒充。个别历史品牌无连续数据，明确记录可核实的最后节点与局限。
 
-[85项产品决策与成长图及10张专题图](../product-visuals/README.md)：覆盖55家公司，按真实需求、旧方案、新选择、扩张节点、数据与竞争边界阅读。原有335项产品的史实、图片和资料保留。
+[125项产品决策与成长图及10张专题图](../product-visuals/README.md)：覆盖67家公司，按真实需求、旧方案、新选择、扩张节点、数据与竞争边界阅读。原有335项及新增40项产品的史实、图片和资料保留。
 
-**335 项各自独立展开**：背景与选择、成长故事、关键数据、竞争对手与验证、产品或服务视觉资料及出处。原有公司时间线继续保留，逐产品入口直接跳至对应章节。历史业务、研究成果、失败项目和不同渠道按实际口径标明。图片为有出处的外链，少数难以取得合适照片的案例采用原创机制示意图；外部页面和图库可能变更。
+**375 项各自独立展开**：背景与选择、成长故事、关键数据、竞争对手与验证、产品或服务视觉资料及出处。原有公司时间线继续保留；历史档案照片和原创机制图并列，逐产品入口直接跳至对应章节。历史业务、研究成果、失败项目和不同渠道按实际口径标明。图片为有出处的外链，少数难以取得合适照片的案例采用原创机制示意图；外部页面和图库可能变更。
 
 每篇沿着真实需求、首版产品、产品化与扩张、规模证据和所遇限制展开；SMART（具体、可衡量、可实现、相关、有时限）是读者的复盘及试点验收框架，不是历史企业内部 KPI 的推定。
 
@@ -71,3 +71,15 @@
 | [Anthropic](../cases/53-anthropic.md#重量级产品成长史) | [7 项逐项详解](53-anthropic.md) | 从安全研发到企业可控的编码与分析助手 | 2026-12-21 Claude 产品与企业任务方向 | [核对资料](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) |
 | [DeepMind](../cases/54-deepmind.md#重量级产品成长史) | [6 项逐项详解](54-deepmind.md) | 从赢下一局棋到帮科学家提出可实验检验的假设 | 2026-12-10 激酶构象研究进展 | [核对资料](https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/) |
 | [AMD](../cases/55-amd.md#重量级产品成长史) | [8 项逐项详解](55-amd.md) | 近乎被夹在 PC 市场的芯片商，怎样用设计与平台重进数据中心 | 2026 Q3 CPU 与 AI 加速器共同发展 | [核对资料](https://ir.amd.com/news-events/press-releases/detail/1303/amd-reports-third-quarter-2026-financial-results) |
+| [标准石油 Standard Oil](../cases/56-standard-oil.md#重量级产品成长史) | [3 项逐项详解](56-standard-oil.md) | 为什么洛克菲勒先控制炼油而不是赌油井？ | 1911 原标准石油拆分为34家公司；2026核对历史主体边界 | [核对资料](https://civics.supremecourthistory.org/article/standard-oil-company-v-united-states/) |
+| [贝尔电话体系 Bell System / AT&T](../cases/57-bell-system.md#重量级产品成长史) | [4 项逐项详解](57-bell-system.md) | 为什么电话不是卖出一部就结束？ | 2026-10-21 现AT&T第三季度业绩（继承谱系，非原贝尔体系） | [核对资料](https://about.att.com/story/2026/3q-earnings.html) |
+| [通用电气 General Electric](../cases/58-general-electric.md#重量级产品成长史) | [4 项逐项详解](58-general-electric.md) | 一盏电灯怎样变成工业系统生意？ | 2026 Q3 GE Aerospace（独立航空公司，非旧集团） | [核对资料](https://www.geaerospace.com/news/investor-relations/ir-updates/ge-aerospace-releases-its-3q26-results) |
+| [福特汽车 Ford](../cases/59-ford.md#重量级产品成长史) | [4 项逐项详解](59-ford.md) | 为什么便宜一辆车，比发明一辆车更难？ | 2026-10-28 Q3财报与投资人会议；2025美国F-Series销量828,832辆 | [核对资料](https://www.shareholder.ford.com/events/event-details/2026/Ford-Motor-Company-Third-Quarter-2026-Earnings/default.aspx) |
+| [博尔顿与瓦特 Boulton & Watt](../cases/60-boulton-watt.md#重量级产品成长史) | [3 项逐项详解](60-boulton-watt.md) | 蒸汽机为什么不只是一项发明？ | 1800 原合伙期结束；2026核对科学博物馆档案 | [核对资料](https://collection.sciencemuseumgroup.org.uk/objects/co50950/model-boulton-and-watt-condensing-engine-c-1800) |
+| [杜邦 DuPont](../cases/61-dupont.md#重量级产品成长史) | [3 项逐项详解](61-dupont.md) | 为什么一家制造化学品的企业愿意投资长期实验室？ | 2026-11-03 Q3净销售19亿美元（现杜邦集团，Qnity已独立） | [核对资料](https://www.investors.dupont.com/news/news-details/2026/DuPont-Reports-Third-Quarter-2026-Results/default.aspx) |
+| [西门子 Siemens](../cases/62-siemens.md#重量级产品成长史) | [3 项逐项详解](62-siemens.md) | 从传一条电报到控制整座工厂，能力怎样复用？ | 2026-11-12 FY2026 Q4集团收入237亿欧元（集团季度口径） | [核对资料](https://press.siemens.com/global/en/pressrelease/earnings-release-and-financial-results-q4-fy-2026) |
+| [宾夕法尼亚铁路 Pennsylvania Railroad](../cases/63-pennsylvania-railroad.md#重量级产品成长史) | [3 项逐项详解](63-pennsylvania-railroad.md) | 铁路公司怎样成为全国性基础设施帝国，又为何破产？ | 1976 重组后Conrail开始运营；原PRR于1968结束独立经营 | [核对资料](https://conrail.com/wp-content/uploads/2021/04/Freight-Passenger-Presentation.pdf#page=5) |
+| [卡内基钢铁 / 美国钢铁 U.S. Steel](../cases/64-us-steel.md#重量级产品成长史) | [3 项逐项详解](64-us-steel.md) | 钢铁为何成为铁路、城市和汽车的共同底座？ | 2026-10-30 阿肯色DRI新设施破土动工（宣布投资，非投产） | [核对资料](https://www.ussteel.com/media/newsroom/-/blogs/u-s-steel-breaks-ground-on-1-9-billion-arkansas-direct-reduced-iron-production-plant) |
+| [通用汽车 General Motors](../cases/65-general-motors.md#重量级产品成长史) | [3 项逐项详解](65-general-motors.md) | 为什么通用汽车不只造一种车？ | 2026 Q3财报（2009年重整后的GM主体） | [核对资料](https://investor.gm.com/shareholders/quarterly-results) |
+| [国际商业机器 IBM](../cases/66-ibm.md#重量级产品成长史) | [4 项逐项详解](66-ibm.md) | 为什么IBM愿意赌上公司，把互不兼容的机器变成一个平台？ | 2026-10-21 Q3财报；软件和基础设施为增长驱动 | [核对资料](https://newsroom.ibm.com/2026-10-21-IBM-RELEASES-THIRD-QUARTER-RESULTS) |
+| [丰田汽车 Toyota](../cases/67-toyota.md#重量级产品成长史) | [3 项逐项详解](67-toyota.md) | 为什么丰田不只是造汽车，还改变了工厂组织？ | 2026-11 FY2027半年度财报（截至9月30日） | [核对资料](https://global.toyota/pages/global_toyota/ir/financial-results/2027_2q_summary_en.pdf) |
