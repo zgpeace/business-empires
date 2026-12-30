@@ -125,7 +125,7 @@
 
 ![S3：数据可以像包裹一样存取](../visuals/aws-s3.svg)
 
-**先读懂产品：** 2006 年约1 PB、400节点 → 2026年3月超过500万亿对象。 验证：读取延迟、权限、备份与迁出总成本；规模非SLA。 [资料：S3二十周年回顾](https://aws.amazon.com/blogs/aws/twenty-years-of-amazon-s3-and-building-whats-next/) · [放大图](../visuals/aws-s3.svg)。
+**先读懂产品：** 2006年约1 PB；2026年3月超500万亿对象（口径不同）。 验证：读取延迟、权限、备份与迁出总成本；规模非SLA。 [资料：S3二十周年回顾](https://aws.amazon.com/blogs/aws/twenty-years-of-amazon-s3-and-building-whats-next/) · [放大图](../visuals/aws-s3.svg)。
 
 <img src="https://d2908q01vomqb2.cloudfront.net/da4b9237bacccdf19c0760cab7aec4a8359010b0/2026/03/10/s3-illustration-2.png" alt="AWS S3 产品／服务的视觉参考" width="460">
 

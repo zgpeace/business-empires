@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 890" width="960" height="890" role="img" aria-labelledby="title desc" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><title id="title">S3：数据可以像包裹一样存取</title><desc id="desc">2006 年3月首发｜对象存储。上传：应用有一张照片 ， 给它一个对象名（Key）；存到桶中：数据＋元数据放进Bucket ， 通过API访问，不买硬盘；读取或处理：网站读取、备份、数据分析 ， 按容量和请求等计费。2006 年约1 PB、400节点 → 2026年3月超过500万亿对象。 验证：读取延迟、权限、备份与迁出总成本；规模非SLA。</desc><defs><marker id="arr" viewBox="0 0 10 10" refX="8.7" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#1D5A78"/></marker><marker id="arrStart" viewBox="0 0 10 10" refX="1.3" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M10 0 0 5 10 10z" fill="#1D5A78"/></marker></defs>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 890" width="960" height="890" role="img" aria-labelledby="title desc" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><title id="title">S3：数据可以像包裹一样存取</title><desc id="desc">2006 年3月首发｜对象存储。上传：应用有一张照片 ， 给它一个对象名（Key）；存到桶中：数据＋元数据放进Bucket ， 通过API访问，不买硬盘；读取或处理：网站读取、备份、数据分析 ， 按容量和请求等计费。2006年约1 PB；2026年3月超500万亿对象（口径不同）。 验证：读取延迟、权限、备份与迁出总成本；规模非SLA。</desc><defs><marker id="arr" viewBox="0 0 10 10" refX="8.7" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#1D5A78"/></marker><marker id="arrStart" viewBox="0 0 10 10" refX="1.3" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M10 0 0 5 10 10z" fill="#1D5A78"/></marker></defs>
 <rect x="1" y="1" width="958" height="888" rx="24" fill="#F8FAF8" stroke="#D3DFDC" stroke-width="2"/>
 <rect x="30" y="29" width="7" height="104" rx="3" fill="#1D5A78" stroke="none" stroke-width="2"/>
 <text x="54" y="71" font-size="40" fill="#162D38" font-weight="760" text-anchor="start">S3：数据可以像包裹一样存取</text>
@@ -25,6 +25,6 @@
 <path d="M480 459 L480 487" fill="none" stroke="#1D5A78" stroke-width="4.5" stroke-linecap="round" marker-end="url(#arr)"/>
 <rect x="29" y="687" width="902" height="174" rx="18" fill="#163C46" stroke="none" stroke-width="2"/>
 <rect x="48" y="706" width="5" height="31" rx="2" fill="#D77C3F" stroke="none" stroke-width="2"/>
-<text x="66" y="736" font-size="29" fill="#FFFFFF" font-weight="680" text-anchor="start">2006 年约1 PB、400节点 → 2026年3月超过500万亿对象。</text>
+<text x="66" y="736" font-size="29" fill="#FFFFFF" font-weight="680" text-anchor="start">2006年约1 PB；2026年3月超500万亿对象（口径不同）。</text>
 <text x="66" y="776" font-size="23" fill="#D8E9E5" font-weight="450" text-anchor="start">验证：读取延迟、权限、备份与迁出总成本；规模非SLA。</text>
 </svg>
