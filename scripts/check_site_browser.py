@@ -1,0 +1,92 @@
+#!/usr/bin/env python3
+"""Smoke-test the real built site in Chromium, including responsive layouts."""
+import functools
+import os
+import shutil
+import threading
+from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
+from pathlib import Path
+
+from playwright.sync_api import sync_playwright, expect
+
+ROOT = Path(__file__).resolve().parents[1]
+class QuietHandler(SimpleHTTPRequestHandler):
+    def log_message(self, *_args):
+        pass
+
+handler = functools.partial(QuietHandler, directory=str(ROOT / "_site"))
+server = ThreadingHTTPServer(("127.0.0.1", 0), handler)
+threading.Thread(target=server.serve_forever, daemon=True).start()
+base = f"http://127.0.0.1:{server.server_port}/"
+
+def isolate(page):
+    page.route("**/*", lambda r: r.continue_() if r.request.url.startswith(base) else r.abort())
+
+try:
+    with sync_playwright() as p:
+        path = os.environ.get("CHROME_BIN") or shutil.which("google-chrome")
+        options = {"executable_path": path} if path else {}
+        browser = p.chromium.launch(**options, args=["--no-sandbox"])
+        page = browser.new_page(viewport={"width": 1440, "height": 1000}, accept_downloads=True)
+        isolate(page)
+        errors = []
+        page.on("pageerror", lambda e: errors.append(str(e)))
+        page.goto(base)
+        expect(page.locator(".hero")).to_be_visible()
+        page.goto(base + "#companies")
+        page.locator("#company-q").fill("AWS")
+        expect(page.locator("#cards")).to_contain_text("Amazon")
+        page.locator("#cards a[href='#company/01-amazon']").first.click()
+        expect(page.locator("h1")).to_contain_text("Amazon")
+        page.goto(base + "#products/01-amazon")
+        page.locator("#product-q").fill("Lambda")
+        expect(page.locator("#cards")).to_contain_text("AWS Lambda")
+        page.locator("#cards a[href='products/01-amazon.html#p08']").first.click()
+        expect(page.locator("a[name='p08']")).to_be_attached()
+        page.locator("#mark-read").click()
+        page.goto(base + "#gallery")
+        page.locator("#gallery-company").select_option("01-amazon")
+        page.locator("#cards .visual-open").first.click()
+        expect(page.locator("#image-dialog")).to_be_visible()
+        page.locator("#close-image").click()
+        page.goto(base + "#timeline")
+        page.locator("#timeline-company").select_option("51-nvidia")
+        expect(page.locator(".panel h2")).to_contain_text("NVIDIA")
+        page.goto(base + "#topics")
+        expect(page.locator(".card")).to_have_count(11)
+        page.goto(base + "#data")
+        expect(page.locator(".barrow")).to_have_count(3)
+        page.locator("#chart").select_option("pay")
+        page.locator("#chart-market").select_option("cn")
+        expect(page.locator("#chart-result")).to_contain_text("中国大陆")
+        expect(page.locator(".barrow").first).to_be_visible()
+        page.locator("#dataset").select_option("pay")
+        page.locator("#ds-scope").select_option("cn")
+        page.locator("#data-q").fill("腾讯")
+        expect(page.locator("#table-result")).to_contain_text("Tencent")
+        page.goto(base + "#practice")
+        page.locator("#practice-problem").fill("验证客户的需求")
+        with page.expect_download() as d:
+            page.locator("#export-practice").click()
+        assert d.value.suggested_filename == "SMART-business-practice.md"
+        page.reload()
+        expect(page.locator("#practice-problem")).to_have_value("验证客户的需求")
+        assert not errors, errors
+
+        mobile = browser.new_page(viewport={"width":390,"height":844}, device_scale_factor=1,
+                                  is_mobile=True, has_touch=True)
+        isolate(mobile)
+        mobile.on("pageerror", lambda e: errors.append(str(e)))
+        for route, selector in [("home",".hero"), ("companies","#company-q"),
+                                ("products/01-amazon","#product-q"), ("gallery","#gallery-q"),
+                                ("timeline","#timeline-company"), ("topics",".card"),
+                                ("data","#dataset"), ("practice","#practice-problem")]:
+            mobile.goto(base + "#" + route)
+            expect(mobile.locator(selector).first).to_be_visible()
+            assert mobile.evaluate("document.documentElement.scrollWidth <= innerWidth + 1"), route
+        assert not errors, errors
+        browser.close()
+    print("PASS: desktop and mobile browser interactions, 8 mobile views, local SMART export and persistence.")
+finally:
+    server.shutdown()
+    server.server_close()

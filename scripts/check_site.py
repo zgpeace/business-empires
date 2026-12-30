@@ -1,0 +1,87 @@
+#!/usr/bin/env python3
+"""Check that the public website preserves the book's reading paths and data."""
+import argparse, csv, json, re
+from html.parser import HTMLParser
+from pathlib import Path
+from urllib.parse import unquote, urlsplit
+
+ROOT = Path(__file__).resolve().parents[1]
+parser = argparse.ArgumentParser()
+parser.add_argument("--partial", action="store_true", help="Only for an incomplete local preview.")
+args = parser.parse_args()
+OUT = ROOT / "_site"
+data = json.loads((OUT / "assets/book.json").read_text(encoding="utf-8"))
+
+class IDs(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.ids = set()
+    def handle_starttag(self, tag, attrs):
+        a = dict(attrs)
+        self.ids.update(a[k] for k in ("id", "name") if a.get(k))
+
+cache = {}
+def check_path(url):
+    u = urlsplit(url)
+    if u.scheme or u.netloc:
+        assert u.scheme in ("https", "http"), url
+        return
+    path = OUT / unquote(u.path)
+    assert path.is_file(), url
+    if u.fragment and path.suffix == ".html":
+        if path not in cache:
+            reader = IDs()
+            reader.feed(path.read_text(encoding="utf-8"))
+            cache[path] = reader.ids
+        assert unquote(u.fragment) in cache[path], url
+
+for name in ["index.html", ".nojekyll", "assets/app.js", "assets/article.js", "assets/styles.css"]:
+    check_path(name)
+
+assert len(data["companies"]) >= 55 and len(data["products"]) >= 335
+assert len(data["galleries"]) >= 201 and len(data["topics"]) >= 11
+assert len({c["slug"] for c in data["companies"]}) == len(data["companies"])
+assert len({p["article"] for p in data["products"]}) == len(data["products"])
+assert len({g["src"] for g in data["galleries"]}) == len(data["galleries"])
+for c in data["companies"]:
+    for folder in ["cases", "products", "culture", "compensation"]:
+        if not args.partial or folder in ("cases", "products"):
+            check_path(f"{folder}/{c['slug']}.html")
+    check_path(c["diagram"])
+    check_path(c["timeline"])
+    if c["logo"] and not args.partial:
+        check_path(c["logo"])
+    assert len(c["stages"]) >= 3, c["slug"]
+    assert c["productCount"] == sum(p["slug"] == c["slug"] for p in data["products"])
+    for m in c["models"]:
+        check_path(m["path"])
+    assert c["latestSource"].startswith("https://"), c["slug"]
+for p in data["products"]:
+    check_path(p["article"])
+    if p["diagram"]:
+        check_path(p["diagram"])
+for g in data["galleries"]:
+    check_path(g["src"])
+    check_path(g["path"])
+for t in data["topics"]:
+    check_path(t["path"])
+    for f in t["figures"]:
+        check_path(f["src"])
+for key,rel in {"industry":"comparisons/data.csv","models":"frameworks/data.csv",
+                "pay":"compensation/data.csv","career":"compensation/career-metrics.csv"}.items():
+    check_path(rel)
+    with (OUT / rel).open(encoding="utf-8-sig", newline="") as f:
+        assert data["datasets"][key] == list(csv.DictReader(f)), rel
+    assert all(row["url"].startswith(("https://", "http://")) for row in data["datasets"][key]), rel
+
+# All current Mermaid flowcharts must also have visual, local assets.
+generated = list((OUT / "assets/diagrams").glob("*.svg"))
+assert len(generated) >= 22, "Original flowcharts were not rendered"
+for p in OUT.rglob("*.html"):
+    for src in re.findall(r'src="([^"]*assets/diagrams/[^"]+\.svg)"',p.read_text(encoding="utf-8")):
+        assert (p.parent / src).is_file(), (p, src)
+
+# Site-specific key product destinations should remain independently navigable.
+for product in ("AWS S3", "AWS EC2", "AWS Lambda"):
+    assert any(p["name"] == product for p in data["products"]), product
+print(f"PASS: {len(data['companies'])} companies, {len(data['products'])} product anchors, {len(data['galleries'])} visual links, 4 unchanged CSV datasets.")

@@ -1,0 +1,232 @@
+#!/usr/bin/env python3
+"""Build the public visual edition from the book's canonical Markdown and CSV.
+
+No external runtime requests or copies of external product imagery. Pandoc is
+only a build dependency; the deployed website is static and works under a
+GitHub project subpath as well as at the root of a local web server.
+"""
+from __future__ import annotations
+import argparse, csv, hashlib, html, json, os, re, shutil, subprocess
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+from urllib.parse import urlsplit, unquote
+
+ROOT = Path(__file__).resolve().parents[1]
+REPO = "https://github.com/zgpeace/business-empires/blob/main/"
+DIRS = ("cases", "products", "culture", "compensation", "companies", "atlas",
+        "visuals", "product-visuals", "comparisons", "frameworks", "images", "logos", "reviews", "site")
+ASSETS = {".svg", ".png", ".jpg", ".jpeg", ".webp", ".gif", ".csv", ".txt", ".pdf"}
+CATEGORIES = {"1":"零售与货架", "2":"数字入口与模型", "3":"内容与游戏", "4":"日常消费",
+              "5":"设计与品牌", "6":"资金与信任", "7":"出行与交付", "8":"工程与制造"}
+
+def read(p): return (ROOT / p).read_text(encoding="utf-8-sig")
+def cells(line): return [v.strip() for v in re.split(r"(?<!\\)\|", line.strip().strip("|"))]
+def rows(p): return [cells(l) for l in read(p).splitlines() if l.startswith("| ")]
+def first_link(s):
+    m = re.search(r"\[([^\]]+)\]\(([^)]+)\)", s)
+    return (m.group(1), html.unescape(m.group(2))) if m else ("", "")
+def clean(s):
+    s = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", s)
+    return html.unescape(re.sub(r"<[^>]*>", "", s).replace("**", "").replace("\\|","|")).strip()
+def slug_for(s):
+    m = re.search(r"(?:cases|products|culture|compensation)/([\d]{2}-[\w-]+)\.md", s)
+    return m.group(1) if m else ""
+def img_src(s):
+    m = re.search(r'<img\s+[^>]*src="([^"]+)"', s, re.I)
+    return html.unescape(m.group(1)) if m else ""
+def asset(s):
+    return s[3:] if s.startswith("../") else s
+def dataset(p):
+    with (ROOT/p).open(encoding="utf-8-sig", newline="") as f: return list(csv.DictReader(f))
+
+def build_data():
+    companies = {}
+    for line in read("atlas/routes.txt").splitlines():
+        if not line.strip(): continue
+        slug, cat, opportunity, position, *stages = line.split("|")
+        companies[slug] = dict(slug=slug, category=CATEGORIES[cat], categoryId=cat,
+                               opportunity=opportunity, position=position, stages=stages,
+                               diagram=f"visuals/{slug}.svg", timeline=f"atlas/{slug}.svg")
+    for r in rows("companies/README.md"):
+        if len(r)<5 or not (slug:=slug_for(r[1])): continue
+        label = first_link(r[1])[0]
+        parts = r[1].split("<br>")
+        place = clean(parts[-1]).split("｜",1)[0]
+        companies[slug].update(name=label, origin=place, founded=clean(r[2]),
+                               sector=clean(parts[-1]), logo=asset(img_src(r[0])),
+                               photo=asset(img_src(r[3])), photoSource=first_link(r[3])[1],
+                               photoLabel=first_link(r[3])[0], highlight=clean(r[4]))
+    for r in rows("frameworks/case-map.md"):
+        if len(r)<4 or not (slug:=slug_for(r[0])): continue
+        companies[slug].update(models=[dict(label=first_link(x)[0], path="frameworks/"+first_link(x)[1].replace(".md",".html")) for x in r[1:3]], question=clean(r[3]))
+    for r in rows("products/README.md"):
+        if len(r)<5 or not (slug:=slug_for(r[0])): continue
+        companies[slug].update(productStory=clean(r[2]), latest=clean(r[3]), latestSource=first_link(r[4])[1])
+    products=[]
+    for slug,c in sorted(companies.items()):
+        text=read(f"products/{slug}.md")
+        sections=re.split(r'<a name="(p\d+)"></a>', text)
+        for anchor,section in zip(sections[1::2], sections[2::2]):
+            h=re.search(r"^##\s+\d+\s*·\s*(.+)$",section,re.M)
+            if not h: raise ValueError(f"Missing product heading: {slug}#{anchor}")
+            name=clean(h.group(1))
+            background=re.search(r"\*\*背景与选择：\*\*\s*([^\n]+)",section)
+            key=re.search(r"\*\*关键数据：\*\*\s*([^\n]+)",section)
+            diagram=re.search(r"!\[[^\]]+\]\(\.\./((?:product-visuals|visuals)/[^)]+\.svg)\)",section)
+            products.append(dict(slug=slug, anchor=anchor, name=name, company=c["name"],
+                category=c["category"], background=clean(background.group(1)) if background else "",
+                evidence=clean(key.group(1)) if key else "", diagram=diagram.group(1) if diagram else "",
+                photo=asset(img_src(section)), article=f"products/{slug}.html#{anchor}"))
+        c["productCount"]=sum(p["slug"]==slug for p in products)
+        case=read(f"cases/{slug}.md")
+        c["title"]=case.splitlines()[0].lstrip("# ").strip()
+        if not all(c.get(k) for k in ("name","models","latest","productCount")):
+            raise ValueError(f"Missing company index fields: {slug}")
+    topics=[]
+    for group in ("comparisons","frameworks"):
+        for p in sorted((ROOT/group).glob("0[1-9]-*.md")):
+            s=p.read_text(encoding="utf-8")
+            figs=[dict(label=clean(a),src=f"{group}/{b}") for a,b in re.findall(r"!\[([^\]]+)\]\((figures/[^)]+\.svg)\)",s)]
+            topics.append(dict(group=group, title=s.splitlines()[0].lstrip("# "), path=f"{group}/{p.stem}.html", figures=figs))
+    galleries=[]
+    for c in sorted(companies.values(),key=lambda x:x["slug"]):
+        galleries.append(dict(title=c["title"],src=c["diagram"],path=f"cases/{c['slug']}.html#图解开场",kind="企业机制",slug=c["slug"]))
+    for p in products:
+        if p["diagram"]:
+            galleries.append(dict(title=p["company"]+" · "+p["name"],src=p["diagram"],path=p["article"],kind="产品决策",slug=p["slug"]))
+    for t in topics:
+        for f in t["figures"]:
+            galleries.append(dict(title=f["label"],src=f["src"],path=t["path"],kind="产业比较" if t["group"]=="comparisons" else "商业模型",slug=""))
+    # Include other numerical/AWS diagrams from the two canonical indices without duplicates.
+    seen={g["src"] for g in galleries}
+    for folder in ("visuals","product-visuals"):
+        for label,name in re.findall(r"\[([^\]]+)\]\(([^)/]+\.svg)\)",read(f"{folder}/README.md")):
+            path=f"{folder}/{name}"
+            if path not in seen:
+                galleries.append(dict(title=clean(label),src=path,path=f"{folder}/README.html",kind="其他图解",slug=""))
+                seen.add(path)
+    datasets={key:dataset(p) for key,p in (
+        ("industry","comparisons/data.csv"),("models","frameworks/data.csv"),
+        ("pay","compensation/data.csv"),("career","compensation/career-metrics.csv"))}
+    return dict(companies=sorted(companies.values(),key=lambda x:x["slug"]),products=products,
+                topics=topics, galleries=galleries, datasets=datasets,
+                categories=list(CATEGORIES.values()), stats=dict(companies=len(companies),
+                    products=len(products),figures=len(galleries),topics=len(topics),
+                    pay=len(datasets["pay"]),industry=len(datasets["industry"]),
+                    models=len(datasets["models"]),career=len(datasets["career"])))
+
+def nav(base):
+    return f'<header class="topbar"><div class="navwrap"><a class="brand" href="{base}index.html"><span class="brandmark">图</span> 图解商业帝国</a><nav aria-label="主导航"><a href="{base}index.html#companies">企业</a><a href="{base}index.html#products">产品</a><a href="{base}index.html#gallery">图解</a><a href="{base}index.html#topics">专题</a><a href="{base}index.html#data">数据</a></nav><a class="github" href="https://github.com/zgpeace/business-empires">GitHub ↗</a></div></header>'
+
+def rewrite_link(href,rel,mdset,assetset):
+    split=urlsplit(html.unescape(href))
+    if split.scheme or href.startswith(("//","#")) or not split.path: return href
+    resolved=os.path.normpath(str(Path(rel).parent / unquote(split.path))).replace(os.sep,"/")
+    if resolved in mdset:
+        return html.escape(split.path[:-3]+".html"+("?" + split.query if split.query else "")+("#"+split.fragment if split.fragment else ""),quote=True)
+    if resolved in assetset or resolved=="index.html": return href
+    if resolved.startswith("../"): return href
+    # Original public repo remains the source for unsupported/noncopied file types.
+    return html.escape(REPO+resolved+("#"+split.fragment if split.fragment else ""),quote=True)
+
+def render_mermaid(text,rel,out):
+    """Render the book's simple Mermaid flowcharts locally; preserve source for other syntax."""
+    node = r'([A-Za-z][A-Za-z0-9_]*)(?:\[([^\]]*)\]|\{([^}]*)\})?'
+    pattern = re.compile(r'^\s*'+node+r'\s*(-->|---|-\.->|-\.(.*?)\.->)\s*(?:\|([^|]+)\|\s*)?'+node+r'\s*$')
+    q = lambda x: json.dumps(x.strip('"'),ensure_ascii=False)
+    def render(m):
+        code=m.group(1)
+        lines=code.strip().splitlines()
+        if not lines or not re.fullmatch(r'flowchart (LR|TD|TB)',lines[0].strip()):
+            return m.group(0)
+        direction="LR" if lines[0].strip().endswith("LR") else "TB"
+        nodes={}; edges=[]
+        for line in lines[1:]:
+            if not line.strip():continue
+            x=pattern.fullmatch(line)
+            if not x:return m.group(0)
+            a,al,ad,kind,dashed,label,b,bl,bd=x.groups()
+            for ident,label1,decision in ((a,al,ad),(b,bl,bd)):
+                if label1 is not None or decision is not None:
+                    nodes[ident]=(label1 if label1 is not None else decision,decision is not None)
+                elif ident not in nodes:nodes[ident]=(ident,False)
+            attrs=[]
+            if kind!="-->":
+                if kind=="---":attrs.append("arrowhead=none")
+                else:attrs.append("style=dashed")
+            if label or dashed:attrs.append("label="+q(label or dashed))
+            edges.append(q(a)+" -> "+q(b)+" ["+",".join(attrs)+"];")
+        dot=['digraph G {','graph [rankdir='+direction+', bgcolor="transparent", pad="0.15", nodesep="0.4", ranksep="0.55"];',
+            'node [shape=box, style="rounded,filled", fillcolor="#edf5ef", color="#83a79a", fontcolor="#162c38", fontname="Noto Sans CJK SC", fontsize=12, margin="0.18,0.12"];',
+            'edge [color="#176d5e", fontcolor="#345b53", fontname="Noto Sans CJK SC", fontsize=10, arrowsize=0.8];']
+        for ident,(label,decision) in nodes.items():
+            dot.append(q(ident)+' [label='+q(label)+(', shape=diamond, fillcolor="#fff1db"' if decision else '')+'];')
+        dot.extend(edges);dot.append('}')
+        # Hash the source, so generated graphs are deterministic and concurrent builds safe.
+        path="assets/diagrams/"+hashlib.sha256(code.encode()).hexdigest()[:20]+".svg"
+        dest=out/path
+        dest.parent.mkdir(parents=True,exist_ok=True)
+        svg=subprocess.run(["dot","-Tsvg"],input="\n".join(dot),text=True,capture_output=True,check=True).stdout
+        dest.write_text(svg,encoding="utf-8")
+        base="../"*len(Path(rel).parent.parts)
+        return '\n<figure class="rendered-flowchart"><img src="'+base+path+'" alt="原文流程图；详细关系请查看下方源码"><figcaption>原文流程图 · 点击图片放大</figcaption><details><summary>查看原始 Mermaid 源码</summary><pre>'+html.escape(code)+'</pre></details></figure>\n'
+    return re.sub(r'^```mermaid\s*\n(.*?)\n```\s*$',render,text,flags=re.M|re.S)
+
+def article(p,out,mdset,assetset):
+    rel=p.relative_to(ROOT).as_posix()
+    text=p.read_text(encoding="utf-8-sig")
+    title=text.splitlines()[0].lstrip("# ").strip() if text.strip() else p.stem
+    for tag in re.findall(r"<\s*([a-zA-Z][\w-]*)\b",text):
+        if tag.lower() in {"script","iframe","object","embed"}: raise ValueError(f"Unsafe raw tag in {rel}")
+    text=render_mermaid(text,rel,out)
+    body=subprocess.run(["pandoc","--from=gfm+raw_html","--to=html5","--wrap=none"],input=text,text=True,capture_output=True,check=True).stdout
+    body=re.sub(r'href="([^"]+)"',lambda m:'href="'+rewrite_link(m.group(1),rel,mdset,assetset)+'"',body)
+    body=re.sub(r"<img\b(?![^>]*\bloading=)",'<img loading="lazy" decoding="async"',body)
+    base="../"*len(Path(rel).parent.parts)
+    toc=[]
+    for m in re.finditer(r'<h2\s+id="([^"]+)"[^>]*>(.*?)</h2>',body,re.S):
+        toc.append(f'<a href="#{m.group(1)}">{html.escape(html.unescape(re.sub("<[^>]*>","",m.group(2))))}</a>')
+    toc_html='<nav class="article-toc" aria-label="章节导航"><strong>本篇目录</strong>'+''.join(toc)+'</nav>' if toc else ""
+    slug=p.stem
+    quick=""
+    if re.fullmatch(r"\d{2}-[\w-]+",slug) and p.parent.name in {"cases","products","culture","compensation"}:
+        quick='<div class="quicklinks">'+''.join(f'<a{" aria-current=\"page\"" if p.parent.name==folder else ""} href="{base}{folder}/{slug}.html">{label}</a>' for folder,label in (("cases","企业故事"),("products","产品成长史"),("culture","员工文化"),("compensation","薪酬与晋升")))+f'<a href="{base}index.html#timeline/{slug}">时间轴</a></div>'
+    page=f'''<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{html.escape(title)} · 图解商业帝国</title><link rel="stylesheet" href="{base}assets/styles.css"><script defer src="{base}assets/article.js"></script></head><body>{nav(base)}<main class="article-shell"><div class="article-toolbar"><a href="{base}index.html#companies">← 返回企业图鉴</a><button id="mark-read" data-path="{html.escape(rel)}">标为已读</button><a href="{REPO}{rel}">原始 Markdown ↗</a></div>{quick}<div class="article-layout"><article class="prose">{body}</article>{toc_html}</div></main><footer class="footer">图解商业帝国 · 案例与公开证据 · <a href="{base}index.html">探索全书</a></footer><dialog id="image-dialog"><button aria-label="关闭放大图">关闭</button><img alt=""></dialog></body></html>'''
+    dest=out/Path(rel).with_suffix(".html")
+    dest.parent.mkdir(parents=True,exist_ok=True);dest.write_text(page,encoding="utf-8")
+    return rel
+
+def main():
+    parser=argparse.ArgumentParser();parser.add_argument("--output",default="_site");parser.add_argument("--partial",action="store_true",help="Local preview with a partial repository; production must be strict.");args=parser.parse_args()
+    out=(ROOT/args.output).resolve()
+    if out==ROOT or ROOT not in out.parents or out.name.startswith("."): raise ValueError("Output must be a non-hidden child of repository")
+    if out.exists(): shutil.rmtree(out)
+    out.mkdir()
+    data=build_data()
+    (out/"assets").mkdir()
+    for f in ("styles.css","app.js","article.js"): shutil.copyfile(ROOT/"site"/f,out/"assets"/f)
+    shutil.copyfile(ROOT/"site/index.html",out/"index.html")
+    (out/"assets/book.json").write_text(json.dumps(data,ensure_ascii=False,separators=(",",":")),encoding="utf-8")
+    (out/".nojekyll").touch()
+    files=list(ROOT.glob("*.md"))
+    assets=[]
+    for folder in DIRS:
+        directory=ROOT/folder
+        if not directory.exists(): continue
+        files.extend(p for p in directory.rglob("*.md") if p.is_file())
+        assets.extend(p for p in directory.rglob("*") if p.is_file() and p.suffix.lower() in ASSETS)
+    mdset={p.relative_to(ROOT).as_posix() for p in files}
+    assetset={p.relative_to(ROOT).as_posix() for p in assets}
+    for p in assets:
+        dest=out/p.relative_to(ROOT);dest.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(p,dest)
+    with ThreadPoolExecutor(max_workers=4) as pool: list(pool.map(lambda p:article(p,out,mdset,assetset),files))
+    if not args.partial:
+        assert len(data["companies"])>=55 and len(data["products"])>=335
+        for c in data["companies"]:
+            for folder in ("cases","products","culture","compensation"):
+                assert (out/f"{folder}/{c['slug']}.html").is_file(), (c["slug"],folder)
+            for key in ("diagram","timeline"): assert (out/c[key]).is_file(),c[key]
+        for g in data["galleries"]: assert (out/g["src"]).is_file(),g
+    print(f"Built {len(files)} HTML articles, {len(assets)} local assets; index: {data['stats']}")
+
+if __name__=="__main__": main()
