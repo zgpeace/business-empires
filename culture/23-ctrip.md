@@ -40,6 +40,8 @@
 
 详见[携程薪酬专题](../compensation/23-ctrip.md)：本轮整理 3 条可追溯的工资/薪酬观测，按国家、岗位、职级及口径分开；同时核对投保、排班、福利与平均晋升时间。缺失的薪资、工时与晋升年限不作假设。
 
+进一步的数据与证据见[本公司薪酬专题](../compensation/23-ctrip.md)及[工作强度、晋升证据专题](../compensation/work-and-promotion.md)。
+
 ## 参考资料
 
 - [可持續發展報告 2025](https://investors.trip.com/static-files/b3e95f44-77fb-4d73-8577-ef8c47c2fddd#page=25)

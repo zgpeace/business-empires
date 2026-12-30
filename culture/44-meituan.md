@@ -40,6 +40,8 @@
 
 详见[美团薪酬专题](../compensation/44-meituan.md)：本轮整理 3 条可追溯的工资/薪酬观测，按国家、岗位、职级及口径分开；同时核对投保、排班、福利与平均晋升时间。缺失的薪资、工时与晋升年限不作假设。
 
+进一步的数据与证据见[本公司薪酬专题](../compensation/44-meituan.md)及[工作强度、晋升证据专题](../compensation/work-and-promotion.md)。
+
 ## 参考资料
 
 - [123 美团 2025 年度报告](https://static.cninfo.com.cn/finalpage/2026-04-24/1225174802.PDF#page=124)

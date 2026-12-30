@@ -36,6 +36,20 @@ AMD MTS 是公开样本标签 L7；上海 MTS 源FAQ 直接提供人民币三项
 
 **读表规则：** 美元为 USD、人民币为 CNY；中国样本中源网页以美元表示者特别标出，不把它们认作美国岗位。空白“—”表示未披露，不等于0；0仅是源样本披露值，非制度保证。年化TC将股权按年平均；首年TC将第一年归属股票和签约奖金计入，来源也可能混合在职员工年度实际与新人首年报价。报价区间是招聘或样本，不等于当前平均或薪级。仅算术年化列按月薪×12（明确标13/14薪的依对应月数）或美国时薪×2,080个带薪小时，未含未披露的奖金/股票，不表示每年实际所得。不能把不同工作量或岗位直接排序。
 
+## 第二轮细化数据：分项薪酬与新岗位
+
+以下新增 7 条独立来源快照；旧版观测留档，不把不同快照均值平均。中国样本的源显示USD与人民币分开。空白不是0；招聘是范围而非实际平均。详见[同岗中美对照](same-role-benchmark.md)。
+
+| 地区／职级 | Base | Bonus | Stock | TC | 原文其他报价 | 单位 | 口径、来源及限制 |
+| --- | ---: | ---: | ---: | ---: | --- | --- | --- | --- |
+| 中国 · L5（中国大陆） | 41,600 | 1,200 | 8,800 | 51,700 | — | USD/年 | 年化TC·职级均值（表内取整）；同一职级汇总表原始显示；K单位换为整数，存在舍入误差。中国大陆样本、表内原始币种为美元；未作汇率换算。 [来源](https://www.levels.fyi/companies/amd/salaries/software-engineer/locations/china) |
+| 中国 · L6（中国大陆） | 61,400 | 1,300 | 20,900 | 83,600 | — | USD/年 | 年化TC·职级均值（表内取整）；同一职级汇总表原始显示；K单位换为整数，存在舍入误差。中国大陆样本、表内原始币种为美元；未作汇率换算。 [来源](https://www.levels.fyi/companies/amd/salaries/software-engineer/locations/china) |
+| 中国 · L7（中国大陆） | 70,300 | 4,800 | 25,000 | 100,000 | — | USD/年 | 年化TC·职级均值（表内取整）；同一职级汇总表原始显示；K单位换为整数，存在舍入误差。中国大陆样本、表内原始币种为美元；未作汇率换算。 [来源](https://www.levels.fyi/companies/amd/salaries/software-engineer/locations/china) |
+| 中国 · L8（中国大陆） | 115,000 | 18,500 | 38,400 | 172,000 | — | USD/年 | 年化TC·职级均值（表内取整）；同一职级汇总表原始显示；K单位换为整数，存在舍入误差。中国大陆样本、表内原始币种为美元；未作汇率换算。 [来源](https://www.levels.fyi/companies/amd/salaries/software-engineer/locations/china) |
+| 中国 · L5（中国大陆） | — | — | — | 348,824 | — | CNY/年 | 年化TC·职级均值；2026-08-03更新；源摘要人民币均值，和美元分项不同币种，不混加。 [来源](https://www.levels.fyi/companies/amd/salaries/software-engineer/locations/china) |
+| 中国 · L6（中国大陆） | — | — | — | 564,018 | — | CNY/年 | 年化TC·职级均值；2026-08-03更新；源摘要人民币均值，和美元分项不同币种，不混加。 [来源](https://www.levels.fyi/companies/amd/salaries/software-engineer/locations/china) |
+| 中国 · L7（中国大陆） | — | — | — | 676,082 | — | CNY/年 | 年化TC·职级均值；2026-08-03更新；源摘要人民币均值，和美元分项不同币种，不混加。 [来源](https://www.levels.fyi/companies/amd/salaries/software-engineer/locations/china) |
+
 ## 福利、奖金及股票
 
 2025公司记录244,297小时员工培训、23%员工参加职业/技能相关讲师培训（公司披露口径，并非每人培训时长或晋升率）。地区薪资、股权和福利按合同。

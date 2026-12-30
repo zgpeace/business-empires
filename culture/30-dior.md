@@ -40,6 +40,8 @@ LVMH Métiers d’Excellence 培养项目及公开实习提供工艺学习；具
 
 详见[迪奥薪酬专题](../compensation/30-dior.md)：本轮整理 1 条可追溯的工资/薪酬观测，按国家、岗位、职级及口径分开；同时核对投保、排班、福利与平均晋升时间。缺失的薪资、工时与晋升年限不作假设。
 
+进一步的数据与证据见[本公司薪酬专题](../compensation/30-dior.md)。
+
 ## 参考资料
 
 - [Sales Consultant - Christian Dior Couture - CDC14656 - LVMH](https://www.lvmh.com/en/join-us/our-job-offers/CDC14656)

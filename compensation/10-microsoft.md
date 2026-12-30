@@ -52,6 +52,15 @@
 
 **读表规则：** 美元为 USD、人民币为 CNY；中国样本中源网页以美元表示者特别标出，不把它们认作美国岗位。空白“—”表示未披露，不等于0；0仅是源样本披露值，非制度保证。年化TC将股权按年平均；首年TC将第一年归属股票和签约奖金计入，来源也可能混合在职员工年度实际与新人首年报价。报价区间是招聘或样本，不等于当前平均或薪级。仅算术年化列按月薪×12（明确标13/14薪的依对应月数）或美国时薪×2,080个带薪小时，未含未披露的奖金/股票，不表示每年实际所得。不能把不同工作量或岗位直接排序。
 
+## 第二轮细化数据：分项薪酬与新岗位
+
+以下新增 2 条独立来源快照；旧版观测留档，不把不同快照均值平均。中国样本的源显示USD与人民币分开。空白不是0；招聘是范围而非实际平均。详见[同岗中美对照](same-role-benchmark.md)。
+
+| 地区／职级 | Base | Bonus | Stock | TC | 原文其他报价 | 单位 | 口径、来源及限制 |
+| --- | ---: | ---: | ---: | ---: | --- | --- | --- | --- |
+| 美国 · 64（美国） | 205,035 | 32,298 | 61,216 | 298,549 | — | USD/年 | 年化TC·职级均值；单职级来源快照；匿名样本均值，不是官方薪档。 [来源](https://www.levels.fyi/companies/microsoft/salaries/software-engineer/levels/64/locations/united-states) |
+| 中国 · Senior SDE（63–64未明确细分）（中国大陆） | 93,882 | 6,212 | 20,452 | 120,546 | — | USD/年 | 年化TC·职级均值；中国页面按Senior SDE标签；不擅自归入63或64单级。 [来源](https://www.levels.fyi/companies/microsoft/salaries/software-engineer/levels/senior-sde/locations/china) |
+
 ## 福利、奖金及股票
 
 各地提供医疗、带薪休假、育儿支持、薪酬奖金和股权（条件不同），公司公开持续反馈、Connect 与经理一对一发展讨论。
@@ -77,6 +86,14 @@ Reuters 2025-07 报道微软计划削减约 4% 岗位，说明 AI 投入和成�
 ### 平均晋升实际耗时
 
 **美国：未核实分职级平均实际晋升耗时。中国大陆：未核实分职级平均实际晋升耗时。** 任职年限、招录要求、培训长度、晋升准备时间、内部招聘比例均不同于 actual time-to-promotion，不能以1–3年等惯例补齐。
+
+### 新增结构化职业证据
+
+- **国别未明 · 2026-12核对 · 自报日工时≤8小时：54 %。** Comparably自选受访者；国别、岗位、该问题样本量与调查期未明；NVIDIA 43%=≤7小时9%+8小时34%；不作国别或公司全员排名。 [来源](https://www.comparably.com/uk-UK/companies/microsoft)
+- **国别未明 · 2026-12核对 · 自报日工时>12小时：8 %。** Comparably自选受访者；国别、岗位、该问题样本量与调查期未明，不能代表实际全员平均。 [来源](https://www.comparably.com/uk-UK/companies/microsoft)
+- **美国 · 2026-12核对 · 办公地点自报日工时：8 小时/天。** Comparably洛杉矶办公地点自选评价；平台总结，问卷级样本/日期未明；不是全球平均。 [来源](https://www.comparably.com/companies/microsoft/culture/los-angeles)
+
+[全部公司的工时与晋升证据](work-and-promotion.md) · [职业证据CSV](career-metrics.csv)。
 
 ## SMART 求职核验与横向对照
 

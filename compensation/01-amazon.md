@@ -6,7 +6,7 @@
 
 ## 薪酬机制与商业逻辑
 
-AWS 与 Amazon 零售/物流在同一集团，但 Levels.fyi 软件工程师样本不专指 AWS。四年股权常见归属比例5%、15%、45%、35%；前两年现金签约补偿要逐年核实。不要将仓库起薪与工程总包比较。
+AWS 与 Amazon 零售/物流在同一集团，但 Levels.fyi 软件工程师样本不专指 AWS。匿名薪酬源同时提供5/15/45/35和5/15/40/40两种四年归属描述，并非统一保证；须核对真实股权授予和前两年签约现金。[单级来源](https://www.levels.fyi/companies/amazon/salaries/software-engineer/levels/sde-ii/locations/china)。不要将仓库起薪与工程总包比较。
 
 ## 美国薪酬与不同职级
 
@@ -44,6 +44,19 @@ AWS 与 Amazon 零售/物流在同一集团，但 Levels.fyi 软件工程师样�
 
 **读表规则：** 美元为 USD、人民币为 CNY；中国样本中源网页以美元表示者特别标出，不把它们认作美国岗位。空白“—”表示未披露，不等于0；0仅是源样本披露值，非制度保证。年化TC将股权按年平均；首年TC将第一年归属股票和签约奖金计入，来源也可能混合在职员工年度实际与新人首年报价。报价区间是招聘或样本，不等于当前平均或薪级。仅算术年化列按月薪×12（明确标13/14薪的依对应月数）或美国时薪×2,080个带薪小时，未含未披露的奖金/股票，不表示每年实际所得。不能把不同工作量或岗位直接排序。
 
+## 第二轮细化数据：分项薪酬与新岗位
+
+以下新增 6 条独立来源快照；旧版观测留档，不把不同快照均值平均。中国样本的源显示USD与人民币分开。空白不是0；招聘是范围而非实际平均。详见[同岗中美对照](same-role-benchmark.md)。
+
+| 地区／职级 | Base | Bonus | Stock | TC | 原文其他报价 | 单位 | 口径、来源及限制 |
+| --- | ---: | ---: | ---: | ---: | --- | --- | --- | --- |
+| 美国 · L4（美国） | 136,199 | 9,816 | 30,159 | 176,174 | — | USD/年 | 年化TC·职级均值；单职级来源快照；匿名样本均值，不是官方薪档。 [来源](https://www.levels.fyi/companies/amazon/salaries/software-engineer/levels/sde-i) |
+| 美国 · L6（美国） | 217,473 | 2,894 | 190,307 | 410,674 | — | USD/年 | 年化TC·职级均值；单职级来源快照；匿名样本均值，不是官方薪档。 [来源](https://www.levels.fyi/companies/amazon/salaries/software-engineer/levels/sde-iii/locations/united-states) |
+| 中国 · L4（中国大陆） | 420,320 | 10,110 | 71,201 | 501,631 | — | CNY/年 | 年化TC·职级均值；单职级来源快照；匿名样本均值，不是官方薪档。 [来源](https://www.levels.fyi/companies/amazon/salaries/software-engineer/levels/sde-i/locations/china) |
+| 中国 · L5（中国大陆） | 85,460 | 0 | 36,232 | 121,692 | — | USD/年 | 年化TC·职级均值；中国大陆样本、源显示USD；页面对股权按4年平均、签约金按4年计算；不等于实际逐年支付。 [来源](https://www.levels.fyi/companies/amazon/salaries/software-engineer/levels/sde-ii/locations/china) |
+| 中国 · L6（中国大陆） | 86,700 | 0 | 55,100 | 142,000 | — | USD/年 | 年化TC·职级均值（表内取整）；同一职级汇总表原始显示；K单位换为整数，存在舍入误差。中国大陆样本、表内原始币种为美元；未作汇率换算。 [来源](https://www.levels.fyi/companies/amazon/salaries/software-engineer/locations/china) |
+| 美国 · L7（美国） | 256,000 | 1,200 | 374,000 | 631,000 | — | USD/年 | 年化TC·职级均值（表内取整）；同一职级汇总表原始显示；K单位换为整数，存在舍入误差。 [来源](https://www.levels.fyi/companies/amazon/salaries/software-engineer?country=US) |
+
 ## 福利、奖金及股票
 
 美国核心运营全职员工有医疗、退休储蓄和 Career Choice 等学习支持。2026-09 公司宣布起薪最低 20 美元/小时、平均接近 24 美元/小时（美国核心运营全职员工；不等于 AWS 工程师薪资，也不含所有承包商）。
@@ -69,6 +82,15 @@ AWS 与 Amazon 零售/物流在同一集团，但 Levels.fyi 软件工程师样�
 ### 平均晋升实际耗时
 
 **美国：未核实分职级平均实际晋升耗时。中国大陆：未核实分职级平均实际晋升耗时。** 任职年限、招录要求、培训长度、晋升准备时间、内部招聘比例均不同于 actual time-to-promotion，不能以1–3年等惯例补齐。
+
+### 新增结构化职业证据
+
+- **集团（国别未拆） · 2026-12核对 · 晋升机制：dwell time（职级间平均等待） 制度。** AWS Executive Insights文章介绍集团管理指标；承认跟踪晋升等待，但未公布具体数值或国家/职级。 [来源](https://aws.amazon.com.cdn.amazon.com/executive-insights/content/the-human-side-of-innovation/)
+- **美国 · 2022 · 招聘排班：4–5天/周，8–12小时/天 排班。** 美国仓库全职可选班型；非AWS工程、非实际平均。 [来源](https://assets.aboutamazon.com/36/7e/e1571dab4b02957104bafad55a2d/us-guide-to-hiring-refugees-at-amazon.pdf#page=5)
+- **国别未明 · 2026-12核对 · 自报日工时≤8小时：43 %。** Comparably自选受访者；国别、岗位、该问题样本量与调查期未明；NVIDIA 43%=≤7小时9%+8小时34%；不作国别或公司全员排名。 [来源](https://www.comparably.com/companies/amazon/work-life-balance)
+- **国别未明 · 2026-12核对 · 自报日工时>12小时：9 %。** Comparably自选受访者；国别、岗位、该问题样本量与调查期未明，不能代表实际全员平均。 [来源](https://www.comparably.com/companies/amazon/work-life-balance)
+
+[全部公司的工时与晋升证据](work-and-promotion.md) · [职业证据CSV](career-metrics.csv)。
 
 ## SMART 求职核验与横向对照
 

@@ -42,6 +42,19 @@
 
 **读表规则：** 美元为 USD、人民币为 CNY；中国样本中源网页以美元表示者特别标出，不把它们认作美国岗位。空白“—”表示未披露，不等于0；0仅是源样本披露值，非制度保证。年化TC将股权按年平均；首年TC将第一年归属股票和签约奖金计入，来源也可能混合在职员工年度实际与新人首年报价。报价区间是招聘或样本，不等于当前平均或薪级。仅算术年化列按月薪×12（明确标13/14薪的依对应月数）或美国时薪×2,080个带薪小时，未含未披露的奖金/股票，不表示每年实际所得。不能把不同工作量或岗位直接排序。
 
+## 第二轮细化数据：分项薪酬与新岗位
+
+以下新增 6 条独立来源快照；旧版观测留档，不把不同快照均值平均。中国样本的源显示USD与人民币分开。空白不是0；招聘是范围而非实际平均。详见[同岗中美对照](same-role-benchmark.md)。
+
+| 地区／职级 | Base | Bonus | Stock | TC | 原文其他报价 | 单位 | 口径、来源及限制 |
+| --- | ---: | ---: | ---: | ---: | --- | --- | --- | --- |
+| 中国 · P5（中国大陆） | 389,377 | 55,065 | 276 | 444,719 | — | CNY/年 | 年化TC·职级均值；单职级来源快照；匿名样本均值，不是官方薪档。 [来源](https://www.levels.fyi/companies/alibaba/salaries/software-engineer/levels/p5) |
+| 美国 · P6（美国） | 129,745 | 2,000 | 35,000 | 166,745 | — | USD/年 | 年化TC·职级均值；单职级来源快照；匿名样本均值，不是官方薪档。 [来源](https://www.levels.fyi/companies/alibaba/salaries/software-engineer/levels/p6/locations/united-states) |
+| 美国 · P4（美国） | 127,000 | 0 | 18,500 | 146,000 | — | USD/年 | 年化TC·职级均值（表内取整）；同一职级汇总表原始显示；K单位换为整数，存在舍入误差。 [来源](https://www.levels.fyi/companies/alibaba/salaries/software-engineer/locations/united-states?country=254) |
+| 美国 · P7（美国） | 173,000 | 17,000 | 40,800 | 231,000 | — | USD/年 | 年化TC·职级均值（表内取整）；同一职级汇总表原始显示；K单位换为整数，存在舍入误差。 [来源](https://www.levels.fyi/companies/alibaba/salaries/software-engineer/locations/united-states?country=254) |
+| 中国 · P6（中国大陆） | 83,082 | 16,720 | 7,240 | 107,042 | — | USD/年 | 年化TC·职级均值；单职级页原始美元显示，分项与取整汇总表不同快照。 [来源](https://www.levels.fyi/companies/alibaba/salaries/software-engineer/levels/p6) |
+| 中国 · P7（中国大陆） | 105,083 | 13,208 | 29,237 | 147,528 | — | USD/年 | 年化TC·职级均值；单职级页原始美元显示，分项与取整汇总表不同快照。 [来源](https://www.levels.fyi/companies/alibaba/salaries/software-engineer/levels/p7) |
+
 ## 福利、奖金及股票
 
 公司披露多元招聘、人才计划、专业培训与绩效挂钩薪酬；2025 ESG 报告列人才发展机会。各业务实际奖金、雇佣实体、工作方式不能互相替代。
@@ -67,6 +80,12 @@
 ### 平均晋升实际耗时
 
 **美国：未核实分职级平均实际晋升耗时。中国大陆：未核实分职级平均实际晋升耗时。** 任职年限、招录要求、培训长度、晋升准备时间、内部招聘比例均不同于 actual time-to-promotion，不能以1–3年等惯例补齐。
+
+### 新增结构化职业证据
+
+- **集团（国别未拆） · FY2026 · 晋升机制：绩效、价值观、经理评审、同事反馈；部分高级岗位责任评估、面试 制度。** 集团正式机制；规则不代表个人成功率或平均耗时。 [来源](https://data.alibabagroup.com/ecms-files/1448640963/0293011f-25cb-490d-bf5c-4ce4072ec8c5/2026%20Alibaba%20Group%20Environmental%2C%20Social%20and%20Governance%EF%BC%88ESG%EF%BC%89Report.pdf#page=65)
+
+[全部公司的工时与晋升证据](work-and-promotion.md) · [职业证据CSV](career-metrics.csv)。
 
 ## SMART 求职核验与横向对照
 

@@ -1,8 +1,10 @@
 # 55 家公司：中美薪酬体系、工作强度与晋升横向研究
 
-[全书目录](../README.md) · [文化与员工发展](../culture/README.md) · [公司图鉴](../companies/README.md) · [可下载/筛选原始数据 CSV](data.csv)
+[全书目录](../README.md) · [文化与员工发展](../culture/README.md) · [公司图鉴](../companies/README.md) · [可下载/筛选原始数据 CSV](data.csv) · [42组中美同职级软件工程师对照](same-role-benchmark.md) · [工作强度与晋升实证](work-and-promotion.md) · [职业指标CSV](career-metrics.csv)
 
-**更新核对：2026-12-30（北京时间）。** 已建立55家公司的独立薪酬专题。共 270 条薪酬/奖励观测（含历史报价、同职级不同源快照、原始币种分表、前线个案；不是员工样本数）。53 家至少有一地数值；美国 50 家、中国大陆 34 家、两地各有数据 31 家。两地都有数字不代表存在同岗数据。未核实有效薪资的易到及太子奶保留专页和历史风险。全量来源、职位、地点、单位、奖金与股权的可核实分项见CSV和各章。
+**更新核对：2026-12-30（北京时间）。** 已建立55家公司的独立薪酬专题。共 324 条薪酬/奖励观测（含历史报价、同职级不同源快照、原始币种分表、前线个案；不是员工样本数）。53 家至少有一地数值；美国 50 家、中国大陆 34 家、两地各有数据 31 家。两地都有数字不代表存在同岗数据。未核实有效薪资的易到及太子奶保留专页和历史风险。全量来源、职位、地点、单位、奖金与股权的可核实分项见CSV和各章。
+
+**第二轮更新：** 新增54条独立薪酬观测，强化中国职级、基础工资/奖金/股权拆分与AI基础设施官方职位报价；形成42组同公司同职级的中美软件工程师对照、8组近似零售岗位对照与34条职业发展及工时/股权覆盖指标。 [独立对照](same-role-benchmark.md) · [工时与晋升专章](work-and-promotion.md)。
 
 ## 统计口径（先选可比组，再比较数字）
 
@@ -53,7 +55,7 @@
 | [Airbnb](22-airbnb.md) | [500,300](https://www.levels.fyi/companies/airbnb/salaries/software-engineer?country=US) | [868,957](https://www.levels.fyi/en-gb/companies/airbnb/salaries/software-engineer/locations/china) |
 | [NVIDIA](51-nvidia.md) | [330,000](https://www.levels.fyi/companies/nvidia/salaries/software-engineer) | [737,725](https://www.levels.fyi/companies/nvidia/salaries/software-engineer/locations/china?country=49) |
 
-美团美国样本平台表仅确认年度总包中位数约400,000美元，具体年化定义和美国样本量不足，不纳入年化TC严格分表。[来源](https://www.levels.fyi/companies/meituan/salaries/software-engineer/locations/united-states)。OpenAI及DeepMind本轮采用等级/职位数据，非公司总体中位数。股价、奖金实现率、公司行业和年龄等会影响样本构成。
+美团美国样本平台表仅确认年度总包中位数约400,000美元，具体年化定义和美国样本量不足，不纳入年化TC严格分表。[来源](https://www.levels.fyi/companies/meituan/salaries/software-engineer/locations/united-states)。OpenAI美国新样本中位总包720,000美元（源2026-11-30更新），分项见该公司专章；DeepMind仍采用等级/职位数据。股价、奖金实现率、公司行业和年龄等会影响样本构成。
 
 ### 分职级基本工资、股票及现金奖金示例
 
@@ -80,7 +82,7 @@
 | [NVIDIA](51-nvidia.md) | IC3 Senior Engineer | 71,900 | 0 | 27,000 | 98,900 | USD/年 | 首年TC·职级均值（表内取整） | [来源](https://www.levels.fyi/companies/nvidia/salaries/software-engineer/locations/china?country=49) |
 | [AMD](55-amd.md) | MTS / L7 | 424,885 | 33,757 | 177,850 | 636,498 | CNY/年 | 年化TC·职级均值 | [来源](https://www.levels.fyi/companies/amd/salaries/software-engineer/levels/mts/locations/greater-shanghai-area) |
 
-本表先按美国、再按中国大陆整理，部分中国分项源表以美元展示，见各章人民币总包。行与行不保证同资历或同组责任，不能机械地给个人选offer排序。另列Google/NVIDIA首年TC，切勿与Amazon/AMD年化TC直接排名；中国与美国税收、医保、公积金、休假和住房成本未纳入。完整 270 条记录请用CSV筛选原始币种和口径。
+本表先按美国、再按中国大陆整理，部分中国分项源表以美元展示，见各章人民币总包。行与行不保证同资历或同组责任，不能机械地给个人选offer排序。另列Google/NVIDIA首年TC，切勿与Amazon/AMD年化TC直接排名；中国与美国税收、医保、公积金、休假和住房成本未纳入。完整 324 条记录请用CSV筛选原始币种和口径。
 
 ## 零售、服务业与一线岗位
 
@@ -152,8 +154,8 @@
 
 | 企业 | 公开工时或职业成长指标 | 应如何理解 |
 | --- | --- | --- |
-| [沃尔玛](32-walmart.md) | 美国首次晋升平均9个月；FY2021–25平均每年超过16万美国员工获晋升 | 官方ESG/职业页面；未知未晋升者统计方法，不等于逐级晋升时长。 |
-| [宝洁](34-pg.md) | 通常2–3年换岗或晋升；经理平均2.5年达到晋升准备状态 | 官方职业官网；不是实际升职完成均值。 |
+| [沃尔玛](32-walmart.md) | 美国首次晋升平均FY2026为17个月、FY2025为9个月；FY2024 Q2入门级7个月 | 同版报告镜像交叉核对；统计人群、期间和未晋升者处理可能不同，不代表逐级耗时。 |
+| [宝洁](34-pg.md) | 美国官网经理平均2.5年、APAC官网3年达到晋升准备状态；通常2–3年换岗或晋升 | 官方职业官网；不是实际升职完成均值。 |
 | [星巴克](11-starbucks.md) | 多数美国伙伴希望25–28小时/周；公司称近85%得到偏好排班 | 2026公司自报偏好和排班指标，不是全员工时或晋升时长。 |
 | [联邦快递](24-fedex.md) | 美国包裹处理招聘列兼职3–6小时/天；全职6–10小时/天 | 职缺排班预期，非实际平均。 |
 | [亚马逊](01-amazon.md) | 美国仓库招聘指南历史班表全职4–5天、8–12小时/天 | 排班选项，不是AWS软件工程或实际全员平均。 |
@@ -169,16 +171,16 @@
 
 | 公司 | 美国薪酬观测 | 中国大陆薪酬观测 | 薪酬/福利/晋升详解 |
 | --- | ---: | ---: | --- |
-| [亚马逊](../cases/01-amazon.md) | 8 | 3 | [薪酬专题](01-amazon.md) · [文化](../culture/01-amazon.md) |
-| [谷歌](../cases/02-google.md) | 5 | 5 | [薪酬专题](02-google.md) · [文化](../culture/02-google.md) |
-| [苹果](../cases/03-apple.md) | 5 | 4 | [薪酬专题](03-apple.md) · [文化](../culture/03-apple.md) |
+| [亚马逊](../cases/01-amazon.md) | 11 | 6 | [薪酬专题](01-amazon.md) · [文化](../culture/01-amazon.md) |
+| [谷歌](../cases/02-google.md) | 8 | 9 | [薪酬专题](02-google.md) · [文化](../culture/02-google.md) |
+| [苹果](../cases/03-apple.md) | 5 | 7 | [薪酬专题](03-apple.md) · [文化](../culture/03-apple.md) |
 | [Facebook](../cases/04-facebook.md) | 5 | 未核实 | [薪酬专题](04-facebook.md) · [文化](../culture/04-facebook.md) |
-| [腾讯](../cases/05-tencent.md) | 4 | 8 | [薪酬专题](05-tencent.md) · [文化](../culture/05-tencent.md) |
-| [京东](../cases/06-jd.md) | 2 | 1 | [薪酬专题](06-jd.md) · [文化](../culture/06-jd.md) |
-| [阿里巴巴](../cases/07-alibaba.md) | 4 | 6 | [薪酬专题](07-alibaba.md) · [文化](../culture/07-alibaba.md) |
-| [英特尔](../cases/08-intel.md) | 2 | 8 | [薪酬专题](08-intel.md) · [文化](../culture/08-intel.md) |
+| [腾讯](../cases/05-tencent.md) | 4 | 10 | [薪酬专题](05-tencent.md) · [文化](../culture/05-tencent.md) |
+| [京东](../cases/06-jd.md) | 2 | 3 | [薪酬专题](06-jd.md) · [文化](../culture/06-jd.md) |
+| [阿里巴巴](../cases/07-alibaba.md) | 7 | 9 | [薪酬专题](07-alibaba.md) · [文化](../culture/07-alibaba.md) |
+| [英特尔](../cases/08-intel.md) | 3 | 10 | [薪酬专题](08-intel.md) · [文化](../culture/08-intel.md) |
 | [乐高](../cases/09-lego.md) | 3 | 1 | [薪酬专题](09-lego.md) · [文化](../culture/09-lego.md) |
-| [微软](../cases/10-microsoft.md) | 7 | 8 | [薪酬专题](10-microsoft.md) · [文化](../culture/10-microsoft.md) |
+| [微软](../cases/10-microsoft.md) | 8 | 9 | [薪酬专题](10-microsoft.md) · [文化](../culture/10-microsoft.md) |
 | [星巴克](../cases/11-starbucks.md) | 6 | 3 | [薪酬专题](11-starbucks.md) · [文化](../culture/11-starbucks.md) |
 | [麦当劳](../cases/12-mcdonalds.md) | 2 | 2 | [薪酬专题](12-mcdonalds.md) · [文化](../culture/12-mcdonalds.md) |
 | [耐克](../cases/13-nike.md) | 2 | 2 | [薪酬专题](13-nike.md) · [文化](../culture/13-nike.md) |
@@ -190,13 +192,13 @@
 | [Y Combinator](../cases/19-yc.md) | 3 | 未核实 | [薪酬专题](19-yc.md) · [文化](../culture/19-yc.md) |
 | [Uber](../cases/20-uber.md) | 4 | 未核实 | [薪酬专题](20-uber.md) · [文化](../culture/20-uber.md) |
 | [PayPal](../cases/21-paypal.md) | 5 | 7 | [薪酬专题](21-paypal.md) · [文化](../culture/21-paypal.md) |
-| [Airbnb](../cases/22-airbnb.md) | 4 | 6 | [薪酬专题](22-airbnb.md) · [文化](../culture/22-airbnb.md) |
+| [Airbnb](../cases/22-airbnb.md) | 5 | 6 | [薪酬专题](22-airbnb.md) · [文化](../culture/22-airbnb.md) |
 | [携程](../cases/23-ctrip.md) | 2 | 1 | [薪酬专题](23-ctrip.md) · [文化](../culture/23-ctrip.md) |
 | [联邦快递](../cases/24-fedex.md) | 1 | 未核实 | [薪酬专题](24-fedex.md) · [文化](../culture/24-fedex.md) |
 | [健力宝](../cases/25-jianlibao.md) | 未核实 | 3 | [薪酬专题](25-jianlibao.md) · [文化](../culture/25-jianlibao.md) |
 | [保时捷](../cases/26-porsche.md) | 2 | 2 | [薪酬专题](26-porsche.md) · [文化](../culture/26-porsche.md) |
 | [西南航空](../cases/27-southwest.md) | 2 | 未核实 | [薪酬专题](27-southwest.md) · [文化](../culture/27-southwest.md) |
-| [拼多多](../cases/28-pdd.md) | 2 | 1 | [薪酬专题](28-pdd.md) · [文化](../culture/28-pdd.md) |
+| [拼多多](../cases/28-pdd.md) | 2 | 2 | [薪酬专题](28-pdd.md) · [文化](../culture/28-pdd.md) |
 | [路易威登](../cases/29-lv.md) | 1 | 1 | [薪酬专题](29-lv.md) · [文化](../culture/29-lv.md) |
 | [迪奥](../cases/30-dior.md) | 1 | 未核实 | [薪酬专题](30-dior.md) · [文化](../culture/30-dior.md) |
 | [古驰](../cases/31-gucci.md) | 2 | 2 | [薪酬专题](31-gucci.md) · [文化](../culture/31-gucci.md) |
@@ -210,7 +212,7 @@
 | [伯克希尔·哈撒韦](../cases/39-berkshire.md) | 1 | 未核实 | [薪酬专题](39-berkshire.md) · [文化](../culture/39-berkshire.md) |
 | [美国运通](../cases/40-amex.md) | 6 | 未核实 | [薪酬专题](40-amex.md) · [文化](../culture/40-amex.md) |
 | [可口可乐](../cases/41-coke.md) | 2 | 1 | [薪酬专题](41-coke.md) · [文化](../culture/41-coke.md) |
-| [特斯拉](../cases/42-tesla.md) | 5 | 1 | [薪酬专题](42-tesla.md) · [文化](../culture/42-tesla.md) |
+| [特斯拉](../cases/42-tesla.md) | 5 | 4 | [薪酬专题](42-tesla.md) · [文化](../culture/42-tesla.md) |
 | [SpaceX](../cases/43-spacex.md) | 5 | 未核实 | [薪酬专题](43-spacex.md) · [文化](../culture/43-spacex.md) |
 | [美团](../cases/44-meituan.md) | 1 | 2 | [薪酬专题](44-meituan.md) · [文化](../culture/44-meituan.md) |
 | [易到用车](../cases/45-yidao.md) | 未核实 | 未核实 | [薪酬专题](45-yidao.md) · [文化](../culture/45-yidao.md) |
@@ -219,11 +221,11 @@
 | [雷士照明](../cases/48-nvc.md) | 未核实 | 3 | [薪酬专题](48-nvc.md) · [文化](../culture/48-nvc.md) |
 | [GoPro](../cases/49-gopro.md) | 1 | 未核实 | [薪酬专题](49-gopro.md) · [文化](../culture/49-gopro.md) |
 | [Under Armour](../cases/50-ua.md) | 2 | 3 | [薪酬专题](50-ua.md) · [文化](../culture/50-ua.md) |
-| [NVIDIA](../cases/51-nvidia.md) | 5 | 8 | [薪酬专题](51-nvidia.md) · [文化](../culture/51-nvidia.md) |
-| [OpenAI](../cases/52-openai.md) | 3 | 未核实 | [薪酬专题](52-openai.md) · [文化](../culture/52-openai.md) |
-| [Anthropic](../cases/53-anthropic.md) | 4 | 未核实 | [薪酬专题](53-anthropic.md) · [文化](../culture/53-anthropic.md) |
+| [NVIDIA](../cases/51-nvidia.md) | 7 | 8 | [薪酬专题](51-nvidia.md) · [文化](../culture/51-nvidia.md) |
+| [OpenAI](../cases/52-openai.md) | 10 | 未核实 | [薪酬专题](52-openai.md) · [文化](../culture/52-openai.md) |
+| [Anthropic](../cases/53-anthropic.md) | 6 | 未核实 | [薪酬专题](53-anthropic.md) · [文化](../culture/53-anthropic.md) |
 | [DeepMind](../cases/54-deepmind.md) | 2 | 未核实 | [薪酬专题](54-deepmind.md) · [文化](../culture/54-deepmind.md) |
-| [AMD](../cases/55-amd.md) | 5 | 2 | [薪酬专题](55-amd.md) · [文化](../culture/55-amd.md) |
+| [AMD](../cases/55-amd.md) | 5 | 9 | [薪酬专题](55-amd.md) · [文化](../culture/55-amd.md) |
 
 ## 数据维护
 

@@ -28,6 +28,20 @@ OpenAI L2、L4、L5 为自报样本级别，不是公司正式公开全员薪级
 
 **读表规则：** 美元为 USD、人民币为 CNY；中国样本中源网页以美元表示者特别标出，不把它们认作美国岗位。空白“—”表示未披露，不等于0；0仅是源样本披露值，非制度保证。年化TC将股权按年平均；首年TC将第一年归属股票和签约奖金计入，来源也可能混合在职员工年度实际与新人首年报价。报价区间是招聘或样本，不等于当前平均或薪级。仅算术年化列按月薪×12（明确标13/14薪的依对应月数）或美国时薪×2,080个带薪小时，未含未披露的奖金/股票，不表示每年实际所得。不能把不同工作量或岗位直接排序。
 
+## 第二轮细化数据：分项薪酬与新岗位
+
+以下新增 7 条独立来源快照；旧版观测留档，不把不同快照均值平均。中国样本的源显示USD与人民币分开。空白不是0；招聘是范围而非实际平均。详见[同岗中美对照](same-role-benchmark.md)。
+
+| 地区／职级 | Base | Bonus | Stock | TC | 原文其他报价 | 单位 | 口径、来源及限制 |
+| --- | ---: | ---: | ---: | ---: | --- | --- | --- | --- |
+| 美国 · L4（美国） | 285,129 | 214 | 380,171 | 665,515 | — | USD/年 | 年化TC·职级均值；单职级来源快照；匿名样本均值，不是官方薪档。 [来源](https://www.levels.fyi/companies/openai/salaries/software-engineer/levels/l4) |
+| 美国 · L3（美国） | 222,693 | — | 128,200 | 350,893 | — | USD/年 | 年化TC·职级均值；单职级来源快照；匿名样本均值，不是官方薪档。 [来源](https://www.levels.fyi/companies/openai/salaries/software-engineer/levels/l3/locations/united-states) |
+| 美国 · 全部职级中位数（美国） | 295,000 | — | 425,000 | 720,000 | — | USD/年 | 年化TC·中位数；估值股权并非现金保证，源中位薪酬包；2026-11-30更新。 [来源](https://www.levels.fyi/companies/openai/salaries/software-engineer/locations/united-states) |
+| 美国 · L5（美国） | 376,000 | 0 | 583,000 | 959,000 | — | USD/年 | 年化TC·职级均值（表内取整）；同一职级汇总表原始显示；K单位换为整数，存在舍入误差。 [来源](https://www.levels.fyi/companies/openai/salaries/software-engineer/locations/united-states) |
+| 美国 · ChatGPT Infrastructure（San Francisco） | 347000–445000 | — | — | — | — | USD/年 | 雇主发布/合同；官网招聘底薪范围；另有股权与合资格绩效奖金，未列数额，不是实际均值。 [来源](https://openai.com/careers/software-engineer-chatgpt-infrastructure-san-francisco/) |
+| 美国 · Infrastructure – Analytics Platform（San Francisco） | 266000–445000 | — | — | — | — | USD/年 | 雇主发布/合同；官网招聘底薪范围；另有股权及合资格绩效奖金。 [来源](https://openai.com/careers/software-engineer-infrastructure-analytics-platform-san-francisco/) |
+| 美国 · Data Center Infrastructure Architect（San Francisco） | 257000–327000 | — | — | — | — | USD/年 | 雇主发布/合同；官网招聘底薪范围；另有股权及合资格绩效奖金。 [来源](https://openai.com/careers/data-center-infrastructure-architect-san-francisco/) |
+
 ## 福利、奖金及股票
 
 招聘页列地区适配健康、心理支持、退休、学习经费和带薪休息等；公司发布多个岗位薪酬范围及股权安排取决岗位/主体，不能用估值代替实际现金薪资或员工可兑现收益。

@@ -66,6 +66,14 @@
 
 **美国：** 90%内部零售领导招聘为2024提出的三年目标，不是平均晋升时间。**中国：** 星耀与星光启航是成长项目，均未核实实际平均晋升年限或通过率。
 
+### 新增结构化职业证据
+
+- **美国 · 2025-10-21 · 试点内部任用比例：90 %。** 三州试点62个coffeehouse coach新岗位；内部任用比例，不是申请成功率；不外推所有门店。 [来源](https://about.starbucks.com/press/2025/a-new-chapter-in-coffeehouse-leadership/)
+- **美国 · 2026 · 内部任用目标：90 %。** 美国零售领导岗位；公司目标，不是全公司实际完成率。 [来源](https://about.starbucks.com/press/2026/starbucks-launches-nationwide-hiring-of-coffeehouse-coaches-to-strengthen-u-s-retail-leadership/)
+- **美国 · 2026 · 工时偏好：25–28 小时/周。** 美国多数伙伴偏好；偏好非实际工时。 [来源](https://s203.q4cdn.com/326826266/files/doc_events/2026/Jan/Starbucks-Investor-Day-2026-Corrected-Transcript.pdf#page=54)
+
+[全部公司的工时与晋升证据](work-and-promotion.md) · [职业证据CSV](career-metrics.csv)。
+
 ## SMART 求职核验与横向对照
 
 伙伴文化和门店路径是特色，但福利资格、劳动谈判与中国股权变化必须同时看。

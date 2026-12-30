@@ -152,3 +152,21 @@ for p in articles:
     assert "2026-12-30" in s and f"]({p.name})" in comp_index, p
     assert f"](../compensation/{p.name})" in (root / "culture" / p.name).read_text(), p
 print(f"Verified {len(articles)} compensation dossiers, {len(observations)} sourced observations and market separation")
+
+# Career metrics: keep dates, population, evidence and interpretation separate from pay observations.
+assert len(observations) >= 324
+for file in ("same-role-benchmark.md", "work-and-promotion.md", "career-metrics.csv"):
+    assert (compdir / file).is_file(), file
+    assert file in comp_index, file
+with (compdir / "career-metrics.csv").open(encoding="utf-8-sig", newline="") as f:
+    career = list(csv.DictReader(f))
+assert len(career) >= 34
+for r in career:
+    assert r["scope"] in ("cn", "us", "global", "group", "regional", "unspecified"), r
+    assert (compdir / (r["slug"] + ".md")).is_file(), r
+    assert r["url"].startswith("https://") and all(r[k] for k in ("period", "type", "value", "unit", "cohort", "limit", "evidence")), r
+    if r["type"] == "actual_first_promotion_mean":
+        assert r["unit"] == "月", r
+assert "FY2026" in (compdir / "32-walmart.md").read_text()
+assert "17个月" in (compdir / "32-walmart.md").read_text()
+print(f"Verified {len(career)} career metrics and cross-market evidence chapters")

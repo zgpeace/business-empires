@@ -60,7 +60,17 @@
 
 ### 平均晋升实际耗时
 
-**美国：** 官网和FY2025 ESG披露，美国员工入职后首次晋升平均约9个月，FY2021–FY2025平均每年有超过16万美国员工升职。统计未明确未晋升者如何处理，不是所有人9个月必升职，也不是Team Lead升Coach所需时间。 [官方职业发展](https://corporate.walmart.com/about/working-at-walmart/career-advancement-opportunities) · [FY2025 ESG](https://corporate.walmart.com/content/dam/corporate/documents/esgreport/2025/FY2025-Walmart-ESG-Report.pdf?cid=esgreport#page=15)。 **中国：** 未核实山姆/沃尔玛各级实际平均晋升年限。
+**美国：** FY2026 ESG报告首次晋升平均17个月，FY2025为9个月；FY2024 Q2报告所指入门级员工平均7个月。群体、报告期不同，统计未明确未晋升者如何处理；不能推算后续Team Lead到Coach需要多久。[FY2026官方发布](https://corporate.walmart.com/news/2026/07/29/walmart-publishes-fy2026-esg-report) · [FY2026 ESG报告第20页镜像](https://cdn.financialreports.eu/financialreports/media/filings/29743/2026/RNS/29743_rns_2026-07-25_d57ef396-e596-48ac-8ec0-011d81209214.pdf#page=20) · [FY2025 ESG](https://corporate.walmart.com/content/dam/corporate/documents/esgreport/2025/FY2025-Walmart-ESG-Report.pdf#page=15)。**中国：** 仍未核实各级实际平均晋升年限。
+
+### 新增结构化职业证据
+
+- **美国 · FY2026 · 实际首次晋升平均耗时：17 月。** 美国员工首次晋升；官方报告入口已确认；PDF内容经同版第三方镜像核对；未说明未获晋升者处理。 [来源](https://corporate.walmart.com/content/dam/corporate/documents/esgreport/2026/FY2026-Walmart-ESG-Report.pdf#page=20)
+- **美国 · FY2025 · 实际首次晋升平均耗时：9 月。** 美国员工首次晋升；不同报告期，不是每人必升；不可推定后续职级耗时。 [来源](https://corporate.walmart.com/content/dam/corporate/documents/esgreport/2025/FY2025-Walmart-ESG-Report.pdf#page=15)
+- **美国 · FY2024 Q2快讯 · 实际首次晋升平均耗时：7 月。** 美国入门级员工；与全部美国员工口径不同，不用于推定同队列趋势。 [来源](https://corporate.walmart.com/content/dam/corporate/documents/about/working-at-walmart/opportunity-at-walmart.pdf#page=2)
+- **美国 · FY2021–25 · 年均晋升人数：>160000 人/年。** 美国员工获晋升人数；人数不是晋升概率，不等于首次晋升耗时。 [来源](https://corporate.walmart.com/content/dam/corporate/documents/esgreport/2025/FY2025-Walmart-ESG-Report.pdf#page=15)
+- **美国 · FY2026 · 晋升人数：110000 人。** 美国晋升到更高责任及工资岗位的员工；同比口径注意脚注，不等于全部人员转岗。 [来源](https://financialfilings.com/filings/walmart-inc/environmental-social-information/2026/74204487/)
+
+[全部公司的工时与晋升证据](work-and-promotion.md) · [职业证据CSV](career-metrics.csv)。
 
 ## SMART 求职核验与横向对照
 

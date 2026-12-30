@@ -1,0 +1,126 @@
+# 工作强度与晋升：可追溯指标，而非臆测排名
+
+[薪酬总览](README.md) · [同岗对照](same-role-benchmark.md) · [结构化职业指标CSV](career-metrics.csv)
+
+截至2026-12-30：34 条职业发展、工作强度和股权覆盖指标（含已有证据的结构化记录与本轮新证据）。实际首次晋升平均时间、晋升准备、内部录用比例、员工晋升率、职业发展人数、工时偏好和实际工时**不能混排**。
+
+## 1. 晋升速度的真正证据
+
+沃尔玛 FY2026 ESG 披露美国员工首次晋升平均17个月；FY2025为9个月；FY2024 Q2资料报告初级员工约7个月。群体与统计区间不同，不断言所有员工从9个月变17个月。官方FY2026报告入口已确认，[官方发布](https://corporate.walmart.com/news/2026/07/29/walmart-publishes-fy2026-esg-report)，PDF正文第20页用[报告镜像](https://cdn.financialreports.eu/financialreports/media/filings/29743/2026/RNS/29743_rns_2026-07-25_d57ef396-e596-48ac-8ec0-011d81209214.pdf#page=20)核对；中国尚未获得各级平均实际晋升时长。
+
+| 公司 | 区域、时期 | 指标 | 数值及单位 | 人群与限制 | 证据 |
+| --- | --- | --- | --- | --- | --- |
+| [沃尔玛](32-walmart.md) | 美国；FY2026 | 实际首次晋升平均耗时 | 17 月 | 美国员工首次晋升；官方报告入口已确认；PDF内容经同版第三方镜像核对；未说明未获晋升者处理。 | [来源](https://corporate.walmart.com/content/dam/corporate/documents/esgreport/2026/FY2026-Walmart-ESG-Report.pdf#page=20)（A·雇主披露） |
+| [沃尔玛](32-walmart.md) | 美国；FY2025 | 实际首次晋升平均耗时 | 9 月 | 美国员工首次晋升；不同报告期，不是每人必升；不可推定后续职级耗时。 | [来源](https://corporate.walmart.com/content/dam/corporate/documents/esgreport/2025/FY2025-Walmart-ESG-Report.pdf#page=15)（A·雇主披露） |
+| [沃尔玛](32-walmart.md) | 美国；FY2024 Q2快讯 | 实际首次晋升平均耗时 | 7 月 | 美国入门级员工；与全部美国员工口径不同，不用于推定同队列趋势。 | [来源](https://corporate.walmart.com/content/dam/corporate/documents/about/working-at-walmart/opportunity-at-walmart.pdf#page=2)（A·雇主披露） |
+| [沃尔玛](32-walmart.md) | 美国；FY2021–25 | 年均晋升人数 | >160000 人/年 | 美国员工获晋升人数；人数不是晋升概率，不等于首次晋升耗时。 | [来源](https://corporate.walmart.com/content/dam/corporate/documents/esgreport/2025/FY2025-Walmart-ESG-Report.pdf#page=15)（A·雇主披露） |
+| [沃尔玛](32-walmart.md) | 美国；FY2026 | 晋升人数 | 110000 人 | 美国晋升到更高责任及工资岗位的员工；同比口径注意脚注，不等于全部人员转岗。 | [来源](https://financialfilings.com/filings/walmart-inc/environmental-social-information/2026/74204487/)（A·公司报告转载） |
+| [京东](06-jd.md) | 集团（国别未拆）；2022 | 员工晋升比例 | 31 % | 京东集团员工；中国主要业务，报告未拆国家；全年获晋升比例，不是申请通过率或实际等待时间。 | [来源](https://ir.jd.com/system/files-encrypted/nasdaq_kms/assets/2023/06/20/18-39-49/JD.com%2C%20Inc.%202022%20Environmental%2C%20Social%20and%20Governance%20Report.pdf#page=49)（A·雇主披露） |
+| [京东](06-jd.md) | 集团（国别未拆）；2022 | 晋升公告周期 | 4、10 月（每年） | 集团所述晋升机制；每年两次公告不是半年必升职；不能当2026现行规则。 | [来源](https://ir.jd.com/system/files-encrypted/nasdaq_kms/assets/2023/06/20/18-39-49/JD.com%2C%20Inc.%202022%20Environmental%2C%20Social%20and%20Governance%20Report.pdf#page=49)（A·雇主披露） |
+| [星巴克](11-starbucks.md) | 美国；2025-10-21 | 试点内部任用比例 | 90 % | 三州试点62个coffeehouse coach新岗位；内部任用比例，不是申请成功率；不外推所有门店。 | [来源](https://about.starbucks.com/press/2025/a-new-chapter-in-coffeehouse-leadership/)（A·雇主披露） |
+| [星巴克](11-starbucks.md) | 美国；2026 | 内部任用目标 | 90 % | 美国零售领导岗位；公司目标，不是全公司实际完成率。 | [来源](https://about.starbucks.com/press/2026/starbucks-launches-nationwide-hiring-of-coffeehouse-coaches-to-strengthen-u-s-retail-leadership/)（A·雇主披露） |
+| [宝洁](34-pg.md) | 地区官网（样本范围未明）；2026-12核对 | 晋升准备平均耗时 | 3 年 | APAC职业官网所示经理；达到晋升准备，不是实际晋升；未单列中国。 | [来源](https://www.pgcareers.com/apac/en/leadership-development)（A·雇主披露） |
+| [宝洁](34-pg.md) | 地区官网（样本范围未明）；2026-12核对 | 晋升准备平均耗时 | 2.5 年 | 美国职业官网所示经理（官网宣传范围）；未确认样本地区与统计年度，不与APAC作实际晋升速度排行。 | [来源](https://www.pgcareers.com/us/en/career-growth)（A·雇主披露） |
+| [特斯拉](42-tesla.md) | 全球；2025 | 职业进展人数 | >29000 人 | 全球员工职业发展人数；公司称career advancement，不自行等同升职人数。 | [来源](https://ir.tesla.com/_flysystem/s3/sec/000162828026003952/tsla-20251231-gen.pdf#page=14)（A·雇主披露） |
+| [特斯拉](42-tesla.md) | 全球；2025 | 经理内部来源 | 69 % | 全球经理内部晋升来源；非全员工晋升率，未单列中美。 | [来源](https://ir.tesla.com/_flysystem/s3/sec/000162828026003952/tsla-20251231-gen.pdf#page=14)（A·雇主披露） |
+| [特斯拉](42-tesla.md) | 全球；2025 | 股权机会覆盖 | 92 % | 公司总奖励包覆盖的员工股权机会；公司披露；实际授予、归属和价值未拆中美。 | [来源](https://ir.tesla.com/_flysystem/s3/sec/000162828026003952/tsla-20251231-gen.pdf#page=14)（A·雇主披露） |
+| [阿里巴巴](07-alibaba.md) | 集团（国别未拆）；FY2026 | 晋升机制 | 绩效、价值观、经理评审、同事反馈；部分高级岗位责任评估、面试 制度 | 集团正式机制；规则不代表个人成功率或平均耗时。 | [来源](https://data.alibabagroup.com/ecms-files/1448640963/0293011f-25cb-490d-bf5c-4ce4072ec8c5/2026%20Alibaba%20Group%20Environmental%2C%20Social%20and%20Governance%EF%BC%88ESG%EF%BC%89Report.pdf#page=65)（A·雇主披露） |
+| [亚马逊](01-amazon.md) | 集团（国别未拆）；2026-12核对 | 晋升机制 | dwell time（职级间平均等待） 制度 | AWS Executive Insights文章介绍集团管理指标；承认跟踪晋升等待，但未公布具体数值或国家/职级。 | [来源](https://aws.amazon.com.cdn.amazon.com/executive-insights/content/the-human-side-of-innovation/)（A·雇主披露） |
+| [携程](23-ctrip.md) | 中国大陆；2024论文；2021–22试验 | 随机试验晋升结果 | 未发现显著不利影响 统计结果 | 中国携程特定员工混合办公随机试验；无全员逐级平均晋升时间；不等于证明任何岗位远程皆无影响。 | [来源](https://www.nature.com/articles/s41586-024-07500-2)（A·独立同行评审随机试验） |
+
+## 2. 实际工时、排班、特定劳动者与历史案例
+
+中国国家统计局2026年11月企业就业人员周均48.3小时；美国BLS 2026年11月私营非农薪资单周均34.4小时。覆盖、兼职和行业构成不同，不计算工时倍数。来源见[总览](README.md#工时与晋升时间)。
+
+| 公司 | 区域、时期 | 指标 | 数值及单位 | 人群与限制 | 证据 |
+| --- | --- | --- | --- | --- | --- |
+| [京东](06-jd.md) | 中国大陆；2026-12核对（7月16日招聘） | 招聘排班 | 07:30–18:00；午休2–3小时；月休4天 排班 | 四川京邦达物流具体成都快递职缺；时间非固定，送完可提前离开；广告而非实际平均。 | [来源](https://www.zhaopin.com/jobdetail/CC552456330J40944544908.htm)（C·招聘平台具体职缺） |
+| [拼多多](28-pdd.md) | 中国大陆；2023-12 | 历史工时报道 | 媒体称多数部门下班22点以后 历史报道 | 媒体采访涉及拼多多部分部门；报道非带分母公司调查；非2026平均。 | [来源](https://m.eeo.com.cn/2023/1202/616702.shtml)（D·媒体历史报道） |
+| [亚马逊](01-amazon.md) | 美国；2022 | 招聘排班 | 4–5天/周，8–12小时/天 排班 | 美国仓库全职可选班型；非AWS工程、非实际平均。 | [来源](https://assets.aboutamazon.com/36/7e/e1571dab4b02957104bafad55a2d/us-guide-to-hiring-refugees-at-amazon.pdf#page=5)（A·雇主披露） |
+| [美团](44-meituan.md) | 中国大陆；2024–25 | 骑手上线时长 | 7.79 / 6.2 小时/天（旺/淡） | 骑手职业报告样本；上线时长非劳动合同实际工作时长；骑手不等同正式员工。 | [来源](https://www.zyshgzb.gov.cn/n1/2025/0401/c460341-40451239.html)（A·雇主披露） |
+| [美团](44-meituan.md) | 中国大陆；2024–25 | 骑手送单时长 | 6.9 / 5.1 小时/天（旺/淡） | 骑手职业报告样本；送单时长非上线或全员工时。 | [来源](https://www.zyshgzb.gov.cn/n1/2025/0401/c460341-40451239.html)（A·雇主披露） |
+| [好市多](33-costco.md) | 集团（国别未拆）；2025 | 排班提前通知 | 至少2 周 | 可持续报告所述员工排班通知；安排保障，不是实际平均工时或晋升速度。 | [来源](https://s201.q4cdn.com/287523651/files/doc_financials/2025/ar/costco-sustainability-report-2025.pdf#page=15)（A·雇主披露） |
+| [星巴克](11-starbucks.md) | 美国；2026 | 工时偏好 | 25–28 小时/周 | 美国多数伙伴偏好；偏好非实际工时。 | [来源](https://s203.q4cdn.com/326826266/files/doc_events/2026/Jan/Starbucks-Investor-Day-2026-Corrected-Transcript.pdf#page=54)（A·雇主披露） |
+
+## 3. 员工自选调查：国别未明，不排名
+
+Comparably非概率抽样；不能把其总评价人数当成某一道工时问题样本数。地区办公地点页面也不代表该国全部员工。数据只作面试追问线索。
+
+| 公司 | 区域、时期 | 指标 | 数值及单位 | 人群与限制 | 证据 |
+| --- | --- | --- | --- | --- | --- |
+| [亚马逊](01-amazon.md) | 国别未明；2026-12核对 | 自报日工时≤8小时 | 43 % | Comparably自选受访者；国别、岗位、该问题样本量与调查期未明；NVIDIA 43%=≤7小时9%+8小时34%；不作国别或公司全员排名。 | [来源](https://www.comparably.com/companies/amazon/work-life-balance)（B·员工自选调查） |
+| [亚马逊](01-amazon.md) | 国别未明；2026-12核对 | 自报日工时>12小时 | 9 % | Comparably自选受访者；国别、岗位、该问题样本量与调查期未明，不能代表实际全员平均。 | [来源](https://www.comparably.com/companies/amazon/work-life-balance)（B·员工自选调查） |
+| [谷歌](02-google.md) | 国别未明；2026-12核对 | 自报日工时≤8小时 | 56 % | Comparably自选受访者；国别、岗位、该问题样本量与调查期未明；NVIDIA 43%=≤7小时9%+8小时34%；不作国别或公司全员排名。 | [来源](https://www.comparably.com/uk-UK/companies/google)（B·员工自选调查） |
+| [谷歌](02-google.md) | 国别未明；2026-12核对 | 自报日工时>12小时 | 11 % | Comparably自选受访者；国别、岗位、该问题样本量与调查期未明，不能代表实际全员平均。 | [来源](https://www.comparably.com/uk-UK/companies/google)（B·员工自选调查） |
+| [微软](10-microsoft.md) | 国别未明；2026-12核对 | 自报日工时≤8小时 | 54 % | Comparably自选受访者；国别、岗位、该问题样本量与调查期未明；NVIDIA 43%=≤7小时9%+8小时34%；不作国别或公司全员排名。 | [来源](https://www.comparably.com/uk-UK/companies/microsoft)（B·员工自选调查） |
+| [微软](10-microsoft.md) | 国别未明；2026-12核对 | 自报日工时>12小时 | 8 % | Comparably自选受访者；国别、岗位、该问题样本量与调查期未明，不能代表实际全员平均。 | [来源](https://www.comparably.com/uk-UK/companies/microsoft)（B·员工自选调查） |
+| [NVIDIA](51-nvidia.md) | 国别未明；2026-12核对 | 自报日工时≤8小时 | 43 % | Comparably自选受访者；国别、岗位、该问题样本量与调查期未明；NVIDIA 43%=≤7小时9%+8小时34%；不作国别或公司全员排名。 | [来源](https://www.comparably.com/companies/nvidia/work-culture)（B·员工自选调查） |
+| [NVIDIA](51-nvidia.md) | 国别未明；2026-12核对 | 自报日工时>12小时 | 13 % | Comparably自选受访者；国别、岗位、该问题样本量与调查期未明，不能代表实际全员平均。 | [来源](https://www.comparably.com/companies/nvidia/work-culture)（B·员工自选调查） |
+| [谷歌](02-google.md) | 美国；2026-12核对 | 办公地点自报日工时 | 8 小时/天 | Comparably旧金山办公地点自选评价；平台总结，问卷级样本/日期未明；不是全球平均。 | [来源](https://www.comparably.com/companies/google/culture/san-francisco)（B·员工自选调查） |
+| [微软](10-microsoft.md) | 美国；2026-12核对 | 办公地点自报日工时 | 8 小时/天 | Comparably洛杉矶办公地点自选评价；平台总结，问卷级样本/日期未明；不是全球平均。 | [来源](https://www.comparably.com/companies/microsoft/culture/los-angeles)（B·员工自选调查） |
+
+## 4. 55家公司状态与核验入口
+
+每家公司仍保留中美单独章节。下表列本专题结构化指标条目（0不代表公司没有信息，表示本表尚无条目）；查看各章已有制度、薪酬、福利、风险与来源。
+
+| 公司 | 结构化指标条目 | 美国/中国的平均逐级晋升时间 |
+| --- | ---: | --- |
+| [亚马逊](01-amazon.md) | 4 | 未核实逐级平均实际耗时 |
+| [谷歌](02-google.md) | 3 | 未核实逐级平均实际耗时 |
+| [苹果](03-apple.md) | 0 | 未核实逐级平均实际耗时 |
+| [Facebook](04-facebook.md) | 0 | 未核实逐级平均实际耗时 |
+| [腾讯](05-tencent.md) | 0 | 未核实逐级平均实际耗时 |
+| [京东](06-jd.md) | 3 | 未核实逐级平均实际耗时 |
+| [阿里巴巴](07-alibaba.md) | 1 | 未核实逐级平均实际耗时 |
+| [英特尔](08-intel.md) | 0 | 未核实逐级平均实际耗时 |
+| [乐高](09-lego.md) | 0 | 未核实逐级平均实际耗时 |
+| [微软](10-microsoft.md) | 3 | 未核实逐级平均实际耗时 |
+| [星巴克](11-starbucks.md) | 3 | 未核实逐级平均实际耗时 |
+| [麦当劳](12-mcdonalds.md) | 0 | 未核实逐级平均实际耗时 |
+| [耐克](13-nike.md) | 0 | 未核实逐级平均实际耗时 |
+| [无印良品](14-muji.md) | 0 | 未核实逐级平均实际耗时 |
+| [爱马仕](15-hermes.md) | 0 | 未核实逐级平均实际耗时 |
+| [迪士尼](16-disney.md) | 0 | 未核实逐级平均实际耗时 |
+| [皮克斯](17-pixar.md) | 0 | 未核实逐级平均实际耗时 |
+| [Netflix](18-netflix.md) | 0 | 未核实逐级平均实际耗时 |
+| [Y Combinator](19-yc.md) | 0 | 未核实逐级平均实际耗时 |
+| [Uber](20-uber.md) | 0 | 未核实逐级平均实际耗时 |
+| [PayPal](21-paypal.md) | 0 | 未核实逐级平均实际耗时 |
+| [Airbnb](22-airbnb.md) | 0 | 未核实逐级平均实际耗时 |
+| [携程](23-ctrip.md) | 1 | 未核实逐级平均实际耗时 |
+| [联邦快递](24-fedex.md) | 0 | 未核实逐级平均实际耗时 |
+| [健力宝](25-jianlibao.md) | 0 | 未核实逐级平均实际耗时 |
+| [保时捷](26-porsche.md) | 0 | 未核实逐级平均实际耗时 |
+| [西南航空](27-southwest.md) | 0 | 未核实逐级平均实际耗时 |
+| [拼多多](28-pdd.md) | 1 | 未核实逐级平均实际耗时 |
+| [路易威登](29-lv.md) | 0 | 未核实逐级平均实际耗时 |
+| [迪奥](30-dior.md) | 0 | 未核实逐级平均实际耗时 |
+| [古驰](31-gucci.md) | 0 | 未核实逐级平均实际耗时 |
+| [沃尔玛](32-walmart.md) | 5 | 美国首次晋升已披露；非逐级、中国未核实 |
+| [好市多](33-costco.md) | 1 | 未核实逐级平均实际耗时 |
+| [宝洁](34-pg.md) | 2 | 未核实逐级平均实际耗时 |
+| [Dollar Shave Club](35-dsc.md) | 0 | 未核实逐级平均实际耗时 |
+| [雅达利](36-atari.md) | 0 | 未核实逐级平均实际耗时 |
+| [任天堂](37-nintendo.md) | 0 | 未核实逐级平均实际耗时 |
+| [索尼](38-sony.md) | 0 | 未核实逐级平均实际耗时 |
+| [伯克希尔·哈撒韦](39-berkshire.md) | 0 | 未核实逐级平均实际耗时 |
+| [美国运通](40-amex.md) | 0 | 未核实逐级平均实际耗时 |
+| [可口可乐](41-coke.md) | 0 | 未核实逐级平均实际耗时 |
+| [特斯拉](42-tesla.md) | 3 | 未核实逐级平均实际耗时 |
+| [SpaceX](43-spacex.md) | 0 | 未核实逐级平均实际耗时 |
+| [美团](44-meituan.md) | 2 | 未核实逐级平均实际耗时 |
+| [易到用车](45-yidao.md) | 0 | 未核实逐级平均实际耗时 |
+| [盛大](46-shanda.md) | 0 | 未核实逐级平均实际耗时 |
+| [太子奶](47-taizi.md) | 0 | 未核实逐级平均实际耗时 |
+| [雷士照明](48-nvc.md) | 0 | 未核实逐级平均实际耗时 |
+| [GoPro](49-gopro.md) | 0 | 未核实逐级平均实际耗时 |
+| [Under Armour](50-ua.md) | 0 | 未核实逐级平均实际耗时 |
+| [NVIDIA](51-nvidia.md) | 2 | 未核实逐级平均实际耗时 |
+| [OpenAI](52-openai.md) | 0 | 未核实逐级平均实际耗时 |
+| [Anthropic](53-anthropic.md) | 0 | 未核实逐级平均实际耗时 |
+| [DeepMind](54-deepmind.md) | 0 | 未核实逐级平均实际耗时 |
+| [AMD](55-amd.md) | 0 | 未核实逐级平均实际耗时 |
+
+## 5. 如何核验真实晋升难度
+
+要求目标团队提供最近完整绩效周期的候选人数、申请人数、获晋升人数、空缺数量、入职/上次晋升日期、离职与转岗人数。分开报告申请通过率（晋升人数/申请人数）、全员获晋升率（晋升人数/符合资格人员）、已获晋升者等待时间分布（中位数及P25/P75），并注明未晋升者的等待尚未结束。工时按实际、有偿、夜班/值班与休息分别记录；不把个人主观评分当客观强度。

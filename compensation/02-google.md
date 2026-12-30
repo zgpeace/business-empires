@@ -42,6 +42,20 @@
 
 **读表规则：** 美元为 USD、人民币为 CNY；中国样本中源网页以美元表示者特别标出，不把它们认作美国岗位。空白“—”表示未披露，不等于0；0仅是源样本披露值，非制度保证。年化TC将股权按年平均；首年TC将第一年归属股票和签约奖金计入，来源也可能混合在职员工年度实际与新人首年报价。报价区间是招聘或样本，不等于当前平均或薪级。仅算术年化列按月薪×12（明确标13/14薪的依对应月数）或美国时薪×2,080个带薪小时，未含未披露的奖金/股票，不表示每年实际所得。不能把不同工作量或岗位直接排序。
 
+## 第二轮细化数据：分项薪酬与新岗位
+
+以下新增 7 条独立来源快照；旧版观测留档，不把不同快照均值平均。中国样本的源显示USD与人民币分开。空白不是0；招聘是范围而非实际平均。详见[同岗中美对照](same-role-benchmark.md)。
+
+| 地区／职级 | Base | Bonus | Stock | TC | 原文其他报价 | 单位 | 口径、来源及限制 |
+| --- | ---: | ---: | ---: | ---: | --- | --- | --- | --- |
+| 中国 · L4（中国大陆） | 512,344 | 34,963 | 238,128 | 785,442 | — | CNY/年 | 首年TC·职级均值；股票为首年归属，奖金含签约金；与年化TC隔离。 [来源](https://www.levels.fyi/companies/google/salaries/software-engineer/levels/l4/locations/china) |
+| 中国 · L3（中国大陆） | 71,100 | 3,000 | 20,100 | 94,300 | — | USD/年 | 首年TC·职级均值（表内取整）；同一职级汇总表原始显示；K单位换为整数，存在舍入误差。中国大陆样本、表内原始币种为美元；未作汇率换算。 [来源](https://www.levels.fyi/companies/google/salaries/software-engineer/locations/china) |
+| 中国 · L5（中国大陆） | 131,000 | 6,900 | 54,700 | 193,000 | — | USD/年 | 首年TC·职级均值（表内取整）；同一职级汇总表原始显示；K单位换为整数，存在舍入误差。中国大陆样本、表内原始币种为美元；未作汇率换算。 [来源](https://www.levels.fyi/companies/google/salaries/software-engineer/locations/china) |
+| 中国 · L6（中国大陆） | 154,000 | 18,000 | 82,700 | 254,000 | — | USD/年 | 首年TC·职级均值（表内取整）；同一职级汇总表原始显示；K单位换为整数，存在舍入误差。中国大陆样本、表内原始币种为美元；未作汇率换算。 [来源](https://www.levels.fyi/companies/google/salaries/software-engineer/locations/china) |
+| 美国 · L4（美国） | 191,000 | 23,500 | 88,600 | 304,000 | — | USD/年 | 首年TC·职级均值（表内取整）；同一职级汇总表原始显示；K单位换为整数，存在舍入误差。 [来源](https://www.levels.fyi/companies/google/salaries/software-engineer/locations/united-states) |
+| 美国 · L5（美国） | 230,000 | 33,100 | 147,000 | 410,000 | — | USD/年 | 首年TC·职级均值（表内取整）；同一职级汇总表原始显示；K单位换为整数，存在舍入误差。 [来源](https://www.levels.fyi/companies/google/salaries/software-engineer/locations/united-states) |
+| 美国 · L6（美国） | 274,000 | 47,400 | 251,000 | 572,000 | — | USD/年 | 首年TC·职级均值（表内取整）；同一职级汇总表原始显示；K单位换为整数，存在舍入误差。 [来源](https://www.levels.fyi/companies/google/salaries/software-engineer/locations/united-states) |
+
 ## 福利、奖金及股票
 
 年报披露职业发展、医疗、财务健康和管理者培训。可获得大型技术系统、跨专业协作与内部职位机会，但不同国家、业务和用工形式福利不一。2025 年末 Alphabet 员工 190,820 人（集团口径）。
@@ -67,6 +81,14 @@ Reuters 2026-11 报道 Google 向多个国家员工扩大自愿离职方案。�
 ### 平均晋升实际耗时
 
 **美国：未核实分职级平均实际晋升耗时。中国大陆：未核实分职级平均实际晋升耗时。** 任职年限、招录要求、培训长度、晋升准备时间、内部招聘比例均不同于 actual time-to-promotion，不能以1–3年等惯例补齐。
+
+### 新增结构化职业证据
+
+- **国别未明 · 2026-12核对 · 自报日工时≤8小时：56 %。** Comparably自选受访者；国别、岗位、该问题样本量与调查期未明；NVIDIA 43%=≤7小时9%+8小时34%；不作国别或公司全员排名。 [来源](https://www.comparably.com/uk-UK/companies/google)
+- **国别未明 · 2026-12核对 · 自报日工时>12小时：11 %。** Comparably自选受访者；国别、岗位、该问题样本量与调查期未明，不能代表实际全员平均。 [来源](https://www.comparably.com/uk-UK/companies/google)
+- **美国 · 2026-12核对 · 办公地点自报日工时：8 小时/天。** Comparably旧金山办公地点自选评价；平台总结，问卷级样本/日期未明；不是全球平均。 [来源](https://www.comparably.com/companies/google/culture/san-francisco)
+
+[全部公司的工时与晋升证据](work-and-promotion.md) · [职业证据CSV](career-metrics.csv)。
 
 ## SMART 求职核验与横向对照
 
