@@ -1,12 +1,15 @@
 # GoPro｜逐项产品故事
 
-[全书目录](../README.md) · [产品总索引](README.md) · [公司案例与路线图](../cases/49-gopro.md)
+[全书目录](../README.md) · [产品总索引](README.md) · [产品图解阅读室](../product-visuals/README.md) · [公司案例与路线图](../cases/49-gopro.md)
 
 本页独立拆解 **6 项** 代表产品、业务、渠道或研究系统；不将收购标的、失败项目与自主研发混为一谈。资料核对截至 **2026-12-30**，各数据以实际可查年份为准。
 
 **公司层面最近核实节点：** [2026 Q3 订阅服务及拟议合并](https://s21.q4cdn.com/291350743/files/doc_news/GoPro-Announces-Third-Quarter-Results-2026.pdf#page=1)（2026-12-30 核对）。公司最新消息并不等于每个产品在该日都有新数据。
 
 产品的选择与竞争分析为基于公开史实的复盘，涉及因果的部分是可检验判断；未披露的单项营收、利润或份额不估造，改用首发日期、已公布规格、使用量或可核实的经营证据。历史对手与现今替代方案分开看。SMART 验收应在相同业务条件下设定基线、可达目标与停损条件：软件／云先做四周试点；消费、实体及物流以一个完整销售或交付周期复核；科研按相同基准与独立复验，均不是历史内部 KPI。
+
+
+**本篇图解入口：** [Karma](#p03)。先读产品决策图与场景，再读正式产品图片、背景、完整成长史和竞争验证。
 
 ## 产品导航
 
@@ -60,6 +63,13 @@
 <a name="p03"></a>
 
 ## 03 · Karma
+
+**场景引入（虚构示例）：** 一台运动相机只需拍到画面。无人机还须稳定飞行、供电、控制和安全降落，增加了完全不同的门槛。
+
+![Karma｜做得好相机，就一定做得好飞行器吗？](../product-visuals/49-gopro-p03.svg)
+
+*原创产品决策与成长图：比较的是两种解决方式，并非断言旧方式被取代。历史节点和数据见下文；起点资料：[GoPro's Karma Returns GoPro Inc.](https://investor.gopro.com/press-releases/press-release-details/2017/GoPros-Karma-Returns/default.aspx)。 [放大图](../product-visuals/49-gopro-p03.svg)。*
+
 
 <img src="https://www.red-dot.org/fileadmin/_processed_/e/a/csm_44-03479-2017-9_067abd07f8.jpg" alt="Karma 产品／服务的视觉参考" width="460">
 

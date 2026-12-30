@@ -1,12 +1,15 @@
 # Anthropic｜逐项产品故事
 
-[全书目录](../README.md) · [产品总索引](README.md) · [公司案例与路线图](../cases/53-anthropic.md)
+[全书目录](../README.md) · [产品总索引](README.md) · [产品图解阅读室](../product-visuals/README.md) · [公司案例与路线图](../cases/53-anthropic.md)
 
 本页独立拆解 **7 项** 代表产品、业务、渠道或研究系统；不将收购标的、失败项目与自主研发混为一谈。资料核对截至 **2026-12-30**，各数据以实际可查年份为准。
 
 **公司层面最近核实节点：** [2026-12-21 Claude 产品与企业任务方向](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)（2026-12-30 核对）。公司最新消息并不等于每个产品在该日都有新数据。
 
 产品的选择与竞争分析为基于公开史实的复盘，涉及因果的部分是可检验判断；未披露的单项营收、利润或份额不估造，改用首发日期、已公布规格、使用量或可核实的经营证据。历史对手与现今替代方案分开看。SMART 验收应在相同业务条件下设定基线、可达目标与停损条件：软件／云先做四周试点；消费、实体及物流以一个完整销售或交付周期复核；科研按相同基准与独立复验，均不是历史内部 KPI。
+
+
+**本篇图解入口：** [Claude Code](#p05) · [MCP 开放协议](#p06)。先读产品决策图与场景，再读正式产品图片、背景、完整成长史和竞争验证。
 
 ## 产品导航
 
@@ -102,6 +105,13 @@
 
 ## 05 · Claude Code
 
+**场景引入（虚构示例）：** 要修项目错误，聊天框里一段代码不够；助手需了解目录、执行命令、验证改动，仍需用户控制权限。
+
+![Claude Code｜为什么把AI助手放到终端里？](../product-visuals/53-anthropic-p05.svg)
+
+*原创产品决策与成长图：比较的是两种解决方式，并非断言旧方式被取代。历史节点和数据见下文；起点资料：[Introducing Claude Code - YouTube](https://www.youtube.com/watch?v=AJpK3YTTKZ4)。 [放大图](../product-visuals/53-anthropic-p05.svg)。*
+
+
 <img src="https://cdn.aiwith.me/s2/screenshot_anthropic-com-claude-code.webp" alt="Claude Code 产品／服务的视觉参考" width="460">
 
 *产品／服务视觉参考（展示版本、实物型号或界面可能晚于首发；亦可能为历史广告、工作现场或服务场景）。[图片出处：Claude Code: Erleben Sie das Programmieren mit der Geschwindigkeit Ihrer Gedanken mit Clau](https://aiwith.me/de/tools/anthropic-com-claude-code/)；原图及商标权利归原权利人。*
@@ -122,6 +132,13 @@
 
 ## 06 · MCP 开放协议
 
+**场景引入（虚构示例）：** 三个AI客户端连接同三个数据源，如果接口各不相同就要反复集成。标准协议试图让双方共用接口。
+
+![MCP 开放协议｜每个AI都写一遍连接器，值不值？](../product-visuals/53-anthropic-p06.svg)
+
+*原创产品决策与成长图：比较的是两种解决方式，并非断言旧方式被取代。历史节点和数据见下文；起点资料：[Introducing the Model Context Protocol \ Anthropic](https://www.anthropic.com/news/model-context-protocol?via=Top10SM)。 [放大图](../product-visuals/53-anthropic-p06.svg)。*
+
+
 <img src="https://developer.qcloudimg.com/http-save/yehe-7271764/7fa24b0e3d1e12142b91bbbeac83457f.png" alt="MCP 开放协议 产品／服务的视觉参考" width="460">
 
 *产品／服务视觉参考（展示版本、实物型号或界面可能晚于首发；亦可能为历史广告、工作现场或服务场景）。[图片出处：MCP协议爆火揭秘-腾讯云开发者社区-腾讯云](https://cloud.tencent.com/developer/article/2662634)；原图及商标权利归原权利人。*
@@ -131,6 +148,10 @@
 **成长故事：** 2024-11提出Model Context Protocol，client/server与资源、工具等，生态逐步采用；身份认证、能力协商和防提示注入持续完善。
 
 **关键数据：** 2024-11发布；协议开源，服务器数/下载不等于Anthropic收入。
+
+![三套客户端连接三种工具，接口要写几遍？（假设演算）](../product-visuals/mcp-connector-count.svg)
+
+*假设演算。以 C 表示客户端、T 表示工具服务；假定全互联，点对点 3×3=9 个适配，共用协议理想情况下 3+3=6 端点。右图中间的协议符号只表示共用接口规范，不是中心化代理服务器。真实 MCP 仍需能力协商、授权、不同服务的语义和安全治理；不能承诺工程量按此比例减少。 [放大图](../product-visuals/mcp-connector-count.svg)。*
 
 **竞争对手与验证：** 各厂商函数调用、OpenAPI、自定义插件、其他Agent协议；比互操作、权限、语义兼容、安全与维护。
 

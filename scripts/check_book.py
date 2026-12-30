@@ -192,3 +192,34 @@ for story_id, file in (("p05", "aws-s3.svg"), ("p06", "aws-ec2.svg"), ("p08", "a
     s = (root / "products/01-amazon.md").read_text().split(f'<a name="{story_id}"></a>', 1)[1].split('<a name="', 1)[0]
     assert f"](../visuals/{file})" in s, story_id
 print(f"Verified {len(articles)} visual-first chapters and {len(visual_files)} original graphical explanations")
+
+# Product-level visual stories: coverage, exact product anchors, source notes and chart semantics.
+product_visual_dir = root / "product-visuals"
+product_visual_index = (product_visual_dir / "README.md").read_text()
+product_visual_files = list(product_visual_dir.glob("*.svg"))
+assert len(product_visual_files) == 95
+decision_count = 0
+for p in articles:
+    s = (root / "products" / p.name).read_text()
+    assert "../product-visuals/README.md" in s and "**本篇图解入口：**" in s, p
+    sections = re.split(r'<a name="(p\d+)"></a>', s)
+    studied = 0
+    for anchor, story in zip(sections[1::2], sections[2::2]):
+        name = f"{p.stem}-{anchor}.svg"
+        if not (product_visual_dir / name).is_file():
+            continue
+        assert f"](../product-visuals/{name})" in story, (p, anchor)
+        assert story.index("**场景引入（虚构示例）：**") < story.index("**背景与选择：**"), (p, anchor)
+        assert "原创产品决策与成长图" in story and "起点资料：" in story, (p, anchor)
+        assert f"](../products/{p.name}#{anchor})" in product_visual_index, (p, anchor)
+        assert f"]({name})" in product_visual_index, name
+        studied += 1
+    assert studied > 0, p
+    decision_count += studied
+assert decision_count == 85
+for svg in product_visual_files:
+    element = ElementTree.parse(svg).getroot()
+    assert element.find("s:title", ns) is not None and element.find("s:desc", ns) is not None, svg
+    assert element.get("viewBox") and f"]({svg.name})" in product_visual_index, svg
+assert len(product_visual_files) - decision_count == 10
+print(f"Verified {decision_count} product-decision visuals across {len(articles)} companies and 10 numerical/financial diagrams")

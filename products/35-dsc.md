@@ -1,12 +1,15 @@
 # Dollar Shave Club｜逐项产品故事
 
-[全书目录](../README.md) · [产品总索引](README.md) · [公司案例与路线图](../cases/35-dsc.md)
+[全书目录](../README.md) · [产品总索引](README.md) · [产品图解阅读室](../product-visuals/README.md) · [公司案例与路线图](../cases/35-dsc.md)
 
 本页独立拆解 **3 项** 代表产品、业务、渠道或研究系统；不将收购标的、失败项目与自主研发混为一谈。资料核对截至 **2026-12-30**，各数据以实际可查年份为准。
 
 **公司层面最近核实节点：** [2026 产品目录持续，经营分项未披露](https://www.unileverusa.com/news/press-releases/2023/unilever-announces-the-sale-of-dollar-shave-club/)（2026-12-30 核对）。公司最新消息并不等于每个产品在该日都有新数据。
 
 产品的选择与竞争分析为基于公开史实的复盘，涉及因果的部分是可检验判断；未披露的单项营收、利润或份额不估造，改用首发日期、已公布规格、使用量或可核实的经营证据。历史对手与现今替代方案分开看。SMART 验收应在相同业务条件下设定基线、可达目标与停损条件：软件／云先做四周试点；消费、实体及物流以一个完整销售或交付周期复核；科研按相同基准与独立复验，均不是历史内部 KPI。
+
+
+**本篇图解入口：** [替换刀片订阅](#p02)。先读产品决策图与场景，再读正式产品图片、背景、完整成长史和竞争验证。
 
 ## 产品导航
 
@@ -37,6 +40,13 @@
 <a name="p02"></a>
 
 ## 02 · 替换刀片订阅
+
+**场景引入（虚构示例）：** 一次性买一盒刀片可能忘了品牌。定期寄送可减少忘买，却也可能收到太多；暂停和退订变得重要。
+
+![替换刀片订阅｜卖刀片，为何要问顾客下次什么时候用完？](../product-visuals/35-dsc-p02.svg)
+
+*原创产品决策与成长图：比较的是两种解决方式，并非断言旧方式被取代。历史节点和数据见下文；起点资料：[The Dollar Shave Club: The End of Overpriced Razor Blades](https://www.prnewswire.com/news-releases/the-dollar-shave-club-the-end-of-overpriced-razor-blades-127301198.html)。 [放大图](../product-visuals/35-dsc-p02.svg)。*
+
 
 <img src="https://urbantastebud.com/wp-content/uploads/2016/11/dollar-shave-club-subscription-box-1024x932.jpg" alt="替换刀片订阅 产品／服务的视觉参考" width="460">
 

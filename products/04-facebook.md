@@ -1,12 +1,15 @@
 # Facebook｜逐项产品故事
 
-[全书目录](../README.md) · [产品总索引](README.md) · [公司案例与路线图](../cases/04-facebook.md)
+[全书目录](../README.md) · [产品总索引](README.md) · [产品图解阅读室](../product-visuals/README.md) · [公司案例与路线图](../cases/04-facebook.md)
 
 本页独立拆解 **7 项** 代表产品、业务、渠道或研究系统；不将收购标的、失败项目与自主研发混为一谈。资料核对截至 **2026-12-30**，各数据以实际可查年份为准。
 
 **公司层面最近核实节点：** [2026 Q3 移动广告仍支撑增长](https://www.sec.gov/ixviewer/ix.html?doc=%2FArchives%2Fedgar%2Fdata%2F1326801%2F000162828026066773%2Fmeta-20260930.htm)（2026-12-30 核对）。公司最新消息并不等于每个产品在该日都有新数据。
 
 产品的选择与竞争分析为基于公开史实的复盘，涉及因果的部分是可检验判断；未披露的单项营收、利润或份额不估造，改用首发日期、已公布规格、使用量或可核实的经营证据。历史对手与现今替代方案分开看。SMART 验收应在相同业务条件下设定基线、可达目标与停损条件：软件／云先做四周试点；消费、实体及物流以一个完整销售或交付周期复核；科研按相同基准与独立复验，均不是历史内部 KPI。
+
+
+**本篇图解入口：** [移动信息流广告](#p03) · [Instagram](#p04)。先读产品决策图与场景，再读正式产品图片、背景、完整成长史和竞争验证。
 
 ## 产品导航
 
@@ -62,6 +65,13 @@
 
 ## 03 · 移动信息流广告
 
+**场景引入（虚构示例）：** 原先侧栏可摆广告，手机没有侧栏。把广告放进内容流既能曝光，也可能让用户烦躁。
+
+![移动信息流广告｜手机屏幕太小，广告放在哪里？](../product-visuals/04-facebook-p03.svg)
+
+*原创产品决策与成长图：比较的是两种解决方式，并非断言旧方式被取代。历史节点和数据见下文；起点资料：[公司原章与参考资料](../cases/04-facebook.md#参考资料)。 [放大图](../product-visuals/04-facebook-p03.svg)。*
+
+
 <img src="https://www.go2web.com.br/fotos/07072014_154329_Mobilidade%20comanda%20receita%20publicit%C3%A1ria.jpg" alt="移动信息流广告 产品／服务的视觉参考" width="460">
 
 *产品／服务视觉参考（展示版本、实物型号或界面可能晚于首发；亦可能为历史广告、工作现场或服务场景）。[图片出处：Receita publicitária do Facebook vem da mobilidade Go2web](https://www.go2web.com.br/en-US/blog/receita-publicitaria-do-facebook-vem-da-mobilidade.html)；原图及商标权利归原权利人。*
@@ -81,6 +91,13 @@
 <a name="p04"></a>
 
 ## 04 · Instagram
+
+**场景引入（虚构示例）：** 旅行时发一张好看的照片很容易，但如果朋友都看短视频，照片应用必须重新争取注意力。
+
+![Instagram｜拍照片为什么会变成视频平台？](../product-visuals/04-facebook-p04.svg)
+
+*原创产品决策与成长图：比较的是两种解决方式，并非断言旧方式被取代。历史节点和数据见下文；起点资料：[Company Info Meta](https://www.meta.com/about/company-info/)。 [放大图](../product-visuals/04-facebook-p04.svg)。*
+
 
 <img src="https://s3.amazonaws.com/s3.timetoast.com/public/uploads/photo/7208890/image/272f495191398cfea568ce32c7847df4" alt="Instagram 产品／服务的视觉参考" width="460">
 

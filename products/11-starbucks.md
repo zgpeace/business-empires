@@ -1,12 +1,15 @@
 # 星巴克｜逐项产品故事
 
-[全书目录](../README.md) · [产品总索引](README.md) · [公司案例与路线图](../cases/11-starbucks.md)
+[全书目录](../README.md) · [产品总索引](README.md) · [产品图解阅读室](../product-visuals/README.md) · [公司案例与路线图](../cases/11-starbucks.md)
 
 本页独立拆解 **5 项** 代表产品、业务、渠道或研究系统；不将收购标的、失败项目与自主研发混为一谈。资料核对截至 **2026-12-30**，各数据以实际可查年份为准。
 
 **公司层面最近核实节点：** [2026 FY26 Q4 同店销售回升](https://investor.starbucks.com/news/financial-releases/news-details/2026/Starbucks-Reports-Q4-and-Full-Fiscal-Year-2026-Results/default.aspx)（2026-12-30 核对）。公司最新消息并不等于每个产品在该日都有新数据。
 
 产品的选择与竞争分析为基于公开史实的复盘，涉及因果的部分是可检验判断；未披露的单项营收、利润或份额不估造，改用首发日期、已公布规格、使用量或可核实的经营证据。历史对手与现今替代方案分开看。SMART 验收应在相同业务条件下设定基线、可达目标与停损条件：软件／云先做四周试点；消费、实体及物流以一个完整销售或交付周期复核；科研按相同基准与独立复验，均不是历史内部 KPI。
+
+
+**本篇图解入口：** [星享俱乐部](#p04)。先读产品决策图与场景，再读正式产品图片、背景、完整成长史和竞争验证。
 
 ## 产品导航
 
@@ -80,6 +83,13 @@
 
 ## 04 · 星享俱乐部
 
+**场景引入（虚构示例）：** 顾客本可以去另一家咖啡馆，但距离下一次奖励只差一点。品牌付出折扣，交换下一次消费机会。
+
+![星享俱乐部｜一杯免费咖啡换回的是什么？](../product-visuals/11-starbucks-p04.svg)
+
+*原创产品决策与成长图：比较的是两种解决方式，并非断言旧方式被取代。历史节点和数据见下文；起点资料：[2026 会员计划公告](https://investor.starbucks.com/news/financial-releases/news-details/2026/Starbucks-Unveils-Reimagined-Loyalty-Program-to-Deliver-More-Meaningful-Value-Personalization-and-Engagement-for-Members/default.aspx)。 [放大图](../product-visuals/11-starbucks-p04.svg)。*
+
+
 <img src="https://active.starbucks.com.cn/shuinfo/app-revamp/4cecc5a8-132e-4e22-95ab-1771707dead0.png" alt="星享俱乐部 产品／服务的视觉参考" width="460">
 
 *产品／服务视觉参考（展示版本、实物型号或界面可能晚于首发；亦可能为历史广告、工作现场或服务场景）。[图片出处：Starbucks China Serve high quality coffee and share the Starbucks Experience](https://www.starbucks.com.cn/en/)；原图及商标权利归原权利人。*
@@ -89,6 +99,12 @@
 **成长故事：** 2000年代末推出 Rewards，逐步改按消费累积、个性化优惠、手机钱包；规则变化也可能导致低消费会员不满。
 
 **关键数据：** 2026 Q4 全球同店交易量 +1.8%、客单 +5.2%，非会员独立增量。
+
+**补充证据：** 2026 年官方 Investor Day 公告称新版计划设 Green、Gold、Reserve 三档，美国活跃会员 3,550 万；另据 2024 财年第四季业绩公告，美国过去 90 天活跃会员为 3,380 万。应注意会员活跃统计窗口及口径，不将人数差自动解释为新制度效果。 [2026 会员计划公告](https://investor.starbucks.com/news/financial-releases/news-details/2026/Starbucks-Unveils-Reimagined-Loyalty-Program-to-Deliver-More-Meaningful-Value-Personalization-and-Engagement-for-Members/default.aspx) · [2024 年第四季度业绩公告](https://investor.starbucks.com/news/financial-releases/news-details/2024/Starbucks-Reports-Q4-and-Full-Fiscal-Year-2024-Results/default.aspx)。
+
+![会员参与度与收入结构（真实历史或披露数据）](../product-visuals/starbucks-rewards.svg)
+
+*真实历史或披露数据。[2026 年会员计划公告](https://investor.starbucks.com/news/financial-releases/news-details/2026/Starbucks-Unveils-Reimagined-Loyalty-Program-to-Deliver-More-Meaningful-Value-Personalization-and-Engagement-for-Members/default.aspx)与 [Investor Day 说明](https://about.starbucks.com/press/2026/starbucks-reimagines-its-rewards-program-with-new-levels-and-exclusive-perks/)。2025 财年收入占比为近 60%，与 2026 活跃会员数不能直接相除。 [放大图](../product-visuals/starbucks-rewards.svg)。*
 
 **竞争对手与验证：** Costa Club、瑞幸/独立咖啡会员；比净增复购、促销费用与换取权益公平。
 

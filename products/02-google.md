@@ -1,12 +1,15 @@
 # 谷歌｜逐项产品故事
 
-[全书目录](../README.md) · [产品总索引](README.md) · [公司案例与路线图](../cases/02-google.md)
+[全书目录](../README.md) · [产品总索引](README.md) · [产品图解阅读室](../product-visuals/README.md) · [公司案例与路线图](../cases/02-google.md)
 
 本页独立拆解 **17 项** 代表产品、业务、渠道或研究系统；不将收购标的、失败项目与自主研发混为一谈。资料核对截至 **2026-12-30**，各数据以实际可查年份为准。
 
 **公司层面最近核实节点：** [2026 Q3 搜索与云并行成长](https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm)（2026-12-30 核对）。公司最新消息并不等于每个产品在该日都有新数据。
 
 产品的选择与竞争分析为基于公开史实的复盘，涉及因果的部分是可检验判断；未披露的单项营收、利润或份额不估造，改用首发日期、已公布规格、使用量或可核实的经营证据。历史对手与现今替代方案分开看。SMART 验收应在相同业务条件下设定基线、可达目标与停损条件：软件／云先做四周试点；消费、实体及物流以一个完整销售或交付周期复核；科研按相同基准与独立复验，均不是历史内部 KPI。
+
+
+**本篇图解入口：** [Google 搜索](#p01) · [Android](#p09) · [TPU](#p16) · [Gemini](#p17)。先读产品决策图与场景，再读正式产品图片、背景、完整成长史和竞争验证。
 
 ## 产品导航
 
@@ -31,6 +34,13 @@
 <a name="p01"></a>
 
 ## 01 · Google 搜索
+
+**场景引入（虚构示例）：** 找一份冷门说明书，人工目录只能告诉你网站在哪；链接和检索能努力把相关页面排在前面。
+
+![Google 搜索｜网页很多，为什么第一个答案更有价值？](../product-visuals/02-google-p01.svg)
+
+*原创产品决策与成长图：比较的是两种解决方式，并非断言旧方式被取代。历史节点和数据见下文；起点资料：[2026 Q3 搜索与云并行成长](https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm)。 [放大图](../product-visuals/02-google-p01.svg)。*
+
 
 <img src="https://i.insider.com/4f299e29eab8ea280200000a?auto=webp&amp;format=jpeg&amp;width=600" alt="Google 搜索 产品／服务的视觉参考" width="460">
 
@@ -192,6 +202,13 @@
 
 ## 09 · Android
 
+**场景引入（虚构示例）：** 一家手机厂要开发短信、浏览、商店，还要让应用开发者支持自己。共享底座省力，也让控制权复杂。
+
+![Android｜手机厂为何愿意共享一套系统？](../product-visuals/02-google-p09.svg)
+
+*原创产品决策与成长图：比较的是两种解决方式，并非断言旧方式被取代。历史节点和数据见下文；起点资料：[2009 年 Google Maps Navigation 登上 Android 2.0](https://googleblog.blogspot.com/2009/10/announcing-google-maps-navigation-for.html)。 [放大图](../product-visuals/02-google-p09.svg)。*
+
+
 <img src="https://genk.mediacdn.vn/k%3A2015/htc-dream-1433923142031/lich-su-va-chang-duong-phat-trien-cua-android-qua-cac-phien-ban-phan-2-cac-phien-ban-android.jpg" alt="Android 产品／服务的视觉参考" width="460">
 
 *产品／服务视觉参考（展示版本、实物型号或界面可能晚于首发；亦可能为历史广告、工作现场或服务场景）。[图片出处：Lịch sử và chặng đường phát triển của Android qua các phiên bản (Phần 2: Các phiên bản And](https://genk.vn/lich-su-va-chang-duong-phat-trien-cua-android-qua-cac-phien-ban-phan-2-cac-phien-ban-android-20150609204619504.chn)；原图及商标权利归原权利人。*
@@ -332,6 +349,13 @@
 
 ## 16 · TPU
 
+**场景引入（虚构示例）：** 语音与搜索每天反复做矩阵计算。若同一类任务规模足够大，专用硬件就有机会省下能耗。
+
+![TPU｜为什么搜索公司要自己造AI芯片？](../product-visuals/02-google-p16.svg)
+
+*原创产品决策与成长图：比较的是两种解决方式，并非断言旧方式被取代。历史节点和数据见下文；起点资料：[An in-depth look at Google’s first Tensor Processing Unit (TPU) Google Cloud Blog](https://cloud.google.com/blog/products/ai-machine-learning/an-in-depth-look-at-googles-first-tensor-processing-unit-tpu)。 [放大图](../product-visuals/02-google-p16.svg)。*
+
+
 <img src="https://cdn.mos.cms.futurecdn.net/ub9UssbYk2syeJBpky8Vsg.jpg" alt="TPU 产品／服务的视觉参考" width="460">
 
 *产品／服务视觉参考（展示版本、实物型号或界面可能晚于首发；亦可能为历史广告、工作现场或服务场景）。[图片出处：Hot Chips 2017: A Closer Look At Google's TPU v2 Tom's Hardware](https://www.tomshardware.com/news/tpu-v2-google-machine-learning%2C35370.html)；原图及商标权利归原权利人。*
@@ -351,6 +375,13 @@
 <a name="p17"></a>
 
 ## 17 · Gemini
+
+**场景引入（虚构示例）：** 用户有一张照片和一个问题；如果只能返回链接，还要自己搜、读、拼答案。
+
+![Gemini｜搜索框为什么还要会读图、写文档？](../product-visuals/02-google-p17.svg)
+
+*原创产品决策与成长图：比较的是两种解决方式，并非断言旧方式被取代。历史节点和数据见下文；起点资料：[Introducing Gemini: Google’s most capable AI model yet](https://blog.google/innovation-and-ai/technology/ai/google-gemini-ai/)。 [放大图](../product-visuals/02-google-p17.svg)。*
+
 
 <img src="https://aitoolly.com/cdn-cgi/image/format%3Dauto%2Cwidth%3D800%2Cquality%3D80/https%3A/m.aitoolly.com/media/aitoolly/2024-06-24/aa0f4a89-ea7f-4b62-9543-627ab1ea06fc.png" alt="Gemini 产品／服务的视觉参考" width="460">
 

@@ -1,12 +1,15 @@
 # 亚马逊｜逐项产品故事
 
-[全书目录](../README.md) · [产品总索引](README.md) · [公司案例与路线图](../cases/01-amazon.md)
+[全书目录](../README.md) · [产品总索引](README.md) · [产品图解阅读室](../product-visuals/README.md) · [公司案例与路线图](../cases/01-amazon.md)
 
 本页独立拆解 **28 项** 代表产品、业务、渠道或研究系统；不将收购标的、失败项目与自主研发混为一谈。资料核对截至 **2026-12-30**，各数据以实际可查年份为准。
 
 **公司层面最近核实节点：** [2026-12 re:Invent：新芯片、模型路由与智能体治理（区分预览和正式可用）](https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates)（2026-12-30 核对）。公司最新消息并不等于每个产品在该日都有新数据。
 
 产品的选择与竞争分析为基于公开史实的复盘，涉及因果的部分是可检验判断；未披露的单项营收、利润或份额不估造，改用首发日期、已公布规格、使用量或可核实的经营证据。历史对手与现今替代方案分开看。SMART 验收应在相同业务条件下设定基线、可达目标与停损条件：软件／云先做四周试点；消费、实体及物流以一个完整销售或交付周期复核；科研按相同基准与独立复验，均不是历史内部 KPI。
+
+
+**本篇图解入口：** [Marketplace](#p02) · [Prime](#p03) · [FBA](#p04) · [AWS RDS](#p07) · [Bedrock](#p13) · [Kindle](#p15)。先读产品决策图与场景，再读正式产品图片、背景、完整成长史和竞争验证。
 
 ## 产品导航
 
@@ -63,6 +66,13 @@
 
 ## 02 · Marketplace
 
+**场景引入（虚构示例）：** 假设自营书卖100元，隔壁书商卖95元。把他赶走能保住单笔毛利，却可能让读者离开整个网站。
+
+![Marketplace｜同一本书，为什么会有两个卖家？](../product-visuals/01-amazon-p02.svg)
+
+*原创产品决策与成长图：比较的是两种解决方式，并非断言旧方式被取代。历史节点和数据见下文；起点资料：[2018 年股东信](https://www.aboutamazon.com/news/company-news/2018-letter-to-shareholders)。 [放大图](../product-visuals/01-amazon-p02.svg)。*
+
+
 <img src="https://www.onlinesalesguidetip.com/wp-content/uploads/2018/03/02-Creating-a-Unique-Amazon-Product-Listing-A-Step-by-Step-Guide.png" alt="Marketplace 产品／服务的视觉参考" width="460">
 
 *产品／服务视觉参考（展示版本、实物型号或界面可能晚于首发；亦可能为历史广告、工作现场或服务场景）。[图片出处：Creating a Unique Amazon Product Listing: A Step-by-Step Guide Online Sales Guide Tips](https://www.onlinesalesguidetip.com/creating-a-unique-amazon-product-listing-a-step-by-step-guide/)；原图及商标权利归原权利人。*
@@ -72,6 +82,12 @@
 **成长故事：** 2000 上线共用商品详情页；从混合新品、二手书扩充到众多品类；2006 FBA 让商家可借仓配，Prime 标签提高履约一致性，广告与商家服务成为新收入。此后假货治理、卖家费率和平台自营竞争成为限制。
 
 **关键数据：** 1999 年推出 zShops，2000 年 Marketplace；既有案例引用的 2018 股东信中第三方实物商品成交额占比为 58%，是 GMV 比例而非收入占比。
+
+**补充证据：** 2018 年股东信列出 1999—2018 年每年的独立卖家实物成交额份额。1999 与 2000 均为 3%，2002 达 17%，2010 为 34%，2015 为 51%，2018 为 58%；同期自营实物销售额从约 16 亿美元增长至 1,170 亿美元。平台开放不等于自营规模收缩。 [2018 年股东信](https://www.aboutamazon.com/news/company-news/2018-letter-to-shareholders)。
+
+![独立卖家成交额如何逐年增长（真实历史或披露数据）](../product-visuals/amazon-marketplace-series.svg)
+
+*真实历史或披露数据。数据来自 [2018 年股东信](https://www.aboutamazon.com/news/company-news/2018-letter-to-shareholders)，逐年口径为实物商品成交额的独立卖家份额。 [放大图](../product-visuals/amazon-marketplace-series.svg)。*
 
 **竞争对手与验证：** eBay 强于独立卖家拍卖，Shopify 给商家独立店控制权；同页比价与履约是 Marketplace 长处，检验新增商品成交、售后及卖家净收益。
 
@@ -83,6 +99,13 @@
 
 ## 03 · Prime
 
+**场景引入（虚构示例）：** 有了年费会员，顾客不用再为了免运费多凑几件商品；但仓库可能多打一个包。
+
+![Prime｜为什么一根电缆也愿意当天买？](../product-visuals/01-amazon-p03.svg)
+
+*原创产品决策与成长图：比较的是两种解决方式，并非断言旧方式被取代。历史节点和数据见下文；起点资料：[2020 年股东信](https://www.aboutamazon.com/news/company-news/2020-letter-to-shareholders)。 [放大图](../product-visuals/01-amazon-p03.svg)。*
+
+
 <img src="https://substackcdn.com/image/fetch/%24s_%21juEL%21%2Cf_auto%2Cq_auto%3Agood%2Cfl_progressive%3Asteep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F36ef8075-3096-41d0-ab19-8810638aea3d_458x670.png" alt="Prime 产品／服务的视觉参考" width="460">
 
 *产品／服务视觉参考（展示版本、实物型号或界面可能晚于首发；亦可能为历史广告、工作现场或服务场景）。[图片出处：August 24: The history of Amazon (part 2 of 5)](https://www.factoftheday1.com/p/august-24-the-history-of-amazon-part)；原图及商标权利归原权利人。*
@@ -93,6 +116,12 @@
 
 **关键数据：** 2005 年美国首发年费 79 美元，提供符合条件的两日配送。亚马逊不单独披露 Prime 的利润；2021 年发布的 2020 年股东信披露全球付费会员超过两亿。
 
+**补充证据：** 亚马逊 2020 年股东信（2021 年发布）称全球 Prime 会员超过 2 亿。这个数据是会员人数，而不是会员费收入、利润或配送订单量。 [2020 年股东信](https://www.aboutamazon.com/news/company-news/2020-letter-to-shareholders)。
+
+![会员年费能覆盖多少额外成本？（假设演算）](../product-visuals/prime-break-even.svg)
+
+*假设演算。假设一年收 80 元会员费，10 笔新增订单各贡献 5 元（不含额外配送），20 次额外配送各花 4 元；简化增量贡献为 80+50−80=50 元。若额外配送费用达到 130 元则为零；未计内容、仓网、客服等其他成本。 [放大图](../product-visuals/prime-break-even.svg)。*
+
 **竞争对手与验证：** 沃尔玛 Walmart+ 和 Costco 会员都可竞争家庭钱包；区分库存、配送与内容价值，检验会员续费、每单实际成本及新增订单。
 
 **参阅资料：** [2005 年年报](https://s2.q4cdn.com/299287126/files/doc_financials/annual/AMZN2005AnnualReport.pdf) · [1997—2025 股东信导读（含 2020）](../letters.md) · [公司原章与参考资料](../cases/01-amazon.md#参考资料)。
@@ -102,6 +131,13 @@
 <a name="p04"></a>
 
 ## 04 · FBA
+
+**场景引入（虚构示例）：** 一家小书店有好书，却没有仓库和快递团队。他可以把货交给平台，但卖不出去的货仍是自己的。
+
+![FBA｜小商家如何装进大公司的仓库？](../product-visuals/01-amazon-p04.svg)
+
+*原创产品决策与成长图：比较的是两种解决方式，并非断言旧方式被取代。历史节点和数据见下文；起点资料：[FBA 二十周年回顾](https://sellingpartners.aboutamazon.com/twenty-years-of-fulfillment-by-amazon)。 [放大图](../product-visuals/01-amazon-p04.svg)。*
+
 
 <img src="https://prod.superblogcdn.com/site_cuid_cmlqlveae00u901w0q414cvzy/images/chatgpt-image-may-18-2026-021553-pm-1779093990577-compressed.png" alt="FBA 产品／服务的视觉参考" width="460">
 
@@ -171,6 +207,13 @@
 
 ## 07 · AWS RDS
 
+**场景引入（虚构示例）：** 一个工程师凌晨接到数据库故障告警。云主机在跑，但备份、补丁和故障切换仍靠他。
+
+![AWS RDS｜租了服务器，为何还要租数据库？](../product-visuals/01-amazon-p07.svg)
+
+*原创产品决策与成长图：比较的是两种解决方式，并非断言旧方式被取代。历史节点和数据见下文；起点资料：[2009 RDS 首发公告](https://aws.amazon.com/blogs/aws/introducing-rds-the-amazon-relational-database-service/)。 [放大图](../product-visuals/01-amazon-p07.svg)。*
+
+
 <img src="https://swac.blog/wp-content/uploads/2024/12/AWS-RDS-010.png" alt="AWS RDS 产品／服务的视觉参考" width="460">
 
 *产品／服务视觉参考（展示版本、实物型号或界面可能晚于首发；亦可能为历史广告、工作现场或服务场景）。[图片出处：NoSQL Vs. SQL On AWS: Choosing Between DynamoDB And RDS (Use Cases, Pros & Cons) The SWAC ](https://swac.blog/nosql-vs-sql-on-aws-choosing-between-dynamodb-and-rds-use-cases-pros-cons-2/)；原图及商标权利归原权利人。*
@@ -180,6 +223,8 @@
 **成长故事：** 2009-10 MySQL 5.1 beta，可通过 API 在分钟级创建实例；2011 Oracle、2012 SQL Server、2013 PostgreSQL、2015 MariaDB 与 Aurora 随后加入；Multi-AZ、只读副本、快照及后来的 RDS Proxy 等补齐可用性与连接管理。Aurora 自研存储则是另一条产品路线；RDS 不替客户设计索引、迁移应用或执行权限治理。
 
 **关键数据：** 2009 年首版支持 MySQL 5.1；2015 官方回顾称当时已提供六类引擎（MySQL、Oracle、SQL Server、PostgreSQL、Aurora、MariaDB）。未单列收入。
+
+**补充证据：** 2009 年 10 月 26 日首发公告明确写明可经 API 或命令行在分钟级启动完整 MySQL 5.1 数据库实例。产品最初卖的是减少数据库搭建和维护时间；2015 年 MariaDB 公告回顾已新增多种关系型引擎。 [2009 RDS 首发公告](https://aws.amazon.com/blogs/aws/introducing-rds-the-amazon-relational-database-service/)。
 
 **竞争对手与验证：** 自管 MySQL/PostgreSQL、Azure SQL/Database for PostgreSQL、Google Cloud SQL、专门托管数据库厂商。RDS 减运维时间但引擎版本、网络与跨云迁移有边界；试点比较恢复时间、故障切换、P95 查询和 DBA 工时。
 
@@ -295,6 +340,13 @@
 
 ## 13 · Bedrock
 
+**场景引入（虚构示例）：** 客服部门想用云端模型，法务问数据到哪，研发还担心下个月换模型要重写接口。
+
+![Bedrock｜选大模型之前，为什么先选择入口？](../product-visuals/01-amazon-p13.svg)
+
+*原创产品决策与成长图：比较的是两种解决方式，并非断言旧方式被取代。历史节点和数据见下文；起点资料：[2023 Bedrock GA 公告](https://aws.amazon.com/blogs/aws/amazon-bedrock-is-now-generally-available-build-and-scale-generative-ai-applications-with-foundation-models/)。 [放大图](../product-visuals/01-amazon-p13.svg)。*
+
+
 <img src="https://outils.ai/shots/amazon-bedrock.jpg" alt="Bedrock 产品／服务的视觉参考" width="460">
 
 *产品／服务视觉参考（展示版本、实物型号或界面可能晚于首发；亦可能为历史广告、工作现场或服务场景）。[图片出处：Amazon Bedrock: points positifs, négatifs, et alternatives](https://outils.ai/u/amazon-bedrock)；原图及商标权利归原权利人。*
@@ -334,6 +386,13 @@
 <a name="p15"></a>
 
 ## 15 · Kindle
+
+**场景引入（虚构示例）：** 出差时读完一本纸书。如果下一本书在旅店就能买到，读者买的是内容和连续阅读体验。
+
+![Kindle｜从买书到读书，中间还能少哪一步？](../product-visuals/01-amazon-p15.svg)
+
+*原创产品决策与成长图：比较的是两种解决方式，并非断言旧方式被取代。历史节点和数据见下文；起点资料：[Introducing-Amazon-Kindle - US Press Center](https://press.aboutamazon.com/news-releases/news-release-details/introducing-amazon-kindle/)。 [放大图](../product-visuals/01-amazon-p15.svg)。*
+
 
 <img src="https://www.jaybrokers.com/products/kindle_original.jpg" alt="Kindle 产品／服务的视觉参考" width="460">
 

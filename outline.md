@@ -1,6 +1,6 @@
 # 全书大纲
 
-[图解阅读室](visuals/README.md) · 每篇先读图解开场，再读案例故事；公司档案、产品成长史及员工专题后置保留。
+[图解阅读室](visuals/README.md) · [重量级产品图解](product-visuals/README.md) · 每篇先读图解开场，再读案例故事；公司档案、产品成长史及员工专题后置保留。
 
 [回到首页](README.md) · [商业全景图](atlas/README.md) · [按公司找视频](videos.md)
 

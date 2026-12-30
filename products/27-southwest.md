@@ -1,12 +1,15 @@
 # 西南航空｜逐项产品故事
 
-[全书目录](../README.md) · [产品总索引](README.md) · [公司案例与路线图](../cases/27-southwest.md)
+[全书目录](../README.md) · [产品总索引](README.md) · [产品图解阅读室](../product-visuals/README.md) · [公司案例与路线图](../cases/27-southwest.md)
 
 本页独立拆解 **3 项** 代表产品、业务、渠道或研究系统；不将收购标的、失败项目与自主研发混为一谈。资料核对截至 **2026-12-30**，各数据以实际可查年份为准。
 
 **公司层面最近核实节点：** [2026 Q3 商业模式转型后继续验证](https://investors.southwest.com/news-events/press-releases/detail/1947/southwest-airlines-reports-third-quarter-2026-results-record-revenue-performance-drives-year-over-year-margin-expansion)（2026-12-30 核对）。公司最新消息并不等于每个产品在该日都有新数据。
 
 产品的选择与竞争分析为基于公开史实的复盘，涉及因果的部分是可检验判断；未披露的单项营收、利润或份额不估造，改用首发日期、已公布规格、使用量或可核实的经营证据。历史对手与现今替代方案分开看。SMART 验收应在相同业务条件下设定基线、可达目标与停损条件：软件／云先做四周试点；消费、实体及物流以一个完整销售或交付周期复核；科研按相同基准与独立复验，均不是历史内部 KPI。
+
+
+**本篇图解入口：** [得州短途直飞](#p01)。先读产品决策图与场景，再读正式产品图片、背景、完整成长史和竞争验证。
 
 ## 产品导航
 
@@ -17,6 +20,13 @@
 <a name="p01"></a>
 
 ## 01 · 得州短途直飞
+
+**场景引入（虚构示例）：** 飞机到了机场要清洁、卸货、登机。若地面等待更少，一架飞机一天就可能执行更多任务。
+
+![得州短途直飞｜航线不增加，怎样让飞机多飞一趟？](../product-visuals/27-southwest-p01.svg)
+
+*原创产品决策与成长图：比较的是两种解决方式，并非断言旧方式被取代。历史节点和数据见下文；起点资料：[公司原章与参考资料](../cases/27-southwest.md#参考资料)。 [放大图](../product-visuals/27-southwest-p01.svg)。*
+
 
 <img src="https://s.hdnux.com/photos/01/56/15/02/28889225/3/rawImage.jpg" alt="得州短途直飞 产品／服务的视觉参考" width="460">
 

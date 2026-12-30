@@ -1,12 +1,15 @@
 # 索尼｜逐项产品故事
 
-[全书目录](../README.md) · [产品总索引](README.md) · [公司案例与路线图](../cases/38-sony.md)
+[全书目录](../README.md) · [产品总索引](README.md) · [产品图解阅读室](../product-visuals/README.md) · [公司案例与路线图](../cases/38-sony.md)
 
 本页独立拆解 **7 项** 代表产品、业务、渠道或研究系统；不将收购标的、失败项目与自主研发混为一谈。资料核对截至 **2026-12-30**，各数据以实际可查年份为准。
 
 **公司层面最近核实节点：** [2026 FY26 Q2 游戏与网络服务增长](https://www.sony.com/en/SonyInfo/IR/library/er/pdf/26q2_supplement.pdf#page=11)（2026-12-30 核对）。公司最新消息并不等于每个产品在该日都有新数据。
 
 产品的选择与竞争分析为基于公开史实的复盘，涉及因果的部分是可检验判断；未披露的单项营收、利润或份额不估造，改用首发日期、已公布规格、使用量或可核实的经营证据。历史对手与现今替代方案分开看。SMART 验收应在相同业务条件下设定基线、可达目标与停损条件：软件／云先做四周试点；消费、实体及物流以一个完整销售或交付周期复核；科研按相同基准与独立复验，均不是历史内部 KPI。
+
+
+**本篇图解入口：** [Walkman](#p03) · [PlayStation](#p04)。先读产品决策图与场景，再读正式产品图片、背景、完整成长史和竞争验证。
 
 ## 产品导航
 
@@ -62,6 +65,13 @@
 
 ## 03 · Walkman
 
+**场景引入（虚构示例）：** 坐车时不想听广播安排的节目，也不愿影响其他人。便携磁带机加耳机让音乐真正属于一个人。
+
+![Walkman｜为什么收音机不能满足独处听歌？](../product-visuals/38-sony-p03.svg)
+
+*原创产品决策与成长图：比较的是两种解决方式，并非断言旧方式被取代。历史节点和数据见下文；起点资料：[01 Throwback Walkman BSIDE Sony Design - Sony Group Portal](https://www.sony.com/en/SonyInfo/design/bside/01_throwback_walkman/)。 [放大图](../product-visuals/38-sony-p03.svg)。*
+
+
 <img src="https://img.walkman.land/sony/wm-f5/adv/1984sep-catalog-JP.jpg" alt="Walkman 产品／服务的视觉参考" width="460">
 
 *产品／服务视觉参考（展示版本、实物型号或界面可能晚于首发；亦可能为历史广告、工作现场或服务场景）。[图片出处：Sony WM-F5 ▶ Walkman.land](https://walkman.land/sony/wm-f5)；原图及商标权利归原权利人。*
@@ -81,6 +91,13 @@
 <a name="p04"></a>
 
 ## 04 · PlayStation
+
+**场景引入（虚构示例）：** 买游戏机是一次支出，玩家若持续买新游戏，平台才能形成长期收入。第三方必须愿意为同一平台开发。
+
+![PlayStation｜Sony怎样从硬件进到游戏内容生意？](../product-visuals/38-sony-p04.svg)
+
+*原创产品决策与成长图：比较的是两种解决方式，并非断言旧方式被取代。历史节点和数据见下文；起点资料：[The History of Sony Interactive Entertainment](https://sonyinteractive.com/en/our-company/company-history/)。 [放大图](../product-visuals/38-sony-p04.svg)。*
+
 
 <img src="https://f.rpp-noticias.io/2024/12/02/252325_1676665.jpg?quality=80&amp;width=860" alt="PlayStation 产品／服务的视觉参考" width="460">
 

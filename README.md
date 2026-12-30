@@ -24,6 +24,14 @@
 
 [汉堡背后的商业模式](cases/12-mcdonalds.md#图解开场) · [亚马逊商业飞轮](cases/01-amazon.md#图解开场) · [英伟达的三层能力](cases/51-nvidia.md#图解开场) · [全部55家图解](visuals/README.md)
 
+## 产品图解 · 产品为什么会成为重量级业务
+
+[进入产品图解阅读室：85张产品决策与成长图＋10张专题图](product-visuals/README.md)。覆盖全部55家公司，具体解释每个产品在什么情境下诞生、取舍什么、经过哪些关键节点扩张，以及如何与替代方案比较。部分真实历史数字有新增官方证据；其余保留原有资料、数据口径与限制。
+
+![Netflix 的即时观看目录与DVD目录对比](product-visuals/netflix-catalog.svg)
+
+[亚马逊 Marketplace](products/01-amazon.md#p02) · [iPhone](products/03-apple.md#p06) · [任天堂 Switch](products/37-nintendo.md#p06) · [NVIDIA CUDA](products/51-nvidia.md#p03) · [Anthropic MCP](products/53-anthropic.md#p06)
+
 ## 逐产品阅读 · 从 AWS 的三个选择开始
 
 - [S3：把储存做成互联网接口](products/01-amazon.md#p05)

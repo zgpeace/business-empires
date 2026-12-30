@@ -1,12 +1,15 @@
 # 伯克希尔·哈撒韦｜逐项产品故事
 
-[全书目录](../README.md) · [产品总索引](README.md) · [公司案例与路线图](../cases/39-berkshire.md)
+[全书目录](../README.md) · [产品总索引](README.md) · [产品图解阅读室](../product-visuals/README.md) · [公司案例与路线图](../cases/39-berkshire.md)
 
 本页独立拆解 **5 项** 代表产品、业务、渠道或研究系统；不将收购标的、失败项目与自主研发混为一谈。资料核对截至 **2026-12-30**，各数据以实际可查年份为准。
 
 **公司层面最近核实节点：** [2026 Q3 GEICO 赔付率上行](https://www.berkshirehathaway.com/qtrly/3rdqtr26.pdf#page=36)（2026-12-30 核对）。公司最新消息并不等于每个产品在该日都有新数据。
 
 产品的选择与竞争分析为基于公开史实的复盘，涉及因果的部分是可检验判断；未披露的单项营收、利润或份额不估造，改用首发日期、已公布规格、使用量或可核实的经营证据。历史对手与现今替代方案分开看。SMART 验收应在相同业务条件下设定基线、可达目标与停损条件：软件／云先做四周试点；消费、实体及物流以一个完整销售或交付周期复核；科研按相同基准与独立复验，均不是历史内部 KPI。
+
+
+**本篇图解入口：** [GEICO 车险](#p02)。先读产品决策图与场景，再读正式产品图片、背景、完整成长史和竞争验证。
 
 ## 产品导航
 
@@ -39,6 +42,13 @@
 <a name="p02"></a>
 
 ## 02 · GEICO 车险
+
+**场景引入（虚构示例）：** 顾客在线报价能省部分中间环节，但保险公司仍要承担事故赔付；保费增长不能代替风险定价。
+
+![GEICO 车险｜不经过代理人，车险能省多少钱？](../product-visuals/39-berkshire-p02.svg)
+
+*原创产品决策与成长图：比较的是两种解决方式，并非断言旧方式被取代。历史节点和数据见下文；起点资料：[GEICO History GEICO](https://www.geico.com/about/corporate/history/)。 [放大图](../product-visuals/39-berkshire-p02.svg)。*
+
 
 <img src="https://images.squarespace-cdn.com/content/v1/5e0bba8a96ceed0839129028/1590786272737-KUTYO6I9AVM5B9CTUI7Q/03_24011040_10.875x10.5_gecko_USAT%2Bcopy.jpg" alt="GEICO 车险 产品／服务的视觉参考" width="460">
 

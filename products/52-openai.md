@@ -1,12 +1,15 @@
 # OpenAI｜逐项产品故事
 
-[全书目录](../README.md) · [产品总索引](README.md) · [公司案例与路线图](../cases/52-openai.md)
+[全书目录](../README.md) · [产品总索引](README.md) · [产品图解阅读室](../product-visuals/README.md) · [公司案例与路线图](../cases/52-openai.md)
 
 本页独立拆解 **9 项** 代表产品、业务、渠道或研究系统；不将收购标的、失败项目与自主研发混为一谈。资料核对截至 **2026-12-30**，各数据以实际可查年份为准。
 
 **公司层面最近核实节点：** [2026-12 模型与行业工作流产品演进](https://openai.com/news/product-releases/?display=list)（2026-12-30 核对）。公司最新消息并不等于每个产品在该日都有新数据。
 
 产品的选择与竞争分析为基于公开史实的复盘，涉及因果的部分是可检验判断；未披露的单项营收、利润或份额不估造，改用首发日期、已公布规格、使用量或可核实的经营证据。历史对手与现今替代方案分开看。SMART 验收应在相同业务条件下设定基线、可达目标与停损条件：软件／云先做四周试点；消费、实体及物流以一个完整销售或交付周期复核；科研按相同基准与独立复验，均不是历史内部 KPI。
+
+
+**本篇图解入口：** [OpenAI API](#p03) · [ChatGPT](#p05) · [Codex 编程智能体](#p07)。先读产品决策图与场景，再读正式产品图片、背景、完整成长史和竞争验证。
 
 ## 产品导航
 
@@ -64,6 +67,13 @@
 
 ## 03 · OpenAI API
 
+**场景引入（虚构示例）：** 开发团队只需要从文本中抽取字段，训练完整模型太昂贵。租用接口节省研发，也带来模型版本与数据治理风险。
+
+![OpenAI API｜买模型API，为什么不用先训练一个模型？](../product-visuals/52-openai-p03.svg)
+
+*原创产品决策与成长图：比较的是两种解决方式，并非断言旧方式被取代。历史节点和数据见下文；起点资料：[OpenAI API OpenAI](https://openai.com/index/openai-api/?trk=article-ssr-frontend-pulse_little-text-block)。 [放大图](../product-visuals/52-openai-p03.svg)。*
+
+
 <img src="https://cdn.ai.cc/aitools/excel-openai-tabulate.jpg" alt="OpenAI API 产品／服务的视觉参考" width="460">
 
 *产品／服务视觉参考（展示版本、实物型号或界面可能晚于首发；亦可能为历史广告、工作现场或服务场景）。[图片出处：Análises do Excel (OpenAI Tabulate) 2026: Detalhes, Preços e Recursos](https://www.ai.cc/pt/app/excel-openai-tabulate/)；原图及商标权利归原权利人。*
@@ -104,6 +114,13 @@
 
 ## 05 · ChatGPT
 
+**场景引入（虚构示例）：** 一个不懂编程的人想改邮件。API需要另外写程序，聊天界面把模型能力直接交给普通人，也能承接用户反馈。
+
+![ChatGPT｜为什么公众聊天框和API不是同一产品？](../product-visuals/52-openai-p05.svg)
+
+*原创产品决策与成长图：比较的是两种解决方式，并非断言旧方式被取代。历史节点和数据见下文；起点资料：[2025 OpenAI 商业客户公告](https://openai.com/index/1-million-businesses-putting-ai-to-work/)。 [放大图](../product-visuals/52-openai-p05.svg)。*
+
+
 <img src="https://media.licdn.com/dms/image/v2/D5622AQHonsoRFsOFqA/feedshare-shrink_800/B56ZrXUS9qHYAg-/0/1764549013804?e=2147483647&amp;t=HEW0afsENMuB7xQfrMR9sqltXM26Wsd4Dp3zm2jHG_s&amp;v=beta" alt="ChatGPT 产品／服务的视觉参考" width="460">
 
 *产品／服务视觉参考（展示版本、实物型号或界面可能晚于首发；亦可能为历史广告、工作现场或服务场景）。[图片出处：Today it's been three years since OpenAI launched ChatGPT. Or rather *just* three years an](https://www.linkedin.com/posts/dkundel_today-its-been-three-years-since-openai-activity-7401054989948919809-_Aza)；原图及商标权利归原权利人。*
@@ -113,6 +130,8 @@
 **成长故事：** 2022-11发布，2023 Plus及插件/工具，2024多模态与记忆，后搜索、深度研究、文件、连接器和工作流。2026模型和行业版迭代，须人验收与权限。
 
 **关键数据：** 2022-11-30首发；2026-12模型与金融行业公告不是用户量/营收证明。
+
+**补充证据：** OpenAI 2025-11-05 公司公告披露 ChatGPT 超过 8 亿周活用户，并称全球有超过 100 万直接付费商用客户；后者包括 ChatGPT for Work 与直接 API 消费的组织，属于不同口径，不能据此计算 ChatGPT 的付费转化率。 [2025 OpenAI 商业客户公告](https://openai.com/index/1-million-businesses-putting-ai-to-work/)。
 
 **竞争对手与验证：** Claude.ai、Gemini、Copilot、Perplexity；比真实工作、错误返工、延迟、每验收任务成本和隐私。
 
@@ -143,6 +162,13 @@
 <a name="p07"></a>
 
 ## 07 · Codex 编程智能体
+
+**场景引入（虚构示例）：** 一个函数生成得很漂亮，测试仍可能失败。编程代理必须读取仓库、改文件、跑测试，并把修改交给人审查。
+
+![Codex 编程智能体｜代码会写，为什么还要会运行测试？](../product-visuals/52-openai-p07.svg)
+
+*原创产品决策与成长图：比较的是两种解决方式，并非断言旧方式被取代。历史节点和数据见下文；起点资料：[Introducing Codex OpenAI](https://openai.com/index/introducing-codex/?video=1084810944)。 [放大图](../product-visuals/52-openai-p07.svg)。*
+
 
 <img src="https://f005.backblazeb2.com/file/thejogroup/media/images/tools/codex_by_chatgpt_openai_com.png" alt="Codex 编程智能体 产品／服务的视觉参考" width="460">
 

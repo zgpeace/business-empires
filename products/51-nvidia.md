@@ -1,12 +1,15 @@
 # NVIDIA｜逐项产品故事
 
-[全书目录](../README.md) · [产品总索引](README.md) · [公司案例与路线图](../cases/51-nvidia.md)
+[全书目录](../README.md) · [产品总索引](README.md) · [产品图解阅读室](../product-visuals/README.md) · [公司案例与路线图](../cases/51-nvidia.md)
 
 本页独立拆解 **8 项** 代表产品、业务、渠道或研究系统；不将收购标的、失败项目与自主研发混为一谈。资料核对截至 **2026-12-30**，各数据以实际可查年份为准。
 
 **公司层面最近核实节点：** [2026 FY27 Q3 数据中心继续大规模扩张](https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027/)（2026-12-30 核对）。公司最新消息并不等于每个产品在该日都有新数据。
 
 产品的选择与竞争分析为基于公开史实的复盘，涉及因果的部分是可检验判断；未披露的单项营收、利润或份额不估造，改用首发日期、已公布规格、使用量或可核实的经营证据。历史对手与现今替代方案分开看。SMART 验收应在相同业务条件下设定基线、可达目标与停损条件：软件／云先做四周试点；消费、实体及物流以一个完整销售或交付周期复核；科研按相同基准与独立复验，均不是历史内部 KPI。
+
+
+**本篇图解入口：** [CUDA](#p03) · [DGX](#p05) · [Blackwell](#p07)。先读产品决策图与场景，再读正式产品图片、背景、完整成长史和竞争验证。
 
 ## 产品导航
 
@@ -63,6 +66,13 @@
 
 ## 03 · CUDA
 
+**场景引入（虚构示例）：** 研究员模型跑在GPU上，不只是芯片速度重要；已经写好的库、调试经验和团队技能，也会决定下一次采购。
+
+![CUDA｜学会一套编程工具为什么会留下来？](../product-visuals/51-nvidia-p03.svg)
+
+*原创产品决策与成长图：比较的是两种解决方式，并非断言旧方式被取代。历史节点和数据见下文；起点资料：[公司原章与参考资料](../cases/51-nvidia.md#参考资料)。 [放大图](../product-visuals/51-nvidia-p03.svg)。*
+
+
 <img src="https://img1.daumcdn.net/thumb/R1280x0/?fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2Fseb86%2FbtsMMmofRyO%2FiQSzNwONBY4sHGgbDwsZo1%2Fimg.png&amp;scode=mtistory2" alt="CUDA 产品／服务的视觉参考" width="460">
 
 *产品／服务视觉参考（展示版本、实物型号或界面可能晚于首发；亦可能为历史广告、工作现场或服务场景）。[图片出处：NVIDIA Driver, CUDA, cuDNN 설치하기 in Windows :: 머가필요해](https://www.whatwant.com/entry/NVIDIA-Driver-CUDA-cuDNN)；原图及商标权利归原权利人。*
@@ -103,6 +113,13 @@
 
 ## 05 · DGX
 
+**场景引入（虚构示例）：** GPU可以买到，但怎样供电、冷却、互联、安装驱动才能让模型跑起来？集成系统出售的是更短上线时间。
+
+![DGX｜买八块GPU就等于有一台AI服务器吗？](../product-visuals/51-nvidia-p05.svg)
+
+*原创产品决策与成长图：比较的是两种解决方式，并非断言旧方式被取代。历史节点和数据见下文；起点资料：[NVIDIA Advances AI Computing Revolution with New Volta-Based DGX Systems NVIDIA Newsroom](https://nvidianews.nvidia.com/news/nvidia-advances-ai-computing-revolution-with-new-volta-based-dgx-systems)。 [放大图](../product-visuals/51-nvidia-p05.svg)。*
+
+
 <img src="https://img.cheyun.com/w3/196/large/14642326546196.jpg" alt="DGX 产品／服务的视觉参考" width="460">
 
 *产品／服务视觉参考（展示版本、实物型号或界面可能晚于首发；亦可能为历史广告、工作现场或服务场景）。[图片出处：车云网](https://www.cheyun.com/articleDetail/10819)；原图及商标权利归原权利人。*
@@ -142,6 +159,13 @@
 <a name="p07"></a>
 
 ## 07 · Blackwell
+
+**场景引入（虚构示例）：** 模型跨多块芯片运行时，等待数据可能比计算还耗时。必须同时设计芯片、互联、供电、软件和整机。
+
+![Blackwell｜GB200的价值为何不只在一块芯片？](../product-visuals/51-nvidia-p07.svg)
+
+*原创产品决策与成长图：比较的是两种解决方式，并非断言旧方式被取代。历史节点和数据见下文；起点资料：[公司原章与参考资料](../cases/51-nvidia.md#参考资料)。 [放大图](../product-visuals/51-nvidia-p07.svg)。*
+
 
 <img src="https://cdn.i-scmp.com/sites/default/files/d8/images/canvas/2025/11/07/022a13ff-03eb-4fa5-8b69-ea1e8f269d51_1126e908.jpg" alt="Blackwell 产品／服务的视觉参考" width="460">
 

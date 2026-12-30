@@ -1,12 +1,15 @@
 # DeepMind｜逐项产品故事
 
-[全书目录](../README.md) · [产品总索引](README.md) · [公司案例与路线图](../cases/54-deepmind.md)
+[全书目录](../README.md) · [产品总索引](README.md) · [产品图解阅读室](../product-visuals/README.md) · [公司案例与路线图](../cases/54-deepmind.md)
 
 本页独立拆解 **6 项** 代表产品、业务、渠道或研究系统；不将收购标的、失败项目与自主研发混为一谈。资料核对截至 **2026-12-30**，各数据以实际可查年份为准。
 
 **公司层面最近核实节点：** [2026-12-10 激酶构象研究进展](https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/)（2026-12-30 核对）。公司最新消息并不等于每个产品在该日都有新数据。
 
 产品的选择与竞争分析为基于公开史实的复盘，涉及因果的部分是可检验判断；未披露的单项营收、利润或份额不估造，改用首发日期、已公布规格、使用量或可核实的经营证据。历史对手与现今替代方案分开看。SMART 验收应在相同业务条件下设定基线、可达目标与停损条件：软件／云先做四周试点；消费、实体及物流以一个完整销售或交付周期复核；科研按相同基准与独立复验，均不是历史内部 KPI。
+
+
+**本篇图解入口：** [AlphaFold](#p03) · [AlphaFold DB](#p04)。先读产品决策图与场景，再读正式产品图片、背景、完整成长史和竞争验证。
 
 ## 产品导航
 
@@ -61,6 +64,13 @@
 
 ## 03 · AlphaFold
 
+**场景引入（虚构示例）：** 序列像一行字符；真正执行生命功能的是折叠后的分子。预测结构可以缩小实验范围，但预测不是实验本身。
+
+![AlphaFold｜知道蛋白质序列，怎样得到三维结构？](../product-visuals/54-deepmind-p03.svg)
+
+*原创产品决策与成长图：比较的是两种解决方式，并非断言旧方式被取代。历史节点和数据见下文；起点资料：[AlphaFold — Google DeepMind](https://deepmind.google/science/alphafold/)。 [放大图](../product-visuals/54-deepmind-p03.svg)。*
+
+
 <img src="https://aisouken.blob.core.windows.net/article/10301/Alphafold.webp" alt="AlphaFold 产品／服务的视觉参考" width="460">
 
 *产品／服务视觉参考（展示版本、实物型号或界面可能晚于首发；亦可能为历史广告、工作现场或服务场景）。[图片出处：AlphaFoldとは？AIによるタンパク質構造予測の革命と今後の展望を徹底解説 AI総合研究所](https://www.ai-souken.com/article/what-is-alphafold)；原图及商标权利归原权利人。*
@@ -80,6 +90,13 @@
 <a name="p04"></a>
 
 ## 04 · AlphaFold DB
+
+**场景引入（虚构示例）：** 研究者要看一个蛋白结构，过去可能需等待新计算。预计算资源让更多人先看到预测，再决定做哪项实验。
+
+![AlphaFold DB｜数据库为什么能改变研究方式？](../product-visuals/54-deepmind-p04.svg)
+
+*原创产品决策与成长图：比较的是两种解决方式，并非断言旧方式被取代。历史节点和数据见下文；起点资料：[AlphaFold — Google DeepMind](https://deepmind.google/science/alphafold/)。 [放大图](../product-visuals/54-deepmind-p04.svg)。*
+
 
 <img src="https://cdn.ncbi.nlm.nih.gov/pmc/blobs/0775/10767828/5974ccee23f7/gkad1011figgra1.jpg" alt="AlphaFold DB 产品／服务的视觉参考" width="460">
 

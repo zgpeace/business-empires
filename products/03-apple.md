@@ -1,12 +1,15 @@
 # 苹果｜逐项产品故事
 
-[全书目录](../README.md) · [产品总索引](README.md) · [公司案例与路线图](../cases/03-apple.md)
+[全书目录](../README.md) · [产品总索引](README.md) · [产品图解阅读室](../product-visuals/README.md) · [公司案例与路线图](../cases/03-apple.md)
 
 本页独立拆解 **13 项** 代表产品、业务、渠道或研究系统；不将收购标的、失败项目与自主研发混为一谈。资料核对截至 **2026-12-30**，各数据以实际可查年份为准。
 
 **公司层面最近核实节点：** [2026 FY26 Q4 iPhone 与服务刷新纪录](https://www.apple.com/newsroom/2026/11/apple-reports-fourth-quarter-results/)（2026-12-30 核对）。公司最新消息并不等于每个产品在该日都有新数据。
 
 产品的选择与竞争分析为基于公开史实的复盘，涉及因果的部分是可检验判断；未披露的单项营收、利润或份额不估造，改用首发日期、已公布规格、使用量或可核实的经营证据。历史对手与现今替代方案分开看。SMART 验收应在相同业务条件下设定基线、可达目标与停损条件：软件／云先做四周试点；消费、实体及物流以一个完整销售或交付周期复核；科研按相同基准与独立复验，均不是历史内部 KPI。
+
+
+**本篇图解入口：** [iPhone](#p06) · [App Store](#p07) · [Apple Silicon](#p10)。先读产品决策图与场景，再读正式产品图片、背景、完整成长史和竞争验证。
 
 ## 产品导航
 
@@ -128,6 +131,13 @@
 
 ## 06 · iPhone
 
+**场景引入（虚构示例）：** 出门要带音乐播放器、电话和联网电脑。苹果把它们合成一块可触控的屏幕，却需要说服网络商和开发者。
+
+![iPhone｜一部手机怎样变成三部设备？](../product-visuals/03-apple-p06.svg)
+
+*原创产品决策与成长图：比较的是两种解决方式，并非断言旧方式被取代。历史节点和数据见下文；起点资料：[2007 苹果销量公告](https://www.apple.com/newsroom/2007/09/10Apple-Sells-One-Millionth-iPhone/)。 [放大图](../product-visuals/03-apple-p06.svg)。*
+
+
 <img src="https://www.webdesignmuseum.org/uploaded/timeline/apple-iphone/apple-iphone-2007.jpg" alt="iPhone 产品／服务的视觉参考" width="460">
 
 *产品／服务视觉参考（展示版本、实物型号或界面可能晚于首发；亦可能为历史广告、工作现场或服务场景）。[图片出处：Apple iPhone in 2007 - Web Design Museum](https://www.webdesignmuseum.org/gallery/apple-iphone-in-2007)；原图及商标权利归原权利人。*
@@ -137,6 +147,8 @@
 **成长故事：** 2007 首发多点触控、Safari；2008 3G 和 App Store；后 Retina、Touch ID、Face ID、自研 A 系列、5G、影像及 AI；产品升级依赖供应、芯片和长期应用生态。
 
 **关键数据：** 2007 初始 4GB/8GB 美国定价 499/599 美元；2026 FY26 Q4 iPhone 创九月季度收入纪录，公司收入不等于单机售量。
+
+**补充证据：** 苹果在 2007-09-10 宣布，首代 iPhone 在美国开售 74 天后卖出第 100 万部。公司同时回顾 iPod 达到同一里程碑用了接近两年。两次是在不同年代、不同产品与市场条件下完成的，不能把时间比值当作产品优劣。 [2007 苹果销量公告](https://www.apple.com/newsroom/2007/09/10Apple-Sells-One-Millionth-iPhone/)。
 
 **竞争对手与验证：** Nokia、BlackBerry 当年领先；如今 Galaxy、Pixel、国产旗舰。比应用、相机、支持期、到手价与留存。
 
@@ -148,6 +160,13 @@
 
 ## 07 · App Store
 
+**场景引入（虚构示例）：** 独立开发者写了一个小游戏，自己处理支付、安装、更新很难。统一商店让用户找到他，但审核和费率成为代价。
+
+![App Store｜500个应用怎样变成开发者经济？](../product-visuals/03-apple-p07.svg)
+
+*原创产品决策与成长图：比较的是两种解决方式，并非断言旧方式被取代。历史节点和数据见下文；起点资料：[2009 苹果 App Store 公告](https://www.apple.com/ca/newsroom/2009/04/24Apples-Revolutionary-App-Store-Downloads-Top-One-Billion-in-Just-Nine-Months/)。 [放大图](../product-visuals/03-apple-p07.svg)。*
+
+
 <img src="https://www.apple.com/newsroom/images/product/app-store/App_Store_10th_anniversary_iPhone_first_gen_07102018_inline.jpg.large_2x.jpg" alt="App Store 产品／服务的视觉参考" width="460">
 
 *产品／服务视觉参考（展示版本、实物型号或界面可能晚于首发；亦可能为历史广告、工作现场或服务场景）。[图片出处：El App Store cumple su décimo aniversario - Apple (MX)](https://www.apple.com/mx/newsroom/2018/07/app-store-turns-10/)；原图及商标权利归原权利人。*
@@ -157,6 +176,12 @@
 **成长故事：** 2008 上线，免费/付费应用后拓展应用内购、订阅、搜索广告和审核机制；欧盟等市场规则要求新分发选择。平台不是单纯下载站，争论在费率、控制与安全。
 
 **关键数据：** 2008 首发超过 500 个应用；首个周末超过 1000 万次下载（2008 苹果披露）。
+
+**补充证据：** 2009-04-24 苹果宣布 App Store 在约九个月内累计下载达到 10 亿次，当时可用应用超过 3.5 万个。下载次数并不等于独立用户、付费次数或开发者所得。 [2009 苹果 App Store 公告](https://www.apple.com/ca/newsroom/2009/04/24Apples-Revolutionary-App-Store-Downloads-Top-One-Billion-in-Just-Nine-Months/)。
+
+![从千万次到十亿次下载（真实历史或披露数据）](../product-visuals/apple-appstore-downloads.svg)
+
+*真实历史或披露数据。2008 最初周末逾千万下载来自产品原章，[2009-04-24 公告](https://www.apple.com/ca/newsroom/2009/04/24Apples-Revolutionary-App-Store-Downloads-Top-One-Billion-in-Just-Nine-Months/)披露累计 10 亿次；一格约 1,000 万次，首周末为超过此数。 [放大图](../product-visuals/apple-appstore-downloads.svg)。*
 
 **竞争对手与验证：** Google Play、其他商店、Web App、侧载；比较获客、审核、开发者净收入、安全和跨平台。
 
@@ -207,6 +232,13 @@
 <a name="p10"></a>
 
 ## 10 · Apple Silicon
+
+**场景引入（虚构示例）：** 设计师依靠多年积累的插件，即使新机快一倍，插件不工作也不敢换。
+
+![Apple Silicon｜换掉CPU，电脑还跑得动旧软件吗？](../product-visuals/03-apple-p10.svg)
+
+*原创产品决策与成长图：比较的是两种解决方式，并非断言旧方式被取代。历史节点和数据见下文；起点资料：[Mac 转向自研芯片](https://www.apple.com/newsroom/2020/06/apple-announces-mac-transition-to-apple-silicon/)。 [放大图](../product-visuals/03-apple-p10.svg)。*
+
 
 <img src="https://hexus.net/media/uploaded/2020/11/a260573d-96df-41c1-8d9d-d851ff89e183.jpg" alt="Apple Silicon 产品／服务的视觉参考" width="460">
 

@@ -1,12 +1,15 @@
 # 微软｜逐项产品故事
 
-[全书目录](../README.md) · [产品总索引](README.md) · [公司案例与路线图](../cases/10-microsoft.md)
+[全书目录](../README.md) · [产品总索引](README.md) · [产品图解阅读室](../product-visuals/README.md) · [公司案例与路线图](../cases/10-microsoft.md)
 
 本页独立拆解 **11 项** 代表产品、业务、渠道或研究系统；不将收购标的、失败项目与自主研发混为一谈。资料核对截至 **2026-12-30**，各数据以实际可查年份为准。
 
 **公司层面最近核实节点：** [2026 FY27 Q1 订阅、云和 AI 持续发展](https://www.microsoft.com/en-us/investor/earnings/fy-2027-q1/press-release-webcast)（2026-12-30 核对）。公司最新消息并不等于每个产品在该日都有新数据。
 
 产品的选择与竞争分析为基于公开史实的复盘，涉及因果的部分是可检验判断；未披露的单项营收、利润或份额不估造，改用首发日期、已公布规格、使用量或可核实的经营证据。历史对手与现今替代方案分开看。SMART 验收应在相同业务条件下设定基线、可达目标与停损条件：软件／云先做四周试点；消费、实体及物流以一个完整销售或交付周期复核；科研按相同基准与独立复验，均不是历史内部 KPI。
+
+
+**本篇图解入口：** [Office](#p04) · [Azure](#p06) · [Microsoft 365 Copilot](#p11)。先读产品决策图与场景，再读正式产品图片、背景、完整成长史和竞争验证。
 
 ## 产品导航
 
@@ -86,6 +89,13 @@
 
 ## 04 · Office
 
+**场景引入（虚构示例）：** 财务写表格、销售写报告、同事做演示。分开买软件还要解决文件交换与学习成本。
+
+![Office｜为什么三个软件要装进一个盒子？](../product-visuals/10-microsoft-p04.svg)
+
+*原创产品决策与成长图：比较的是两种解决方式，并非断言旧方式被取代。历史节点和数据见下文；起点资料：[微软 2011 年 Office 365 全球发布公告](https://news.microsoft.com/source/2011/06/28/microsoft-launches-office-365-globally/)。 [放大图](../product-visuals/10-microsoft-p04.svg)。*
+
+
 <img src="https://www.thenationalnews.com/resizer/v2/LZLODB5L3JFYPO2KXCJNMJJ6EY.jpg?auth=0afd6d66d5b181b5633b1133d92151bb500ba0192e9fdc35dcec58063127c208" alt="Office 产品／服务的视觉参考" width="460">
 
 *产品／服务视觉参考（展示版本、实物型号或界面可能晚于首发；亦可能为历史广告、工作现场或服务场景）。[图片出处：Microsoft turns 50: How it opened up Windows to the future The National](https://www.thenationalnews.com/future/technology/2025/04/04/microsoft-turns-50-how-it-opened-up-windows-to-the-future/)；原图及商标权利归原权利人。*
@@ -125,6 +135,13 @@
 <a name="p06"></a>
 
 ## 06 · Azure
+
+**场景引入（虚构示例）：** 企业已有Windows和SQL Server，但越来越多应用跑Linux。只做自家生态可能错失云迁移。
+
+![Azure｜微软为何从卖Windows走向租算力？](../product-visuals/10-microsoft-p06.svg)
+
+*原创产品决策与成长图：比较的是两种解决方式，并非断言旧方式被取代。历史节点和数据见下文；起点资料：[What is Azure? Microsoft Azure](https://azure.microsoft.com/en-us/resources/cloud-computing-dictionary/what-is-azure/?msockid=0e79976af24d64242dcd810cf31b65de)。 [放大图](../product-visuals/10-microsoft-p06.svg)。*
+
 
 <img src="https://www.wissa.net/content/images/ap1_1.jpg" alt="Azure 产品／服务的视觉参考" width="460">
 
@@ -226,6 +243,13 @@
 
 ## 11 · Microsoft 365 Copilot
 
+**场景引入（虚构示例）：** 团队给每人购买助手，自动生成文档很快；若核对错数字花得更久，采购未必划算。
+
+![Microsoft 365 Copilot｜AI席位花了30美元，省了多少时间？](../product-visuals/10-microsoft-p11.svg)
+
+*原创产品决策与成长图：比较的是两种解决方式，并非断言旧方式被取代。历史节点和数据见下文；起点资料：[Introducing Microsoft 365 Copilot – your copilot for work - The Official Microsoft Blog](https://blogs.microsoft.com/blog/2023/03/16/introducing-microsoft-365-copilot-your-copilot-for-work/)。 [放大图](../product-visuals/10-microsoft-p11.svg)。*
+
+
 <img src="https://aimarketwave.com/aimarketwave-images/Microsoft%20365%20Copilot_screenshot.png" alt="Microsoft 365 Copilot 产品／服务的视觉参考" width="460">
 
 *产品／服务视觉参考（展示版本、实物型号或界面可能晚于首发；亦可能为历史广告、工作现场或服务场景）。[图片出处：Microsoft 365 Copilot — Productivity AIMarketwave](https://aimarketwave.com/tools/microsoft-365-copilot)；原图及商标权利归原权利人。*
@@ -235,6 +259,10 @@
 **成长故事：** 2023 公布、11月企业商用；逐步加入 Word、Excel、Teams、Outlook、Copilot Studio 等，向 agent 工具深化；推广需验证用量与真正节省时间。
 
 **关键数据：** 2023 企业首发每用户每月 30 美元（当时附加价）；不以生成 token 当收益。
+
+![每月席位费要节省多少时间？（历史价格＋假设演算）](../product-visuals/copilot-seat-cost.svg)
+
+*历史价格＋假设演算。2023 年企业首发附加价 30 美元/用户/月（历史口径，见产品原文来源）；假设完全可变现的人工成本 40 美元/小时，30÷40=0.75 小时。必须扣除检查和返工，且节省时间未必直接变为现金节省。 [放大图](../product-visuals/copilot-seat-cost.svg)。*
 
 **竞争对手与验证：** Google Gemini for Workspace、ChatGPT Enterprise、Claude；按已授权真实任务测正确、返工、时间、有效席位。
 

@@ -1,12 +1,15 @@
 # Netflix｜逐项产品故事
 
-[全书目录](../README.md) · [产品总索引](README.md) · [公司案例与路线图](../cases/18-netflix.md)
+[全书目录](../README.md) · [产品总索引](README.md) · [产品图解阅读室](../product-visuals/README.md) · [公司案例与路线图](../cases/18-netflix.md)
 
 本页独立拆解 **6 项** 代表产品、业务、渠道或研究系统；不将收购标的、失败项目与自主研发混为一谈。资料核对截至 **2026-12-30**，各数据以实际可查年份为准。
 
 **公司层面最近核实节点：** [2026 Q3 订阅与广告双收入模型](https://s22.q4cdn.com/959853165/files/doc_financials/2026/q3/FINAL-Q3-26-Shareholder-Letter.pdf?trk=article-ssr-frontend-pulse_little-text-block#page=2)（2026-12-30 核对）。公司最新消息并不等于每个产品在该日都有新数据。
 
 产品的选择与竞争分析为基于公开史实的复盘，涉及因果的部分是可检验判断；未披露的单项营收、利润或份额不估造，改用首发日期、已公布规格、使用量或可核实的经营证据。历史对手与现今替代方案分开看。SMART 验收应在相同业务条件下设定基线、可达目标与停损条件：软件／云先做四周试点；消费、实体及物流以一个完整销售或交付周期复核；科研按相同基准与独立复验，均不是历史内部 KPI。
+
+
+**本篇图解入口：** [即时观看](#p03) · [原创剧集](#p04)。先读产品决策图与场景，再读正式产品图片、背景、完整成长史和竞争验证。
 
 ## 产品导航
 
@@ -61,6 +64,13 @@
 
 ## 03 · 即时观看
 
+**场景引入（虚构示例）：** 如果用户此刻想看一部电影，一千个立刻能看的选项，可能比七万个需要邮寄的更方便。
+
+![即时观看｜七万部DVD和一千部网片，选哪个？](../product-visuals/18-netflix-p03.svg)
+
+*原创产品决策与成长图：比较的是两种解决方式，并非断言旧方式被取代。历史节点和数据见下文；起点资料：[2007 Netflix 首发公告](https://about.netflix.com/en/news/netflix-offers-subscribers-the-option-of-instantly-watching-movies-on-their)。 [放大图](../product-visuals/18-netflix-p03.svg)。*
+
+
 <img src="https://miro.medium.com/v2/resize%3Afit%3A1400/0%2ARbn7iUWPbxC6jjkh.jpeg" alt="即时观看 产品／服务的视觉参考" width="460">
 
 *产品／服务视觉参考（展示版本、实物型号或界面可能晚于首发；亦可能为历史广告、工作现场或服务场景）。[图片出处：A Brief History of Netflix Personalization by Gibson Biddle Medium](https://gibsonbiddle.medium.com/a-brief-history-of-netflix-personalization-1f2debf010a1)；原图及商标权利归原权利人。*
@@ -71,6 +81,12 @@
 
 **关键数据：** 2007 首发约1000部在线视频（公司公告），远小于DVD目录；2016迁云完成。
 
+**补充证据：** 2007-01-16 Netflix 首发公告称 DVD 目录逾 70,000 部，即时观看只有约 1,000 部，先作为原有订阅的附加功能、分六个月推出。新渠道不需要第一天复制旧渠道的全部目录，先验证方便程度和播放体验。 [2007 Netflix 首发公告](https://about.netflix.com/en/news/netflix-offers-subscribers-the-option-of-instantly-watching-movies-on-their)。
+
+![先用少量内容验证新渠道（真实历史或披露数据）](../product-visuals/netflix-catalog.svg)
+
+*真实历史或披露数据。来源：[Netflix 2007 年首发公告](https://about.netflix.com/en/news/netflix-offers-subscribers-the-option-of-instantly-watching-movies-on-their)。DVD 条按 7 万这个下限画，非完整目录精准值。 [放大图](../product-visuals/netflix-catalog.svg)。*
+
 **竞争对手与验证：** 有线电视、YouTube、Hulu、其他SVOD；测起播/卡顿、观看、续费和内容成本。
 
 **参阅资料：** [Netflix 2007 年即时观看公告](https://about.netflix.com/en/news/netflix-offers-subscribers-the-option-of-instantly-watching-movies-on-their) · [公司原章与参考资料](../cases/18-netflix.md#参考资料)。
@@ -80,6 +96,13 @@
 <a name="p04"></a>
 
 ## 04 · 原创剧集
+
+**场景引入（虚构示例）：** 某部电视剧很火，版权方可以抬价或把它收回。自己投资内容，能换得更长控制权，但承担失败风险。
+
+![原创剧集｜为什么不只买别人的电视剧？](../product-visuals/18-netflix-p04.svg)
+
+*原创产品决策与成长图：比较的是两种解决方式，并非断言旧方式被取代。历史节点和数据见下文；起点资料：[公司原章与参考资料](../cases/18-netflix.md#参考资料)。 [放大图](../product-visuals/18-netflix-p04.svg)。*
+
 
 <img src="https://images.squarespace-cdn.com/content/v1/58e1117febbd1a7ec641bbf3/1510197285467-EOJUKJT1DSOELGCN8VZJ/image-asset.jpeg" alt="原创剧集 产品／服务的视觉参考" width="460">
 

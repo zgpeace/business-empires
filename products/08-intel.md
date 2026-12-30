@@ -1,12 +1,15 @@
 # 英特尔｜逐项产品故事
 
-[全书目录](../README.md) · [产品总索引](README.md) · [公司案例与路线图](../cases/08-intel.md)
+[全书目录](../README.md) · [产品总索引](README.md) · [产品图解阅读室](../product-visuals/README.md) · [公司案例与路线图](../cases/08-intel.md)
 
 本页独立拆解 **8 项** 代表产品、业务、渠道或研究系统；不将收购标的、失败项目与自主研发混为一谈。资料核对截至 **2026-12-30**，各数据以实际可查年份为准。
 
 **公司层面最近核实节点：** [2026 Q3 CPU 与制造转型继续](https://www.intc.com/news-events/press-releases/detail/1786/intel-reports-third-quarter-2026-financial-results)（2026-12-30 核对）。公司最新消息并不等于每个产品在该日都有新数据。
 
 产品的选择与竞争分析为基于公开史实的复盘，涉及因果的部分是可检验判断；未披露的单项营收、利润或份额不估造，改用首发日期、已公布规格、使用量或可核实的经营证据。历史对手与现今替代方案分开看。SMART 验收应在相同业务条件下设定基线、可达目标与停损条件：软件／云先做四周试点；消费、实体及物流以一个完整销售或交付周期复核；科研按相同基准与独立复验，均不是历史内部 KPI。
+
+
+**本篇图解入口：** [8086](#p03) · [至强 Xeon](#p07)。先读产品决策图与场景，再读正式产品图片、背景、完整成长史和竞争验证。
 
 ## 产品导航
 
@@ -62,6 +65,13 @@
 <a name="p03"></a>
 
 ## 03 · 8086
+
+**场景引入（虚构示例）：** 电脑厂不仅比较芯片速度，还怕旧软件和工具全都要重写；同指令体系让升级更可行。
+
+![8086｜一颗处理器为何影响了几代电脑？](../product-visuals/08-intel-p03.svg)
+
+*原创产品决策与成长图：比较的是两种解决方式，并非断言旧方式被取代。历史节点和数据见下文；起点资料：[The Intel ® 8086 and the IBM PC](https://www.intel.com/content/www/us/en/history/virtual-vault/articles/the-8086-and-the-ibm-pc.html)。 [放大图](../product-visuals/08-intel-p03.svg)。*
+
 
 <img src="https://www.raspberrypi.com/app/uploads/2022/07/Hero-Intel-8086-1-1536x1231.jpg" alt="8086 产品／服务的视觉参考" width="460">
 
@@ -142,6 +152,13 @@
 <a name="p07"></a>
 
 ## 07 · 至强 Xeon
+
+**场景引入（虚构示例）：** 一个网页每分钟要处理成千上万次请求，停机可能损失订单；需要内存、可靠性和长期认证。
+
+![至强 Xeon｜为什么服务器不是一台更大的PC？](../product-visuals/08-intel-p07.svg)
+
+*原创产品决策与成长图：比较的是两种解决方式，并非断言旧方式被取代。历史节点和数据见下文；起点资料：[Intel Unveils Future-Generation Xeon with Robust Performance and Efficiency Architectures](https://www.intel.com/content/www/us/en/newsroom/news/intel-unveils-future-generation-xeon.html)。 [放大图](../product-visuals/08-intel-p07.svg)。*
+
 
 <img src="https://cdn.mos.cms.futurecdn.net/gzN8TKVvZyE3EibxhFfZUn.jpg" alt="至强 Xeon 产品／服务的视觉参考" width="460">
 

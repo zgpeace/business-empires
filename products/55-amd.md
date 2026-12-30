@@ -1,12 +1,15 @@
 # AMD｜逐项产品故事
 
-[全书目录](../README.md) · [产品总索引](README.md) · [公司案例与路线图](../cases/55-amd.md)
+[全书目录](../README.md) · [产品总索引](README.md) · [产品图解阅读室](../product-visuals/README.md) · [公司案例与路线图](../cases/55-amd.md)
 
 本页独立拆解 **8 项** 代表产品、业务、渠道或研究系统；不将收购标的、失败项目与自主研发混为一谈。资料核对截至 **2026-12-30**，各数据以实际可查年份为准。
 
 **公司层面最近核实节点：** [2026 Q3 CPU 与 AI 加速器共同发展](https://ir.amd.com/news-events/press-releases/detail/1303/amd-reports-third-quarter-2026-financial-results)（2026-12-30 核对）。公司最新消息并不等于每个产品在该日都有新数据。
 
 产品的选择与竞争分析为基于公开史实的复盘，涉及因果的部分是可检验判断；未披露的单项营收、利润或份额不估造，改用首发日期、已公布规格、使用量或可核实的经营证据。历史对手与现今替代方案分开看。SMART 验收应在相同业务条件下设定基线、可达目标与停损条件：软件／云先做四周试点；消费、实体及物流以一个完整销售或交付周期复核；科研按相同基准与独立复验，均不是历史内部 KPI。
+
+
+**本篇图解入口：** [EPYC 霄龙](#p05) · [ROCm](#p08)。先读产品决策图与场景，再读正式产品图片、背景、完整成长史和竞争验证。
 
 ## 产品导航
 
@@ -103,6 +106,13 @@
 
 ## 05 · EPYC 霄龙
 
+**场景引入（虚构示例）：** 数据中心有大量软件授权与认证。芯片价格便宜并不够，换平台必须可预测且能运行原来应用。
+
+![EPYC 霄龙｜服务器客户为什么愿意换CPU供应商？](../product-visuals/55-amd-p05.svg)
+
+*原创产品决策与成长图：比较的是两种解决方式，并非断言旧方式被取代。历史节点和数据见下文；起点资料：[AMD为现代数据中心带来第四代AMD EPYC处理器，可提供卓越的性能、业界领先的能效和下一代架构 AMD](https://www.amd.com/zh-cn/newsroom/press-releases/2022-11-10-amd-amd-epyc.html)。 [放大图](../product-visuals/55-amd-p05.svg)。*
+
+
 <img src="https://i.ebayimg.com/images/g/D7YAAOSwcpxhTat4/s-l500.jpg" alt="EPYC 霄龙 产品／服务的视觉参考" width="460">
 
 *产品／服务视觉参考（展示版本、实物型号或界面可能晚于首发；亦可能为历史广告、工作现场或服务场景）。[图片出处：AMD EPYC 7763 cpu processor 64 core 128 threads 2.45GHz 280W up to3.5GHz eBay](https://www.ebay.com/itm/174951544943)；原图及商标权利归原权利人。*
@@ -162,6 +172,13 @@
 <a name="p08"></a>
 
 ## 08 · ROCm
+
+**场景引入（虚构示例）：** 一家公司购买GPU，千行CUDA代码未必能原样运行在另一种平台。软件库和工具决定换硬件的时间成本。
+
+![ROCm｜为什么有了AI芯片还需要软件栈？](../product-visuals/55-amd-p08.svg)
+
+*原创产品决策与成长图：比较的是两种解决方式，并非断言旧方式被取代。历史节点和数据见下文；起点资料：[ROCm release history — AMD ROCm 10.2.0](https://rocm.docs.amd.com/en/latest/release/versions.html)。 [放大图](../product-visuals/55-amd-p08.svg)。*
+
 
 <img src="https://cdn.neowin.com/news/images/uploaded/2026/01/1767690408_amd_ces_2026_30.webp" alt="ROCm 产品／服务的视觉参考" width="460">
 

@@ -1,12 +1,15 @@
 # 腾讯｜逐项产品故事
 
-[全书目录](../README.md) · [产品总索引](README.md) · [公司案例与路线图](../cases/05-tencent.md)
+[全书目录](../README.md) · [产品总索引](README.md) · [产品图解阅读室](../product-visuals/README.md) · [公司案例与路线图](../cases/05-tencent.md)
 
 本页独立拆解 **10 项** 代表产品、业务、渠道或研究系统；不将收购标的、失败项目与自主研发混为一谈。资料核对截至 **2026-12-30**，各数据以实际可查年份为准。
 
 **公司层面最近核实节点：** [2026 Q3 微信和云继续扩展](https://www.tencent.com/wp-content/uploads/2026/11/Tencent-Announces-2026-Third-Quarter-Results.pdf#page=2)（2026-12-30 核对）。公司最新消息并不等于每个产品在该日都有新数据。
 
 产品的选择与竞争分析为基于公开史实的复盘，涉及因果的部分是可检验判断；未披露的单项营收、利润或份额不估造，改用首发日期、已公布规格、使用量或可核实的经营证据。历史对手与现今替代方案分开看。SMART 验收应在相同业务条件下设定基线、可达目标与停损条件：软件／云先做四周试点；消费、实体及物流以一个完整销售或交付周期复核；科研按相同基准与独立复验，均不是历史内部 KPI。
+
+
+**本篇图解入口：** [微信](#p03) · [微信支付](#p04) · [小程序](#p06)。先读产品决策图与场景，再读正式产品图片、背景、完整成长史和竞争验证。
 
 ## 产品导航
 
@@ -65,6 +68,13 @@
 
 ## 03 · 微信
 
+**场景引入（虚构示例）：** 用户在群里问午餐吃什么，然后要付款、叫车、找商家。切换多个App很费力。
+
+![微信｜为什么聊天软件后来能办生活中的事？](../product-visuals/05-tencent-p03.svg)
+
+*原创产品决策与成长图：比较的是两种解决方式，并非断言旧方式被取代。历史节点和数据见下文；起点资料：[Tencent - Tencent 腾讯](https://www.tencent.com/en-us/about.html.html)。 [放大图](../product-visuals/05-tencent-p03.svg)。*
+
+
 <img src="https://ask.qcloudimg.com/http-save/5427142/d7kix29vf2.jpeg" alt="微信 产品／服务的视觉参考" width="460">
 
 *产品／服务视觉参考（展示版本、实物型号或界面可能晚于首发；亦可能为历史广告、工作现场或服务场景）。[图片出处：从0到10亿，微信后台架构及基础设施设计与实践！-腾讯云开发者社区-腾讯云](https://cloud.tencent.com/developer/article/1445567)；原图及商标权利归原权利人。*
@@ -84,6 +94,13 @@
 <a name="p04"></a>
 
 ## 04 · 微信支付
+
+**场景引入（虚构示例）：** 亲友发红包，收红包的人愿意完成绑卡。之后用同一能力扫码买东西，但交易风控不能靠熟人关系。
+
+![微信支付｜一封红包为何能带来支付习惯？](../product-visuals/05-tencent-p04.svg)
+
+*原创产品决策与成长图：比较的是两种解决方式，并非断言旧方式被取代。历史节点和数据见下文；起点资料：[微信支付 - Tencent](https://www.tencent.net.cn/zh-cn/products/weixin-pay/)。 [放大图](../product-visuals/05-tencent-p04.svg)。*
+
 
 <img src="https://dam.mediacorp.sg/image/upload/s--EpUcyW_X--/c_fill%2Cg_auto%2Ch_780%2Cw_1390/f_auto%2Cq_auto/v1/8world/images/2023/07/23/w.png?itok=qaohbxp_" alt="微信支付 产品／服务的视觉参考" width="460">
 
@@ -124,6 +141,13 @@
 <a name="p06"></a>
 
 ## 06 · 小程序
+
+**场景引入（虚构示例）：** 临时进店点单，用户不想下载、注册、占存储。扫码直接进入轻应用，商家也要接受平台规则。
+
+![小程序｜为了一杯奶茶，需要装一个App吗？](../product-visuals/05-tencent-p06.svg)
+
+*原创产品决策与成长图：比较的是两种解决方式，并非断言旧方式被取代。历史节点和数据见下文；起点资料：[公司原章与参考资料](../cases/05-tencent.md#参考资料)。 [放大图](../product-visuals/05-tencent-p06.svg)。*
+
 
 <img src="https://i-blog.csdnimg.cn/blog_migrate/0b67e4ba21880c636526a8dc623eba87.jpeg" alt="小程序 产品／服务的视觉参考" width="460">
 
