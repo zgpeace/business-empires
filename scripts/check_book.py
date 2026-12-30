@@ -113,3 +113,21 @@ for p in articles:
         dossier_total += 1
 assert dossier_total >= 335, dossier_total
 print(f"Verified {dossier_total} individual product stories, {dossier_images} linked images and {dossier_diagrams} original diagrams")
+
+# Employee culture and career research: all cases have a linked, sourced dossier.
+culture_index = (root / "culture/README.md").read_text()
+culture_total = 0
+for p in articles:
+    dossier = root / "culture" / p.name
+    assert dossier.is_file(), p
+    s = dossier.read_text()
+    assert "2026-12-30" in s and len(re.findall(r"https?://", s)) >= 1, p
+    for label in ("## 商业地位", "## 企业文化", "## 对员工好的地方", "## 晋升级别与职业发展", "## 晋升难度", "## 对员工不利", "## 综合判断", "## 参考资料"):
+        assert label in s, (p, label)
+    assert f"](../culture/{p.name})" in p.read_text(), p
+    assert "[文化与员工发展](#企业文化商业地位与员工发展)" in p.read_text().split("\n## ", 1)[0], p
+    assert f"]({p.name})" in culture_index and f"](../cases/{p.name})" in culture_index, p
+    assert "公开信息程度：" in s and "SMART 方法核验" in s, p
+    culture_total += 1
+assert culture_total >= 55
+print(f"Verified {culture_total} employee culture, career, benefits and risk dossiers")
