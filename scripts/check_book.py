@@ -60,7 +60,7 @@ profiles = 0
 for p in articles:
     s = p.read_text()
     assert s.count("## 公司档案") == 1, p
-    profile = s.split("## 公司档案", 1)[1].split("## 案例正文", 1)[0]
+    profile = s.split("## 公司档案", 1)[1].split("\n## ", 1)[0]
     for heading in ("### 主要产品与服务", "### 关键时间点", "### 商业亮点"):
         assert heading in profile, (p, heading)
     assert "**起点：" in profile, p
@@ -83,7 +83,7 @@ for p in articles:
     assert "2026-12-30" in history and re.search(r"https?://", history), p
     for label in ("Specific", "Measurable", "Achievable", "Relevant", "Time-bound"):
         assert label in history, (p, label)
-    assert "最新核对节点" in s.split("## 案例正文", 1)[0], p
+    assert "最新核对节点" in s.split("## 公司档案", 1)[1].split("\n## ", 1)[0], p
     assert f"../cases/{p.name}#重量级产品成长史" in product_index, p
 print(f"Verified {len(articles)} sourced product histories and SMART reviews")
 
@@ -170,3 +170,25 @@ for r in career:
 assert "FY2026" in (compdir / "32-walmart.md").read_text()
 assert "17个月" in (compdir / "32-walmart.md").read_text()
 print(f"Verified {len(career)} career metrics and cross-market evidence chapters")
+
+# Visual-first edition: all 55 original chapter mechanisms precede the story, with archives behind it.
+visual_dir = root / "visuals"
+visual_index = (visual_dir / "README.md").read_text()
+visual_files = list(visual_dir.glob("*.svg"))
+assert len(visual_files) >= 69
+ns = {"s": "http://www.w3.org/2000/svg"}
+for svg in visual_files:
+    element = ElementTree.parse(svg).getroot()
+    assert element.find("s:title", ns) is not None and element.find("s:desc", ns) is not None, svg
+    assert element.get("viewBox"), svg
+for p in articles:
+    s = p.read_text()
+    assert s.count("## 图解开场") == 1, p
+    assert s.index("## 图解开场") < s.index("## 案例正文") < s.index("## 公司档案") < s.index("## 重量级产品成长史"), p
+    block = s.split("## 图解开场", 1)[1].split("## 案例正文", 1)[0]
+    assert f"](../visuals/{p.stem}.svg)" in block and "读图重点" in block and "带着问题读故事" in block, p
+    assert "https://" in block and f"](../cases/{p.name}#图解开场)" in visual_index, p
+for story_id, file in (("p05", "aws-s3.svg"), ("p06", "aws-ec2.svg"), ("p08", "aws-lambda.svg")):
+    s = (root / "products/01-amazon.md").read_text().split(f'<a name="{story_id}"></a>', 1)[1].split('<a name="', 1)[0]
+    assert f"](../visuals/{file})" in s, story_id
+print(f"Verified {len(articles)} visual-first chapters and {len(visual_files)} original graphical explanations")

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 890" width="960" height="890" role="img" aria-labelledby="title desc" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><title id="title">怎样让客户敢替换原来的处理器？</title><desc id="desc">兼容、Zen、Chiplet｜供货之外的价值。替换障碍：客户已有程序 ， 迁移和运维需成本；兼容与架构：复用软件环境 ， 芯粒化组织制造；实际部署：性能、价格、供货 ， 与稳定性共同验收。客户愿意询价，还不代表愿意承担换机风险。 检验：实际工作负载、总成本与故障处理。</desc><defs><marker id="arr" viewBox="0 0 10 10" refX="8.7" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#475C87"/></marker><marker id="arrStart" viewBox="0 0 10 10" refX="1.3" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M10 0 0 5 10 10z" fill="#475C87"/></marker></defs>
+<rect x="1" y="1" width="958" height="888" rx="24" fill="#F8FAF8" stroke="#D3DFDC" stroke-width="2"/>
+<rect x="30" y="29" width="7" height="104" rx="3" fill="#475C87" stroke="none" stroke-width="2"/>
+<text x="54" y="71" font-size="40" fill="#162D38" font-weight="760" text-anchor="start">怎样让客户敢替换原来的处理器？</text>
+<text x="55" y="112" font-size="23" fill="#475C87" font-weight="650" text-anchor="start">兼容、Zen、Chiplet｜供货之外的价值</text>
+<rect x="46" y="153" width="868" height="130" rx="19" fill="#FFFFFF" stroke="#B6C7C9" stroke-width="2"/>
+<rect x="66" y="181" width="74" height="74" rx="15" fill="#EBEFFA" stroke="none" stroke-width="2"/>
+<g transform="translate(76 191) scale(0.84375)" fill="none" stroke="#475C87" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"><rect x="15" y="15" width="34" height="34" rx="4"/><rect x="24" y="24" width="16" height="16" rx="2"/><path d="M21 5v10m11-10v10m11-10v10M21 49v10m11-10v10m11-10v10M5 21h10m-10 11h10m-10 11h10M49 21h10m-10 11h10m-10 11h10"/></g>
+<text x="161" y="195.5" font-size="29" fill="#162D38" font-weight="700" text-anchor="start">替换障碍</text>
+<text x="161" y="233.5" font-size="26" fill="#465D67" font-weight="450" text-anchor="start">客户已有程序</text>
+<text x="161" y="264.5" font-size="26" fill="#465D67" font-weight="450" text-anchor="start">迁移和运维需成本</text>
+<rect x="46" y="324" width="868" height="130" rx="19" fill="#EBEFFA" stroke="#475C87" stroke-width="2"/>
+<rect x="66" y="352" width="74" height="74" rx="15" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<g transform="translate(76 362) scale(0.84375)" fill="none" stroke="#475C87" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"><circle cx="32" cy="32" r="19"/><circle cx="32" cy="32" r="7"/><path d="M32 4v9m0 38v9M4 32h9m38 0h9M12 12l6 6m28 28 6 6M12 52l6-6m28-28 6-6"/></g>
+<text x="161" y="366.5" font-size="29" fill="#162D38" font-weight="700" text-anchor="start">兼容与架构</text>
+<text x="161" y="404.5" font-size="26" fill="#465D67" font-weight="450" text-anchor="start">复用软件环境</text>
+<text x="161" y="435.5" font-size="26" fill="#465D67" font-weight="450" text-anchor="start">芯粒化组织制造</text>
+<rect x="46" y="495" width="868" height="130" rx="19" fill="#FFFFFF" stroke="#B6C7C9" stroke-width="2"/>
+<rect x="66" y="523" width="74" height="74" rx="15" fill="#EBEFFA" stroke="none" stroke-width="2"/>
+<g transform="translate(76 533) scale(0.84375)" fill="none" stroke="#475C87" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"><rect x="6" y="8" width="52" height="20" rx="4"/><rect x="6" y="36" width="52" height="20" rx="4"/><circle cx="14" cy="18" r="2"/><circle cx="14" cy="46" r="2"/><path d="M25 18h25M25 46h25"/></g>
+<text x="161" y="537.5" font-size="29" fill="#162D38" font-weight="700" text-anchor="start">实际部署</text>
+<text x="161" y="575.5" font-size="26" fill="#465D67" font-weight="450" text-anchor="start">性能、价格、供货</text>
+<text x="161" y="606.5" font-size="26" fill="#465D67" font-weight="450" text-anchor="start">与稳定性共同验收</text>
+<path d="M480 288 L480 316" fill="none" stroke="#475C87" stroke-width="4.5" stroke-linecap="round" marker-end="url(#arr)"/>
+<path d="M480 459 L480 487" fill="none" stroke="#475C87" stroke-width="4.5" stroke-linecap="round" marker-end="url(#arr)"/>
+<rect x="29" y="687" width="902" height="174" rx="18" fill="#163C46" stroke="none" stroke-width="2"/>
+<rect x="48" y="706" width="5" height="31" rx="2" fill="#C48334" stroke="none" stroke-width="2"/>
+<text x="66" y="736" font-size="29" fill="#FFFFFF" font-weight="680" text-anchor="start">客户愿意询价，还不代表愿意承担换机风险。</text>
+<text x="66" y="776" font-size="23" fill="#D8E9E5" font-weight="450" text-anchor="start">检验：实际工作负载、总成本与故障处理。</text>
+</svg>

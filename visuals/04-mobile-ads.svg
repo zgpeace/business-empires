@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700" role="img" aria-labelledby="title desc" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><title id="title">手机撑起广告收入半壁江山</title><desc id="desc">移动广告占总广告收入：2012 Q4 23%，2013 Q4 53%。</desc><defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 10 5 0 10z" fill="#1D5A78"/></marker></defs>
+<rect x="1" y="1" width="958" height="698" rx="22" fill="#F8FAF8" stroke="#D3DFDC" stroke-width="2"/>
+<rect x="30" y="30" width="7" height="89" rx="3" fill="#1D5A78" stroke="none" stroke-width="2"/>
+<text x="54" y="73" font-size="36" fill="#162D38" font-weight="750" text-anchor="start">手机撑起广告收入半壁江山</text>
+<text x="55" y="112" font-size="23" fill="#1D5A78" font-weight="600" text-anchor="start">移动广告占广告总收入｜第四季度｜历史数据</text>
+<text x="58" y="253" font-size="26" fill="#162D38" font-weight="700" text-anchor="start">2012</text>
+<rect x="185" y="210" width="700" height="62" rx="9" fill="#D5DFDD" stroke="none" stroke-width="2"/>
+<rect x="185" y="210" width="161" height="62" rx="9" fill="#1D5A78" stroke="none" stroke-width="2"/>
+<text x="361" y="196" font-size="38" fill="#1D5A78" font-weight="740" text-anchor="start">23%</text>
+<path d="M185 290 L885 290" stroke="#B6C7C9" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M185 290 L185 296" stroke="#A9B9B8" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M360 290 L360 296" stroke="#A9B9B8" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M535 290 L535 296" stroke="#A9B9B8" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M710 290 L710 296" stroke="#A9B9B8" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M885 290 L885 296" stroke="#A9B9B8" stroke-width="2" stroke-linecap="round" fill="none"/>
+<text x="58" y="401" font-size="26" fill="#162D38" font-weight="700" text-anchor="start">2013</text>
+<rect x="185" y="358" width="700" height="62" rx="9" fill="#D5DFDD" stroke="none" stroke-width="2"/>
+<rect x="185" y="358" width="371" height="62" rx="9" fill="#1D5A78" stroke="none" stroke-width="2"/>
+<text x="571" y="344" font-size="38" fill="#1D5A78" font-weight="740" text-anchor="start">53%</text>
+<path d="M185 438 L885 438" stroke="#B6C7C9" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M185 438 L185 444" stroke="#A9B9B8" stroke-width="2" stroke-linecap="round" fill="none"/>
+<text x="185" y="465" font-size="19" fill="#465D67" font-weight="500" text-anchor="middle">0%</text>
+<path d="M360 438 L360 444" stroke="#A9B9B8" stroke-width="2" stroke-linecap="round" fill="none"/>
+<text x="360" y="465" font-size="19" fill="#465D67" font-weight="500" text-anchor="middle">25%</text>
+<path d="M535 438 L535 444" stroke="#A9B9B8" stroke-width="2" stroke-linecap="round" fill="none"/>
+<text x="535" y="465" font-size="19" fill="#465D67" font-weight="500" text-anchor="middle">50%</text>
+<path d="M710 438 L710 444" stroke="#A9B9B8" stroke-width="2" stroke-linecap="round" fill="none"/>
+<text x="710" y="465" font-size="19" fill="#465D67" font-weight="500" text-anchor="middle">75%</text>
+<path d="M885 438 L885 444" stroke="#A9B9B8" stroke-width="2" stroke-linecap="round" fill="none"/>
+<text x="885" y="465" font-size="19" fill="#465D67" font-weight="500" text-anchor="middle">100%</text>
+<rect x="185" y="513" width="20" height="20" rx="3" fill="#1D5A78" stroke="none" stroke-width="2"/>
+<text x="215" y="529" font-size="23" fill="#465D67" font-weight="500" text-anchor="start">移动广告</text>
+<rect x="510" y="513" width="20" height="20" rx="3" fill="#D5DFDD" stroke="none" stroke-width="2"/>
+<text x="540" y="529" font-size="23" fill="#465D67" font-weight="500" text-anchor="start">其他广告</text>
+<rect x="29" y="583" width="902" height="88" rx="18" fill="#163C46" stroke="none" stroke-width="2"/>
+<text x="52" y="619" font-size="27" fill="#FFF" font-weight="670" text-anchor="start">移动用户不等于移动收入，关键是新的使用场景。</text>
+<text x="52" y="650" font-size="23" fill="#D8E9E5" font-weight="450" text-anchor="start">资料：Facebook 2013年第四季度业绩公告。</text>
+</svg>

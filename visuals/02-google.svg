@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 890" width="960" height="890" role="img" aria-labelledby="title desc" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><title id="title">搜索为何能养活免费服务？</title><desc id="desc">2000 年雅虎采用谷歌搜索｜随后发展广告。更多网页与链接：组织可检索的信息；搜索结果：用户更容易找到答案；广告匹配：按搜索意图连接商家；收入再投入：改善索引与基础设施。普通用户不必先为每次搜索付款。 检验：广告不能让搜索质量下降。</desc><defs><marker id="arr" viewBox="0 0 10 10" refX="8.7" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#1D5A78"/></marker><marker id="arrStart" viewBox="0 0 10 10" refX="1.3" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M10 0 0 5 10 10z" fill="#1D5A78"/></marker></defs>
+<rect x="1" y="1" width="958" height="888" rx="24" fill="#F8FAF8" stroke="#D3DFDC" stroke-width="2"/>
+<rect x="30" y="29" width="7" height="104" rx="3" fill="#1D5A78" stroke="none" stroke-width="2"/>
+<text x="54" y="71" font-size="40" fill="#162D38" font-weight="760" text-anchor="start">搜索为何能养活免费服务？</text>
+<text x="55" y="112" font-size="23" fill="#1D5A78" font-weight="650" text-anchor="start">2000 年雅虎采用谷歌搜索｜随后发展广告</text>
+<rect x="60" y="150" width="366" height="205" rx="19" fill="#E7F2F6" stroke="#1D5A78" stroke-width="2"/>
+<rect x="205" y="168" width="76" height="76" rx="18" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<g transform="translate(215 178) scale(0.875)" fill="none" stroke="#1D5A78" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"><circle cx="32" cy="32" r="25"/><ellipse cx="32" cy="32" rx="11" ry="25"/><path d="M7 32h50M13 18h38M13 46h38"/></g>
+<text x="243" y="281" font-size="29" fill="#162D38" font-weight="720" text-anchor="middle">更多网页与链接</text>
+<text x="243" y="315" font-size="25" fill="#465D67" font-weight="460" text-anchor="middle">组织可检索的信息</text>
+<rect x="534" y="150" width="366" height="205" rx="19" fill="#FFFFFF" stroke="#B6C7C9" stroke-width="2"/>
+<rect x="679" y="168" width="76" height="76" rx="18" fill="#E7F2F6" stroke="none" stroke-width="2"/>
+<g transform="translate(689 178) scale(0.875)" fill="none" stroke="#1D5A78" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"><circle cx="26" cy="26" r="18"/><path d="m39 39 17 17"/></g>
+<text x="717" y="281" font-size="29" fill="#162D38" font-weight="720" text-anchor="middle">搜索结果</text>
+<text x="717" y="315" font-size="25" fill="#465D67" font-weight="460" text-anchor="middle">用户更容易找到答案</text>
+<rect x="534" y="417" width="366" height="205" rx="19" fill="#FFFFFF" stroke="#B6C7C9" stroke-width="2"/>
+<rect x="679" y="435" width="76" height="76" rx="18" fill="#E7F2F6" stroke="none" stroke-width="2"/>
+<g transform="translate(689 445) scale(0.875)" fill="none" stroke="#1D5A78" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"><path d="M6 10h24l27 27-20 20L6 27z"/><circle cx="18" cy="20" r="4"/><path d="m30 30 11 11"/></g>
+<text x="717" y="548" font-size="29" fill="#162D38" font-weight="720" text-anchor="middle">广告匹配</text>
+<text x="717" y="582" font-size="25" fill="#465D67" font-weight="460" text-anchor="middle">按搜索意图连接商家</text>
+<rect x="60" y="417" width="366" height="205" rx="19" fill="#E7F2F6" stroke="#1D5A78" stroke-width="2"/>
+<rect x="205" y="435" width="76" height="76" rx="18" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<g transform="translate(215 445) scale(0.875)" fill="none" stroke="#1D5A78" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"><rect x="6" y="8" width="52" height="20" rx="4"/><rect x="6" y="36" width="52" height="20" rx="4"/><circle cx="14" cy="18" r="2"/><circle cx="14" cy="46" r="2"/><path d="M25 18h25M25 46h25"/></g>
+<text x="243" y="548" font-size="29" fill="#162D38" font-weight="720" text-anchor="middle">收入再投入</text>
+<text x="243" y="582" font-size="25" fill="#465D67" font-weight="460" text-anchor="middle">改善索引与基础设施</text>
+<path d="M434 253 L524 253" fill="none" stroke="#1D5A78" stroke-width="4.5" stroke-linecap="round" marker-end="url(#arr)"/>
+<path d="M717 363 L717 409" fill="none" stroke="#1D5A78" stroke-width="4.5" stroke-linecap="round" marker-end="url(#arr)"/>
+<path d="M527 520 L436 520" fill="none" stroke="#1D5A78" stroke-width="4.5" stroke-linecap="round" marker-end="url(#arr)"/>
+<path d="M243 409 L243 363" fill="none" stroke="#1D5A78" stroke-width="4.5" stroke-linecap="round" marker-end="url(#arr)"/>
+<rect x="29" y="687" width="902" height="174" rx="18" fill="#163C46" stroke="none" stroke-width="2"/>
+<rect x="48" y="706" width="5" height="31" rx="2" fill="#D77C3F" stroke="none" stroke-width="2"/>
+<text x="66" y="736" font-size="29" fill="#FFFFFF" font-weight="680" text-anchor="start">普通用户不必先为每次搜索付款。</text>
+<text x="66" y="776" font-size="23" fill="#D8E9E5" font-weight="450" text-anchor="start">检验：广告不能让搜索质量下降。</text>
+</svg>

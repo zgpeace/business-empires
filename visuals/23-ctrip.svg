@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 890" width="960" height="890" role="img" aria-labelledby="title desc" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><title id="title">酒店没收钱前，携程怎么赚钱？</title><desc id="desc">2003 年上市资料｜代理预订。旅客订房：平台确认可用房间；旅客与酒店：旅客入住并按规则 ， 向酒店支付房费；携程：提供预订和确认 ， 依协议获得佣金。一间房的房费与代理商收入不是同一个数字。 检验：预订转为入住后，佣金能否覆盖服务成本？</desc><defs><marker id="arr" viewBox="0 0 10 10" refX="8.7" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#5B537A"/></marker><marker id="arrStart" viewBox="0 0 10 10" refX="1.3" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M10 0 0 5 10 10z" fill="#5B537A"/></marker></defs>
+<rect x="1" y="1" width="958" height="888" rx="24" fill="#F8FAF8" stroke="#D3DFDC" stroke-width="2"/>
+<rect x="30" y="29" width="7" height="104" rx="3" fill="#5B537A" stroke="none" stroke-width="2"/>
+<text x="54" y="71" font-size="40" fill="#162D38" font-weight="760" text-anchor="start">酒店没收钱前，携程怎么赚钱？</text>
+<text x="55" y="112" font-size="23" fill="#5B537A" font-weight="650" text-anchor="start">2003 年上市资料｜代理预订</text>
+<rect x="46" y="153" width="868" height="130" rx="19" fill="#FFFFFF" stroke="#B6C7C9" stroke-width="2"/>
+<rect x="66" y="181" width="74" height="74" rx="15" fill="#F0EDF6" stroke="none" stroke-width="2"/>
+<g transform="translate(76 191) scale(0.84375)" fill="none" stroke="#5B537A" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"><path d="M5 10v47m54-22v22M5 40h54v10H5zM10 25h14v15H10zM24 30h26q9 0 9 10H24z"/></g>
+<text x="161" y="211" font-size="29" fill="#162D38" font-weight="700" text-anchor="start">旅客订房</text>
+<text x="161" y="249" font-size="26" fill="#465D67" font-weight="450" text-anchor="start">平台确认可用房间</text>
+<rect x="46" y="324" width="868" height="130" rx="19" fill="#F0EDF6" stroke="#5B537A" stroke-width="2"/>
+<rect x="66" y="352" width="74" height="74" rx="15" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<g transform="translate(76 362) scale(0.84375)" fill="none" stroke="#5B537A" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"><circle cx="20" cy="20" r="13"/><path d="m30 30 27 27m-6-6 5-5m-12-2 5-5"/></g>
+<text x="161" y="366.5" font-size="29" fill="#162D38" font-weight="700" text-anchor="start">旅客与酒店</text>
+<text x="161" y="404.5" font-size="26" fill="#465D67" font-weight="450" text-anchor="start">旅客入住并按规则</text>
+<text x="161" y="435.5" font-size="26" fill="#465D67" font-weight="450" text-anchor="start">向酒店支付房费</text>
+<rect x="46" y="495" width="868" height="130" rx="19" fill="#FFFFFF" stroke="#B6C7C9" stroke-width="2"/>
+<rect x="66" y="523" width="74" height="74" rx="15" fill="#F0EDF6" stroke="none" stroke-width="2"/>
+<g transform="translate(76 533) scale(0.84375)" fill="none" stroke="#5B537A" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"><rect x="17" y="5" width="30" height="54" rx="6"/><path d="M17 15h30M17 49h30M30 54h4"/></g>
+<text x="161" y="537.5" font-size="29" fill="#162D38" font-weight="700" text-anchor="start">携程</text>
+<text x="161" y="575.5" font-size="26" fill="#465D67" font-weight="450" text-anchor="start">提供预订和确认</text>
+<text x="161" y="606.5" font-size="26" fill="#465D67" font-weight="450" text-anchor="start">依协议获得佣金</text>
+<path d="M480 288 L480 316" fill="none" stroke="#5B537A" stroke-width="4.5" stroke-linecap="round" marker-end="url(#arr)"/>
+<path d="M480 459 L480 487" fill="none" stroke="#5B537A" stroke-width="4.5" stroke-linecap="round" marker-end="url(#arr)"/>
+<text x="505" y="316" font-size="19" fill="#5B537A" font-weight="650" text-anchor="start">房费</text>
+<text x="505" y="487" font-size="19" fill="#5B537A" font-weight="650" text-anchor="start">佣金（按协议）</text>
+<rect x="29" y="687" width="902" height="174" rx="18" fill="#163C46" stroke="none" stroke-width="2"/>
+<rect x="48" y="706" width="5" height="31" rx="2" fill="#C98541" stroke="none" stroke-width="2"/>
+<text x="66" y="736" font-size="29" fill="#FFFFFF" font-weight="680" text-anchor="start">一间房的房费与代理商收入不是同一个数字。</text>
+<text x="66" y="776" font-size="23" fill="#D8E9E5" font-weight="450" text-anchor="start">检验：预订转为入住后，佣金能否覆盖服务成本？</text>
+</svg>

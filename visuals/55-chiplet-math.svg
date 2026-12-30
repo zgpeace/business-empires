@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700" role="img" aria-labelledby="title desc" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><title id="title">一处瑕疵，大芯片与小芯粒有什么不同？</title><desc id="desc">四个大格一个瑕疵，三块可用；十六小格一个瑕疵，十五块可用，可拼三组另余三格。</desc><defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 10 5 0 10z" fill="#1D5A78"/></marker></defs>
+<rect x="1" y="1" width="958" height="698" rx="22" fill="#F8FAF8" stroke="#D3DFDC" stroke-width="2"/>
+<rect x="30" y="30" width="7" height="89" rx="3" fill="#1D5A78" stroke="none" stroke-width="2"/>
+<text x="54" y="73" font-size="36" fill="#162D38" font-weight="750" text-anchor="start">一处瑕疵，大芯片与小芯粒有什么不同？</text>
+<text x="55" y="112" font-size="23" fill="#1D5A78" font-weight="600" text-anchor="start">简化方格示意｜不代表真实晶圆良率、成本或芯粒尺寸</text>
+<text x="250" y="170" font-size="29" fill="#162D38" font-weight="720" text-anchor="middle">4块大格</text>
+<text x="710" y="170" font-size="29" fill="#162D38" font-weight="720" text-anchor="middle">16块小格</text>
+<rect x="119" y="209" width="127" height="127" rx="6" fill="#F8E4D8" stroke="#D77C3F" stroke-width="2"/>
+<path d="M130 220 L231 321" stroke="#D77C3F" stroke-width="5" stroke-linecap="round" fill="none"/>
+<path d="M231 220 L130 321" stroke="#D77C3F" stroke-width="5" stroke-linecap="round" fill="none"/>
+<rect x="254" y="209" width="127" height="127" rx="6" fill="#CBE1DB" stroke="#35664F" stroke-width="2"/>
+<rect x="119" y="344" width="127" height="127" rx="6" fill="#CBE1DB" stroke="#35664F" stroke-width="2"/>
+<rect x="254" y="344" width="127" height="127" rx="6" fill="#CBE1DB" stroke="#35664F" stroke-width="2"/>
+<rect x="578" y="208" width="61.5" height="61.5" rx="5" fill="#F8E4D8" stroke="#D77C3F" stroke-width="2"/>
+<path d="M587 217 L630 260" stroke="#D77C3F" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M630 217 L587 260" stroke="#D77C3F" stroke-width="4" stroke-linecap="round" fill="none"/>
+<rect x="645.5" y="208" width="61.5" height="61.5" rx="5" fill="#CBE1DB" stroke="#35664F" stroke-width="2"/>
+<rect x="713" y="208" width="61.5" height="61.5" rx="5" fill="#CBE1DB" stroke="#35664F" stroke-width="2"/>
+<rect x="780.5" y="208" width="61.5" height="61.5" rx="5" fill="#CBE1DB" stroke="#35664F" stroke-width="2"/>
+<rect x="578" y="275.5" width="61.5" height="61.5" rx="5" fill="#CBE1DB" stroke="#35664F" stroke-width="2"/>
+<rect x="645.5" y="275.5" width="61.5" height="61.5" rx="5" fill="#CBE1DB" stroke="#35664F" stroke-width="2"/>
+<rect x="713" y="275.5" width="61.5" height="61.5" rx="5" fill="#CBE1DB" stroke="#35664F" stroke-width="2"/>
+<rect x="780.5" y="275.5" width="61.5" height="61.5" rx="5" fill="#CBE1DB" stroke="#35664F" stroke-width="2"/>
+<rect x="578" y="343" width="61.5" height="61.5" rx="5" fill="#CBE1DB" stroke="#35664F" stroke-width="2"/>
+<rect x="645.5" y="343" width="61.5" height="61.5" rx="5" fill="#CBE1DB" stroke="#35664F" stroke-width="2"/>
+<rect x="713" y="343" width="61.5" height="61.5" rx="5" fill="#CBE1DB" stroke="#35664F" stroke-width="2"/>
+<rect x="780.5" y="343" width="61.5" height="61.5" rx="5" fill="#CBE1DB" stroke="#35664F" stroke-width="2"/>
+<rect x="578" y="410.5" width="61.5" height="61.5" rx="5" fill="#CBE1DB" stroke="#35664F" stroke-width="2"/>
+<rect x="645.5" y="410.5" width="61.5" height="61.5" rx="5" fill="#CBE1DB" stroke="#35664F" stroke-width="2"/>
+<rect x="713" y="410.5" width="61.5" height="61.5" rx="5" fill="#CBE1DB" stroke="#35664F" stroke-width="2"/>
+<rect x="780.5" y="410.5" width="61.5" height="61.5" rx="5" fill="#CBE1DB" stroke="#35664F" stroke-width="2"/>
+<text x="250" y="522" font-size="31" fill="#35664F" font-weight="740" text-anchor="middle">3块可用大格</text>
+<text x="710" y="522" font-size="31" fill="#35664F" font-weight="740" text-anchor="middle">15块可用小格</text>
+<rect x="29" y="583" width="902" height="88" rx="18" fill="#163C46" stroke="none" stroke-width="2"/>
+<text x="52" y="619" font-size="27" fill="#FFF" font-weight="670" text-anchor="start">小格可组合3组，并留下3个好格。</text>
+<text x="52" y="650" font-size="23" fill="#D8E9E5" font-weight="450" text-anchor="start">真实芯粒还需计入互联、封装、测试成本与设计约束。</text>
+</svg>

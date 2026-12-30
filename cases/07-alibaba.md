@@ -1,43 +1,15 @@
 # 阿里巴巴｜27 家商户怎样办出第一届双十一？
 
-[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史) · [逐项产品故事](../products/07-alibaba.md) · [文化与员工发展](#企业文化商业地位与员工发展)
+[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [先读图](#图解开场) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史) · [逐项产品故事](../products/07-alibaba.md) · [文化与员工发展](#企业文化商业地位与员工发展)
 
-## 公司档案
+## 图解开场
 
-<img src="../logos/alibaba.svg" alt="Alibaba 阿里巴巴 单色品牌标志" width="120">
+![一台相机怎样让陌生人敢交易？——平台不必自己买断每件货，却必须帮助双方放心成交。](../visuals/07-alibaba.svg)
 
-*单色品牌标志 · [标志来源](https://github.com/simple-icons/simple-icons/blob/develop/icons/alibabadotcom.svg)。商标归相应权利人所有。*
+- **读图重点：** 平台不必自己买断每件货，却必须帮助双方放心成交。
+- **带着问题读故事：** 成交额之外，退款、履约和商家收益是否健康？
 
-**Alibaba 阿里巴巴**　｜　**起点：1999 年**　｜　中国杭州｜电商平台、云计算与物流协同
-
-马云等创立企业间信息平台，随后扩展消费者电商、企业技术服务与物流协同；支付宝后归蚂蚁集团体系。
-
-### 主要产品与服务
-
-<img src="https://cdn.i-scmp.com/sites/default/files/styles/1020x680/public/d8/images/canvas/2025/08/06/ceef7fdc-9236-46ba-90fb-82016aad859c_0abd18a0.jpg?itok=tcnwwb-t&amp;v=1754474577" alt="淘宝 App（非 2003 年初版）" width="460">
-
-*淘宝 App（非 2003 年初版） · 产品／服务视觉参考（第三方外链） · [图片来源](https://www.scmp.com/tech/big-tech/article/3320969/alibabas-taobao-debuts-multi-tier-loyalty-scheme-offering-shopping-discounts-hotel-perks)。*
-
-代表产品：淘宝电商界面。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
-
-### 关键时间点
-
-- 1999 Alibaba.com
-- 2003 淘宝
-- 2008 淘宝商城
-- 2009 首届双十一、阿里云
-- 2012 淘宝商城更名天猫
-- 2013 菜鸟成立
-- 2023 通义千问
-- **最新核对节点**：[2026 九月季度云外部经常性收入扩张](https://www.sec.gov/Archives/edgar/data/1577552/000110465926130115/tm2630263d1_ex99-1.htm)（2026-12-30 核对）
-
-### 商业亮点
-
-让商家接触消费者，平台提供交易规则及工具；双十一检验支付、库存和物流协同。
-
-*档案与时间点依据：[原有发展路线图](../atlas/07-alibaba.svg) · [重量级产品成长史](#重量级产品成长史) · [本篇参考资料](#参考资料) · [阿里巴巴介绍淘宝](https://www.alibabagroup.com/en-US/about-alibaba-businesses-1744508703945523200)。*
-
----
+*原创机制示意图。箭头表示本图讨论的关系或选择，不代表已量化的因果。 [资料：阿里集团发展回顾](https://www.accc.gov.au/system/files/public-registers/documents/56.%20Alibaba%20Group%202020%20Annual%20Report.pdf) · [放大图](../visuals/07-alibaba.svg) · [图解阅读索引](../visuals/README.md)。*
 
 ## 案例正文
 
@@ -113,6 +85,43 @@
 在淘宝搜索电饭锅的人已经知道自己要买什么。刷短视频看到一道焖饭才想换锅的人，需求可能在抖音上就被满足了。阿里巴巴能否继续吸引商家，取决于它除了卖出第一次点击，还能否帮助店家经营第二笔订单。把同一口锅在两个渠道的退货和复购算进去，结果可能和直播当晚很不同。
 
 现在请你换到那位相机卖家的位置。要是他手里还有第二台，肯直接在原来的店铺挂出来，省下重新向陌生人证明自己的工夫，第一笔买卖才算给这家平台留下了一点家底。
+
+---
+
+## 公司档案
+
+<img src="../logos/alibaba.svg" alt="Alibaba 阿里巴巴 单色品牌标志" width="120">
+
+*单色品牌标志 · [标志来源](https://github.com/simple-icons/simple-icons/blob/develop/icons/alibabadotcom.svg)。商标归相应权利人所有。*
+
+**Alibaba 阿里巴巴**　｜　**起点：1999 年**　｜　中国杭州｜电商平台、云计算与物流协同
+
+马云等创立企业间信息平台，随后扩展消费者电商、企业技术服务与物流协同；支付宝后归蚂蚁集团体系。
+
+### 主要产品与服务
+
+<img src="https://cdn.i-scmp.com/sites/default/files/styles/1020x680/public/d8/images/canvas/2025/08/06/ceef7fdc-9236-46ba-90fb-82016aad859c_0abd18a0.jpg?itok=tcnwwb-t&amp;v=1754474577" alt="淘宝 App（非 2003 年初版）" width="460">
+
+*淘宝 App（非 2003 年初版） · 产品／服务视觉参考（第三方外链） · [图片来源](https://www.scmp.com/tech/big-tech/article/3320969/alibabas-taobao-debuts-multi-tier-loyalty-scheme-offering-shopping-discounts-hotel-perks)。*
+
+代表产品：淘宝电商界面。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
+
+### 关键时间点
+
+- 1999 Alibaba.com
+- 2003 淘宝
+- 2008 淘宝商城
+- 2009 首届双十一、阿里云
+- 2012 淘宝商城更名天猫
+- 2013 菜鸟成立
+- 2023 通义千问
+- **最新核对节点**：[2026 九月季度云外部经常性收入扩张](https://www.sec.gov/Archives/edgar/data/1577552/000110465926130115/tm2630263d1_ex99-1.htm)（2026-12-30 核对）
+
+### 商业亮点
+
+让商家接触消费者，平台提供交易规则及工具；双十一检验支付、库存和物流协同。
+
+*档案与时间点依据：[原有发展路线图](../atlas/07-alibaba.svg) · [重量级产品成长史](#重量级产品成长史) · [本篇参考资料](#参考资料) · [阿里巴巴介绍淘宝](https://www.alibabagroup.com/en-US/about-alibaba-businesses-1744508703945523200)。*
 
 ## 重量级产品成长史
 

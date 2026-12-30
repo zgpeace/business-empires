@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700" role="img" aria-labelledby="title desc" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><title id="title">同样备餐12分钟，派单怎样改变等待？</title><desc id="desc">商家0-12分钟备餐；骑手4-12分钟到店可与备餐重叠；若出餐才派单，20分钟取餐。</desc><defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 10 5 0 10z" fill="#1D5A78"/></marker></defs>
+<rect x="1" y="1" width="958" height="698" rx="22" fill="#F8FAF8" stroke="#D3DFDC" stroke-width="2"/>
+<rect x="30" y="30" width="7" height="89" rx="3" fill="#1D5A78" stroke="none" stroke-width="2"/>
+<text x="54" y="73" font-size="36" fill="#162D38" font-weight="750" text-anchor="start">同样备餐12分钟，派单怎样改变等待？</text>
+<text x="55" y="112" font-size="23" fill="#1D5A78" font-weight="600" text-anchor="start">示意分钟数｜商家12分钟；骑手8分钟到店</text>
+<text x="56" y="193" font-size="26" fill="#162D38" font-weight="700" text-anchor="start">方案一 · 并行调度</text>
+<text x="56" y="261" font-size="25" fill="#465D67" font-weight="600" text-anchor="start">商家备餐</text>
+<rect x="250" y="230" width="372" height="45" rx="7" fill="#1D5A78" stroke="none" stroke-width="2"/>
+<text x="264" y="261" font-size="23" fill="#fff" font-weight="650" text-anchor="start">12分钟</text>
+<text x="56" y="328" font-size="25" fill="#465D67" font-weight="600" text-anchor="start">骑手到店</text>
+<rect x="374" y="297" width="248" height="45" rx="7" fill="#D77C3F" stroke="none" stroke-width="2"/>
+<text x="388" y="328" font-size="23" fill="#fff" font-weight="650" text-anchor="start">8分钟</text>
+<path d="M622 221 L622 348" stroke="#35664F" stroke-width="3" stroke-linecap="round" fill="none"/>
+<text x="622" y="378" font-size="22" fill="#35664F" font-weight="650" text-anchor="middle">12分钟取餐</text>
+<text x="56" y="430" font-size="26" fill="#162D38" font-weight="700" text-anchor="start">方案二 · 出餐后才派单</text>
+<rect x="250" y="452" width="372" height="48" rx="7" fill="#1D5A78" stroke="none" stroke-width="2"/>
+<rect x="622" y="452" width="248" height="48" rx="7" fill="#D77C3F" stroke="none" stroke-width="2"/>
+<text x="265" y="484" font-size="23" fill="#fff" font-weight="650" text-anchor="start">备餐 12分钟</text>
+<text x="634" y="484" font-size="23" fill="#fff" font-weight="650" text-anchor="start">骑手 8分钟</text>
+<text x="870" y="528" font-size="23" fill="#D77C3F" font-weight="650" text-anchor="end">20分钟取餐</text>
+<rect x="29" y="583" width="902" height="88" rx="18" fill="#163C46" stroke="none" stroke-width="2"/>
+<text x="52" y="619" font-size="27" fill="#FFF" font-weight="670" text-anchor="start">并行减少等待，不必让厨师和骑手冒险加快。</text>
+<text x="52" y="650" font-size="23" fill="#D8E9E5" font-weight="450" text-anchor="start">时间为假设；不是实际工时或订单平均时长。</text>
+</svg>

@@ -1,43 +1,15 @@
 # 沃尔玛｜门店开得越多，为什么越需要配送中心？
 
-[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史) · [逐项产品故事](../products/32-walmart.md) · [文化与员工发展](#企业文化商业地位与员工发展)
+[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [先读图](#图解开场) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史) · [逐项产品故事](../products/32-walmart.md) · [文化与员工发展](#企业文化商业地位与员工发展)
 
-## 公司档案
+## 图解开场
 
-<img src="../logos/walmart.svg" alt="Walmart 沃尔玛 单色品牌标志" width="120">
+![店越多，为什么越需要配送中心？——小店各自采购变成一套网络，规模来自相互连接。](../visuals/32-walmart.svg)
 
-*单色品牌标志 · [标志来源](https://github.com/simple-icons/simple-icons/blob/11.0.0/icons/walmart.svg)。商标归相应权利人所有。*
+- **读图重点：** 小店各自采购变成一套网络，规模来自相互连接。
+- **带着问题读故事：** 配送中心成本能否被库存周转和运输效率抵消？
 
-**Walmart 沃尔玛**　｜　**起点：1962 年**　｜　美国｜大众零售、会员仓储与电商
-
-山姆·沃尔顿创办折扣零售店，以区域密集布店和配送体系提高商品周转。
-
-### 主要产品与服务
-
-<img src="https://static.brightspot.com/dims4/default/f62597d/2147483647/strip/true/crop/1600x1200%2B0%2B0/resize/1440x1080%21/format/webp/quality/90/?url=https%3A%2F%2Fstatic.brightspot.com%2F33%2F33%2Fe37203ee464aaf0d3edca3b02c00%2Fwalmart-case-study-hero.webp" alt="Walmart 门店（展示版本不一定为首次推出版本）" width="460">
-
-*Walmart 门店（展示版本不一定为首次推出版本） · 产品／服务视觉参考（第三方外链） · [图片来源](https://www.brightspot.com/customers/case-studies/walmart)。*
-
-代表产品：Walmart 门店。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
-
-### 关键时间点
-
-- 1962 首家 Walmart
-- 1970 配送中心
-- 1983 Sam's Club
-- 1988 Supercenter
-- 2000 年代发展电商
-- 2016 收购 Jet.com
-- 2020 年代门店提货与配送
-- **最新核对节点**：[2026 FY27 Q3 门店履约支持电商](https://stock.walmart.com/_assets/_4270e50c4c5947182b0216433ae2d92f/walmart/db/938/10001/earnings_release/Earnings_Release_%28FY27_Q3%29.pdf#page=1)（2026-12-30 核对）
-
-### 商业亮点
-
-配送中心服务密集门店，采购与补货规模支持低价；门店也能成为线上自提节点。
-
-*档案与时间点依据：[原有发展路线图](../atlas/32-walmart.svg) · [重量级产品成长史](#重量级产品成长史) · [本篇参考资料](#参考资料) · [山姆会员店的发展](https://corporate.walmart.com/about/samsclub/sams-club-history)。*
-
----
+*原创机制示意图。箭头表示本图讨论的关系或选择，不代表已量化的因果。 [资料：沃尔玛历史](https://corporate.walmart.com/about/history) · [放大图](../visuals/32-walmart.svg) · [图解阅读索引](../visuals/README.md)。*
 
 ## 案例正文
 
@@ -111,6 +83,43 @@
 一名员工推着拣货车替线上顾客买菜，可能正好拿走店内顾客想要的最后一盒鸡蛋。和亚马逊相比，沃尔玛有许多离住宅很近的货架，也要在同一份库存上兑现两个承诺。线上显示有货、到店却不得不换货的次数，能检验这张门店网络是否真的成了优势。
 
 所以那辆每天从镇口经过的卡车，咱们还得追上去看一眼。车上有空地方，小镇捎带就能服务。已经塞得满满当当，新店一开就得再买一辆车，刚才那道选址题可得重算。
+
+---
+
+## 公司档案
+
+<img src="../logos/walmart.svg" alt="Walmart 沃尔玛 单色品牌标志" width="120">
+
+*单色品牌标志 · [标志来源](https://github.com/simple-icons/simple-icons/blob/11.0.0/icons/walmart.svg)。商标归相应权利人所有。*
+
+**Walmart 沃尔玛**　｜　**起点：1962 年**　｜　美国｜大众零售、会员仓储与电商
+
+山姆·沃尔顿创办折扣零售店，以区域密集布店和配送体系提高商品周转。
+
+### 主要产品与服务
+
+<img src="https://static.brightspot.com/dims4/default/f62597d/2147483647/strip/true/crop/1600x1200%2B0%2B0/resize/1440x1080%21/format/webp/quality/90/?url=https%3A%2F%2Fstatic.brightspot.com%2F33%2F33%2Fe37203ee464aaf0d3edca3b02c00%2Fwalmart-case-study-hero.webp" alt="Walmart 门店（展示版本不一定为首次推出版本）" width="460">
+
+*Walmart 门店（展示版本不一定为首次推出版本） · 产品／服务视觉参考（第三方外链） · [图片来源](https://www.brightspot.com/customers/case-studies/walmart)。*
+
+代表产品：Walmart 门店。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
+
+### 关键时间点
+
+- 1962 首家 Walmart
+- 1970 配送中心
+- 1983 Sam's Club
+- 1988 Supercenter
+- 2000 年代发展电商
+- 2016 收购 Jet.com
+- 2020 年代门店提货与配送
+- **最新核对节点**：[2026 FY27 Q3 门店履约支持电商](https://stock.walmart.com/_assets/_4270e50c4c5947182b0216433ae2d92f/walmart/db/938/10001/earnings_release/Earnings_Release_%28FY27_Q3%29.pdf#page=1)（2026-12-30 核对）
+
+### 商业亮点
+
+配送中心服务密集门店，采购与补货规模支持低价；门店也能成为线上自提节点。
+
+*档案与时间点依据：[原有发展路线图](../atlas/32-walmart.svg) · [重量级产品成长史](#重量级产品成长史) · [本篇参考资料](#参考资料) · [山姆会员店的发展](https://corporate.walmart.com/about/samsclub/sams-club-history)。*
 
 ## 重量级产品成长史
 

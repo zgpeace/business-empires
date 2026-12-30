@@ -123,6 +123,10 @@
 
 ## 05 · AWS S3
 
+![S3：数据可以像包裹一样存取](../visuals/aws-s3.svg)
+
+**先读懂产品：** 2006 年约1 PB、400节点 → 2026年3月超过500万亿对象。 验证：读取延迟、权限、备份与迁出总成本；规模非SLA。 [资料：S3二十周年回顾](https://aws.amazon.com/blogs/aws/twenty-years-of-amazon-s3-and-building-whats-next/) · [放大图](../visuals/aws-s3.svg)。
+
 <img src="https://d2908q01vomqb2.cloudfront.net/da4b9237bacccdf19c0760cab7aec4a8359010b0/2026/03/10/s3-illustration-2.png" alt="AWS S3 产品／服务的视觉参考" width="460">
 
 *产品／服务视觉参考（展示版本、实物型号或界面可能晚于首发；亦可能为历史广告、工作现场或服务场景）。[图片出处：Twenty years of Amazon S3 and building what’s next AWS News Blog](https://aws.amazon.com/blogs/aws/twenty-years-of-amazon-s3-and-building-whats-next/)；原图及商标权利归原权利人。*
@@ -142,6 +146,10 @@
 <a name="p06"></a>
 
 ## 06 · AWS EC2
+
+![EC2：先租机器，而不先买机器](../visuals/aws-ec2.svg)
+
+**先读懂产品：** 把难以撤回的硬件采购，变成可以调整的容量决策。 验证：相同负载下的成本、P95延迟、可靠性和恢复能力。 [资料：EC2二十周年回顾](https://aws.amazon.com/blogs/aws/happy-20th-birthday-amazon-ec2/) · [放大图](../visuals/aws-ec2.svg)。
 
 <img src="https://miro.medium.com/v2/1%2Al4Rq3rIZpwBxKtJhU0li2A.png" alt="AWS EC2 产品／服务的视觉参考" width="460">
 
@@ -182,6 +190,10 @@
 <a name="p08"></a>
 
 ## 08 · AWS Lambda
+
+![Lambda：有事时才调用一段程序](../visuals/aws-lambda.svg)
+
+**先读懂产品：** 不用为每个短任务维持常驻服务器；不代表无需管理应用。 验证：冷启动、重复事件、失败重试、权限及总成本。 [资料：Lambda首发公告](https://press.aboutamazon.com/2014/11/amazon-web-services-announces-aws-lambda) · [放大图](../visuals/aws-lambda.svg)。
 
 <img src="https://mars-images.imgix.net/seobot/screenshots/aws.amazon.com-2085eb80b4c1534da2cb98b336e3a408.jpg?auto=compress" alt="AWS Lambda 产品／服务的视觉参考" width="460">
 

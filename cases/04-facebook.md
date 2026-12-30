@@ -1,43 +1,15 @@
 # Facebook｜用户搬到手机上，广告怎么办？
 
-[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史) · [逐项产品故事](../products/04-facebook.md) · [文化与员工发展](#企业文化商业地位与员工发展)
+[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [先读图](#图解开场) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史) · [逐项产品故事](../products/04-facebook.md) · [文化与员工发展](#企业文化商业地位与员工发展)
 
-## 公司档案
+## 图解开场
 
-<img src="../logos/facebook.svg" alt="Meta / Facebook 单色品牌标志" width="120">
+![用户搬到手机，广告怎么办？——手机没有那么多空白位置，广告必须争取进入阅读过程。](../visuals/04-facebook.svg)
 
-*单色品牌标志 · [标志来源](https://github.com/simple-icons/simple-icons/blob/develop/icons/facebook.svg)。商标归相应权利人所有。*
+- **读图重点：** 手机没有那么多空白位置，广告必须争取进入阅读过程。
+- **带着问题读故事：** 商业收入增长是否伴随用户体验变差？
 
-**Meta / Facebook**　｜　**起点：2004 年**　｜　美国｜社交网络、数字广告与沉浸式技术
-
-最初是大学校园社交网站，后来发展为 Facebook、Instagram、WhatsApp 等产品组合；2021 年母公司更名 Meta。
-
-### 主要产品与服务
-
-<img src="https://tm.ibxk.com.br/2014/05/15/15120912224325.jpg?ims=1200x1200" alt="Facebook 2014 年信息流示例（历史界面）" width="460">
-
-*Facebook 2014 年信息流示例（历史界面） · 产品／服务视觉参考（第三方外链） · [图片来源](https://www.tecmundo.com.br/redes-sociais/54650-facebook-comeca-testar-funcao-similar-cards-google-now.htm)。*
-
-代表产品：Facebook 信息流。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
-
-### 关键时间点
-
-- 2004 Facebook 创立
-- 2006 News Feed
-- 2012 收购 Instagram
-- 2014 收购 WhatsApp
-- 2016 Instagram Stories
-- 2020 Reels
-- 2021 更名 Meta
-- **最新核对节点**：[2026 Q3 移动广告仍支撑增长](https://www.sec.gov/ixviewer/ix.html?doc=%2FArchives%2Fedgar%2Fdata%2F1326801%2F000162828026066773%2Fmeta-20260930.htm)（2026-12-30 核对）
-
-### 商业亮点
-
-社会关系网络增强留存，移动信息流广告把商业化迁移到手机；须平衡广告负载与用户体验。
-
-*档案与时间点依据：[原有发展路线图](../atlas/04-facebook.svg) · [重量级产品成长史](#重量级产品成长史) · [本篇参考资料](#参考资料) · [Instagram 发布 Reels](https://about.fb.com/news/2020/08/introducing-instagram-reels/)。*
-
----
+*原创机制示意图。箭头表示本图讨论的关系或选择，不代表已量化的因果。 [资料：2013 年第四季度公告](https://www.sec.gov/Archives/edgar/data/1326801/000132680114000003/fb-12312013xex991.htm) · [放大图](../visuals/04-facebook.svg) · [图解阅读索引](../visuals/README.md)。*
 
 ## 案例正文
 
@@ -72,6 +44,11 @@
 ## 一年内跨过半数
 
 Facebook 披露，2012 年第四季度，移动广告约占广告收入的 23%。到 2013 年第四季度，这个比例约为 53%。2013 年第四季度，公司广告总收入达到 23.4 亿美元。两项数据一起读，能看出手机已经承担了过半广告收入。
+
+![移动广告收入占比：2012年第四季度23%、2013年第四季度53%。](../visuals/04-mobile-ads.svg)
+
+*两条同口径的历史比例，显示移动端广告如何成为主要收入场景。 · [放大图](../visuals/04-mobile-ads.svg)。*
+
 
 | 广告收入的来源 | 2012 年第四季度 | 2013 年第四季度 |
 | --- | ---: | ---: |
@@ -116,6 +93,43 @@ MySpace 已经有许多人，哈佛新生要找的却可能只是昨天坐在身
 如果人们打开应用是为了看陌生人的短视频，Facebook 便要和 TikTok 争夺同一段休息时间。一个很直观的试验是换个没有任何好友的新账号。倘若娱乐体验几乎没变，推荐系统的重要性就在上升。换回旧账号才找得到的本地社群和熟人消息，才是竞争者更难搬走的东西。
 
 那位提醒你去翻照片的朋友，其实还替 Facebook 干了一件活，催你回来。要是他下次干脆把照片发到亲友群里，咖啡馆即使肯出双倍的钱，也买不到你在电梯里的那几秒钟了。
+
+---
+
+## 公司档案
+
+<img src="../logos/facebook.svg" alt="Meta / Facebook 单色品牌标志" width="120">
+
+*单色品牌标志 · [标志来源](https://github.com/simple-icons/simple-icons/blob/develop/icons/facebook.svg)。商标归相应权利人所有。*
+
+**Meta / Facebook**　｜　**起点：2004 年**　｜　美国｜社交网络、数字广告与沉浸式技术
+
+最初是大学校园社交网站，后来发展为 Facebook、Instagram、WhatsApp 等产品组合；2021 年母公司更名 Meta。
+
+### 主要产品与服务
+
+<img src="https://tm.ibxk.com.br/2014/05/15/15120912224325.jpg?ims=1200x1200" alt="Facebook 2014 年信息流示例（历史界面）" width="460">
+
+*Facebook 2014 年信息流示例（历史界面） · 产品／服务视觉参考（第三方外链） · [图片来源](https://www.tecmundo.com.br/redes-sociais/54650-facebook-comeca-testar-funcao-similar-cards-google-now.htm)。*
+
+代表产品：Facebook 信息流。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
+
+### 关键时间点
+
+- 2004 Facebook 创立
+- 2006 News Feed
+- 2012 收购 Instagram
+- 2014 收购 WhatsApp
+- 2016 Instagram Stories
+- 2020 Reels
+- 2021 更名 Meta
+- **最新核对节点**：[2026 Q3 移动广告仍支撑增长](https://www.sec.gov/ixviewer/ix.html?doc=%2FArchives%2Fedgar%2Fdata%2F1326801%2F000162828026066773%2Fmeta-20260930.htm)（2026-12-30 核对）
+
+### 商业亮点
+
+社会关系网络增强留存，移动信息流广告把商业化迁移到手机；须平衡广告负载与用户体验。
+
+*档案与时间点依据：[原有发展路线图](../atlas/04-facebook.svg) · [重量级产品成长史](#重量级产品成长史) · [本篇参考资料](#参考资料) · [Instagram 发布 Reels](https://about.fb.com/news/2020/08/introducing-instagram-reels/)。*
 
 ## 重量级产品成长史
 

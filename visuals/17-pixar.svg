@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 890" width="960" height="890" role="img" aria-labelledby="title desc" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><title id="title">拍完一部动画，哪些资产会留下？</title><desc id="desc">从计算机图像到动画长片。故事：先决定角色和情节；动画制作：工具、光影与动作；反馈修改：导演和同行看片；留下能力：代码、流程、团队经验。一部电影结束了，成功的工作方法可以进入下一部。 检验：复用是否缩短制作时间，同时留出创作空间？</desc><defs><marker id="arr" viewBox="0 0 10 10" refX="8.7" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#35664F"/></marker><marker id="arrStart" viewBox="0 0 10 10" refX="1.3" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M10 0 0 5 10 10z" fill="#35664F"/></marker></defs>
+<rect x="1" y="1" width="958" height="888" rx="24" fill="#F8FAF8" stroke="#D3DFDC" stroke-width="2"/>
+<rect x="30" y="29" width="7" height="104" rx="3" fill="#35664F" stroke="none" stroke-width="2"/>
+<text x="54" y="71" font-size="40" fill="#162D38" font-weight="760" text-anchor="start">拍完一部动画，哪些资产会留下？</text>
+<text x="55" y="112" font-size="23" fill="#35664F" font-weight="650" text-anchor="start">从计算机图像到动画长片</text>
+<rect x="60" y="150" width="366" height="205" rx="19" fill="#E5F2E9" stroke="#35664F" stroke-width="2"/>
+<rect x="205" y="168" width="76" height="76" rx="18" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<g transform="translate(215 178) scale(0.875)" fill="none" stroke="#35664F" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"><rect x="7" y="7" width="50" height="50" rx="4"/><path d="M17 7v50m30-50v50M7 19h10m-10 13h10m-10 13h10M47 19h10m-10 13h10m-10 13h10M26 20l15 12-15 12z"/></g>
+<text x="243" y="281" font-size="29" fill="#162D38" font-weight="720" text-anchor="middle">故事</text>
+<text x="243" y="315" font-size="25" fill="#465D67" font-weight="460" text-anchor="middle">先决定角色和情节</text>
+<rect x="534" y="150" width="366" height="205" rx="19" fill="#FFFFFF" stroke="#B6C7C9" stroke-width="2"/>
+<rect x="679" y="168" width="76" height="76" rx="18" fill="#E5F2E9" stroke="none" stroke-width="2"/>
+<g transform="translate(689 178) scale(0.875)" fill="none" stroke="#35664F" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"><rect x="9" y="9" width="46" height="34" rx="3"/><path d="M5 49h54l-4 6H9zM25 49h14"/></g>
+<text x="717" y="281" font-size="29" fill="#162D38" font-weight="720" text-anchor="middle">动画制作</text>
+<text x="717" y="315" font-size="25" fill="#465D67" font-weight="460" text-anchor="middle">工具、光影与动作</text>
+<rect x="534" y="417" width="366" height="205" rx="19" fill="#FFFFFF" stroke="#B6C7C9" stroke-width="2"/>
+<rect x="679" y="435" width="76" height="76" rx="18" fill="#E5F2E9" stroke="none" stroke-width="2"/>
+<g transform="translate(689 445) scale(0.875)" fill="none" stroke="#35664F" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"><circle cx="22" cy="18" r="8"/><circle cx="46" cy="21" r="7"/><path d="M6 53V41q0-10 16-10t16 10v12zM40 35q18-4 18 10v8H43"/></g>
+<text x="717" y="548" font-size="29" fill="#162D38" font-weight="720" text-anchor="middle">反馈修改</text>
+<text x="717" y="582" font-size="25" fill="#465D67" font-weight="460" text-anchor="middle">导演和同行看片</text>
+<rect x="60" y="417" width="366" height="205" rx="19" fill="#E5F2E9" stroke="#35664F" stroke-width="2"/>
+<rect x="205" y="435" width="76" height="76" rx="18" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<g transform="translate(215 445) scale(0.875)" fill="none" stroke="#35664F" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"><circle cx="32" cy="32" r="19"/><circle cx="32" cy="32" r="7"/><path d="M32 4v9m0 38v9M4 32h9m38 0h9M12 12l6 6m28 28 6 6M12 52l6-6m28-28 6-6"/></g>
+<text x="243" y="548" font-size="29" fill="#162D38" font-weight="720" text-anchor="middle">留下能力</text>
+<text x="243" y="582" font-size="25" fill="#465D67" font-weight="460" text-anchor="middle">代码、流程、团队经验</text>
+<path d="M434 253 L524 253" fill="none" stroke="#35664F" stroke-width="4.5" stroke-linecap="round" marker-end="url(#arr)"/>
+<path d="M717 363 L717 409" fill="none" stroke="#35664F" stroke-width="4.5" stroke-linecap="round" marker-end="url(#arr)"/>
+<path d="M527 520 L436 520" fill="none" stroke="#35664F" stroke-width="4.5" stroke-linecap="round" marker-end="url(#arr)"/>
+<path d="M243 409 L243 363" fill="none" stroke="#35664F" stroke-width="4.5" stroke-linecap="round" marker-end="url(#arr)"/>
+<rect x="29" y="687" width="902" height="174" rx="18" fill="#163C46" stroke="none" stroke-width="2"/>
+<rect x="48" y="706" width="5" height="31" rx="2" fill="#BD642B" stroke="none" stroke-width="2"/>
+<text x="66" y="736" font-size="29" fill="#FFFFFF" font-weight="680" text-anchor="start">一部电影结束了，成功的工作方法可以进入下一部。</text>
+<text x="66" y="776" font-size="23" fill="#D8E9E5" font-weight="450" text-anchor="start">检验：复用是否缩短制作时间，同时留出创作空间？</text>
+</svg>

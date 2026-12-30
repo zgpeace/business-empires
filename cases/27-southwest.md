@@ -1,42 +1,15 @@
 # 西南航空｜卖掉一架飞机，怎样保住原来的班次？
 
-[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史) · [逐项产品故事](../products/27-southwest.md) · [文化与员工发展](#企业文化商业地位与员工发展)
+[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [先读图](#图解开场) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史) · [逐项产品故事](../products/27-southwest.md) · [文化与员工发展](#企业文化商业地位与员工发展)
 
-## 公司档案
+## 图解开场
 
-<img src="../logos/southwest.svg" alt="Southwest Airlines 西南航空 单色品牌标志" width="120">
+![少一架飞机，怎么保住原班次？——不是让飞机飞得更快，而是在地面减少等待。](../visuals/27-southwest.svg)
 
-*单色品牌标志 · [标志来源](https://github.com/simple-icons/simple-icons/blob/develop/icons/southwestairlines.svg)。商标归相应权利人所有。*
+- **读图重点：** 不是让飞机飞得更快，而是在地面减少等待。
+- **带着问题读故事：** 节省时间能否保持安全、服务和可靠性？
 
-**Southwest Airlines 西南航空**　｜　**起点：1967 年**　｜　美国｜民航客运
-
-从得州短途航线发展，以较简化机队和运营流程提高飞机利用率，并提供低价客运。
-
-### 主要产品与服务
-
-<img src="../photos/southwest.jpg" alt="1975 年西南航空波音 737" width="460">
-
-*1975 年西南航空波音 737 · 已授权档案／产品照片 · [图片来源](../credits.md)。*
-
-代表产品：西南航空波音 737。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
-
-### 关键时间点
-
-- 1967 筹办
-- 1971 开航
-- 1972 卖出一架飞机
-- 2022 年末 运营中断
-- 2025 起商用与收费政策调整
-- 后发展快速过站、会员计划
-- **最新核对节点**：[2026 Q3 商业模式转型后继续验证](https://investors.southwest.com/news-events/press-releases/detail/1947/southwest-airlines-reports-third-quarter-2026-results-record-revenue-performance-drives-year-over-year-margin-expansion)（2026-12-30 核对）
-
-### 商业亮点
-
-减少地面停留可提高单架飞机每天的航段数；航线需求和地勤协调是前提。
-
-*档案与时间点依据：[原有发展路线图](../atlas/27-southwest.svg) · [重量级产品成长史](#重量级产品成长史) · [本篇参考资料](#参考资料)。*
-
----
+*原创机制示意图。箭头表示本图讨论的关系或选择，不代表已量化的因果。 [资料：西南航空十分钟过站档案](https://history.southwest.com/our-stories/a-turning-point-the-birth-of-the-10-minute-turn/) · [放大图](../visuals/27-southwest.svg) · [图解阅读索引](../visuals/README.md)。*
 
 ## 案例正文
 
@@ -105,6 +78,42 @@ Southwest 的创办可追溯到 1967 年的 Air Southwest，由赫伯·凯莱赫
 一架飞机一天接连飞过数座城市，第一站耽搁的二十分钟可能跟着它走到晚班。西南航空要与大型枢纽航司竞争，可以选择多留一架备用飞机，也可以给航班之间多留几分钟。两种保险都有价格。比较取消航班后重新安置旅客的费用，才知道时刻表应该排得多紧。
 
 现在再拿起开头那支红笔。先把一天里飞机等人的空当圈一遍，再看看还得划掉几趟航班。有时公司最缺的那台新设备，正一小段一小段地闲在旧设备的日程表里。
+
+---
+
+## 公司档案
+
+<img src="../logos/southwest.svg" alt="Southwest Airlines 西南航空 单色品牌标志" width="120">
+
+*单色品牌标志 · [标志来源](https://github.com/simple-icons/simple-icons/blob/develop/icons/southwestairlines.svg)。商标归相应权利人所有。*
+
+**Southwest Airlines 西南航空**　｜　**起点：1967 年**　｜　美国｜民航客运
+
+从得州短途航线发展，以较简化机队和运营流程提高飞机利用率，并提供低价客运。
+
+### 主要产品与服务
+
+<img src="../photos/southwest.jpg" alt="1975 年西南航空波音 737" width="460">
+
+*1975 年西南航空波音 737 · 已授权档案／产品照片 · [图片来源](../credits.md)。*
+
+代表产品：西南航空波音 737。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
+
+### 关键时间点
+
+- 1967 筹办
+- 1971 开航
+- 1972 卖出一架飞机
+- 2022 年末 运营中断
+- 2025 起商用与收费政策调整
+- 后发展快速过站、会员计划
+- **最新核对节点**：[2026 Q3 商业模式转型后继续验证](https://investors.southwest.com/news-events/press-releases/detail/1947/southwest-airlines-reports-third-quarter-2026-results-record-revenue-performance-drives-year-over-year-margin-expansion)（2026-12-30 核对）
+
+### 商业亮点
+
+减少地面停留可提高单架飞机每天的航段数；航线需求和地勤协调是前提。
+
+*档案与时间点依据：[原有发展路线图](../atlas/27-southwest.svg) · [重量级产品成长史](#重量级产品成长史) · [本篇参考资料](#参考资料)。*
 
 ## 重量级产品成长史
 

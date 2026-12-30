@@ -1,43 +1,15 @@
 # 古驰｜为什么增发股票能改变收购战？
 
-[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史) · [逐项产品故事](../products/31-gucci.md) · [文化与员工发展](#企业文化商业地位与员工发展)
+[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [先读图](#图解开场) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史) · [逐项产品故事](../products/31-gucci.md) · [文化与员工发展](#企业文化商业地位与员工发展)
 
-## 公司档案
+## 图解开场
 
-<img src="https://opticapopularhn.com/files/brand/images/detail/68cd7e29385ef-gucci.jpg" alt="Gucci 古驰 品牌或历史标志参考" width="120">
+![增发股票为什么能改变收购战？——图中数字只作算术演示，不是古驰真实交易比例。](../visuals/31-gucci.svg)
 
-*品牌或历史标志参考 · [标志来源](https://opticapopularhn.com/)。商标归相应权利人所有。*
+- **读图重点：** 图中数字只作算术演示，不是古驰真实交易比例。
+- **带着问题读故事：** 区分股份数、投票权、发行对象与合同条件。
 
-**Gucci 古驰**　｜　**起点：1921 年**　｜　意大利｜高端皮具、鞋履与时装
-
-古驰奥·古驰在佛罗伦萨创业，以旅行皮具和配件建立品牌，后经历家族控制权及集团治理变化。
-
-### 主要产品与服务
-
-<img src="https://media.gucci.com/style/DarkGray_Center_0_0_1200x1200/1758528005/840725_0GQ00_1000_012_100_0000_Light-horsebit-damenloafer.jpg" alt="Horsebit 马衔扣乐福鞋（展示版本不一定为首次推出版本）" width="460">
-
-*Horsebit 马衔扣乐福鞋（展示版本不一定为首次推出版本） · 品牌官网产品宣传图（外链） · [图片来源](https://www.gucci.com/gr/de/pr/women/shoes-for-women/moccasins-lace-ups-for-women/flat-loafers-for-women/womens-loafer-with-horsebit-p-8407250GQ001000)。*
-
-代表产品：Horsebit 马衔扣乐福鞋。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
-
-### 关键时间点
-
-- 1921 创立
-- 1947 Bamboo
-- 1953 Horsebit 乐福鞋
-- 1990 年代品牌重塑
-- 1999 PPR 入股
-- 2015 新创意周期
-- 2020 年代 再度重整
-- **最新核对节点**：[2026 Q3 Gucci 恢复吸引力仍是任务](https://www.kering.com/en/news/revenue-for-the-3rd-quarter-of-2026/)（2026-12-30 核对）
-
-### 商业亮点
-
-标志性材料与设计可以跨季复用；授权、零售控制及股权结构会改变品牌经营。
-
-*档案与时间点依据：[原有发展路线图](../atlas/31-gucci.svg) · [重量级产品成长史](#重量级产品成长史) · [本篇参考资料](#参考资料) · [古驰品牌史](https://www.gucci.com/hr/en_gb/nst/history-of-gucci)。*
-
----
+*原创机制示意图。图中数字为假设例子，不是公司实际数值。 箭头表示本图讨论的关系或选择，不代表已量化的因果。 [资料：荷兰司法档案](https://www.zoekrechtspraak.nl/uitspraak/ECLI%3ANL%3APHR%3A2000%3AAA7245) · [放大图](../visuals/31-gucci.svg) · [图解阅读索引](../visuals/README.md)。*
 
 ## 案例正文
 
@@ -64,6 +36,11 @@
 ## 一股没卖，怎么就从三成变成两成
 
 咱们现在来算开头那笔账。原来一共一百股，你有三十股。公司给新来的那位单独发了五十股，你手里还是三十股，总数却变成了一百五十。往后每五票里，你只占一票了。
+
+![假设增发前30股占30%，增发后仍有30股但占20%。](../visuals/31-dilution-math.svg)
+
+*数字沿用正文的假设计算，绝非古驰真实持股比例。 · [放大图](../visuals/31-dilution-math.svg)。*
+
 
 你当然想问，新来的那位打哪儿来，谁请他来的？尤其当你已经花了不少钱，一点一点从别人手里买股票时，忽然发现，对面还有人能把分母改大。这就是一九九九年那场争夺里值得留神的一步。
 
@@ -116,6 +93,43 @@
 顾客追随的可能是设计师，也可能是那只始终买得到的经典手袋。古驰下一次换风格之后，若老顾客仍来维修、补购经典款，同时有新人愿意原价购买新系列，集团就有更大空间给创意团队时间。只看头几周的社交媒体声量，很难知道谁会留下来。
 
 算完了票数，咱们再回工坊看一眼。今天谁能任命管理层，点点票就知道了。明年还有多少人单凭一节弯竹子就认得出古驰，却得看这批人上任以后，愿意把谁留下来。
+
+---
+
+## 公司档案
+
+<img src="https://opticapopularhn.com/files/brand/images/detail/68cd7e29385ef-gucci.jpg" alt="Gucci 古驰 品牌或历史标志参考" width="120">
+
+*品牌或历史标志参考 · [标志来源](https://opticapopularhn.com/)。商标归相应权利人所有。*
+
+**Gucci 古驰**　｜　**起点：1921 年**　｜　意大利｜高端皮具、鞋履与时装
+
+古驰奥·古驰在佛罗伦萨创业，以旅行皮具和配件建立品牌，后经历家族控制权及集团治理变化。
+
+### 主要产品与服务
+
+<img src="https://media.gucci.com/style/DarkGray_Center_0_0_1200x1200/1758528005/840725_0GQ00_1000_012_100_0000_Light-horsebit-damenloafer.jpg" alt="Horsebit 马衔扣乐福鞋（展示版本不一定为首次推出版本）" width="460">
+
+*Horsebit 马衔扣乐福鞋（展示版本不一定为首次推出版本） · 品牌官网产品宣传图（外链） · [图片来源](https://www.gucci.com/gr/de/pr/women/shoes-for-women/moccasins-lace-ups-for-women/flat-loafers-for-women/womens-loafer-with-horsebit-p-8407250GQ001000)。*
+
+代表产品：Horsebit 马衔扣乐福鞋。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
+
+### 关键时间点
+
+- 1921 创立
+- 1947 Bamboo
+- 1953 Horsebit 乐福鞋
+- 1990 年代品牌重塑
+- 1999 PPR 入股
+- 2015 新创意周期
+- 2020 年代 再度重整
+- **最新核对节点**：[2026 Q3 Gucci 恢复吸引力仍是任务](https://www.kering.com/en/news/revenue-for-the-3rd-quarter-of-2026/)（2026-12-30 核对）
+
+### 商业亮点
+
+标志性材料与设计可以跨季复用；授权、零售控制及股权结构会改变品牌经营。
+
+*档案与时间点依据：[原有发展路线图](../atlas/31-gucci.svg) · [重量级产品成长史](#重量级产品成长史) · [本篇参考资料](#参考资料) · [古驰品牌史](https://www.gucci.com/hr/en_gb/nst/history-of-gucci)。*
 
 ## 重量级产品成长史
 

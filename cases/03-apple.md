@@ -1,46 +1,15 @@
 # 苹果｜董事会曾让乔布斯靠边站，十二年后为什么又把公司交给他？
 
-[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史) · [逐项产品故事](../products/03-apple.md) · [文化与员工发展](#企业文化商业地位与员工发展)
+[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [先读图](#图解开场) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史) · [逐项产品故事](../products/03-apple.md) · [文化与员工发展](#企业文化商业地位与员工发展)
 
-## 公司档案
+## 图解开场
 
-<img src="../logos/apple.svg" alt="Apple 苹果 单色品牌标志" width="120">
+![苹果怎样把散乱产品重新聚焦？——先让用户愿意买一台，再让下一台更有用。](../visuals/03-apple.svg)
 
-*单色品牌标志 · [标志来源](https://github.com/simple-icons/simple-icons/blob/develop/icons/apple.svg)。商标归相应权利人所有。*
+- **读图重点：** 先让用户愿意买一台，再让下一台更有用。
+- **带着问题读故事：** 兼容性、现金流与产品体验是否同时改善？
 
-**Apple 苹果**　｜　**起点：1976 年**　｜　美国｜消费电子、软件与服务
-
-史蒂夫·乔布斯、史蒂夫·沃兹尼亚克等创办，围绕个人计算设备、操作系统、应用和服务建立软硬件协同体系。
-
-### 主要产品与服务
-
-<img src="https://store.storeimages.cdn-apple.com/4982/as-images.apple.com/is/iphone-og-image-202502?.v=1739291283495&amp;fmt=jpeg&amp;hei=630&amp;qlt=95&amp;wid=1200" alt="iPhone 系列（展示版本不一定为首次推出版本）" width="460">
-
-*iPhone 系列（展示版本不一定为首次推出版本） · 品牌官网产品宣传图（外链） · [图片来源](https://www.apple.com/ca-edu/shop/buy-iphone)。*
-
-代表产品：iPhone 系列。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
-
-### 关键时间点
-
-- 1977 Apple II
-- 1984 Macintosh
-- 1997 乔布斯回归
-- 2001 iPod
-- 2007 iPhone
-- 2008 App Store
-- 2014 Apple Pay
-- 2015 Apple Watch
-- 2020 Mac 自研芯片
-- 2024 Apple Intelligence
-- **最新核对节点**：[2026 FY26 Q4 iPhone 与服务刷新纪录](https://www.apple.com/newsroom/2026/11/apple-reports-fourth-quarter-results/)（2026-12-30 核对）
-
-### 商业亮点
-
-软硬件一体化减少用户配置成本；应用商店引入第三方开发者，形成设备和服务之间的互补。
-
-*档案与时间点依据：[原有发展路线图](../atlas/03-apple.svg) · [重量级产品成长史](#重量级产品成长史) · [本篇参考资料](#参考资料)。*
-
----
+*原创机制示意图。箭头表示本图讨论的关系或选择，不代表已量化的因果。 [资料：计算机历史博物馆](https://www.computerhistory.org/timeline/1998/) · [放大图](../visuals/03-apple.svg) · [图解阅读索引](../visuals/README.md)。*
 
 ## 案例正文
 
@@ -190,6 +159,46 @@ IBM 兼容机能选的厂牌多，Windows 上的软件也多。苹果早期能�
 ## 银幕上的乔布斯
 
 丹尼·博伊尔执导的《史蒂夫·乔布斯》（2015）把冲突集中在 Macintosh、NeXT 电脑和 iMac 三场发布会的后台。可以先看电影，再找出你印象最深的一次争论，查查当事人在当年到底有什么职权。编剧把多年关系压进几场对话，适合用来理解人物张力。涉及董事会、交易和财务结果，仍以当时的记录为准。
+
+---
+
+## 公司档案
+
+<img src="../logos/apple.svg" alt="Apple 苹果 单色品牌标志" width="120">
+
+*单色品牌标志 · [标志来源](https://github.com/simple-icons/simple-icons/blob/develop/icons/apple.svg)。商标归相应权利人所有。*
+
+**Apple 苹果**　｜　**起点：1976 年**　｜　美国｜消费电子、软件与服务
+
+史蒂夫·乔布斯、史蒂夫·沃兹尼亚克等创办，围绕个人计算设备、操作系统、应用和服务建立软硬件协同体系。
+
+### 主要产品与服务
+
+<img src="https://store.storeimages.cdn-apple.com/4982/as-images.apple.com/is/iphone-og-image-202502?.v=1739291283495&amp;fmt=jpeg&amp;hei=630&amp;qlt=95&amp;wid=1200" alt="iPhone 系列（展示版本不一定为首次推出版本）" width="460">
+
+*iPhone 系列（展示版本不一定为首次推出版本） · 品牌官网产品宣传图（外链） · [图片来源](https://www.apple.com/ca-edu/shop/buy-iphone)。*
+
+代表产品：iPhone 系列。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
+
+### 关键时间点
+
+- 1977 Apple II
+- 1984 Macintosh
+- 1997 乔布斯回归
+- 2001 iPod
+- 2007 iPhone
+- 2008 App Store
+- 2014 Apple Pay
+- 2015 Apple Watch
+- 2020 Mac 自研芯片
+- 2024 Apple Intelligence
+- **最新核对节点**：[2026 FY26 Q4 iPhone 与服务刷新纪录](https://www.apple.com/newsroom/2026/11/apple-reports-fourth-quarter-results/)（2026-12-30 核对）
+
+### 商业亮点
+
+软硬件一体化减少用户配置成本；应用商店引入第三方开发者，形成设备和服务之间的互补。
+
+*档案与时间点依据：[原有发展路线图](../atlas/03-apple.svg) · [重量级产品成长史](#重量级产品成长史) · [本篇参考资料](#参考资料)。*
 
 ## 重量级产品成长史
 

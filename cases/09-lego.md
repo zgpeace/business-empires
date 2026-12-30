@@ -1,43 +1,15 @@
 # 乐高｜一块积木为什么要有空心管？
 
-[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史) · [逐项产品故事](../products/09-lego.md) · [文化与员工发展](#企业文化商业地位与员工发展)
+[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [先读图](#图解开场) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史) · [逐项产品故事](../products/09-lego.md) · [文化与员工发展](#企业文化商业地位与员工发展)
 
-## 公司档案
+## 图解开场
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/LEGO_logo.svg/3840px-LEGO_logo.svg.png" alt="LEGO 乐高 品牌或历史标志参考" width="120">
+![一块积木为什么有空心管？——乐高销售的不只是这一盒零件，还有下一盒可组合的可能。](../visuals/09-lego.svg)
 
-*品牌或历史标志参考 · [标志来源](https://commons.wikimedia.org/wiki/File%3ALEGO_logo.svg)。商标归相应权利人所有。*
+- **读图重点：** 乐高销售的不只是这一盒零件，还有下一盒可组合的可能。
+- **带着问题读故事：** 保持兼容时，新零件是否仍能增加有趣玩法？
 
-**LEGO 乐高**　｜　**起点：1932 年**　｜　丹麦｜积木玩具与主题娱乐
-
-奥勒·柯克·克里斯蒂安森的木工业务演变为积木系统，以可反复组合的玩具连接家庭、玩家及授权主题。
-
-### 主要产品与服务
-
-<img src="https://images.stockx.com/images/LEGO-Classic-Basic-Brick-Set-Set-11002.jpg?auto=compress&amp;bg=FFFFFF&amp;dpr=2&amp;fit=fill&amp;fm=webp&amp;h=500&amp;q=90&amp;trim=color&amp;updated_at=1647883709&amp;w=700" alt="LEGO Classic 积木（展示版本不一定为首次推出版本）" width="460">
-
-*LEGO Classic 积木（展示版本不一定为首次推出版本） · 产品／服务视觉参考（第三方外链） · [图片来源](https://stockx.com/lego-classic-basic-brick-set-set-11002)。*
-
-代表产品：LEGO Classic 积木。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
-
-### 关键时间点
-
-- 1932 木制玩具
-- 1958 凸点与空心管结构
-- 1969 DUPLO
-- 1978 小人仔
-- 1999 星球大战套装
-- 2004 前后 重整产品、回归积木
-- 2026 SMART Play
-- **最新核对节点**：[2026 H1 SMART Play 与新品扩展](https://www.lego.com/en-us/aboutus/news/2026/august/strong-demand-and-brand-relevance-drive-lego-group-revenue-up-21-operating-profit-up-22-in-h1-2026)（2026-12-30 核对）
-
-### 商业亮点
-
-标准接口让新旧积木跨年代组合；同一系统上的主题与角色可以持续扩展。
-
-*档案与时间点依据：[原有发展路线图](../atlas/09-lego.svg) · [重量级产品成长史](#重量级产品成长史) · [本篇参考资料](#参考资料) · [乐高积木系统的发展](https://www.lego.com/en-es/history/articles/e-further-development-of-the-system)。*
-
----
+*原创机制示意图。箭头表示本图讨论的关系或选择，不代表已量化的因果。 [资料：乐高连接原理档案](https://www.lego.com/en-us/history/articles/d-the-stud-and-tube-principle) · [放大图](../visuals/09-lego.svg) · [图解阅读索引](../visuals/README.md)。*
 
 ## 案例正文
 
@@ -112,6 +84,43 @@
 一箱旧积木进入二手市场，乐高少卖了一箱新货，另一个孩子却可能因此第一次拥有了能和新套装拼在一起的零件。未来若想知道兼容性究竟给公司带来什么，可以追踪收到旧积木的家庭下一次买了什么。能让旧零件获得新用途的设计，有机会让二手流通成为新顾客的入口。
 
 所以那天收到生日礼物的，其实还有你那盒旧积木。它在柜子里躺了二十年，没换过一个零件，忽然多了一种玩法。想想看，你买过的东西里，有多少能随着厂家卖出新品，反过来变得更好玩？
+
+---
+
+## 公司档案
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/LEGO_logo.svg/3840px-LEGO_logo.svg.png" alt="LEGO 乐高 品牌或历史标志参考" width="120">
+
+*品牌或历史标志参考 · [标志来源](https://commons.wikimedia.org/wiki/File%3ALEGO_logo.svg)。商标归相应权利人所有。*
+
+**LEGO 乐高**　｜　**起点：1932 年**　｜　丹麦｜积木玩具与主题娱乐
+
+奥勒·柯克·克里斯蒂安森的木工业务演变为积木系统，以可反复组合的玩具连接家庭、玩家及授权主题。
+
+### 主要产品与服务
+
+<img src="https://images.stockx.com/images/LEGO-Classic-Basic-Brick-Set-Set-11002.jpg?auto=compress&amp;bg=FFFFFF&amp;dpr=2&amp;fit=fill&amp;fm=webp&amp;h=500&amp;q=90&amp;trim=color&amp;updated_at=1647883709&amp;w=700" alt="LEGO Classic 积木（展示版本不一定为首次推出版本）" width="460">
+
+*LEGO Classic 积木（展示版本不一定为首次推出版本） · 产品／服务视觉参考（第三方外链） · [图片来源](https://stockx.com/lego-classic-basic-brick-set-set-11002)。*
+
+代表产品：LEGO Classic 积木。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
+
+### 关键时间点
+
+- 1932 木制玩具
+- 1958 凸点与空心管结构
+- 1969 DUPLO
+- 1978 小人仔
+- 1999 星球大战套装
+- 2004 前后 重整产品、回归积木
+- 2026 SMART Play
+- **最新核对节点**：[2026 H1 SMART Play 与新品扩展](https://www.lego.com/en-us/aboutus/news/2026/august/strong-demand-and-brand-relevance-drive-lego-group-revenue-up-21-operating-profit-up-22-in-h1-2026)（2026-12-30 核对）
+
+### 商业亮点
+
+标准接口让新旧积木跨年代组合；同一系统上的主题与角色可以持续扩展。
+
+*档案与时间点依据：[原有发展路线图](../atlas/09-lego.svg) · [重量级产品成长史](#重量级产品成长史) · [本篇参考资料](#参考资料) · [乐高积木系统的发展](https://www.lego.com/en-es/history/articles/e-further-development-of-the-system)。*
 
 ## 重量级产品成长史
 

@@ -1,41 +1,15 @@
 # 美国运通｜一张旅行支票怎样让陌生人敢收钱？
 
-[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史) · [逐项产品故事](../products/40-amex.md) · [文化与员工发展](#企业文化商业地位与员工发展)
+[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [先读图](#图解开场) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史) · [逐项产品故事](../products/40-amex.md) · [文化与员工发展](#企业文化商业地位与员工发展)
 
-## 公司档案
+## 图解开场
 
-<img src="../logos/amex.svg" alt="American Express 美国运通 单色品牌标志" width="120">
+![旅行支票如何让陌生人敢收钱？——陌生人无需认识彼此，也可依靠可核实的规则交易。](../visuals/40-amex.svg)
 
-*单色品牌标志 · [标志来源](https://github.com/simple-icons/simple-icons/blob/develop/icons/americanexpress.svg)。商标归相应权利人所有。*
+- **读图重点：** 陌生人无需认识彼此，也可依靠可核实的规则交易。
+- **带着问题读故事：** 减少欺诈和核验成本是否足够抵消服务费？
 
-**American Express 美国运通**　｜　**起点：1850 年**　｜　美国｜支付、卡产品与旅行服务
-
-从跨地快递发展出旅行支票、签账卡和支付网络，连接持卡人及商家。
-
-### 主要产品与服务
-
-<img src="https://pgw.worldjournal.com/gw/photo.php?exp=3600&amp;fw=800&amp;q=75&amp;sh=0&amp;sl=W&amp;sw=0&amp;u=https%3A%2F%2Fuc.udn.com.tw%2Fphoto%2Fwj%2Frealtime%2F2025%2F09%2F19%2F33175355.jpg&amp;x=0&amp;y=0" alt="American Express 白金卡（展示版本不一定为首次推出版本）" width="460">
-
-*American Express 白金卡（展示版本不一定为首次推出版本） · 产品／服务视觉参考（第三方外链） · [图片来源](https://www.worldjournal.com/wj/story/122985/9015095)。*
-
-代表产品：American Express 白金卡。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
-
-### 关键时间点
-
-- 1850 创立
-- 1891 旅行支票
-- 1958 签账卡
-- 1984 白金卡
-- 2010—2020 年代 数字支付及高端旅行权益扩张
-- **最新核对节点**：[2026 Q3 高价值客群与网络业务继续](https://www.sec.gov/Archives/edgar/data/4962/000000496226000405/q326exhibit991.htm)（2026-12-30 核对）
-
-### 商业亮点
-
-通过支付受理与用户权益建立双边网络；消费频率、费用和信用风险影响收益。
-
-*档案与时间点依据：[原有发展路线图](../atlas/40-amex.svg) · [重量级产品成长史](#重量级产品成长史) · [本篇参考资料](#参考资料) · [美国运通旅行支票服务](https://travelers-cheques.americanexpress.com/)。*
-
----
+*原创机制示意图。箭头表示本图讨论的关系或选择，不代表已量化的因果。 [资料：美国运通历史](https://www.americanexpress.com/en-us/company/who-we-are/) · [放大图](../visuals/40-amex.svg) · [图解阅读索引](../visuals/README.md)。*
 
 ## 案例正文
 
@@ -107,6 +81,41 @@
 旅客把多张卡放进同一个钱包，结账时可能一直使用默认那张。美国运通要让人主动把自己的卡调到最前面，得让奖励、保障或服务值得这一点麻烦。对商户来说，更关键的问题是，拒收这张卡会失去一位顾客，还是只会让他换一张卡付钱。
 
 开头那个认不出总裁签名的店员，后来依然不必认识他。只要认得美国运通，知道钱到哪儿去兑，就有机会做成这笔买卖。一家公司的名字，就这样替无数陌生人做了自我介绍。
+
+---
+
+## 公司档案
+
+<img src="../logos/amex.svg" alt="American Express 美国运通 单色品牌标志" width="120">
+
+*单色品牌标志 · [标志来源](https://github.com/simple-icons/simple-icons/blob/develop/icons/americanexpress.svg)。商标归相应权利人所有。*
+
+**American Express 美国运通**　｜　**起点：1850 年**　｜　美国｜支付、卡产品与旅行服务
+
+从跨地快递发展出旅行支票、签账卡和支付网络，连接持卡人及商家。
+
+### 主要产品与服务
+
+<img src="https://pgw.worldjournal.com/gw/photo.php?exp=3600&amp;fw=800&amp;q=75&amp;sh=0&amp;sl=W&amp;sw=0&amp;u=https%3A%2F%2Fuc.udn.com.tw%2Fphoto%2Fwj%2Frealtime%2F2025%2F09%2F19%2F33175355.jpg&amp;x=0&amp;y=0" alt="American Express 白金卡（展示版本不一定为首次推出版本）" width="460">
+
+*American Express 白金卡（展示版本不一定为首次推出版本） · 产品／服务视觉参考（第三方外链） · [图片来源](https://www.worldjournal.com/wj/story/122985/9015095)。*
+
+代表产品：American Express 白金卡。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
+
+### 关键时间点
+
+- 1850 创立
+- 1891 旅行支票
+- 1958 签账卡
+- 1984 白金卡
+- 2010—2020 年代 数字支付及高端旅行权益扩张
+- **最新核对节点**：[2026 Q3 高价值客群与网络业务继续](https://www.sec.gov/Archives/edgar/data/4962/000000496226000405/q326exhibit991.htm)（2026-12-30 核对）
+
+### 商业亮点
+
+通过支付受理与用户权益建立双边网络；消费频率、费用和信用风险影响收益。
+
+*档案与时间点依据：[原有发展路线图](../atlas/40-amex.svg) · [重量级产品成长史](#重量级产品成长史) · [本篇参考资料](#参考资料) · [美国运通旅行支票服务](https://travelers-cheques.americanexpress.com/)。*
 
 ## 重量级产品成长史
 

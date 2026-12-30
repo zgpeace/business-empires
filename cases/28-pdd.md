@@ -1,41 +1,15 @@
 # 拼多多｜为什么两个人一起买就能便宜一点？
 
-[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史) · [逐项产品故事](../products/28-pdd.md) · [文化与员工发展](#企业文化商业地位与员工发展)
+[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [先读图](#图解开场) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史) · [逐项产品故事](../products/28-pdd.md) · [文化与员工发展](#企业文化商业地位与员工发展)
 
-## 公司档案
+## 图解开场
 
-<img src="https://img1.mydrivers.com/img/20260121/85c4af9f6ee745a98006214986b73344.png" alt="PDD / Pinduoduo 拼多多 品牌或历史标志参考" width="120">
+![为什么拼单可能让商品便宜？——一部分获客和需求聚合工作，被转移到买家的互动里。](../visuals/28-pdd.svg)
 
-*品牌或历史标志参考 · [标志来源](https://news.mydrivers.com/blog/20260121.htm)。商标归相应权利人所有。*
+- **读图重点：** 一部分获客和需求聚合工作，被转移到买家的互动里。
+- **带着问题读故事：** 真正省掉的费用能否覆盖补贴、退货与服务成本？
 
-**PDD / Pinduoduo 拼多多**　｜　**起点：2015 年**　｜　中国起源｜电商平台与跨境零售
-
-黄峥创办拼多多，以社交拼单吸引用户和商家，集团随后布局多多买菜及跨境平台 Temu。
-
-### 主要产品与服务
-
-<img src="https://exp-picture.cdn.bcebos.com/054056fe1e425d6bbae69f9e11883913e9e50093.jpg?x-bce-process=image%2Fresize%2Cm_lfit%2Cw_640%2Climit_1%2Fformat%2Cf_auto%2Fquality%2Cq_80" alt="拼多多拼单（展示版本不一定为首次推出版本）" width="460">
-
-*拼多多拼单（展示版本不一定为首次推出版本） · 产品／服务视觉参考（第三方外链） · [图片来源](https://jingyan.baidu.com/article/6d704a13468d4b69da51ca1d.html)。*
-
-代表产品：拼多多拼单。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
-
-### 关键时间点
-
-- 2015 拼多多上线
-- 2018 上市
-- 2020 多多买菜
-- 2022 Temu 上线
-- 2022 后 Temu 跨境供给与物流扩张
-- **最新核对节点**：[2026 Q3 合并业务表现，跨境分项未披露](https://investor.pddholdings.com/news-releases/news-release-details/pdd-holdings-announces-third-quarter-2026-unaudited-financial/)（2026-12-30 核对）
-
-### 商业亮点
-
-拼单折扣将用户分享变成获客方式，规模化低价仍需验证质量、履约和商家可持续性。
-
-*档案与时间点依据：[原有发展路线图](../atlas/28-pdd.svg) · [重量级产品成长史](#重量级产品成长史) · [本篇参考资料](#参考资料) · [拼多多集团业务年报](https://www.sec.gov/Archives/edgar/data/1737806/000110465926050727/pdd-20251231x20f.htm)。*
-
----
+*原创机制示意图。箭头表示本图讨论的关系或选择，不代表已量化的因果。 [资料：拼多多注册声明](https://www.sec.gov/Archives/edgar/data/1737806/000104746919000356/a2237478zf-1.htm) · [放大图](../visuals/28-pdd.svg) · [图解阅读索引](../visuals/README.md)。*
 
 ## 案例正文
 
@@ -103,6 +77,41 @@
 假如果农在采摘前就拿到集中订单，就能提早安排分级、包装和车辆。如果平台只在采摘后发券，商家面对的仍是同一批急着出手的水果。拼多多与其他电商都能发券，更难复制的部分要到产地去看，订单信息究竟提前多久改变了生产和发运计划。
 
 所以，那两箱桃子到底拼在了哪里？有时拼在果园同一天的采摘安排里，有时拼在你替商家找来的那位朋友身上。两件事都没发生的时候，少付的那几块钱，就得接着问是谁掏的了。
+
+---
+
+## 公司档案
+
+<img src="https://img1.mydrivers.com/img/20260121/85c4af9f6ee745a98006214986b73344.png" alt="PDD / Pinduoduo 拼多多 品牌或历史标志参考" width="120">
+
+*品牌或历史标志参考 · [标志来源](https://news.mydrivers.com/blog/20260121.htm)。商标归相应权利人所有。*
+
+**PDD / Pinduoduo 拼多多**　｜　**起点：2015 年**　｜　中国起源｜电商平台与跨境零售
+
+黄峥创办拼多多，以社交拼单吸引用户和商家，集团随后布局多多买菜及跨境平台 Temu。
+
+### 主要产品与服务
+
+<img src="https://exp-picture.cdn.bcebos.com/054056fe1e425d6bbae69f9e11883913e9e50093.jpg?x-bce-process=image%2Fresize%2Cm_lfit%2Cw_640%2Climit_1%2Fformat%2Cf_auto%2Fquality%2Cq_80" alt="拼多多拼单（展示版本不一定为首次推出版本）" width="460">
+
+*拼多多拼单（展示版本不一定为首次推出版本） · 产品／服务视觉参考（第三方外链） · [图片来源](https://jingyan.baidu.com/article/6d704a13468d4b69da51ca1d.html)。*
+
+代表产品：拼多多拼单。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
+
+### 关键时间点
+
+- 2015 拼多多上线
+- 2018 上市
+- 2020 多多买菜
+- 2022 Temu 上线
+- 2022 后 Temu 跨境供给与物流扩张
+- **最新核对节点**：[2026 Q3 合并业务表现，跨境分项未披露](https://investor.pddholdings.com/news-releases/news-release-details/pdd-holdings-announces-third-quarter-2026-unaudited-financial/)（2026-12-30 核对）
+
+### 商业亮点
+
+拼单折扣将用户分享变成获客方式，规模化低价仍需验证质量、履约和商家可持续性。
+
+*档案与时间点依据：[原有发展路线图](../atlas/28-pdd.svg) · [重量级产品成长史](#重量级产品成长史) · [本篇参考资料](#参考资料) · [拼多多集团业务年报](https://www.sec.gov/Archives/edgar/data/1737806/000110465926050727/pdd-20251231x20f.htm)。*
 
 ## 重量级产品成长史
 

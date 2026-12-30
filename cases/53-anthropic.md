@@ -1,41 +1,15 @@
 # Anthropic｜一个聊天助手，怎样走进程序员的终端？
 
-[目录](../README.md) · [五家公司关系图](../atlas/README.md#ai) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史) · [逐项产品故事](../products/53-anthropic.md) · [文化与员工发展](#企业文化商业地位与员工发展)
+[目录](../README.md) · [五家公司关系图](../atlas/README.md#ai) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [先读图](#图解开场) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史) · [逐项产品故事](../products/53-anthropic.md) · [文化与员工发展](#企业文化商业地位与员工发展)
 
-## 公司档案
+## 图解开场
 
-<img src="../logos/anthropic.svg" alt="Anthropic 单色品牌标志" width="120">
+![为什么让助手进入程序员的终端？——助手少了复制粘贴，新增的却是工具权限与实际后果。](../visuals/53-anthropic.svg)
 
-*单色品牌标志 · [标志来源](https://github.com/simple-icons/simple-icons/blob/develop/icons/anthropic.svg)。商标归相应权利人所有。*
+- **读图重点：** 助手少了复制粘贴，新增的却是工具权限与实际后果。
+- **带着问题读故事：** 代码通过率、审查负担与权限风险。
 
-**Anthropic**　｜　**起点：2021 年**　｜　美国｜人工智能模型与开发工具
-
-由达里奥·阿莫代伊、丹妮拉·阿莫代伊等创立，研究可靠、可控人工智能，推出 Claude 模型和面向编程的工具。
-
-### 主要产品与服务
-
-<img src="https://substackcdn.com/image/fetch/%24s_%21Ryln%21%2Cw_1200%2Ch_675%2Cc_fill%2Cf_jpg%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Cg_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F85a37689-c9e6-430a-a852-c38cebe4abd5_1600x1151.png" alt="Claude Code 终端工具（界面版本可能变化）" width="460">
-
-*Claude Code 终端工具（界面版本可能变化） · 产品／服务视觉参考（第三方外链） · [图片来源](https://www.ai-supremacy.com/p/claude-code-is-growing-crazy-fast-vibe-coding)。*
-
-代表产品：Claude Code。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
-
-### 关键时间点
-
-- 2021 创立
-- 2023 Claude
-- 2024 Claude 3、Artifacts、MCP
-- 2025 Claude Code
-- 2026 Claude 5 产品系列公告
-- **最新核对节点**：[2026-12-21 Claude 产品与企业任务方向](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)（2026-12-30 核对）
-
-### 商业亮点
-
-从聊天到实际工作环境，编程工具需要理解项目、调用工具、验证结果，并处理权限边界。
-
-*档案与时间点依据：[原有发展路线图](../atlas/53-anthropic.svg) · [重量级产品成长史](#重量级产品成长史) · [本篇参考资料](#参考资料) · [Claude 与 Artifacts 发布说明](https://www.anthropic.com/news/claude-3-5-sonnet)。*
-
----
+*原创机制示意图。箭头表示本图讨论的关系或选择，不代表已量化的因果。 [资料：Claude Code 文档](https://docs.anthropic.com/en/docs/claude-code/overview) · [放大图](../visuals/53-anthropic.svg) · [图解阅读索引](../visuals/README.md)。*
 
 ## 案例正文
 
@@ -110,6 +84,41 @@ OpenAI 已经把聊天框摆到大众面前，Anthropic 选择先跟那些害怕
 判断这种竞争，可以挑十张难度相近的旧工单，其中几张故意保留当时含糊的要求。记录哪一种工具会停下来追问，哪一种能提交容易审查的小改动，哪一种把本来能工作的功能改坏了。最后把调用费用和同事检查、返修的时间加在一起。
 
 如果最快写完的工具让整个团队更晚下班，企业客户很难一直为速度付钱。切尔尼当初那句关于音乐的提问还有另一半值得留下来。完成这项工作，最少需要给助手多少权限？谁能让用户看清它动过哪里、在什么地方停下，谁才更有机会接到下一件重要工作。
+
+---
+
+## 公司档案
+
+<img src="../logos/anthropic.svg" alt="Anthropic 单色品牌标志" width="120">
+
+*单色品牌标志 · [标志来源](https://github.com/simple-icons/simple-icons/blob/develop/icons/anthropic.svg)。商标归相应权利人所有。*
+
+**Anthropic**　｜　**起点：2021 年**　｜　美国｜人工智能模型与开发工具
+
+由达里奥·阿莫代伊、丹妮拉·阿莫代伊等创立，研究可靠、可控人工智能，推出 Claude 模型和面向编程的工具。
+
+### 主要产品与服务
+
+<img src="https://substackcdn.com/image/fetch/%24s_%21Ryln%21%2Cw_1200%2Ch_675%2Cc_fill%2Cf_jpg%2Cq_auto%3Agood%2Cfl_progressive%3Asteep%2Cg_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F85a37689-c9e6-430a-a852-c38cebe4abd5_1600x1151.png" alt="Claude Code 终端工具（界面版本可能变化）" width="460">
+
+*Claude Code 终端工具（界面版本可能变化） · 产品／服务视觉参考（第三方外链） · [图片来源](https://www.ai-supremacy.com/p/claude-code-is-growing-crazy-fast-vibe-coding)。*
+
+代表产品：Claude Code。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
+
+### 关键时间点
+
+- 2021 创立
+- 2023 Claude
+- 2024 Claude 3、Artifacts、MCP
+- 2025 Claude Code
+- 2026 Claude 5 产品系列公告
+- **最新核对节点**：[2026-12-21 Claude 产品与企业任务方向](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)（2026-12-30 核对）
+
+### 商业亮点
+
+从聊天到实际工作环境，编程工具需要理解项目、调用工具、验证结果，并处理权限边界。
+
+*档案与时间点依据：[原有发展路线图](../atlas/53-anthropic.svg) · [重量级产品成长史](#重量级产品成长史) · [本篇参考资料](#参考资料) · [Claude 与 Artifacts 发布说明](https://www.anthropic.com/news/claude-3-5-sonnet)。*
 
 ## 重量级产品成长史
 

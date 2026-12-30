@@ -1,43 +1,15 @@
 # SpaceX｜NASA 为什么向一家火箭公司购买送货服务？
 
-[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史) · [逐项产品故事](../products/43-spacex.md) · [文化与员工发展](#企业文化商业地位与员工发展)
+[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [先读图](#图解开场) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史) · [逐项产品故事](../products/43-spacex.md) · [文化与员工发展](#企业文化商业地位与员工发展)
 
-## 公司档案
+## 图解开场
 
-<img src="../logos/spacex.svg" alt="SpaceX 单色品牌标志" width="120">
+![火箭还没证明自己，NASA 怎么买？——购买的是经过验证的服务，不是一次未经检验的承诺。](../visuals/43-spacex.svg)
 
-*单色品牌标志 · [标志来源](https://github.com/simple-icons/simple-icons/blob/develop/icons/spacex.svg)。商标归相应权利人所有。*
+- **读图重点：** 购买的是经过验证的服务，不是一次未经检验的承诺。
+- **带着问题读故事：** 任务验收、可靠性和合同成本。
 
-**SpaceX**　｜　**起点：2002 年**　｜　美国｜运载火箭、航天运输与卫星通信
-
-埃隆·马斯克创立，开发运载火箭、龙飞船和 Starlink 卫星通信服务。
-
-### 主要产品与服务
-
-<img src="https://www.spacex.com/assets/images/rideshare/mobile/f9_vehicle-mobile.jpg" alt="Falcon 9（展示版本不一定为首次推出版本）" width="460">
-
-*Falcon 9（展示版本不一定为首次推出版本） · 品牌官网产品宣传图（外链） · [图片来源](https://www.spacex.com/rideshare)。*
-
-代表产品：Falcon 9。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
-
-### 关键时间点
-
-- 2008 Falcon 1 入轨
-- 2010 Falcon 9
-- 2012 Dragon 商业补给
-- 2015 Falcon 9 一级首次成功陆地回收
-- 2017 首次重复发射已飞过的一级
-- 2019 开始批量发射 Starlink 卫星
-- 2020 载人龙飞船
-- **最新核对节点**：[2026-10 Falcon 9 一级重复飞行](https://www.spacex.com/launches/sl-15-18)（2026-12-30 核对）
-
-### 商业亮点
-
-复用火箭部件有机会减少重复制造，但翻修、任务频次和可靠性共同决定经济性。
-
-*档案与时间点依据：[原有发展路线图](../atlas/43-spacex.svg) · [重量级产品成长史](#重量级产品成长史) · [本篇参考资料](#参考资料) · [猎鹰九号官方介绍](https://www.spacex.com/vehicles/falcon-9/)。*
-
----
+*原创机制示意图。箭头表示本图讨论的关系或选择，不代表已量化的因果。 [资料：NASA 首次合同货运](https://www.nasa.gov/news-release/first-contracted-spacex-resupply-mission-launches-with-nasa-cargo-to-space-station/) · [放大图](../visuals/43-spacex.svg) · [图解阅读索引](../visuals/README.md)。*
 
 ## 案例正文
 
@@ -112,6 +84,43 @@ SpaceX 由埃隆·马斯克 2002 年创立，目标是降低进入太空的成�
 如果一家公司同时经营火箭和自己的卫星网络，它可以用内部任务填补外部客户排期的空隙。SpaceX 因此有机会更快积累飞行经验。研究这项优势时，得把自家卫星发射和外部客户付款的任务分列，否则很容易把工程团队的工作量当成对外销售收入。
 
 回到开头那张办公桌。假如一开始就规定，只向送过货的公司买，新手永远拿不到第一单。把证明本事的机会和托付货物的责任分开，老顾客才有可能亲手给自己多找一家供应商。
+
+---
+
+## 公司档案
+
+<img src="../logos/spacex.svg" alt="SpaceX 单色品牌标志" width="120">
+
+*单色品牌标志 · [标志来源](https://github.com/simple-icons/simple-icons/blob/develop/icons/spacex.svg)。商标归相应权利人所有。*
+
+**SpaceX**　｜　**起点：2002 年**　｜　美国｜运载火箭、航天运输与卫星通信
+
+埃隆·马斯克创立，开发运载火箭、龙飞船和 Starlink 卫星通信服务。
+
+### 主要产品与服务
+
+<img src="https://www.spacex.com/assets/images/rideshare/mobile/f9_vehicle-mobile.jpg" alt="Falcon 9（展示版本不一定为首次推出版本）" width="460">
+
+*Falcon 9（展示版本不一定为首次推出版本） · 品牌官网产品宣传图（外链） · [图片来源](https://www.spacex.com/rideshare)。*
+
+代表产品：Falcon 9。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
+
+### 关键时间点
+
+- 2008 Falcon 1 入轨
+- 2010 Falcon 9
+- 2012 Dragon 商业补给
+- 2015 Falcon 9 一级首次成功陆地回收
+- 2017 首次重复发射已飞过的一级
+- 2019 开始批量发射 Starlink 卫星
+- 2020 载人龙飞船
+- **最新核对节点**：[2026-10 Falcon 9 一级重复飞行](https://www.spacex.com/launches/sl-15-18)（2026-12-30 核对）
+
+### 商业亮点
+
+复用火箭部件有机会减少重复制造，但翻修、任务频次和可靠性共同决定经济性。
+
+*档案与时间点依据：[原有发展路线图](../atlas/43-spacex.svg) · [重量级产品成长史](#重量级产品成长史) · [本篇参考资料](#参考资料) · [猎鹰九号官方介绍](https://www.spacex.com/vehicles/falcon-9/)。*
 
 ## 重量级产品成长史
 

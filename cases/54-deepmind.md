@@ -1,43 +1,15 @@
 # DeepMind｜赢下围棋比赛之后，谁来出下一道题？
 
-[目录](../README.md) · [五家公司关系图](../atlas/README.md#ai) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史) · [逐项产品故事](../products/54-deepmind.md) · [文化与员工发展](#企业文化商业地位与员工发展)
+[目录](../README.md) · [五家公司关系图](../atlas/README.md#ai) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [先读图](#图解开场) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史) · [逐项产品故事](../products/54-deepmind.md) · [文化与员工发展](#企业文化商业地位与员工发展)
 
-## 公司档案
+## 图解开场
 
-<img src="https://aria.org.uk/media/bvijrmdx/ap-logos9.png?format=webp&amp;height=1000&amp;v=1db4d7b5306c3b0&amp;width=1000" alt="Google DeepMind 品牌或历史标志参考" width="120">
+![围棋赢了以后，谁给AI判分？——真正难的不只是生成答案，而是判断答案对谁有用。](../visuals/54-deepmind.svg)
 
-*品牌或历史标志参考 · [标志来源](https://www.aria.org.uk/about-aria/activation-partners)。商标归相应权利人所有。*
+- **读图重点：** 真正难的不只是生成答案，而是判断答案对谁有用。
+- **带着问题读故事：** 跨领域有效性、可靠性与不确定性。
 
-**Google DeepMind**　｜　**起点：2010 年**　｜　英国起源｜人工智能研究与模型
-
-由戴密斯·哈萨比斯、谢恩·莱格和穆斯塔法·苏莱曼创立 DeepMind，后与 Google Brain 整合为 Google DeepMind。
-
-### 主要产品与服务
-
-<img src="https://media.nature.com/lw1200/magazine-assets/d41586-022-02083-2/d41586-022-02083-2_23312644.jpg" alt="AlphaFold 蛋白质结构可视化（Nature 报道）" width="460">
-
-*AlphaFold 蛋白质结构可视化（Nature 报道） · 产品／服务视觉参考（第三方外链） · [图片来源](https://www.nature.com/articles/d41586-022-02083-2)。*
-
-代表产品：AlphaFold 蛋白质结构预测。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
-
-### 关键时间点
-
-- 2010 创立
-- 2014 Google 收购
-- 2016 AlphaGo
-- 2020 AlphaFold2
-- 2023 Google DeepMind 与 Gemini
-- 2024 AlphaFold3
-- 2026 AlphaFold Kinome
-- **最新核对节点**：[2026-12-10 激酶构象研究进展](https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/)（2026-12-30 核对）
-
-### 商业亮点
-
-以难以解决的研究任务验证技术能力；AlphaFold 展示模型对科学研究工作流的潜在价值。
-
-*档案与时间点依据：[原有发展路线图](../atlas/54-deepmind.svg) · [重量级产品成长史](#重量级产品成长史) · [本篇参考资料](#参考资料) · [补充产品／历史资料](https://deepmind.google/science/alphafold/)。*
-
----
+*原创机制示意图。箭头表示本图讨论的关系或选择，不代表已量化的因果。 [资料：AlphaGo 对局资料](https://deepmind.google/research/alphago/) · [放大图](../visuals/54-deepmind.svg) · [图解阅读索引](../visuals/README.md)。*
 
 ## 案例正文
 
@@ -107,6 +79,43 @@ AlphaGo 在第二局下出的第三十七手后来成了创造力的象征。看
 在 ChatGPT、Claude 已经能和用户直接对话的市场里，谷歌手里还有搜索、办公软件和移动设备。一位用户让助手帮忙改旅行计划，最好的结果可能是一段解释，也可能是及时指出两班飞机根本接不上。若前后两次建议冲突，用户还得知道究竟哪一句可以相信。这里没有一个通用分数能代替所有判断。
 
 下一轮竞争可以从一次普通的改签观察。系统是否看懂了用户不愿夜间转机的限制？找不到合适方案时，会不会把条件冲突说出来？如果建议错了，谁能看见这次错误并改掉它？把这些问题逐条记下来，你就在做这家实验室从街机时代一直在做的事，替一个很大的目标找一块诚实的记分牌。
+
+---
+
+## 公司档案
+
+<img src="https://aria.org.uk/media/bvijrmdx/ap-logos9.png?format=webp&amp;height=1000&amp;v=1db4d7b5306c3b0&amp;width=1000" alt="Google DeepMind 品牌或历史标志参考" width="120">
+
+*品牌或历史标志参考 · [标志来源](https://www.aria.org.uk/about-aria/activation-partners)。商标归相应权利人所有。*
+
+**Google DeepMind**　｜　**起点：2010 年**　｜　英国起源｜人工智能研究与模型
+
+由戴密斯·哈萨比斯、谢恩·莱格和穆斯塔法·苏莱曼创立 DeepMind，后与 Google Brain 整合为 Google DeepMind。
+
+### 主要产品与服务
+
+<img src="https://media.nature.com/lw1200/magazine-assets/d41586-022-02083-2/d41586-022-02083-2_23312644.jpg" alt="AlphaFold 蛋白质结构可视化（Nature 报道）" width="460">
+
+*AlphaFold 蛋白质结构可视化（Nature 报道） · 产品／服务视觉参考（第三方外链） · [图片来源](https://www.nature.com/articles/d41586-022-02083-2)。*
+
+代表产品：AlphaFold 蛋白质结构预测。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
+
+### 关键时间点
+
+- 2010 创立
+- 2014 Google 收购
+- 2016 AlphaGo
+- 2020 AlphaFold2
+- 2023 Google DeepMind 与 Gemini
+- 2024 AlphaFold3
+- 2026 AlphaFold Kinome
+- **最新核对节点**：[2026-12-10 激酶构象研究进展](https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/)（2026-12-30 核对）
+
+### 商业亮点
+
+以难以解决的研究任务验证技术能力；AlphaFold 展示模型对科学研究工作流的潜在价值。
+
+*档案与时间点依据：[原有发展路线图](../atlas/54-deepmind.svg) · [重量级产品成长史](#重量级产品成长史) · [本篇参考资料](#参考资料) · [补充产品／历史资料](https://deepmind.google/science/alphafold/)。*
 
 ## 重量级产品成长史
 

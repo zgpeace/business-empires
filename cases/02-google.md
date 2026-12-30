@@ -1,45 +1,15 @@
 # 谷歌｜雅虎为什么把搜索框交给了日后的对手？
 
-[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史) · [逐项产品故事](../products/02-google.md) · [文化与员工发展](#企业文化商业地位与员工发展)
+[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [先读图](#图解开场) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史) · [逐项产品故事](../products/02-google.md) · [文化与员工发展](#企业文化商业地位与员工发展)
 
-## 公司档案
+## 图解开场
 
-<img src="../logos/google.svg" alt="Google 谷歌 单色品牌标志" width="120">
+![搜索为何能养活免费服务？——普通用户不必先为每次搜索付款。](../visuals/02-google.svg)
 
-*单色品牌标志 · [标志来源](https://github.com/simple-icons/simple-icons/blob/develop/icons/google.svg)。商标归相应权利人所有。*
+- **读图重点：** 普通用户不必先为每次搜索付款。
+- **带着问题读故事：** 广告不能让搜索质量下降。
 
-**Google 谷歌**　｜　**起点：1998 年**　｜　美国｜搜索、广告、云计算与 AI
-
-拉里·佩奇和谢尔盖·布林创建搜索公司。其业务覆盖信息检索、数字广告、移动生态、办公工具和云计算；2015 年起为 Alphabet 旗下主要公司。
-
-### 主要产品与服务
-
-<img src="https://ares.shiftdelete.net/2024/12/google-pixel-1.png" alt="Pixel 手机（展示版本不一定为首次推出版本）" width="460">
-
-*Pixel 手机（展示版本不一定为首次推出版本） · 产品／服务视觉参考（第三方外链） · [图片来源](https://shiftdelete.net/urun-detay/google-pixel)。*
-
-代表产品：Pixel 手机。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
-
-### 关键时间点
-
-- 1998 搜索公司成立
-- 2000 AdWords
-- 2004 Gmail
-- 2006 收购 YouTube
-- 2008 Android、Chrome
-- 2008 App Engine、2010 BigQuery
-- 2015 Alphabet 重组
-- 2016 起 TPU 进入计算体系
-- 2023 Gemini 发布
-- **最新核对节点**：[2026 Q3 搜索与云并行成长](https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm)（2026-12-30 核对）
-
-### 商业亮点
-
-用搜索意图连接广告主；Android、Chrome 等扩大入口；云和 AI 需要另外赢得企业客户。
-
-*档案与时间点依据：[原有发展路线图](../atlas/02-google.svg) · [重量级产品成长史](#重量级产品成长史) · [本篇参考资料](#参考资料)。*
-
----
+*原创机制示意图。箭头表示本图讨论的关系或选择，不代表已量化的因果。 [资料：谷歌搜索原理](https://www.google.com/intl/en_us/search/howsearchworks/how-search-works/organizing-information/) · [放大图](../visuals/02-google.svg) · [图解阅读索引](../visuals/README.md)。*
 
 ## 案例正文
 
@@ -255,6 +225,45 @@ flowchart TD
 换成你是老师傅，下个月还要不要花半天拍一段拆琴的视频？不妨对照三笔数。教程被看见多少次，真正来店里预约多少次，还有多少收入能付得起下一次拍摄。哪怕访问量少了，若留下的是更多肯付钱的客户，师傅仍有理由接着写。反过来，哪怕答案被看见一百万次，他也可能把下一段经验留给自己的徒弟。
 
 这也是我想从谷歌的故事里带走的一个问题。**当你终于有本事替合作伙伴把顾客接待到底，你给对方留下了什么理由，让他明天还愿意开门？**
+
+---
+
+## 公司档案
+
+<img src="../logos/google.svg" alt="Google 谷歌 单色品牌标志" width="120">
+
+*单色品牌标志 · [标志来源](https://github.com/simple-icons/simple-icons/blob/develop/icons/google.svg)。商标归相应权利人所有。*
+
+**Google 谷歌**　｜　**起点：1998 年**　｜　美国｜搜索、广告、云计算与 AI
+
+拉里·佩奇和谢尔盖·布林创建搜索公司。其业务覆盖信息检索、数字广告、移动生态、办公工具和云计算；2015 年起为 Alphabet 旗下主要公司。
+
+### 主要产品与服务
+
+<img src="https://ares.shiftdelete.net/2024/12/google-pixel-1.png" alt="Pixel 手机（展示版本不一定为首次推出版本）" width="460">
+
+*Pixel 手机（展示版本不一定为首次推出版本） · 产品／服务视觉参考（第三方外链） · [图片来源](https://shiftdelete.net/urun-detay/google-pixel)。*
+
+代表产品：Pixel 手机。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
+
+### 关键时间点
+
+- 1998 搜索公司成立
+- 2000 AdWords
+- 2004 Gmail
+- 2006 收购 YouTube
+- 2008 Android、Chrome
+- 2008 App Engine、2010 BigQuery
+- 2015 Alphabet 重组
+- 2016 起 TPU 进入计算体系
+- 2023 Gemini 发布
+- **最新核对节点**：[2026 Q3 搜索与云并行成长](https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm)（2026-12-30 核对）
+
+### 商业亮点
+
+用搜索意图连接广告主；Android、Chrome 等扩大入口；云和 AI 需要另外赢得企业客户。
+
+*档案与时间点依据：[原有发展路线图](../atlas/02-google.svg) · [重量级产品成长史](#重量级产品成长史) · [本篇参考资料](#参考资料)。*
 
 ## 重量级产品成长史
 

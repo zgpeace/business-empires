@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 890" width="960" height="890" role="img" aria-labelledby="title desc" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><title id="title">公司董事会争议为何牵动经销商？</title><desc id="desc">2012 年｜渠道关系与治理。雷士总部：设计、产品、品牌与支持；区域经销商：门店及工程渠道；装修项目：本地交付与安装；消费者：使用、维修与服务。控制权属于股东和治理结构，但日常经营还依靠渠道协作。 检验：经销合同、供应稳定、账款和服务。</desc><defs><marker id="arr" viewBox="0 0 10 10" refX="8.7" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#8B493A"/></marker><marker id="arrStart" viewBox="0 0 10 10" refX="1.3" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M10 0 0 5 10 10z" fill="#8B493A"/></marker></defs>
+<rect x="1" y="1" width="958" height="888" rx="24" fill="#F8FAF8" stroke="#D3DFDC" stroke-width="2"/>
+<rect x="30" y="29" width="7" height="104" rx="3" fill="#8B493A" stroke="none" stroke-width="2"/>
+<text x="54" y="71" font-size="40" fill="#162D38" font-weight="760" text-anchor="start">公司董事会争议为何牵动经销商？</text>
+<text x="55" y="112" font-size="23" fill="#8B493A" font-weight="650" text-anchor="start">2012 年｜渠道关系与治理</text>
+<rect x="190" y="150" width="580" height="136" rx="19" fill="#FAEBE5" stroke="#8B493A" stroke-width="2"/>
+<rect x="210" y="181" width="74" height="74" rx="15" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<g transform="translate(220 191) scale(0.84375)" fill="none" stroke="#8B493A" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"><rect x="11" y="6" width="42" height="52" rx="2"/><path d="M19 16h7m12 0h7M19 26h7m12 0h7M19 36h7m12 0h7M27 58V46h10v12"/></g>
+<text x="305" y="211" font-size="29" fill="#162D38" font-weight="700" text-anchor="start">雷士总部</text>
+<text x="305" y="249" font-size="26" fill="#465D67" font-weight="450" text-anchor="start">设计、产品、品牌与支持</text>
+<path d="M480 289 V332 H181 V370" fill="none" stroke="#8B493A" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" marker-start="url(#arrStart)" marker-end="url(#arr)"/>
+<path d="M480 289 V332 H480 V370" fill="none" stroke="#8B493A" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" marker-start="url(#arrStart)" marker-end="url(#arr)"/>
+<path d="M480 289 V332 H779 V370" fill="none" stroke="#8B493A" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" marker-start="url(#arrStart)" marker-end="url(#arr)"/>
+<rect x="44" y="376" width="274" height="242" rx="19" fill="#FFFFFF" stroke="#B6C7C9" stroke-width="2"/>
+<rect x="143" y="394" width="76" height="76" rx="18" fill="#FAEBE5" stroke="none" stroke-width="2"/>
+<g transform="translate(153 404) scale(0.875)" fill="none" stroke="#8B493A" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"><path d="M8 25h48v32H8zM5 25l5-15h44l5 15M22 25V10m20 15V10M26 57V36h16v21M13 34h8v10h-8z"/></g>
+<text x="181" y="507" font-size="24" fill="#162D38" font-weight="720" text-anchor="middle">区域经销商</text>
+<text x="181" y="541" font-size="22" fill="#465D67" font-weight="460" text-anchor="middle">门店及工程渠道</text>
+<rect x="343" y="376" width="274" height="242" rx="19" fill="#FFFFFF" stroke="#B6C7C9" stroke-width="2"/>
+<rect x="442" y="394" width="76" height="76" rx="18" fill="#FAEBE5" stroke="none" stroke-width="2"/>
+<g transform="translate(452 404) scale(0.875)" fill="none" stroke="#8B493A" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"><path d="M21 45c0-8-8-11-8-23a19 19 0 0 1 38 0c0 12-8 15-8 23zM23 51h18m-15 6h12M32 15v17m-7-7 7 7 7-7"/></g>
+<text x="480" y="507" font-size="24" fill="#162D38" font-weight="720" text-anchor="middle">装修项目</text>
+<text x="480" y="541" font-size="22" fill="#465D67" font-weight="460" text-anchor="middle">本地交付与安装</text>
+<rect x="642" y="376" width="274" height="242" rx="19" fill="#FFFFFF" stroke="#B6C7C9" stroke-width="2"/>
+<rect x="741" y="394" width="76" height="76" rx="18" fill="#FAEBE5" stroke="none" stroke-width="2"/>
+<g transform="translate(751 404) scale(0.875)" fill="none" stroke="#8B493A" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"><circle cx="22" cy="18" r="8"/><circle cx="46" cy="21" r="7"/><path d="M6 53V41q0-10 16-10t16 10v12zM40 35q18-4 18 10v8H43"/></g>
+<text x="779" y="507" font-size="24" fill="#162D38" font-weight="720" text-anchor="middle">消费者</text>
+<text x="779" y="541" font-size="22" fill="#465D67" font-weight="460" text-anchor="middle">使用、维修与服务</text>
+<rect x="29" y="687" width="902" height="174" rx="18" fill="#163C46" stroke="none" stroke-width="2"/>
+<rect x="48" y="706" width="5" height="31" rx="2" fill="#35776D" stroke="none" stroke-width="2"/>
+<text x="66" y="736" font-size="29" fill="#FFFFFF" font-weight="680" text-anchor="start">控制权属于股东和治理结构，但日常经营还依靠渠道协作。</text>
+<text x="66" y="776" font-size="23" fill="#D8E9E5" font-weight="450" text-anchor="start">检验：经销合同、供应稳定、账款和服务。</text>
+</svg>

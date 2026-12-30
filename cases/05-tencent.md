@@ -1,43 +1,15 @@
 # 腾讯｜一个微信群红包怎样教人用支付？
 
-[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史) · [逐项产品故事](../products/05-tencent.md) · [文化与员工发展](#企业文化商业地位与员工发展)
+[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [先读图](#图解开场) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史) · [逐项产品故事](../products/05-tencent.md) · [文化与员工发展](#企业文化商业地位与员工发展)
 
-## 公司档案
+## 图解开场
 
-<img src="https://i.pinimg.com/736x/6a/d0/1e/6ad01eb05c9a07ff00adde3de22d483c.jpg" alt="Tencent 腾讯 品牌或历史标志参考" width="120">
+![为什么红包会变成支付入口？——把一件需要学习的金融操作，嵌进熟悉的社交场景。](../visuals/05-tencent.svg)
 
-*品牌或历史标志参考 · [标志来源](https://in.pinterest.com/pin/tencent-logo-vector-in-eps-svg-pdf-cdr-free-download-brandlogosnet--783556035193571024/)。商标归相应权利人所有。*
+- **读图重点：** 把一件需要学习的金融操作，嵌进熟悉的社交场景。
+- **带着问题读故事：** 领红包的人是否在节日后继续使用支付？
 
-**Tencent 腾讯**　｜　**起点：1998 年**　｜　中国深圳｜社交、游戏、支付与数字服务
-
-马化腾等创办，从即时通讯发展出社交、数字内容、游戏、金融科技及企业服务。
-
-### 主要产品与服务
-
-<img src="https://media.invisioncic.com/Mmalware/monthly_2019_08/image.png.effe48d0d1466859e77b0c51288a0f54.png" alt="微信产品与界面（展示版本不一定为首次推出版本）" width="460">
-
-*微信产品与界面（展示版本不一定为首次推出版本） · 产品／服务视觉参考（第三方外链） · [图片来源](https://forums.malwarebytes.com/topic/250752-wechat/)。*
-
-代表产品：微信产品与界面。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
-
-### 关键时间点
-
-- 1999 OICQ
-- 2011 微信
-- 2014 微信红包
-- 2015 王者荣耀
-- 2017 小程序
-- 2020 视频号
-- 2020 年代 小程序、视频号、微信小店连接交易
-- **最新核对节点**：[2026 Q3 微信和云继续扩展](https://www.tencent.com/wp-content/uploads/2026/11/Tencent-Announces-2026-Third-Quarter-Results.pdf#page=2)（2026-12-30 核对）
-
-### 商业亮点
-
-微信把通讯、支付及服务触达串在同一关系链上；游戏和内容提供差异化变现。
-
-*档案与时间点依据：[原有发展路线图](../atlas/05-tencent.svg) · [重量级产品成长史](#重量级产品成长史) · [本篇参考资料](#参考资料) · [腾讯产品与服务](https://www.tencent.com/zh-cn/what-we-create/everything-we-create/)。*
-
----
+*原创机制示意图。箭头表示本图讨论的关系或选择，不代表已量化的因果。 [资料：腾讯红包史](https://www.tencent.com/zh-cn/old-traditions-meet-new-technology-the-spring-festival-celebration-goes-virtual/) · [放大图](../visuals/05-tencent.svg) · [图解阅读索引](../visuals/README.md)。*
 
 ## 案例正文
 
@@ -113,6 +85,43 @@ ICQ 证明网上能找到人，国内的网吧用户却经常换机器。QQ 让�
 一间早餐铺同时贴出微信和支付宝的收款码，商家已经替两家平台抹平了受理范围的差别。顾客刚在群里订完早餐，还是刚领完另一家平台的优惠券，可能决定他接下来打开谁。腾讯要守住的那一步，是从商量买什么到确认付款之间，用户有没有理由切换应用。
 
 所以要看微信有没有把这门生意做成，我倒愿意在年后第一个工作日跟着你去买早点。亲戚们都不在场，没人催你抢，也没人夸你大方。这时你顺手点开的那个钱包，才算赢了这一回。
+
+---
+
+## 公司档案
+
+<img src="https://i.pinimg.com/736x/6a/d0/1e/6ad01eb05c9a07ff00adde3de22d483c.jpg" alt="Tencent 腾讯 品牌或历史标志参考" width="120">
+
+*品牌或历史标志参考 · [标志来源](https://in.pinterest.com/pin/tencent-logo-vector-in-eps-svg-pdf-cdr-free-download-brandlogosnet--783556035193571024/)。商标归相应权利人所有。*
+
+**Tencent 腾讯**　｜　**起点：1998 年**　｜　中国深圳｜社交、游戏、支付与数字服务
+
+马化腾等创办，从即时通讯发展出社交、数字内容、游戏、金融科技及企业服务。
+
+### 主要产品与服务
+
+<img src="https://media.invisioncic.com/Mmalware/monthly_2019_08/image.png.effe48d0d1466859e77b0c51288a0f54.png" alt="微信产品与界面（展示版本不一定为首次推出版本）" width="460">
+
+*微信产品与界面（展示版本不一定为首次推出版本） · 产品／服务视觉参考（第三方外链） · [图片来源](https://forums.malwarebytes.com/topic/250752-wechat/)。*
+
+代表产品：微信产品与界面。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
+
+### 关键时间点
+
+- 1999 OICQ
+- 2011 微信
+- 2014 微信红包
+- 2015 王者荣耀
+- 2017 小程序
+- 2020 视频号
+- 2020 年代 小程序、视频号、微信小店连接交易
+- **最新核对节点**：[2026 Q3 微信和云继续扩展](https://www.tencent.com/wp-content/uploads/2026/11/Tencent-Announces-2026-Third-Quarter-Results.pdf#page=2)（2026-12-30 核对）
+
+### 商业亮点
+
+微信把通讯、支付及服务触达串在同一关系链上；游戏和内容提供差异化变现。
+
+*档案与时间点依据：[原有发展路线图](../atlas/05-tencent.svg) · [重量级产品成长史](#重量级产品成长史) · [本篇参考资料](#参考资料) · [腾讯产品与服务](https://www.tencent.com/zh-cn/what-we-create/everything-we-create/)。*
 
 ## 重量级产品成长史
 

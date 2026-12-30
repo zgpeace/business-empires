@@ -103,3 +103,8 @@
 | [Anthropic](cases/53-anthropic.md) | [标志来源](https://github.com/simple-icons/simple-icons/blob/develop/icons/anthropic.svg) · Simple Icons 单色品牌标志 | [Claude Code 终端工具（界面版本可能变化）](https://www.ai-supremacy.com/p/claude-code-is-growing-crazy-fast-vibe-coding) · 产品／服务视觉参考（第三方外链） |
 | [Google DeepMind](cases/54-deepmind.md) | [标志来源](https://www.aria.org.uk/about-aria/activation-partners) · 外部品牌标志参考 | [AlphaFold 蛋白质结构可视化（Nature 报道）](https://www.nature.com/articles/d41586-022-02083-2) · 产品／服务视觉参考（第三方外链） |
 | [AMD 超威半导体](cases/55-amd.md) | [标志来源](https://github.com/simple-icons/simple-icons/blob/develop/icons/amd.svg) · Simple Icons 单色品牌标志 | [AMD Ryzen 处理器产品图](https://www.firstshop.co.za/products/pcbuilder-amd-ryzen-5-5600xt-level-up-core-upgrade-kit-pcb_upk_22-379430) · 产品／服务视觉参考（第三方外链） |
+
+
+## 图解开场与数字推导（本书原创）
+
+`visuals/` 中69张图由本书原创绘制，用抽象图标、流程、比较、网络或比例表达商业机制，非产品照片或官方标识。55张企业图依据各章已有事实与资料；10张数字图含3张历史数据（亚马逊、Facebook、Under Armour）和7张明确标注的假设/简化演示；另4张AWS产品图源于各产品档案。详细出处、数据定义与适用边界见[图解阅读室](visuals/README.md)和原章；原有实物照片及品牌标志的归属和许可不变。

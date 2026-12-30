@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700" role="img" aria-labelledby="title desc" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><title id="title">股数不变，持股比例也会改变</title><desc id="desc">总100股，原股东30股占30%；增发后总150股，仍30股占20%。</desc><defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 10 5 0 10z" fill="#1D5A78"/></marker></defs>
+<rect x="1" y="1" width="958" height="698" rx="22" fill="#F8FAF8" stroke="#D3DFDC" stroke-width="2"/>
+<rect x="30" y="30" width="7" height="89" rx="3" fill="#1D5A78" stroke="none" stroke-width="2"/>
+<text x="54" y="73" font-size="36" fill="#162D38" font-weight="750" text-anchor="start">股数不变，持股比例也会改变</text>
+<text x="55" y="112" font-size="23" fill="#1D5A78" font-weight="600" text-anchor="start">假设增发50股给新股东｜并非古驰实际交易比例</text>
+<text x="56" y="197" font-size="29" fill="#162D38" font-weight="700" text-anchor="start">增发前：总共 100 股</text>
+<rect x="56" y="213" width="254.4" height="82" rx="7" fill="#1D5A78" stroke="none" stroke-width="2"/>
+<text x="183.2" y="249" font-size="30" fill="#fff" font-weight="720" text-anchor="middle">30 股</text>
+<text x="183.2" y="278" font-size="21" fill="#fff" font-weight="500" text-anchor="middle">30%</text>
+<rect x="310.4" y="213" width="593.6" height="82" rx="0" fill="#D5DFDD" stroke="none" stroke-width="2"/>
+<text x="607.2" y="249" font-size="30" fill="#162D38" font-weight="720" text-anchor="middle">70 股</text>
+<text x="607.2" y="278" font-size="21" fill="#465D67" font-weight="500" text-anchor="middle">70%</text>
+<text x="56" y="347" font-size="29" fill="#162D38" font-weight="700" text-anchor="start">增发后：总共 150 股</text>
+<rect x="56" y="363" width="169.6" height="82" rx="7" fill="#1D5A78" stroke="none" stroke-width="2"/>
+<text x="140.8" y="399" font-size="30" fill="#fff" font-weight="720" text-anchor="middle">30 股</text>
+<text x="140.8" y="428" font-size="21" fill="#fff" font-weight="500" text-anchor="middle">20%</text>
+<rect x="225.6" y="363" width="395.73333333333335" height="82" rx="0" fill="#D5DFDD" stroke="none" stroke-width="2"/>
+<text x="423.4666666666667" y="399" font-size="30" fill="#162D38" font-weight="720" text-anchor="middle">70 股</text>
+<text x="423.4666666666667" y="428" font-size="21" fill="#465D67" font-weight="500" text-anchor="middle">46.7%</text>
+<rect x="621.3333333333334" y="363" width="282.6666666666667" height="82" rx="0" fill="#D77C3F" stroke="none" stroke-width="2"/>
+<text x="762.6666666666667" y="399" font-size="30" fill="#fff" font-weight="720" text-anchor="middle">50 股</text>
+<text x="762.6666666666667" y="428" font-size="21" fill="#fff" font-weight="500" text-anchor="middle">33.3%</text>
+<rect x="56" y="510" width="24" height="24" rx="3" fill="#1D5A78" stroke="none" stroke-width="2"/>
+<text x="91" y="530" font-size="23" fill="#162D38" font-weight="500" text-anchor="start">你</text>
+<rect x="230" y="510" width="24" height="24" rx="3" fill="#D5DFDD" stroke="none" stroke-width="2"/>
+<text x="265" y="530" font-size="23" fill="#162D38" font-weight="500" text-anchor="start">其他原股东</text>
+<rect x="510" y="510" width="24" height="24" rx="3" fill="#D77C3F" stroke="none" stroke-width="2"/>
+<text x="545" y="530" font-size="23" fill="#162D38" font-weight="500" text-anchor="start">新股东</text>
+<rect x="29" y="583" width="902" height="88" rx="18" fill="#163C46" stroke="none" stroke-width="2"/>
+<text x="52" y="619" font-size="27" fill="#FFF" font-weight="670" text-anchor="start">30股仍在手中，但比例从30%变成20%。</text>
+<text x="52" y="650" font-size="23" fill="#D8E9E5" font-weight="450" text-anchor="start">仅解释股权稀释；投票权还可能受股权类别及协议影响。</text>
+</svg>

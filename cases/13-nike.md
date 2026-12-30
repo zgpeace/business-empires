@@ -1,44 +1,15 @@
 # 耐克｜一台华夫饼机怎样启发跑鞋设计？
 
-[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史) · [逐项产品故事](../products/13-nike.md) · [文化与员工发展](#企业文化商业地位与员工发展)
+[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [先读图](#图解开场) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史) · [逐项产品故事](../products/13-nike.md) · [文化与员工发展](#企业文化商业地位与员工发展)
 
-## 公司档案
+## 图解开场
 
-<img src="../logos/nike.svg" alt="Nike 耐克 单色品牌标志" width="120">
+![为什么鞋底来自一台早餐模具？——好点子不是从商标开始，而从真实使用中的麻烦开始。](../visuals/13-nike.svg)
 
-*单色品牌标志 · [标志来源](https://github.com/simple-icons/simple-icons/blob/develop/icons/nike.svg)。商标归相应权利人所有。*
+- **读图重点：** 好点子不是从商标开始，而从真实使用中的麻烦开始。
+- **带着问题读故事：** 抓地、重量和耐久是否在实际运动中改善？
 
-**Nike 耐克**　｜　**起点：1964 年**　｜　美国｜运动鞋、服装与装备
-
-菲尔·奈特与比尔·鲍尔曼从代理跑鞋起步，转向自主运动产品设计、运动员合作和品牌零售。
-
-### 主要产品与服务
-
-<img src="https://static.nike.com/a/images/t_PDP_1728_v1/f_auto%2Cq_auto%3Aeco%2Cc_scale%2Cw_300%2Cu_126ab356-44d8-4a06-89b4-fcdcc8df0245%2Cc_scale%2Cfl_relative%2Cw_1.0%2Ch_1.0%2Cfl_layer_apply/b22b9c17-950c-4e1b-be4d-76b140711a9e/AIR%2BJORDAN%2B1%2BMID.png" alt="Air Jordan 1（展示版本不一定为首次推出版本）" width="460">
-
-*Air Jordan 1（展示版本不一定为首次推出版本） · 品牌官网产品宣传图（外链） · [图片来源](https://www.nike.com/il/t/air-jordan-1-mid-shoes-F1bLwW)。*
-
-代表产品：Air Jordan 1。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
-
-### 关键时间点
-
-- 1964 Blue Ribbon Sports
-- 1970 年代 Waffle 系列
-- 1971 Nike 品牌
-- 1984 签约乔丹
-- 1987 Air Max
-- 2012 Flyknit
-- 2017 Vaporfly
-- 2026 Gyakusou 新系列
-- **最新核对节点**：[2026-12 性能创新加码，营收仍承压](https://investors.nike.com/news-events/press-releases/detail/581/nike-inc-reports-fiscal-2027-second-quarter-results)（2026-12-30 核对）
-
-### 商业亮点
-
-用运动员反馈改进产品，再以品牌叙事和渠道扩大需求；库存和折扣仍决定盈利质量。
-
-*档案与时间点依据：[原有发展路线图](../atlas/13-nike.svg) · [重量级产品成长史](#重量级产品成长史) · [本篇参考资料](#参考资料) · [Jordan 品牌设计](https://about.nike.com/en/newsroom/releases/jordan-brand-basketball-design/)。*
-
----
+*原创机制示意图。箭头表示本图讨论的关系或选择，不代表已量化的因果。 [资料：耐克华夫饼鞋底历史](https://about.nike.com/en/magazine/nike-moon-shoe-waffle-iron-true-history/) · [放大图](../visuals/13-nike.svg) · [图解阅读索引](../visuals/README.md)。*
 
 ## 案例正文
 
@@ -112,6 +83,44 @@
 一个跑者可以穿耐克参加比赛，平时却在专业跑鞋店听从店员建议换上别的品牌。耐克通过自营渠道能更直接地接触老顾客，竞争者却可能在试穿环节先接触新手。看一双鞋何时磨坏、跑者回到哪里买下一双，能帮助判断品牌和零售伙伴各自握着哪一段关系。
 
 假如有一天你也想试试耐克的办法，倒不必先去签下冠军。找一个明天还得来跑步的人，把旧鞋和新鞋并排放在他面前。等他自己选完，再问一句为什么。你大概就知道下一双该改哪儿了。
+
+---
+
+## 公司档案
+
+<img src="../logos/nike.svg" alt="Nike 耐克 单色品牌标志" width="120">
+
+*单色品牌标志 · [标志来源](https://github.com/simple-icons/simple-icons/blob/develop/icons/nike.svg)。商标归相应权利人所有。*
+
+**Nike 耐克**　｜　**起点：1964 年**　｜　美国｜运动鞋、服装与装备
+
+菲尔·奈特与比尔·鲍尔曼从代理跑鞋起步，转向自主运动产品设计、运动员合作和品牌零售。
+
+### 主要产品与服务
+
+<img src="https://static.nike.com/a/images/t_PDP_1728_v1/f_auto%2Cq_auto%3Aeco%2Cc_scale%2Cw_300%2Cu_126ab356-44d8-4a06-89b4-fcdcc8df0245%2Cc_scale%2Cfl_relative%2Cw_1.0%2Ch_1.0%2Cfl_layer_apply/b22b9c17-950c-4e1b-be4d-76b140711a9e/AIR%2BJORDAN%2B1%2BMID.png" alt="Air Jordan 1（展示版本不一定为首次推出版本）" width="460">
+
+*Air Jordan 1（展示版本不一定为首次推出版本） · 品牌官网产品宣传图（外链） · [图片来源](https://www.nike.com/il/t/air-jordan-1-mid-shoes-F1bLwW)。*
+
+代表产品：Air Jordan 1。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
+
+### 关键时间点
+
+- 1964 Blue Ribbon Sports
+- 1970 年代 Waffle 系列
+- 1971 Nike 品牌
+- 1984 签约乔丹
+- 1987 Air Max
+- 2012 Flyknit
+- 2017 Vaporfly
+- 2026 Gyakusou 新系列
+- **最新核对节点**：[2026-12 性能创新加码，营收仍承压](https://investors.nike.com/news-events/press-releases/detail/581/nike-inc-reports-fiscal-2027-second-quarter-results)（2026-12-30 核对）
+
+### 商业亮点
+
+用运动员反馈改进产品，再以品牌叙事和渠道扩大需求；库存和折扣仍决定盈利质量。
+
+*档案与时间点依据：[原有发展路线图](../atlas/13-nike.svg) · [重量级产品成长史](#重量级产品成长史) · [本篇参考资料](#参考资料) · [Jordan 品牌设计](https://about.nike.com/en/newsroom/releases/jordan-brand-basketball-design/)。*
 
 ## 重量级产品成长史
 

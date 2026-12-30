@@ -1,41 +1,15 @@
 # 好市多｜为什么消费者愿意先付钱再逛超市？
 
-[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史) · [逐项产品故事](../products/33-costco.md) · [文化与员工发展](#企业文化商业地位与员工发展)
+[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [先读图](#图解开场) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史) · [逐项产品故事](../products/33-costco.md) · [文化与员工发展](#企业文化商业地位与员工发展)
 
-## 公司档案
+## 图解开场
 
-<img src="https://2.img-dpreview.com/files/p/E~C127x0S759x759T1200x1200~articles/1270164160/CostCo.jpeg" alt="Costco 好市多 品牌或历史标志参考" width="120">
+![为什么卖场还没逛就得先交钱？——会员费让公司有理由衡量客户一整年的价值。](../visuals/33-costco.svg)
 
-*品牌或历史标志参考 · [标志来源](https://www.dpreview.com/news/1270164160/costco-says-it-will-close-the-photo-departments-at-several-stores-in-april)。商标归相应权利人所有。*
+- **读图重点：** 会员费让公司有理由衡量客户一整年的价值。
+- **带着问题读故事：** 低价是否真实，大包装是否适合家庭需求？
 
-**Costco 好市多**　｜　**起点：1983 年**　｜　美国｜会员制仓储零售
-
-詹姆斯·辛格尔与杰弗里·布罗特曼成立会员仓储店，整合会员费、精选商品和自有品牌。
-
-### 主要产品与服务
-
-<img src="https://www.costco.es/medias/sys_master/images/h24/hdb/486200528142366.jpg" alt="Kirkland Signature 系列（展示版本不一定为首次推出版本）" width="460">
-
-*Kirkland Signature 系列（展示版本不一定为首次推出版本） · 品牌官网产品宣传图（外链） · [图片来源](https://www.costco.es/kirkland-signature)。*
-
-代表产品：Kirkland Signature 系列。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
-
-### 关键时间点
-
-- 1976 Price Club 前身模式
-- 1983 Costco 首店
-- 1993 合并
-- 1995 Kirkland Signature
-- 2000—2020 年代 加油、药房与电商等服务扩展
-- **最新核对节点**：[2026 FY27 Q1 仓储会员模式延伸](https://investor.costco.com/news/news-details/2026/Costco-Wholesale-Corporation-Reports-First-Quarter-Fiscal-Year-2027-Operating-Results/default.aspx)（2026-12-30 核对）
-
-### 商业亮点
-
-会员费让商家有动力争取续费，精选 SKU 及大包装降低运营复杂度。
-
-*档案与时间点依据：[原有发展路线图](../atlas/33-costco.svg) · [重量级产品成长史](#重量级产品成长史) · [本篇参考资料](#参考资料)。*
-
----
+*原创机制示意图。箭头表示本图讨论的关系或选择，不代表已量化的因果。 [资料：Costco 年报续费率](https://www.sec.gov/Archives/edgar/data/909832/000090983223000060/cost2023annualreport.pdf#page=12) · [放大图](../visuals/33-costco.svg) · [图解阅读索引](../visuals/README.md)。*
 
 ## 案例正文
 
@@ -79,6 +53,11 @@
 
 假设年费 300 元，每次购物节约 25 元，一年要来十二次才能抵掉年费。若大包装蔬菜有一半吃不完，实际节省会更少。门店的低价能否转化为会员的收益，还要看家庭规模、储存空间和到店距离。
 
+![假设年费300元，每次净省25元，第12次抵回年费。](../visuals/33-membership-math.svg)
+
+*这是盈亏平衡算术例，未计交通、浪费和储存成本，不是好市多实际会费。 · [放大图](../visuals/33-membership-math.svg)。*
+
+
 ## 在自己的货架上当一次供应商
 
 辛格尔和同事后来还做了一件挺大胆的事，让从咖啡到纸巾的许多商品，共用一个自有品牌 Kirkland Signature。假如你上次买它家的坚果觉得很值，今天见到这个名字印在一包咖啡上，兴许愿意替采购员省去一番介绍。
@@ -105,6 +84,41 @@
 假如附近商店当天就能把小包装商品送来，家庭开车去好市多的时间就有了更明确的价格。仓储会员店仍可能靠别人难以找到的自有品牌和稳定质量吸引人。下次续费前，给购物清单上每一件专程去买的商品画个圈，看看圈住的是低价，还是别处找不到的东西。
 
 现在再看门口那张卡。第一年你掏钱，凭的是别人说这儿便宜。第二年你掏钱，凭的是自己记得这一年跑了多少趟，又有多少回，顺路还得去隔壁。
+
+---
+
+## 公司档案
+
+<img src="https://2.img-dpreview.com/files/p/E~C127x0S759x759T1200x1200~articles/1270164160/CostCo.jpeg" alt="Costco 好市多 品牌或历史标志参考" width="120">
+
+*品牌或历史标志参考 · [标志来源](https://www.dpreview.com/news/1270164160/costco-says-it-will-close-the-photo-departments-at-several-stores-in-april)。商标归相应权利人所有。*
+
+**Costco 好市多**　｜　**起点：1983 年**　｜　美国｜会员制仓储零售
+
+詹姆斯·辛格尔与杰弗里·布罗特曼成立会员仓储店，整合会员费、精选商品和自有品牌。
+
+### 主要产品与服务
+
+<img src="https://www.costco.es/medias/sys_master/images/h24/hdb/486200528142366.jpg" alt="Kirkland Signature 系列（展示版本不一定为首次推出版本）" width="460">
+
+*Kirkland Signature 系列（展示版本不一定为首次推出版本） · 品牌官网产品宣传图（外链） · [图片来源](https://www.costco.es/kirkland-signature)。*
+
+代表产品：Kirkland Signature 系列。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
+
+### 关键时间点
+
+- 1976 Price Club 前身模式
+- 1983 Costco 首店
+- 1993 合并
+- 1995 Kirkland Signature
+- 2000—2020 年代 加油、药房与电商等服务扩展
+- **最新核对节点**：[2026 FY27 Q1 仓储会员模式延伸](https://investor.costco.com/news/news-details/2026/Costco-Wholesale-Corporation-Reports-First-Quarter-Fiscal-Year-2027-Operating-Results/default.aspx)（2026-12-30 核对）
+
+### 商业亮点
+
+会员费让商家有动力争取续费，精选 SKU 及大包装降低运营复杂度。
+
+*档案与时间点依据：[原有发展路线图](../atlas/33-costco.svg) · [重量级产品成长史](#重量级产品成长史) · [本篇参考资料](#参考资料)。*
 
 ## 重量级产品成长史
 

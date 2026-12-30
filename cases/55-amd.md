@@ -1,43 +1,15 @@
 # AMD｜第二家供应商，怎样让客户主动换掉第一家？
 
-[目录](../README.md) · [五家公司关系图](../atlas/README.md#ai) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史) · [逐项产品故事](../products/55-amd.md) · [文化与员工发展](#企业文化商业地位与员工发展)
+[目录](../README.md) · [五家公司关系图](../atlas/README.md#ai) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [先读图](#图解开场) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史) · [逐项产品故事](../products/55-amd.md) · [文化与员工发展](#企业文化商业地位与员工发展)
 
-## 公司档案
+## 图解开场
 
-<img src="../logos/amd.svg" alt="AMD 超威半导体 单色品牌标志" width="120">
+![怎样让客户敢替换原来的处理器？——客户愿意询价，还不代表愿意承担换机风险。](../visuals/55-amd.svg)
 
-*单色品牌标志 · [标志来源](https://github.com/simple-icons/simple-icons/blob/develop/icons/amd.svg)。商标归相应权利人所有。*
+- **读图重点：** 客户愿意询价，还不代表愿意承担换机风险。
+- **带着问题读故事：** 实际工作负载、总成本与故障处理。
 
-**AMD 超威半导体**　｜　**起点：1969 年**　｜　美国｜CPU、GPU 与计算平台
-
-杰瑞·桑德斯等创办半导体公司，持续发展兼容处理器、图形计算、数据中心和加速器产品。
-
-### 主要产品与服务
-
-<img src="https://www.firstshop.co.za/cdn/shop/files/pcb-upk-22-computer-components-1220084124.jpg?v=1770741054&amp;width=1000" alt="AMD Ryzen 处理器产品图" width="460">
-
-*AMD Ryzen 处理器产品图 · 产品／服务视觉参考（第三方外链） · [图片来源](https://www.firstshop.co.za/products/pcbuilder-amd-ryzen-5-5600xt-level-up-core-upgrade-kit-pcb_upk_22-379430)。*
-
-代表产品：Ryzen 锐龙处理器。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
-
-### 关键时间点
-
-- 1969 创立
-- 2003 Opteron
-- 2006 收购 ATI
-- 2017 Ryzen、EPYC
-- 2022 收购 Xilinx
-- 2023 Instinct MI300 系列
-- 2026 CPU 与加速器并行
-- **最新核对节点**：[2026 Q3 CPU 与 AI 加速器共同发展](https://ir.amd.com/news-events/press-releases/detail/1303/amd-reports-third-quarter-2026-financial-results)（2026-12-30 核对）
-
-### 商业亮点
-
-兼容生态让客户有替代供应商选择，芯粒设计与成本性能改善需结合软件、供应及部署验证。
-
-*档案与时间点依据：[原有发展路线图](../atlas/55-amd.svg) · [重量级产品成长史](#重量级产品成长史) · [本篇参考资料](#参考资料) · [AMD 业务年报](https://ir.amd.com/financial-information/sec-filings/content/0000002488-26-000018/amd-20251227.htm)。*
-
----
+*原创机制示意图。箭头表示本图讨论的关系或选择，不代表已量化的因果。 [资料：AMD 公司历史](https://www.amd.com/en/blogs/2024/amd-55th-anniversary-special-relive-history-with-.html) · [放大图](../visuals/55-amd.svg) · [图解阅读索引](../visuals/README.md)。*
 
 ## 案例正文
 
@@ -85,6 +57,11 @@ AMD 很长时间都要面对这样的顾客。对方希望市场上至少有两�
 
 用一张假想的方格纸来算。纸上可以画四块大正方形，或者十六块小正方形。每四个小方格的面积等于一块大正方形。现在滴上一滴墨水，只污染一个小格。若产品必须是一整块完好的大正方形，剩下三件成品。若能挑选完好的小格自由组合，剩下十五个好格，仍能拼出三件，还余下三个好格可以和下一张纸上的好格配对。
 
+![假设以同一块面积划分四块大格和十六个小格，一处小缺陷下大格及小格可用量。](../visuals/55-chiplet-math.svg)
+
+*只解释小芯粒组合的机会，不是AMD良率实测；真实芯片有封装、互联和测试等约束。 · [放大图](../visuals/55-chiplet-math.svg)。*
+
+
 这解释了拆小可能节省材料的原因，也解释不了全部成本。现实中还要逐块测试，把合格部件装进同一个封装。处理器频繁到另一块芯片取数据，需要时间也需要电。对一种工作很合算的组合，换个任务可能就没有优势。评价这种设计，得看整台服务器完成同一批工作要花多少，而不能只数盖子底下有几块芯片。
 
 ## 拳头产品与竞争对手
@@ -115,6 +92,43 @@ AMD 在二〇〇六年收购了图形芯片公司 ATI。多年以后，它把 In
 跟当年的六十四位迁移相比，今天有个关键区别。许多程序用的是上层框架，表面看起来换一台机器就能运行。真正昂贵的部分却可能藏在几个为特定硬件写过的操作里。九成工作顺利搬完，最后一成如果恰好占了大部分运行时间，项目还是交不了差。
 
 回到开头的机房。与其直接替换最重要的业务，采购员可以先拿一批可以重做、产出容易比较的任务，给两种机器同样的期限。记录第一次跑通用了几天，正常运行一周交付了多少结果，半夜出了几次需要工程师接手的故障。等到下一轮扩容，团队自己愿意把同样的工作继续放上去，第二家供应商才算真正赢到了第一笔生意。
+
+---
+
+## 公司档案
+
+<img src="../logos/amd.svg" alt="AMD 超威半导体 单色品牌标志" width="120">
+
+*单色品牌标志 · [标志来源](https://github.com/simple-icons/simple-icons/blob/develop/icons/amd.svg)。商标归相应权利人所有。*
+
+**AMD 超威半导体**　｜　**起点：1969 年**　｜　美国｜CPU、GPU 与计算平台
+
+杰瑞·桑德斯等创办半导体公司，持续发展兼容处理器、图形计算、数据中心和加速器产品。
+
+### 主要产品与服务
+
+<img src="https://www.firstshop.co.za/cdn/shop/files/pcb-upk-22-computer-components-1220084124.jpg?v=1770741054&amp;width=1000" alt="AMD Ryzen 处理器产品图" width="460">
+
+*AMD Ryzen 处理器产品图 · 产品／服务视觉参考（第三方外链） · [图片来源](https://www.firstshop.co.za/products/pcbuilder-amd-ryzen-5-5600xt-level-up-core-upgrade-kit-pcb_upk_22-379430)。*
+
+代表产品：Ryzen 锐龙处理器。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
+
+### 关键时间点
+
+- 1969 创立
+- 2003 Opteron
+- 2006 收购 ATI
+- 2017 Ryzen、EPYC
+- 2022 收购 Xilinx
+- 2023 Instinct MI300 系列
+- 2026 CPU 与加速器并行
+- **最新核对节点**：[2026 Q3 CPU 与 AI 加速器共同发展](https://ir.amd.com/news-events/press-releases/detail/1303/amd-reports-third-quarter-2026-financial-results)（2026-12-30 核对）
+
+### 商业亮点
+
+兼容生态让客户有替代供应商选择，芯粒设计与成本性能改善需结合软件、供应及部署验证。
+
+*档案与时间点依据：[原有发展路线图](../atlas/55-amd.svg) · [重量级产品成长史](#重量级产品成长史) · [本篇参考资料](#参考资料) · [AMD 业务年报](https://ir.amd.com/financial-information/sec-filings/content/0000002488-26-000018/amd-20251227.htm)。*
 
 ## 重量级产品成长史
 

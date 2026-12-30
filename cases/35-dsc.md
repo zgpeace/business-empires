@@ -1,41 +1,15 @@
 # Dollar Shave Club｜剃须刀片为什么适合按月寄到家？
 
-[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史) · [逐项产品故事](../products/35-dsc.md) · [文化与员工发展](#企业文化商业地位与员工发展)
+[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [先读图](#图解开场) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史) · [逐项产品故事](../products/35-dsc.md) · [文化与员工发展](#企业文化商业地位与员工发展)
 
-## 公司档案
+## 图解开场
 
-<img src="https://attachments.gorgias.help/cdn-cgi/image/quality%3D100%2Cwidth%3D3840/https%3A/attachments.gorgias.help/uploads.gorgias.io/MdAV17qv0yxZWgaX/LOGO-orangestacked-31863378-1b0c-492c-b68f-6fb4218bdcce.png" alt="Dollar Shave Club 品牌或历史标志参考" width="120">
+![刀片为什么适合直接寄到家？——第一次靠营销，第二次靠消费者的真实消耗。](../visuals/35-dsc.svg)
 
-*品牌或历史标志参考 · [标志来源](https://ask.dollarshaveclub.com/en-US/dollar-shave-club-loyalty-terms-521719)。商标归相应权利人所有。*
+- **读图重点：** 第一次靠营销，第二次靠消费者的真实消耗。
+- **带着问题读故事：** 取消、暂停和每位客户的净收益。
 
-**Dollar Shave Club**　｜　**起点：2011 年**　｜　美国｜剃须刀片订阅与个人护理
-
-由迈克尔·杜宾等创立的直销护理品牌，利用线上订购把替换刀片定期送到消费者手中。
-
-### 主要产品与服务
-
-<img src="https://www.mynavyexchange.com/products/images/medium/13705271_000_alt2.jpg" alt="剃须刀起步套装（展示版本不一定为首次推出版本）" width="460">
-
-*剃须刀起步套装（展示版本不一定为首次推出版本） · 产品／服务视觉参考（第三方外链） · [图片来源](https://www.mynavyexchange.com/dollar-shave-club-razor-starter-4-blade-handle/13705271)。*
-
-代表产品：剃须刀起步套装。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
-
-### 关键时间点
-
-- 2011 创办
-- 2012 病毒式广告
-- 2016 联合利华收购
-- 2023 Nexus 收购多数权益
-- 此后延伸护理品
-- **最新核对节点**：[2026 产品目录持续，经营分项未披露](https://www.unileverusa.com/news/press-releases/2023/unilever-announces-the-sale-of-dollar-shave-club/)（2026-12-30 核对）
-
-### 商业亮点
-
-把耗材重复购买变为订阅，获客成本、实际更换频率和取消率决定商业质量。
-
-*档案与时间点依据：[原有发展路线图](../atlas/35-dsc.svg) · [重量级产品成长史](#重量级产品成长史) · [本篇参考资料](#参考资料) · [Dollar Shave Club 剃须系列](https://us.dollarshaveclub.com/collections/shave)。*
-
----
+*原创机制示意图。箭头表示本图讨论的关系或选择，不代表已量化的因果。 [资料：联合利华 2016 年报](https://www.unilever.com/files/origin/813f7bacbbeac5e39ee1ed77dc4fde161e2e0055.pdf) · [放大图](../visuals/35-dsc.svg) · [图解阅读索引](../visuals/README.md)。*
 
 ## 案例正文
 
@@ -102,6 +76,41 @@ Dollar Shave Club 在网上直接向消费者提供男士护理产品订阅。�
 超市和大型电商都能替顾客设定定期配送。剃须品牌要独立留住订户，就得让顾客感到它更懂刀片什么时候该换。一个很有意思的信号是，允许随时跳过一期之后，短期寄送量可能下降，半年后仍留着订阅的顾客却可能增加。
 
 等下次门铃没响，抽屉里最后一片也用完了，你自己点开网页，选了恢复寄送。杜宾当初拍广告，好不容易才让你主动来过一回。这一次肯少卖一盒，倒把你又请回来了。
+
+---
+
+## 公司档案
+
+<img src="https://attachments.gorgias.help/cdn-cgi/image/quality%3D100%2Cwidth%3D3840/https%3A/attachments.gorgias.help/uploads.gorgias.io/MdAV17qv0yxZWgaX/LOGO-orangestacked-31863378-1b0c-492c-b68f-6fb4218bdcce.png" alt="Dollar Shave Club 品牌或历史标志参考" width="120">
+
+*品牌或历史标志参考 · [标志来源](https://ask.dollarshaveclub.com/en-US/dollar-shave-club-loyalty-terms-521719)。商标归相应权利人所有。*
+
+**Dollar Shave Club**　｜　**起点：2011 年**　｜　美国｜剃须刀片订阅与个人护理
+
+由迈克尔·杜宾等创立的直销护理品牌，利用线上订购把替换刀片定期送到消费者手中。
+
+### 主要产品与服务
+
+<img src="https://www.mynavyexchange.com/products/images/medium/13705271_000_alt2.jpg" alt="剃须刀起步套装（展示版本不一定为首次推出版本）" width="460">
+
+*剃须刀起步套装（展示版本不一定为首次推出版本） · 产品／服务视觉参考（第三方外链） · [图片来源](https://www.mynavyexchange.com/dollar-shave-club-razor-starter-4-blade-handle/13705271)。*
+
+代表产品：剃须刀起步套装。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
+
+### 关键时间点
+
+- 2011 创办
+- 2012 病毒式广告
+- 2016 联合利华收购
+- 2023 Nexus 收购多数权益
+- 此后延伸护理品
+- **最新核对节点**：[2026 产品目录持续，经营分项未披露](https://www.unileverusa.com/news/press-releases/2023/unilever-announces-the-sale-of-dollar-shave-club/)（2026-12-30 核对）
+
+### 商业亮点
+
+把耗材重复购买变为订阅，获客成本、实际更换频率和取消率决定商业质量。
+
+*档案与时间点依据：[原有发展路线图](../atlas/35-dsc.svg) · [重量级产品成长史](#重量级产品成长史) · [本篇参考资料](#参考资料) · [Dollar Shave Club 剃须系列](https://us.dollarshaveclub.com/collections/shave)。*
 
 ## 重量级产品成长史
 

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700" role="img" aria-labelledby="title desc" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><title id="title">三十分钟外卖，时间到底花在哪？</title><desc id="desc">商家接单制作出餐；骑手接单到店等待；取餐后配送交付。示意非实际平均工时。</desc><defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 10 5 0 10z" fill="#1D5A78"/></marker></defs>
+<rect x="1" y="1" width="958" height="698" rx="22" fill="#F8FAF8" stroke="#D3DFDC" stroke-width="2"/>
+<rect x="30" y="30" width="7" height="89" rx="3" fill="#1D5A78" stroke="none" stroke-width="2"/>
+<text x="54" y="73" font-size="36" fill="#162D38" font-weight="750" text-anchor="start">三十分钟外卖，时间到底花在哪？</text>
+<text x="55" y="112" font-size="23" fill="#1D5A78" font-weight="600" text-anchor="start">配送调度｜两道工作能够同时做</text>
+<rect x="48" y="190" width="403" height="130" rx="16" fill="#FFFFFF" stroke="#B6C7C9" stroke-width="2"/>
+<g transform="translate(67 212) scale(.95)" fill="none" stroke="#1D5A78" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"><path d="M8 25h48v32H8zM5 25l5-15h44l5 15M22 25V10m20 15V10M26 57V36h16v21M13 34h8v10h-8z"/></g>
+<text x="140" y="237" font-size="29" fill="#162D38" font-weight="700" text-anchor="start">商家准备</text>
+<text x="140" y="276" font-size="23" fill="#465D67" font-weight="500" text-anchor="start">接单 → 制作 → 出餐</text>
+<rect x="509" y="190" width="403" height="130" rx="16" fill="#FFFFFF" stroke="#B6C7C9" stroke-width="2"/>
+<g transform="translate(528 212) scale(.95)" fill="none" stroke="#1D5A78" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"><circle cx="13" cy="47" r="11"/><circle cx="51" cy="47" r="11"/><path d="m13 47 13-23 13 23H13l17-18h12l9 18M21 19h10m13-10h7l-7 20"/></g>
+<text x="601" y="237" font-size="29" fill="#162D38" font-weight="700" text-anchor="start">骑手准备</text>
+<text x="601" y="276" font-size="23" fill="#465D67" font-weight="500" text-anchor="start">接单 → 到店 → 等餐</text>
+<path d="M250 323V373H480V399M710 323V373H480" fill="none" stroke="#1D5A78" stroke-width="4" marker-end="url(#arr)" stroke-linejoin="round"/>
+<rect x="190" y="409" width="580" height="138" rx="16" fill="#FFFFFF" stroke="#B6C7C9" stroke-width="2"/>
+<g transform="translate(209 431) scale(.95)" fill="none" stroke="#1D5A78" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"><path d="M7 19 32 6l25 13v28L32 60 7 47zM7 19l25 13 25-13M32 32v28M19 12l25 13v12"/></g>
+<text x="282" y="456" font-size="29" fill="#162D38" font-weight="700" text-anchor="start">汇合后送达</text>
+<text x="282" y="495" font-size="23" fill="#465D67" font-weight="500" text-anchor="start">取餐 → 配送 → 交付</text>
+<rect x="29" y="583" width="902" height="88" rx="18" fill="#163C46" stroke="none" stroke-width="2"/>
+<text x="52" y="619" font-size="27" fill="#FFF" font-weight="670" text-anchor="start">骑手早到也不能取走还没炒好的餐。</text>
+<text x="52" y="650" font-size="23" fill="#D8E9E5" font-weight="450" text-anchor="start">减少等待、合理留出异常时间，同时维护安全。</text>
+</svg>

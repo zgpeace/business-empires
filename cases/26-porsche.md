@@ -1,44 +1,15 @@
 # 保时捷｜大众到底买下了哪一家保时捷？
 
-[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史) · [逐项产品故事](../products/26-porsche.md) · [文化与员工发展](#企业文化商业地位与员工发展)
+[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [先读图](#图解开场) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史) · [逐项产品故事](../products/26-porsche.md) · [文化与员工发展](#企业文化商业地位与员工发展)
 
-## 公司档案
+## 图解开场
 
-<img src="../logos/porsche.svg" alt="Porsche 保时捷 单色品牌标志" width="120">
+![大众买的是跑车公司，还是家族控股？——股权箭头不是汽车零件共享，也不是品牌商标的箭头。](../visuals/26-porsche.svg)
 
-*单色品牌标志 · [标志来源](https://github.com/simple-icons/simple-icons/blob/develop/icons/porsche.svg)。商标归相应权利人所有。*
+- **读图重点：** 股权箭头不是汽车零件共享，也不是品牌商标的箭头。
+- **带着问题读故事：** 读交易双方、权益比例及合并报表范围。
 
-**Porsche 保时捷**　｜　**起点：1931 年**　｜　德国｜跑车、高端 SUV 与电动车
-
-费迪南德·保时捷创办汽车设计事务所，后家族企业发展自主车型；汽车业务与控股公司须区分。
-
-### 主要产品与服务
-
-<img src="https://cdn-s3.autocarindia.com/legacy/cdni/mmv_images/colors/20250423042746_Porsche_911_Guards_Red_copy%5B1%5D.jpg?w=1200" alt="Porsche 911（展示版本不一定为首次推出版本）" width="460">
-
-*Porsche 911（展示版本不一定为首次推出版本） · 产品／服务视觉参考（第三方外链） · [图片来源](https://www.autocarindia.com/cars/porsche/911/colours/carmine-red)。*
-
-代表产品：Porsche 911。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
-
-### 关键时间点
-
-- 1931 设计公司
-- 1948 356
-- 1963 911 原型
-- 2002 Cayenne
-- 2014 Macan
-- 2019 Taycan
-- 2024 纯电 Macan
-- 2026 纯电 Cayenne 交付
-- **最新核对节点**：[2026 前九月电动车交付与总量压力](https://pnr-prd2-pub1.newsroom.porsche.com/en/2026/company/porsche-deliveries-third-quarter-2026-43480.html)（2026-12-30 核对）
-
-### 商业亮点
-
-借标志性跑车建立品牌，再向更多使用场景扩展；需守住性能定位和研发制造能力。
-
-*档案与时间点依据：[原有发展路线图](../atlas/26-porsche.svg) · [重量级产品成长史](#重量级产品成长史) · [本篇参考资料](#参考资料) · [保时捷车型命名史](https://newsroom.porsche.com/en/products/porsche-model-name-type-number-12087.html)。*
-
----
+*原创机制示意图。箭头表示本图讨论的关系或选择，不代表已量化的因果。 [资料：大众 2012 年报](https://www.volkswagen-group.com/en/publications/corporate/annual-report-2012-2330/download?disposition=attachment#page=120) · [放大图](../visuals/26-porsche.svg) · [图解阅读索引](../visuals/README.md)。*
 
 ## 案例正文
 
@@ -120,6 +91,44 @@ flowchart TD
 若同一集团的车型共用电动平台，保时捷可以分摊开发投入，也更需要让驾驶者感受到操控、制动和服务的差异。可以先比较同级车型的成交价和选装，再回到股权图，查清这些额外收益留在哪家经营公司、通过什么方式到达持股公司。
 
 所以下次看见“谁买了谁”，咱们可以先拿笔把车标遮起来，只留下签字的公司全名。要是再有人问你保时捷属于谁，你大概会先反问一句，你说的是造车的那家，还是持股的那家？
+
+---
+
+## 公司档案
+
+<img src="../logos/porsche.svg" alt="Porsche 保时捷 单色品牌标志" width="120">
+
+*单色品牌标志 · [标志来源](https://github.com/simple-icons/simple-icons/blob/develop/icons/porsche.svg)。商标归相应权利人所有。*
+
+**Porsche 保时捷**　｜　**起点：1931 年**　｜　德国｜跑车、高端 SUV 与电动车
+
+费迪南德·保时捷创办汽车设计事务所，后家族企业发展自主车型；汽车业务与控股公司须区分。
+
+### 主要产品与服务
+
+<img src="https://cdn-s3.autocarindia.com/legacy/cdni/mmv_images/colors/20250423042746_Porsche_911_Guards_Red_copy%5B1%5D.jpg?w=1200" alt="Porsche 911（展示版本不一定为首次推出版本）" width="460">
+
+*Porsche 911（展示版本不一定为首次推出版本） · 产品／服务视觉参考（第三方外链） · [图片来源](https://www.autocarindia.com/cars/porsche/911/colours/carmine-red)。*
+
+代表产品：Porsche 911。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
+
+### 关键时间点
+
+- 1931 设计公司
+- 1948 356
+- 1963 911 原型
+- 2002 Cayenne
+- 2014 Macan
+- 2019 Taycan
+- 2024 纯电 Macan
+- 2026 纯电 Cayenne 交付
+- **最新核对节点**：[2026 前九月电动车交付与总量压力](https://pnr-prd2-pub1.newsroom.porsche.com/en/2026/company/porsche-deliveries-third-quarter-2026-43480.html)（2026-12-30 核对）
+
+### 商业亮点
+
+借标志性跑车建立品牌，再向更多使用场景扩展；需守住性能定位和研发制造能力。
+
+*档案与时间点依据：[原有发展路线图](../atlas/26-porsche.svg) · [重量级产品成长史](#重量级产品成长史) · [本篇参考资料](#参考资料) · [保时捷车型命名史](https://newsroom.porsche.com/en/products/porsche-model-name-type-number-12087.html)。*
 
 ## 重量级产品成长史
 

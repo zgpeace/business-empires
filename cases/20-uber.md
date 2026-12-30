@@ -1,43 +1,15 @@
 # Uber｜下雨时叫车，为什么价格会变？
 
-[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史) · [逐项产品故事](../products/20-uber.md) · [文化与员工发展](#企业文化商业地位与员工发展)
+[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [先读图](#图解开场) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史) · [逐项产品故事](../products/20-uber.md) · [文化与员工发展](#企业文化商业地位与员工发展)
 
-## 公司档案
+## 图解开场
 
-<img src="../logos/uber.svg" alt="Uber 单色品牌标志" width="120">
+![下雨时涨价，调的是哪两边？——价格是匹配工具，但不保证每名顾客能负担或每名司机获利。](../visuals/20-uber.svg)
 
-*单色品牌标志 · [标志来源](https://github.com/simple-icons/simple-icons/blob/develop/icons/uber.svg)。商标归相应权利人所有。*
+- **读图重点：** 价格是匹配工具，但不保证每名顾客能负担或每名司机获利。
+- **带着问题读故事：** 等待、取消、实际司机收入和公平性。
 
-**Uber**　｜　**起点：2009 年**　｜　美国｜网约车、外卖与配送平台
-
-从智能手机高端叫车切入，逐步将定位、匹配、支付用于不同价位出行及餐饮配送。
-
-### 主要产品与服务
-
-<img src="https://i.nextmedia.com.au/Utils/ImageResizer.ashx?c=0&amp;h=420&amp;n=https%3A%2F%2Fi.nextmedia.com.au%2FNews%2F20220629095237_uber.png&amp;s=0&amp;w=748" alt="Uber 叫车界面（展示版本不一定为首次推出版本）" width="460">
-
-*Uber 叫车界面（展示版本不一定为首次推出版本） · 产品／服务视觉参考（第三方外链） · [图片来源](https://www.itnews.com.au/news/uber-agrees-to-australia-minimum-pay-body-after-similar-moves-in-britain-canada-581977)。*
-
-代表产品：Uber 叫车界面。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
-
-### 关键时间点
-
-- 2009 创业
-- 2010 服务上线
-- 2012 UberX
-- 2014 Uber Pool
-- 2015 Uber Eats
-- 2019 上市
-- 2020 年代 出行与配送并行
-- **最新核对节点**：[2026 Q3 出行与配送交易规模扩张](https://investor.uber.com/news-events/news/press-release-details/2026/Uber-Announces-Results-for-Third-Quarter-2026/)（2026-12-30 核对）
-
-### 商业亮点
-
-实时匹配供需，提高车辆利用机会；高峰动态定价会同时改变供给和乘客需求。
-
-*档案与时间点依据：[原有发展路线图](../atlas/20-uber.svg) · [重量级产品成长史](#重量级产品成长史) · [本篇参考资料](#参考资料) · [UberX 早期价格与定位](https://www.uber.com/us/en/newsroom/introducing-uberx-better-than-a-taxi-for-the-same-price/)。*
-
----
+*原创机制示意图。箭头表示本图讨论的关系或选择，不代表已量化的因果。 [资料：Uber 动态定价说明](https://www.uber.com/us/en/marketplace/pricing/surge-pricing/) · [放大图](../visuals/20-uber.svg) · [图解阅读索引](../visuals/README.md)。*
 
 ## 案例正文
 
@@ -120,6 +92,43 @@ flowchart TD
 假如自动驾驶车队能自行接单，它还需要把订单交给 Uber 吗？在一座需求平稳、车辆充裕的城市，车队可能想直接经营乘客关系。碰到散场的演唱会，能同时调动多家车队和人类司机的平台又有用处。双方谈判时，最难替代的是对方独自接不到的那批订单。
 
 所以下回再看到预计等候从十分钟降到五分钟，你就知道该多看一眼什么了。是街口真多了几辆车，还是刚才跟你一起等的那几个人，已经转身跑去赶公交车了？
+
+---
+
+## 公司档案
+
+<img src="../logos/uber.svg" alt="Uber 单色品牌标志" width="120">
+
+*单色品牌标志 · [标志来源](https://github.com/simple-icons/simple-icons/blob/develop/icons/uber.svg)。商标归相应权利人所有。*
+
+**Uber**　｜　**起点：2009 年**　｜　美国｜网约车、外卖与配送平台
+
+从智能手机高端叫车切入，逐步将定位、匹配、支付用于不同价位出行及餐饮配送。
+
+### 主要产品与服务
+
+<img src="https://i.nextmedia.com.au/Utils/ImageResizer.ashx?c=0&amp;h=420&amp;n=https%3A%2F%2Fi.nextmedia.com.au%2FNews%2F20220629095237_uber.png&amp;s=0&amp;w=748" alt="Uber 叫车界面（展示版本不一定为首次推出版本）" width="460">
+
+*Uber 叫车界面（展示版本不一定为首次推出版本） · 产品／服务视觉参考（第三方外链） · [图片来源](https://www.itnews.com.au/news/uber-agrees-to-australia-minimum-pay-body-after-similar-moves-in-britain-canada-581977)。*
+
+代表产品：Uber 叫车界面。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
+
+### 关键时间点
+
+- 2009 创业
+- 2010 服务上线
+- 2012 UberX
+- 2014 Uber Pool
+- 2015 Uber Eats
+- 2019 上市
+- 2020 年代 出行与配送并行
+- **最新核对节点**：[2026 Q3 出行与配送交易规模扩张](https://investor.uber.com/news-events/news/press-release-details/2026/Uber-Announces-Results-for-Third-Quarter-2026/)（2026-12-30 核对）
+
+### 商业亮点
+
+实时匹配供需，提高车辆利用机会；高峰动态定价会同时改变供给和乘客需求。
+
+*档案与时间点依据：[原有发展路线图](../atlas/20-uber.svg) · [重量级产品成长史](#重量级产品成长史) · [本篇参考资料](#参考资料) · [UberX 早期价格与定位](https://www.uber.com/us/en/newsroom/introducing-uberx-better-than-a-taxi-for-the-same-price/)。*
 
 ## 重量级产品成长史
 

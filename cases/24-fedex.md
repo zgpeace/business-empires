@@ -1,42 +1,15 @@
 # 联邦快递｜为什么把包裹送到孟菲斯再转一圈？
 
-[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史) · [逐项产品故事](../products/24-fedex.md) · [文化与员工发展](#企业文化商业地位与员工发展)
+[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [先读图](#图解开场) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史) · [逐项产品故事](../products/24-fedex.md) · [文化与员工发展](#企业文化商业地位与员工发展)
 
-## 公司档案
+## 图解开场
 
-<img src="../logos/fedex.svg" alt="FedEx 联邦快递 单色品牌标志" width="120">
+![包裹为何先去孟菲斯再转一圈？——多走一个中转点，可能省下许多城市之间的直飞路线。](../visuals/24-fedex.svg)
 
-*单色品牌标志 · [标志来源](https://github.com/simple-icons/simple-icons/blob/develop/icons/fedex.svg)。商标归相应权利人所有。*
+- **读图重点：** 多走一个中转点，可能省下许多城市之间的直飞路线。
+- **带着问题读故事：** 分拣速度和班次可靠度能否支撑承诺时效？
 
-**FedEx 联邦快递**　｜　**起点：1971 年**　｜　美国｜快递、航空货运与物流
-
-弗雷德里克·史密斯创办，以隔夜快递和集中航空枢纽切入时间敏感型货运市场。
-
-### 主要产品与服务
-
-<img src="https://www.stattimes.com/h-upload/2024/02/21/63052-fedexb777-plane-1.webp" alt="FedEx Express 货机（展示版本不一定为首次推出版本）" width="460">
-
-*FedEx Express 货机（展示版本不一定为首次推出版本） · 产品／服务视觉参考（第三方外链） · [图片来源](https://www.stattimes.com/logistics/fedex-to-invest-350-million-for-new-hub-in-dubai-1351261)。*
-
-代表产品：FedEx Express 货机。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
-
-### 关键时间点
-
-- 1971 创办
-- 1973 孟菲斯枢纽起运
-- 1980 年代发展电子追踪
-- 1998 收购 Caliber System
-- 2023 宣布 One FedEx 网络合并安排
-- 2024 起推进组织整合
-- **最新核对节点**：[2026 Q3 综合运输效率仍在检验](https://investors.fedex.com/news-and-events/investor-news/investor-news-details/2026/FedEx-Reports-Strong-Third-Quarter-Results-038f3037d/default.aspx)（2026-12-30 核对）
-
-### 商业亮点
-
-中心辐射式网络使小城市共享航班资源，规模密度、时效和异常处理共同影响成本。
-
-*档案与时间点依据：[原有发展路线图](../atlas/24-fedex.svg) · [重量级产品成长史](#重量级产品成长史) · [本篇参考资料](#参考资料) · [联邦快递四十年回顾](https://newsroom.fedex.com/newsroom/global-english/fedex-marks-40th-anniversary-with-community-service-eye-to-the-future)。*
-
----
+*原创机制示意图。箭头表示本图讨论的关系或选择，不代表已量化的因果。 [资料：FedEx 四十周年档案](https://newsroom.fedex.com/newsroom/europe-english/fedex-marks-40th-anniversary-with-significant-european-contribution) · [放大图](../visuals/24-fedex.svg) · [图解阅读索引](../visuals/README.md)。*
 
 ## 案例正文
 
@@ -89,6 +62,11 @@ flowchart LR
 
 设有六座城市，任意两城之间都要直连，按双向算需要十五条线路。若其中一座是枢纽，其余城市分别连接它，只需要五条线路。这是简化模型，实际班次还要看货量。枢纽一旦延误，多条线路也可能同时受影响。
 
+![六城无向网络：全部直连需要15条线路，设一座中心需要5条。](../visuals/24-routes-math.svg)
+
+*简化的线路组合图；实际航线频率、容量与时效不能由这两个数直接得出。 · [放大图](../visuals/24-routes-math.svg)。*
+
+
 ## 早晨八点，谁先知道包裹迟了
 
 设想夜里一场大雪，飞机没能按时走。厂长到早晨八点才发现零件没来，只能让一车间的人干等。要是凌晨就知道，他还有时间给另一家供应商打电话，或是把早班的活儿换个次序。零件同样没到，这两个早晨的损失可不一样。
@@ -117,6 +95,42 @@ flowchart LR
 紧急备件和一件普通网购衬衫，对晚到一天的容忍度相差很远。电商自建网络可以先拿走密度最高的普通包裹。联邦快递若要守住跨地区的限时服务，就要看剩下的高时效货物愿意付多少溢价，能否支撑那些即使没有装满也得起飞的班次。
 
 现在再看那只绕路的零件。它在天上多花了一点时间，换回来的是不用躺在地上等同路的伙伴。咱们平常算路程爱用公里，可厂长在车间门口，一直是拿钟表算的。
+
+---
+
+## 公司档案
+
+<img src="../logos/fedex.svg" alt="FedEx 联邦快递 单色品牌标志" width="120">
+
+*单色品牌标志 · [标志来源](https://github.com/simple-icons/simple-icons/blob/develop/icons/fedex.svg)。商标归相应权利人所有。*
+
+**FedEx 联邦快递**　｜　**起点：1971 年**　｜　美国｜快递、航空货运与物流
+
+弗雷德里克·史密斯创办，以隔夜快递和集中航空枢纽切入时间敏感型货运市场。
+
+### 主要产品与服务
+
+<img src="https://www.stattimes.com/h-upload/2024/02/21/63052-fedexb777-plane-1.webp" alt="FedEx Express 货机（展示版本不一定为首次推出版本）" width="460">
+
+*FedEx Express 货机（展示版本不一定为首次推出版本） · 产品／服务视觉参考（第三方外链） · [图片来源](https://www.stattimes.com/logistics/fedex-to-invest-350-million-for-new-hub-in-dubai-1351261)。*
+
+代表产品：FedEx Express 货机。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
+
+### 关键时间点
+
+- 1971 创办
+- 1973 孟菲斯枢纽起运
+- 1980 年代发展电子追踪
+- 1998 收购 Caliber System
+- 2023 宣布 One FedEx 网络合并安排
+- 2024 起推进组织整合
+- **最新核对节点**：[2026 Q3 综合运输效率仍在检验](https://investors.fedex.com/news-and-events/investor-news/investor-news-details/2026/FedEx-Reports-Strong-Third-Quarter-Results-038f3037d/default.aspx)（2026-12-30 核对）
+
+### 商业亮点
+
+中心辐射式网络使小城市共享航班资源，规模密度、时效和异常处理共同影响成本。
+
+*档案与时间点依据：[原有发展路线图](../atlas/24-fedex.svg) · [重量级产品成长史](#重量级产品成长史) · [本篇参考资料](#参考资料) · [联邦快递四十年回顾](https://newsroom.fedex.com/newsroom/global-english/fedex-marks-40th-anniversary-with-community-service-eye-to-the-future)。*
 
 ## 重量级产品成长史
 

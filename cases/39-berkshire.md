@@ -1,43 +1,15 @@
 # 伯克希尔·哈撒韦｜巴菲特为什么关掉了起家的纺织厂？
 
-[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史) · [逐项产品故事](../products/39-berkshire.md) · [文化与员工发展](#企业文化商业地位与员工发展)
+[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [先读图](#图解开场) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史) · [逐项产品故事](../products/39-berkshire.md) · [文化与员工发展](#企业文化商业地位与员工发展)
 
-## 公司档案
+## 图解开场
 
-<img src="https://www.insurancejournal.com/app/uploads/2024/10/berkshire-hathaway-inc-logo.png" alt="Berkshire Hathaway 伯克希尔·哈撒韦 品牌或历史标志参考" width="120">
+![赚钱的工厂，为什么仍可能不值得投？——不能把管理者做得好，误认为这门生意一定值得再投。](../visuals/39-berkshire.svg)
 
-*品牌或历史标志参考 · [标志来源](https://www.insurancejournal.com/news/national/2024/11/04/799871.htm)。商标归相应权利人所有。*
+- **读图重点：** 不能把管理者做得好，误认为这门生意一定值得再投。
+- **带着问题读故事：** 比较新增一元资本能带来的长期现金回报。
 
-**Berkshire Hathaway 伯克希尔·哈撒韦**　｜　**起点：1955 年**　｜　美国｜保险、铁路、能源及多元控股
-
-1955 年纺织企业合并形成现名，巴菲特后来取得控制权，逐步转向多元资本配置。
-
-### 主要产品与服务
-
-<img src="https://iide-media.blr1.cdn.digitaloceanspaces.com/production/swot-analysis-of-geico-range-of-insurance-products-41df627046ff3eebc2bdf938ad1bb49f.jpg" alt="旗下 GEICO 车险服务页面（非控股公司自营单一产品）" width="460">
-
-*旗下 GEICO 车险服务页面（非控股公司自营单一产品） · 产品／服务视觉参考（第三方外链） · [图片来源](https://iide.co/case-studies/swot-analysis-of-geico/)。*
-
-代表产品：GEICO 车险（旗下业务）。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
-
-### 关键时间点
-
-- 1955 合并
-- 1965 巴菲特取得控制
-- 1967 收购 National Indemnity
-- 1985 关闭纺织
-- 1996 GEICO 全资收购（保险业务里程碑）
-- 2010 收购 BNSF
-- 2020 年代 继续承保与投资
-- **最新核对节点**：[2026 Q3 GEICO 赔付率上行](https://www.berkshirehathaway.com/qtrly/3rdqtr26.pdf#page=36)（2026-12-30 核对）
-
-### 商业亮点
-
-保险浮存金可以支持投资但附有理赔义务；资本应比较不同业务的长期投入回报。
-
-*档案与时间点依据：[原有发展路线图](../atlas/39-berkshire.svg) · [重量级产品成长史](#重量级产品成长史) · [本篇参考资料](#参考资料) · [伯克希尔年报](https://berkshirehathaway.com/2025ar/2025ar.pdf#page=151)。*
-
----
+*原创机制示意图。箭头表示本图讨论的关系或选择，不代表已量化的因果。 [资料：伯克希尔 1985 年股东信](https://www.berkshirehathaway.com/letters/1985.html) · [放大图](../visuals/39-berkshire.svg) · [图解阅读索引](../visuals/README.md)。*
 
 ## 案例正文
 
@@ -108,6 +80,43 @@
 一家小厂即使能让投入翻倍，放进规模庞大的伯克希尔也可能几乎看不出影响。继任的资本配置者需要同时面对好项目难找和资金等待使用两个问题。衡量他们时，可以看有多少利润能以相近回报继续投入，以及找不到项目时是否愿意把钱留在手里。
 
 一股差了十二点五美分，他能把对面谈判的人换掉。每米布只差一分钱，他却没法叫全行业的厂长都别买新织机。买下一家公司究竟能做多大的主，这两笔零钱讲得够明白了。
+
+---
+
+## 公司档案
+
+<img src="https://www.insurancejournal.com/app/uploads/2024/10/berkshire-hathaway-inc-logo.png" alt="Berkshire Hathaway 伯克希尔·哈撒韦 品牌或历史标志参考" width="120">
+
+*品牌或历史标志参考 · [标志来源](https://www.insurancejournal.com/news/national/2024/11/04/799871.htm)。商标归相应权利人所有。*
+
+**Berkshire Hathaway 伯克希尔·哈撒韦**　｜　**起点：1955 年**　｜　美国｜保险、铁路、能源及多元控股
+
+1955 年纺织企业合并形成现名，巴菲特后来取得控制权，逐步转向多元资本配置。
+
+### 主要产品与服务
+
+<img src="https://iide-media.blr1.cdn.digitaloceanspaces.com/production/swot-analysis-of-geico-range-of-insurance-products-41df627046ff3eebc2bdf938ad1bb49f.jpg" alt="旗下 GEICO 车险服务页面（非控股公司自营单一产品）" width="460">
+
+*旗下 GEICO 车险服务页面（非控股公司自营单一产品） · 产品／服务视觉参考（第三方外链） · [图片来源](https://iide.co/case-studies/swot-analysis-of-geico/)。*
+
+代表产品：GEICO 车险（旗下业务）。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
+
+### 关键时间点
+
+- 1955 合并
+- 1965 巴菲特取得控制
+- 1967 收购 National Indemnity
+- 1985 关闭纺织
+- 1996 GEICO 全资收购（保险业务里程碑）
+- 2010 收购 BNSF
+- 2020 年代 继续承保与投资
+- **最新核对节点**：[2026 Q3 GEICO 赔付率上行](https://www.berkshirehathaway.com/qtrly/3rdqtr26.pdf#page=36)（2026-12-30 核对）
+
+### 商业亮点
+
+保险浮存金可以支持投资但附有理赔义务；资本应比较不同业务的长期投入回报。
+
+*档案与时间点依据：[原有发展路线图](../atlas/39-berkshire.svg) · [重量级产品成长史](#重量级产品成长史) · [本篇参考资料](#参考资料) · [伯克希尔年报](https://berkshirehathaway.com/2025ar/2025ar.pdf#page=151)。*
 
 ## 重量级产品成长史
 

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700" role="img" aria-labelledby="title desc" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><title id="title">交了会员费，买多少次才划算？</title><desc id="desc">第12次购物累计节省300元，非真实Costco会费。</desc><defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 10 5 0 10z" fill="#1D5A78"/></marker></defs>
+<rect x="1" y="1" width="958" height="698" rx="22" fill="#F8FAF8" stroke="#D3DFDC" stroke-width="2"/>
+<rect x="30" y="30" width="7" height="89" rx="3" fill="#1D5A78" stroke="none" stroke-width="2"/>
+<text x="54" y="73" font-size="36" fill="#162D38" font-weight="750" text-anchor="start">交了会员费，买多少次才划算？</text>
+<text x="55" y="112" font-size="23" fill="#1D5A78" font-weight="600" text-anchor="start">假设年费300元，每次净节省25元</text>
+<path d="M98 484 L875 484" stroke="#465D67" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+<path d="M98 484 L98 184" stroke="#465D67" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+<path d="M98 484 L98 491" stroke="#465D67" stroke-width="2" stroke-linecap="round" fill="none"/>
+<text x="98" y="518" font-size="22" fill="#465D67" font-weight="500" text-anchor="middle">0次</text>
+<path d="M162.75 484 L162.75 491" stroke="#465D67" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M227.5 484 L227.5 491" stroke="#465D67" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M292.25 484 L292.25 491" stroke="#465D67" stroke-width="2" stroke-linecap="round" fill="none"/>
+<text x="292.25" y="518" font-size="22" fill="#465D67" font-weight="500" text-anchor="middle">3次</text>
+<path d="M357 484 L357 491" stroke="#465D67" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M421.75 484 L421.75 491" stroke="#465D67" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M486.5 484 L486.5 491" stroke="#465D67" stroke-width="2" stroke-linecap="round" fill="none"/>
+<text x="486.5" y="518" font-size="22" fill="#465D67" font-weight="500" text-anchor="middle">6次</text>
+<path d="M551.25 484 L551.25 491" stroke="#465D67" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M616 484 L616 491" stroke="#465D67" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M680.75 484 L680.75 491" stroke="#465D67" stroke-width="2" stroke-linecap="round" fill="none"/>
+<text x="680.75" y="518" font-size="22" fill="#465D67" font-weight="500" text-anchor="middle">9次</text>
+<path d="M745.5 484 L745.5 491" stroke="#465D67" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M810.25 484 L810.25 491" stroke="#465D67" stroke-width="2" stroke-linecap="round" fill="none"/>
+<path d="M875 484 L875 491" stroke="#465D67" stroke-width="2" stroke-linecap="round" fill="none"/>
+<text x="875" y="518" font-size="22" fill="#465D67" font-weight="500" text-anchor="middle">12次</text>
+<path d="M92 484 L875 484" stroke="#D5DFDD" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+<text x="86" y="491" font-size="19" fill="#465D67" font-weight="500" text-anchor="end">0元</text>
+<path d="M92 384 L875 384" stroke="#D5DFDD" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+<text x="86" y="391" font-size="19" fill="#465D67" font-weight="500" text-anchor="end">100元</text>
+<path d="M92 284 L875 284" stroke="#D5DFDD" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+<text x="86" y="291" font-size="19" fill="#465D67" font-weight="500" text-anchor="end">200元</text>
+<path d="M92 184 L875 184" stroke="#D77C3F" stroke-width="3" stroke-linecap="round" fill="none"/>
+<text x="86" y="191" font-size="19" fill="#465D67" font-weight="500" text-anchor="end">300元</text>
+<path d="M98 484 L875 184" stroke="#1D5A78" stroke-width="6" stroke-linecap="round" fill="none"/>
+<circle cx="875" cy="184" r="9" fill="#D77C3F" stroke="#fff" stroke-width="3"/>
+<text x="855" y="163" font-size="28" fill="#D77C3F" font-weight="700" text-anchor="end">第12次：抵回300元</text>
+<rect x="29" y="583" width="902" height="88" rx="18" fill="#163C46" stroke="none" stroke-width="2"/>
+<text x="52" y="619" font-size="27" fill="#FFF" font-weight="670" text-anchor="start">低价还要扣掉浪费、交通和储存等额外成本。</text>
+<text x="52" y="650" font-size="23" fill="#D8E9E5" font-weight="450" text-anchor="start">假设数字用于计算平衡点，并非实际收费。</text>
+</svg>

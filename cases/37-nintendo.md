@@ -1,42 +1,15 @@
 # 任天堂｜一台游戏机怎样接住两种生活？
 
-[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史) · [逐项产品故事](../products/37-nintendo.md) · [文化与员工发展](#企业文化商业地位与员工发展)
+[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [先读图](#图解开场) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史) · [逐项产品故事](../products/37-nintendo.md) · [文化与员工发展](#企业文化商业地位与员工发展)
 
-## 公司档案
+## 图解开场
 
-<img src="../logos/nintendo.svg" alt="Nintendo 任天堂 单色品牌标志" width="120">
+![一台游戏机如何接住两种生活？——不只是更强的机器，而是减少游戏从客厅到旅途的中断。](../visuals/37-nintendo.svg)
 
-*单色品牌标志 · [标志来源](https://github.com/simple-icons/simple-icons/blob/11.0.0/icons/nintendo.svg)。商标归相应权利人所有。*
+- **读图重点：** 不只是更强的机器，而是减少游戏从客厅到旅途的中断。
+- **带着问题读故事：** 不同模式能否真正增加购买和游玩场景？
 
-**Nintendo 任天堂**　｜　**起点：1889 年**　｜　日本｜游戏主机、游戏软件与 IP
-
-山内房治郎从花札纸牌起家，经玩具转向电子游戏，经营自有主机、软件和角色体系。
-
-### 主要产品与服务
-
-<img src="../photos/nintendo.jpg" alt="2017 年推出的初代 Switch" width="460">
-
-*2017 年推出的初代 Switch · 已授权档案／产品照片 · [图片来源](../credits.md)。*
-
-代表产品：Nintendo Switch。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
-
-### 关键时间点
-
-- 1889 创办
-- 1983 红白机
-- 1989 Game Boy
-- 2006 Wii
-- 2017 Switch
-- 2025 Switch 2
-- **最新核对节点**：[2026 上半年新主机周期收入与利润分化](https://www.nintendo.co.jp/ir/pdf/2026/261105e.pdf#page=1)（2026-12-30 核对）
-
-### 商业亮点
-
-硬件玩法与自有游戏相互促进，Switch 兼顾电视与携带场景，扩展单机的使用时间。
-
-*档案与时间点依据：[原有发展路线图](../atlas/37-nintendo.svg) · [重量级产品成长史](#重量级产品成长史) · [本篇参考资料](#参考资料) · [任天堂 NES 档案](https://www.nintendo.com/en-gb/Hardware/Nintendo-History/Nintendo-Entertainment-System/Nintendo-Entertainment-System-627024.html)。*
-
----
+*原创机制示意图。箭头表示本图讨论的关系或选择，不代表已量化的因果。 [资料：任天堂 Switch 发售公告](https://www.nintendo.com/en-gb/News/2017/January/Nintendo-Switch-launches-on-3rd-March--1173122.html) · [放大图](../visuals/37-nintendo.svg) · [图解阅读索引](../visuals/README.md)。*
 
 ## 案例正文
 
@@ -112,6 +85,42 @@
 手机已经跟着每位家庭成员进了客厅。任天堂要让一家人再买一台主机，得让他们很快体验到分出一只手柄、坐在同一块屏幕前玩的乐趣。下一代机器换代时，老游戏能不能接着玩，老朋友能不能继续联机，会改变整个家庭一起换机的意愿。
 
 球赛下半场开始，客厅那台电视又开了。今天多出来的那十几分钟游戏时间，任天堂没从电视台手里抢走一秒。它只是让你们在等球赛重新开场的那一小会儿，有了别的事可做。
+
+---
+
+## 公司档案
+
+<img src="../logos/nintendo.svg" alt="Nintendo 任天堂 单色品牌标志" width="120">
+
+*单色品牌标志 · [标志来源](https://github.com/simple-icons/simple-icons/blob/11.0.0/icons/nintendo.svg)。商标归相应权利人所有。*
+
+**Nintendo 任天堂**　｜　**起点：1889 年**　｜　日本｜游戏主机、游戏软件与 IP
+
+山内房治郎从花札纸牌起家，经玩具转向电子游戏，经营自有主机、软件和角色体系。
+
+### 主要产品与服务
+
+<img src="../photos/nintendo.jpg" alt="2017 年推出的初代 Switch" width="460">
+
+*2017 年推出的初代 Switch · 已授权档案／产品照片 · [图片来源](../credits.md)。*
+
+代表产品：Nintendo Switch。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
+
+### 关键时间点
+
+- 1889 创办
+- 1983 红白机
+- 1989 Game Boy
+- 2006 Wii
+- 2017 Switch
+- 2025 Switch 2
+- **最新核对节点**：[2026 上半年新主机周期收入与利润分化](https://www.nintendo.co.jp/ir/pdf/2026/261105e.pdf#page=1)（2026-12-30 核对）
+
+### 商业亮点
+
+硬件玩法与自有游戏相互促进，Switch 兼顾电视与携带场景，扩展单机的使用时间。
+
+*档案与时间点依据：[原有发展路线图](../atlas/37-nintendo.svg) · [重量级产品成长史](#重量级产品成长史) · [本篇参考资料](#参考资料) · [任天堂 NES 档案](https://www.nintendo.com/en-gb/Hardware/Nintendo-History/Nintendo-Entertainment-System/Nintendo-Entertainment-System-627024.html)。*
 
 ## 重量级产品成长史
 

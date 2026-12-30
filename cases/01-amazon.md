@@ -1,49 +1,15 @@
 # 亚马逊｜为什么让对手在自己的货架上卖得更便宜？
 
-[目录](../README.md) · [历年股东信导读](../letters.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史) · [逐项产品故事](../products/01-amazon.md) · [文化与员工发展](#企业文化商业地位与员工发展)
+[目录](../README.md) · [历年股东信导读](../letters.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [先读图](#图解开场) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史) · [逐项产品故事](../products/01-amazon.md) · [文化与员工发展](#企业文化商业地位与员工发展)
 
-## 公司档案
+## 图解开场
 
-<img src="../logos/amazon.svg" alt="Amazon 亚马逊 单色品牌标志" width="120">
+![为什么让别人也卖货？——你的订单可能归别人，但顾客可能更常回来。](../visuals/01-amazon.svg)
 
-*单色品牌标志 · [标志来源](https://github.com/simple-icons/simple-icons/blob/11.0.0/icons/amazon.svg)。商标归相应权利人所有。*
+- **读图重点：** 你的订单可能归别人，但顾客可能更常回来。
+- **带着问题读故事：** 新增订单能否覆盖被替代的自营利润？
 
-**Amazon 亚马逊**　｜　**起点：1994 年**　｜　美国｜电子商务、物流与云计算
-
-杰夫·贝索斯创办的网上书店，逐渐把商品交易、会员配送、商家履约和计算基础设施做成不同业务。
-
-### 主要产品与服务
-
-<img src="https://m.media-amazon.com/images/I/71QwOdXQZHL._AC_SL1500_.jpg" alt="Kindle 电子书阅读器（展示版本不一定为首次推出版本）" width="460">
-
-*Kindle 电子书阅读器（展示版本不一定为首次推出版本） · 产品／服务视觉参考（第三方外链） · [图片来源](https://www.salutbonjour.ca/2026/04/24/les-5-meilleures-liseuses-electroniques-en-2026-et-pourquoi-tout-le-monde-les-adore)。*
-
-代表产品：Kindle 电子书阅读器。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
-
-### 关键时间点
-
-- 1995 网上书店上线
-- 2000 Marketplace
-- 2004 SQS 早期服务
-- 2005 Prime
-- 2006 FBA、S3、EC2
-- 2007 Kindle
-- 2008 CloudFront
-- 2009 RDS、VPC
-- 2012 DynamoDB、2014 Lambda 预览
-- 2017 SageMaker
-- 2018 Graviton、2019 Inferentia、2022 Trainium
-- 2023 Bedrock 正式上线
-- 2025 Bedrock AgentCore 正式可用
-- **最新核对节点**：[2026-12 re:Invent：新芯片、模型路由与智能体治理（区分预览和正式可用）](https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates)（2026-12-30 核对）
-
-### 商业亮点
-
-同一商品页容纳第三方报价，物流规模与会员复购相互作用；AWS 将原本需要自建的基础设施变成可按需采购的服务。
-
-*档案与时间点依据：[原有发展路线图](../atlas/01-amazon.svg) · [重量级产品成长史](#重量级产品成长史) · [本篇参考资料](#参考资料) · [亚马逊回看 FBA 的来路](https://sellingpartners.aboutamazon.com/twenty-years-of-fulfillment-by-amazon)。*
-
----
+*原创机制示意图。箭头表示本图讨论的关系或选择，不代表已量化的因果。 [资料：2018 年股东信](https://www.aboutamazon.com/news/company-news/2018-letter-to-shareholders) · [放大图](../visuals/01-amazon.svg) · [图解阅读索引](../visuals/README.md)。*
 
 ## 案例正文
 
@@ -96,6 +62,11 @@
 这一步也改写了公司的账。用假设数字算一遍。一册书卖一百元，店家进货七十元，配送和支付花十五元，自营还剩十五元支付其他开支。若交给商家销售，平台收十二元服务费，支付和客服花四元，留下八元。两种方式里顾客都付了一百元，平台按代理方式确认的收入却只有十二元。如果这单原本稳稳属于自营，少赚的七元很真实。如果自营根本没货，八元就是新增贡献。判断开放平台是否划算，得知道有多少订单属于后一类。
 
 亚马逊把类似的选择交给了顾客。贝索斯在 [2018 年股东信](https://www.aboutamazon.com/news/company-news/2018-letter-to-shareholders)里公布了一串很容易让零售主管心情复杂的数字。按亚马逊网站上实物商品的成交金额计算，独立卖家在 1999 年只占 3%，到了 2018 年已经占到 58%。在这段时间里，亚马逊自营的实物销售额也从约 16 亿美元长到 1,170 亿美元。两门生意同时长大，卖家长得更快。
+
+![独立卖家实物商品成交额份额：1999年3%，2018年58%。](../visuals/01-marketplace-share.svg)
+
+*这两条占比使用同一分母；不是亚马逊营收占比，也不说明自营销售减少。 · [放大图](../visuals/01-marketplace-share.svg)。*
+
 
 这也解释了贝索斯为什么在那封信里拿 eBay 做比较。他希望股东看到独立卖家的增长。不过两家网站的品类、起点和交易方式都有差异。单看增长曲线，无法把功劳分给同页报价、低价、物流或某一次促销。下一步，得去看卖家发货的地方。
 
@@ -167,9 +138,56 @@ flowchart TD
 
 贾西在 [2023 年股东信](https://www.aboutamazon.com/news/company-news/amazon-ceo-andy-jassy-2023-letter-to-shareholders)中回顾了团队早年的讨论。零售网站内部许多团队都要解决存储、计算等相似问题。每支团队动手做自己的功能之前，先得花时间准备底层设施。要让不同业务都能拿来用，负责基础设施的人就要克制替客户做决定的冲动，把服务拆成用途足够广、接口足够清楚的基本部件。
 
+![一张照片，读懂AWS S3、EC2和Lambda的职责](../visuals/aws-three.svg)
+
+*实际架构取决于工作负载与权限；图中是说明“存在哪里”与“在哪里运行”的示意。分别阅读 [S3](../products/01-amazon.md#p05)、[EC2](../products/01-amazon.md#p06)、[Lambda](../products/01-amazon.md#p08)。*
+
 想象一家刚开张的相册网站。创办人知道怎样让人分享照片，却不知道暑假会有一万人还是一百万人上传。过去先买机器，猜多了耗尽现金，猜少了偏偏在人最多时打不开网站。现在可以把图片放在 S3，把生成缩略图的程序放在 EC2。早期最值钱的变化是可以推迟一次难以撤回的采购决定。等访问量稳定后，长期租用的账仍值得重算。
 
 FBA 和 AWS 有一个家族相似之处。小卖家不必独建仓库，小团队不必先筹钱买齐服务器。两者都要求亚马逊先承担设备闲置的风险，再靠众多客户的需求把设备用起来。差别也很要紧。一个卖家可以借到商店里的客流，云客户通常得自己找用户。微软可以借助企业原有的软件关系推销 Azure，谷歌云能用数据分析和机器学习吸引开发团队。亚马逊必须在零售网站之外重新赢得技术人员的信任。
+
+---
+
+## 公司档案
+
+<img src="../logos/amazon.svg" alt="Amazon 亚马逊 单色品牌标志" width="120">
+
+*单色品牌标志 · [标志来源](https://github.com/simple-icons/simple-icons/blob/11.0.0/icons/amazon.svg)。商标归相应权利人所有。*
+
+**Amazon 亚马逊**　｜　**起点：1994 年**　｜　美国｜电子商务、物流与云计算
+
+杰夫·贝索斯创办的网上书店，逐渐把商品交易、会员配送、商家履约和计算基础设施做成不同业务。
+
+### 主要产品与服务
+
+<img src="https://m.media-amazon.com/images/I/71QwOdXQZHL._AC_SL1500_.jpg" alt="Kindle 电子书阅读器（展示版本不一定为首次推出版本）" width="460">
+
+*Kindle 电子书阅读器（展示版本不一定为首次推出版本） · 产品／服务视觉参考（第三方外链） · [图片来源](https://www.salutbonjour.ca/2026/04/24/les-5-meilleures-liseuses-electroniques-en-2026-et-pourquoi-tout-le-monde-les-adore)。*
+
+代表产品：Kindle 电子书阅读器。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
+
+### 关键时间点
+
+- 1995 网上书店上线
+- 2000 Marketplace
+- 2004 SQS 早期服务
+- 2005 Prime
+- 2006 FBA、S3、EC2
+- 2007 Kindle
+- 2008 CloudFront
+- 2009 RDS、VPC
+- 2012 DynamoDB、2014 Lambda 预览
+- 2017 SageMaker
+- 2018 Graviton、2019 Inferentia、2022 Trainium
+- 2023 Bedrock 正式上线
+- 2025 Bedrock AgentCore 正式可用
+- **最新核对节点**：[2026-12 re:Invent：新芯片、模型路由与智能体治理（区分预览和正式可用）](https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates)（2026-12-30 核对）
+
+### 商业亮点
+
+同一商品页容纳第三方报价，物流规模与会员复购相互作用；AWS 将原本需要自建的基础设施变成可按需采购的服务。
+
+*档案与时间点依据：[原有发展路线图](../atlas/01-amazon.svg) · [重量级产品成长史](#重量级产品成长史) · [本篇参考资料](#参考资料) · [亚马逊回看 FBA 的来路](https://sellingpartners.aboutamazon.com/twenty-years-of-fulfillment-by-amazon)。*
 
 ## 重量级产品成长史
 

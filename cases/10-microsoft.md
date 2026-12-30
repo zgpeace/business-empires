@@ -1,44 +1,15 @@
 # 微软｜Office 从卖一套软件到按月收费
 
-[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史) · [逐项产品故事](../products/10-microsoft.md) · [文化与员工发展](#企业文化商业地位与员工发展)
+[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [先读图](#图解开场) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史) · [逐项产品故事](../products/10-microsoft.md) · [文化与员工发展](#企业文化商业地位与员工发展)
 
-## 公司档案
+## 图解开场
 
-<img src="../logos/microsoft.svg" alt="Microsoft 微软 单色品牌标志" width="120">
+![一次卖软件，还是持续卖服务？——客户不再只为一张安装光盘付钱，而为工作不中断付钱。](../visuals/10-microsoft.svg)
 
-*单色品牌标志 · [标志来源](https://github.com/simple-icons/simple-icons/blob/11.0.0/icons/microsoft.svg)。商标归相应权利人所有。*
+- **读图重点：** 客户不再只为一张安装光盘付钱，而为工作不中断付钱。
+- **带着问题读故事：** 续费是否来自真实价值，而非数据难以迁出？
 
-**Microsoft 微软**　｜　**起点：1975 年**　｜　美国｜软件、云计算与游戏
-
-比尔·盖茨和保罗·艾伦创办的软件公司，从编程工具、操作系统扩展到生产力软件、云、游戏和 AI。
-
-### 主要产品与服务
-
-<img src="https://cdn.mos.cms.futurecdn.net/DKk5CMUecjCJfUWEWCyf4f.jpg" alt="Microsoft 365（展示版本不一定为首次推出版本）" width="460">
-
-*Microsoft 365（展示版本不一定为首次推出版本） · 产品／服务视觉参考（第三方外链） · [图片来源](https://www.tomshardware.com/news/microsoft-office-rebrand-microsoft-365)。*
-
-代表产品：Microsoft 365。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
-
-### 关键时间点
-
-- 1975 BASIC
-- 1981 MS-DOS
-- 1985 Windows
-- 2010 Azure 商用
-- 2011 Office 365
-- 2014 后跨平台 Office
-- 2018 收购 GitHub
-- 2023 Microsoft 365 Copilot
-- **最新核对节点**：[2026 FY27 Q1 订阅、云和 AI 持续发展](https://www.microsoft.com/en-us/investor/earnings/fy-2027-q1/press-release-webcast)（2026-12-30 核对）
-
-### 商业亮点
-
-与整机厂合作扩大软件市场；订阅和云把一次性销售变成持续服务，同时要求稳定交付。
-
-*档案与时间点依据：[原有发展路线图](../atlas/10-microsoft.svg) · [重量级产品成长史](#重量级产品成长史) · [本篇参考资料](#参考资料) · [微软产品大事记](https://news.microsoft.com/facts-about-microsoft/)。*
-
----
+*原创机制示意图。箭头表示本图讨论的关系或选择，不代表已量化的因果。 [资料：Office 365 发布](https://news.microsoft.com/source/2011/06/28/microsoft-launches-office-365-globally/) · [放大图](../visuals/10-microsoft.svg) · [图解阅读索引](../visuals/README.md)。*
 
 ## 案例正文
 
@@ -111,6 +82,44 @@ IBM 掌握机器，Lotus 和 WordPerfect 各有拿手的软件。微软早期最
 如果一位分析师让助手生成周报，十位经理在聊天窗口就能读完，企业还需要给多少人购买完整办公套件？微软的优势在文件格式、身份权限和既有工作流程。跟谷歌在线办公工具相比，它需要证明自动化之后，企业省下的工时足以抵消新增费用，也要允许客户重新算一遍席位账。
 
 等到软件能替你写公式，记得请那位来推销的人再跑一次旧表格，故意挑一个中途入职、又请过假的同事。几秒钟就能算出一个数，和月底敢照着这个数发钱，中间还隔着谁来核对、出了错能不能查回去。
+
+---
+
+## 公司档案
+
+<img src="../logos/microsoft.svg" alt="Microsoft 微软 单色品牌标志" width="120">
+
+*单色品牌标志 · [标志来源](https://github.com/simple-icons/simple-icons/blob/11.0.0/icons/microsoft.svg)。商标归相应权利人所有。*
+
+**Microsoft 微软**　｜　**起点：1975 年**　｜　美国｜软件、云计算与游戏
+
+比尔·盖茨和保罗·艾伦创办的软件公司，从编程工具、操作系统扩展到生产力软件、云、游戏和 AI。
+
+### 主要产品与服务
+
+<img src="https://cdn.mos.cms.futurecdn.net/DKk5CMUecjCJfUWEWCyf4f.jpg" alt="Microsoft 365（展示版本不一定为首次推出版本）" width="460">
+
+*Microsoft 365（展示版本不一定为首次推出版本） · 产品／服务视觉参考（第三方外链） · [图片来源](https://www.tomshardware.com/news/microsoft-office-rebrand-microsoft-365)。*
+
+代表产品：Microsoft 365。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
+
+### 关键时间点
+
+- 1975 BASIC
+- 1981 MS-DOS
+- 1985 Windows
+- 2010 Azure 商用
+- 2011 Office 365
+- 2014 后跨平台 Office
+- 2018 收购 GitHub
+- 2023 Microsoft 365 Copilot
+- **最新核对节点**：[2026 FY27 Q1 订阅、云和 AI 持续发展](https://www.microsoft.com/en-us/investor/earnings/fy-2027-q1/press-release-webcast)（2026-12-30 核对）
+
+### 商业亮点
+
+与整机厂合作扩大软件市场；订阅和云把一次性销售变成持续服务，同时要求稳定交付。
+
+*档案与时间点依据：[原有发展路线图](../atlas/10-microsoft.svg) · [重量级产品成长史](#重量级产品成长史) · [本篇参考资料](#参考资料) · [微软产品大事记](https://news.microsoft.com/facts-about-microsoft/)。*
 
 ## 重量级产品成长史
 

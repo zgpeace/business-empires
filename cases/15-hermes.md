@@ -1,41 +1,15 @@
 # 爱马仕｜铂金包最早想解决什么麻烦？
 
-[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史) · [逐项产品故事](../products/15-hermes.md) · [文化与员工发展](#企业文化商业地位与员工发展)
+[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [先读图](#图解开场) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史) · [逐项产品故事](../products/15-hermes.md) · [文化与员工发展](#企业文化商业地位与员工发展)
 
-## 公司档案
+## 图解开场
 
-<img src="../logos/hermes.svg" alt="Hermès 爱马仕 单色品牌标志" width="120">
+![马车少了，马具工艺怎样活下去？——旧产品的顾客会消失，制造好东西的能力未必会消失。](../visuals/15-hermes.svg)
 
-*单色品牌标志 · [标志来源](https://github.com/simple-icons/simple-icons/blob/develop/icons/hermes.svg)。商标归相应权利人所有。*
+- **读图重点：** 旧产品的顾客会消失，制造好东西的能力未必会消失。
+- **带着问题读故事：** 产能扩张是否侵蚀工艺与客户信任？
 
-**Hermès 爱马仕**　｜　**起点：1837 年**　｜　法国｜高端皮具、时装及配饰
-
-蒂埃里·爱马仕创立马具工坊，随着出行方式变化转向旅行用品、手袋、丝巾和其他工艺产品。
-
-### 主要产品与服务
-
-<img src="../photos/hermes.jpg" alt="粉色 Birkin 铂金包" width="460">
-
-*粉色 Birkin 铂金包 · 已授权档案／产品照片 · [图片来源](../credits.md)。*
-
-代表产品：Birkin 铂金包。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
-
-### 关键时间点
-
-- 1837 马具坊
-- 1937 方形丝巾
-- 1956 Kelly 命名传播
-- 1984 Birkin
-- 2010—2020 年代 工坊、培训与直营网络延伸
-- **最新核对节点**：[2026 Q3 工坊及皮具模式继续演进](https://assets-finance.hermes.com/s3fs-public/node/pdf_file/2026-10/1792602512/hermes_20261022_revenue_q3_en.pdf?trk=article-ssr-frontend-pulse_little-text-block#page=1)（2026-12-30 核对）
-
-### 商业亮点
-
-长期工艺、维修能力及有限产能支撑品牌识别；扩张受工匠培养与质量控制约束。
-
-*档案与时间点依据：[原有发展路线图](../atlas/15-hermes.svg) · [重量级产品成长史](#重量级产品成长史) · [本篇参考资料](#参考资料) · [爱马仕家族与工艺史](https://assets-finance.hermes.com/s3fs-public/node/pdf_file/2020-06/hermes_2015_rapportannuel_en.pdf#page=19)。*
-
----
+*原创机制示意图。箭头表示本图讨论的关系或选择，不代表已量化的因果。 [资料：爱马仕品牌历史](https://assets-finance.hermes.com/s3fs-public/node/pdf_file/2025-03/1743171288/250328_hermes_urd2024_en.pdf) · [放大图](../visuals/15-hermes.svg) · [图解阅读索引](../visuals/README.md)。*
 
 ## 案例正文
 
@@ -108,6 +82,41 @@
 同一只包，门店需要等待，二手平台却可能明天就能发货。爱马仕能不能让买家愿意回到自己的门店，还要看保养、修复和对材质的解释能带来什么。若熟悉皮具的顾客愿意把用了十年的包送回工坊，那段关系就比一次抢购更难被转售平台接走。
 
 现在回头看那辆汽车。要是工匠只肯研究皮革，他多半会带回一块座椅的样皮。肯看一眼车篷，他才有机会改掉无数人每天开包、合包的那个小动作。
+
+---
+
+## 公司档案
+
+<img src="../logos/hermes.svg" alt="Hermès 爱马仕 单色品牌标志" width="120">
+
+*单色品牌标志 · [标志来源](https://github.com/simple-icons/simple-icons/blob/develop/icons/hermes.svg)。商标归相应权利人所有。*
+
+**Hermès 爱马仕**　｜　**起点：1837 年**　｜　法国｜高端皮具、时装及配饰
+
+蒂埃里·爱马仕创立马具工坊，随着出行方式变化转向旅行用品、手袋、丝巾和其他工艺产品。
+
+### 主要产品与服务
+
+<img src="../photos/hermes.jpg" alt="粉色 Birkin 铂金包" width="460">
+
+*粉色 Birkin 铂金包 · 已授权档案／产品照片 · [图片来源](../credits.md)。*
+
+代表产品：Birkin 铂金包。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
+
+### 关键时间点
+
+- 1837 马具坊
+- 1937 方形丝巾
+- 1956 Kelly 命名传播
+- 1984 Birkin
+- 2010—2020 年代 工坊、培训与直营网络延伸
+- **最新核对节点**：[2026 Q3 工坊及皮具模式继续演进](https://assets-finance.hermes.com/s3fs-public/node/pdf_file/2026-10/1792602512/hermes_20261022_revenue_q3_en.pdf?trk=article-ssr-frontend-pulse_little-text-block#page=1)（2026-12-30 核对）
+
+### 商业亮点
+
+长期工艺、维修能力及有限产能支撑品牌识别；扩张受工匠培养与质量控制约束。
+
+*档案与时间点依据：[原有发展路线图](../atlas/15-hermes.svg) · [重量级产品成长史](#重量级产品成长史) · [本篇参考资料](#参考资料) · [爱马仕家族与工艺史](https://assets-finance.hermes.com/s3fs-public/node/pdf_file/2020-06/hermes_2015_rapportannuel_en.pdf#page=19)。*
 
 ## 重量级产品成长史
 

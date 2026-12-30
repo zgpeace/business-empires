@@ -1,43 +1,15 @@
 # 特斯拉｜想让更多人买电动车，为什么先做跑车？
 
-[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史) · [逐项产品故事](../products/42-tesla.md) · [文化与员工发展](#企业文化商业地位与员工发展)
+[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [先读图](#图解开场) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史) · [逐项产品故事](../products/42-tesla.md) · [文化与员工发展](#企业文化商业地位与员工发展)
 
-## 公司档案
+## 图解开场
 
-<img src="../logos/tesla.svg" alt="Tesla 特斯拉 单色品牌标志" width="120">
+![为什么普及电动车先卖昂贵跑车？——先卖能承担高成本的人，不等于低价目标会自动实现。](../visuals/42-tesla.svg)
 
-*单色品牌标志 · [标志来源](https://github.com/simple-icons/simple-icons/blob/develop/icons/tesla.svg)。商标归相应权利人所有。*
+- **读图重点：** 先卖能承担高成本的人，不等于低价目标会自动实现。
+- **带着问题读故事：** 质量、产能、单位成本和真实需求。
 
-**Tesla 特斯拉**　｜　**起点：2003 年**　｜　美国｜电动汽车、充电与储能
-
-马丁·埃伯哈德和马克·塔彭宁创办，马斯克于次年参与早期融资，后发展多型电动车、充电和储能。
-
-### 主要产品与服务
-
-<img src="https://www.electrive.net/media/2024/10/tesla-model-3-us-standard-range-2024.jpg" alt="Model 3（展示版本不一定为首次推出版本）" width="460">
-
-*Model 3（展示版本不一定为首次推出版本） · 产品／服务视觉参考（第三方外链） · [图片来源](https://www.electrive.net/2024/10/04/tesla-nimmt-model-3-mit-lfp-batterie-vom-us-markt/)。*
-
-代表产品：Model 3。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
-
-### 关键时间点
-
-- 2008 Roadster
-- 2012 Model S
-- 2012 Supercharger
-- 2017 Model 3
-- 2019 Megapack
-- 2020 Model Y
-- 2024—2026 储能容量扩张
-- **最新核对节点**：[2026 Q3 汽车规模及储能部署验证](https://ir.tesla.com/press-release/tesla-third-quarter-2026-production-deliveries-and-deployments)（2026-12-30 核对）
-
-### 商业亮点
-
-先通过高价跑车验证电驱，再拓展更大众的车型；产能、成本与充电网络是增长约束。
-
-*档案与时间点依据：[原有发展路线图](../atlas/42-tesla.svg) · [重量级产品成长史](#重量级产品成长史) · [本篇参考资料](#参考资料) · [特斯拉历次总体规划](https://www.tesla.com/master-plans)。*
-
----
+*原创机制示意图。箭头表示本图讨论的关系或选择，不代表已量化的因果。 [资料：特斯拉 2006 年计划](https://www.tesla.com/secret-master-plan) · [放大图](../visuals/42-tesla.svg) · [图解阅读索引](../visuals/README.md)。*
 
 ## 案例正文
 
@@ -109,6 +81,43 @@
 一座充电站向更多车主开放，空闲时段的设备利用率可能增加，节假日的队伍也可能变长。特斯拉得在卖车时的独特便利和经营公共网络的收入之间做取舍。把高峰等待时长和每座站的实际供电量并排观察，才容易看出哪一方获益。
 
 开头那位替普通人问价的听众，还可以接着追问一句。跑车上的哪样东西，后来真让家用车少花了钱？要是每换一款车都得从头交一遍学费，第一辆卖得再贵，也只是卖成了一辆跑车。
+
+---
+
+## 公司档案
+
+<img src="../logos/tesla.svg" alt="Tesla 特斯拉 单色品牌标志" width="120">
+
+*单色品牌标志 · [标志来源](https://github.com/simple-icons/simple-icons/blob/develop/icons/tesla.svg)。商标归相应权利人所有。*
+
+**Tesla 特斯拉**　｜　**起点：2003 年**　｜　美国｜电动汽车、充电与储能
+
+马丁·埃伯哈德和马克·塔彭宁创办，马斯克于次年参与早期融资，后发展多型电动车、充电和储能。
+
+### 主要产品与服务
+
+<img src="https://www.electrive.net/media/2024/10/tesla-model-3-us-standard-range-2024.jpg" alt="Model 3（展示版本不一定为首次推出版本）" width="460">
+
+*Model 3（展示版本不一定为首次推出版本） · 产品／服务视觉参考（第三方外链） · [图片来源](https://www.electrive.net/2024/10/04/tesla-nimmt-model-3-mit-lfp-batterie-vom-us-markt/)。*
+
+代表产品：Model 3。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
+
+### 关键时间点
+
+- 2008 Roadster
+- 2012 Model S
+- 2012 Supercharger
+- 2017 Model 3
+- 2019 Megapack
+- 2020 Model Y
+- 2024—2026 储能容量扩张
+- **最新核对节点**：[2026 Q3 汽车规模及储能部署验证](https://ir.tesla.com/press-release/tesla-third-quarter-2026-production-deliveries-and-deployments)（2026-12-30 核对）
+
+### 商业亮点
+
+先通过高价跑车验证电驱，再拓展更大众的车型；产能、成本与充电网络是增长约束。
+
+*档案与时间点依据：[原有发展路线图](../atlas/42-tesla.svg) · [重量级产品成长史](#重量级产品成长史) · [本篇参考资料](#参考资料) · [特斯拉历次总体规划](https://www.tesla.com/master-plans)。*
 
 ## 重量级产品成长史
 

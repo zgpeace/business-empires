@@ -1,43 +1,15 @@
 # 麦当劳｜一份汉堡的钱，怎样分到总部和加盟商？
 
-[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史) · [逐项产品故事](../products/12-mcdonalds.md) · [文化与员工发展](#企业文化商业地位与员工发展)
+[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [先读图](#图解开场) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史) · [逐项产品故事](../products/12-mcdonalds.md) · [文化与员工发展](#企业文化商业地位与员工发展)
 
-## 公司档案
+## 图解开场
 
-<img src="../logos/mcdonalds.svg" alt="McDonald's 麦当劳 单色品牌标志" width="120">
+![同一份汉堡，为什么有两本账？——原料和人手由门店解决，总部关注整个网络和合同。](../visuals/12-mcdonalds.svg)
 
-*单色品牌标志 · [标志来源](https://github.com/simple-icons/simple-icons/blob/develop/icons/mcdonalds.svg)。商标归相应权利人所有。*
+- **读图重点：** 原料和人手由门店解决，总部关注整个网络和合同。
+- **带着问题读故事：** 门店盈利和总部收益是否长期一致？
 
-**McDonald's 麦当劳**　｜　**起点：1940 年**　｜　美国｜快餐与加盟经营
-
-麦当劳兄弟的餐厅通过精简菜单和标准化厨房提高效率，雷·克罗克将其扩展为加盟餐饮网络。
-
-### 主要产品与服务
-
-<img src="https://s7d1.scene7.com/is/image/mcdonalds/DC_202302_0005-999_BigMac_1564x1564-1%3Anutrition-calculator-tile?fmt=png-alpha" alt="巨无霸汉堡（展示版本不一定为首次推出版本）" width="460">
-
-*巨无霸汉堡（展示版本不一定为首次推出版本） · 品牌官网产品宣传图（外链） · [图片来源](https://www.mcdonalds.com/us/en-us/full-menu/burgers.html)。*
-
-代表产品：巨无霸汉堡。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
-
-### 关键时间点
-
-- 1940 餐厅开业
-- 1948 Speedee Service System
-- 1955 克罗克开店
-- 1961 收购权利
-- 1968 巨无霸全国推广
-- 1975 免下车服务
-- 2010—2020 年代 移动点单、配送和会员
-- **最新核对节点**：[2026 Q3 数字会员成为经营入口](https://corporate.mcdonalds.com/corpmcd/our-stories/article/Q3-2026-results.html)（2026-12-30 核对）
-
-### 商业亮点
-
-把高频制作流程标准化，并通过加盟费、租金及门店经济联结总部和经营者。
-
-*档案与时间点依据：[原有发展路线图](../atlas/12-mcdonalds.svg) · [重量级产品成长史](#重量级产品成长史) · [本篇参考资料](#参考资料) · [麦当劳回忆麦满分](https://corporate.mcdonalds.com/corpmcd/our-stories/article/celebrating50-golden-years-egg-mcmuffin.html)。*
-
----
+*原创机制示意图。箭头表示本图讨论的关系或选择，不代表已量化的因果。 [资料：麦当劳 2023 年报](https://corporate.mcdonalds.com/content/dam/sites/corp/nfl/pdf/2023%20Annual%20Report_vf.pdf#page=19) · [放大图](../visuals/12-mcdonalds.svg) · [图解阅读索引](../visuals/README.md)。*
 
 ## 案例正文
 
@@ -99,6 +71,11 @@ flowchart LR
 
 假设一家餐厅月销售额为 100 万元，约定租金为销售额的 8%，最低每月 6 万元。销售额降到 50 万元时，租金仍是 6 万元，实际占比就升到 12%。这是演算用的假设合同。选址失误时，最低租金会让加盟商更早感受到压力。
 
+![假设固定最低租金时，从100万营业额8%变为50万营业额12%。](../visuals/12-rent-math.svg)
+
+*只演算正文假设的合同，不代表麦当劳实际租金费率。 · [放大图](../visuals/12-rent-math.svg)。*
+
+
 ## 谁有资格改一间厨房
 
 1961 年，克罗克从麦当劳兄弟手里买下相关权利。再过一年，他拿着菠萝堡跟格罗恩比赛。把这两件事挨着看很有意思，刚刚花钱把决定权买到手的人，碰上到底该卖什么，还是得让一家小店的顾客替他拿主意。
@@ -128,6 +105,43 @@ flowchart LR
 顾客在外卖应用里把汉堡和炸鸡放在一起比到手价时，黄金地段的价值会发生变化。麦当劳门前的人流仍有用，厨房离住宅有多远、打包区能否容纳骑手，也会影响生意。总部下一次要求加盟商改造门店时，最有说服力的数字是改造后高峰期多完成了多少笔有利润的订单。
 
 回过头看，那场鱼排堡和菠萝堡的比赛还有个好处。一个天天守着柜台的人，有机会让老板亲眼看看，照老板的主意做，一到周五会少卖多少份午餐。你开的店要是也讲究统一，准备给谁留一次这样的机会？
+
+---
+
+## 公司档案
+
+<img src="../logos/mcdonalds.svg" alt="McDonald's 麦当劳 单色品牌标志" width="120">
+
+*单色品牌标志 · [标志来源](https://github.com/simple-icons/simple-icons/blob/develop/icons/mcdonalds.svg)。商标归相应权利人所有。*
+
+**McDonald's 麦当劳**　｜　**起点：1940 年**　｜　美国｜快餐与加盟经营
+
+麦当劳兄弟的餐厅通过精简菜单和标准化厨房提高效率，雷·克罗克将其扩展为加盟餐饮网络。
+
+### 主要产品与服务
+
+<img src="https://s7d1.scene7.com/is/image/mcdonalds/DC_202302_0005-999_BigMac_1564x1564-1%3Anutrition-calculator-tile?fmt=png-alpha" alt="巨无霸汉堡（展示版本不一定为首次推出版本）" width="460">
+
+*巨无霸汉堡（展示版本不一定为首次推出版本） · 品牌官网产品宣传图（外链） · [图片来源](https://www.mcdonalds.com/us/en-us/full-menu/burgers.html)。*
+
+代表产品：巨无霸汉堡。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
+
+### 关键时间点
+
+- 1940 餐厅开业
+- 1948 Speedee Service System
+- 1955 克罗克开店
+- 1961 收购权利
+- 1968 巨无霸全国推广
+- 1975 免下车服务
+- 2010—2020 年代 移动点单、配送和会员
+- **最新核对节点**：[2026 Q3 数字会员成为经营入口](https://corporate.mcdonalds.com/corpmcd/our-stories/article/Q3-2026-results.html)（2026-12-30 核对）
+
+### 商业亮点
+
+把高频制作流程标准化，并通过加盟费、租金及门店经济联结总部和经营者。
+
+*档案与时间点依据：[原有发展路线图](../atlas/12-mcdonalds.svg) · [重量级产品成长史](#重量级产品成长史) · [本篇参考资料](#参考资料) · [麦当劳回忆麦满分](https://corporate.mcdonalds.com/corpmcd/our-stories/article/celebrating50-golden-years-egg-mcmuffin.html)。*
 
 ## 重量级产品成长史
 

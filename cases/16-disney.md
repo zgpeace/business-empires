@@ -1,43 +1,15 @@
 # 迪士尼｜一档电视节目怎样帮忙建起乐园？
 
-[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史) · [逐项产品故事](../products/16-disney.md) · [文化与员工发展](#企业文化商业地位与员工发展)
+[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [先读图](#图解开场) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史) · [逐项产品故事](../products/16-disney.md) · [文化与员工发展](#企业文化商业地位与员工发展)
 
-## 公司档案
+## 图解开场
 
-<img src="https://thewaltdisneycompany.eu/app/uploads/2020/12/Disney-1612-1024x1024-1.jpg" alt="The Walt Disney Company 迪士尼 品牌或历史标志参考" width="120">
+![乐园未开，谁先让孩子认识它？——同一个故事可以在银幕、电视和现实空间持续发生。](../visuals/16-disney.svg)
 
-*品牌或历史标志参考 · [标志来源](https://thewaltdisneycompany.eu/the-walt-disney-company-sets-2030-environmental-goals/)。商标归相应权利人所有。*
+- **读图重点：** 同一个故事可以在银幕、电视和现实空间持续发生。
+- **带着问题读故事：** 新内容与线下投资能否共同吸引再次到访？
 
-**The Walt Disney Company 迪士尼**　｜　**起点：1923 年**　｜　美国｜影视内容、乐园与授权
-
-沃尔特和罗伊·迪士尼建立动画工作室，发展角色、影视、主题乐园、消费品授权和流媒体。
-
-### 主要产品与服务
-
-<img src="https://lumiere-a.akamaihd.net/v1/images/dlr_webpage_herowithcurve_mobile_ddab056a.png" alt="迪士尼乐园（展示版本不一定为首次推出版本）" width="460">
-
-*迪士尼乐园（展示版本不一定为首次推出版本） · 品牌官网产品宣传图（外链） · [图片来源](https://www.disney.com.au/disneyland-resort)。*
-
-代表产品：迪士尼乐园。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
-
-### 关键时间点
-
-- 1928 米奇动画
-- 1937 白雪公主
-- 1954 电视合作
-- 1955 Disneyland
-- 2006 收购 Pixar
-- 2009 收购 Marvel、2012 收购 Lucasfilm
-- 2019 Disney+
-- **最新核对节点**：[2026 FY26 Q4 内容与体验并行](https://www.sec.gov/Archives/edgar/data/1744489/000174448926000065/fy2026_q4xerxex991.htm)（2026-12-30 核对）
-
-### 商业亮点
-
-同一故事和角色能够延伸到影院、乐园、授权产品，但每种载体有不同固定成本和交付条件。
-
-*档案与时间点依据：[原有发展路线图](../atlas/16-disney.svg) · [重量级产品成长史](#重量级产品成长史) · [本篇参考资料](#参考资料) · [迪士尼档案里的白雪公主](https://thewaltdisneycompany.com/news/snow-white-director-marc-webb/) · [补充产品／历史资料](https://disneyland.disney.go.com/attractions/disneyland/sleeping-beauty-castle-walkthrough/)。*
-
----
+*原创机制示意图。箭头表示本图讨论的关系或选择，不代表已量化的因果。 [资料：D23 电视史](https://d23.com/a-to-z/television/) · [放大图](../visuals/16-disney.svg) · [图解阅读索引](../visuals/README.md)。*
 
 ## 案例正文
 
@@ -112,6 +84,43 @@
 过去一家人围着电视看同一档节目。下一代观众可能先在游戏里碰见角色，几年后才看原作。迪士尼和游戏平台谈合作时，要争取的除了授权收入，还有谁能安排角色下一次出场。若玩家只记得游戏里的道具，电影和乐园未必会分到同样的热情。
 
 那批坐在电视机前的孩子，后来真走进乐园，兴许会有一种奇怪的熟悉感。头一次来，却早就知道想先去哪里。迪士尼把一座乐园建了两遍，头一遍就建在了这些孩子的脑海里。
+
+---
+
+## 公司档案
+
+<img src="https://thewaltdisneycompany.eu/app/uploads/2020/12/Disney-1612-1024x1024-1.jpg" alt="The Walt Disney Company 迪士尼 品牌或历史标志参考" width="120">
+
+*品牌或历史标志参考 · [标志来源](https://thewaltdisneycompany.eu/the-walt-disney-company-sets-2030-environmental-goals/)。商标归相应权利人所有。*
+
+**The Walt Disney Company 迪士尼**　｜　**起点：1923 年**　｜　美国｜影视内容、乐园与授权
+
+沃尔特和罗伊·迪士尼建立动画工作室，发展角色、影视、主题乐园、消费品授权和流媒体。
+
+### 主要产品与服务
+
+<img src="https://lumiere-a.akamaihd.net/v1/images/dlr_webpage_herowithcurve_mobile_ddab056a.png" alt="迪士尼乐园（展示版本不一定为首次推出版本）" width="460">
+
+*迪士尼乐园（展示版本不一定为首次推出版本） · 品牌官网产品宣传图（外链） · [图片来源](https://www.disney.com.au/disneyland-resort)。*
+
+代表产品：迪士尼乐园。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
+
+### 关键时间点
+
+- 1928 米奇动画
+- 1937 白雪公主
+- 1954 电视合作
+- 1955 Disneyland
+- 2006 收购 Pixar
+- 2009 收购 Marvel、2012 收购 Lucasfilm
+- 2019 Disney+
+- **最新核对节点**：[2026 FY26 Q4 内容与体验并行](https://www.sec.gov/Archives/edgar/data/1744489/000174448926000065/fy2026_q4xerxex991.htm)（2026-12-30 核对）
+
+### 商业亮点
+
+同一故事和角色能够延伸到影院、乐园、授权产品，但每种载体有不同固定成本和交付条件。
+
+*档案与时间点依据：[原有发展路线图](../atlas/16-disney.svg) · [重量级产品成长史](#重量级产品成长史) · [本篇参考资料](#参考资料) · [迪士尼档案里的白雪公主](https://thewaltdisneycompany.com/news/snow-white-director-marc-webb/) · [补充产品／历史资料](https://disneyland.disney.go.com/attractions/disneyland/sleeping-beauty-castle-walkthrough/)。*
 
 ## 重量级产品成长史
 

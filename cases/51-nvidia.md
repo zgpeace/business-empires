@@ -1,44 +1,15 @@
 # NVIDIA｜一家显卡公司，为什么要替不会画图的人写软件？
 
-[目录](../README.md) · [五家公司关系图](../atlas/README.md#ai) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史) · [逐项产品故事](../products/51-nvidia.md) · [文化与员工发展](#企业文化商业地位与员工发展)
+[目录](../README.md) · [五家公司关系图](../atlas/README.md#ai) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [先读图](#图解开场) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史) · [逐项产品故事](../products/51-nvidia.md) · [文化与员工发展](#企业文化商业地位与员工发展)
 
-## 公司档案
+## 图解开场
 
-<img src="../logos/nvidia.svg" alt="NVIDIA 英伟达 单色品牌标志" width="120">
+![一块游戏显卡，怎样变成AI平台？——真正的护城河不只芯片跑分，还有客户已经写好的代码。](../visuals/51-nvidia.svg)
 
-*单色品牌标志 · [标志来源](https://github.com/simple-icons/simple-icons/blob/develop/icons/nvidia.svg)。商标归相应权利人所有。*
+- **读图重点：** 真正的护城河不只芯片跑分，还有客户已经写好的代码。
+- **带着问题读故事：** 端到端任务成本与迁移成本。
 
-**NVIDIA 英伟达**　｜　**起点：1993 年**　｜　美国｜GPU、并行计算、AI 基础设施
-
-黄仁勋、克里斯·马拉乔斯基与柯蒂斯·普里姆创立，发展图形处理器、CUDA、数据中心系统及网络互联。
-
-### 主要产品与服务
-
-<img src="https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6521/6521431cv13d.jpg" alt="GeForce GPU（展示版本不一定为首次推出版本）" width="460">
-
-*GeForce GPU（展示版本不一定为首次推出版本） · 产品／服务视觉参考（第三方外链） · [图片来源](https://www.bestbuy.com/site/reviews/nvidia-geforce-rtx-4080-16gb-gddr6x-graphics-card-titanium-black/6521431)。*
-
-代表产品：GeForce GPU。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
-
-### 关键时间点
-
-- 1993 创立
-- 1999 GeForce 256
-- 2006 CUDA
-- 2016 DGX-1
-- 2020 收购 Mellanox
-- 2022 Hopper
-- 2024 Blackwell
-- 2026 推进后续系统产品
-- **最新核对节点**：[2026 FY27 Q3 数据中心继续大规模扩张](https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027/)（2026-12-30 核对）
-
-### 商业亮点
-
-软硬件、开发工具和网络协同降低开发者迁移成本；不仅比较芯片峰值，还要比较任务端到端成本。
-
-*档案与时间点依据：[原有发展路线图](../atlas/51-nvidia.svg) · [重量级产品成长史](#重量级产品成长史) · [本篇参考资料](#参考资料) · [补充产品／历史资料](https://www.nvidia.com/en-us/geforce/graphics-cards/)。*
-
----
+*原创机制示意图。箭头表示本图讨论的关系或选择，不代表已量化的因果。 [资料：NVIDIA 公司时间线](https://www.nvidia.com/en-us/about-nvidia/corporate-timeline/) · [放大图](../visuals/51-nvidia.svg) · [图解阅读索引](../visuals/README.md)。*
 
 ## 案例正文
 
@@ -109,11 +80,54 @@ CUDA 给程序员提供了用熟悉的编程方式调动这些单元的途径。
 
 做一道假设题。某团队一年租用计算设备花一百万元。另一套设备完成同样任务只要八十万元，第一年迁移和重新验证程序要三十万元。若只用一年，新方案反而多花十万元。若能连续用三年，费用和性能都不变，新方案累计可省三十万元。要是迁移期间错过一次重要发布，这个账还得重算。
 
+![假设旧算力100万元每年，新算力80万元每年及一次迁移30万元，首年多10万、三年少30万。](../visuals/51-switch-math.svg)
+
+*演算在性能、价格不变时成立，不是GPU实际价格或迁移费用；首年风险和三年节省要分开看。 · [放大图](../visuals/51-switch-math.svg)。*
+
+
 英伟达的优势就藏在那三十万元里。挑战者 AMD 有理由投入工具和兼容工作，把迁移费用压下来。大客户也有理由培养第二套供应体系，给未来谈价格、保供货多留一个选择。二者的利益有一部分是相通的。
 
 下一次听到一款新芯片跑分快了多少，试着替采购员多问两句。从下单到第一次稳定跑完现有任务要多久？完成一份质量合格的工作，连同工程师时间、用电和空闲设备，究竟花了多少钱？当年游戏作者有权决定一款显卡值不值得支持，今天这个决定权又有一部分落在了写软件的人手里。
 
 所以，头一张发票上最有意思的，倒是没写上去的那笔钱。设想学生毕业前把程序留给了师弟师妹。第二年，实验室又要添机器，新来的学生还没翻到报价单，已经先问了一句，上一届的程序拿来能直接跑吗？
+
+---
+
+## 公司档案
+
+<img src="../logos/nvidia.svg" alt="NVIDIA 英伟达 单色品牌标志" width="120">
+
+*单色品牌标志 · [标志来源](https://github.com/simple-icons/simple-icons/blob/develop/icons/nvidia.svg)。商标归相应权利人所有。*
+
+**NVIDIA 英伟达**　｜　**起点：1993 年**　｜　美国｜GPU、并行计算、AI 基础设施
+
+黄仁勋、克里斯·马拉乔斯基与柯蒂斯·普里姆创立，发展图形处理器、CUDA、数据中心系统及网络互联。
+
+### 主要产品与服务
+
+<img src="https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6521/6521431cv13d.jpg" alt="GeForce GPU（展示版本不一定为首次推出版本）" width="460">
+
+*GeForce GPU（展示版本不一定为首次推出版本） · 产品／服务视觉参考（第三方外链） · [图片来源](https://www.bestbuy.com/site/reviews/nvidia-geforce-rtx-4080-16gb-gddr6x-graphics-card-titanium-black/6521431)。*
+
+代表产品：GeForce GPU。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
+
+### 关键时间点
+
+- 1993 创立
+- 1999 GeForce 256
+- 2006 CUDA
+- 2016 DGX-1
+- 2020 收购 Mellanox
+- 2022 Hopper
+- 2024 Blackwell
+- 2026 推进后续系统产品
+- **最新核对节点**：[2026 FY27 Q3 数据中心继续大规模扩张](https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027/)（2026-12-30 核对）
+
+### 商业亮点
+
+软硬件、开发工具和网络协同降低开发者迁移成本；不仅比较芯片峰值，还要比较任务端到端成本。
+
+*档案与时间点依据：[原有发展路线图](../atlas/51-nvidia.svg) · [重量级产品成长史](#重量级产品成长史) · [本篇参考资料](#参考资料) · [补充产品／历史资料](https://www.nvidia.com/en-us/geforce/graphics-cards/)。*
 
 ## 重量级产品成长史
 

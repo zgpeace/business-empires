@@ -1,41 +1,15 @@
 # 携程｜订房时没付钱，携程怎么赚钱？
 
-[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史) · [逐项产品故事](../products/23-ctrip.md) · [文化与员工发展](#企业文化商业地位与员工发展)
+[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [先读图](#图解开场) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史) · [逐项产品故事](../products/23-ctrip.md) · [文化与员工发展](#企业文化商业地位与员工发展)
 
-## 公司档案
+## 图解开场
 
-<img src="../logos/ctrip.svg" alt="Ctrip / Trip.com Group 携程 单色品牌标志" width="120">
+![酒店没收钱前，携程怎么赚钱？——一间房的房费与代理商收入不是同一个数字。](../visuals/23-ctrip.svg)
 
-*单色品牌标志 · [标志来源](https://github.com/simple-icons/simple-icons/blob/develop/icons/tripdotcom.svg)。商标归相应权利人所有。*
+- **读图重点：** 一间房的房费与代理商收入不是同一个数字。
+- **带着问题读故事：** 预订转为入住后，佣金能否覆盖服务成本？
 
-**Ctrip / Trip.com Group 携程**　｜　**起点：1999 年**　｜　中国上海｜在线旅游与商旅服务
-
-由梁建章等创立的酒店预订平台，扩展机票、度假、商旅及全球在线旅游服务。
-
-### 主要产品与服务
-
-<img src="https://cdn.i-scmp.com/sites/default/files/styles/1020x680/public/d8/images/canvas/2025/12/29/4975f4be-4364-429c-86f0-abfc63072c36_451f5e01.jpg?itok=itL6A1XW&amp;v=1767011500" alt="Trip.com App 商店页面（集团旗下全球品牌）" width="460">
-
-*Trip.com App 商店页面（集团旗下全球品牌） · 产品／服务视觉参考（第三方外链） · [图片来源](https://www.scmp.com/news/china-future-tech/article/3338060/tripcom-tests-stablecoin-payments-overseas-offering-usdt-and-usdc-prepaid-bookings)。*
-
-代表产品：Trip.com 旅行预订。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
-
-### 关键时间点
-
-- 1999 创立
-- 2003 纳斯达克上市
-- 2016 收购 Skyscanner
-- 2019 更名 Trip.com Group
-- 2019 后 Trip.com 海外平台扩展
-- **最新核对节点**：[2026 Q3 国际预订继续扩张](https://www.sec.gov/Archives/edgar/data/1269238/000119312526484283/d150743dex991.htm)（2026-12-30 核对）
-
-### 商业亮点
-
-聚合酒店、航司等供应并处理预订和变更，核心是可用库存、价格与售后协调。
-
-*档案与时间点依据：[原有发展路线图](../atlas/23-ctrip.svg) · [重量级产品成长史](#重量级产品成长史) · [本篇参考资料](#参考资料) · [携程集团业务介绍](https://investors.trip.com/zh-hans/about-the-company/corporate-profile)。*
-
----
+*原创机制示意图。箭头表示本图讨论的关系或选择，不代表已量化的因果。 [资料：携程上市文件](https://www.sec.gov/Archives/edgar/data/1269238/000114554903001453/u98691fv1.htm) · [放大图](../visuals/23-ctrip.svg) · [图解阅读索引](../visuals/README.md)。*
 
 ## 案例正文
 
@@ -113,6 +87,41 @@ flowchart LR
 携程替一家小酒店找到第一位外地客人，第二次出差时，酒店可能希望对方直接加入会员。平台若想继续获得佣金，就得让旅客在不同城市订不同酒店时仍能得到统一的服务。一次跨城改签需要协调几家供应商，恰好能检验酒店自己的会员程序能否独立办到。
 
 等你终于进了房间，已经过了零点。第二天早上，同事问昨晚住哪儿，你可能一时想不起酒店的名字，却还记得那个半夜能打通的号码。下一趟出差，你大概知道先找谁了。
+
+---
+
+## 公司档案
+
+<img src="../logos/ctrip.svg" alt="Ctrip / Trip.com Group 携程 单色品牌标志" width="120">
+
+*单色品牌标志 · [标志来源](https://github.com/simple-icons/simple-icons/blob/develop/icons/tripdotcom.svg)。商标归相应权利人所有。*
+
+**Ctrip / Trip.com Group 携程**　｜　**起点：1999 年**　｜　中国上海｜在线旅游与商旅服务
+
+由梁建章等创立的酒店预订平台，扩展机票、度假、商旅及全球在线旅游服务。
+
+### 主要产品与服务
+
+<img src="https://cdn.i-scmp.com/sites/default/files/styles/1020x680/public/d8/images/canvas/2025/12/29/4975f4be-4364-429c-86f0-abfc63072c36_451f5e01.jpg?itok=itL6A1XW&amp;v=1767011500" alt="Trip.com App 商店页面（集团旗下全球品牌）" width="460">
+
+*Trip.com App 商店页面（集团旗下全球品牌） · 产品／服务视觉参考（第三方外链） · [图片来源](https://www.scmp.com/news/china-future-tech/article/3338060/tripcom-tests-stablecoin-payments-overseas-offering-usdt-and-usdc-prepaid-bookings)。*
+
+代表产品：Trip.com 旅行预订。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
+
+### 关键时间点
+
+- 1999 创立
+- 2003 纳斯达克上市
+- 2016 收购 Skyscanner
+- 2019 更名 Trip.com Group
+- 2019 后 Trip.com 海外平台扩展
+- **最新核对节点**：[2026 Q3 国际预订继续扩张](https://www.sec.gov/Archives/edgar/data/1269238/000119312526484283/d150743dex991.htm)（2026-12-30 核对）
+
+### 商业亮点
+
+聚合酒店、航司等供应并处理预订和变更，核心是可用库存、价格与售后协调。
+
+*档案与时间点依据：[原有发展路线图](../atlas/23-ctrip.svg) · [重量级产品成长史](#重量级产品成长史) · [本篇参考资料](#参考资料) · [携程集团业务介绍](https://investors.trip.com/zh-hans/about-the-company/corporate-profile)。*
 
 ## 重量级产品成长史
 

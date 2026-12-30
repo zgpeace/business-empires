@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700" role="img" aria-labelledby="title desc" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><title id="title">六座城市：15条直连线路还是5条枢纽线路？</title><desc id="desc">六城全相连需15条双向线路；中心城市连其他5城需5条。</desc><defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 10 5 0 10z" fill="#1D5A78"/></marker></defs>
+<rect x="1" y="1" width="958" height="698" rx="22" fill="#F8FAF8" stroke="#D3DFDC" stroke-width="2"/>
+<rect x="30" y="30" width="7" height="89" rx="3" fill="#1D5A78" stroke="none" stroke-width="2"/>
+<text x="54" y="73" font-size="36" fill="#162D38" font-weight="750" text-anchor="start">六座城市：15条直连线路还是5条枢纽线路？</text>
+<text x="55" y="112" font-size="23" fill="#1D5A78" font-weight="600" text-anchor="start">简化无向网络｜一座城市兼作枢纽</text>
+<path d="M254 218 L368.3153532995459 284" stroke="#7B999E" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+<path d="M254 218 L368.3153532995459 416" stroke="#7B999E" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+<path d="M254 218 L254 482" stroke="#7B999E" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+<path d="M254 218 L139.68464670045412 416.00000000000006" stroke="#7B999E" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+<path d="M254 218 L139.6846467004541 284" stroke="#7B999E" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+<path d="M368.3153532995459 284 L368.3153532995459 416" stroke="#7B999E" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+<path d="M368.3153532995459 284 L254 482" stroke="#7B999E" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+<path d="M368.3153532995459 284 L139.68464670045412 416.00000000000006" stroke="#7B999E" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+<path d="M368.3153532995459 284 L139.6846467004541 284" stroke="#7B999E" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+<path d="M368.3153532995459 416 L254 482" stroke="#7B999E" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+<path d="M368.3153532995459 416 L139.68464670045412 416.00000000000006" stroke="#7B999E" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+<path d="M368.3153532995459 416 L139.6846467004541 284" stroke="#7B999E" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+<path d="M254 482 L139.68464670045412 416.00000000000006" stroke="#7B999E" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+<path d="M254 482 L139.6846467004541 284" stroke="#7B999E" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+<path d="M139.68464670045412 416.00000000000006 L139.6846467004541 284" stroke="#7B999E" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+<circle cx="254" cy="218" r="17" fill="#1D5A78" stroke="#FFF" stroke-width="3"/>
+<text x="254" y="224" font-size="17" fill="#fff" font-weight="650" text-anchor="middle">A</text>
+<circle cx="368.3153532995459" cy="284" r="17" fill="#1D5A78" stroke="#FFF" stroke-width="3"/>
+<text x="368.3153532995459" y="290" font-size="17" fill="#fff" font-weight="650" text-anchor="middle">B</text>
+<circle cx="368.3153532995459" cy="416" r="17" fill="#1D5A78" stroke="#FFF" stroke-width="3"/>
+<text x="368.3153532995459" y="422" font-size="17" fill="#fff" font-weight="650" text-anchor="middle">C</text>
+<circle cx="254" cy="482" r="17" fill="#1D5A78" stroke="#FFF" stroke-width="3"/>
+<text x="254" y="488" font-size="17" fill="#fff" font-weight="650" text-anchor="middle">D</text>
+<circle cx="139.68464670045412" cy="416.00000000000006" r="17" fill="#1D5A78" stroke="#FFF" stroke-width="3"/>
+<text x="139.68464670045412" y="422.00000000000006" font-size="17" fill="#fff" font-weight="650" text-anchor="middle">E</text>
+<circle cx="139.6846467004541" cy="284" r="17" fill="#1D5A78" stroke="#FFF" stroke-width="3"/>
+<text x="139.6846467004541" y="290" font-size="17" fill="#fff" font-weight="650" text-anchor="middle">F</text>
+<text x="254" y="180" font-size="30" fill="#162D38" font-weight="720" text-anchor="middle">城市直连</text>
+<text x="254" y="541" font-size="45" fill="#D77C3F" font-weight="760" text-anchor="middle">15 条</text>
+<path d="M706 350 L706 218" stroke="#1D5A78" stroke-width="5" stroke-linecap="round" fill="none"/>
+<path d="M706 350 L831.5394601509603 309.20975674250695" stroke="#1D5A78" stroke-width="5" stroke-linecap="round" fill="none"/>
+<path d="M706 350 L783.5876533026064 456.79024325749305" stroke="#1D5A78" stroke-width="5" stroke-linecap="round" fill="none"/>
+<path d="M706 350 L628.4123466973936 456.79024325749305" stroke="#1D5A78" stroke-width="5" stroke-linecap="round" fill="none"/>
+<path d="M706 350 L580.4605398490397 309.20975674250695" stroke="#1D5A78" stroke-width="5" stroke-linecap="round" fill="none"/>
+<circle cx="706" cy="350" r="25" fill="#D77C3F" stroke="#FFF" stroke-width="3"/>
+<text x="706" y="356" font-size="17" fill="#fff" font-weight="650" text-anchor="middle">A</text>
+<circle cx="706" cy="218" r="17" fill="#1D5A78" stroke="#FFF" stroke-width="3"/>
+<text x="706" y="224" font-size="17" fill="#fff" font-weight="650" text-anchor="middle">B</text>
+<circle cx="831.5394601509603" cy="309.20975674250695" r="17" fill="#1D5A78" stroke="#FFF" stroke-width="3"/>
+<text x="831.5394601509603" y="315.20975674250695" font-size="17" fill="#fff" font-weight="650" text-anchor="middle">C</text>
+<circle cx="783.5876533026064" cy="456.79024325749305" r="17" fill="#1D5A78" stroke="#FFF" stroke-width="3"/>
+<text x="783.5876533026064" y="462.79024325749305" font-size="17" fill="#fff" font-weight="650" text-anchor="middle">D</text>
+<circle cx="628.4123466973936" cy="456.79024325749305" r="17" fill="#1D5A78" stroke="#FFF" stroke-width="3"/>
+<text x="628.4123466973936" y="462.79024325749305" font-size="17" fill="#fff" font-weight="650" text-anchor="middle">E</text>
+<circle cx="580.4605398490397" cy="309.20975674250695" r="17" fill="#1D5A78" stroke="#FFF" stroke-width="3"/>
+<text x="580.4605398490397" y="315.20975674250695" font-size="17" fill="#fff" font-weight="650" text-anchor="middle">F</text>
+<text x="706" y="180" font-size="30" fill="#162D38" font-weight="720" text-anchor="middle">枢纽转运</text>
+<text x="706" y="541" font-size="45" fill="#1D5A78" font-weight="760" text-anchor="middle">5 条</text>
+<rect x="29" y="583" width="902" height="88" rx="18" fill="#163C46" stroke="none" stroke-width="2"/>
+<text x="52" y="619" font-size="27" fill="#FFF" font-weight="670" text-anchor="start">少的是连接组合，不是飞行距离一定更短。</text>
+<text x="52" y="650" font-size="23" fill="#D8E9E5" font-weight="450" text-anchor="start">实际班次由货量、航程和分拣及时性决定。</text>
+</svg>

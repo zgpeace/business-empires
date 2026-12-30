@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 890" width="960" height="890" role="img" aria-labelledby="title desc" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><title id="title">只有一千部片，何必急着上线？</title><desc id="desc">2007 年即时观看｜先验证新行为。邮寄 DVD：片库大 ， 需要等邮差；在线播放：起初约1000部片 ， 立刻开始看；先试后扩：放进原订阅 ， 看用户是否愿意转移。新服务的一项优势，足以换来真实可检验的使用机会。 检验：用户观看、留存与内容授权成本是否有利？</desc><defs><marker id="arr" viewBox="0 0 10 10" refX="8.7" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#35664F"/></marker><marker id="arrStart" viewBox="0 0 10 10" refX="1.3" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M10 0 0 5 10 10z" fill="#35664F"/></marker></defs>
+<rect x="1" y="1" width="958" height="888" rx="24" fill="#F8FAF8" stroke="#D3DFDC" stroke-width="2"/>
+<rect x="30" y="29" width="7" height="104" rx="3" fill="#35664F" stroke="none" stroke-width="2"/>
+<text x="54" y="71" font-size="40" fill="#162D38" font-weight="760" text-anchor="start">只有一千部片，何必急着上线？</text>
+<text x="55" y="112" font-size="23" fill="#35664F" font-weight="650" text-anchor="start">2007 年即时观看｜先验证新行为</text>
+<rect x="44" y="167" width="405" height="266" rx="19" fill="#FFFFFF" stroke="#B6C7C9" stroke-width="2"/>
+<rect x="208.5" y="185" width="76" height="76" rx="18" fill="#E5F2E9" stroke="none" stroke-width="2"/>
+<g transform="translate(218.5 195) scale(0.875)" fill="none" stroke="#35664F" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"><circle cx="32" cy="32" r="25"/><circle cx="32" cy="32" r="5"/><path d="M32 14a18 18 0 0 1 18 18M32 50a18 18 0 0 1-18-18"/></g>
+<text x="246.5" y="298" font-size="29" fill="#162D38" font-weight="720" text-anchor="middle">邮寄 DVD</text>
+<text x="246.5" y="332" font-size="25" fill="#465D67" font-weight="460" text-anchor="middle">片库大</text>
+<text x="246.5" y="361" font-size="25" fill="#465D67" font-weight="460" text-anchor="middle">需要等邮差</text>
+<rect x="511" y="167" width="405" height="266" rx="19" fill="#E5F2E9" stroke="#35664F" stroke-width="2"/>
+<rect x="675.5" y="185" width="76" height="76" rx="18" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<g transform="translate(685.5 195) scale(0.875)" fill="none" stroke="#35664F" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"><rect x="5" y="9" width="54" height="37" rx="3"/><path d="M22 55h20M32 46v9M26 19l16 9-16 9z"/></g>
+<text x="713.5" y="298" font-size="29" fill="#162D38" font-weight="720" text-anchor="middle">在线播放</text>
+<text x="713.5" y="332" font-size="25" fill="#465D67" font-weight="460" text-anchor="middle">起初约1000部片</text>
+<text x="713.5" y="361" font-size="25" fill="#465D67" font-weight="460" text-anchor="middle">立刻开始看</text>
+<path d="M456 298 L503 298" fill="none" stroke="#35664F" stroke-width="4.5" stroke-linecap="round" marker-end="url(#arr)"/>
+<path d="M246 436 V464 H480 V482" fill="none" stroke="#35664F" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M714 436 V464 H480 V482" fill="none" stroke="#35664F" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<rect x="102" y="489" width="756" height="132" rx="19" fill="#E5F2E9" stroke="#35664F" stroke-width="2"/>
+<rect x="122" y="518" width="74" height="74" rx="15" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<g transform="translate(132 528) scale(0.84375)" fill="none" stroke="#35664F" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"><path d="M8 7v49h50M16 45l13-14 10 8 16-24M46 15h9v9"/><path d="M16 51v5m15-5v5m15-5v5"/></g>
+<text x="217" y="532.5" font-size="29" fill="#162D38" font-weight="700" text-anchor="start">先试后扩</text>
+<text x="217" y="570.5" font-size="26" fill="#465D67" font-weight="450" text-anchor="start">放进原订阅</text>
+<text x="217" y="601.5" font-size="26" fill="#465D67" font-weight="450" text-anchor="start">看用户是否愿意转移</text>
+<rect x="29" y="687" width="902" height="174" rx="18" fill="#163C46" stroke="none" stroke-width="2"/>
+<rect x="48" y="706" width="5" height="31" rx="2" fill="#BD642B" stroke="none" stroke-width="2"/>
+<text x="66" y="736" font-size="29" fill="#FFFFFF" font-weight="680" text-anchor="start">新服务的一项优势，足以换来真实可检验的使用机会。</text>
+<text x="66" y="776" font-size="23" fill="#D8E9E5" font-weight="450" text-anchor="start">检验：用户观看、留存与内容授权成本是否有利？</text>
+</svg>

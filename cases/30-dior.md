@@ -1,42 +1,15 @@
 # 迪奥｜一套 1947 年的衣服怎样影响后来的设计师？
 
-[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史) · [逐项产品故事](../products/30-dior.md) · [文化与员工发展](#企业文化商业地位与员工发展)
+[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [先读图](#图解开场) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史) · [逐项产品故事](../products/30-dior.md) · [文化与员工发展](#企业文化商业地位与员工发展)
 
-## 公司档案
+## 图解开场
 
-<img src="../logos/dior.svg" alt="Dior 迪奥 单色品牌标志" width="120">
+![怎样让几十年前的设计仍被认出？——传承不是照抄衣服，而是识别哪些结构构成品牌记忆。](../visuals/30-dior.svg)
 
-*单色品牌标志 · [标志来源](https://github.com/simple-icons/simple-icons/blob/develop/icons/dior.svg)。商标归相应权利人所有。*
+- **读图重点：** 传承不是照抄衣服，而是识别哪些结构构成品牌记忆。
+- **带着问题读故事：** 新设计是否兼顾可辨认性与当代穿着需要？
 
-**Dior 迪奥**　｜　**起点：1946 年**　｜　法国｜高级时装、美妆与皮具
-
-克里斯汀·迪奥创办高级时装屋，以设计作品发展成时装、香水、美妆和皮具品牌。
-
-### 主要产品与服务
-
-<img src="https://assets.christiandior.com/is/image/diorprod/M0565OGWHM900_SBG_E01-2?%24r9x10_raw%24=&amp;crop=0%2C0%2C4000%2C5000&amp;hei=2000&amp;scale=1&amp;wid=1850" alt="Lady Dior 手袋（展示版本不一定为首次推出版本）" width="460">
-
-*Lady Dior 手袋（展示版本不一定为首次推出版本） · 品牌官网产品宣传图（外链） · [图片来源](https://www.dior.com/en_us/fashion/products/M0565OGWH_M900)。*
-
-代表产品：Lady Dior 手袋。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
-
-### 关键时间点
-
-- 1946 创立
-- 1947 New Look、Miss Dior
-- 1957 创办人去世
-- 1990 年代 Lady Dior
-- 1999 Saddle 设计
-- 2025 Jonathan Anderson 男装首秀
-- **最新核对节点**：[2026 新创作周期，母集团分部未拆 Dior](https://www.lvmh.com/en/news-lvmh/jonathan-anderson-presents-debut-collection-for-dior-at-mens-summer-2026-show)（2026-12-30 核对）
-
-### 商业亮点
-
-设计档案为后继设计师提供可辨认的造型语言，品牌需在重复与创新之间取得平衡。
-
-*档案与时间点依据：[原有发展路线图](../atlas/30-dior.svg) · [重量级产品成长史](#重量级产品成长史) · [本篇参考资料](#参考资料) · [迪奥回顾新风貌](https://www.dior.com/en_int/one/the-new-look)。*
-
----
+*原创机制示意图。箭头表示本图讨论的关系或选择，不代表已量化的因果。 [资料：大都会艺术博物馆馆藏](https://www.metmuseum.org/art/collection/search/680135) · [放大图](../visuals/30-dior.svg) · [图解阅读索引](../visuals/README.md)。*
 
 ## 案例正文
 
@@ -104,6 +77,42 @@
 博物馆可以把一套经典服装完整保存下来，时装屋却要让人愿意在今天穿出门。若顾客先从香水认识迪奥，几年后仍然能从一件没有标志的外套认出它，设计传统就跨过了品类。反过来，香水畅销也可能只说明香水团队做得好，两种结果需要分开看。
 
 现在你知道为什么开头要把照片涂黑了。商标缝在领子上，走到街对面就看不清了。那条从肩膀拐到裙摆的线，却可能隔着一条街还认得出来。
+
+---
+
+## 公司档案
+
+<img src="../logos/dior.svg" alt="Dior 迪奥 单色品牌标志" width="120">
+
+*单色品牌标志 · [标志来源](https://github.com/simple-icons/simple-icons/blob/develop/icons/dior.svg)。商标归相应权利人所有。*
+
+**Dior 迪奥**　｜　**起点：1946 年**　｜　法国｜高级时装、美妆与皮具
+
+克里斯汀·迪奥创办高级时装屋，以设计作品发展成时装、香水、美妆和皮具品牌。
+
+### 主要产品与服务
+
+<img src="https://assets.christiandior.com/is/image/diorprod/M0565OGWHM900_SBG_E01-2?%24r9x10_raw%24=&amp;crop=0%2C0%2C4000%2C5000&amp;hei=2000&amp;scale=1&amp;wid=1850" alt="Lady Dior 手袋（展示版本不一定为首次推出版本）" width="460">
+
+*Lady Dior 手袋（展示版本不一定为首次推出版本） · 品牌官网产品宣传图（外链） · [图片来源](https://www.dior.com/en_us/fashion/products/M0565OGWH_M900)。*
+
+代表产品：Lady Dior 手袋。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
+
+### 关键时间点
+
+- 1946 创立
+- 1947 New Look、Miss Dior
+- 1957 创办人去世
+- 1990 年代 Lady Dior
+- 1999 Saddle 设计
+- 2025 Jonathan Anderson 男装首秀
+- **最新核对节点**：[2026 新创作周期，母集团分部未拆 Dior](https://www.lvmh.com/en/news-lvmh/jonathan-anderson-presents-debut-collection-for-dior-at-mens-summer-2026-show)（2026-12-30 核对）
+
+### 商业亮点
+
+设计档案为后继设计师提供可辨认的造型语言，品牌需在重复与创新之间取得平衡。
+
+*档案与时间点依据：[原有发展路线图](../atlas/30-dior.svg) · [重量级产品成长史](#重量级产品成长史) · [本篇参考资料](#参考资料) · [迪奥回顾新风貌](https://www.dior.com/en_int/one/the-new-look)。*
 
 ## 重量级产品成长史
 

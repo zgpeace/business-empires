@@ -1,43 +1,15 @@
 # 可口可乐｜近二十万人试过味，为什么新配方只撑了 79 天？
 
-[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史) · [逐项产品故事](../products/41-coke.md) · [文化与员工发展](#企业文化商业地位与员工发展)
+[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [先读图](#图解开场) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史) · [逐项产品故事](../products/41-coke.md) · [文化与员工发展](#企业文化商业地位与员工发展)
 
-## 公司档案
+## 图解开场
 
-<img src="../logos/coke.svg" alt="Coca-Cola 可口可乐 单色品牌标志" width="120">
+![近二十万人试饮，为什么仍会失败？——问“哪杯更好喝”和问“你愿失去旧款吗”不是同一个实验。](../visuals/41-coke.svg)
 
-*单色品牌标志 · [标志来源](https://github.com/simple-icons/simple-icons/blob/develop/icons/cocacola.svg)。商标归相应权利人所有。*
+- **读图重点：** 问“哪杯更好喝”和问“你愿失去旧款吗”不是同一个实验。
+- **带着问题读故事：** 保留真实选项、测试复购和品牌反应。
 
-**Coca-Cola 可口可乐**　｜　**起点：1892 年**　｜　美国｜非酒精饮料与品牌授权
-
-1886 年出现经典饮料配方，1892 年公司成立，通过浓缩液、装瓶伙伴及品牌营销扩大销售。
-
-### 主要产品与服务
-
-<img src="https://www.coca-cola.com/content/dam/onexp/ch/fr/brands/coca-cola/new-packshots-december-2024/transparent_background_cco_pet.png" alt="经典可口可乐（展示版本不一定为首次推出版本）" width="460">
-
-*经典可口可乐（展示版本不一定为首次推出版本） · 品牌官网产品宣传图（外链） · [图片来源](https://www.coca-cola.com/ch/fr/brands/coca-cola)。*
-
-代表产品：经典可口可乐。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
-
-### 关键时间点
-
-- 1886 可口可乐问世
-- 1892 公司成立
-- 1899 装瓶权
-- 1915 轮廓瓶
-- 1985 New Coke 与经典口味回归
-- 2005 Coke Zero
-- 2010—2020 年代 无糖饮品迭代
-- **最新核对节点**：[2026 Q3 无糖产品继续扩量](https://www.coca-colacompany.com/media-center/coca-cola-reports-third-quarter-2026-results)（2026-12-30 核对）
-
-### 商业亮点
-
-品牌识别不仅来自味道，还来自包装、记忆与消费场景；装瓶合作扩大地域覆盖。
-
-*档案与时间点依据：[原有发展路线图](../atlas/41-coke.svg) · [重量级产品成长史](#重量级产品成长史) · [本篇参考资料](#参考资料) · [可口可乐业务报告](https://investors.coca-colacompany.com/_assets/_e651d8ca9b7c4138098b4871af1d3bad/cocacolacompany/db/880/10218/annual_report/2018.pdf#page=9)。*
-
----
+*原创机制示意图。箭头表示本图讨论的关系或选择，不代表已量化的因果。 [资料：可口可乐历史回顾](https://www.coca-colacompany.com/about-us/history/new-coke-the-most-memorable-marketing-blunder-ever) · [放大图](../visuals/41-coke.svg) · [图解阅读索引](../visuals/README.md)。*
 
 ## 案例正文
 
@@ -106,6 +78,43 @@
 新配方之争留下一个可重新检验的问题。一个家庭想减少糖的摄入，又希望保留熟悉的味道，给它一个并排摆放的新选择，与撤下它常买的旧产品，可能带来完全不同的反应。可口可乐要和瓶装水、茶饮料争夺冰柜位置，也得知道新品从谁手里赢来销量。
 
 现在我再请你喝一回。右边那杯你可以带回家，左边那杯明天还摆在老地方。要是你很痛快就答应了，咱们也就明白，上回你舍不得的还有自己下次再选一回的权利。
+
+---
+
+## 公司档案
+
+<img src="../logos/coke.svg" alt="Coca-Cola 可口可乐 单色品牌标志" width="120">
+
+*单色品牌标志 · [标志来源](https://github.com/simple-icons/simple-icons/blob/develop/icons/cocacola.svg)。商标归相应权利人所有。*
+
+**Coca-Cola 可口可乐**　｜　**起点：1892 年**　｜　美国｜非酒精饮料与品牌授权
+
+1886 年出现经典饮料配方，1892 年公司成立，通过浓缩液、装瓶伙伴及品牌营销扩大销售。
+
+### 主要产品与服务
+
+<img src="https://www.coca-cola.com/content/dam/onexp/ch/fr/brands/coca-cola/new-packshots-december-2024/transparent_background_cco_pet.png" alt="经典可口可乐（展示版本不一定为首次推出版本）" width="460">
+
+*经典可口可乐（展示版本不一定为首次推出版本） · 品牌官网产品宣传图（外链） · [图片来源](https://www.coca-cola.com/ch/fr/brands/coca-cola)。*
+
+代表产品：经典可口可乐。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
+
+### 关键时间点
+
+- 1886 可口可乐问世
+- 1892 公司成立
+- 1899 装瓶权
+- 1915 轮廓瓶
+- 1985 New Coke 与经典口味回归
+- 2005 Coke Zero
+- 2010—2020 年代 无糖饮品迭代
+- **最新核对节点**：[2026 Q3 无糖产品继续扩量](https://www.coca-colacompany.com/media-center/coca-cola-reports-third-quarter-2026-results)（2026-12-30 核对）
+
+### 商业亮点
+
+品牌识别不仅来自味道，还来自包装、记忆与消费场景；装瓶合作扩大地域覆盖。
+
+*档案与时间点依据：[原有发展路线图](../atlas/41-coke.svg) · [重量级产品成长史](#重量级产品成长史) · [本篇参考资料](#参考资料) · [可口可乐业务报告](https://investors.coca-colacompany.com/_assets/_e651d8ca9b7c4138098b4871af1d3bad/cocacolacompany/db/880/10218/annual_report/2018.pdf#page=9)。*
 
 ## 重量级产品成长史
 

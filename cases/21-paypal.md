@@ -1,43 +1,15 @@
 # PayPal｜拍卖结束后，卖家为什么愿意用 PayPal？
 
-[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史) · [逐项产品故事](../products/21-paypal.md) · [文化与员工发展](#企业文化商业地位与员工发展)
+[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [先读图](#图解开场) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史) · [逐项产品故事](../products/21-paypal.md) · [文化与员工发展](#企业文化商业地位与员工发展)
 
-## 公司档案
+## 图解开场
 
-<img src="../logos/paypal.svg" alt="PayPal 单色品牌标志" width="120">
+![为什么卖家会替支付工具推广？——市场的每一笔交易都可能成为支付公司的新入口。](../visuals/21-paypal.svg)
 
-*单色品牌标志 · [标志来源](https://github.com/simple-icons/simple-icons/blob/develop/icons/paypal.svg)。商标归相应权利人所有。*
+- **读图重点：** 市场的每一笔交易都可能成为支付公司的新入口。
+- **带着问题读故事：** 欺诈、争议、手续费与结账成功率。
 
-**PayPal**　｜　**起点：1998 年**　｜　美国｜数字钱包、商户收款与支付网络
-
-前身 Confinity 从设备转账切入，与 X.com 合并后服务线上付款，后与 eBay 分拆独立。
-
-### 主要产品与服务
-
-<img src="https://www.paypalobjects.com/digitalassets/c/website/marketing/latam/shared/accept-payments-online/2018_redesign/context/img_omni-checkout_context.png" alt="PayPal 商户收款（展示版本不一定为首次推出版本）" width="460">
-
-*PayPal 商户收款（展示版本不一定为首次推出版本） · 品牌官网产品宣传图（外链） · [图片来源](https://www.paypal.com/pe/webapps/mpp/accept-payments-online?locale.x=en_PE)。*
-
-代表产品：PayPal 商户收款。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
-
-### 关键时间点
-
-- 1998 Confinity
-- 2000 与 X.com 合并
-- 2002 eBay 收购
-- 2013 收购 Braintree
-- 2013 Braintree 带来 Venmo
-- 2015 独立上市
-- 2020 年代 品牌结账和非品牌收单并行
-- **最新核对节点**：[2026 Q3 支付增长与交易利润并看](https://www.sec.gov/Archives/edgar/data/1633917/000163391726000086/pypl3q-26earningsrelease.htm)（2026-12-30 核对）
-
-### 商业亮点
-
-支付信任、买卖双方接入与风险管理形成网络；每笔交易的手续费与欺诈损失都需衡量。
-
-*档案与时间点依据：[原有发展路线图](../atlas/21-paypal.svg) · [重量级产品成长史](#重量级产品成长史) · [本篇参考资料](#参考资料) · [Braintree 支付文档](https://developer.paypal.com/braintree/articles/guides/payment-methods/venmo)。*
-
----
+*原创机制示意图。箭头表示本图讨论的关系或选择，不代表已量化的因果。 [资料：eBay 2002 年报](https://www.sec.gov/Archives/edgar/vprr/0305/03058981.pdf#page=7) · [放大图](../visuals/21-paypal.svg) · [图解阅读索引](../visuals/README.md)。*
 
 ## 案例正文
 
@@ -105,6 +77,43 @@ eBay 的 2002 年年报显示，PayPal 当年末的交易主要来自小商户�
 当手机钱包已经存好地址和银行卡，少打几行字带来的优势就会缩小。PayPal 在陌生网站上的价值，可能更多来自买家遇到争议时知道找谁。让老顾客和第一次到店的顾客分别选择支付方式，就能看出商家付出的手续费究竟买到了额外信任，还是给熟客多提供了一个按钮。
 
 回到拍卖结束的那一秒。得标的人可能几年才买一次相机，收钱的人明天却还会把付款办法再写一遍。PayPal 只消让这个卖家一直肯写自己的名字，明天就又能认识一批陌生人。
+
+---
+
+## 公司档案
+
+<img src="../logos/paypal.svg" alt="PayPal 单色品牌标志" width="120">
+
+*单色品牌标志 · [标志来源](https://github.com/simple-icons/simple-icons/blob/develop/icons/paypal.svg)。商标归相应权利人所有。*
+
+**PayPal**　｜　**起点：1998 年**　｜　美国｜数字钱包、商户收款与支付网络
+
+前身 Confinity 从设备转账切入，与 X.com 合并后服务线上付款，后与 eBay 分拆独立。
+
+### 主要产品与服务
+
+<img src="https://www.paypalobjects.com/digitalassets/c/website/marketing/latam/shared/accept-payments-online/2018_redesign/context/img_omni-checkout_context.png" alt="PayPal 商户收款（展示版本不一定为首次推出版本）" width="460">
+
+*PayPal 商户收款（展示版本不一定为首次推出版本） · 品牌官网产品宣传图（外链） · [图片来源](https://www.paypal.com/pe/webapps/mpp/accept-payments-online?locale.x=en_PE)。*
+
+代表产品：PayPal 商户收款。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
+
+### 关键时间点
+
+- 1998 Confinity
+- 2000 与 X.com 合并
+- 2002 eBay 收购
+- 2013 收购 Braintree
+- 2013 Braintree 带来 Venmo
+- 2015 独立上市
+- 2020 年代 品牌结账和非品牌收单并行
+- **最新核对节点**：[2026 Q3 支付增长与交易利润并看](https://www.sec.gov/Archives/edgar/data/1633917/000163391726000086/pypl3q-26earningsrelease.htm)（2026-12-30 核对）
+
+### 商业亮点
+
+支付信任、买卖双方接入与风险管理形成网络；每笔交易的手续费与欺诈损失都需衡量。
+
+*档案与时间点依据：[原有发展路线图](../atlas/21-paypal.svg) · [重量级产品成长史](#重量级产品成长史) · [本篇参考资料](#参考资料) · [Braintree 支付文档](https://developer.paypal.com/braintree/articles/guides/payment-methods/venmo)。*
 
 ## 重量级产品成长史
 

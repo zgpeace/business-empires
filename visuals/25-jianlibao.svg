@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 890" width="960" height="890" role="img" aria-labelledby="title desc" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><title id="title">一罐饮料怎样搭上奥运会？</title><desc id="desc">1984 年｜产品、体育场景、零售。产品研发：找到运动饮品配方 ， 做出可量产产品；体育舞台：赶上体育代表团 ， 让观众看到；零售冰柜：能买到、愿再买 ， 才是长期生意。奥运曝光可以打开市场，却不能代替日常复购。 检验：赛事后实际铺货与复购量。</desc><defs><marker id="arr" viewBox="0 0 10 10" refX="8.7" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#5B537A"/></marker><marker id="arrStart" viewBox="0 0 10 10" refX="1.3" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M10 0 0 5 10 10z" fill="#5B537A"/></marker></defs>
+<rect x="1" y="1" width="958" height="888" rx="24" fill="#F8FAF8" stroke="#D3DFDC" stroke-width="2"/>
+<rect x="30" y="29" width="7" height="104" rx="3" fill="#5B537A" stroke="none" stroke-width="2"/>
+<text x="54" y="71" font-size="40" fill="#162D38" font-weight="760" text-anchor="start">一罐饮料怎样搭上奥运会？</text>
+<text x="55" y="112" font-size="23" fill="#5B537A" font-weight="650" text-anchor="start">1984 年｜产品、体育场景、零售</text>
+<rect x="46" y="153" width="868" height="130" rx="19" fill="#FFFFFF" stroke="#B6C7C9" stroke-width="2"/>
+<rect x="66" y="181" width="74" height="74" rx="15" fill="#F0EDF6" stroke="none" stroke-width="2"/>
+<g transform="translate(76 191) scale(0.84375)" fill="none" stroke="#5B537A" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"><path d="M24 6h16M27 6v20L10 53q-3 5 4 5h36q7 0 4-5L37 26V6M19 42h26"/><circle cx="28" cy="48" r="2"/><circle cx="39" cy="51" r="2"/></g>
+<text x="161" y="195.5" font-size="29" fill="#162D38" font-weight="700" text-anchor="start">产品研发</text>
+<text x="161" y="233.5" font-size="26" fill="#465D67" font-weight="450" text-anchor="start">找到运动饮品配方</text>
+<text x="161" y="264.5" font-size="26" fill="#465D67" font-weight="450" text-anchor="start">做出可量产产品</text>
+<rect x="46" y="324" width="868" height="130" rx="19" fill="#F0EDF6" stroke="#5B537A" stroke-width="2"/>
+<rect x="66" y="352" width="74" height="74" rx="15" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<g transform="translate(76 362) scale(0.84375)" fill="none" stroke="#5B537A" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"><path d="m16 5 10 22m22-22L38 27M16 5h12l4 14L36 5h12"/><circle cx="32" cy="42" r="18"/><path d="m32 31 3 7 8 1-6 5 2 7-7-4-7 4 2-7-6-5 8-1z"/></g>
+<text x="161" y="366.5" font-size="29" fill="#162D38" font-weight="700" text-anchor="start">体育舞台</text>
+<text x="161" y="404.5" font-size="26" fill="#465D67" font-weight="450" text-anchor="start">赶上体育代表团</text>
+<text x="161" y="435.5" font-size="26" fill="#465D67" font-weight="450" text-anchor="start">让观众看到</text>
+<rect x="46" y="495" width="868" height="130" rx="19" fill="#FFFFFF" stroke="#B6C7C9" stroke-width="2"/>
+<rect x="66" y="523" width="74" height="74" rx="15" fill="#F0EDF6" stroke="none" stroke-width="2"/>
+<g transform="translate(76 533) scale(0.84375)" fill="none" stroke="#5B537A" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"><path d="M8 25h48v32H8zM5 25l5-15h44l5 15M22 25V10m20 15V10M26 57V36h16v21M13 34h8v10h-8z"/></g>
+<text x="161" y="537.5" font-size="29" fill="#162D38" font-weight="700" text-anchor="start">零售冰柜</text>
+<text x="161" y="575.5" font-size="26" fill="#465D67" font-weight="450" text-anchor="start">能买到、愿再买</text>
+<text x="161" y="606.5" font-size="26" fill="#465D67" font-weight="450" text-anchor="start">才是长期生意</text>
+<path d="M480 288 L480 316" fill="none" stroke="#5B537A" stroke-width="4.5" stroke-linecap="round" marker-end="url(#arr)"/>
+<path d="M480 459 L480 487" fill="none" stroke="#5B537A" stroke-width="4.5" stroke-linecap="round" marker-end="url(#arr)"/>
+<rect x="29" y="687" width="902" height="174" rx="18" fill="#163C46" stroke="none" stroke-width="2"/>
+<rect x="48" y="706" width="5" height="31" rx="2" fill="#C98541" stroke="none" stroke-width="2"/>
+<text x="66" y="736" font-size="29" fill="#FFFFFF" font-weight="680" text-anchor="start">奥运曝光可以打开市场，却不能代替日常复购。</text>
+<text x="66" y="776" font-size="23" fill="#D8E9E5" font-weight="450" text-anchor="start">检验：赛事后实际铺货与复购量。</text>
+</svg>

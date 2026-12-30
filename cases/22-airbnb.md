@@ -1,42 +1,15 @@
 # Airbnb｜为什么第一批房客愿意睡在陌生人家里？
 
-[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史) · [逐项产品故事](../products/22-airbnb.md) · [文化与员工发展](#企业文化商业地位与员工发展)
+[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [先读图](#图解开场) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史) · [逐项产品故事](../products/22-airbnb.md) · [文化与员工发展](#企业文化商业地位与员工发展)
 
-## 公司档案
+## 图解开场
 
-<img src="../logos/airbnb.svg" alt="Airbnb 单色品牌标志" width="120">
+![一间空房，怎样变成可预订商品？——供给很多和供给可信，是两件不同的事。](../visuals/22-airbnb.svg)
 
-*单色品牌标志 · [标志来源](https://github.com/simple-icons/simple-icons/blob/develop/icons/airbnb.svg)。商标归相应权利人所有。*
+- **读图重点：** 供给很多和供给可信，是两件不同的事。
+- **带着问题读故事：** 预订完成率、真实体验、安全与房东留存。
 
-**Airbnb**　｜　**起点：2008 年**　｜　美国｜短租住宿及体验服务
-
-布莱恩·切斯基、乔·格比亚、内森·布莱查斯克将陌生人间的住宿匹配做成在线平台。
-
-### 主要产品与服务
-
-<img src="https://a0.muscache.com/im/pictures/canvas/Canvas-1746043814383/original/da7ddaf6-95f4-413e-94ca-258d2176628f.jpeg" alt="Airbnb Experiences（展示版本不一定为首次推出版本）" width="460">
-
-*Airbnb Experiences（展示版本不一定为首次推出版本） · 品牌官网产品宣传图（外链） · [图片来源](https://www.airbnb.com.au/host/experiences)。*
-
-代表产品：Airbnb Experiences。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
-
-### 关键时间点
-
-- 2007 首次出租气垫床
-- 2008 公司成立
-- 2009 加入 YC
-- 2016 Experiences
-- 2020 上市
-- 2025 推出新版服务及体验
-- **最新核对节点**：[2026 Q3 住宿与旅行服务继续成长](https://news.airbnb.com/airbnb-q3-2026-financial-results)（2026-12-30 核对）
-
-### 商业亮点
-
-照片、评价、支付和保障有助于降低双方信息不对称；供应仍受当地合规和房东意愿影响。
-
-*档案与时间点依据：[原有发展路线图](../atlas/22-airbnb.svg) · [重量级产品成长史](#重量级产品成长史) · [本篇参考资料](#参考资料)。*
-
----
+*原创机制示意图。箭头表示本图讨论的关系或选择，不代表已量化的因果。 [资料：Airbnb 第一批住客回顾](https://news.airbnb.com/airbnb-celebrates-half-a-billion-guest-arrivals) · [放大图](../visuals/22-airbnb.svg) · [图解阅读索引](../visuals/README.md)。*
 
 ## 案例正文
 
@@ -108,6 +81,42 @@ Airbnb 的故事从两位设计师家里多出来的地板空间开始。2007 �
 一间公寓可以同时出现在 Airbnb 和其他订房网站。日历同步越方便，独家房源就越难守住。客人在凌晨发现门锁打不开时，哪家平台找得到房东、调得到替代住处，可能决定下一趟旅行从哪里开始搜索。比较同一房源的总价时，也值得比较出了问题谁负责安顿客人。
 
 房东后来就算买了更好的相机，最值得留着的恐怕还是那几封没订成房的来信。客人在哪一句之后不再回信，常常就指出了下一次该改的地方。
+
+---
+
+## 公司档案
+
+<img src="../logos/airbnb.svg" alt="Airbnb 单色品牌标志" width="120">
+
+*单色品牌标志 · [标志来源](https://github.com/simple-icons/simple-icons/blob/develop/icons/airbnb.svg)。商标归相应权利人所有。*
+
+**Airbnb**　｜　**起点：2008 年**　｜　美国｜短租住宿及体验服务
+
+布莱恩·切斯基、乔·格比亚、内森·布莱查斯克将陌生人间的住宿匹配做成在线平台。
+
+### 主要产品与服务
+
+<img src="https://a0.muscache.com/im/pictures/canvas/Canvas-1746043814383/original/da7ddaf6-95f4-413e-94ca-258d2176628f.jpeg" alt="Airbnb Experiences（展示版本不一定为首次推出版本）" width="460">
+
+*Airbnb Experiences（展示版本不一定为首次推出版本） · 品牌官网产品宣传图（外链） · [图片来源](https://www.airbnb.com.au/host/experiences)。*
+
+代表产品：Airbnb Experiences。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
+
+### 关键时间点
+
+- 2007 首次出租气垫床
+- 2008 公司成立
+- 2009 加入 YC
+- 2016 Experiences
+- 2020 上市
+- 2025 推出新版服务及体验
+- **最新核对节点**：[2026 Q3 住宿与旅行服务继续成长](https://news.airbnb.com/airbnb-q3-2026-financial-results)（2026-12-30 核对）
+
+### 商业亮点
+
+照片、评价、支付和保障有助于降低双方信息不对称；供应仍受当地合规和房东意愿影响。
+
+*档案与时间点依据：[原有发展路线图](../atlas/22-airbnb.svg) · [重量级产品成长史](#重量级产品成长史) · [本篇参考资料](#参考资料)。*
 
 ## 重量级产品成长史
 

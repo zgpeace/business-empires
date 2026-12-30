@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 700" width="960" height="700" role="img" aria-labelledby="title desc" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><title id="title">同一个加盟合同，生意差时租金变重</title><desc id="desc">月销售额100万元租金8万（8%）；月销售额50万元租金6万（12%）。非麦当劳真实合同。</desc><defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 10 5 0 10z" fill="#1D5A78"/></marker></defs>
+<rect x="1" y="1" width="958" height="698" rx="22" fill="#F8FAF8" stroke="#D3DFDC" stroke-width="2"/>
+<rect x="30" y="30" width="7" height="89" rx="3" fill="#1D5A78" stroke="none" stroke-width="2"/>
+<text x="54" y="73" font-size="36" fill="#162D38" font-weight="750" text-anchor="start">同一个加盟合同，生意差时租金变重</text>
+<text x="55" y="112" font-size="23" fill="#1D5A78" font-weight="600" text-anchor="start">演算例：租金=较高者（销售额×8%，最低6万元）</text>
+<text x="58" y="235" font-size="28" fill="#162D38" font-weight="650" text-anchor="start">销售 100万</text>
+<rect x="210" y="206" width="680" height="63" rx="8" fill="#D5DFDD" stroke="none" stroke-width="2"/>
+<rect x="210" y="206" width="54.4" height="63" rx="7" fill="#D77C3F" stroke="none" stroke-width="2"/>
+<text x="280.4" y="247" font-size="27" fill="#162D38" font-weight="700" text-anchor="start">租金 8万</text>
+<text x="891" y="190" font-size="40" fill="#D77C3F" font-weight="750" text-anchor="end">8%</text>
+<text x="891" y="305" font-size="23" fill="#465D67" font-weight="500" text-anchor="end">占销售额</text>
+<text x="58" y="390" font-size="28" fill="#162D38" font-weight="650" text-anchor="start">销售 50万</text>
+<rect x="210" y="361" width="340" height="63" rx="8" fill="#D5DFDD" stroke="none" stroke-width="2"/>
+<rect x="210" y="361" width="40.8" height="63" rx="7" fill="#D77C3F" stroke="none" stroke-width="2"/>
+<text x="266.8" y="402" font-size="27" fill="#162D38" font-weight="700" text-anchor="start">租金 6万</text>
+<text x="891" y="345" font-size="40" fill="#D77C3F" font-weight="750" text-anchor="end">12%</text>
+<text x="891" y="460" font-size="23" fill="#465D67" font-weight="500" text-anchor="end">占销售额</text>
+<rect x="29" y="583" width="902" height="88" rx="18" fill="#163C46" stroke="none" stroke-width="2"/>
+<text x="52" y="619" font-size="27" fill="#FFF" font-weight="670" text-anchor="start">最低租金生效：销售下滑时租金占比上升。</text>
+<text x="52" y="650" font-size="23" fill="#D8E9E5" font-weight="450" text-anchor="start">假设合同，仅用于理解机制，并非麦当劳真实费率。</text>
+</svg>

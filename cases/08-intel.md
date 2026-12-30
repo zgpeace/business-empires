@@ -1,43 +1,15 @@
 # 英特尔｜电脑里的零件怎么有了自己的品牌？
 
-[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史) · [逐项产品故事](../products/08-intel.md) · [文化与员工发展](#企业文化商业地位与员工发展)
+[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [先读图](#图解开场) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史) · [逐项产品故事](../products/08-intel.md) · [文化与员工发展](#企业文化商业地位与员工发展)
 
-## 公司档案
+## 图解开场
 
-<img src="../logos/intel.svg" alt="Intel 英特尔 单色品牌标志" width="120">
+![为什么零件也要做消费品牌？——从只影响工程师的规格选择，到影响顾客进店前的选择。](../visuals/08-intel.svg)
 
-*单色品牌标志 · [标志来源](https://github.com/simple-icons/simple-icons/blob/develop/icons/intel.svg)。商标归相应权利人所有。*
+- **读图重点：** 从只影响工程师的规格选择，到影响顾客进店前的选择。
+- **带着问题读故事：** 品牌投入能否提高实际需求，而非只抬高宣传费？
 
-**Intel 英特尔**　｜　**起点：1968 年**　｜　美国｜处理器、半导体与制造
-
-罗伯特·诺伊斯、戈登·摩尔创办半导体公司，从存储器转向微处理器，并在个人电脑与服务器生态中发展。
-
-### 主要产品与服务
-
-<img src="../photos/intel.jpg" alt="386 与 387 芯片（历史产品；非当代 Core）" width="460">
-
-*386 与 387 芯片（历史产品；非当代 Core） · 已授权档案／产品照片 · [图片来源](../credits.md)。*
-
-代表产品：Intel Core 处理器。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
-
-### 关键时间点
-
-- 1971 4004
-- 1978 8086
-- 1985 386
-- 1990—2000 年代 Xeon 服务器处理器
-- 1991 Intel Inside
-- 1993 Pentium
-- 2021 IDM 2.0
-- **最新核对节点**：[2026 Q3 CPU 与制造转型继续](https://www.intc.com/news-events/press-releases/detail/1786/intel-reports-third-quarter-2026-financial-results)（2026-12-30 核对）
-
-### 商业亮点
-
-指令集兼容、软件生态与整机渠道让芯片成为用户可辨认的品牌；制造和产品路线需要同步迭代。
-
-*档案与时间点依据：[原有发展路线图](../atlas/08-intel.svg) · [重量级产品成长史](#重量级产品成长史) · [本篇参考资料](#参考资料) · [英特尔芯片时间线](https://www.intel.com/content/dam/www/public/us/en/documents/corporate-information/history-intel-chips-timeline-poster.pdf#page=1)。*
-
----
+*原创机制示意图。箭头表示本图讨论的关系或选择，不代表已量化的因果。 [资料：Intel Inside 档案](https://timeline.intel.com/1991/inside-intel-inside) · [放大图](../visuals/08-intel.svg) · [图解阅读索引](../visuals/README.md)。*
 
 ## 案例正文
 
@@ -124,6 +96,43 @@ flowchart LR
 一家芯片公司可以在产品市场与英特尔竞争，同时考虑请它代工。此时工程团队还会追问，产能吃紧时谁先交货，设计资料怎样隔离，下一代工艺延期由谁承担损失。与台积电竞争时，能让客户提前几年放心押上研发预算的合作记录，和晶体管性能同样值得观察。
 
 下回再看见那张贴纸，不妨想想冰箱。要是你能在商场里亲耳听出两台冰箱哪台更安静，认准压缩机牌子的必要就小了。零件厂花钱教会你的那条挑选办法，得赶在你找到更方便的办法以前才管用。
+
+---
+
+## 公司档案
+
+<img src="../logos/intel.svg" alt="Intel 英特尔 单色品牌标志" width="120">
+
+*单色品牌标志 · [标志来源](https://github.com/simple-icons/simple-icons/blob/develop/icons/intel.svg)。商标归相应权利人所有。*
+
+**Intel 英特尔**　｜　**起点：1968 年**　｜　美国｜处理器、半导体与制造
+
+罗伯特·诺伊斯、戈登·摩尔创办半导体公司，从存储器转向微处理器，并在个人电脑与服务器生态中发展。
+
+### 主要产品与服务
+
+<img src="../photos/intel.jpg" alt="386 与 387 芯片（历史产品；非当代 Core）" width="460">
+
+*386 与 387 芯片（历史产品；非当代 Core） · 已授权档案／产品照片 · [图片来源](../credits.md)。*
+
+代表产品：Intel Core 处理器。 完整产品组合及同期竞争对手参见下文[拳头产品与竞争对手](#拳头产品与竞争对手)。
+
+### 关键时间点
+
+- 1971 4004
+- 1978 8086
+- 1985 386
+- 1990—2000 年代 Xeon 服务器处理器
+- 1991 Intel Inside
+- 1993 Pentium
+- 2021 IDM 2.0
+- **最新核对节点**：[2026 Q3 CPU 与制造转型继续](https://www.intc.com/news-events/press-releases/detail/1786/intel-reports-third-quarter-2026-financial-results)（2026-12-30 核对）
+
+### 商业亮点
+
+指令集兼容、软件生态与整机渠道让芯片成为用户可辨认的品牌；制造和产品路线需要同步迭代。
+
+*档案与时间点依据：[原有发展路线图](../atlas/08-intel.svg) · [重量级产品成长史](#重量级产品成长史) · [本篇参考资料](#参考资料) · [英特尔芯片时间线](https://www.intel.com/content/dam/www/public/us/en/documents/corporate-information/history-intel-chips-timeline-poster.pdf#page=1)。*
 
 ## 重量级产品成长史
 
