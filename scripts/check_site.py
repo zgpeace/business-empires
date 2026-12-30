@@ -35,7 +35,7 @@ def check_path(url):
             cache[path] = reader.ids
         assert unquote(u.fragment) in cache[path], url
 
-for name in ["index.html", ".nojekyll", "assets/app.js", "assets/article.js", "assets/styles.css"]:
+for name in ["index.html", ".nojekyll", "assets/app.js", "assets/article.js", "assets/styles.css", "assets/theme.js"]:
     check_path(name)
 
 assert len(data["companies"]) >= 55 and len(data["products"]) >= 335

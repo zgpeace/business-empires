@@ -31,11 +31,22 @@ try:
         isolate(page)
         errors = []
         page.on("pageerror", lambda e: errors.append(str(e)))
+        page.emulate_media(color_scheme="light")
         page.goto(base)
         expect(page.locator(".hero")).to_be_visible()
+        expect(page.locator("#theme")).to_have_attribute("aria-label","切换深色模式")
+        page.locator("#theme").click()
+        expect(page.locator("html")).to_have_class("night")
+        assert page.evaluate("localStorage.getItem('zgpeace.home.theme')") == "dark"
+        expect(page.locator(".home-link")).to_have_attribute("href","https://zgpeace.github.io/")
         page.goto(base + "#companies")
         page.locator("#company-q").fill("AWS")
         expect(page.locator("#cards")).to_contain_text("Amazon")
+        expect(page.locator("#cards .company-illustration").first).to_be_visible()
+        page.locator("#clear-company").click()
+        expect(page.locator("#company-q")).to_have_value("")
+        expect(page.locator("#results")).to_contain_text("55")
+        page.locator("#company-q").fill("AWS")
         page.locator("#cards a[href='#company/01-amazon']").first.click()
         expect(page.locator("h1")).to_contain_text("Amazon")
         page.goto(base + "#products/01-amazon")
@@ -43,6 +54,9 @@ try:
         expect(page.locator("#cards")).to_contain_text("AWS Lambda")
         page.locator("#cards a[href='products/01-amazon.html#p08']").first.click()
         expect(page.locator("a[name='p08']")).to_be_attached()
+        expect(page.locator("html")).to_have_class("night")
+        page.locator("#theme").click()
+        expect(page.locator("#theme")).to_have_attribute("aria-label","切换深色模式")
         page.locator("#mark-read").click()
         page.goto(base + "#gallery")
         page.locator("#gallery-company").select_option("01-amazon")
@@ -86,7 +100,7 @@ try:
             assert mobile.evaluate("document.documentElement.scrollWidth <= innerWidth + 1"), route
         assert not errors, errors
         browser.close()
-    print("PASS: desktop and mobile browser interactions, 8 mobile views, local SMART export and persistence.")
+    print("PASS: desktop and mobile browser interactions, 8 mobile views, theme sharing and catalogue reset, local SMART export and persistence.")
 finally:
     server.shutdown()
     server.server_close()
