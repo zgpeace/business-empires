@@ -1,1 +1,61 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 793" role="img" aria-labelledby="title desc"><title id="title">宾夕法尼亚铁路 Pennsylvania Railroad发展路线</title><desc id="desc">1846 PRR注册；1900 前后连接纽约工程启动；1910 原Penn Station开通；1930年代 GG1电力机车；1968 PRR并入Penn Central；1970 Penn Central破产；1976 Conrail开始运营</desc><defs><linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#f6faff"/><stop offset="1" stop-color="#e6eff6"/></linearGradient><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0 0L9 3L0 6Z" fill="#257b91"/></marker></defs><rect width="1200" height="793" rx="32" fill="url(#bg)"/><g font-family="-apple-system,BlinkMacSystemFont,'Noto Sans CJK SC','Microsoft YaHei',sans-serif"><text x="48" y="56" font-size="20" font-weight="700" fill="#276779"><tspan x="48" dy="0">PRR · 发展路线</tspan></text><text x="48" y="109" font-size="34" font-weight="750" fill="#122b40"><tspan x="48" dy="0">从创立到最近可核实节点</tspan></text><rect x="48" y="153" width="526" height="124" rx="20" fill="#fff" stroke="#d2e1e9" stroke-width="1.5"/><text x="66" y="189" font-size="24" font-weight="750" fill="#1b7187"><tspan x="66" dy="0">1846</tspan></text><text x="66" y="230" font-size="22" font-weight="540" fill="#203b4e"><tspan x="66" dy="0">PRR注册</tspan></text><path d="M580 216h25" stroke="#257b91" stroke-width="3" marker-end="url(#arrow)"/><rect x="616" y="153" width="526" height="124" rx="20" fill="#fff" stroke="#d2e1e9" stroke-width="1.5"/><text x="634" y="189" font-size="24" font-weight="750" fill="#1b7187"><tspan x="634" dy="0">1900</tspan></text><text x="634" y="230" font-size="22" font-weight="540" fill="#203b4e"><tspan x="634" dy="0">前后连接纽约工程启动</tspan></text><path d="M879 278v15" stroke="#257b91" stroke-width="3" marker-end="url(#arrow)"/><rect x="48" y="305" width="526" height="124" rx="20" fill="#fff" stroke="#d2e1e9" stroke-width="1.5"/><text x="66" y="341" font-size="24" font-weight="750" fill="#1b7187"><tspan x="66" dy="0">1910</tspan></text><text x="66" y="382" font-size="22" font-weight="540" fill="#203b4e"><tspan x="66" dy="0">原Penn Station开通</tspan></text><path d="M580 368h25" stroke="#257b91" stroke-width="3" marker-end="url(#arrow)"/><rect x="616" y="305" width="526" height="124" rx="20" fill="#fff" stroke="#d2e1e9" stroke-width="1.5"/><text x="634" y="341" font-size="24" font-weight="750" fill="#1b7187"><tspan x="634" dy="0">1930年代</tspan></text><text x="634" y="382" font-size="22" font-weight="540" fill="#203b4e"><tspan x="634" dy="0">GG1电力机车</tspan></text><path d="M879 430v15" stroke="#257b91" stroke-width="3" marker-end="url(#arrow)"/><rect x="48" y="457" width="526" height="124" rx="20" fill="#fff" stroke="#d2e1e9" stroke-width="1.5"/><text x="66" y="493" font-size="24" font-weight="750" fill="#1b7187"><tspan x="66" dy="0">1968</tspan></text><text x="66" y="534" font-size="22" font-weight="540" fill="#203b4e"><tspan x="66" dy="0">PRR并入Penn Central</tspan></text><path d="M580 520h25" stroke="#257b91" stroke-width="3" marker-end="url(#arrow)"/><rect x="616" y="457" width="526" height="124" rx="20" fill="#fff" stroke="#d2e1e9" stroke-width="1.5"/><text x="634" y="493" font-size="24" font-weight="750" fill="#1b7187"><tspan x="634" dy="0">1970</tspan></text><text x="634" y="534" font-size="22" font-weight="540" fill="#203b4e"><tspan x="634" dy="0">Penn Central破产</tspan></text><path d="M879 582v15" stroke="#257b91" stroke-width="3" marker-end="url(#arrow)"/><rect x="48" y="609" width="526" height="124" rx="20" fill="#e0f2e7" stroke="#d2e1e9" stroke-width="1.5"/><text x="66" y="645" font-size="24" font-weight="750" fill="#1b7187"><tspan x="66" dy="0">1976</tspan></text><text x="66" y="686" font-size="22" font-weight="540" fill="#203b4e"><tspan x="66" dy="0">Conrail开始运营</tspan></text><text x="48" y="779" font-size="16" font-weight="450" fill="#52677a"><tspan x="48" dy="0">按节点先后阅读 · 图中间距不是实际年份比例 · 当前继承业务需按不同法人核对</tspan></text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="906" viewBox="0 0 1160 906" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>宾夕法尼亚铁路 Pennsylvania Railroad · 线路、枢纽与运输服务组成的铁路网络</title>
+<rect x="0" y="0" width="1160" height="906" fill="#f6f3e9" rx="0"/>
+<rect x="0" y="0" width="1160" height="163" fill="#102f39" rx="0"/>
+<path transform="translate(47 32)" d="M3 10h26v24H3Z M29 19h9l7 9v6H29 M16 37a5 5 0 1 1-10 0 5 5 0 1 1 10 0 M42 37a5 5 0 1 1-10 0 5 5 0 1 1 10 0" fill="none" stroke="#ffd07a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="114" y="65" fill="#fffdf6" font-size="21" font-weight="700">宾夕法尼亚铁路 Pennsylvania Railroad</text>
+<text x="114" y="119" fill="#a8dbd0" font-size="27" font-weight="500">线路、枢纽与运输服务组成的铁路网络</text>
+<text x="830" y="64" fill="#ffd07a" font-size="23" font-weight="600">图解商业帝国   /   63</text>
+<text x="830" y="119" fill="#fffdf6" font-size="28" font-weight="600">出行与交付</text>
+<rect x="0" y="163" width="1160" height="92" fill="#f8e6bf" rx="0"/>
+<text x="48" y="220" fill="#7a4418" font-size="25" font-weight="700">市场缺口</text>
+<text x="211" y="221" fill="#102f39" font-size="30" font-weight="650">铁路公司怎样成为全国性基础设施帝国，又为何破产？</text>
+<rect x="195" y="309" width="4" height="528" fill="#287349" rx="0"/>
+<circle cx="197" cy="309" r="15" fill="#287349"/>
+<circle cx="197" cy="309" r="7" fill="#fffdf6"/>
+<text x="36" y="318" fill="#287349" font-size="25" font-weight="700">1846</text>
+<text x="243" y="319" fill="#102f39" font-size="29" font-weight="700">PRR注册</text>
+<text x="656" y="319" fill="#287349" font-size="31" font-weight="600">→</text>
+<text x="709" y="318" fill="#455e65" font-size="27" font-weight="500">核心铁路建设</text>
+<rect x="239" y="353" width="870" height="1" fill="#cccfc6" rx="0"/>
+<circle cx="197" cy="397" r="15" fill="#287349"/>
+<circle cx="197" cy="397" r="7" fill="#fffdf6"/>
+<text x="36" y="406" fill="#287349" font-size="25" font-weight="700">1900</text>
+<text x="243" y="407" fill="#102f39" font-size="29" font-weight="700">前后连接纽约工程启动</text>
+<text x="656" y="407" fill="#287349" font-size="31" font-weight="600">→</text>
+<text x="709" y="406" fill="#455e65" font-size="27" font-weight="500">连接城市</text>
+<rect x="239" y="441" width="870" height="1" fill="#cccfc6" rx="0"/>
+<circle cx="197" cy="485" r="15" fill="#287349"/>
+<circle cx="197" cy="485" r="7" fill="#fffdf6"/>
+<text x="36" y="494" fill="#287349" font-size="25" font-weight="700">1910</text>
+<text x="243" y="495" fill="#102f39" font-size="29" font-weight="700">原Penn Station开通</text>
+<text x="656" y="495" fill="#287349" font-size="31" font-weight="600">→</text>
+<text x="709" y="494" fill="#455e65" font-size="27" font-weight="500">跨河直达纽约</text>
+<rect x="239" y="529" width="870" height="1" fill="#cccfc6" rx="0"/>
+<circle cx="197" cy="573" r="15" fill="#287349"/>
+<circle cx="197" cy="573" r="7" fill="#fffdf6"/>
+<text x="36" y="582" fill="#287349" font-size="25" font-weight="700">1930年代</text>
+<text x="243" y="583" fill="#102f39" font-size="29" font-weight="700">GG1电力机车</text>
+<text x="656" y="583" fill="#287349" font-size="31" font-weight="600">→</text>
+<text x="709" y="582" fill="#455e65" font-size="27" font-weight="500">干线电气化</text>
+<rect x="239" y="617" width="870" height="1" fill="#cccfc6" rx="0"/>
+<circle cx="197" cy="661" r="15" fill="#287349"/>
+<circle cx="197" cy="661" r="7" fill="#fffdf6"/>
+<text x="36" y="670" fill="#287349" font-size="25" font-weight="700">1968</text>
+<text x="243" y="671" fill="#102f39" font-size="29" font-weight="700">PRR并入Penn Central</text>
+<text x="656" y="671" fill="#287349" font-size="31" font-weight="600">→</text>
+<text x="709" y="670" fill="#455e65" font-size="27" font-weight="500">原PRR停止独立经营</text>
+<rect x="239" y="705" width="870" height="1" fill="#cccfc6" rx="0"/>
+<circle cx="197" cy="749" r="15" fill="#287349"/>
+<circle cx="197" cy="749" r="7" fill="#fffdf6"/>
+<text x="36" y="758" fill="#287349" font-size="25" font-weight="700">1970</text>
+<text x="243" y="759" fill="#102f39" font-size="29" font-weight="700">Penn Central破产</text>
+<text x="656" y="759" fill="#287349" font-size="31" font-weight="600">→</text>
+<text x="709" y="758" fill="#455e65" font-size="27" font-weight="500">重组压力</text>
+<rect x="239" y="793" width="870" height="1" fill="#cccfc6" rx="0"/>
+<circle cx="197" cy="837" r="15" fill="#287349"/>
+<text x="36" y="846" fill="#287349" font-size="25" font-weight="700">1976</text>
+<text x="243" y="847" fill="#102f39" font-size="29" font-weight="700">Conrail开始运营</text>
+<text x="656" y="847" fill="#287349" font-size="31" font-weight="600">→</text>
+<text x="709" y="846" fill="#455e65" font-size="27" font-weight="500">继承网络重新经营</text>
+<rect x="0" y="896" width="1160" height="10" fill="#287349" rx="0"/>
+</svg>

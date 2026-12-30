@@ -72,13 +72,18 @@ for i,p in enumerate(files,1):
   label(709,y+9,effect,27,muted,500,426)
  rect(0,height-10,1160,10,c)
  save(p.stem+'.svg')
-start(1360,1930,'图解商业帝国 · 五十五家公司的商业全景')
+# Make each pair of panels tall enough for the most populated category.
+counts=[sum(e[0]==j for e in entries) for j in range(len(groups))]
+panel_heights=[max(407, 142+max(counts[j:j+2])*43) for j in range(0,len(groups),2)]
+map_height=203+sum(h+18 for h in panel_heights)+38
+start(1360,map_height,f'图解商业帝国 · {len(entries)}家公司的商业全景')
 rect(0,0,1360,171,ink)
 label(53,82,'商业全景图',54,white,700)
 label(55,133,'一家公司，靠解决哪一个问题占住位置？',28,'#a8dbd0')
-label(999,84,'55 家  /  8 个视角',32,gold,650)
+label(999,84,f'{len(entries)} 家  /  8 个视角',32,gold,650)
 label(999,132,'编号对应全书目录',24,white)
-md=['# 商业全景图','[进入图解阅读室：55张关键商业机制图和专题数字图](../visuals/README.md) · 每幅路线图讲历史演进，新的图解开场讲关键机制，二者互补。','[全书目录](../README.md) · [产品成长史和最新时间点（55 家）](../products/README.md) · [图片说明](../credits.md)','按顾客遇到的问题找公司。每家只选一个主要观察角度，兼营多种业务的公司还可以沿下面的路线交叉阅读。图中既有成长也有失利，所列位置对应文中讨论的时期。每张路线图增加最近有证据的节点（资料核对截至 2026-12-30）；更完整的时间线、来源及口径见各篇公司的档案与成长史。','![八个视角看五十五家公司](map.svg)']
+md=['# 商业全景图',f'[进入图解阅读室：{len(entries)}张关键商业机制图和专题数字图](../visuals/README.md) · 每幅路线图讲历史演进，新的图解开场讲关键机制，二者互补。',f'[全书目录](../README.md) · [产品成长史和最新时间点（{len(entries)} 家）](../products/README.md) · [图片说明](../credits.md)','按顾客遇到的问题找公司。每家只选一个主要观察角度，兼营多种业务的公司还可以沿下面的路线交叉阅读。图中既有成长也有失利，所列位置对应文中讨论的时期。每张路线图增加最近有证据的节点（资料核对截至 2026-12-30）；更完整的时间线、来源及口径见各篇公司的档案与成长史。','![八个视角看全部公司](map.svg)']
+md.append('[工业革命以来企业帝国历史地图](../history/README.md) · 按创立时代导航并查看后续企业建设队列。')
 md.append('''<a id="ai"></a>
 
 ## 一位编程助手背后的五家公司
@@ -148,24 +153,26 @@ flowchart TD
 这里比较使用场景，具体应用随市场而异。[苹果](../cases/03-apple.md)掌握设备入口，[谷歌](../cases/02-google.md)能看到正在发生的查询，[腾讯](../cases/05-tencent.md)连接已有关系，[Facebook](../cases/04-facebook.md)则在浏览过程中分配注意力。你要卖一张明天出发的机票，最想在哪一步遇到顾客？''')
 for j,(cat,question,c,d) in enumerate(groups):
  x=38+(j%2)*662
- y=203+(j//2)*425
- rect(x,y,622,407,white,14)
+ h=panel_heights[j//2]
+ y=203+sum(n+18 for n in panel_heights[:j//2])
+ rect(x,y,622,h,white,14)
  rect(x,y,622,91,c,12)
  rect(x,y+74,622,17,c)
  icon(x+22,y+19,d,white)
  label(x+92,y+39,cat,29,white,700)
  label(x+92,y+72,question,22,white)
  subset=[e for e in entries if e[0]==j]
- rect(x+33,y+120,3,257,c)
+ span=h-150
+ rect(x+33,y+120,3,span,c)
  md.extend(['## '+cat+' · '+question,'| 案例 | 生态位 | 起步或转型时的机会 |\n| --- | --- | --- |'])
  for k,(_,n,name,p,role,q,_) in enumerate(subset):
-  yy=int(y+120+k*(257/(len(subset)-1)))
+  yy=int(y+120+k*(span/max(1,len(subset)-1)))
   dot(x+34,yy,8,c)
   label(x+55,yy+7,n,18,c,700)
   label(x+92,yy+8,{'Y Combinator':'YC','Dollar Shave Club':'Dollar Shave Club'}.get(name,name),23,ink,700,207)
   label(x+304,yy+7,role,21,muted,500,310)
   md[-1]+=f'\n| [{n} {name}](../cases/{p.name}) | {role} | {q} |'
-label(48,1910,'每篇选取一个观察角度  /  同一家公司可能跨越多个市场',21,muted)
+label(48,map_height-20,'每篇选取一个观察角度  /  同一家公司可能跨越多个市场',21,muted)
 save('map.svg')
 md+=['## 如何读路线图','每篇依时间或经营阶段选择关键节点，并补充最近可核实的节点，左栏为年份或阶段，中栏为事件，右栏为它带来的变化或需要验证的问题。不同业务可能同时发展，点距不代表年数。人物包括创办人和后来改变方向的经营者。史料与图片出处随各章列出，市场缺口与生态位为本书的分析。','[图解数据](routes.txt) · [生成脚本](../scripts/atlas.py)']
 (A/'README.md').write_text('\n\n'.join(md)+'\n')

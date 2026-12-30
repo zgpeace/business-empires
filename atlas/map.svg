@@ -1,285 +1,333 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="1930" viewBox="0 0 1360 1930" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>图解商业帝国 · 五十五家公司的商业全景</title>
-<rect x="0" y="0" width="1360" height="1930" fill="#f6f3e9" rx="0"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="2558" viewBox="0 0 1360 2558" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>图解商业帝国 · 67家公司的商业全景</title>
+<rect x="0" y="0" width="1360" height="2558" fill="#f6f3e9" rx="0"/>
 <rect x="0" y="0" width="1360" height="171" fill="#102f39" rx="0"/>
 <text x="53" y="82" fill="#fffdf6" font-size="54" font-weight="700">商业全景图</text>
 <text x="55" y="133" fill="#a8dbd0" font-size="28" font-weight="400">一家公司，靠解决哪一个问题占住位置？</text>
-<text x="999" y="84" fill="#ffd07a" font-size="32" font-weight="650">55 家  /  8 个视角</text>
+<text x="999" y="84" fill="#ffd07a" font-size="32" font-weight="650">67 家  /  8 个视角</text>
 <text x="999" y="132" fill="#fffdf6" font-size="24" font-weight="400">编号对应全书目录</text>
-<rect x="38" y="203" width="622" height="407" fill="#fffdf6" rx="14"/>
+<rect x="38" y="203" width="622" height="615" fill="#fffdf6" rx="14"/>
 <rect x="38" y="203" width="622" height="91" fill="#b64729" rx="12"/>
 <rect x="38" y="277" width="622" height="17" fill="#b64729" rx="0"/>
 <path transform="translate(60 222)" d="M4 8h40l-4 12H8Z M9 20v23h30V20 M19 43V29h10v14" fill="none" stroke="#fffdf6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="130" y="242" fill="#fffdf6" font-size="29" font-weight="700">零售与货架</text>
 <text x="130" y="275" fill="#fffdf6" font-size="22" font-weight="400">谁把分散的买卖凑到一起？</text>
-<rect x="71" y="323" width="3" height="257" fill="#b64729" rx="0"/>
+<rect x="71" y="323" width="3" height="465" fill="#b64729" rx="0"/>
 <circle cx="72" cy="323" r="8" fill="#b64729"/>
 <text x="93" y="330" fill="#b64729" font-size="18" font-weight="700">01</text>
 <text x="130" y="331" fill="#102f39" font-size="23" font-weight="700">亚马逊</text>
 <text x="342" y="330" fill="#455e65" font-size="21" font-weight="500">零售、履约与云基础设施</text>
-<circle cx="72" cy="374" r="8" fill="#b64729"/>
-<text x="93" y="381" fill="#b64729" font-size="18" font-weight="700">06</text>
-<text x="130" y="382" fill="#102f39" font-size="23" font-weight="700">京东</text>
-<text x="342" y="381" fill="#455e65" font-size="21" font-weight="500">自营电商与仓配一体化</text>
-<circle cx="72" cy="425" r="8" fill="#b64729"/>
-<text x="93" y="432" fill="#b64729" font-size="18" font-weight="700">07</text>
-<text x="130" y="433" fill="#102f39" font-size="23" font-weight="700">阿里巴巴</text>
-<text x="342" y="432" fill="#455e65" font-size="21" font-weight="500">商家获客与线上交易</text>
-<circle cx="72" cy="477" r="8" fill="#b64729"/>
-<text x="93" y="484" fill="#b64729" font-size="18" font-weight="700">28</text>
-<text x="130" y="485" fill="#102f39" font-size="23" font-weight="700">拼多多</text>
-<text x="342" y="484" fill="#455e65" font-size="21" font-weight="500">社交拼单与需求聚合</text>
-<circle cx="72" cy="528" r="8" fill="#b64729"/>
-<text x="93" y="535" fill="#b64729" font-size="18" font-weight="700">32</text>
-<text x="130" y="536" fill="#102f39" font-size="23" font-weight="700">沃尔玛</text>
-<text x="342" y="535" fill="#455e65" font-size="21" font-weight="500">小城折扣零售与集中补货</text>
-<circle cx="72" cy="580" r="8" fill="#b64729"/>
-<text x="93" y="587" fill="#b64729" font-size="18" font-weight="700">33</text>
-<text x="130" y="588" fill="#102f39" font-size="23" font-weight="700">好市多</text>
-<text x="342" y="587" fill="#455e65" font-size="21" font-weight="500">仓储会员与精选采购</text>
-<rect x="700" y="203" width="622" height="407" fill="#fffdf6" rx="14"/>
+<circle cx="72" cy="416" r="8" fill="#b64729"/>
+<text x="93" y="423" fill="#b64729" font-size="18" font-weight="700">06</text>
+<text x="130" y="424" fill="#102f39" font-size="23" font-weight="700">京东</text>
+<text x="342" y="423" fill="#455e65" font-size="21" font-weight="500">自营电商与仓配一体化</text>
+<circle cx="72" cy="509" r="8" fill="#b64729"/>
+<text x="93" y="516" fill="#b64729" font-size="18" font-weight="700">07</text>
+<text x="130" y="517" fill="#102f39" font-size="23" font-weight="700">阿里巴巴</text>
+<text x="342" y="516" fill="#455e65" font-size="21" font-weight="500">商家获客与线上交易</text>
+<circle cx="72" cy="602" r="8" fill="#b64729"/>
+<text x="93" y="609" fill="#b64729" font-size="18" font-weight="700">28</text>
+<text x="130" y="610" fill="#102f39" font-size="23" font-weight="700">拼多多</text>
+<text x="342" y="609" fill="#455e65" font-size="21" font-weight="500">社交拼单与需求聚合</text>
+<circle cx="72" cy="695" r="8" fill="#b64729"/>
+<text x="93" y="702" fill="#b64729" font-size="18" font-weight="700">32</text>
+<text x="130" y="703" fill="#102f39" font-size="23" font-weight="700">沃尔玛</text>
+<text x="342" y="702" fill="#455e65" font-size="21" font-weight="500">小城折扣零售与集中补货</text>
+<circle cx="72" cy="788" r="8" fill="#b64729"/>
+<text x="93" y="795" fill="#b64729" font-size="18" font-weight="700">33</text>
+<text x="130" y="796" fill="#102f39" font-size="23" font-weight="700">好市多</text>
+<text x="342" y="795" fill="#455e65" font-size="21" font-weight="500">仓储会员与精选采购</text>
+<rect x="700" y="203" width="622" height="615" fill="#fffdf6" rx="14"/>
 <rect x="700" y="203" width="622" height="91" fill="#006b75" rx="12"/>
 <rect x="700" y="277" width="622" height="17" fill="#006b75" rx="0"/>
 <path transform="translate(722 222)" d="M3 7h42v30H3Z M15 44h18 M24 37v7 M12 16l7 6-7 6 M25 28h10" fill="none" stroke="#fffdf6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="792" y="242" fill="#fffdf6" font-size="29" font-weight="700">数字入口与模型</text>
 <text x="792" y="275" fill="#fffdf6" font-size="22" font-weight="400">谁把计算能力交到用户手里？</text>
-<rect x="733" y="323" width="3" height="257" fill="#006b75" rx="0"/>
+<rect x="733" y="323" width="3" height="465" fill="#006b75" rx="0"/>
 <circle cx="734" cy="323" r="8" fill="#006b75"/>
 <text x="755" y="330" fill="#006b75" font-size="18" font-weight="700">02</text>
 <text x="792" y="331" fill="#102f39" font-size="23" font-weight="700">谷歌</text>
 <text x="1004" y="330" fill="#455e65" font-size="21" font-weight="500">搜索、广告与数字入口</text>
-<circle cx="734" cy="355" r="8" fill="#006b75"/>
-<text x="755" y="362" fill="#006b75" font-size="18" font-weight="700">03</text>
-<text x="792" y="363" fill="#102f39" font-size="23" font-weight="700">苹果</text>
-<text x="1004" y="362" fill="#455e65" font-size="21" font-weight="500">软硬件整合与应用分发</text>
-<circle cx="734" cy="387" r="8" fill="#006b75"/>
-<text x="755" y="394" fill="#006b75" font-size="18" font-weight="700">04</text>
-<text x="792" y="395" fill="#102f39" font-size="23" font-weight="700">Facebook</text>
-<text x="1004" y="394" fill="#455e65" font-size="21" font-weight="500">社交关系与信息流广告</text>
-<circle cx="734" cy="419" r="8" fill="#006b75"/>
-<text x="755" y="426" fill="#006b75" font-size="18" font-weight="700">05</text>
-<text x="792" y="427" fill="#102f39" font-size="23" font-weight="700">腾讯</text>
-<text x="1004" y="426" fill="#455e65" font-size="21" font-weight="500">通讯、社交与支付入口</text>
-<circle cx="734" cy="451" r="8" fill="#006b75"/>
-<text x="755" y="458" fill="#006b75" font-size="18" font-weight="700">08</text>
-<text x="792" y="459" fill="#102f39" font-size="23" font-weight="700">英特尔</text>
-<text x="1004" y="458" fill="#455e65" font-size="21" font-weight="500">通用处理器与芯片制造</text>
-<circle cx="734" cy="483" r="8" fill="#006b75"/>
-<text x="755" y="490" fill="#006b75" font-size="18" font-weight="700">10</text>
-<text x="792" y="491" fill="#102f39" font-size="23" font-weight="700">微软</text>
-<text x="1004" y="490" fill="#455e65" font-size="21" font-weight="500">企业软件与云服务</text>
-<circle cx="734" cy="515" r="8" fill="#006b75"/>
-<text x="755" y="522" fill="#006b75" font-size="18" font-weight="700">52</text>
-<text x="792" y="523" fill="#102f39" font-size="23" font-weight="700">OpenAI</text>
-<text x="1004" y="522" fill="#455e65" font-size="21" font-weight="500">通用模型、开发接口与助手</text>
-<circle cx="734" cy="547" r="8" fill="#006b75"/>
-<text x="755" y="554" fill="#006b75" font-size="18" font-weight="700">53</text>
-<text x="792" y="555" fill="#102f39" font-size="23" font-weight="700">Anthropic</text>
-<text x="1004" y="554" fill="#455e65" font-size="21" font-weight="500">模型可靠性与编程工具</text>
-<circle cx="734" cy="580" r="8" fill="#006b75"/>
-<text x="755" y="587" fill="#006b75" font-size="18" font-weight="700">54</text>
-<text x="792" y="588" fill="#102f39" font-size="23" font-weight="700">DeepMind</text>
-<text x="1004" y="587" fill="#455e65" font-size="21" font-weight="500">人工智能研究与模型开发</text>
-<rect x="38" y="628" width="622" height="407" fill="#fffdf6" rx="14"/>
-<rect x="38" y="628" width="622" height="91" fill="#715395" rx="12"/>
-<rect x="38" y="702" width="622" height="17" fill="#715395" rx="0"/>
-<path transform="translate(60 647)" d="M3 12h42v28H3Z M20 20l11 6-11 6Z M14 3l10 9L34 3" fill="none" stroke="#fffdf6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="130" y="667" fill="#fffdf6" font-size="29" font-weight="700">内容与游戏</text>
-<text x="130" y="700" fill="#fffdf6" font-size="22" font-weight="400">谁让观众一次次回来？</text>
-<rect x="71" y="748" width="3" height="257" fill="#715395" rx="0"/>
-<circle cx="72" cy="748" r="8" fill="#715395"/>
-<text x="93" y="755" fill="#715395" font-size="18" font-weight="700">09</text>
-<text x="130" y="756" fill="#102f39" font-size="23" font-weight="700">乐高</text>
-<text x="342" y="755" fill="#455e65" font-size="21" font-weight="500">兼容积木与主题玩具</text>
-<circle cx="72" cy="784" r="8" fill="#715395"/>
-<text x="93" y="791" fill="#715395" font-size="18" font-weight="700">16</text>
-<text x="130" y="792" fill="#102f39" font-size="23" font-weight="700">迪士尼</text>
-<text x="342" y="791" fill="#455e65" font-size="21" font-weight="500">角色开发、授权与乐园</text>
-<circle cx="72" cy="821" r="8" fill="#715395"/>
-<text x="93" y="828" fill="#715395" font-size="18" font-weight="700">17</text>
-<text x="130" y="829" fill="#102f39" font-size="23" font-weight="700">皮克斯</text>
-<text x="342" y="828" fill="#455e65" font-size="21" font-weight="500">动画长片与制作技术</text>
-<circle cx="72" cy="858" r="8" fill="#715395"/>
-<text x="93" y="865" fill="#715395" font-size="18" font-weight="700">18</text>
-<text x="130" y="866" fill="#102f39" font-size="23" font-weight="700">Netflix</text>
-<text x="342" y="865" fill="#455e65" font-size="21" font-weight="500">订阅视频与内容投资</text>
-<circle cx="72" cy="894" r="8" fill="#715395"/>
-<text x="93" y="901" fill="#715395" font-size="18" font-weight="700">36</text>
-<text x="130" y="902" fill="#102f39" font-size="23" font-weight="700">雅达利</text>
-<text x="342" y="901" fill="#455e65" font-size="21" font-weight="500">街机、家用主机与卡带</text>
-<circle cx="72" cy="931" r="8" fill="#715395"/>
-<text x="93" y="938" fill="#715395" font-size="18" font-weight="700">37</text>
-<text x="130" y="939" fill="#102f39" font-size="23" font-weight="700">任天堂</text>
-<text x="342" y="938" fill="#455e65" font-size="21" font-weight="500">主机玩法与自有游戏</text>
-<circle cx="72" cy="968" r="8" fill="#715395"/>
-<text x="93" y="975" fill="#715395" font-size="18" font-weight="700">38</text>
-<text x="130" y="976" fill="#102f39" font-size="23" font-weight="700">索尼</text>
-<text x="342" y="975" fill="#455e65" font-size="21" font-weight="500">消费电子与游戏发行</text>
-<circle cx="72" cy="1005" r="8" fill="#715395"/>
-<text x="93" y="1012" fill="#715395" font-size="18" font-weight="700">46</text>
-<text x="130" y="1013" fill="#102f39" font-size="23" font-weight="700">盛大</text>
-<text x="342" y="1012" fill="#455e65" font-size="21" font-weight="500">网络游戏运营与客厅娱乐</text>
-<rect x="700" y="628" width="622" height="407" fill="#fffdf6" rx="14"/>
-<rect x="700" y="628" width="622" height="91" fill="#936114" rx="12"/>
-<rect x="700" y="702" width="622" height="17" fill="#936114" rx="0"/>
-<path transform="translate(722 647)" d="M7 13h34l-3 31H10Z M16 18V9a8 8 0 0 1 16 0v9" fill="none" stroke="#fffdf6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="792" y="667" fill="#fffdf6" font-size="29" font-weight="700">日常消费</text>
-<text x="792" y="700" fill="#fffdf6" font-size="22" font-weight="400">一次试用怎样变成下一次购买？</text>
-<rect x="733" y="748" width="3" height="257" fill="#936114" rx="0"/>
-<circle cx="734" cy="748" r="8" fill="#936114"/>
-<text x="755" y="755" fill="#936114" font-size="18" font-weight="700">11</text>
-<text x="792" y="756" fill="#102f39" font-size="23" font-weight="700">星巴克</text>
-<text x="1004" y="755" fill="#455e65" font-size="21" font-weight="500">现制咖啡与门店体验</text>
-<circle cx="734" cy="790" r="8" fill="#936114"/>
-<text x="755" y="797" fill="#936114" font-size="18" font-weight="700">12</text>
-<text x="792" y="798" fill="#102f39" font-size="23" font-weight="700">麦当劳</text>
-<text x="1004" y="797" fill="#455e65" font-size="21" font-weight="500">快餐流程、选址与加盟</text>
-<circle cx="734" cy="833" r="8" fill="#936114"/>
-<text x="755" y="840" fill="#936114" font-size="18" font-weight="700">25</text>
-<text x="792" y="841" fill="#102f39" font-size="23" font-weight="700">健力宝</text>
-<text x="1004" y="840" fill="#455e65" font-size="21" font-weight="500">运动饮料与经销渠道</text>
-<circle cx="734" cy="876" r="8" fill="#936114"/>
-<text x="755" y="883" fill="#936114" font-size="18" font-weight="700">34</text>
-<text x="792" y="884" fill="#102f39" font-size="23" font-weight="700">宝洁</text>
-<text x="1004" y="883" fill="#455e65" font-size="21" font-weight="500">日化研发与品牌管理</text>
-<circle cx="734" cy="919" r="8" fill="#936114"/>
-<text x="755" y="926" fill="#936114" font-size="18" font-weight="700">35</text>
-<text x="792" y="927" fill="#102f39" font-size="19" font-weight="700">Dollar Shave Club</text>
-<text x="1004" y="926" fill="#455e65" font-size="21" font-weight="500">耗材订阅与直接销售</text>
-<circle cx="734" cy="962" r="8" fill="#936114"/>
-<text x="755" y="969" fill="#936114" font-size="18" font-weight="700">41</text>
-<text x="792" y="970" fill="#102f39" font-size="23" font-weight="700">可口可乐</text>
-<text x="1004" y="969" fill="#455e65" font-size="21" font-weight="500">浓缩液、品牌与装瓶网络</text>
-<circle cx="734" cy="1005" r="8" fill="#936114"/>
-<text x="755" y="1012" fill="#936114" font-size="18" font-weight="700">47</text>
-<text x="792" y="1013" fill="#102f39" font-size="23" font-weight="700">太子奶</text>
-<text x="1004" y="1012" fill="#455e65" font-size="21" font-weight="500">乳饮生产与经销回款</text>
-<rect x="38" y="1053" width="622" height="407" fill="#fffdf6" rx="14"/>
-<rect x="38" y="1053" width="622" height="91" fill="#a5375e" rx="12"/>
-<rect x="38" y="1127" width="622" height="17" fill="#a5375e" rx="0"/>
-<path transform="translate(60 1072)" d="M3 17l9-11h24l9 11-21 26Z M3 17h42 M12 6l12 37L36 6" fill="none" stroke="#fffdf6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="130" y="1092" fill="#fffdf6" font-size="29" font-weight="700">设计与品牌</text>
-<text x="130" y="1125" fill="#fffdf6" font-size="22" font-weight="400">顾客愿意为哪一种差别付钱？</text>
-<rect x="71" y="1173" width="3" height="257" fill="#a5375e" rx="0"/>
-<circle cx="72" cy="1173" r="8" fill="#a5375e"/>
-<text x="93" y="1180" fill="#a5375e" font-size="18" font-weight="700">13</text>
-<text x="130" y="1181" fill="#102f39" font-size="23" font-weight="700">耐克</text>
-<text x="342" y="1180" fill="#455e65" font-size="21" font-weight="500">运动产品研发与品牌营销</text>
-<circle cx="72" cy="1215" r="8" fill="#a5375e"/>
-<text x="93" y="1222" fill="#a5375e" font-size="18" font-weight="700">14</text>
-<text x="130" y="1223" fill="#102f39" font-size="23" font-weight="700">无印良品</text>
-<text x="342" y="1222" fill="#455e65" font-size="21" font-weight="500">日用品设计与自有零售</text>
-<circle cx="72" cy="1258" r="8" fill="#a5375e"/>
-<text x="93" y="1265" fill="#a5375e" font-size="18" font-weight="700">15</text>
-<text x="130" y="1266" fill="#102f39" font-size="23" font-weight="700">爱马仕</text>
-<text x="342" y="1265" fill="#455e65" font-size="21" font-weight="500">皮具工艺与长期售后</text>
-<circle cx="72" cy="1301" r="8" fill="#a5375e"/>
-<text x="93" y="1308" fill="#a5375e" font-size="18" font-weight="700">29</text>
-<text x="130" y="1309" fill="#102f39" font-size="23" font-weight="700">路易威登</text>
-<text x="342" y="1308" fill="#455e65" font-size="21" font-weight="500">旅行用品与奢侈皮具</text>
-<circle cx="72" cy="1344" r="8" fill="#a5375e"/>
-<text x="93" y="1351" fill="#a5375e" font-size="18" font-weight="700">30</text>
-<text x="130" y="1352" fill="#102f39" font-size="23" font-weight="700">迪奥</text>
-<text x="342" y="1351" fill="#455e65" font-size="21" font-weight="500">高级时装与品牌延展</text>
-<circle cx="72" cy="1387" r="8" fill="#a5375e"/>
-<text x="93" y="1394" fill="#a5375e" font-size="18" font-weight="700">31</text>
-<text x="130" y="1395" fill="#102f39" font-size="23" font-weight="700">古驰</text>
-<text x="342" y="1394" fill="#455e65" font-size="21" font-weight="500">皮具设计与品牌经营</text>
-<circle cx="72" cy="1430" r="8" fill="#a5375e"/>
-<text x="93" y="1437" fill="#a5375e" font-size="18" font-weight="700">50</text>
-<text x="130" y="1438" fill="#102f39" font-size="23" font-weight="700">Under Armour</text>
-<text x="342" y="1437" fill="#455e65" font-size="21" font-weight="500">运动功能服与专业渠道</text>
-<rect x="700" y="1053" width="622" height="407" fill="#fffdf6" rx="14"/>
-<rect x="700" y="1053" width="622" height="91" fill="#32618c" rx="12"/>
-<rect x="700" y="1127" width="622" height="17" fill="#32618c" rx="0"/>
-<path transform="translate(722 1072)" d="M3 15L24 4l21 11Z M5 42h38 M9 35h30 M12 21v14 M24 21v14 M36 21v14" fill="none" stroke="#fffdf6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="792" y="1092" fill="#fffdf6" font-size="29" font-weight="700">资金与信任</text>
-<text x="792" y="1125" fill="#fffdf6" font-size="22" font-weight="400">谁把资金送到需要它的地方？</text>
-<rect x="733" y="1173" width="3" height="257" fill="#32618c" rx="0"/>
-<circle cx="734" cy="1173" r="8" fill="#32618c"/>
-<text x="755" y="1180" fill="#32618c" font-size="18" font-weight="700">19</text>
-<text x="792" y="1181" fill="#102f39" font-size="23" font-weight="700">YC</text>
-<text x="1004" y="1180" fill="#455e65" font-size="21" font-weight="500">种子投资与批次辅导</text>
-<circle cx="734" cy="1258" r="8" fill="#32618c"/>
-<text x="755" y="1265" fill="#32618c" font-size="18" font-weight="700">21</text>
-<text x="792" y="1266" fill="#102f39" font-size="23" font-weight="700">PayPal</text>
-<text x="1004" y="1265" fill="#455e65" font-size="21" font-weight="500">线上收款与交易保障</text>
-<circle cx="734" cy="1344" r="8" fill="#32618c"/>
-<text x="755" y="1351" fill="#32618c" font-size="18" font-weight="700">39</text>
-<text x="792" y="1352" fill="#102f39" font-size="23" font-weight="700">伯克希尔·哈撒韦</text>
-<text x="1004" y="1351" fill="#455e65" font-size="21" font-weight="500">保险经营与跨行业资本配置</text>
-<circle cx="734" cy="1430" r="8" fill="#32618c"/>
-<text x="755" y="1437" fill="#32618c" font-size="18" font-weight="700">40</text>
-<text x="792" y="1438" fill="#102f39" font-size="23" font-weight="700">美国运通</text>
-<text x="1004" y="1437" fill="#455e65" font-size="21" font-weight="500">跨地支付与信用服务</text>
-<rect x="38" y="1478" width="622" height="407" fill="#fffdf6" rx="14"/>
-<rect x="38" y="1478" width="622" height="91" fill="#287349" rx="12"/>
-<rect x="38" y="1552" width="622" height="17" fill="#287349" rx="0"/>
-<path transform="translate(60 1497)" d="M3 10h26v24H3Z M29 19h9l7 9v6H29 M16 37a5 5 0 1 1-10 0 5 5 0 1 1 10 0 M42 37a5 5 0 1 1-10 0 5 5 0 1 1 10 0" fill="none" stroke="#fffdf6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="130" y="1517" fill="#fffdf6" font-size="29" font-weight="700">出行与交付</text>
-<text x="130" y="1550" fill="#fffdf6" font-size="22" font-weight="400">谁能在约定时间把人或货送到？</text>
-<rect x="71" y="1598" width="3" height="257" fill="#287349" rx="0"/>
-<circle cx="72" cy="1598" r="8" fill="#287349"/>
-<text x="93" y="1605" fill="#287349" font-size="18" font-weight="700">20</text>
-<text x="130" y="1606" fill="#102f39" font-size="23" font-weight="700">Uber</text>
-<text x="342" y="1605" fill="#455e65" font-size="21" font-weight="500">城市出行供需调度</text>
-<circle cx="72" cy="1640" r="8" fill="#287349"/>
-<text x="93" y="1647" fill="#287349" font-size="18" font-weight="700">22</text>
-<text x="130" y="1648" fill="#102f39" font-size="23" font-weight="700">Airbnb</text>
-<text x="342" y="1647" fill="#455e65" font-size="21" font-weight="500">非标准住宿与信任服务</text>
-<circle cx="72" cy="1683" r="8" fill="#287349"/>
-<text x="93" y="1690" fill="#287349" font-size="18" font-weight="700">23</text>
-<text x="130" y="1691" fill="#102f39" font-size="23" font-weight="700">携程</text>
-<text x="342" y="1690" fill="#455e65" font-size="21" font-weight="500">旅行分销与跨商家服务</text>
-<circle cx="72" cy="1726" r="8" fill="#287349"/>
-<text x="93" y="1733" fill="#287349" font-size="18" font-weight="700">24</text>
-<text x="130" y="1734" fill="#102f39" font-size="23" font-weight="700">联邦快递</text>
-<text x="342" y="1733" fill="#455e65" font-size="21" font-weight="500">限时运输与航空中转</text>
-<circle cx="72" cy="1769" r="8" fill="#287349"/>
-<text x="93" y="1776" fill="#287349" font-size="18" font-weight="700">27</text>
-<text x="130" y="1777" fill="#102f39" font-size="23" font-weight="700">西南航空</text>
-<text x="342" y="1776" fill="#455e65" font-size="21" font-weight="500">短途航空与快速过站</text>
-<circle cx="72" cy="1812" r="8" fill="#287349"/>
-<text x="93" y="1819" fill="#287349" font-size="18" font-weight="700">44</text>
-<text x="130" y="1820" fill="#102f39" font-size="23" font-weight="700">美团</text>
-<text x="342" y="1819" fill="#455e65" font-size="21" font-weight="500">本地交易与即时配送</text>
-<circle cx="72" cy="1855" r="8" fill="#287349"/>
-<text x="93" y="1862" fill="#287349" font-size="18" font-weight="700">45</text>
-<text x="130" y="1863" fill="#102f39" font-size="23" font-weight="700">易到用车</text>
-<text x="342" y="1862" fill="#455e65" font-size="21" font-weight="500">预约专车与司机结算</text>
-<rect x="700" y="1478" width="622" height="407" fill="#fffdf6" rx="14"/>
-<rect x="700" y="1478" width="622" height="91" fill="#505899" rx="12"/>
-<rect x="700" y="1552" width="622" height="17" fill="#505899" rx="0"/>
-<path transform="translate(722 1497)" d="M3 44V19l13 8V15l14 8V5h10l4 39Z M11 35h4 M22 35h4 M33 35h4" fill="none" stroke="#fffdf6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="792" y="1517" fill="#fffdf6" font-size="29" font-weight="700">工程与制造</text>
-<text x="792" y="1550" fill="#fffdf6" font-size="22" font-weight="400">谁把一次突破变成可靠产品？</text>
-<rect x="733" y="1598" width="3" height="257" fill="#505899" rx="0"/>
-<circle cx="734" cy="1598" r="8" fill="#505899"/>
-<text x="755" y="1605" fill="#505899" font-size="18" font-weight="700">26</text>
-<text x="792" y="1606" fill="#102f39" font-size="23" font-weight="700">保时捷</text>
-<text x="1004" y="1605" fill="#455e65" font-size="21" font-weight="500">跑车工程与高端整车</text>
-<circle cx="734" cy="1640" r="8" fill="#505899"/>
-<text x="755" y="1647" fill="#505899" font-size="18" font-weight="700">42</text>
-<text x="792" y="1648" fill="#102f39" font-size="23" font-weight="700">特斯拉</text>
-<text x="1004" y="1647" fill="#455e65" font-size="21" font-weight="500">电动车、软件与充电网络</text>
-<circle cx="734" cy="1683" r="8" fill="#505899"/>
-<text x="755" y="1690" fill="#505899" font-size="18" font-weight="700">43</text>
-<text x="792" y="1691" fill="#102f39" font-size="23" font-weight="700">SpaceX</text>
-<text x="1004" y="1690" fill="#455e65" font-size="21" font-weight="500">商业发射与航天运输</text>
-<circle cx="734" cy="1726" r="8" fill="#505899"/>
-<text x="755" y="1733" fill="#505899" font-size="18" font-weight="700">48</text>
-<text x="792" y="1734" fill="#102f39" font-size="23" font-weight="700">雷士照明</text>
-<text x="1004" y="1733" fill="#455e65" font-size="21" font-weight="500">商业照明与工程经销网络</text>
-<circle cx="734" cy="1769" r="8" fill="#505899"/>
-<text x="755" y="1776" fill="#505899" font-size="18" font-weight="700">49</text>
-<text x="792" y="1777" fill="#102f39" font-size="23" font-weight="700">GoPro</text>
-<text x="1004" y="1776" fill="#455e65" font-size="21" font-weight="500">第一视角拍摄与安装配件</text>
-<circle cx="734" cy="1812" r="8" fill="#505899"/>
-<text x="755" y="1819" fill="#505899" font-size="18" font-weight="700">51</text>
-<text x="792" y="1820" fill="#102f39" font-size="23" font-weight="700">NVIDIA</text>
-<text x="1004" y="1819" fill="#455e65" font-size="21" font-weight="500">图形芯片与并行计算平台</text>
-<circle cx="734" cy="1855" r="8" fill="#505899"/>
-<text x="755" y="1862" fill="#505899" font-size="18" font-weight="700">55</text>
-<text x="792" y="1863" fill="#102f39" font-size="23" font-weight="700">AMD</text>
-<text x="1004" y="1862" fill="#455e65" font-size="21" font-weight="500">兼容处理器与计算加速器</text>
-<text x="48" y="1910" fill="#455e65" font-size="21" font-weight="400">每篇选取一个观察角度  /  同一家公司可能跨越多个市场</text>
+<circle cx="734" cy="369" r="8" fill="#006b75"/>
+<text x="755" y="376" fill="#006b75" font-size="18" font-weight="700">03</text>
+<text x="792" y="377" fill="#102f39" font-size="23" font-weight="700">苹果</text>
+<text x="1004" y="376" fill="#455e65" font-size="21" font-weight="500">软硬件整合与应用分发</text>
+<circle cx="734" cy="416" r="8" fill="#006b75"/>
+<text x="755" y="423" fill="#006b75" font-size="18" font-weight="700">04</text>
+<text x="792" y="424" fill="#102f39" font-size="23" font-weight="700">Facebook</text>
+<text x="1004" y="423" fill="#455e65" font-size="21" font-weight="500">社交关系与信息流广告</text>
+<circle cx="734" cy="462" r="8" fill="#006b75"/>
+<text x="755" y="469" fill="#006b75" font-size="18" font-weight="700">05</text>
+<text x="792" y="470" fill="#102f39" font-size="23" font-weight="700">腾讯</text>
+<text x="1004" y="469" fill="#455e65" font-size="21" font-weight="500">通讯、社交与支付入口</text>
+<circle cx="734" cy="509" r="8" fill="#006b75"/>
+<text x="755" y="516" fill="#006b75" font-size="18" font-weight="700">08</text>
+<text x="792" y="517" fill="#102f39" font-size="23" font-weight="700">英特尔</text>
+<text x="1004" y="516" fill="#455e65" font-size="21" font-weight="500">通用处理器与芯片制造</text>
+<circle cx="734" cy="555" r="8" fill="#006b75"/>
+<text x="755" y="562" fill="#006b75" font-size="18" font-weight="700">10</text>
+<text x="792" y="563" fill="#102f39" font-size="23" font-weight="700">微软</text>
+<text x="1004" y="562" fill="#455e65" font-size="21" font-weight="500">企业软件与云服务</text>
+<circle cx="734" cy="602" r="8" fill="#006b75"/>
+<text x="755" y="609" fill="#006b75" font-size="18" font-weight="700">52</text>
+<text x="792" y="610" fill="#102f39" font-size="23" font-weight="700">OpenAI</text>
+<text x="1004" y="609" fill="#455e65" font-size="21" font-weight="500">通用模型、开发接口与助手</text>
+<circle cx="734" cy="648" r="8" fill="#006b75"/>
+<text x="755" y="655" fill="#006b75" font-size="18" font-weight="700">53</text>
+<text x="792" y="656" fill="#102f39" font-size="23" font-weight="700">Anthropic</text>
+<text x="1004" y="655" fill="#455e65" font-size="21" font-weight="500">模型可靠性与编程工具</text>
+<circle cx="734" cy="695" r="8" fill="#006b75"/>
+<text x="755" y="702" fill="#006b75" font-size="18" font-weight="700">54</text>
+<text x="792" y="703" fill="#102f39" font-size="23" font-weight="700">DeepMind</text>
+<text x="1004" y="702" fill="#455e65" font-size="21" font-weight="500">人工智能研究与模型开发</text>
+<circle cx="734" cy="741" r="8" fill="#006b75"/>
+<text x="755" y="748" fill="#006b75" font-size="18" font-weight="700">57</text>
+<text x="792" y="749" fill="#102f39" font-size="11" font-weight="700">贝尔电话体系 Bell System / AT&amp;T</text>
+<text x="1004" y="748" fill="#455e65" font-size="17" font-weight="500">双边通话网络、长途连接与统一技术体系</text>
+<circle cx="734" cy="788" r="8" fill="#006b75"/>
+<text x="755" y="795" fill="#006b75" font-size="18" font-weight="700">66</text>
+<text x="792" y="796" fill="#102f39" font-size="23" font-weight="700">国际商业机器 IBM</text>
+<text x="1004" y="795" fill="#455e65" font-size="19" font-weight="500">数据处理技术、系统兼容和企业服务</text>
+<rect x="38" y="836" width="622" height="486" fill="#fffdf6" rx="14"/>
+<rect x="38" y="836" width="622" height="91" fill="#715395" rx="12"/>
+<rect x="38" y="910" width="622" height="17" fill="#715395" rx="0"/>
+<path transform="translate(60 855)" d="M3 12h42v28H3Z M20 20l11 6-11 6Z M14 3l10 9L34 3" fill="none" stroke="#fffdf6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="130" y="875" fill="#fffdf6" font-size="29" font-weight="700">内容与游戏</text>
+<text x="130" y="908" fill="#fffdf6" font-size="22" font-weight="400">谁让观众一次次回来？</text>
+<rect x="71" y="956" width="3" height="336" fill="#715395" rx="0"/>
+<circle cx="72" cy="956" r="8" fill="#715395"/>
+<text x="93" y="963" fill="#715395" font-size="18" font-weight="700">09</text>
+<text x="130" y="964" fill="#102f39" font-size="23" font-weight="700">乐高</text>
+<text x="342" y="963" fill="#455e65" font-size="21" font-weight="500">兼容积木与主题玩具</text>
+<circle cx="72" cy="1004" r="8" fill="#715395"/>
+<text x="93" y="1011" fill="#715395" font-size="18" font-weight="700">16</text>
+<text x="130" y="1012" fill="#102f39" font-size="23" font-weight="700">迪士尼</text>
+<text x="342" y="1011" fill="#455e65" font-size="21" font-weight="500">角色开发、授权与乐园</text>
+<circle cx="72" cy="1052" r="8" fill="#715395"/>
+<text x="93" y="1059" fill="#715395" font-size="18" font-weight="700">17</text>
+<text x="130" y="1060" fill="#102f39" font-size="23" font-weight="700">皮克斯</text>
+<text x="342" y="1059" fill="#455e65" font-size="21" font-weight="500">动画长片与制作技术</text>
+<circle cx="72" cy="1100" r="8" fill="#715395"/>
+<text x="93" y="1107" fill="#715395" font-size="18" font-weight="700">18</text>
+<text x="130" y="1108" fill="#102f39" font-size="23" font-weight="700">Netflix</text>
+<text x="342" y="1107" fill="#455e65" font-size="21" font-weight="500">订阅视频与内容投资</text>
+<circle cx="72" cy="1148" r="8" fill="#715395"/>
+<text x="93" y="1155" fill="#715395" font-size="18" font-weight="700">36</text>
+<text x="130" y="1156" fill="#102f39" font-size="23" font-weight="700">雅达利</text>
+<text x="342" y="1155" fill="#455e65" font-size="21" font-weight="500">街机、家用主机与卡带</text>
+<circle cx="72" cy="1196" r="8" fill="#715395"/>
+<text x="93" y="1203" fill="#715395" font-size="18" font-weight="700">37</text>
+<text x="130" y="1204" fill="#102f39" font-size="23" font-weight="700">任天堂</text>
+<text x="342" y="1203" fill="#455e65" font-size="21" font-weight="500">主机玩法与自有游戏</text>
+<circle cx="72" cy="1244" r="8" fill="#715395"/>
+<text x="93" y="1251" fill="#715395" font-size="18" font-weight="700">38</text>
+<text x="130" y="1252" fill="#102f39" font-size="23" font-weight="700">索尼</text>
+<text x="342" y="1251" fill="#455e65" font-size="21" font-weight="500">消费电子与游戏发行</text>
+<circle cx="72" cy="1292" r="8" fill="#715395"/>
+<text x="93" y="1299" fill="#715395" font-size="18" font-weight="700">46</text>
+<text x="130" y="1300" fill="#102f39" font-size="23" font-weight="700">盛大</text>
+<text x="342" y="1299" fill="#455e65" font-size="21" font-weight="500">网络游戏运营与客厅娱乐</text>
+<rect x="700" y="836" width="622" height="486" fill="#fffdf6" rx="14"/>
+<rect x="700" y="836" width="622" height="91" fill="#936114" rx="12"/>
+<rect x="700" y="910" width="622" height="17" fill="#936114" rx="0"/>
+<path transform="translate(722 855)" d="M7 13h34l-3 31H10Z M16 18V9a8 8 0 0 1 16 0v9" fill="none" stroke="#fffdf6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="792" y="875" fill="#fffdf6" font-size="29" font-weight="700">日常消费</text>
+<text x="792" y="908" fill="#fffdf6" font-size="22" font-weight="400">一次试用怎样变成下一次购买？</text>
+<rect x="733" y="956" width="3" height="336" fill="#936114" rx="0"/>
+<circle cx="734" cy="956" r="8" fill="#936114"/>
+<text x="755" y="963" fill="#936114" font-size="18" font-weight="700">11</text>
+<text x="792" y="964" fill="#102f39" font-size="23" font-weight="700">星巴克</text>
+<text x="1004" y="963" fill="#455e65" font-size="21" font-weight="500">现制咖啡与门店体验</text>
+<circle cx="734" cy="1012" r="8" fill="#936114"/>
+<text x="755" y="1019" fill="#936114" font-size="18" font-weight="700">12</text>
+<text x="792" y="1020" fill="#102f39" font-size="23" font-weight="700">麦当劳</text>
+<text x="1004" y="1019" fill="#455e65" font-size="21" font-weight="500">快餐流程、选址与加盟</text>
+<circle cx="734" cy="1068" r="8" fill="#936114"/>
+<text x="755" y="1075" fill="#936114" font-size="18" font-weight="700">25</text>
+<text x="792" y="1076" fill="#102f39" font-size="23" font-weight="700">健力宝</text>
+<text x="1004" y="1075" fill="#455e65" font-size="21" font-weight="500">运动饮料与经销渠道</text>
+<circle cx="734" cy="1124" r="8" fill="#936114"/>
+<text x="755" y="1131" fill="#936114" font-size="18" font-weight="700">34</text>
+<text x="792" y="1132" fill="#102f39" font-size="23" font-weight="700">宝洁</text>
+<text x="1004" y="1131" fill="#455e65" font-size="21" font-weight="500">日化研发与品牌管理</text>
+<circle cx="734" cy="1180" r="8" fill="#936114"/>
+<text x="755" y="1187" fill="#936114" font-size="18" font-weight="700">35</text>
+<text x="792" y="1188" fill="#102f39" font-size="19" font-weight="700">Dollar Shave Club</text>
+<text x="1004" y="1187" fill="#455e65" font-size="21" font-weight="500">耗材订阅与直接销售</text>
+<circle cx="734" cy="1236" r="8" fill="#936114"/>
+<text x="755" y="1243" fill="#936114" font-size="18" font-weight="700">41</text>
+<text x="792" y="1244" fill="#102f39" font-size="23" font-weight="700">可口可乐</text>
+<text x="1004" y="1243" fill="#455e65" font-size="21" font-weight="500">浓缩液、品牌与装瓶网络</text>
+<circle cx="734" cy="1292" r="8" fill="#936114"/>
+<text x="755" y="1299" fill="#936114" font-size="18" font-weight="700">47</text>
+<text x="792" y="1300" fill="#102f39" font-size="23" font-weight="700">太子奶</text>
+<text x="1004" y="1299" fill="#455e65" font-size="21" font-weight="500">乳饮生产与经销回款</text>
+<rect x="38" y="1340" width="622" height="443" fill="#fffdf6" rx="14"/>
+<rect x="38" y="1340" width="622" height="91" fill="#a5375e" rx="12"/>
+<rect x="38" y="1414" width="622" height="17" fill="#a5375e" rx="0"/>
+<path transform="translate(60 1359)" d="M3 17l9-11h24l9 11-21 26Z M3 17h42 M12 6l12 37L36 6" fill="none" stroke="#fffdf6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="130" y="1379" fill="#fffdf6" font-size="29" font-weight="700">设计与品牌</text>
+<text x="130" y="1412" fill="#fffdf6" font-size="22" font-weight="400">顾客愿意为哪一种差别付钱？</text>
+<rect x="71" y="1460" width="3" height="293" fill="#a5375e" rx="0"/>
+<circle cx="72" cy="1460" r="8" fill="#a5375e"/>
+<text x="93" y="1467" fill="#a5375e" font-size="18" font-weight="700">13</text>
+<text x="130" y="1468" fill="#102f39" font-size="23" font-weight="700">耐克</text>
+<text x="342" y="1467" fill="#455e65" font-size="21" font-weight="500">运动产品研发与品牌营销</text>
+<circle cx="72" cy="1508" r="8" fill="#a5375e"/>
+<text x="93" y="1515" fill="#a5375e" font-size="18" font-weight="700">14</text>
+<text x="130" y="1516" fill="#102f39" font-size="23" font-weight="700">无印良品</text>
+<text x="342" y="1515" fill="#455e65" font-size="21" font-weight="500">日用品设计与自有零售</text>
+<circle cx="72" cy="1557" r="8" fill="#a5375e"/>
+<text x="93" y="1564" fill="#a5375e" font-size="18" font-weight="700">15</text>
+<text x="130" y="1565" fill="#102f39" font-size="23" font-weight="700">爱马仕</text>
+<text x="342" y="1564" fill="#455e65" font-size="21" font-weight="500">皮具工艺与长期售后</text>
+<circle cx="72" cy="1606" r="8" fill="#a5375e"/>
+<text x="93" y="1613" fill="#a5375e" font-size="18" font-weight="700">29</text>
+<text x="130" y="1614" fill="#102f39" font-size="23" font-weight="700">路易威登</text>
+<text x="342" y="1613" fill="#455e65" font-size="21" font-weight="500">旅行用品与奢侈皮具</text>
+<circle cx="72" cy="1655" r="8" fill="#a5375e"/>
+<text x="93" y="1662" fill="#a5375e" font-size="18" font-weight="700">30</text>
+<text x="130" y="1663" fill="#102f39" font-size="23" font-weight="700">迪奥</text>
+<text x="342" y="1662" fill="#455e65" font-size="21" font-weight="500">高级时装与品牌延展</text>
+<circle cx="72" cy="1704" r="8" fill="#a5375e"/>
+<text x="93" y="1711" fill="#a5375e" font-size="18" font-weight="700">31</text>
+<text x="130" y="1712" fill="#102f39" font-size="23" font-weight="700">古驰</text>
+<text x="342" y="1711" fill="#455e65" font-size="21" font-weight="500">皮具设计与品牌经营</text>
+<circle cx="72" cy="1753" r="8" fill="#a5375e"/>
+<text x="93" y="1760" fill="#a5375e" font-size="18" font-weight="700">50</text>
+<text x="130" y="1761" fill="#102f39" font-size="23" font-weight="700">Under Armour</text>
+<text x="342" y="1760" fill="#455e65" font-size="21" font-weight="500">运动功能服与专业渠道</text>
+<rect x="700" y="1340" width="622" height="443" fill="#fffdf6" rx="14"/>
+<rect x="700" y="1340" width="622" height="91" fill="#32618c" rx="12"/>
+<rect x="700" y="1414" width="622" height="17" fill="#32618c" rx="0"/>
+<path transform="translate(722 1359)" d="M3 15L24 4l21 11Z M5 42h38 M9 35h30 M12 21v14 M24 21v14 M36 21v14" fill="none" stroke="#fffdf6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="792" y="1379" fill="#fffdf6" font-size="29" font-weight="700">资金与信任</text>
+<text x="792" y="1412" fill="#fffdf6" font-size="22" font-weight="400">谁把资金送到需要它的地方？</text>
+<rect x="733" y="1460" width="3" height="293" fill="#32618c" rx="0"/>
+<circle cx="734" cy="1460" r="8" fill="#32618c"/>
+<text x="755" y="1467" fill="#32618c" font-size="18" font-weight="700">19</text>
+<text x="792" y="1468" fill="#102f39" font-size="23" font-weight="700">YC</text>
+<text x="1004" y="1467" fill="#455e65" font-size="21" font-weight="500">种子投资与批次辅导</text>
+<circle cx="734" cy="1557" r="8" fill="#32618c"/>
+<text x="755" y="1564" fill="#32618c" font-size="18" font-weight="700">21</text>
+<text x="792" y="1565" fill="#102f39" font-size="23" font-weight="700">PayPal</text>
+<text x="1004" y="1564" fill="#455e65" font-size="21" font-weight="500">线上收款与交易保障</text>
+<circle cx="734" cy="1655" r="8" fill="#32618c"/>
+<text x="755" y="1662" fill="#32618c" font-size="18" font-weight="700">39</text>
+<text x="792" y="1663" fill="#102f39" font-size="23" font-weight="700">伯克希尔·哈撒韦</text>
+<text x="1004" y="1662" fill="#455e65" font-size="21" font-weight="500">保险经营与跨行业资本配置</text>
+<circle cx="734" cy="1753" r="8" fill="#32618c"/>
+<text x="755" y="1760" fill="#32618c" font-size="18" font-weight="700">40</text>
+<text x="792" y="1761" fill="#102f39" font-size="23" font-weight="700">美国运通</text>
+<text x="1004" y="1760" fill="#455e65" font-size="21" font-weight="500">跨地支付与信用服务</text>
+<rect x="38" y="1801" width="622" height="701" fill="#fffdf6" rx="14"/>
+<rect x="38" y="1801" width="622" height="91" fill="#287349" rx="12"/>
+<rect x="38" y="1875" width="622" height="17" fill="#287349" rx="0"/>
+<path transform="translate(60 1820)" d="M3 10h26v24H3Z M29 19h9l7 9v6H29 M16 37a5 5 0 1 1-10 0 5 5 0 1 1 10 0 M42 37a5 5 0 1 1-10 0 5 5 0 1 1 10 0" fill="none" stroke="#fffdf6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="130" y="1840" fill="#fffdf6" font-size="29" font-weight="700">出行与交付</text>
+<text x="130" y="1873" fill="#fffdf6" font-size="22" font-weight="400">谁能在约定时间把人或货送到？</text>
+<rect x="71" y="1921" width="3" height="551" fill="#287349" rx="0"/>
+<circle cx="72" cy="1921" r="8" fill="#287349"/>
+<text x="93" y="1928" fill="#287349" font-size="18" font-weight="700">20</text>
+<text x="130" y="1929" fill="#102f39" font-size="23" font-weight="700">Uber</text>
+<text x="342" y="1928" fill="#455e65" font-size="21" font-weight="500">城市出行供需调度</text>
+<circle cx="72" cy="1976" r="8" fill="#287349"/>
+<text x="93" y="1983" fill="#287349" font-size="18" font-weight="700">22</text>
+<text x="130" y="1984" fill="#102f39" font-size="23" font-weight="700">Airbnb</text>
+<text x="342" y="1983" fill="#455e65" font-size="21" font-weight="500">非标准住宿与信任服务</text>
+<circle cx="72" cy="2031" r="8" fill="#287349"/>
+<text x="93" y="2038" fill="#287349" font-size="18" font-weight="700">23</text>
+<text x="130" y="2039" fill="#102f39" font-size="23" font-weight="700">携程</text>
+<text x="342" y="2038" fill="#455e65" font-size="21" font-weight="500">旅行分销与跨商家服务</text>
+<circle cx="72" cy="2086" r="8" fill="#287349"/>
+<text x="93" y="2093" fill="#287349" font-size="18" font-weight="700">24</text>
+<text x="130" y="2094" fill="#102f39" font-size="23" font-weight="700">联邦快递</text>
+<text x="342" y="2093" fill="#455e65" font-size="21" font-weight="500">限时运输与航空中转</text>
+<circle cx="72" cy="2141" r="8" fill="#287349"/>
+<text x="93" y="2148" fill="#287349" font-size="18" font-weight="700">27</text>
+<text x="130" y="2149" fill="#102f39" font-size="23" font-weight="700">西南航空</text>
+<text x="342" y="2148" fill="#455e65" font-size="21" font-weight="500">短途航空与快速过站</text>
+<circle cx="72" cy="2196" r="8" fill="#287349"/>
+<text x="93" y="2203" fill="#287349" font-size="18" font-weight="700">44</text>
+<text x="130" y="2204" fill="#102f39" font-size="23" font-weight="700">美团</text>
+<text x="342" y="2203" fill="#455e65" font-size="21" font-weight="500">本地交易与即时配送</text>
+<circle cx="72" cy="2251" r="8" fill="#287349"/>
+<text x="93" y="2258" fill="#287349" font-size="18" font-weight="700">45</text>
+<text x="130" y="2259" fill="#102f39" font-size="23" font-weight="700">易到用车</text>
+<text x="342" y="2258" fill="#455e65" font-size="21" font-weight="500">预约专车与司机结算</text>
+<circle cx="72" cy="2306" r="8" fill="#287349"/>
+<text x="93" y="2313" fill="#287349" font-size="18" font-weight="700">59</text>
+<text x="130" y="2314" fill="#102f39" font-size="23" font-weight="700">福特汽车 Ford</text>
+<text x="342" y="2313" fill="#455e65" font-size="21" font-weight="500">大众汽车、流水线与规模制造</text>
+<circle cx="72" cy="2361" r="8" fill="#287349"/>
+<text x="93" y="2368" fill="#287349" font-size="18" font-weight="700">63</text>
+<text x="130" y="2369" fill="#102f39" font-size="9" font-weight="700">宾夕法尼亚铁路 Pennsylvania Railroad</text>
+<text x="342" y="2368" fill="#455e65" font-size="18" font-weight="500">线路、枢纽与运输服务组成的铁路网络</text>
+<circle cx="72" cy="2416" r="8" fill="#287349"/>
+<text x="93" y="2423" fill="#287349" font-size="18" font-weight="700">65</text>
+<text x="130" y="2424" fill="#102f39" font-size="15" font-weight="700">通用汽车 General Motors</text>
+<text x="342" y="2423" fill="#455e65" font-size="20" font-weight="500">多个品牌和车型服务不同人生阶段</text>
+<circle cx="72" cy="2472" r="8" fill="#287349"/>
+<text x="93" y="2479" fill="#287349" font-size="18" font-weight="700">67</text>
+<text x="130" y="2480" fill="#102f39" font-size="23" font-weight="700">丰田汽车 Toyota</text>
+<text x="342" y="2479" fill="#455e65" font-size="21" font-weight="500">精益生产、质量反馈与多代汽车</text>
+<rect x="700" y="1801" width="622" height="701" fill="#fffdf6" rx="14"/>
+<rect x="700" y="1801" width="622" height="91" fill="#505899" rx="12"/>
+<rect x="700" y="1875" width="622" height="17" fill="#505899" rx="0"/>
+<path transform="translate(722 1820)" d="M3 44V19l13 8V15l14 8V5h10l4 39Z M11 35h4 M22 35h4 M33 35h4" fill="none" stroke="#fffdf6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="792" y="1840" fill="#fffdf6" font-size="29" font-weight="700">工程与制造</text>
+<text x="792" y="1873" fill="#fffdf6" font-size="22" font-weight="400">谁把一次突破变成可靠产品？</text>
+<rect x="733" y="1921" width="3" height="551" fill="#505899" rx="0"/>
+<circle cx="734" cy="1921" r="8" fill="#505899"/>
+<text x="755" y="1928" fill="#505899" font-size="18" font-weight="700">26</text>
+<text x="792" y="1929" fill="#102f39" font-size="23" font-weight="700">保时捷</text>
+<text x="1004" y="1928" fill="#455e65" font-size="21" font-weight="500">跑车工程与高端整车</text>
+<circle cx="734" cy="1966" r="8" fill="#505899"/>
+<text x="755" y="1973" fill="#505899" font-size="18" font-weight="700">42</text>
+<text x="792" y="1974" fill="#102f39" font-size="23" font-weight="700">特斯拉</text>
+<text x="1004" y="1973" fill="#455e65" font-size="21" font-weight="500">电动车、软件与充电网络</text>
+<circle cx="734" cy="2012" r="8" fill="#505899"/>
+<text x="755" y="2019" fill="#505899" font-size="18" font-weight="700">43</text>
+<text x="792" y="2020" fill="#102f39" font-size="23" font-weight="700">SpaceX</text>
+<text x="1004" y="2019" fill="#455e65" font-size="21" font-weight="500">商业发射与航天运输</text>
+<circle cx="734" cy="2058" r="8" fill="#505899"/>
+<text x="755" y="2065" fill="#505899" font-size="18" font-weight="700">48</text>
+<text x="792" y="2066" fill="#102f39" font-size="23" font-weight="700">雷士照明</text>
+<text x="1004" y="2065" fill="#455e65" font-size="21" font-weight="500">商业照明与工程经销网络</text>
+<circle cx="734" cy="2104" r="8" fill="#505899"/>
+<text x="755" y="2111" fill="#505899" font-size="18" font-weight="700">49</text>
+<text x="792" y="2112" fill="#102f39" font-size="23" font-weight="700">GoPro</text>
+<text x="1004" y="2111" fill="#455e65" font-size="21" font-weight="500">第一视角拍摄与安装配件</text>
+<circle cx="734" cy="2150" r="8" fill="#505899"/>
+<text x="755" y="2157" fill="#505899" font-size="18" font-weight="700">51</text>
+<text x="792" y="2158" fill="#102f39" font-size="23" font-weight="700">NVIDIA</text>
+<text x="1004" y="2157" fill="#455e65" font-size="21" font-weight="500">图形芯片与并行计算平台</text>
+<circle cx="734" cy="2196" r="8" fill="#505899"/>
+<text x="755" y="2203" fill="#505899" font-size="18" font-weight="700">55</text>
+<text x="792" y="2204" fill="#102f39" font-size="23" font-weight="700">AMD</text>
+<text x="1004" y="2203" fill="#455e65" font-size="21" font-weight="500">兼容处理器与计算加速器</text>
+<circle cx="734" cy="2242" r="8" fill="#505899"/>
+<text x="755" y="2249" fill="#505899" font-size="18" font-weight="700">56</text>
+<text x="792" y="2250" fill="#102f39" font-size="16" font-weight="700">标准石油 Standard Oil</text>
+<text x="1004" y="2249" fill="#455e65" font-size="19" font-weight="500">把易波动的原油变成稳定的煤油供应</text>
+<circle cx="734" cy="2288" r="8" fill="#505899"/>
+<text x="755" y="2295" fill="#505899" font-size="18" font-weight="700">58</text>
+<text x="792" y="2296" fill="#102f39" font-size="13" font-weight="700">通用电气 General Electric</text>
+<text x="1004" y="2295" fill="#455e65" font-size="20" font-weight="500">发电、用电设备与服务的工程体系</text>
+<circle cx="734" cy="2334" r="8" fill="#505899"/>
+<text x="755" y="2341" fill="#505899" font-size="18" font-weight="700">60</text>
+<text x="792" y="2342" fill="#102f39" font-size="13" font-weight="700">博尔顿与瓦特 Boulton &amp; Watt</text>
+<text x="1004" y="2341" fill="#455e65" font-size="20" font-weight="500">把节煤技术变成可交付的工厂动力</text>
+<circle cx="734" cy="2380" r="8" fill="#505899"/>
+<text x="755" y="2387" fill="#505899" font-size="18" font-weight="700">61</text>
+<text x="792" y="2388" fill="#102f39" font-size="23" font-weight="700">杜邦 DuPont</text>
+<text x="1004" y="2387" fill="#455e65" font-size="21" font-weight="500">化学研发、材料工程及客户应用</text>
+<circle cx="734" cy="2426" r="8" fill="#505899"/>
+<text x="755" y="2433" fill="#505899" font-size="18" font-weight="700">62</text>
+<text x="792" y="2434" fill="#102f39" font-size="23" font-weight="700">西门子 Siemens</text>
+<text x="1004" y="2433" fill="#455e65" font-size="21" font-weight="500">电气基础设施与工业数字化</text>
+<circle cx="734" cy="2472" r="8" fill="#505899"/>
+<text x="755" y="2479" fill="#505899" font-size="18" font-weight="700">64</text>
+<text x="792" y="2480" fill="#102f39" font-size="11" font-weight="700">卡内基钢铁 / 美国钢铁 U.S. Steel</text>
+<text x="1004" y="2479" fill="#455e65" font-size="18" font-weight="500">大宗材料、一体化制造与资本密集生产</text>
+<text x="48" y="2538" fill="#455e65" font-size="21" font-weight="400">每篇选取一个观察角度  /  同一家公司可能跨越多个市场</text>
 </svg>

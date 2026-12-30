@@ -1,1 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 489" role="img" aria-labelledby="title desc"><title id="title">标准石油 Standard Oil发展路线</title><desc id="desc">1870 标准石油成立｜由炼油入手；1882 信托组织形成｜控制多个经营实体；1890 反托拉斯法｜监管工具出现；1911 最高法院裁决｜原帝国拆分，继承公司分立</desc><defs><linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#f6faff"/><stop offset="1" stop-color="#e6eff6"/></linearGradient><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0 0L9 3L0 6Z" fill="#257b91"/></marker></defs><rect width="1200" height="489" rx="32" fill="url(#bg)"/><g font-family="-apple-system,BlinkMacSystemFont,'Noto Sans CJK SC','Microsoft YaHei',sans-serif"><text x="48" y="56" font-size="20" font-weight="700" fill="#276779"><tspan x="48" dy="0">Standard Oil · 发展路线</tspan></text><text x="48" y="109" font-size="34" font-weight="750" fill="#122b40"><tspan x="48" dy="0">从创立到最近可核实节点</tspan></text><rect x="48" y="153" width="526" height="124" rx="20" fill="#fff" stroke="#d2e1e9" stroke-width="1.5"/><text x="66" y="189" font-size="24" font-weight="750" fill="#1b7187"><tspan x="66" dy="0">1870</tspan></text><text x="66" y="230" font-size="22" font-weight="540" fill="#203b4e"><tspan x="66" dy="0">标准石油成立 · 由炼油入手</tspan></text><path d="M580 216h25" stroke="#257b91" stroke-width="3" marker-end="url(#arrow)"/><rect x="616" y="153" width="526" height="124" rx="20" fill="#fff" stroke="#d2e1e9" stroke-width="1.5"/><text x="634" y="189" font-size="24" font-weight="750" fill="#1b7187"><tspan x="634" dy="0">1882</tspan></text><text x="634" y="230" font-size="22" font-weight="540" fill="#203b4e"><tspan x="634" dy="0">信托组织形成 · 控制多个经营实体</tspan></text><path d="M879 278v15" stroke="#257b91" stroke-width="3" marker-end="url(#arrow)"/><rect x="48" y="305" width="526" height="124" rx="20" fill="#fff" stroke="#d2e1e9" stroke-width="1.5"/><text x="66" y="341" font-size="24" font-weight="750" fill="#1b7187"><tspan x="66" dy="0">1890</tspan></text><text x="66" y="382" font-size="22" font-weight="540" fill="#203b4e"><tspan x="66" dy="0">反托拉斯法 · 监管工具出现</tspan></text><path d="M580 368h25" stroke="#257b91" stroke-width="3" marker-end="url(#arrow)"/><rect x="616" y="305" width="526" height="124" rx="20" fill="#e0f2e7" stroke="#d2e1e9" stroke-width="1.5"/><text x="634" y="341" font-size="24" font-weight="750" fill="#1b7187"><tspan x="634" dy="0">1911</tspan></text><text x="634" y="382" font-size="22" font-weight="540" fill="#203b4e"><tspan x="634" dy="0">最高法院裁决 · 原帝国拆分，继承公司分立</tspan></text><text x="48" y="475" font-size="16" font-weight="450" fill="#52677a"><tspan x="48" dy="0">按节点先后阅读 · 图中间距不是实际年份比例 · 当前继承业务需按不同法人核对</tspan></text></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="642" viewBox="0 0 1160 642" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>标准石油 Standard Oil · 把易波动的原油变成稳定的煤油供应</title>
+<rect x="0" y="0" width="1160" height="642" fill="#f6f3e9" rx="0"/>
+<rect x="0" y="0" width="1160" height="163" fill="#102f39" rx="0"/>
+<path transform="translate(47 32)" d="M3 44V19l13 8V15l14 8V5h10l4 39Z M11 35h4 M22 35h4 M33 35h4" fill="none" stroke="#ffd07a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="114" y="65" fill="#fffdf6" font-size="37" font-weight="700">标准石油 Standard Oil</text>
+<text x="114" y="119" fill="#a8dbd0" font-size="27" font-weight="500">把易波动的原油变成稳定的煤油供应</text>
+<text x="830" y="64" fill="#ffd07a" font-size="23" font-weight="600">图解商业帝国   /   56</text>
+<text x="830" y="119" fill="#fffdf6" font-size="28" font-weight="600">工程与制造</text>
+<rect x="0" y="163" width="1160" height="92" fill="#f8e6bf" rx="0"/>
+<text x="48" y="220" fill="#7a4418" font-size="25" font-weight="700">市场缺口</text>
+<text x="211" y="221" fill="#102f39" font-size="30" font-weight="650">为什么洛克菲勒先控制炼油而不是赌油井？</text>
+<rect x="195" y="309" width="4" height="264" fill="#505899" rx="0"/>
+<circle cx="197" cy="309" r="15" fill="#505899"/>
+<circle cx="197" cy="309" r="7" fill="#fffdf6"/>
+<text x="36" y="318" fill="#505899" font-size="25" font-weight="700">1870</text>
+<text x="243" y="319" fill="#102f39" font-size="29" font-weight="700">标准石油成立／由炼油入手</text>
+<text x="656" y="319" fill="#505899" font-size="31" font-weight="600">→</text>
+<text x="709" y="318" fill="#455e65" font-size="27" font-weight="500">炼油能力起步</text>
+<rect x="239" y="353" width="870" height="1" fill="#cccfc6" rx="0"/>
+<circle cx="197" cy="397" r="15" fill="#505899"/>
+<circle cx="197" cy="397" r="7" fill="#fffdf6"/>
+<text x="36" y="406" fill="#505899" font-size="25" font-weight="700">1882</text>
+<text x="243" y="407" fill="#102f39" font-size="26" font-weight="700">信托组织形成／控制多个经营实体</text>
+<text x="656" y="407" fill="#505899" font-size="31" font-weight="600">→</text>
+<text x="709" y="406" fill="#455e65" font-size="27" font-weight="500">集中多实体治理</text>
+<rect x="239" y="441" width="870" height="1" fill="#cccfc6" rx="0"/>
+<circle cx="197" cy="485" r="15" fill="#505899"/>
+<circle cx="197" cy="485" r="7" fill="#fffdf6"/>
+<text x="36" y="494" fill="#505899" font-size="25" font-weight="700">1890</text>
+<text x="243" y="495" fill="#102f39" font-size="29" font-weight="700">反托拉斯法／监管工具出现</text>
+<text x="656" y="495" fill="#505899" font-size="31" font-weight="600">→</text>
+<text x="709" y="494" fill="#455e65" font-size="27" font-weight="500">限制不合理垄断</text>
+<rect x="239" y="529" width="870" height="1" fill="#cccfc6" rx="0"/>
+<circle cx="197" cy="573" r="15" fill="#505899"/>
+<text x="36" y="582" fill="#505899" font-size="25" font-weight="700">1911</text>
+<text x="243" y="583" fill="#102f39" font-size="23" font-weight="700">最高法院裁决／原帝国拆成34家公司</text>
+<text x="656" y="583" fill="#505899" font-size="31" font-weight="600">→</text>
+<text x="709" y="582" fill="#455e65" font-size="27" font-weight="500">原帝国拆为34家</text>
+<rect x="0" y="632" width="1160" height="10" fill="#505899" rx="0"/>
+</svg>
