@@ -1,6 +1,6 @@
 # 联邦快递｜为什么把包裹送到孟菲斯再转一圈？
 
-[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md)
+[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史)
 
 ## 公司档案
 
@@ -26,12 +26,15 @@
 - 1973 孟菲斯枢纽起运
 - 1980 年代发展电子追踪
 - 1998 收购 Caliber System
+- 2023 宣布 One FedEx 网络合并安排
+- 2024 起推进组织整合
+- **最新核对节点**：[2026 Q3 综合运输效率仍在检验](https://investors.fedex.com/news-and-events/investor-news/investor-news-details/2026/FedEx-Reports-Strong-Third-Quarter-Results-038f3037d/default.aspx)（2026-12-30 核对）
 
 ### 商业亮点
 
 中心辐射式网络使小城市共享航班资源，规模密度、时效和异常处理共同影响成本。
 
-*档案与时间点依据：[原有发展路线图](../atlas/24-fedex.svg) · [本篇参考资料](#参考资料) · [联邦快递四十年回顾](https://newsroom.fedex.com/newsroom/global-english/fedex-marks-40th-anniversary-with-community-service-eye-to-the-future)。*
+*档案与时间点依据：[原有发展路线图](../atlas/24-fedex.svg) · [重量级产品成长史](#重量级产品成长史) · [本篇参考资料](#参考资料) · [联邦快递四十年回顾](https://newsroom.fedex.com/newsroom/global-english/fedex-marks-40th-anniversary-with-community-service-eye-to-the-future)。*
 
 ---
 
@@ -114,6 +117,26 @@ flowchart LR
 紧急备件和一件普通网购衬衫，对晚到一天的容忍度相差很远。电商自建网络可以先拿走密度最高的普通包裹。联邦快递若要守住跨地区的限时服务，就要看剩下的高时效货物愿意付多少溢价，能否支撑那些即使没有装满也得起飞的班次。
 
 现在再看那只绕路的零件。它在天上多花了一点时间，换回来的是不用躺在地上等同路的伙伴。咱们平常算路程爱用公里，可厂长在车间门口，一直是拿钟表算的。
+
+## 重量级产品成长史
+
+### 隔夜交付如何扩成综合运输与网络整合
+
+1973 年 Federal Express 集中隔夜包裹到孟菲斯分拣：即使多飞一段路，也把多条城市间低密度航线汇集成可以排班的网络。追踪系统使寄件人可以提前判断货物是否按期到达，1980 年代更多地面与国际网络逐步扩展承诺范围。
+
+1998 年收购 Caliber 后，地面、快递等网络分工满足速度和价格不同的订单。但平行网络可能在相同街道重复送件。2023 年宣布 One FedEx 整合安排，2024 年开始企业组织整合，后续网络优化必须保住快件时效，不能为省固定成本将明天的包裹变成后天。
+
+**最新可核实的经营或产品节点（截至 2026-12-30）。** 2026 年 10 月 28 日披露截至 9 月 30 日持续经营收入 229 亿美元、上年同期 204 亿美元；调整营业利润率 5.3% 对 5.1%。该结果不是所有整合线路的直接因果证据。 [最新资料](https://investors.fedex.com/news-and-events/investor-news/investor-news-details/2026/FedEx-Reports-Strong-Third-Quarter-Results-038f3037d/default.aspx) · [补充资料 2](https://investors.fedex.com/news-and-events/investor-news/investor-news-details/2023/FedEx-Announces-Planned-Consolidation-of-Operating-Companies/)。
+
+### SMART 产品选择与验收（复盘）
+
+以下是根据该产品路径提出的可检验决策，并非企业当时公开承诺的 KPI；具体阈值需按试点基线和风险设定。
+
+- **S · Specific（具体）：** 整合一座城市的重复取派线路。
+- **M · Measurable（可衡量）：** 测准时交付、每站包裹数、车辆里程、索赔与单件成本。
+- **A · Achievable（可实现）：** 先用数据选择有重叠的线路。
+- **R · Relevant（相关）：** 优先兑现隔夜承诺。
+- **T · Time-bound（有时限）：** 三个月分线路对照，延误增加则回滚。
 
 ## 影像与资料
 

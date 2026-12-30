@@ -71,3 +71,18 @@ for p in articles:
 for p in (root / "logos").glob("*.svg"):
     ElementTree.parse(p)
 print(f"Verified {profiles} company profiles and gallery entries")
+
+# Product histories: dated and sourced, with repeatable SMART review.
+product_index = (root / "products/README.md").read_text()
+for p in articles:
+    s = p.read_text()
+    assert s.count("## 重量级产品成长史") == 1, p
+    assert "[重量级产品成长史](#重量级产品成长史)" in s.split("\n## ", 1)[0], p
+    history = s.split("## 重量级产品成长史", 1)[1].split("\n## ", 1)[0]
+    assert "### SMART 产品选择与验收" in history, p
+    assert "2026-12-30" in history and re.search(r"https?://", history), p
+    for label in ("Specific", "Measurable", "Achievable", "Relevant", "Time-bound"):
+        assert label in history, (p, label)
+    assert "最新核对节点" in s.split("## 案例正文", 1)[0], p
+    assert f"../cases/{p.name}#重量级产品成长史" in product_index, p
+print(f"Verified {len(articles)} sourced product histories and SMART reviews")

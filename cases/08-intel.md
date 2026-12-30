@@ -1,6 +1,6 @@
 # 英特尔｜电脑里的零件怎么有了自己的品牌？
 
-[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md)
+[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史)
 
 ## 公司档案
 
@@ -25,14 +25,17 @@
 - 1971 4004
 - 1978 8086
 - 1985 386
+- 1990—2000 年代 Xeon 服务器处理器
 - 1991 Intel Inside
 - 1993 Pentium
+- 2021 IDM 2.0
+- **最新核对节点**：[2026 Q3 CPU 与制造转型继续](https://www.intc.com/news-events/press-releases/detail/1786/intel-reports-third-quarter-2026-financial-results)（2026-12-30 核对）
 
 ### 商业亮点
 
 指令集兼容、软件生态与整机渠道让芯片成为用户可辨认的品牌；制造和产品路线需要同步迭代。
 
-*档案与时间点依据：[原有发展路线图](../atlas/08-intel.svg) · [本篇参考资料](#参考资料) · [英特尔芯片时间线](https://www.intel.com/content/dam/www/public/us/en/documents/corporate-information/history-intel-chips-timeline-poster.pdf#page=1)。*
+*档案与时间点依据：[原有发展路线图](../atlas/08-intel.svg) · [重量级产品成长史](#重量级产品成长史) · [本篇参考资料](#参考资料) · [英特尔芯片时间线](https://www.intel.com/content/dam/www/public/us/en/documents/corporate-information/history-intel-chips-timeline-poster.pdf#page=1)。*
 
 ---
 
@@ -119,6 +122,26 @@ flowchart LR
 一家芯片公司可以在产品市场与英特尔竞争，同时考虑请它代工。此时工程团队还会追问，产能吃紧时谁先交货，设计资料怎样隔离，下一代工艺延期由谁承担损失。与台积电竞争时，能让客户提前几年放心押上研发预算的合作记录，和晶体管性能同样值得观察。
 
 下回再看见那张贴纸，不妨想想冰箱。要是你能在商场里亲耳听出两台冰箱哪台更安静，认准压缩机牌子的必要就小了。零件厂花钱教会你的那条挑选办法，得赶在你找到更方便的办法以前才管用。
+
+## 重量级产品成长史
+
+### 从存储芯片退到处理器，再接受制造模式考验
+
+早期 Intel 依靠存储器，面对竞争与价格压力，1980 年代把资源转向微处理器。1981 年 IBM PC 采用 8088，兼容机扩张让软件和 CPU 形成使用习惯；1991 年 Intel Inside 把普通消费者看不到的零件变成选购理由。
+
+数据中心承担更高可靠性和吞吐的需求，Xeon 让相似架构向服务器扩张。移动、GPU 和 AI 加速器又暴露出兼容性的限度：工作负载变化时，原有 CPU 平台不保证胜出。2021 年起 IDM 2.0 试图同时做好自有产品和对外代工，制造良率、产能利用与外部客户订单必须分别验证。
+
+**最新可核实的经营或产品节点（截至 2026-12-30）。** 2026 年三季度公司收入 165 亿美元，同比增长 21%；管理层披露 CPU 需求及制程进展。总收入不能证明晶圆代工已经盈利或某一制程已批量兑现。 [最新资料](https://www.intc.com/news-events/press-releases/detail/1786/intel-reports-third-quarter-2026-financial-results)。
+
+### SMART 产品选择与验收（复盘）
+
+以下是根据该产品路径提出的可检验决策，并非企业当时公开承诺的 KPI；具体阈值需按试点基线和风险设定。
+
+- **S · Specific（具体）：** 选择可量产的服务器 CPU，而非只追实验室频率。
+- **M · Measurable（可衡量）：** 考察每瓦有效吞吐、良率、客户复购和单位成本。
+- **A · Achievable（可实现）：** 在既有 x86 客户中逐步移植。
+- **R · Relevant（相关）：** 使制造投资服务真实需求。
+- **T · Time-bound（有时限）：** 用两个量产季度验收，延期或低良率则调整产能。
 
 ## 影像与资料
 

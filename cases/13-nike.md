@@ -1,6 +1,6 @@
 # 耐克｜一台华夫饼机怎样启发跑鞋设计？
 
-[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md)
+[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史)
 
 ## 公司档案
 
@@ -23,16 +23,20 @@
 ### 关键时间点
 
 - 1964 Blue Ribbon Sports
-- 1971 Nike 品牌
 - 1970 年代 Waffle 系列
+- 1971 Nike 品牌
 - 1984 签约乔丹
 - 1987 Air Max
+- 2012 Flyknit
+- 2017 Vaporfly
+- 2026 Gyakusou 新系列
+- **最新核对节点**：[2026-12 性能创新加码，营收仍承压](https://investors.nike.com/news-events/press-releases/detail/581/nike-inc-reports-fiscal-2027-second-quarter-results)（2026-12-30 核对）
 
 ### 商业亮点
 
 用运动员反馈改进产品，再以品牌叙事和渠道扩大需求；库存和折扣仍决定盈利质量。
 
-*档案与时间点依据：[原有发展路线图](../atlas/13-nike.svg) · [本篇参考资料](#参考资料) · [Jordan 品牌设计](https://about.nike.com/en/newsroom/releases/jordan-brand-basketball-design/)。*
+*档案与时间点依据：[原有发展路线图](../atlas/13-nike.svg) · [重量级产品成长史](#重量级产品成长史) · [本篇参考资料](#参考资料) · [Jordan 品牌设计](https://about.nike.com/en/newsroom/releases/jordan-brand-basketball-design/)。*
 
 ---
 
@@ -106,6 +110,26 @@
 一个跑者可以穿耐克参加比赛，平时却在专业跑鞋店听从店员建议换上别的品牌。耐克通过自营渠道能更直接地接触老顾客，竞争者却可能在试穿环节先接触新手。看一双鞋何时磨坏、跑者回到哪里买下一双，能帮助判断品牌和零售伙伴各自握着哪一段关系。
 
 假如有一天你也想试试耐克的办法，倒不必先去签下冠军。找一个明天还得来跑步的人，把旧鞋和新鞋并排放在他面前。等他自己选完，再问一句为什么。你大概就知道下一双该改哪儿了。
+
+## 重量级产品成长史
+
+### 从华夫底跑鞋到重返运动表现的竞争
+
+早期代理日本跑鞋时，奈特知道跑步者不是只想买商标；鲍尔曼尝试鞋底与重量，1970 年代 Waffle Trainer 把运动场里的具体问题变成商品。1984 年签约乔丹，1985 年 Air Jordan 上市，把鞋的性能与运动员故事连接起来。
+
+Air 气垫、Flyknit、Vaporfly 等技术持续围绕减重、缓震或跑步效率设计。品牌通过批发与直营触达跑者，直营渠道扩张可多拿零售利润，却会削弱店铺帮助新品试穿和发现的作用。2020 年代争夺跑步用户时，光靠旧款限量销售的热度未必能保住性能优势。
+
+**最新可核实的经营或产品节点（截至 2026-12-30）。** 2026 年 12 月 17 日 FY27 Q2 财报收入 110 亿美元，同比下降 11%，公司表示将聚焦运动表现创新与市场健康。12 月 3 日 Gyakusou 系列亦恢复推出。两件事并不能证明复苏已完成。 [最新资料](https://investors.nike.com/news-events/press-releases/detail/581/nike-inc-reports-fiscal-2027-second-quarter-results) · [补充资料 2](https://about.nike.com/en/newsroom/releases/nike-gyakusou-returns-to-challenge-what-performance-running-looks-like-next)。
+
+### SMART 产品选择与验收（复盘）
+
+以下是根据该产品路径提出的可检验决策，并非企业当时公开承诺的 KPI；具体阈值需按试点基线和风险设定。
+
+- **S · Specific（具体）：** 针对长距离跑者解决鞋重、疲劳或适配问题。
+- **M · Measurable（可衡量）：** 测真实跑者复购、退换货、损伤投诉及经销商库存。
+- **A · Achievable（可实现）：** 用运动员测试和专业跑店而非只靠广告。
+- **R · Relevant（相关）：** 新品必须建立运动可信度。
+- **T · Time-bound（有时限）：** 一个完整训练季后复盘。
 
 ## 影像与资料
 
