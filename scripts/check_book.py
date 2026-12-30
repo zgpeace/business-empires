@@ -223,3 +223,29 @@ for svg in product_visual_files:
     assert element.get("viewBox") and f"]({svg.name})" in product_visual_index, svg
 assert len(product_visual_files) - decision_count == 10
 print(f"Verified {decision_count} product-decision visuals across {len(articles)} companies and 10 numerical/financial diagrams")
+
+# Cross-company chapters: independent reading, accessible figures and traceable observations.
+comparison = root / "comparisons"
+comparison_index = (comparison / "README.md").read_text()
+comparison_docs = sorted(comparison.glob("0[1-5]-*.md"))
+comparison_figures = sorted((comparison / "figures").glob("*.svg"))
+assert len(comparison_docs) == 5 and len(comparison_figures) == 19
+for p in comparison_docs:
+    s = p.read_text()
+    assert f"]({p.name})" in comparison_index and "SMART" in s and "https://" in s, p
+for p in comparison_figures:
+    el = ElementTree.parse(p).getroot()
+    assert el.find("s:title", ns) is not None and el.find("s:desc", ns) is not None, p
+    assert el.get("viewBox") and f"](figures/{p.name})" in comparison_index, p
+    assert sum(f"](figures/{p.name})" in d.read_text() for d in comparison_docs) == 1, p
+with (comparison / "data.csv").open(encoding="utf-8-sig", newline="") as f:
+    comparison_data = list(csv.DictReader(f))
+assert len(comparison_data) == 78
+assert len({r["topic"] for r in comparison_data}) == 5
+source_text = (comparison / "sources.md").read_text()
+for r in comparison_data:
+    assert all(r.values()), r
+    float(r["value"])
+    assert r["url"].startswith("https://") and r["source_id"] in source_text and r["url"] in source_text, r
+assert "comparisons/README.md" in (root / "README.md").read_text()
+print(f"Verified {len(comparison_docs)} cross-company chapters, {len(comparison_figures)} diagrams and {len(comparison_data)} sourced observations")

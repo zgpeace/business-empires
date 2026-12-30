@@ -32,6 +32,14 @@
 
 [亚马逊 Marketplace](products/01-amazon.md#p02) · [iPhone](products/03-apple.md#p06) · [任天堂 Switch](products/37-nintendo.md#p06) · [NVIDIA CUDA](products/51-nvidia.md#p03) · [Anthropic MCP](products/53-anthropic.md#p06)
 
+## 跨企业专题 · 同一项生意，不同的选择
+
+[进入产业对照阅读室：5篇专题、19张原创图解、78条带来源的数据观测](comparisons/README.md)。用同一种需求看不同企业为什么做成（或没做成），并把市场份额、各家财报、真实价格和教学假设分开。资料核对截至 2026-12-30。
+
+![同一个订单系统的四朵云](comparisons/figures/cloud-workload.svg)
+
+[云计算](comparisons/01-cloud.md) · [AI 模型与工作流](comparisons/02-ai.md) · [芯片与算力](comparisons/03-chip.md) · [零售与电商](comparisons/04-retail.md) · [创新成败对照](comparisons/05-success-failure.md)
+
 ## 逐产品阅读 · 从 AWS 的三个选择开始
 
 - [S3：把储存做成互联网接口](products/01-amazon.md#p05)

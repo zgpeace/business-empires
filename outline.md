@@ -2,6 +2,8 @@
 
 [图解阅读室](visuals/README.md) · [重量级产品图解](product-visuals/README.md) · 每篇先读图解开场，再读案例故事；公司档案、产品成长史及员工专题后置保留。
 
+**跨企业对照：** [5篇专题、19张图解与真实数据](comparisons/README.md)，对比云计算、AI、芯片、零售及成败路径。
+
 [回到首页](README.md) · [商业全景图](atlas/README.md) · [按公司找视频](videos.md)
 
 每篇从一个问题开始，再用三个阅读要点梳理案例。点击公司名进入正文。
