@@ -32,35 +32,36 @@
 <text x="709" y="494" fill="#455e65" font-size="27" font-weight="500">让卖家也能借用配送网络</text>
 <rect x="239" y="529" width="870" height="1" fill="#cccfc6" rx="0"/>
 <circle cx="197" cy="573" r="15" fill="#b64729"/>
+<circle cx="197" cy="573" r="7" fill="#fffdf6"/>
 <text x="36" y="582" fill="#b64729" font-size="25" font-weight="700">2006</text>
 <text x="243" y="583" fill="#102f39" font-size="29" font-weight="700">S3 和 EC2 上线</text>
 <text x="656" y="583" fill="#b64729" font-size="31" font-weight="600">→</text>
 <text x="709" y="582" fill="#455e65" font-size="27" font-weight="500">开发者也能按需租用设施</text>
-<rect x="239" y="617" width="870" height="1" fill="#cccfc6"/>
+<rect x="239" y="617" width="870" height="1" fill="#cccfc6" rx="0"/>
 <circle cx="197" cy="661" r="15" fill="#b64729"/>
 <circle cx="197" cy="661" r="7" fill="#fffdf6"/>
 <text x="36" y="670" fill="#b64729" font-size="25" font-weight="700">2008–16</text>
-<text x="243" y="671" fill="#102f39" font-size="27" font-weight="700">CloudFront / RDS / Lambda</text>
+<text x="243" y="671" fill="#102f39" font-size="29" font-weight="700">CloudFront·RDS·Lambda</text>
 <text x="656" y="671" fill="#b64729" font-size="31" font-weight="600">→</text>
-<text x="709" y="670" fill="#455e65" font-size="27" font-weight="500">从设施扩展到托管服务</text>
-<rect x="239" y="705" width="870" height="1" fill="#cccfc6"/>
+<text x="709" y="670" fill="#455e65" font-size="27" font-weight="500">从基础资源扩展到托管服务</text>
+<rect x="239" y="705" width="870" height="1" fill="#cccfc6" rx="0"/>
 <circle cx="197" cy="749" r="15" fill="#b64729"/>
 <circle cx="197" cy="749" r="7" fill="#fffdf6"/>
 <text x="36" y="758" fill="#b64729" font-size="25" font-weight="700">2017–22</text>
-<text x="243" y="759" fill="#102f39" font-size="27" font-weight="700">SageMaker 与自研芯片</text>
+<text x="243" y="759" fill="#102f39" font-size="29" font-weight="700">SageMaker与自研芯片</text>
 <text x="656" y="759" fill="#b64729" font-size="31" font-weight="600">→</text>
-<text x="709" y="758" fill="#455e65" font-size="27" font-weight="500">训练、部署与算力效率</text>
-<rect x="239" y="793" width="870" height="1" fill="#cccfc6"/>
+<text x="709" y="758" fill="#455e65" font-size="27" font-weight="500">提升训练部署与算力效率</text>
+<rect x="239" y="793" width="870" height="1" fill="#cccfc6" rx="0"/>
 <circle cx="197" cy="837" r="15" fill="#b64729"/>
 <circle cx="197" cy="837" r="7" fill="#fffdf6"/>
 <text x="36" y="846" fill="#b64729" font-size="25" font-weight="700">2023–25</text>
-<text x="243" y="847" fill="#102f39" font-size="27" font-weight="700">Bedrock 与 AgentCore</text>
+<text x="243" y="847" fill="#102f39" font-size="29" font-weight="700">Bedrock与AgentCore</text>
 <text x="656" y="847" fill="#b64729" font-size="31" font-weight="600">→</text>
 <text x="709" y="846" fill="#455e65" font-size="27" font-weight="500">模型接入到智能体运行</text>
-<rect x="239" y="881" width="870" height="1" fill="#cccfc6"/>
+<rect x="239" y="881" width="870" height="1" fill="#cccfc6" rx="0"/>
 <circle cx="197" cy="925" r="15" fill="#b64729"/>
 <text x="36" y="934" fill="#b64729" font-size="25" font-weight="700">2026</text>
-<text x="243" y="935" fill="#102f39" font-size="27" font-weight="700">re:Invent · AWS 二十年</text>
+<text x="243" y="935" fill="#102f39" font-size="29" font-weight="700">re:Invent·AWS二十年</text>
 <text x="656" y="935" fill="#b64729" font-size="31" font-weight="600">→</text>
 <text x="709" y="934" fill="#455e65" font-size="27" font-weight="500">推理成本与智能体治理</text>
 <rect x="0" y="984" width="1160" height="10" fill="#b64729" rx="0"/>

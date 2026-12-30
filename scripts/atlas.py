@@ -47,9 +47,10 @@ for i,p in enumerate(files,1):
  j=int(g)-1
  cat,_,c,d=groups[j]
  stages=[s.split(' ',1)[0:1]+s.split(' ',1)[1].rsplit(' ',1) for s in steps]
- assert len(stages)==4
+ assert len(stages)>=4
  entries.append((j,n,name,p,role,q,stages))
- start(1160,642,name+' · '+role)
+ height=642+(len(stages)-4)*88
+ start(1160,height,name+' · '+role)
  rect(0,0,1160,163,ink)
  icon(47,32,d,gold)
  label(114,65,name,42,white,700,460)
@@ -59,17 +60,17 @@ for i,p in enumerate(files,1):
  rect(0,163,1160,92,'#f8e6bf')
  label(48,220,'市场缺口',25,'#7a4418',700)
  label(211,221,q,30,ink,650,909)
- rect(195,309,4,264,c)
+ rect(195,309,4,(len(stages)-1)*88,c)
  for k,(when,event,effect) in enumerate(stages):
   y=309+k*88
   if k:rect(239,y-44,870,1,'#cccfc6')
   dot(197,y,15,c)
-  if k!=3:dot(197,y,7,white)
+  if k!=len(stages)-1:dot(197,y,7,white)
   label(36,y+9,when,25,c,700,141)
   label(243,y+10,event,29,ink,700,390)
   label(656,y+10,'→',31,c,600)
   label(709,y+9,effect,27,muted,500,426)
- rect(0,632,1160,10,c)
+ rect(0,height-10,1160,10,c)
  save(p.stem+'.svg')
 start(1360,1930,'图解商业帝国 · 五十五家公司的商业全景')
 rect(0,0,1360,171,ink)
@@ -77,7 +78,7 @@ label(53,82,'商业全景图',54,white,700)
 label(55,133,'一家公司，靠解决哪一个问题占住位置？',28,'#a8dbd0')
 label(999,84,'55 家  /  8 个视角',32,gold,650)
 label(999,132,'编号对应全书目录',24,white)
-md=['# 商业全景图','[全书目录](../README.md) · [图片说明](../credits.md)','按顾客遇到的问题找公司。每家只选一个主要观察角度，兼营多种业务的公司还可以沿下面的路线交叉阅读。图中既有成长也有失利，所列位置对应文中讨论的时期。','![八个视角看五十五家公司](map.svg)']
+md=['# 商业全景图','[全书目录](../README.md) · [产品成长史和最新时间点（55 家）](../products/README.md) · [图片说明](../credits.md)','按顾客遇到的问题找公司。每家只选一个主要观察角度，兼营多种业务的公司还可以沿下面的路线交叉阅读。图中既有成长也有失利，所列位置对应文中讨论的时期。每张路线图增加最近有证据的节点（资料核对截至 2026-12-30）；更完整的时间线、来源及口径见各篇公司的档案与成长史。','![八个视角看五十五家公司](map.svg)']
 md.append('''<a id="ai"></a>
 
 ## 一位编程助手背后的五家公司
@@ -166,7 +167,7 @@ for j,(cat,question,c,d) in enumerate(groups):
   md[-1]+=f'\n| [{n} {name}](../cases/{p.name}) | {role} | {q} |'
 label(48,1910,'每篇选取一个观察角度  /  同一家公司可能跨越多个市场',21,muted)
 save('map.svg')
-md+=['## 如何读路线图','每篇依时间或经营阶段选取四个节点，左栏为年份或阶段，中栏为事件，右栏为它带来的变化或需要验证的问题。不同业务可能同时发展，点距不代表年数。人物包括创办人和后来改变方向的经营者。史料与图片出处随各章列出，市场缺口与生态位为本书的分析。','[图解数据](routes.txt) · [生成脚本](../scripts/atlas.py)']
+md+=['## 如何读路线图','每篇依时间或经营阶段选择关键节点，并补充最近可核实的节点，左栏为年份或阶段，中栏为事件，右栏为它带来的变化或需要验证的问题。不同业务可能同时发展，点距不代表年数。人物包括创办人和后来改变方向的经营者。史料与图片出处随各章列出，市场缺口与生态位为本书的分析。','[图解数据](routes.txt) · [生成脚本](../scripts/atlas.py)']
 (A/'README.md').write_text('\n\n'.join(md)+'\n')
 
 # Three stages and a limiting condition for each AI chapter.
