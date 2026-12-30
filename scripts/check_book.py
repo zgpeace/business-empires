@@ -80,7 +80,7 @@ for p in articles:
     assert "[重量级产品成长史](#重量级产品成长史)" in s.split("\n## ", 1)[0], p
     history = s.split("## 重量级产品成长史", 1)[1].split("\n## ", 1)[0]
     assert "### SMART 产品选择与验收" in history, p
-    assert "2026-12-30" in history and re.search(r"https?://", history), p
+    assert re.search(r"2026-12-(?:30|31)", history) and re.search(r"https?://", history), p
     for label in ("Specific", "Measurable", "Achievable", "Relevant", "Time-bound"):
         assert label in history, (p, label)
     assert "最新核对节点" in s.split("## 公司档案", 1)[1].split("\n## ", 1)[0], p
@@ -121,7 +121,7 @@ for p in articles:
     dossier = root / "culture" / p.name
     assert dossier.is_file(), p
     s = dossier.read_text()
-    assert "2026-12-30" in s and len(re.findall(r"https?://", s)) >= 1, p
+    assert re.search(r"2026-12-(?:30|31)", s) and len(re.findall(r"https?://", s)) >= 1, p
     for label in ("## 商业地位", "## 企业文化", "## 对员工好的地方", "## 晋升级别与职业发展", "## 晋升难度", "## 对员工不利", "## 综合判断", "## 参考资料"):
         assert label in s, (p, label)
     assert f"](../culture/{p.name})" in p.read_text(), p
@@ -149,7 +149,7 @@ for p in articles:
     s = (compdir / p.name).read_text()
     for label in ("## 美国薪酬与不同职级", "## 中国大陆薪酬与不同职级", "## 福利、奖金及股票", "## 工作强度与平均晋升时间", "### 平均晋升实际耗时", "## 参考资料"):
         assert label in s, (p, label)
-    assert "2026-12-30" in s and f"]({p.name})" in comp_index, p
+    assert re.search(r"2026-12-(?:30|31)", s) and f"]({p.name})" in comp_index, p
     assert f"](../compensation/{p.name})" in (root / "culture" / p.name).read_text(), p
 print(f"Verified {len(articles)} compensation dossiers, {len(observations)} sourced observations and market separation")
 

@@ -1,12 +1,12 @@
 # 产品图解阅读室｜从普通人的问题看产品如何长大
 
-[首页](../README.md) · [全部375项产品故事](../products/README.md) · [67家公司机制图](../visuals/README.md)
+[首页](../README.md) · [全部412项产品故事](../products/README.md) · [79家公司机制图](../visuals/README.md)
 
-**从案例提炼方法：** [六种商业思维模型、67家公司对应表和SMART工作表](../frameworks/README.md)，以真实案例检验适用条件及反例。
+**从案例提炼方法：** [六种商业思维模型、79家公司对应表和SMART工作表](../frameworks/README.md)，以真实案例检验适用条件及反例。
 
 **跨企业对照：** [5篇专题、19张图解与真实数据](../comparisons/README.md)，对比云计算、AI、芯片、零售及成败路径。
 
-这一阶段为 **125 项代表产品、业务、失败项目和研究系统** 单独制作决策与演进图，覆盖全部 67 家公司。每张图先问一个具体问题，画出原先的解决方式和新的选择，再以三个关键节点展示扩张过程。原档案中的产品实物、服务或历史照片全部保留；这些新图是原创机制或数据示意，不是历史实物照片、真实界面截图或公司宣传画。
+这一阶段为 **162 项代表产品、业务、失败项目和研究系统** 单独制作决策与演进图，覆盖全部 79 家公司。每张图先问一个具体问题，画出原先的解决方式和新的选择，再以三个关键节点展示扩张过程。原档案中的产品实物、服务或历史照片全部保留；这些新图是原创机制或数据示意，不是历史实物照片、真实界面截图或公司宣传画。
 
 ## 读图示范
 
@@ -26,7 +26,7 @@
 
 [图解 RDS](01-amazon-p07.svg) · [图解 Bedrock](01-amazon-p13.svg) · [图解 CUDA](51-nvidia-p03.svg) · [图解 DGX](51-nvidia-p05.svg) · [图解 MCP](53-anthropic-p06.svg)
 
-## 按产品查找：125张产品决策与成长图
+## 按产品查找：162张产品决策与成长图
 
 | 公司 | 产品或业务 | 先问一个问题 | 读图 | 读完整故事 |
 | --- | --- | --- | --- | --- |
@@ -155,6 +155,43 @@
 | 丰田汽车 Toyota | Toyota Production System 生产系统 | 库存放满仓库，表面上工厂不停，一旦某个部件有问题就可能影响几百台车。 | [图解](67-toyota-p01.svg) | [故事](../products/67-toyota.md#p01) |
 | 丰田汽车 Toyota | Corolla 全球家庭汽车 | 城市家庭希望一辆车能上班、购物、养护成本可控；不同国家对大小、价格和法规要求又不同。 | [图解](67-toyota-p02.svg) | [故事](../products/67-toyota.md#p02) |
 | 丰田汽车 Toyota | Prius 混合动力 | 城市司机频繁起停，单纯在高速省油的方案未必满足他的通勤路线。 | [图解](67-toyota-p03.svg) | [故事](../products/67-toyota.md#p03) |
+| 克虏伯 / 蒂森克虏伯 | 无缝铁路车轮轮箍 | 铁路采购员不想每次经过弯道都担心轮子接缝处失效。 | [图解](68-krupp-p01.svg) | [故事](../products/68-krupp.md#p01) |
+| 克虏伯 / 蒂森克虏伯 | 工业铸钢与工程供应 | 机器制造商要同规格的材料而不想自己经营一座钢厂。 | [图解](68-krupp-p02.svg) | [故事](../products/68-krupp.md#p02) |
+| 克虏伯 / 蒂森克虏伯 | 电梯与现代工业服务（历史合并资产） | 城市开发商建高楼后，需要长期运转而不是只买一次设备。 | [图解](68-krupp-p03.svg) | [故事](../products/68-krupp.md#p03) |
+| 西屋电气（历史与核电后继） | 交流发电与输配电系统 | 城市要送电到更远的工厂，而不是只给发电站附近几条街供电。 | [图解](69-westinghouse-p01.svg) | [故事](../products/69-westinghouse.md#p01) |
+| 西屋电气（历史与核电后继） | Shippingport民用核电（历史工程） | 电力公司希望增加稳定基荷，却要承担建设、运营和公众安全责任。 | [图解](69-westinghouse-p02.svg) | [故事](../products/69-westinghouse.md#p02) |
+| 西屋电气（历史与核电后继） | AP1000民用核电项目 | 公用事业客户要求可验收的建设进度、许可和稳定供电。 | [图解](69-westinghouse-p03.svg) | [故事](../products/69-westinghouse.md#p03) |
+| 巴斯夫（BASF） | 合成靛蓝与工业染料 | 染织厂需要大批稳定的蓝色，但天然色料供应与质量易波动。 | [图解](70-basf-p01.svg) | [故事](../products/70-basf.md#p01) |
+| 巴斯夫（BASF） | 农业氮肥基础原料（工业氨） | 农业生产需要稳定供给，已有自然资源的获取受限制。 | [图解](70-basf-p02.svg) | [故事](../products/70-basf.md#p02) |
+| 巴斯夫（BASF） | Verbund一体化生产网络 | 若每家工厂都需独立买能源、原料和处理设施，固定成本会不断重叠。 | [图解](70-basf-p03.svg) | [故事](../products/70-basf.md#p03) |
+| 壳牌（Shell） | 煤油运输与分销 | 一批煤油如果在装运、仓储或零售环节卡住，客户无法使用。 | [图解](71-shell-p01.svg) | [故事](../products/71-shell.md#p01) |
+| 壳牌（Shell） | 加油站与品牌零售 | 驾车者需要沿路方便补能，未必知道哪家生产原油。 | [图解](71-shell-p02.svg) | [故事](../products/71-shell.md#p02) |
+| 壳牌（Shell） | LNG（液化天然气）供应与贸易 | 进口国需要天然气而没有直接连接产地的管网。 | [图解](71-shell-p03.svg) | [故事](../products/71-shell.md#p03) |
+| 伊士曼柯达（Kodak） | Kodak相机与Brownie | 父母想记录孩子成长，却没有钱买复杂器材。 | [图解](72-kodak-p01.svg) | [故事](../products/72-kodak.md#p01) |
+| 伊士曼柯达（Kodak） | Kodachrome彩色胶片 | 旅行者不只想保留轮廓，还想记录天空、衣服的色彩。 | [图解](72-kodak-p02.svg) | [故事](../products/72-kodak.md#p02) |
+| 伊士曼柯达（Kodak） | 数字相机与数码转型 | 用户希望马上看到照片，并且删除失败的那张，不再等冲洗。 | [图解](72-kodak-p03.svg) | [故事](../products/72-kodak.md#p03) |
+| 波音（Boeing） | 707喷气商业客机 | 航空公司希望降低跨洲旅行时间，顾客需要可可靠运营的定期航班。 | [图解](73-boeing-p01.svg) | [故事](../products/73-boeing.md#p01) |
+| 波音（Boeing） | 737窄体机系列 | 短中程航线上频繁起降，航空公司不愿用过大的机型。 | [图解](73-boeing-p02.svg) | [故事](../products/73-boeing.md#p02) |
+| 波音（Boeing） | 747宽体机 | 繁忙的跨洋航线受容量限制，怎样让更多乘客共享单次航班成本？ | [图解](73-boeing-p03.svg) | [故事](../products/73-boeing.md#p03) |
+| 波音（Boeing） | 787 Dreamliner | 小一些的远程航线也想直飞，不必都经大型枢纽中转。 | [图解](73-boeing-p04.svg) | [故事](../products/73-boeing.md#p04) |
+| 雀巢（Nestlé） | 炼乳与早期工业奶品 | 城里家庭不能每天到农场买到新鲜奶，运输时又容易损坏。 | [图解](74-nestle-p01.svg) | [故事](../products/74-nestle.md#p01) |
+| 雀巢（Nestlé） | Nescafé速溶咖啡 | 上班前只有几分钟，消费者仍想喝到自己熟悉的咖啡。 | [图解](74-nestle-p02.svg) | [故事](../products/74-nestle.md#p02) |
+| 雀巢（Nestlé） | Nespresso咖啡机与胶囊 | 顾客想在家稳定重现咖啡店的体验，又不愿每次校准复杂设备。 | [图解](74-nestle-p03.svg) | [故事](../products/74-nestle.md#p03) |
+| 塔塔集团（Tata） | Tata Steel工业钢铁 | 铁路与机器工厂大量依赖进口钢材，需要本地稳定交付。 | [图解](75-tata-p01.svg) | [故事](../products/75-tata.md#p01) |
+| 塔塔集团（Tata） | TCS企业IT服务 | 银行数据处理需求增长，但缺少可长期支持系统的团队。 | [图解](75-tata-p02.svg) | [故事](../products/75-tata.md#p02) |
+| 塔塔集团（Tata） | Jaguar Land Rover品牌汽车 | 买家不只买通勤车辆，还在意设计、品牌与体验。 | [图解](75-tata-p03.svg) | [故事](../products/75-tata.md#p03) |
+| 三菱集团（Mitsubishi） | 蒸汽航运与早期贸易 | 货主需要一条比零散运输更稳定的过海路径。 | [图解](76-mitsubishi-p01.svg) | [故事](../products/76-mitsubishi.md#p01) |
+| 三菱集团（Mitsubishi） | 三菱电机：电梯与楼宇交通 | 城市建筑增加层数，住户和办公楼需要可靠的垂直运送。 | [图解](76-mitsubishi-p02.svg) | [故事](../products/76-mitsubishi.md#p02) |
+| 三菱集团（Mitsubishi） | 三菱重工：工业电力与大型设备 | 公用事业与工厂需要长期稳定运行的复杂设备。 | [图解](76-mitsubishi-p03.svg) | [故事](../products/76-mitsubishi.md#p03) |
+| 招商局集团 | 轮船运输与港口网络 | 商人需要稳定运送货物，既要船、也要卸货存储和货源。 | [图解](77-china-merchants-p01.svg) | [故事](../products/77-china-merchants.md#p01) |
+| 招商局集团 | 蛇口工业区与现代产业园 | 制造企业准备设厂，却发现要自行搞定基础设施与多个配套条件。 | [图解](77-china-merchants-p02.svg) | [故事](../products/77-china-merchants.md#p02) |
+| 招商局集团 | 招商银行与一卡通（独立银行法人） | 客户有多种存款和支付需求，不想每次翻多本存折。 | [图解](77-china-merchants-p03.svg) | [故事](../products/77-china-merchants.md#p03) |
+| 摩根大通（J.P. Morgan / Chase） | 工业融资与承销组织 | 铁路需要长期融资，却难从一个储户得到够用的钱。 | [图解](78-jpmorgan-p01.svg) | [故事](../products/78-jpmorgan.md#p01) |
+| 摩根大通（J.P. Morgan / Chase） | Chase零售信用卡与账户 | 消费者每天要支付、记账，有时需要短期周转，商户也希望结算可靠。 | [图解](78-jpmorgan-p02.svg) | [故事](../products/78-jpmorgan.md#p02) |
+| 摩根大通（J.P. Morgan / Chase） | 企业支付、资金管理与全球交易服务 | 跨国企业每天在多个国家收款付款，财务人员需要知道钱在哪里。 | [图解](78-jpmorgan-p03.svg) | [故事](../products/78-jpmorgan.md#p03) |
+| 拜耳（Bayer） | 合成染料与化学品 | 纺织厂需要更多、更稳定的染料选择。 | [图解](79-bayer-p01.svg) | [故事](../products/79-bayer.md#p01) |
+| 拜耳（Bayer） | Aspirin历史品牌与制药能力 | 制药企业需要可标准化的产品、稳定质量并提供清晰风险信息。 | [图解](79-bayer-p02.svg) | [故事](../products/79-bayer.md#p02) |
+| 拜耳（Bayer） | Crop Science农业科学与Monsanto并购 | 农户希望用可预测投入应对自然条件和市场波动。 | [图解](79-bayer-p03.svg) | [故事](../products/79-bayer.md#p03) |
 
 ## 算清楚一笔账：10张专题图
 

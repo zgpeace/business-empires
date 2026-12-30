@@ -1,12 +1,14 @@
-# 67 家公司：中美薪酬体系、工作强度与晋升横向研究
+# 79 家公司：中美薪酬体系、工作强度与晋升横向研究
 
 [全书目录](../README.md) · [文化与员工发展](../culture/README.md) · [公司图鉴](../companies/README.md) · [可下载/筛选原始数据 CSV](data.csv) · [42组中美同职级软件工程师对照](same-role-benchmark.md) · [工作强度与晋升实证](work-and-promotion.md) · [职业指标CSV](career-metrics.csv)
 
-**更新核对：2026-12-30（北京时间）。** 已建立67家公司的独立薪酬专题。共 334 条薪酬/奖励观测（含历史报价、同职级不同源快照、原始币种分表、前线个案；不是员工样本数）。55 家至少有一地数值；美国 52 家、中国大陆 34 家、两地各有数据 31 家。两地都有数字不代表存在同岗数据。未核实有效薪资的易到、太子奶和本次若干历史企业保留专页和历史风险。全量来源、职位、地点、单位、奖金与股权的可核实分项见CSV和各章。
+**更新核对：2026-12-31（北京时间；旧档保留原核对日）。** 已建立79家公司的独立薪酬专题。共 348 条薪酬/奖励观测（含历史报价、同职级不同源快照、原始币种分表、前线个案；不是员工样本数）。56 家至少有一地数值；美国 53 家、中国大陆 34 家、两地各有数据 31 家。两地都有数字不代表存在同岗数据。未核实有效薪资的易到、太子奶和本次若干历史企业保留专页和历史风险。全量来源、职位、地点、单位、奖金与股权的可核实分项见CSV和各章。
 
 **第二轮更新：** 新增54条独立薪酬观测，强化中国职级、基础工资/奖金/股权拆分与AI基础设施官方职位报价；形成42组同公司同职级的中美软件工程师对照、8组近似零售岗位对照与34条职业发展及工时/股权覆盖指标。 [独立对照](same-role-benchmark.md) · [工时与晋升专章](work-and-promotion.md)。
 
 **工业史扩展：** 增加福特、GM 的10条历史日工资及合同小时薪档观测，以及2条合同工资阶梯指标（共36条职业指标）。合同工资阶梯≠实际晋升时间；缺乏同岗中国数据，暂不做强行横比。
+
+**第二批历史扩展：** 波音IAM District 751于2026-12-04生效的13个合同工资分类区间及2024一次性批准奖金，共14条可核对观测；非实际均值、非普遍职级工资。
 
 ## 统计口径（先选可比组，再比较数字）
 
@@ -169,7 +171,7 @@
 
 没有可靠的逐职级平均晋升时间、通过率或实际周均工时的公司，一律保留缺失；尤其不把年资或内部提拔比率加工成晋升年限。请使用各章的风险、工时来源、福利和SMART核验证据，不做无依据的强度评分或公司好坏排名。
 
-## 67 家企业逐项薪酬与成长研究
+## 79 家企业逐项薪酬与成长研究
 
 | 公司 | 美国薪酬观测 | 中国大陆薪酬观测 | 薪酬/福利/晋升详解 |
 | --- | ---: | ---: | --- |
@@ -240,6 +242,18 @@
 | [通用汽车 General Motors](../cases/65-general-motors.md) | 4 | 0 | [薪酬专题](65-general-motors.md) · [文化](../culture/65-general-motors.md) |
 | [国际商业机器 IBM](../cases/66-ibm.md) | 0 | 0 | [薪酬专题](66-ibm.md) · [文化](../culture/66-ibm.md) |
 | [丰田汽车 Toyota](../cases/67-toyota.md) | 0 | 0 | [薪酬专题](67-toyota.md) · [文化](../culture/67-toyota.md) |
+| [克虏伯 / 蒂森克虏伯](../cases/68-krupp.md) | 0 | 0 | [薪酬专题](68-krupp.md) · [文化](../culture/68-krupp.md) |
+| [西屋电气（历史与核电后继）](../cases/69-westinghouse.md) | 0 | 0 | [薪酬专题](69-westinghouse.md) · [文化](../culture/69-westinghouse.md) |
+| [巴斯夫（BASF）](../cases/70-basf.md) | 0 | 0 | [薪酬专题](70-basf.md) · [文化](../culture/70-basf.md) |
+| [壳牌（Shell）](../cases/71-shell.md) | 0 | 0 | [薪酬专题](71-shell.md) · [文化](../culture/71-shell.md) |
+| [伊士曼柯达（Kodak）](../cases/72-kodak.md) | 0 | 0 | [薪酬专题](72-kodak.md) · [文化](../culture/72-kodak.md) |
+| [波音（Boeing）](../cases/73-boeing.md) | 14 | 0 | [薪酬专题](73-boeing.md) · [文化](../culture/73-boeing.md) |
+| [雀巢（Nestlé）](../cases/74-nestle.md) | 0 | 0 | [薪酬专题](74-nestle.md) · [文化](../culture/74-nestle.md) |
+| [塔塔集团（Tata）](../cases/75-tata.md) | 0 | 0 | [薪酬专题](75-tata.md) · [文化](../culture/75-tata.md) |
+| [三菱集团（Mitsubishi）](../cases/76-mitsubishi.md) | 0 | 0 | [薪酬专题](76-mitsubishi.md) · [文化](../culture/76-mitsubishi.md) |
+| [招商局集团](../cases/77-china-merchants.md) | 0 | 0 | [薪酬专题](77-china-merchants.md) · [文化](../culture/77-china-merchants.md) |
+| [摩根大通（J.P. Morgan / Chase）](../cases/78-jpmorgan.md) | 0 | 0 | [薪酬专题](78-jpmorgan.md) · [文化](../culture/78-jpmorgan.md) |
+| [拜耳（Bayer）](../cases/79-bayer.md) | 0 | 0 | [薪酬专题](79-bayer.md) · [文化](../culture/79-bayer.md) |
 
 ## 数据维护
 

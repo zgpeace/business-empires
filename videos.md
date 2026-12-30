@@ -110,3 +110,20 @@
 | [通用汽车 General Motors](cases/65-general-motors.md) | [1953 Chevrolet Corvette车型照片](https://commons.wikimedia.org/wiki/File:1953_Chevrolet_Corvette_front.jpg) | 为什么通用汽车不只造一种车？ |
 | [国际商业机器 IBM](cases/66-ibm.md) | [IBM System/360大型计算机照片](https://commons.wikimedia.org/wiki/File:IBM_System360_Mainframe.jpg) | 为什么IBM愿意赌上公司，把互不兼容的机器变成一个平台？ |
 | [丰田汽车 Toyota](cases/67-toyota.md) | [第一代Toyota Prius（NHW10）车型照片](https://commons.wikimedia.org/wiki/File:Toyota_PRIUS_%28NHW10%29_front.JPG) | 为什么丰田不只是造汽车，还改变了工厂组织？ |
+
+## 工业革命以来 · 第二批档案影像（不是视频）
+
+| 案例 | 档案入口 | 阅读提示 |
+| --- | --- | --- |
+| [克虏伯 / 蒂森克虏伯](cases/68-krupp.md) | [埃森克虏伯钢厂旧影](https://commons.wikimedia.org/wiki/File:Krupp_Gussstahlfabrik%2C_Essen.jpg) | 怎样把一块钢变成工业客户离不开的能力？ |
+| [西屋电气（历史与核电后继）](cases/69-westinghouse.md) | [1904年尼亚加拉电站西屋发电机档案](https://commons.wikimedia.org/wiki/File:Westinghouse_Generators_at_Niagara_Falls.jpg) | 为什么卖电气设备之前，要让整个供电系统跑起来？ |
+| [巴斯夫（BASF）](cases/70-basf.md) | [2017年路德维希港化工基地俯瞰](https://commons.wikimedia.org/wiki/File:LudwigshafenBASF2017-07-29-12-44-06.jpg) | 如何把原料、副产物与研发连成一座工业网络？ |
+| [壳牌（Shell）](cases/71-shell.md) | [1952款Shell汽油泵馆藏影像](https://commons.wikimedia.org/wiki/File:Shell_petrol_pump_1952.jpg) | 为何运输油品的小公司会变成全球能源网络？ |
+| [伊士曼柯达（Kodak）](cases/72-kodak.md) | [1905年Brownie相机广告](https://commons.wikimedia.org/wiki/File:Brownie_Camera_%281905%29_%28ADVERT_428%29.jpeg) | 为什么发明数字相机的公司仍会错过数码革命？ |
+| [波音（Boeing）](cases/73-boeing.md) | [1970年2月Pan Am波音747影像](https://commons.wikimedia.org/wiki/File:Boeing_747-121%2C_Pan_Am_JP6842518.jpg) | 航空企业怎样把昂贵原型变成全球航空公司的标准机队？ |
+| [雀巢（Nestlé）](cases/74-nestle.md) | [Nescafé零售罐装产品陈列](https://commons.wikimedia.org/wiki/File:Colorful_Nestl%C3%A9_Nescaf%C3%A9_cans.JPG) | 农产品怎样变成全球消费者的日常习惯？ |
+| [塔塔集团（Tata）](cases/75-tata.md) | [印度Jamshedpur塔塔钢厂景观](https://commons.wikimedia.org/wiki/File:Tata_Steel_view_2.png) | 一国工业化为何能催生跨产业集团？ |
+| [三菱集团（Mitsubishi）](cases/76-mitsubishi.md) | [长崎三菱造船厂3号码头历史照片](https://commons.wikimedia.org/wiki/File:The_No._3%2C_Mitsubishi_dock-yard%2C_Nagasaki_%28NYPL_Hades-2360319-4044118%29.jpg) | 三艘蒸汽船怎样成长为多公司的产业网络？ |
+| [招商局集团](cases/77-china-merchants.md) | [上海外滩轮船招商局大楼照片](https://commons.wikimedia.org/wiki/File:20210-Shanghai%2C_China_Merchants_Steam_Navigation_Company.jpg) | 如何从一家轮船公司发展为连接产业和金融的网络？ |
+| [摩根大通（J.P. Morgan / Chase）](cases/78-jpmorgan.md) | [1914年华尔街23号摩根建筑档案](https://commons.wikimedia.org/wiki/File:23_Wall_Street_%281914%29.jpg) | 银行怎样通过组织资金参与工业帝国建设？ |
+| [拜耳（Bayer）](cases/79-bayer.md) | [1899年Bayer Aspirin历史瓶（拜耳档案）](https://commons.wikimedia.org/wiki/File:Aspirin-Fl%C3%A4schchen.jpg) | 从染料到医药和农业，科研怎样变成产品组合？ |

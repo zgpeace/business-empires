@@ -1,16 +1,16 @@
-# 重量级产品成长史 · 67 家公司 / 375 项产品与业务
+# 重量级产品成长史 · 79 家公司 / 412 项产品与业务
 
 [全书目录](../README.md) · [企业文化与员工发展](../culture/README.md) · [公司图鉴](../companies/README.md) · [生态位全景](../atlas/README.md)
 
-**从案例提炼方法：** [六种商业思维模型、67家公司对应表和SMART工作表](../frameworks/README.md)，以真实案例检验适用条件及反例。
+**从案例提炼方法：** [六种商业思维模型、79家公司对应表和SMART工作表](../frameworks/README.md)，以真实案例检验适用条件及反例。
 
 **跨企业对照：** [5篇专题、19张图解与真实数据](../comparisons/README.md)，对比云计算、AI、芯片、零售及成败路径。
 
 **资料核对截止：2026-12-30（北京时间）。** 原案例延续到最近有可靠公开证据的产品或经营节点；上市、预览、正式商用、交付、财务结果及未来计划分别标注。公司未公开的产品级营收、利润、市场份额不拿集团数据冒充。个别历史品牌无连续数据，明确记录可核实的最后节点与局限。
 
-[125项产品决策与成长图及10张专题图](../product-visuals/README.md)：覆盖67家公司，按真实需求、旧方案、新选择、扩张节点、数据与竞争边界阅读。原有335项及新增40项产品的史实、图片和资料保留。
+[162项产品决策与成长图及10张专题图](../product-visuals/README.md)：覆盖79家公司，按真实需求、旧方案、新选择、扩张节点、数据与竞争边界阅读。原有335项及两批新纳入77项产品的史实、图片和资料保留。
 
-**375 项各自独立展开**：背景与选择、成长故事、关键数据、竞争对手与验证、产品或服务视觉资料及出处。原有公司时间线继续保留；历史档案照片和原创机制图并列，逐产品入口直接跳至对应章节。历史业务、研究成果、失败项目和不同渠道按实际口径标明。图片为有出处的外链，少数难以取得合适照片的案例采用原创机制示意图；外部页面和图库可能变更。
+**412 项各自独立展开**：背景与选择、成长故事、关键数据、竞争对手与验证、产品或服务视觉资料及出处。原有公司时间线继续保留；历史档案照片和原创机制图并列，逐产品入口直接跳至对应章节。历史业务、研究成果、失败项目和不同渠道按实际口径标明。图片为有出处的外链，少数难以取得合适照片的案例采用原创机制示意图；外部页面和图库可能变更。
 
 每篇沿着真实需求、首版产品、产品化与扩张、规模证据和所遇限制展开；SMART（具体、可衡量、可实现、相关、有时限）是读者的复盘及试点验收框架，不是历史企业内部 KPI 的推定。
 
@@ -83,3 +83,15 @@
 | [通用汽车 General Motors](../cases/65-general-motors.md#重量级产品成长史) | [3 项逐项详解](65-general-motors.md) | 为什么通用汽车不只造一种车？ | 2026 Q3财报（2009年重整后的GM主体） | [核对资料](https://investor.gm.com/shareholders/quarterly-results) |
 | [国际商业机器 IBM](../cases/66-ibm.md#重量级产品成长史) | [4 项逐项详解](66-ibm.md) | 为什么IBM愿意赌上公司，把互不兼容的机器变成一个平台？ | 2026-10-21 Q3财报；软件和基础设施为增长驱动 | [核对资料](https://newsroom.ibm.com/2026-10-21-IBM-RELEASES-THIRD-QUARTER-RESULTS) |
 | [丰田汽车 Toyota](../cases/67-toyota.md#重量级产品成长史) | [3 项逐项详解](67-toyota.md) | 为什么丰田不只是造汽车，还改变了工厂组织？ | 2026-11 FY2027半年度财报（截至9月30日） | [核对资料](https://global.toyota/pages/global_toyota/ir/financial-results/2027_2q_summary_en.pdf) |
+| [克虏伯 / 蒂森克虏伯](../cases/68-krupp.md#重量级产品成长史) | [3 项逐项详解](68-krupp.md) | 怎样把一块钢变成工业客户离不开的能力？ | FY2025/26集团销售328亿欧元、87,930名员工（年报口径） | [核对资料](https://ucpcdn.thyssenkrupp.com/_binary/UCP5thyssenkruppAG/000194c7-a408-48d4-9a54-81c73371c5d1/Annual_report_2025_2026_of_thyssenkrupp_AG_Web.pdf) |
+| [西屋电气（历史与核电后继）](../cases/69-westinghouse.md#重量级产品成长史) | [3 项逐项详解](69-westinghouse.md) | 为什么卖电气设备之前，要让整个供电系统跑起来？ | 2026-12-08西屋董事会批准提交沙特两台AP1000的方案，拟约2.3GW（尚非落地） | [核对资料](https://info.westinghousenuclear.com/news/westinghouse-board-of-directors-approves-ap1000-indicative-offer-for-saudi-arabia) |
+| [巴斯夫（BASF）](../cases/70-basf.md#重量级产品成长史) | [3 项逐项详解](70-basf.md) | 如何把原料、副产物与研发连成一座工业网络？ | 2026-10-28 Q3财报披露核心业务带动调整后EBITDA增长 | [核对资料](https://www.basf.com/global/en/media/news-releases/2026/10/p-26-180) |
+| [壳牌（Shell）](../cases/71-shell.md#重量级产品成长史) | [3 项逐项详解](71-shell.md) | 为何运输油品的小公司会变成全球能源网络？ | 2026Q3综合天然气调整后收益约30亿美元（分部口径） | [核对资料](https://www.shell.com/investors/results-and-reporting/quarterly-results/_jcr_content/root/main/section/simple/promo_1962010312_cop/links/item0.stream/1793238861562/c51182ec68b70b120e29f5a1ede9bd4911d54432/q3-2026-quarterly-press-release.pdf) |
+| [伊士曼柯达（Kodak）](../cases/72-kodak.md#重量级产品成长史) | [3 项逐项详解](72-kodak.md) | 为什么发明数字相机的公司仍会错过数码革命？ | 2026Q3营收2.76亿美元，上年同期2.69亿美元，非历史相机收入 | [核对资料](https://www.kodak.com/en/company/press-release/q3-2026-financial-results/) |
+| [波音（Boeing）](../cases/73-boeing.md#重量级产品成长史) | [4 项逐项详解](73-boeing.md) | 航空企业怎样把昂贵原型变成全球航空公司的标准机队？ | 2026Q3商业飞机分部收入107亿美元、经营利润率-6.5% | [核对资料](https://investors.boeing.com/investors/news/press-release-details/2026/Boeing-Reports-Third-Quarter-Results/) |
+| [雀巢（Nestlé）](../cases/74-nestle.md#重量级产品成长史) | [3 项逐项详解](74-nestle.md) | 农产品怎样变成全球消费者的日常习惯？ | 2026-10-22九个月销售报告；Nespresso九个月报告销售47亿瑞郎（业务口径） | [核对资料](https://www.nestle.com/media/pressreleases/allpressreleases/nine-month-sales-2026) |
+| [塔塔集团（Tata）](../cases/75-tata.md#重量级产品成长史) | [3 项逐项详解](75-tata.md) | 一国工业化为何能催生跨产业集团？ | TCS FY2027Q2（截至2026-09-30）收入76.42亿美元、净利润14.5亿美元，非集团总额 | [核对资料](https://www.tcs.com/who-we-are/newsroom/press-release/tcs-financial-results-q2-fy-2027) |
+| [三菱集团（Mitsubishi）](../cases/76-mitsubishi.md#重量级产品成长史) | [3 项逐项详解](76-mitsubishi.md) | 三艘蒸汽船怎样成长为多公司的产业网络？ | 2026财年上半年三菱重工归母利润2032亿日元；三菱电机10-30发布FY2027上半年结果（不同公司） | [核对资料](https://www.mhi.com/finance/library/result/pdf/fy20262q/financial_results.pdf) |
+| [招商局集团](../cases/77-china-merchants.md#重量级产品成长史) | [3 项逐项详解](77-china-merchants.md) | 如何从一家轮船公司发展为连接产业和金融的网络？ | 招商港口集团股份有限公司2026Q3扣非归母净利11.92亿元（A股上市公司当季） | [核对资料](https://www.cmport.com.hk/UpFiles/bpic/2026-10/20261029052303640.pdf) |
+| [摩根大通（J.P. Morgan / Chase）](../cases/78-jpmorgan.md#重量级产品成长史) | [3 项逐项详解](78-jpmorgan.md) | 银行怎样通过组织资金参与工业帝国建设？ | 2026Q3总净营收501.72亿美元（未经审计合并口径） | [核对资料](https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/quarterly-earnings/2026/3rd-quarter/corp-q3-2026.pdf) |
+| [拜耳（Bayer）](../cases/79-bayer.md#重量级产品成长史) | [3 项逐项详解](79-bayer.md) | 从染料到医药和农业，科研怎样变成产品组合？ | 2026Q3集团销售100.53亿欧元；上年同期96.60亿欧元（报告增长4.1%） | [核对资料](https://reports.bayer.com/quarterly-statement-q3-2026/en/earnings-performance.html) |

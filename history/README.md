@@ -6,7 +6,7 @@
 
 ![从蒸汽动力到AI的六个历史阶段](../images/industrial-timeline.svg)
 
-本页按案例起点组织全部 **67** 家已写企业（含优先补充的12家、40个新增产品或业务故事），时间段用于导航，不代表每家公司只属于该时代。工业革命以来的企业没有统一、可穷尽的名单；下方另外列出拟建设主题。历史上存在特许经营、殖民剥削或垄断等情况，应结合制度、劳工、环境及竞争责任分析，而非只讲成功。
+本页按案例起点组织全部 **79** 家已写企业（两批共24家新增、77个新增产品或业务故事），时间段用于导航，不代表每家公司只属于该时代。工业革命以来的企业没有统一、可穷尽的名单；下方另外列出拟建设主题。历史上存在特许经营、殖民剥削或垄断等情况，应结合制度、劳工、环境及竞争责任分析，而非只讲成功。
 
 ## 先读12家新增企业：从工业底座到计算与汽车
 
@@ -25,39 +25,68 @@
 | [国际商业机器 IBM · 1911](../cases/66-ibm.md) | 为什么IBM愿意赌上公司，把互不兼容的机器变成一个平台？ | [4项](../products/66-ibm.md) | 2026-10-21 Q3财报；软件和基础设施为增长驱动 |
 | [丰田汽车 Toyota · 1937](../cases/67-toyota.md) | 为什么丰田不只是造汽车，还改变了工厂组织？ | [3项](../products/67-toyota.md) | 2026-11 FY2027半年度财报（截至9月30日） |
 
-## 全部67家：按创立时代浏览
+## 第二批12家：工业、金融、航空与全球消费
 
-### 1760–1849 · 蒸汽、机械化与早期工业（6 家）
+| 企业与成立起点 | 商业问题 | 详细产品故事 | 最近核实节点 |
+| --- | --- | --- | --- |
+| [克虏伯 / 蒂森克虏伯 · 1811](../cases/68-krupp.md) | 怎样把一块钢变成工业客户离不开的能力？ | [3项](../products/68-krupp.md) | FY2025/26集团销售328亿欧元、87,930名员工（年报口径） |
+| [拜耳（Bayer） · 1863](../cases/79-bayer.md) | 从染料到医药和农业，科研怎样变成产品组合？ | [3项](../products/79-bayer.md) | 2026Q3集团销售100.53亿欧元；上年同期96.60亿欧元（报告增长4.1%） |
+| [巴斯夫（BASF） · 1865](../cases/70-basf.md) | 如何把原料、副产物与研发连成一座工业网络？ | [3项](../products/70-basf.md) | 2026-10-28 Q3财报披露核心业务带动调整后EBITDA增长 |
+| [雀巢（Nestlé） · 1866](../cases/74-nestle.md) | 农产品怎样变成全球消费者的日常习惯？ | [3项](../products/74-nestle.md) | 2026-10-22九个月销售报告；Nespresso九个月报告销售47亿瑞郎（业务口径） |
+| [塔塔集团（Tata） · 1868](../cases/75-tata.md) | 一国工业化为何能催生跨产业集团？ | [3项](../products/75-tata.md) | TCS FY2027Q2（截至2026-09-30）收入76.42亿美元、净利润14.5亿美元，非集团总额 |
+| [三菱集团（Mitsubishi） · 1870](../cases/76-mitsubishi.md) | 三艘蒸汽船怎样成长为多公司的产业网络？ | [3项](../products/76-mitsubishi.md) | 2026财年上半年三菱重工归母利润2032亿日元；三菱电机10-30发布FY2027上半年结果（不同公司） |
+| [摩根大通（J.P. Morgan / Chase） · 1871](../cases/78-jpmorgan.md) | 银行怎样通过组织资金参与工业帝国建设？ | [3项](../products/78-jpmorgan.md) | 2026Q3总净营收501.72亿美元（未经审计合并口径） |
+| [招商局集团 · 1872](../cases/77-china-merchants.md) | 如何从一家轮船公司发展为连接产业和金融的网络？ | [3项](../products/77-china-merchants.md) | 招商港口集团股份有限公司2026Q3扣非归母净利11.92亿元（A股上市公司当季） |
+| [西屋电气（历史与核电后继） · 1886](../cases/69-westinghouse.md) | 为什么卖电气设备之前，要让整个供电系统跑起来？ | [3项](../products/69-westinghouse.md) | 2026-12-08西屋董事会批准提交沙特两台AP1000的方案，拟约2.3GW（尚非落地） |
+| [伊士曼柯达（Kodak） · 1888](../cases/72-kodak.md) | 为什么发明数字相机的公司仍会错过数码革命？ | [3项](../products/72-kodak.md) | 2026Q3营收2.76亿美元，上年同期2.69亿美元，非历史相机收入 |
+| [壳牌（Shell） · 1907](../cases/71-shell.md) | 为何运输油品的小公司会变成全球能源网络？ | [3项](../products/71-shell.md) | 2026Q3综合天然气调整后收益约30亿美元（分部口径） |
+| [波音（Boeing） · 1916](../cases/73-boeing.md) | 航空企业怎样把昂贵原型变成全球航空公司的标准机队？ | [4项](../products/73-boeing.md) | 2026Q3商业飞机分部收入107亿美元、经营利润率-6.5% |
+
+## 全部79家：按创立时代浏览
+
+### 1760–1849 · 蒸汽、机械化与早期工业（7 家）
 
 关键产业：纺织、机械动力、运河、早期铁路。
 
 - 1775 · [博尔顿与瓦特 Boulton & Watt](../cases/60-boulton-watt.md) — 蒸汽动力与工业设备
 - 1802 · [杜邦 DuPont](../cases/61-dupont.md) — 化学工业、聚合物与先进材料
+- 1811 · [克虏伯 / 蒂森克虏伯](../cases/68-krupp.md) — 钢铁与工业工程
 - 1837 · [Hermès 爱马仕](../cases/15-hermes.md) — 高端皮具、时装及配饰
 - 1837 · [Procter & Gamble 宝洁](../cases/34-pg.md) — 家用清洁、个人护理与消费品
 - 1846 · [宾夕法尼亚铁路 Pennsylvania Railroad](../cases/63-pennsylvania-railroad.md) — 货运铁路、客运与车站工程
 - 1847 · [西门子 Siemens](../cases/62-siemens.md) — 电气工程、工业自动化与轨道交通
 
-### 1850–1913 · 钢铁、石油、电气与量产（11 家）
+### 1850–1913 · 钢铁、石油、电气与量产（21 家）
 
 关键产业：铁路、重工业、电力通信、城市与汽车。
 
 - 1850 · [American Express 美国运通](../cases/40-amex.md) — 支付、卡产品与旅行服务
 - 1854 · [Louis Vuitton 路易威登](../cases/29-lv.md) — 奢侈皮具、旅行及时装
+- 1863 · [拜耳（Bayer）](../cases/79-bayer.md) — 化工史、制药与农业科学
+- 1865 · [巴斯夫（BASF）](../cases/70-basf.md) — 化工与材料
+- 1866 · [雀巢（Nestlé）](../cases/74-nestle.md) — 食品、咖啡和消费品牌
+- 1868 · [塔塔集团（Tata）](../cases/75-tata.md) — 钢铁、电力、IT服务与汽车
+- 1870 · [三菱集团（Mitsubishi）](../cases/76-mitsubishi.md) — 航运、商贸、电气与重工业
 - 1870 · [标准石油 Standard Oil](../cases/56-standard-oil.md) — 炼油、运输和石油分销
+- 1871 · [摩根大通（J.P. Morgan / Chase）](../cases/78-jpmorgan.md) — 工业融资、银行与支付
+- 1872 · [招商局集团](../cases/77-china-merchants.md) — 航运、港口、物流与产业园
 - 1877 · [贝尔电话体系 Bell System / AT&T](../cases/57-bell-system.md) — 通信网络、交换设备与研发
+- 1886 · [西屋电气（历史与核电后继）](../cases/69-westinghouse.md) — 交流电气与民用核能
+- 1888 · [伊士曼柯达（Kodak）](../cases/72-kodak.md) — 影像、胶片与印刷
 - 1889 · [Nintendo 任天堂](../cases/37-nintendo.md) — 游戏主机、游戏软件与 IP
 - 1892 · [Coca-Cola 可口可乐](../cases/41-coke.md) — 非酒精饮料与品牌授权
 - 1892 · [通用电气 General Electric](../cases/58-general-electric.md) — 电气、能源、航空、医疗
 - 1901 · [卡内基钢铁 / 美国钢铁 U.S. Steel](../cases/64-us-steel.md) — 钢铁制造、板材与一体化工厂
 - 1903 · [福特汽车 Ford](../cases/59-ford.md) — 汽车生产、皮卡与车队服务
+- 1907 · [壳牌（Shell）](../cases/71-shell.md) — 石油、天然气与零售能源
 - 1908 · [通用汽车 General Motors](../cases/65-general-motors.md) — 汽车多品牌、汽车金融及电动化
 - 1911 · [国际商业机器 IBM](../cases/66-ibm.md) — 数据处理、计算平台与混合云
 
-### 1914–1945 · 规模制造与组织革命（6 家）
+### 1914–1945 · 规模制造与组织革命（7 家）
 
 关键产业：企业管理、汽车、通信、材料与消费品牌。
 
+- 1916 · [波音（Boeing）](../cases/73-boeing.md) — 民用商用飞机
 - 1921 · [Gucci 古驰](../cases/31-gucci.md) — 高端皮具、鞋履与时装
 - 1923 · [The Walt Disney Company 迪士尼](../cases/16-disney.md) — 影视内容、乐园与授权
 - 1931 · [Porsche 保时捷](../cases/26-porsche.md) — 跑车、高端 SUV 与电动车
@@ -131,8 +160,8 @@
 | 重点年代 | 待研究的企业或产业谱系（含部分既有公司扩展主题） |
 | --- | --- |
 | 1760–1849 | Arkwright机械纺纱体系、Wedgwood陶瓷、Cockerill、Vickers前身、Jardine Matheson、P&O、Cunard、B&O Railroad、John Deere、Procter & Gamble（已写） |
-| 1850–1913 | Krupp、Westinghouse、BASF、Bayer、Shell谱系、Royal Dutch、BP前身、Rothschild银行网络（起源较早，工业融资专题）、J.P. Morgan、Coca-Cola（已写）、Kodak、Sears、Woolworth、NCR、Tata、Mitsubishi、Mitsui、住友工业谱系、Hitachi、Nippon Steel前身、Boeing前史、南满铁路（殖民历史须独立审慎处理）、招商局、开平矿务局、汉冶萍、张謇大生纱厂 |
-| 1914–1945 | Boeing、RCA、Rolls-Royce（1906创办，航空扩张主要在此阶段）、Chrysler、Volkswagen、BMW、Panasonic、Toshiba谱系、Canon、Unilever、Nestlé（起源1866，全球整合）、3M（1902成立，工业创新）、Disney（已写）、Mercedes-Benz谱系、China Resources华润 |
+| 1850–1913 | BP前身、Rothschild银行网络（起源较早，工业融资专题）、Coca-Cola（已写）、Sears、Woolworth、NCR、Mitsui、住友工业谱系、Hitachi、Nippon Steel前身、南满铁路（殖民历史须独立审慎处理）、开平矿务局、汉冶萍、张謇大生纱厂 |
+| 1914–1945 | RCA、Rolls-Royce（1906创办，航空扩张主要在此阶段）、Chrysler、Volkswagen、BMW、Panasonic、Toshiba谱系、Canon、Unilever、3M（1902成立，工业创新）、Disney（已写）、Mercedes-Benz谱系、China Resources华润 |
 | 1946–1979 | Samsung（三星1938起步，电子扩张）、Honda、Hyundai、LG、Airbus、Nokia（1865起步，电信转型）、Ericsson（1876起步，电信扩张）、Motorola、Xerox、HP（1939起步）、Texas Instruments、Fairchild Semiconductor、Maersk（1904起步，集装箱化）、DHL、中国石油工业体系、中国一汽、海尔前史 |
 | 1980–1999 | TSMC、ASML、Cisco、Oracle（1977起步）、SAP（1972起步）、Dell、Qualcomm、Adobe、ARM、Samsung Electronics、联想、华为、中兴、海尔、格力、比亚迪、台达电子、中芯国际前史、Alibaba（已写）、Amazon（已写） |
 | 2000–至今 | 中芯国际、宁德时代（CATL）、字节跳动、滴滴、Zoom、Salesforce（1999创办，SaaS扩张）、ServiceNow、Palantir、Stripe、Shopify、Mercado Libre、Spotify、ARM与ASML后续产品扩展、Microsoft/Azure（已写，后续深化）、DeepMind（已写）、OpenAI（已写） |

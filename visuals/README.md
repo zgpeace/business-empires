@@ -1,14 +1,14 @@
 # 图解阅读室：先看图，再读企业故事
 
-[全书目录](../README.md) · [公司图鉴](../companies/README.md) · [375项产品故事](../products/README.md) · [全景路线图](../atlas/README.md)
+[全书目录](../README.md) · [公司图鉴](../companies/README.md) · [412项产品故事](../products/README.md) · [全景路线图](../atlas/README.md)
 
-**从案例提炼方法：** [六种商业思维模型、67家公司对应表和SMART工作表](../frameworks/README.md)，以真实案例检验适用条件及反例。
+**从案例提炼方法：** [六种商业思维模型、79家公司对应表和SMART工作表](../frameworks/README.md)，以真实案例检验适用条件及反例。
 
 **跨企业对照：** [5篇专题、19张图解与真实数据](../comparisons/README.md)，对比云计算、AI、芯片、零售及成败路径。
 
 这里不是另一份企业数据清单。选择一张图，从一笔订单、一件产品或一个关键取舍看进一家企业。图中**机制示意**与**历史实测数据**、**算术假设**分开标注；箭头要结合标题理解，相关不是因果证明。完整来源和企业档案在原章。
 
-**继续深入产品：** [125张产品决策图与10张计算专题图](../product-visuals/README.md)，将企业级机制深入到逐个产品的取舍、成长、资金流与竞争。
+**继续深入产品：** [162张产品决策图与10张计算专题图](../product-visuals/README.md)，将企业级机制深入到逐个产品的取舍、成长、资金流与竞争。
 
 ## 先从三个生活场景开始
 
@@ -30,7 +30,7 @@
 
 [对象储存 S3](../products/01-amazon.md#p05) · [计算实例 EC2](../products/01-amazon.md#p06) · [事件函数 Lambda](../products/01-amazon.md#p08)
 
-## 67 家公司：按问题而不是术语阅读
+## 79 家公司：按问题而不是术语阅读
 
 | 公司 | 图解关键问题 | 图解 | 原章 |
 | --- | --- | --- | --- |
@@ -101,6 +101,18 @@
 | 通用汽车 General Motors | 为什么通用汽车不只造一种车？ | [成长路径](65-general-motors.svg) | [故事](../cases/65-general-motors.md#图解开场) |
 | 国际商业机器 IBM | 为什么IBM愿意赌上公司，把互不兼容的机器变成一个平台？ | [成长路径](66-ibm.svg) | [故事](../cases/66-ibm.md#图解开场) |
 | 丰田汽车 Toyota | 为什么丰田不只是造汽车，还改变了工厂组织？ | [成长路径](67-toyota.svg) | [故事](../cases/67-toyota.md#图解开场) |
+| 克虏伯 / 蒂森克虏伯 | 怎样把一块钢变成工业客户离不开的能力？ | [成长路径](68-krupp.svg) | [故事](../cases/68-krupp.md#图解开场) |
+| 西屋电气（历史与核电后继） | 为什么卖电气设备之前，要让整个供电系统跑起来？ | [成长路径](69-westinghouse.svg) | [故事](../cases/69-westinghouse.md#图解开场) |
+| 巴斯夫（BASF） | 如何把原料、副产物与研发连成一座工业网络？ | [成长路径](70-basf.svg) | [故事](../cases/70-basf.md#图解开场) |
+| 壳牌（Shell） | 为何运输油品的小公司会变成全球能源网络？ | [成长路径](71-shell.svg) | [故事](../cases/71-shell.md#图解开场) |
+| 伊士曼柯达（Kodak） | 为什么发明数字相机的公司仍会错过数码革命？ | [成长路径](72-kodak.svg) | [故事](../cases/72-kodak.md#图解开场) |
+| 波音（Boeing） | 航空企业怎样把昂贵原型变成全球航空公司的标准机队？ | [成长路径](73-boeing.svg) | [故事](../cases/73-boeing.md#图解开场) |
+| 雀巢（Nestlé） | 农产品怎样变成全球消费者的日常习惯？ | [成长路径](74-nestle.svg) | [故事](../cases/74-nestle.md#图解开场) |
+| 塔塔集团（Tata） | 一国工业化为何能催生跨产业集团？ | [成长路径](75-tata.svg) | [故事](../cases/75-tata.md#图解开场) |
+| 三菱集团（Mitsubishi） | 三艘蒸汽船怎样成长为多公司的产业网络？ | [成长路径](76-mitsubishi.svg) | [故事](../cases/76-mitsubishi.md#图解开场) |
+| 招商局集团 | 如何从一家轮船公司发展为连接产业和金融的网络？ | [成长路径](77-china-merchants.svg) | [故事](../cases/77-china-merchants.md#图解开场) |
+| 摩根大通（J.P. Morgan / Chase） | 银行怎样通过组织资金参与工业帝国建设？ | [成长路径](78-jpmorgan.svg) | [故事](../cases/78-jpmorgan.md#图解开场) |
+| 拜耳（Bayer） | 从染料到医药和农业，科研怎样变成产品组合？ | [成长路径](79-bayer.svg) | [故事](../cases/79-bayer.md#图解开场) |
 
 ## 算一算：十个最值得用数字画出来的问题
 
@@ -141,3 +153,7 @@
 | [贝尔体系1984年拆分与2005年的AT&T](57-bell-breakup.svg) | 按不同经营实体追踪网络与品牌谱系。 | [原章](../cases/57-bell-system.md#案例正文) |
 | [通用电气2023—2024拆分为三家独立上市公司](58-ge-separation.svg) | 不同法人的经营、薪资、收入不能混用。 | [原章](../cases/58-general-electric.md#案例正文) |
 | [福特1914年历史日工资和标准工作日](59-ford-wage.svg) | 两panel分别计量美元/日和小时，不年化。 | [原章](../cases/59-ford.md#案例正文) |
+
+### 合同薪资专题图
+
+[波音IAM 751合同小时工资区间](boeing-iam-wage-ranges.svg) · [来源与解读](../compensation/73-boeing.md)。

@@ -1,8 +1,8 @@
-# 67家公司 × 六种经营模型：读完一家公司之后读什么？
+# 79家公司 × 六种经营模型：读完一家公司之后读什么？
 
 [模型目录](README.md) · [公司案例](../README.md) · [生态位地图](../atlas/README.md)
 
-本索引给67家公司各选择两个具有教学价值的观察角度和一个具体检查问题。它不是客观企业分类、得分、排名、或公司声称的战略。部分问题针对历史失败、产品或一段业务，不是集团当前状态。沿链接回到原公司故事、产品、员工资料，再找能回答问题的证据。
+本索引给79家公司各选择两个具有教学价值的观察角度和一个具体检查问题。它不是客观企业分类、得分、排名、或公司声称的战略。部分问题针对历史失败、产品或一段业务，不是集团当前状态。沿链接回到原公司故事、产品、员工资料，再找能回答问题的证据。
 
 | 公司 | 首选模型 | 交叉模型 | 带着这个问题读 |
 | --- | --- | --- | --- |
@@ -73,3 +73,15 @@
 | [65 通用汽车 General Motors](../cases/65-general-motors.md) | [组织能力](04-organization.md) | [资本配置](05-capital.md) | 为什么通用汽车不只造一种车？ |
 | [66 国际商业机器 IBM](../cases/66-ibm.md) | [护城河](03-moat.md) | [第二增长曲线](02-second-curve.md) | 为什么IBM愿意赌上公司，把互不兼容的机器变成一个平台？ |
 | [67 丰田汽车 Toyota](../cases/67-toyota.md) | [组织能力](04-organization.md) | [第二增长曲线](02-second-curve.md) | 为什么丰田不只是造汽车，还改变了工厂组织？ |
+| [68 克虏伯 / 蒂森克虏伯](../cases/68-krupp.md) | [护城河](03-moat.md) | [资本配置](05-capital.md) | 怎样把一块钢变成工业客户离不开的能力？ |
+| [69 西屋电气（历史与核电后继）](../cases/69-westinghouse.md) | [护城河](03-moat.md) | [组织能力](04-organization.md) | 为什么卖电气设备之前，要让整个供电系统跑起来？ |
+| [70 巴斯夫（BASF）](../cases/70-basf.md) | [护城河](03-moat.md) | [组织能力](04-organization.md) | 如何把原料、副产物与研发连成一座工业网络？ |
+| [71 壳牌（Shell）](../cases/71-shell.md) | [商业飞轮](01-flywheel.md) | [资本配置](05-capital.md) | 为何运输油品的小公司会变成全球能源网络？ |
+| [72 伊士曼柯达（Kodak）](../cases/72-kodak.md) | [商业飞轮](01-flywheel.md) | [衰败与恢复](06-decline.md) | 为什么发明数字相机的公司仍会错过数码革命？ |
+| [73 波音（Boeing）](../cases/73-boeing.md) | [组织能力](04-organization.md) | [护城河](03-moat.md) | 航空企业怎样把昂贵原型变成全球航空公司的标准机队？ |
+| [74 雀巢（Nestlé）](../cases/74-nestle.md) | [商业飞轮](01-flywheel.md) | [护城河](03-moat.md) | 农产品怎样变成全球消费者的日常习惯？ |
+| [75 塔塔集团（Tata）](../cases/75-tata.md) | [资本配置](05-capital.md) | [第二增长曲线](02-second-curve.md) | 一国工业化为何能催生跨产业集团？ |
+| [76 三菱集团（Mitsubishi）](../cases/76-mitsubishi.md) | [组织能力](04-organization.md) | [资本配置](05-capital.md) | 三艘蒸汽船怎样成长为多公司的产业网络？ |
+| [77 招商局集团](../cases/77-china-merchants.md) | [组织能力](04-organization.md) | [商业飞轮](01-flywheel.md) | 如何从一家轮船公司发展为连接产业和金融的网络？ |
+| [78 摩根大通（J.P. Morgan / Chase）](../cases/78-jpmorgan.md) | [资本配置](05-capital.md) | [护城河](03-moat.md) | 银行怎样通过组织资金参与工业帝国建设？ |
+| [79 拜耳（Bayer）](../cases/79-bayer.md) | [第二增长曲线](02-second-curve.md) | [资本配置](05-capital.md) | 从染料到医药和农业，科研怎样变成产品组合？ |

@@ -136,3 +136,22 @@
 | 通用汽车 General Motors | [品牌标志](https://commons.wikimedia.org/wiki/File:General_motors_logo_with_wordmark.svg) | [1953 Chevrolet Corvette车型照片](https://commons.wikimedia.org/wiki/File:1953_Chevrolet_Corvette_front.jpg) |
 | 国际商业机器 IBM | [品牌标志](https://commons.wikimedia.org/wiki/File:IBM_Logo_1967-1972.svg) | [IBM System/360大型计算机照片](https://commons.wikimedia.org/wiki/File:IBM_System360_Mainframe.jpg) |
 | 丰田汽车 Toyota | [品牌标志](https://commons.wikimedia.org/wiki/File:Toyota_Logo.svg) | [第一代Toyota Prius（NHW10）车型照片](https://commons.wikimedia.org/wiki/File:Toyota_PRIUS_%28NHW10%29_front.JPG) |
+
+## 第二批工业革命档案与品牌图（远程引用）
+
+各图为 Wikimedia Commons 的源文件外链，作者、原始来源、版权与许可见文件页；商标归权利人，非合作或背书。历史图不是宣传图。若远程资源受限，可用资料页与本书原创图；不将档案照伪称当时广告。招商局使用1872–1873年历史船旗，柯达使用2006–2016年品牌标志；均非当前统一Logo。
+
+| 公司 | 标志出处 | 档案图片及许可 |
+| --- | --- | --- |
+| 克虏伯 / 蒂森克虏伯 | [品牌标志](https://commons.wikimedia.org/wiki/File:Thyssenkrupp_AG_Logo_2015.svg) | [埃森克虏伯钢厂旧影](https://commons.wikimedia.org/wiki/File:Krupp_Gussstahlfabrik%2C_Essen.jpg) |
+| 西屋电气（历史与核电后继） | [品牌标志](https://commons.wikimedia.org/wiki/File:Westinghouse_logo_and_wordmark.svg) | [1904年尼亚加拉电站西屋发电机档案](https://commons.wikimedia.org/wiki/File:Westinghouse_Generators_at_Niagara_Falls.jpg) |
+| 巴斯夫（BASF） | [品牌标志](https://commons.wikimedia.org/wiki/File:BASF-Logo_gs.svg) | [2017年路德维希港化工基地俯瞰](https://commons.wikimedia.org/wiki/File:LudwigshafenBASF2017-07-29-12-44-06.jpg) |
+| 壳牌（Shell） | [品牌标志](https://commons.wikimedia.org/wiki/File:Shell_logo.jpg) | [1952款Shell汽油泵馆藏影像](https://commons.wikimedia.org/wiki/File:Shell_petrol_pump_1952.jpg) |
+| 伊士曼柯达（Kodak） | [品牌标志](https://commons.wikimedia.org/wiki/File:Logo_of_the_Eastman_Kodak_Company_%282006%E2%80%932016%29.svg) | [1905年Brownie相机广告](https://commons.wikimedia.org/wiki/File:Brownie_Camera_%281905%29_%28ADVERT_428%29.jpeg) |
+| 波音（Boeing） | [品牌标志](https://commons.wikimedia.org/wiki/File:Boeing_logo.svg) | [1970年2月Pan Am波音747影像](https://commons.wikimedia.org/wiki/File:Boeing_747-121%2C_Pan_Am_JP6842518.jpg) |
+| 雀巢（Nestlé） | [品牌标志](https://commons.wikimedia.org/wiki/File:Nestle_textlogo_blue.svg) | [Nescafé零售罐装产品陈列](https://commons.wikimedia.org/wiki/File:Colorful_Nestl%C3%A9_Nescaf%C3%A9_cans.JPG) |
+| 塔塔集团（Tata） | [品牌标志](https://commons.wikimedia.org/wiki/File:Tata_Group.svg) | [印度Jamshedpur塔塔钢厂景观](https://commons.wikimedia.org/wiki/File:Tata_Steel_view_2.png) |
+| 三菱集团（Mitsubishi） | [品牌标志](https://commons.wikimedia.org/wiki/File:Mitsubishi_logo.svg) | [长崎三菱造船厂3号码头历史照片](https://commons.wikimedia.org/wiki/File:The_No._3%2C_Mitsubishi_dock-yard%2C_Nagasaki_%28NYPL_Hades-2360319-4044118%29.jpg) |
+| 招商局集团 | [品牌标志](https://commons.wikimedia.org/wiki/File:House_Flag_of_the_China_Merchants_Group_%281872_-_1873%29.svg) | [上海外滩轮船招商局大楼照片](https://commons.wikimedia.org/wiki/File:20210-Shanghai%2C_China_Merchants_Steam_Navigation_Company.jpg) |
+| 摩根大通（J.P. Morgan / Chase） | [品牌标志](https://commons.wikimedia.org/wiki/File:Logo_of_JPMorganChase_2024.svg) | [1914年华尔街23号摩根建筑档案](https://commons.wikimedia.org/wiki/File:23_Wall_Street_%281914%29.jpg) |
+| 拜耳（Bayer） | [品牌标志](https://commons.wikimedia.org/wiki/File:Bayer_Logo.svg) | [1899年Bayer Aspirin历史瓶（拜耳档案）](https://commons.wikimedia.org/wiki/File:Aspirin-Fl%C3%A4schchen.jpg) |
