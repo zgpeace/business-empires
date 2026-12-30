@@ -1,6 +1,6 @@
 # GoPro｜运动相机做得好，为什么无人机仍要召回？
 
-[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [先读图](#图解开场) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史) · [逐项产品故事](../products/49-gopro.md) · [文化与员工发展](#企业文化商业地位与员工发展) · [创新成败对照对照](../comparisons/05-success-failure.md)
+[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [先读图](#图解开场) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史) · [逐项产品故事](../products/49-gopro.md) · [文化与员工发展](#企业文化商业地位与员工发展) · [创新成败对照对照](../comparisons/05-success-failure.md) · [衰败与恢复](../frameworks/06-decline.md) · [第二增长曲线](../frameworks/02-second-curve.md)
 
 ## 图解开场
 

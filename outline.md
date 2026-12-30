@@ -2,6 +2,8 @@
 
 [图解阅读室](visuals/README.md) · [重量级产品图解](product-visuals/README.md) · 每篇先读图解开场，再读案例故事；公司档案、产品成长史及员工专题后置保留。
 
+**从案例提炼方法：** [六种商业思维模型、55家公司对应表和SMART工作表](frameworks/README.md)，以真实案例检验适用条件及反例。
+
 **跨企业对照：** [5篇专题、19张图解与真实数据](comparisons/README.md)，对比云计算、AI、芯片、零售及成败路径。
 
 [回到首页](README.md) · [商业全景图](atlas/README.md) · [按公司找视频](videos.md)

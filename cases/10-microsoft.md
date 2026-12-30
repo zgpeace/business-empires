@@ -1,6 +1,6 @@
 # 微软｜Office 从卖一套软件到按月收费
 
-[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [先读图](#图解开场) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史) · [逐项产品故事](../products/10-microsoft.md) · [文化与员工发展](#企业文化商业地位与员工发展) · [云计算对照](../comparisons/01-cloud.md) · [AI 模型与工作流对照](../comparisons/02-ai.md)
+[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [先读图](#图解开场) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史) · [逐项产品故事](../products/10-microsoft.md) · [文化与员工发展](#企业文化商业地位与员工发展) · [云计算对照](../comparisons/01-cloud.md) · [AI 模型与工作流对照](../comparisons/02-ai.md) · [第二增长曲线](../frameworks/02-second-curve.md) · [护城河](../frameworks/03-moat.md)
 
 ## 图解开场
 

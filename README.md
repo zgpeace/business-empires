@@ -40,6 +40,14 @@
 
 [云计算](comparisons/01-cloud.md) · [AI 模型与工作流](comparisons/02-ai.md) · [芯片与算力](comparisons/03-chip.md) · [零售与电商](comparisons/04-retail.md) · [创新成败对照](comparisons/05-success-failure.md)
 
+## 商业思维模型 · 把故事变成可复用的方法
+
+[六大商业模型阅读室：6篇专题、18张原创图解、58条带来源的公开观测](frameworks/README.md) · [55家公司对应表](frameworks/case-map.md) · [SMART决策工作表](frameworks/worksheet.md)。在增长、护城河、人才、资金与风险之间建立可查证的经营判断，不把模拟成本当成公司真实业绩。
+
+![资本配置先保生存、再选增量项目](frameworks/figures/capital-waterfall.svg)
+
+[商业飞轮](frameworks/01-flywheel.md) · [第二增长曲线](frameworks/02-second-curve.md) · [护城河](frameworks/03-moat.md) · [组织能力](frameworks/04-organization.md) · [资本配置](frameworks/05-capital.md) · [衰败与恢复](frameworks/06-decline.md)
+
 ## 逐产品阅读 · 从 AWS 的三个选择开始
 
 - [S3：把储存做成互联网接口](products/01-amazon.md#p05)

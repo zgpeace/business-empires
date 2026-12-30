@@ -1,0 +1,63 @@
+# 55家公司 × 六种经营模型：读完一家公司之后读什么？
+
+[模型目录](README.md) · [公司案例](../README.md) · [生态位地图](../atlas/README.md)
+
+本索引给55家公司各选择两个具有教学价值的观察角度和一个具体检查问题。它不是客观企业分类、得分、排名、或公司声称的战略。部分问题针对历史失败、产品或一段业务，不是集团当前状态。沿链接回到原公司故事、产品、员工资料，再找能回答问题的证据。
+
+| 公司 | 首选模型 | 交叉模型 | 带着这个问题读 |
+| --- | --- | --- | --- |
+| [01 亚马逊](../cases/01-amazon.md) | [商业飞轮](01-flywheel.md) | [第二增长曲线](02-second-curve.md) | Marketplace 与 AWS：选品/履约是否形成正反馈？旧技术能否独立出售？ |
+| [02 谷歌](../cases/02-google.md) | [商业飞轮](01-flywheel.md) | [护城河](03-moat.md) | 搜索用户、广告主与工具：精准答案比广告数量更重要吗？ |
+| [03 苹果](../cases/03-apple.md) | [护城河](03-moat.md) | [第二增长曲线](02-second-curve.md) | 设备和App Store：应用供给能否创造长期用户价值？ |
+| [04 Facebook](../cases/04-facebook.md) | [商业飞轮](01-flywheel.md) | [护城河](03-moat.md) | 信息流、关系网络与广告：参与度是否以信任和健康为代价？ |
+| [05 腾讯](../cases/05-tencent.md) | [商业飞轮](01-flywheel.md) | [第二增长曲线](02-second-curve.md) | 微信支付如何从社交关系延伸到交易？活跃用户是否带来真实采用？ |
+| [06 京东](../cases/06-jd.md) | [商业飞轮](01-flywheel.md) | [组织能力](04-organization.md) | 自营仓配：订单密度、配送效率和配送员负担能否共同改善？ |
+| [07 阿里巴巴](../cases/07-alibaba.md) | [商业飞轮](01-flywheel.md) | [护城河](03-moat.md) | 淘宝和商家服务：有质量的供需匹配能否抵消多平台竞争？ |
+| [08 英特尔](../cases/08-intel.md) | [护城河](03-moat.md) | [资本配置](05-capital.md) | x86兼容生态和制造投入：已有资产还值得追加多少资本？ |
+| [09 乐高](../cases/09-lego.md) | [衰败与恢复](06-decline.md) | [护城河](03-moat.md) | 积木兼容性与产品复杂度：扩张失衡时怎样恢复核心价值？ |
+| [10 微软](../cases/10-microsoft.md) | [第二增长曲线](02-second-curve.md) | [护城河](03-moat.md) | 软件订阅与Azure：旧企业关系和新云能力如何协同并验证？ |
+| [11 星巴克](../cases/11-starbucks.md) | [组织能力](04-organization.md) | [商业飞轮](01-flywheel.md) | 伙伴制度与门店体验：福利、培训与复购能否用真实数据检验？ |
+| [12 麦当劳](../cases/12-mcdonalds.md) | [商业飞轮](01-flywheel.md) | [组织能力](04-organization.md) | 加盟标准、选址和服务：规模扩张如何兼顾加盟商及员工？ |
+| [13 耐克](../cases/13-nike.md) | [护城河](03-moat.md) | [第二增长曲线](02-second-curve.md) | 功能研发、运动品牌与渠道：品牌溢价来自体验还是营销？ |
+| [14 无印良品](../cases/14-muji.md) | [护城河](03-moat.md) | [组织能力](04-organization.md) | 无包装设计与门店执行：低复杂度如何持续变成顾客价值？ |
+| [15 爱马仕](../cases/15-hermes.md) | [护城河](03-moat.md) | [组织能力](04-organization.md) | 工艺、品质、维修：慢生产如何维持长期信任又保护工匠？ |
+| [16 迪士尼](../cases/16-disney.md) | [第二增长曲线](02-second-curve.md) | [资本配置](05-capital.md) | 影片、角色、乐园、流媒体：内容资产扩张能否独立回收投入？ |
+| [17 皮克斯](../cases/17-pixar.md) | [组织能力](04-organization.md) | [护城河](03-moat.md) | 创作反馈和工具链：如何保持创新能力而不牺牲协作品质？ |
+| [18 Netflix](../cases/18-netflix.md) | [第二增长曲线](02-second-curve.md) | [资本配置](05-capital.md) | DVD到即时播放：新交付有了付费客户后如何安排内容资本？ |
+| [19 Y Combinator](../cases/19-yc.md) | [资本配置](05-capital.md) | [组织能力](04-organization.md) | 批次加速和分散投资：怎样分阶段试错并提供真实帮助？ |
+| [20 Uber](../cases/20-uber.md) | [商业飞轮](01-flywheel.md) | [衰败与恢复](06-decline.md) | 叫车匹配：需求、司机结算、补贴和城市网络是否健康？ |
+| [21 PayPal](../cases/21-paypal.md) | [商业飞轮](01-flywheel.md) | [护城河](03-moat.md) | 支付的买卖两侧信任：新商家加入能否促进可验证交易？ |
+| [22 Airbnb](../cases/22-airbnb.md) | [商业飞轮](01-flywheel.md) | [衰败与恢复](06-decline.md) | 非标准住宿：信任、房东供给与客诉是否同步改善？ |
+| [23 携程](../cases/23-ctrip.md) | [商业飞轮](01-flywheel.md) | [组织能力](04-organization.md) | 酒店分销：库存真实性和服务团队能否支撑持续订单？ |
+| [24 联邦快递](../cases/24-fedex.md) | [组织能力](04-organization.md) | [资本配置](05-capital.md) | 航空枢纽和过夜运输：稳定交付与高固定投入如何协调？ |
+| [25 健力宝](../cases/25-jianlibao.md) | [衰败与恢复](06-decline.md) | [护城河](03-moat.md) | 体育营销与渠道：知名度能否转为复购和回收？ |
+| [26 保时捷](../cases/26-porsche.md) | [资本配置](05-capital.md) | [护城河](03-moat.md) | 保时捷工程品牌与交易架构：控制权与现金回报如何区分？ |
+| [27 西南航空](../cases/27-southwest.md) | [组织能力](04-organization.md) | [资本配置](05-capital.md) | 快速过站与机队利用：运行效率是否在安全和员工边界内？ |
+| [28 拼多多](../cases/28-pdd.md) | [商业飞轮](01-flywheel.md) | [衰败与恢复](06-decline.md) | 拼单、商家供给：订单增长是否同时改善质量及单位经济？ |
+| [29 路易威登](../cases/29-lv.md) | [护城河](03-moat.md) | [第二增长曲线](02-second-curve.md) | 箱包到时尚品牌：长期信任怎样延伸而不稀释？ |
+| [30 迪奥](../cases/30-dior.md) | [护城河](03-moat.md) | [第二增长曲线](02-second-curve.md) | 时装、香水与配饰：品牌资产能否在新客群复用？ |
+| [31 古驰](../cases/31-gucci.md) | [护城河](03-moat.md) | [资本配置](05-capital.md) | 品牌经营与股权变动：消费者价值和股东交易如何区分？ |
+| [32 沃尔玛](../cases/32-walmart.md) | [组织能力](04-organization.md) | [商业飞轮](01-flywheel.md) | 内部晋升、门店和补货：人才发展是否与服务质量同步？ |
+| [33 好市多](../cases/33-costco.md) | [商业飞轮](01-flywheel.md) | [护城河](03-moat.md) | 会员费、商品价值与选品：续费背后的成本和信任是什么？ |
+| [34 宝洁](../cases/34-pg.md) | [护城河](03-moat.md) | [组织能力](04-organization.md) | 品牌研发和试销：怎样把用户反馈与制造、营销组织连接？ |
+| [35 Dollar Shave Club](../cases/35-dsc.md) | [商业飞轮](01-flywheel.md) | [资本配置](05-capital.md) | 耗材订阅：复购贡献能否覆盖获客费用？ |
+| [36 雅达利](../cases/36-atari.md) | [衰败与恢复](06-decline.md) | [护城河](03-moat.md) | 游戏供给、内容质量、库存：何时需要缩减而不是放量？ |
+| [37 任天堂](../cases/37-nintendo.md) | [护城河](03-moat.md) | [第二增长曲线](02-second-curve.md) | Switch软硬件组合：内容生态如何延长硬件生命周期？ |
+| [38 索尼](../cases/38-sony.md) | [第二增长曲线](02-second-curve.md) | [护城河](03-moat.md) | 消费电子到游戏内容：新业务借了哪些渠道与研发能力？ |
+| [39 伯克希尔·哈撒韦](../cases/39-berkshire.md) | [资本配置](05-capital.md) | [衰败与恢复](06-decline.md) | 纺织退出与现金再配置：何时应停止给旧资产追加？ |
+| [40 美国运通](../cases/40-amex.md) | [护城河](03-moat.md) | [商业飞轮](01-flywheel.md) | 支付信用与商户网络：交易信任、服务成本和客户留存如何平衡？ |
+| [41 可口可乐](../cases/41-coke.md) | [护城河](03-moat.md) | [衰败与恢复](06-decline.md) | 品牌与装瓶网络：配方更新时如何验证真实使用场景？ |
+| [42 特斯拉](../cases/42-tesla.md) | [第二增长曲线](02-second-curve.md) | [资本配置](05-capital.md) | 电动车到软件、能源：新业务的独立客户与资本开支是什么？ |
+| [43 SpaceX](../cases/43-spacex.md) | [资本配置](05-capital.md) | [第二增长曲线](02-second-curve.md) | 火箭复用与运输服务：研发试验、交付收入和控制风险如何分账？ |
+| [44 美团](../cases/44-meituan.md) | [商业飞轮](01-flywheel.md) | [衰败与恢复](06-decline.md) | 本地即时履约：订单密度、配送员工作负担和每单贡献怎么验证？ |
+| [45 易到用车](../cases/45-yidao.md) | [衰败与恢复](06-decline.md) | [商业飞轮](01-flywheel.md) | 预充值与司机结算：账面增长能否转成真实可用现金？ |
+| [46 盛大](../cases/46-shanda.md) | [第二增长曲线](02-second-curve.md) | [衰败与恢复](06-decline.md) | 游戏到客厅娱乐：原有用户是否接受新终端和交互？ |
+| [47 太子奶](../cases/47-taizi.md) | [衰败与恢复](06-decline.md) | [资本配置](05-capital.md) | 经销铺货与现金回收：订单、应收、在途货和现金是否混淆？ |
+| [48 雷士照明](../cases/48-nvc.md) | [衰败与恢复](06-decline.md) | [组织能力](04-organization.md) | 经销与治理：控制权、结算和服务连续性如何保护？ |
+| [49 GoPro](../cases/49-gopro.md) | [衰败与恢复](06-decline.md) | [第二增长曲线](02-second-curve.md) | Karma退出：旧相机经验能否迁移到安全飞控及无人机成本？ |
+| [50 Under Armour](../cases/50-ua.md) | [护城河](03-moat.md) | [衰败与恢复](06-decline.md) | 功能运动服品牌：扩张品类时怎样保持产品差异和利润？ |
+| [51 NVIDIA](../cases/51-nvidia.md) | [护城河](03-moat.md) | [第二增长曲线](02-second-curve.md) | CUDA从图形到通用计算：移植成本、工具质量如何构成壁垒？ |
+| [52 OpenAI](../cases/52-openai.md) | [第二增长曲线](02-second-curve.md) | [组织能力](04-organization.md) | API到ChatGPT及工作流：模型能否在权限边界内产生独立付费价值？ |
+| [53 Anthropic](../cases/53-anthropic.md) | [护城河](03-moat.md) | [组织能力](04-organization.md) | Claude、Claude Code、MCP：开放接口与可靠工作流如何兼顾？ |
+| [54 DeepMind](../cases/54-deepmind.md) | [第二增长曲线](02-second-curve.md) | [组织能力](04-organization.md) | AlphaGo、AlphaFold到Gemini：研究成果怎样转化为可验收应用？ |
+| [55 AMD](../cases/55-amd.md) | [护城河](03-moat.md) | [第二增长曲线](02-second-curve.md) | EPYC、Instinct及ROCm：兼容和第二供应源怎样降低替换成本？ |

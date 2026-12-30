@@ -249,3 +249,33 @@ for r in comparison_data:
     assert r["url"].startswith("https://") and r["source_id"] in source_text and r["url"] in source_text, r
 assert "comparisons/README.md" in (root / "README.md").read_text()
 print(f"Verified {len(comparison_docs)} cross-company chapters, {len(comparison_figures)} diagrams and {len(comparison_data)} sourced observations")
+
+# Business frameworks: map every case to an explicit reading question, check diagrams and evidence.
+framework = root / "frameworks"
+framework_index = (framework / "README.md").read_text()
+framework_docs = sorted(framework.glob("0[1-6]-*.md"))
+framework_figures = sorted((framework / "figures").glob("*.svg"))
+assert len(framework_docs) == 6 and len(framework_figures) == 18
+for p in framework_docs:
+    s = p.read_text()
+    assert f"]({p.name})" in framework_index and "SMART" in s and "https://" in s, p
+    assert len(re.findall(r"!\[[^\]]+\]\(figures/[^)]+\.svg\)", s)) == 3, p
+for p in framework_figures:
+    el = ElementTree.parse(p).getroot()
+    assert el.find("s:title", ns) is not None and el.find("s:desc", ns) is not None and el.get("viewBox"), p
+    assert f"](figures/{p.name})" in framework_index, p
+    assert sum(f"](figures/{p.name})" in d.read_text() for d in framework_docs) == 1, p
+case_map = (framework / "case-map.md").read_text()
+for p in articles:
+    assert case_map.count(f"](../cases/{p.name})") == 1, p
+    links = re.findall(r"\]\(../frameworks/(0[1-6]-[^)]+\.md)\)", p.read_text().split("\n## ", 1)[0])
+    assert len(set(links)) == 2 and all((framework / n).is_file() for n in links), p
+with (framework / "data.csv").open(encoding="utf-8-sig", newline="") as f:
+    framework_data = list(csv.DictReader(f))
+assert len(framework_data) == 58 and len({r["topic"] for r in framework_data}) == 6
+framework_sources = (framework / "sources.md").read_text()
+for r in framework_data:
+    assert all(r.values()) and r["url"].startswith("https://") and r["source_id"] in framework_sources and r["url"] in framework_sources, r
+    float(r["value"])
+assert "SMART" in (framework / "worksheet.md").read_text() and "frameworks/README.md" in (root / "README.md").read_text()
+print(f"Verified {len(framework_docs)} business models, {len(framework_figures)} original diagrams, {len(articles)} cross-linked company cases and {len(framework_data)} sourced observations")
