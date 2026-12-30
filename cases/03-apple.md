@@ -1,6 +1,6 @@
 # 苹果｜董事会曾让乔布斯靠边站，十二年后为什么又把公司交给他？
 
-[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史)
+[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史) · [逐项产品故事](../products/03-apple.md)
 
 ## 公司档案
 
@@ -162,14 +162,16 @@ IBM 兼容机能选的厂牌多，Windows 上的软件也多。苹果早期能�
 
 | 产品或业务 | 当时的对手或替代选择 | 从哪里打开局面，又遇到什么限制 |
 | --- | --- | --- |
-| **Apple II** | TRS-80、Commodore PET | 彩色显示和扩展槽先接住爱好者，VisiCalc 又给小企业买电脑的理由。 |
-| **Macintosh** | IBM PC 兼容机 | 图形界面配鼠标，再借激光打印机和排版软件切入出版工作室。 |
-| **iMac** | Windows 品牌电脑 | 把显示器和主机合到一起，拿容易接通互联网吸引家庭用户。 |
-| **iPod** | Creative 等 MP3 播放器、便携 CD 机 | 滚轮挑歌、iTunes 同步曲库，随后向 Windows 用户敞开。 |
-| **iTunes Store** | 唱片店、文件分享网站 | 按首合法买歌，下载后就能同步到播放器。 |
-| **iPhone** | 黑莓、诺基亚 | 用多点触控腾出整块屏幕，让浏览网页和看照片跟打电话共用一台设备。 |
-| **App Store** | 运营商软件门户、网页应用 | 把发现、购买和更新放进手机，开发者能直接找到装机用户。 |
-| **Apple Watch** | 运动手环、Garmin | 靠配对 iPhone 从腕上提醒切入，再用训练和健康记录争取每天佩戴。 |
+| **Apple II** · [故事](../products/03-apple.md#p01) | TRS-80、Commodore PET | 彩色显示和扩展槽先接住爱好者，VisiCalc 又给小企业买电脑的理由。 |
+| **Macintosh** · [故事](../products/03-apple.md#p02) | IBM PC 兼容机 | 图形界面配鼠标，再借激光打印机和排版软件切入出版工作室。 |
+| **iMac** · [故事](../products/03-apple.md#p03) | Windows 品牌电脑 | 把显示器和主机合到一起，拿容易接通互联网吸引家庭用户。 |
+| **iPod** · [故事](../products/03-apple.md#p04) | Creative 等 MP3 播放器、便携 CD 机 | 滚轮挑歌、iTunes 同步曲库，随后向 Windows 用户敞开。 |
+| **iTunes Store** · [故事](../products/03-apple.md#p05) | 唱片店、文件分享网站 | 按首合法买歌，下载后就能同步到播放器。 |
+| **iPhone** · [故事](../products/03-apple.md#p06) | 黑莓、诺基亚 | 用多点触控腾出整块屏幕，让浏览网页和看照片跟打电话共用一台设备。 |
+| **App Store** · [故事](../products/03-apple.md#p07) | 运营商软件门户、网页应用 | 把发现、购买和更新放进手机，开发者能直接找到装机用户。 |
+| **Apple Watch** · [故事](../products/03-apple.md#p08) | 运动手环、Garmin | 靠配对 iPhone 从腕上提醒切入，再用训练和健康记录争取每天佩戴。 |
+
+**补充的独立重量级产品：** [Apple Pay](../products/03-apple.md#p09) · [Apple Silicon](../products/03-apple.md#p10) · [Apple Intelligence](../products/03-apple.md#p11) · [AirPods](../products/03-apple.md#p12) · [Apple TV+](../products/03-apple.md#p13)。
 
 ![苹果的发展历程。1976，沃兹尼亚克、乔布斯等创业 从主板做到整机。1985–86，乔布斯离开苹果 创办NeXT并投资皮克斯。1997–98，随收购重返苹果 精简产品线并推出iMac。2007–08，推出iPhone和应用商店 外部开发者扩展手机用途](../atlas/03-apple.svg)
 

@@ -1,6 +1,6 @@
 # PayPal｜拍卖结束后，卖家为什么愿意用 PayPal？
 
-[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史)
+[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史) · [逐项产品故事](../products/21-paypal.md)
 
 ## 公司档案
 
@@ -89,10 +89,10 @@ eBay 的 2002 年年报显示，PayPal 当年末的交易主要来自小商户�
 
 | 产品或业务 | 当时的对手或替代选择 | 从哪里打开局面，又遇到什么限制 |
 | --- | --- | --- |
-| **掌上设备转账** | 现金、支票 | 两台设备近距离演示转钱，双方都得有机器，反衬网页收款的机会。 |
-| **PayPal 钱包** | 邮寄支票、eBay Billpoint | 凭邮箱通知付款，让异地卖家少等几天再寄货。 |
-| **Braintree** | Stripe、传统收单商 | 收购开发者支付工具，向想自建结账页面的应用提供收款接口。 |
-| **Venmo** | 现金分账、银行转账 | 随 Braintree 加入，从熟人晚餐和房租分摊争取小额高频转账。 |
+| **掌上设备转账** · [故事](../products/21-paypal.md#p01) | 现金、支票 | 两台设备近距离演示转钱，双方都得有机器，反衬网页收款的机会。 |
+| **PayPal 钱包** · [故事](../products/21-paypal.md#p02) | 邮寄支票、eBay Billpoint | 凭邮箱通知付款，让异地卖家少等几天再寄货。 |
+| **Braintree** · [故事](../products/21-paypal.md#p03) | Stripe、传统收单商 | 收购开发者支付工具，向想自建结账页面的应用提供收款接口。 |
+| **Venmo** · [故事](../products/21-paypal.md#p04) | 现金分账、银行转账 | 随 Braintree 加入，从熟人晚餐和房租分摊争取小额高频转账。 |
 
 *产品资料*　[Braintree 支付文档](https://developer.paypal.com/braintree/articles/guides/payment-methods/venmo)
 

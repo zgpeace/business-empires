@@ -86,3 +86,30 @@ for p in articles:
     assert "最新核对节点" in s.split("## 案例正文", 1)[0], p
     assert f"../cases/{p.name}#重量级产品成长史" in product_index, p
 print(f"Verified {len(articles)} sourced product histories and SMART reviews")
+
+# Independent product dossiers: stable links, distinct sections, visual reference, data and comparison.
+dossier_total = dossier_images = dossier_diagrams = 0
+for p in articles:
+    dossier = root / "products" / p.name
+    assert dossier.is_file(), p
+    s = dossier.read_text()
+    parts = re.split(r'<a name="(p\d+)"></a>', s)
+    pairs = list(zip(parts[1::2], parts[2::2]))
+    assert pairs and len({a for a, _ in pairs}) == len(pairs), p
+    assert f"]({p.name})" in product_index, p
+    assert f"](../products/{p.name})" in p.read_text(), p
+    for anchor, story in pairs:
+        assert f"](#{anchor})" in parts[0], (p, anchor)
+        assert f"](../products/{p.name}#{anchor})" in p.read_text(), (p, anchor)
+        for label in ("**背景与选择：**", "**成长故事：**", "**关键数据：**", "**竞争对手与验证：**", "**参阅资料：**"):
+            assert story.count(label) == 1, (p, anchor, label)
+        assert ('<img src="https://' in story) != ('```mermaid' in story), (p, anchor)
+        if '<img src="https://' in story:
+            assert "图片出处：" in story, (p, anchor)
+            dossier_images += 1
+        else:
+            assert "原创产品机制示意图" in story, (p, anchor)
+            dossier_diagrams += 1
+        dossier_total += 1
+assert dossier_total >= 335, dossier_total
+print(f"Verified {dossier_total} individual product stories, {dossier_images} linked images and {dossier_diagrams} original diagrams")

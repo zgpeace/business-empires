@@ -1,6 +1,6 @@
 # 微软｜Office 从卖一套软件到按月收费
 
-[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史)
+[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史) · [逐项产品故事](../products/10-microsoft.md)
 
 ## 公司档案
 
@@ -90,13 +90,15 @@ IBM 掌握机器，Lotus 和 WordPerfect 各有拿手的软件。微软早期最
 
 | 产品或业务 | 当时的对手或替代选择 | 从哪里打开局面，又遇到什么限制 |
 | --- | --- | --- |
-| **Altair BASIC** | 面板开关、机器指令 | 让爱好者能用短程序指挥新买的机器，先随硬件找到用户。 |
-| **MS-DOS** | CP/M | 拿到 IBM PC 的机会，又能向兼容机厂商授权，跟着不同厂牌出货。 |
-| **Windows** | Macintosh、DOS 应用 | 让多家 PC 厂共享图形界面，照顾用户已有的软件投资。 |
-| **Office** | Lotus 1-2-3、WordPerfect | 表格、文档和演示一起进企业，同事之间要互开文件，换软件得一起换。 |
-| **Microsoft 365** | Google Workspace、买断版 Office | 从熟悉的文件和桌面应用切入，把更新、共享和企业管理放进订阅。 |
-| **Azure** | AWS、企业机房 | 给已有微软数据库和身份系统的企业一条分批迁移的路。 |
-| **Xbox 与 Game Pass** | PlayStation、任天堂 | 先用主机游戏和联网对战聚玩家，再以订阅降低试下一款游戏的代价。 |
+| **Altair BASIC** · [故事](../products/10-microsoft.md#p01) | 面板开关、机器指令 | 让爱好者能用短程序指挥新买的机器，先随硬件找到用户。 |
+| **MS-DOS** · [故事](../products/10-microsoft.md#p02) | CP/M | 拿到 IBM PC 的机会，又能向兼容机厂商授权，跟着不同厂牌出货。 |
+| **Windows** · [故事](../products/10-microsoft.md#p03) | Macintosh、DOS 应用 | 让多家 PC 厂共享图形界面，照顾用户已有的软件投资。 |
+| **Office** · [故事](../products/10-microsoft.md#p04) | Lotus 1-2-3、WordPerfect | 表格、文档和演示一起进企业，同事之间要互开文件，换软件得一起换。 |
+| **Microsoft 365** · [故事](../products/10-microsoft.md#p05) | Google Workspace、买断版 Office | 从熟悉的文件和桌面应用切入，把更新、共享和企业管理放进订阅。 |
+| **Azure** · [故事](../products/10-microsoft.md#p06) | AWS、企业机房 | 给已有微软数据库和身份系统的企业一条分批迁移的路。 |
+| **Xbox 与 Game Pass** · [Xbox](../products/10-microsoft.md#p07) · [Xbox Game Pass](../products/10-microsoft.md#p08) | PlayStation、任天堂 | 先用主机游戏和联网对战聚玩家，再以订阅降低试下一款游戏的代价。 |
+
+**补充的独立重量级产品：** [Microsoft Teams](../products/10-microsoft.md#p09) · [GitHub](../products/10-microsoft.md#p10) · [Microsoft 365 Copilot](../products/10-microsoft.md#p11)。
 
 *产品资料*　[微软产品大事记](https://news.microsoft.com/facts-about-microsoft/)
 

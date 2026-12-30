@@ -1,6 +1,6 @@
 # Anthropic｜一个聊天助手，怎样走进程序员的终端？
 
-[目录](../README.md) · [五家公司关系图](../atlas/README.md#ai) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史)
+[目录](../README.md) · [五家公司关系图](../atlas/README.md#ai) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史) · [逐项产品故事](../products/53-anthropic.md)
 
 ## 公司档案
 
@@ -87,11 +87,13 @@ OpenAI 已经把聊天框摆到大众面前，Anthropic 选择先跟那些害怕
 
 | 产品或业务 | 当时的对手或替代选择 | 从哪里打开局面，又遇到什么限制 |
 | --- | --- | --- |
-| **Claude 与 API** | GPT API、企业自建助手 | 从合作方真实文档和规则试起，让企业先对照任务测回答是否可靠。 |
-| **Claude.ai** | ChatGPT、Gemini | 用长材料问答与多轮修改，争取需要反复对照文件的人。 |
-| **Artifacts** | 纯文字聊天、复制到外部编辑器 | 在对话旁边预览文档和代码结果，边看边提下一轮修改。 |
-| **Claude Code** | GitHub Copilot、Cursor、后来有 Codex 智能体 | 进入终端读文件、改项目、跑检查，用户得能控制权限并审阅差异。 |
-| **MCP 开放协议** | 每个工具单独接一遍的定制接口 | 让不同助手复用数据和工具连接，协议被采用也不保证模型独家获客。 |
+| **Claude 与 API** · [Claude 模型](../products/53-anthropic.md#p01) · [Claude API](../products/53-anthropic.md#p02) | GPT API、企业自建助手 | 从合作方真实文档和规则试起，让企业先对照任务测回答是否可靠。 |
+| **Claude.ai** · [故事](../products/53-anthropic.md#p03) | ChatGPT、Gemini | 用长材料问答与多轮修改，争取需要反复对照文件的人。 |
+| **Artifacts** · [故事](../products/53-anthropic.md#p04) | 纯文字聊天、复制到外部编辑器 | 在对话旁边预览文档和代码结果，边看边提下一轮修改。 |
+| **Claude Code** · [故事](../products/53-anthropic.md#p05) | GitHub Copilot、Cursor、后来有 Codex 智能体 | 进入终端读文件、改项目、跑检查，用户得能控制权限并审阅差异。 |
+| **MCP 开放协议** · [故事](../products/53-anthropic.md#p06) | 每个工具单独接一遍的定制接口 | 让不同助手复用数据和工具连接，协议被采用也不保证模型独家获客。 |
+
+**补充的独立重量级产品：** [Claude for Enterprise](../products/53-anthropic.md#p07)。
 
 *产品资料*　[Claude 与 Artifacts 发布说明](https://www.anthropic.com/news/claude-3-5-sonnet)
 

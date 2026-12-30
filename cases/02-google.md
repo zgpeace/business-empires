@@ -1,6 +1,6 @@
 # 谷歌｜雅虎为什么把搜索框交给了日后的对手？
 
-[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史)
+[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史) · [逐项产品故事](../products/02-google.md)
 
 ## 公司档案
 
@@ -206,22 +206,22 @@ Gmail 一上来就给了约 1 GB 的容量。只说这个数字，很容易把�
 
 | 产品或业务 | 当时的对手或替代选择 | 从哪里打开局面，又遇到什么限制 |
 | --- | --- | --- |
-| **Google 搜索** | 雅虎目录、AltaVista | 借链接和锚文本找冷门资料，再由雅虎等门户把真实查询带来。 |
-| **AdWords（今 Google Ads）** | GoTo／Overture、门户横幅 | 小商户自己选词设预算，按点击付费和相关表现争位置。 |
-| **AdSense** | 网站自己卖广告、雅虎广告网络 | 把一批广告主带到众多小网站，按页面内容匹配广告。 |
-| **Gmail** | Hotmail、Yahoo Mail | 大容量留住旧信，用搜索、会话把往来找回来。 |
-| **Google Maps** | MapQuest、Garmin | 从可拖动的网页地图走到手机语音导航，出发后还能改路。 |
-| **YouTube** | Google Video、电视台，后来有 TikTok | 收购已有创作社区，让作者靠分享、订阅与分成持续供片。 |
-| **Docs 与 Workspace** | 微软 Office | 多人改同一份在线文件，先解决附件来回传的问题。 |
-| **Android** | Symbian、Windows Mobile、苹果 iOS | 让多家手机厂共用系统基础，硬件各自竞争，开发者能向更多厂牌提供应用。 |
-| **Chrome** | Internet Explorer、Firefox | 用进程隔离与更快的网页脚本执行，争取整天在浏览器工作的人。 |
-| **Google Cloud** | AWS、Azure、企业自建机房 | App Engine 托管程序，BigQuery 让企业先从一条数据查询试起。 |
-| **Google Photos** | 苹果照片、手工整理的相册 | 用户没给照片贴标签，也能按内容找回旧照。 |
-| **Google 翻译** | Babel Fish、双语词典 | 从整段外文的大意切入，用上下文改善歧义，保留专业复核的需要。 |
-| **Google Play** | 手机厂商商店、直接下载安装 | 跨品牌分发、更新和收款，给开发者一个长期维护应用的理由。 |
-| **Pixel 手机** | iPhone、三星 Galaxy | 自己安排硬件、助手与照片备份，换取从拍照到存图的一整段体验。 |
-| **TPU** | 通用 CPU、英伟达 GPU | 先用内部重复工作验证专用芯片的效率，再把算力交给云客户。 |
-| **Gemini** | ChatGPT、Claude、微软 Copilot | 把对话和多模态能力带到用户已有的邮箱、文档与手机，得先赢得使用私人资料的信任。 |
+| **Google 搜索** · [故事](../products/02-google.md#p01) | 雅虎目录、AltaVista | 借链接和锚文本找冷门资料，再由雅虎等门户把真实查询带来。 |
+| **AdWords（今 Google Ads）** · [故事](../products/02-google.md#p02) | GoTo／Overture、门户横幅 | 小商户自己选词设预算，按点击付费和相关表现争位置。 |
+| **AdSense** · [故事](../products/02-google.md#p03) | 网站自己卖广告、雅虎广告网络 | 把一批广告主带到众多小网站，按页面内容匹配广告。 |
+| **Gmail** · [故事](../products/02-google.md#p04) | Hotmail、Yahoo Mail | 大容量留住旧信，用搜索、会话把往来找回来。 |
+| **Google Maps** · [故事](../products/02-google.md#p05) | MapQuest、Garmin | 从可拖动的网页地图走到手机语音导航，出发后还能改路。 |
+| **YouTube** · [故事](../products/02-google.md#p06) | Google Video、电视台，后来有 TikTok | 收购已有创作社区，让作者靠分享、订阅与分成持续供片。 |
+| **Docs 与 Workspace** · [Google Docs](../products/02-google.md#p07) · [Google Workspace](../products/02-google.md#p08) | 微软 Office | 多人改同一份在线文件，先解决附件来回传的问题。 |
+| **Android** · [故事](../products/02-google.md#p09) | Symbian、Windows Mobile、苹果 iOS | 让多家手机厂共用系统基础，硬件各自竞争，开发者能向更多厂牌提供应用。 |
+| **Chrome** · [故事](../products/02-google.md#p10) | Internet Explorer、Firefox | 用进程隔离与更快的网页脚本执行，争取整天在浏览器工作的人。 |
+| **Google Cloud** · [故事](../products/02-google.md#p11) | AWS、Azure、企业自建机房 | App Engine 托管程序，BigQuery 让企业先从一条数据查询试起。 |
+| **Google Photos** · [故事](../products/02-google.md#p12) | 苹果照片、手工整理的相册 | 用户没给照片贴标签，也能按内容找回旧照。 |
+| **Google 翻译** · [故事](../products/02-google.md#p13) | Babel Fish、双语词典 | 从整段外文的大意切入，用上下文改善歧义，保留专业复核的需要。 |
+| **Google Play** · [故事](../products/02-google.md#p14) | 手机厂商商店、直接下载安装 | 跨品牌分发、更新和收款，给开发者一个长期维护应用的理由。 |
+| **Pixel 手机** · [故事](../products/02-google.md#p15) | iPhone、三星 Galaxy | 自己安排硬件、助手与照片备份，换取从拍照到存图的一整段体验。 |
+| **TPU** · [故事](../products/02-google.md#p16) | 通用 CPU、英伟达 GPU | 先用内部重复工作验证专用芯片的效率，再把算力交给云客户。 |
+| **Gemini** · [故事](../products/02-google.md#p17) | ChatGPT、Claude、微软 Copilot | 把对话和多模态能力带到用户已有的邮箱、文档与手机，得先赢得使用私人资料的信任。 |
 
 ## 十六件产品，哪几件真能彼此帮忙
 

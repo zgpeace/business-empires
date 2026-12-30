@@ -1,6 +1,6 @@
 # 英特尔｜电脑里的零件怎么有了自己的品牌？
 
-[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史)
+[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史) · [逐项产品故事](../products/08-intel.md)
 
 ## 公司档案
 
@@ -105,11 +105,13 @@ flowchart LR
 
 | 产品或业务 | 当时的对手或替代选择 | 从哪里打开局面，又遇到什么限制 |
 | --- | --- | --- |
-| **1103 DRAM** | 磁芯存储器 | 用半导体器件存数据，先争取愿意改电路换成本优势的整机厂。 |
-| **4004** | 计算器专用芯片组 | 把运算交给可编程芯片，谈回销售权后，同一设计还能服务别的设备。 |
-| **8086 与 8088** | 摩托罗拉 68000 等路线 | 8088 可接较便宜的外部总线，进入 IBM PC 后，兼容机也要照顾已有软件。 |
-| **386 与奔腾** | AMD、Cyrix | 让旧软件跟上更快的处理器，再用 Intel Inside 把采购偏好传给个人买家。 |
-| **至强 Xeon** | 专用 Unix 服务器、后来有 AMD EPYC | 让机房复用熟悉的 x86 软件和运维经验，再争取多路与高可靠负载。 |
+| **1103 DRAM** · [故事](../products/08-intel.md#p01) | 磁芯存储器 | 用半导体器件存数据，先争取愿意改电路换成本优势的整机厂。 |
+| **4004** · [故事](../products/08-intel.md#p02) | 计算器专用芯片组 | 把运算交给可编程芯片，谈回销售权后，同一设计还能服务别的设备。 |
+| **8086 与 8088** · [8086](../products/08-intel.md#p03) · [8088](../products/08-intel.md#p04) | 摩托罗拉 68000 等路线 | 8088 可接较便宜的外部总线，进入 IBM PC 后，兼容机也要照顾已有软件。 |
+| **386 与奔腾** · [386](../products/08-intel.md#p05) · [Pentium 奔腾](../products/08-intel.md#p06) | AMD、Cyrix | 让旧软件跟上更快的处理器，再用 Intel Inside 把采购偏好传给个人买家。 |
+| **至强 Xeon** · [故事](../products/08-intel.md#p07) | 专用 Unix 服务器、后来有 AMD EPYC | 让机房复用熟悉的 x86 软件和运维经验，再争取多路与高可靠负载。 |
+
+**补充的独立重量级产品：** [Intel Foundry](../products/08-intel.md#p08)。
 
 *产品资料*　[英特尔芯片时间线](https://www.intel.com/content/dam/www/public/us/en/documents/corporate-information/history-intel-chips-timeline-poster.pdf#page=1)
 

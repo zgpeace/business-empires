@@ -1,6 +1,6 @@
 # 亚马逊｜为什么让对手在自己的货架上卖得更便宜？
 
-[目录](../README.md) · [历年股东信导读](../letters.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史)
+[目录](../README.md) · [历年股东信导读](../letters.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史) · [逐项产品故事](../products/01-amazon.md)
 
 ## 公司档案
 
@@ -282,18 +282,20 @@ Kindle 给出了另一种答案。纸书配送再快，也赶不上读者刚读�
 
 | 产品或业务 | 当时的对手或替代选择 | 从哪里打开局面，又遇到什么限制 |
 | --- | --- | --- |
-| **网上书店** | 巴诺、独立书店 | 先展示可订书目，接单后再找批发商。冷门书不用在每家分店各压一本。 |
-| **Marketplace** | eBay、独立网店 | 把第三方的新旧货摆进已有商品页，卖家能接触正在比较同一版本的人。 |
-| **Prime** | 沃尔玛门店、按单收运费的网店 | 年费换符合条件的快速配送，让顾客不用为少买一样东西再等下一次凑单。 |
-| **FBA** | 卖家自发货、第三方仓库 | 商家把货放进亚马逊仓库，小店也能给符合条件的订单提供会员配送。 |
-| **AWS S3** | 自购磁盘、托管机房 | 开发者按需存取对象，先接住第一批照片，再为实际用量付费。 |
-| **AWS EC2** | 自购服务器、长期租机 | 把买机器改成按需开实例，让访问量难预测的新网站先上线。 |
-| **AWS RDS / Lambda** | 自建数据库、常驻虚拟机 | 把数据库运维与事件执行变成托管服务；成本以实际工作负载和可用性衡量。 |
-| **SageMaker AI** | 自建机器学习流水线、其他云 ML 平台 | 将训练、部署和管理工具整合，减少重复运维。 |
-| **Graviton / Inferentia / Trainium** | x86 处理器、通用 GPU | 面向具体云工作负载优化成本与效率，必须计入迁移开销。 |
-| **Bedrock** | 自建模型、直接调用模型 API、其他云 AI 平台 | 托管多种基础模型及企业级接入，竞争在端到端成本与治理。 |
-| **Bedrock AgentCore** | 自建智能体运行层、其他托管 Agent 平台 | 提供运行、身份、工具、记忆和可观测能力；生产安全仍需验收。 |
-| **Kindle** | 索尼 Reader、纸书 | 阅读器直接连书店，读完第一部当场买续集，绕开配送等待。 |
+| **网上书店** · [故事](../products/01-amazon.md#p01) | 巴诺、独立书店 | 先展示可订书目，接单后再找批发商。冷门书不用在每家分店各压一本。 |
+| **Marketplace** · [故事](../products/01-amazon.md#p02) | eBay、独立网店 | 把第三方的新旧货摆进已有商品页，卖家能接触正在比较同一版本的人。 |
+| **Prime** · [故事](../products/01-amazon.md#p03) | 沃尔玛门店、按单收运费的网店 | 年费换符合条件的快速配送，让顾客不用为少买一样东西再等下一次凑单。 |
+| **FBA** · [故事](../products/01-amazon.md#p04) | 卖家自发货、第三方仓库 | 商家把货放进亚马逊仓库，小店也能给符合条件的订单提供会员配送。 |
+| **AWS S3** · [故事](../products/01-amazon.md#p05) | 自购磁盘、托管机房 | 开发者按需存取对象，先接住第一批照片，再为实际用量付费。 |
+| **AWS EC2** · [故事](../products/01-amazon.md#p06) | 自购服务器、长期租机 | 把买机器改成按需开实例，让访问量难预测的新网站先上线。 |
+| **AWS RDS / Lambda** · [AWS RDS](../products/01-amazon.md#p07) · [AWS Lambda](../products/01-amazon.md#p08) | 自建数据库、常驻虚拟机 | 把数据库运维与事件执行变成托管服务；成本以实际工作负载和可用性衡量。 |
+| **SageMaker AI** · [故事](../products/01-amazon.md#p09) | 自建机器学习流水线、其他云 ML 平台 | 将训练、部署和管理工具整合，减少重复运维。 |
+| **Graviton / Inferentia / Trainium** · [AWS Graviton](../products/01-amazon.md#p10) · [AWS Inferentia](../products/01-amazon.md#p11) · [AWS Trainium](../products/01-amazon.md#p12) | x86 处理器、通用 GPU | 面向具体云工作负载优化成本与效率，必须计入迁移开销。 |
+| **Bedrock** · [故事](../products/01-amazon.md#p13) | 自建模型、直接调用模型 API、其他云 AI 平台 | 托管多种基础模型及企业级接入，竞争在端到端成本与治理。 |
+| **Bedrock AgentCore** · [故事](../products/01-amazon.md#p14) | 自建智能体运行层、其他托管 Agent 平台 | 提供运行、身份、工具、记忆和可观测能力；生产安全仍需验收。 |
+| **Kindle** · [故事](../products/01-amazon.md#p15) | 索尼 Reader、纸书 | 阅读器直接连书店，读完第一部当场买续集，绕开配送等待。 |
+
+**补充的独立重量级产品：** [AWS SQS](../products/01-amazon.md#p16) · [AWS CloudFront](../products/01-amazon.md#p17) · [AWS EBS](../products/01-amazon.md#p18) · [AWS VPC](../products/01-amazon.md#p19) · [AWS DynamoDB](../products/01-amazon.md#p20) · [AWS Redshift](../products/01-amazon.md#p21) · [AWS Aurora](../products/01-amazon.md#p22) · [AWS ECS](../products/01-amazon.md#p23) · [AWS EKS](../products/01-amazon.md#p24) · [AWS Fargate](../products/01-amazon.md#p25) · [AWS Nitro](../products/01-amazon.md#p26) · [Amazon Q](../products/01-amazon.md#p27) · [AWS Glue](../products/01-amazon.md#p28)。
 
 *产品资料*　[亚马逊回看 FBA 的来路](https://sellingpartners.aboutamazon.com/twenty-years-of-fulfillment-by-amazon)
 

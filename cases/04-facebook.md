@@ -1,6 +1,6 @@
 # Facebook｜用户搬到手机上，广告怎么办？
 
-[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史)
+[目录](../README.md) · [大纲](../outline.md) · [视频索引](../videos.md) · [拳头产品与竞争对手](#拳头产品与竞争对手) · [公司档案](#公司档案) · [公司图鉴](../companies/README.md) · [重量级产品成长史](#重量级产品成长史) · [逐项产品故事](../products/04-facebook.md)
 
 ## 公司档案
 
@@ -96,12 +96,14 @@ MySpace 已经有许多人，哈佛新生要找的却可能只是昨天坐在身
 
 | 产品或业务 | 当时的对手或替代选择 | 从哪里打开局面，又遇到什么限制 |
 | --- | --- | --- |
-| **Facebook 个人主页** | Friendster、MySpace | 从校内身份和同学关系起步，按学校扩张，降低找错人的概率。 |
-| **News Feed** | 逐个访问主页、博客订阅 | 把好友的变化集中在打开网站后的第一页，减少挨个查访。 |
-| **移动信息流广告** | 谷歌搜索广告、网页侧栏广告 | 让商家按受众触达还没主动搜索的人，在手机屏幕里找到位置。 |
-| **Instagram** | Flickr、Snapchat | 收购已有的手机照片社区，再用 Stories 接住不想永久保留的日常片段。 |
-| **WhatsApp** | 短信、微信 | 收购前已凭手机号通讯录和网络消息扩散，跨国联系不必逐条付短信费。 |
-| **Reels** | TikTok | 让 Instagram 用户在熟悉的应用里拍短片，也能被不认识自己的人发现。 |
+| **Facebook 个人主页** · [故事](../products/04-facebook.md#p01) | Friendster、MySpace | 从校内身份和同学关系起步，按学校扩张，降低找错人的概率。 |
+| **News Feed** · [故事](../products/04-facebook.md#p02) | 逐个访问主页、博客订阅 | 把好友的变化集中在打开网站后的第一页，减少挨个查访。 |
+| **移动信息流广告** · [故事](../products/04-facebook.md#p03) | 谷歌搜索广告、网页侧栏广告 | 让商家按受众触达还没主动搜索的人，在手机屏幕里找到位置。 |
+| **Instagram** · [故事](../products/04-facebook.md#p04) | Flickr、Snapchat | 收购已有的手机照片社区，再用 Stories 接住不想永久保留的日常片段。 |
+| **WhatsApp** · [故事](../products/04-facebook.md#p05) | 短信、微信 | 收购前已凭手机号通讯录和网络消息扩散，跨国联系不必逐条付短信费。 |
+| **Reels** · [故事](../products/04-facebook.md#p06) | TikTok | 让 Instagram 用户在熟悉的应用里拍短片，也能被不认识自己的人发现。 |
+
+**补充的独立重量级产品：** [Meta Quest](../products/04-facebook.md#p07)。
 
 *产品资料*　[Instagram 发布 Reels](https://about.fb.com/news/2020/08/introducing-instagram-reels/)
 
