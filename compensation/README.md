@@ -1,0 +1,233 @@
+# 55 家公司：中美薪酬体系、工作强度与晋升横向研究
+
+[全书目录](../README.md) · [文化与员工发展](../culture/README.md) · [公司图鉴](../companies/README.md) · [可下载/筛选原始数据 CSV](data.csv)
+
+**更新核对：2026-12-30（北京时间）。** 已建立55家公司的独立薪酬专题。共 270 条薪酬/奖励观测（含历史报价、同职级不同源快照、原始币种分表、前线个案；不是员工样本数）。53 家至少有一地数值；美国 50 家、中国大陆 34 家、两地各有数据 31 家。两地都有数字不代表存在同岗数据。未核实有效薪资的易到及太子奶保留专页和历史风险。全量来源、职位、地点、单位、奖金与股权的可核实分项见CSV和各章。
+
+## 统计口径（先选可比组，再比较数字）
+
+| 口径 | 定义 | 比较限制 |
+| --- | --- | --- |
+| 基本工资 Base | 固定工资，按岗位合同/招聘/自报实际 | 雇主招聘区间不是公司实际均值；不同城市和月薪月数区别 |
+| Cash bonus | 绩效、签约、销售提成等；按来源标注 | 资格、目标、实际支付不同；不能与底薪重复相加 |
+| Stock/equity | 股票/权益当年实际归属或平均归属价值 | 首年、年化、上市及未上市股权并不等价；估值不等于现金 |
+| 年化TC | 来源定义为基本工资、现金奖金与股权年度平均 | 自报均值不同于市场全样本；薪档和总包随行情变化 |
+| 首年TC | 来源定义为首年现金工资、当年奖金及签约金、首年归属股票 | 不与年化TC混排；部分平台汇总也混入现任员工年度工资 |
+| 招聘工资 | 原文工资范围，未明确拆分时保留“其他原文报价” | 不是员工平均或保证到手；单位未明的不年化 |
+| 仅算术年化 | 中国报价×12，确标13/14薪则乘该数；美国时薪×2080（40×52） | 只是条件换算，不是实际年薪；明确兼职/季节/实习与航空计薪不做该换算 |
+
+**证据层次：** A 为雇主、合同、政府或学校展示的岗位/制度（可能自报或过期）；B 为匿名薪资平台/员工自选调查并非公司人事库；C 为招聘平台转载/聚合；D 为新闻报道及历史案例。数值保留来源快照，记录检索日或明确更新时间。个别平台中国样本表以USD显示，原币种留存，人民币全国统计则单列。未作汇率转换或购买力/税后推算；岗位相似但等级不等价。缺失值“—”不是零；数字0仅为来源记录。历史数字不当作2026现值。中位数表不能给“所有员工收入”排名。
+
+## 技术岗对比（样本，不是公司薪档）
+
+### 年化 TC 中位数
+
+| 公司 | 美国软件工程师总薪酬中位数（USD/年） | 中国大陆软件工程师总薪酬中位数（CNY/年） |
+| --- | ---: | ---: |
+| [亚马逊](01-amazon.md) | [270,000](https://www.levels.fyi/companies/amazon/salaries/software-engineer) | [697,385](https://www.levels.fyi/zh-CN/companies/amazon/salaries/software-engineer/locations/china) |
+| [苹果](03-apple.md) | [295,000](https://www.levels.fyi/companies/apple/salaries/software-engineer/locations/united-states) | [1,167,524](https://www.levels.fyi/zh-cn/companies/apple/salaries/software-engineer/locations/china?country=49) |
+| [Facebook](04-facebook.md) | [420,000](https://www.levels.fyi/companies/meta/salaries/software-engineer?country=US) | — |
+| [腾讯](05-tencent.md) | [248,394](https://www.levels.fyi/companies/tencent/salaries/software-engineer/locations/united-states) | [518,439](https://www.levels.fyi/zh-cn/companies/tencent/salaries/software-engineer/locations/china) |
+| [阿里巴巴](07-alibaba.md) | [230,000](https://www.levels.fyi/companies/alibaba/salaries/software-engineer/locations/united-states) | [693,157](https://www.levels.fyi/zh-cn/companies/alibaba/salaries/software-engineer/locations/china) |
+| [英特尔](08-intel.md) | — | [563,459](https://www.levels.fyi/zh-cn/companies/intel/salaries/software-engineer/locations/china) |
+| [微软](10-microsoft.md) | [240,000](https://www.levels.fyi/companies/microsoft/salaries/software-engineer?country=US) | [674,471](https://www.levels.fyi/zh-cn/companies/microsoft/salaries/software-engineer/locations/china) |
+| [Netflix](18-netflix.md) | [435,000](https://www.levels.fyi/companies/netflix/salaries/software-engineer/locations/united-states) | — |
+| [PayPal](21-paypal.md) | [210,000](https://www.levels.fyi/companies/paypal/salaries/software-engineer/locations/united-states) | [662,007](https://www.levels.fyi/companies/paypal/salaries/software-engineer/locations/china) |
+| [携程](23-ctrip.md) | — | [426,139](https://www.levels.fyi/zh-cn/companies/tripcom/salaries/software-engineer/locations/china) |
+| [拼多多](28-pdd.md) | — | [1,057,147](https://www.levels.fyi/zh-CN/companies/pinduoduo/salaries/software-engineer) |
+| [索尼](38-sony.md) | [220,000](https://www.levels.fyi/companies/sony/salaries/software-engineer/locations/united-states) | [461,084](https://www.levels.fyi/zh-cn/companies/sony/salaries/software-engineer/locations/china) |
+| [美国运通](40-amex.md) | [121,000](https://www.levels.fyi/companies/american-express/salaries/software-engineer/locations/united-states) | — |
+| [特斯拉](42-tesla.md) | [220,000](https://www.levels.fyi/companies/tesla/salaries/software-engineer/locations/united-states) | — |
+| [SpaceX](43-spacex.md) | [208,500](https://www.levels.fyi/companies/spacex/salaries/software-engineer) | — |
+| [美团](44-meituan.md) | — | [621,919](https://www.levels.fyi/zh-cn/companies/meituan/salaries/software-engineer) |
+| [GoPro](49-gopro.md) | [210,000](https://www.levels.fyi/companies/gopro/salaries/software-engineer) | — |
+| [Anthropic](53-anthropic.md) | [790,000](https://www.levels.fyi/companies/anthropic/salaries/software-engineer/locations/united-states) | — |
+| [AMD](55-amd.md) | [222,500](https://www.levels.fyi/companies/amd/salaries/software-engineer/locations/united-states) | [755,908](https://www.levels.fyi/zh-cn/companies/amd/salaries/software-engineer/locations/china) |
+
+### 首年 TC 中位数
+
+| 公司 | 美国软件工程师总薪酬中位数（USD/年） | 中国大陆软件工程师总薪酬中位数（CNY/年） |
+| --- | ---: | ---: |
+| [谷歌](02-google.md) | [321,260](https://www.levels.fyi/companies/google/salaries/software-engineer) | [999,197](https://www.levels.fyi/zh-cn/companies/google/salaries/software-engineer/locations/china) |
+| [Uber](20-uber.md) | [325,445](https://www.levels.fyi/companies/uber/salaries/software-engineer/locations/united-states) | — |
+| [Airbnb](22-airbnb.md) | [500,300](https://www.levels.fyi/companies/airbnb/salaries/software-engineer?country=US) | [868,957](https://www.levels.fyi/en-gb/companies/airbnb/salaries/software-engineer/locations/china) |
+| [NVIDIA](51-nvidia.md) | [330,000](https://www.levels.fyi/companies/nvidia/salaries/software-engineer) | [737,725](https://www.levels.fyi/companies/nvidia/salaries/software-engineer/locations/china?country=49) |
+
+美团美国样本平台表仅确认年度总包中位数约400,000美元，具体年化定义和美国样本量不足，不纳入年化TC严格分表。[来源](https://www.levels.fyi/companies/meituan/salaries/software-engineer/locations/united-states)。OpenAI及DeepMind本轮采用等级/职位数据，非公司总体中位数。股价、奖金实现率、公司行业和年龄等会影响样本构成。
+
+### 分职级基本工资、股票及现金奖金示例
+
+| 公司 | 职级 | Base | Bonus（首年含签约金） | Stock | TC | 币种/周期 | 口径 | 资料 |
+| --- | --- | ---: | ---: | ---: | ---: | --- | --- | --- |
+| [亚马逊](01-amazon.md) | L5（单职级页面） | 178,589 | 4,200 | 89,297 | 272,087 | USD/年 | 年化TC·职级均值 | [来源](https://www.levels.fyi/companies/amazon/salaries/software-engineer/levels/sde-ii) |
+| [谷歌](02-google.md) | L3 | 159,321 | 17,107 | 41,258 | 217,685 | USD/年 | 首年TC·职级均值 | [来源](https://www.levels.fyi/companies/google/salaries/software-engineer/levels/l3) |
+| [苹果](03-apple.md) | ICT3 Software Engineer | 180,000 | 14,000 | 63,500 | 258,000 | USD/年 | 年化TC·职级均值（表内取整） | [来源](https://www.levels.fyi/companies/apple/salaries/software-engineer/locations/united-states) |
+| [Facebook](04-facebook.md) | E4 | 182,000 | 17,300 | 103,000 | 302,000 | USD/年 | 年化TC·职级均值（表内取整） | [来源](https://www.levels.fyi/companies/meta/salaries/software-engineer?country=US) |
+| [微软](10-microsoft.md) | 62 | 165,000 | 13,500 | 29,100 | 208,000 | USD/年 | 年化TC·职级均值（表内取整） | [来源](https://www.levels.fyi/companies/microsoft/salaries/software-engineer?country=US) |
+| [Netflix](18-netflix.md) | L4 | 330,000 | 0 | 0 | 330,000 | USD/年 | 年化TC·职级均值（表内取整） | [来源](https://www.levels.fyi/companies/netflix/salaries/software-engineer/locations/united-states) |
+| [PayPal](21-paypal.md) | CL6 | 161,000 | 11,500 | 40,400 | 213,000 | USD/年 | 年化TC·职级均值（表内取整） | [来源](https://www.levels.fyi/companies/paypal/salaries/software-engineer/locations/united-states) |
+| [特斯拉](42-tesla.md) | P2 Engineer | 154,000 | 833 | 53,600 | 208,000 | USD/年 | 年化TC·职级均值（表内取整） | [来源](https://www.levels.fyi/companies/tesla/salaries/software-engineer/locations/united-states) |
+| [NVIDIA](51-nvidia.md) | IC3 Senior Engineer | 207,000 | 1,800 | 94,700 | 303,000 | USD/年 | 首年TC·职级均值（表内取整） | [来源](https://www.levels.fyi/companies/nvidia/salaries/software-engineer) |
+| [OpenAI](52-openai.md) | L2 | 170,000 | 682 | 77,273 | 247,955 | USD/年 | 年化TC·职级均值 | [来源](https://www.levels.fyi/companies/openai/salaries/software-engineer/levels/l2) |
+| [Anthropic](53-anthropic.md) | Senior Software Engineer | 316,000 | 0 | 311,000 | 627,000 | USD/年 | 年化TC·职级均值（表内取整） | [来源](https://www.levels.fyi/companies/anthropic/salaries/software-engineer/locations/united-states) |
+| [AMD](55-amd.md) | MTS L7 | 181,000 | 11,200 | 49,500 | 242,000 | USD/年 | 年化TC·职级均值（表内取整） | [来源](https://www.levels.fyi/companies/amd/salaries/software-engineer/locations/united-states) |
+| [腾讯](05-tencent.md) | T5 | 52,600 | 2,800 | 3,700 | 59,100 | USD/年 | 年化TC·职级均值（表内取整） | [来源](https://www.levels.fyi/zh-cn/companies/tencent/salaries/software-engineer/locations/china) |
+| [阿里巴巴](07-alibaba.md) | P5 SDE | 57,500 | 8,800 | 37 | 66,300 | USD/年 | 年化TC·职级均值（表内取整） | [来源](https://www.levels.fyi/zh-cn/companies/alibaba/salaries/software-engineer) |
+| [英特尔](08-intel.md) | Grade 6 | 66,700 | 368 | 10,800 | 77,900 | USD/年 | 年化TC·职级均值（表内取整） | [来源](https://www.levels.fyi/zh-cn/companies/intel/salaries/software-engineer/locations/china) |
+| [微软](10-microsoft.md) | 62 | 66,300 | 3,800 | 15,200 | 85,300 | USD/年 | 年化TC·职级均值（表内取整） | [来源](https://www.levels.fyi/zh-cn/companies/microsoft/salaries/software-engineer/locations/china) |
+| [PayPal](21-paypal.md) | CL6 | 63,500 | 3,600 | 30,700 | 97,800 | USD/年 | 年化TC·职级均值（表内取整） | [来源](https://www.levels.fyi/companies/paypal/salaries/software-engineer/locations/china) |
+| [索尼](38-sony.md) | L4 Middle Software Engineer | 358,000 | 39,200 | 0 | 397,000 | CNY/年 | 年化TC·职级均值（表内取整） | [来源](https://www.levels.fyi/en-gb/companies/sony/salaries/software-engineer/locations/china) |
+| [NVIDIA](51-nvidia.md) | IC3 Senior Engineer | 71,900 | 0 | 27,000 | 98,900 | USD/年 | 首年TC·职级均值（表内取整） | [来源](https://www.levels.fyi/companies/nvidia/salaries/software-engineer/locations/china?country=49) |
+| [AMD](55-amd.md) | MTS / L7 | 424,885 | 33,757 | 177,850 | 636,498 | CNY/年 | 年化TC·职级均值 | [来源](https://www.levels.fyi/companies/amd/salaries/software-engineer/levels/mts/locations/greater-shanghai-area) |
+
+本表先按美国、再按中国大陆整理，部分中国分项源表以美元展示，见各章人民币总包。行与行不保证同资历或同组责任，不能机械地给个人选offer排序。另列Google/NVIDIA首年TC，切勿与Amazon/AMD年化TC直接排名；中国与美国税收、医保、公积金、休假和住房成本未纳入。完整 270 条记录请用CSV筛选原始币种和口径。
+
+## 零售、服务业与一线岗位
+
+### 美国时薪与部分岗位报价（原单位）
+
+| 公司与岗位 | 地点 | 原文报价 | 单位 | 仅算术年化 | 口径 |
+| --- | --- | --- | --- | --- | --- |
+| [亚马逊](01-amazon.md) 起始时薪 | 美国 | 至少20 | USD/小时 | — | 雇主发布/合同；[出处](https://press.aboutamazon.com/2026/9/amazon-raises-minimum-starting-pay-for-full-time-core-operations-employees-to-20-hour-with-average-pay-reaching-nearly-24-hour-and-launches-grocery-discount-and-access-to-new-lifetime-banking-benefits-to-make-everyday-life-more-affordable) |
+| [亚马逊](01-amazon.md) 平均时薪 | 美国 | 接近24 | USD/小时 | — | 雇主发布/合同；[出处](https://press.aboutamazon.com/2026/9/amazon-raises-minimum-starting-pay-for-full-time-core-operations-employees-to-20-hour-with-average-pay-reaching-nearly-24-hour-and-launches-grocery-discount-and-access-to-new-lifetime-banking-benefits-to-make-everyday-life-more-affordable) |
+| [乐高](09-lego.md) Sales Associate | 美国 | 17.25–18.75 | USD/小时 | 35880–39000 USD（×2080） | 雇主发布/合同；[出处](https://www.lego.com/en-us/careers/job/sales-associate-a643903c3d961000e47643c411ce0000) |
+| [乐高](09-lego.md) Assistant Store Manager | Durham, NC | 28.73–30.28 | USD/小时 | 59758–62982 USD（×2080） | 招聘平台/转载；[出处](https://www.indeed.com/cmp/The-Lego-Group/salaries/Retail%2BStore%2BManager) |
+| [乐高](09-lego.md) Team Leader（兼职） | Omaha, NE | 20.11–21.51 | USD/小时 | — | 招聘平台/转载；[出处](https://www.indeed.com/cmp/The-Lego-Group/salaries/Retail%2BStore%2BManager) |
+| [星巴克](11-starbucks.md) Barista | 美国多州 | 15.25–17.31 | USD/小时 | 31720–36005 USD（×2080） | 招聘平台/转载；[出处](https://pathw.com/starbucks-salaries-usa/) |
+| [星巴克](11-starbucks.md) Shift Supervisor | 美国 | 20.32–23.07 | USD/小时 | 42266–47986 USD（×2080） | 招聘平台/转载；[出处](https://pathw.com/starbucks-salaries-usa/) |
+| [星巴克](11-starbucks.md) 平均时薪 | 美国 | 超过19 | USD/小时 | — | 雇主发布/合同；[出处](https://about.starbucks.com/stories/category/partners/) |
+| [麦当劳](12-mcdonalds.md) 直营 Crew Member | 美国 | 13–20 | USD/小时 | 27040–41600 USD（×2080） | 招聘平台/转载；[出处](https://gridwise.io/blog/mcdonalds-pay) |
+| [耐克](13-nike.md) 季节性 Retail Associate | Woodbury | 18.5 | USD/小时 | — | 雇主发布/合同；[出处](https://careers.nike.com/he/retail-associate-ovn-seas-nike-woodbury/job/R-93846) |
+| [无印良品](14-muji.md) Part Time Sales Associate | New York Fifth Ave | 18 | USD/小时 | — | 雇主发布/合同；[出处](https://www.muji.us/a/careers/fifth-ave-part-time-sales-associate) |
+| [无印良品](14-muji.md) Assistant Store Manager | 纽约 | 24.67 | USD/小时 | 51314 USD（×2080） | 第三方自报；[出处](https://www.indeed.com/cmp/Muji-U.S.A.-Limited-1/salaries/Assistant-Store-Manager/New-York-NY) |
+| [爱马仕](15-hermes.md) Sales Specialist | 纽约 | 26.52–29.30 | USD/小时 | 55162–60944 USD（×2080） | 招聘平台/转载；[出处](https://brobstongroup.com/jobs/Sales-Specialist-Main-Floor-Hermes-New-York-e-4d27) |
+| [迪士尼](16-disney.md) Cast Member | Disneyland Resort | 24–26 | USD/小时 | 49920–54080 USD（×2080） | 雇主发布/合同；[出处](https://disneyexperiences.com/disneyland/our-cast/our-work-with-unions/disney-cast-members-approve-historic-new-three-year-contracts-with-industry-leading-wages/) |
+| [联邦快递](24-fedex.md) Ops Supervisor - Hub | Perrysburg, OH | 24.75–38.43 | USD/小时 | 51480–79934 USD（×2080） | 雇主发布/合同；[出处](https://careers.fedex.com/ops-supervisor-hub/job/P25-405797-1) |
+| [路易威登](29-lv.md) Client Advisor | 美国 City Center | 24–27 | USD/小时 | 49920–56160 USD（×2080） | 雇主发布/合同；[出处](https://www.lvmh.com/en/join-us/our-job-offers/LVM33155) |
+| [迪奥](30-dior.md) Client Advisor | Saks NY | 22–24 | USD/小时 | 45760–49920 USD（×2080） | 雇主发布/合同；[出处](https://www.lvmh.com/en/join-us/our-job-offers/CDC15277) |
+| [古驰](31-gucci.md) Client Advisor | New York Wooster | 21–24 | USD/小时 | 43680–49920 USD（×2080） | 雇主发布/合同；[出处](https://www.kering.com/en/talent/job-offers/northern-america/gucci-or-client-advisor-wooster/) |
+| [沃尔玛](32-walmart.md) Team Associate | 美国 | 14–37 | USD/小时 | 29120–76960 USD（×2080） | 雇主发布/合同；[出处](https://corporate.walmart.com/askwalmart/how-much-do-walmart-associates-make) |
+| [沃尔玛](32-walmart.md) Team Lead | 美国 | 19–37 | USD/小时 | 39520–76960 USD（×2080） | 雇主发布/合同；[出处](https://corporate.walmart.com/askwalmart/how-much-do-walmart-associates-make) |
+| [沃尔玛](32-walmart.md) Supply chain associates | 美国 | 27.5 | USD/小时 | 57200 USD（×2080） | 雇主发布/合同；[出处](https://corporate.walmart.com/askwalmart/how-much-do-walmart-associates-make) |
+| [好市多](33-costco.md) 平均时薪 | 美国 | 约33 | USD/小时 | — | 雇主发布/合同；[出处](https://s201.q4cdn.com/287523651/files/doc_financials/2026/ar/COST-2026-Annual-Report-Final.pdf#page=13) |
+| [好市多](33-costco.md) 入门起薪 | 美国及加拿大 | 至少20 | USD/小时 | — | 雇主发布/合同；[出处](https://www.sec.gov/Archives/edgar/data/909832/000090983225000157/costannualreport2025.pdf#page=13) |
+
+### 中国大陆一线及当地招聘工资（原单位）
+
+| 公司与岗位 | 地点 | 原文报价 | 单位 | 仅算术年化 | 口径 |
+| --- | --- | --- | --- | --- | --- |
+| [京东](06-jd.md) 收派员 | 深圳珠光站 | 约8000–9500 | CNY/月 | — | 招聘平台/转载；[出处](https://m.zhipin.com/zhaopin/801a29d9f6fc9dd21nJ73N-7Fw~~/) |
+| [乐高](09-lego.md) 授权店门店管培生 | 上海 | 6000–10000 | CNY/月 | 72000–120000 CNY（×12） | 招聘平台/转载；[出处](https://cn.linkedin.com/jobs/view/%E4%B9%90%E9%AB%98%E6%8E%88%E6%9D%83%E5%BA%97%E9%97%A8%E5%BA%97%E7%AE%A1%E5%9F%B9%E7%94%9F-at-%E4%B8%8A%E6%B5%B7%E7%8E%A9%E5%85%B7%E8%BF%9B%E5%87%BA%E5%8F%A3%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8-4485574763) |
+| [星巴克](11-starbucks.md) 全职咖啡师 | 上海松江 | 4000–6000 | CNY/月 | 56000–84000 CNY（×14） | 招聘平台/转载；[出处](https://m.51job.com/company/coalljob.php?ctmid=3134298&funtype=&jobarea=&pageno=100&salary=) |
+| [星巴克](11-starbucks.md) 值班主管 | 山东威海文登 | 4000–6000 | CNY/月 | 56000–84000 CNY（×14） | 招聘平台/转载；[出处](https://m.51job.com/company/coalljob.php?ctmid=3134298&funtype=&jobarea=&pageno=100&salary=) |
+| [星巴克](11-starbucks.md) 全职店经理 | 山东潍坊诸城 | 4000–6000 | CNY/月 | 56000–84000 CNY（×14） | 招聘平台/转载；[出处](https://m.51job.com/company/coalljob.php?ctmid=3134298&funtype=&jobarea=&pageno=100&salary=) |
+| [麦当劳](12-mcdonalds.md) 餐厅员工 | 广州花都 | 3000–4999 | CNY/月 | 36000–59988 CNY（×12） | 招聘平台/转载；[出处](https://www.job088.com/jobmsg.php?cid=18713&id=101132&zpdate=2026-12-01) |
+| [麦当劳](12-mcdonalds.md) 值班主管 | 中国招聘会 | 2800–4500 | CNY/月 | 33600–54000 CNY（×12） | 招聘平台/转载；[出处](https://www.job168.com/jobfair/jobInfo.jsp?apply_no=15314612&recruit_no=261351902) |
+| [耐克](13-nike.md) 直营店员/导购 | 上海静安 | 6000–7000 | CNY/月 | 72000–84000 CNY（×12） | 招聘平台/转载；[出处](https://www.chinahr.com/detail/62d13984bd382d057ab9ca69) |
+| [耐克](13-nike.md) 001旗舰店店员 | 上海黄浦 | 7000–8000 | CNY/月 | 91000–104000 CNY（×13） | 招聘平台/转载；[出处](https://m.yingjiesheng.com/jobdetail/171108702?property=%7B%22isInitiative%22%3A%22%E6%98%AF%22%2C%22isSuggest%22%3A%22%E5%90%A6%22%2C%22requestId%22%3A%2249bd16bc72f084ebd0dfe5ba35ca89e7%22%2C%22policyType%22%3A%22%E6%8E%A8%E8%8D%90%22%2C%22policyId%22%3A%22%7B%7D%22%2C%22jobSource%22%3A%22%E7%BD%91%E6%89%8D%22%2C%22jobId%22%3A%22171108702%22%2C%22jobTitle%22%3A%22%E8%80%90%E5%85%8B%E7%9B%B4%E8%90%A5%E5%BA%97-%E5%BA%97%E5%91%98-001%E6%97%97%E8%88%B0%E5%BA%97%22%2C%22monthSalary%22%3A%227-8%E5%8D%83%C2%B713%E8%96%AA%22%2C%22companyId%22%3A%223090589%22%2C%22companyName%22%3A%22%E8%80%90%E5%85%8B%E5%95%86%E4%B8%9A%EF%BC%88%E4%B8%AD%E5%9B%BD%EF%BC%89%22%2C%22jobRank%22%3A%229%22%7D) |
+| [无印良品](14-muji.md) 店铺储备干部 | 上海/重点城市 | 6000–8000 | CNY/月 | 72000–96000 CNY（×12） | 雇主发布/合同；[出处](https://jobnew.zcst.edu.cn/mobile/recruit/recruit-job/32220) |
+| [爱马仕](15-hermes.md) Sales Associate | 无锡 | 8000–12000 | CNY/月 | 96000–144000 CNY（×12） | 招聘平台/转载；[出处](https://cn.linkedin.com/jobs/view/sales-associate-%E9%94%80%E5%94%AE%E4%BB%A3%E8%A1%A8-mj000083-at-%E5%B9%BF%E5%B7%9E%E5%B8%82%E7%88%B1%E9%A9%AC%E4%BB%95%E5%AE%9E%E4%B8%9A%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8-4450542074) |
+| [爱马仕](15-hermes.md) Airport Sales Associate | 深圳 | 10000–15000 | CNY/月 | 120000–180000 CNY（×12） | 招聘平台/转载；[出处](https://cn.linkedin.com/jobs/view/sales-associate-airport-%E6%9C%BA%E5%9C%BA%E5%BA%97%E9%94%80%E5%94%AE%E4%BB%A3%E8%A1%A8-at-%E5%B9%BF%E5%B7%9E%E5%B8%82%E7%88%B1%E9%A9%AC%E4%BB%95%E5%AE%9E%E4%B8%9A%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8-4449286086) |
+| [爱马仕](15-hermes.md) Local Market Assistant Manager | 上海 | 24000–30000 | CNY/月 | 288000–360000 CNY（×12） | 招聘平台/转载；[出处](https://cn.linkedin.com/jobs/view/local-market-assistant-manager-sales-delegate-perfume-beauty-at-%E5%B9%BF%E5%B7%9E%E5%B8%82%E7%88%B1%E9%A9%AC%E4%BB%95%E5%AE%9E%E4%B8%9A%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8-4449530282) |
+| [健力宝](25-jianlibao.md) 采购专员 | 广州番禺 | 5000–7000 | CNY/月 | 60000–84000 CNY（×12） | 招聘平台/转载；[出处](https://www.chinahr.com/company/homepage/62b9544bceace805e5d6c179) |
+| [健力宝](25-jianlibao.md) 人事专员 | 广州番禺 | 5000–7000 | CNY/月 | 60000–84000 CNY（×12） | 招聘平台/转载；[出处](https://www.chinahr.com/company/homepage/62b9544bceace805e5d6c179) |
+| [健力宝](25-jianlibao.md) 生产经理 | 佛山三水 | 15000–20000 | CNY/月 | 195000–260000 CNY（×13） | 招聘平台/转载；[出处](https://m.zhaopin.com/jobs/CCL1208574180J40786896714.htm) |
+| [路易威登](29-lv.md) 客户顾问 | 上海路易号 | 15000–30000 | CNY/月 | 180000–360000 CNY（×12） | 招聘平台/转载；[出处](https://zhaodagong.com/job/29300714) |
+| [古驰](31-gucci.md) 客户顾问 | 上海青浦百联 | 150000–200000 | CNY/年 | — | 招聘平台/转载；[出处](https://mwenku.51job.com/shanghai_jobs/202603/shechipinyewu/p2/) |
+| [古驰](31-gucci.md) 大区零售经理 | 上海 | 14000–17000 | CNY/月 | 168000–204000 CNY（×12） | 招聘平台/转载；[出处](https://cn.linkedin.com/jobs/view/gucci%E8%85%95%E8%A1%A8%E5%A4%A7%E5%8C%BA%E9%9B%B6%E5%94%AE%E7%BB%8F%E7%90%86-at-%E4%B8%8A%E6%B5%B7%E6%96%B0%E5%AE%87%E9%92%9F%E8%A1%A8%E9%9B%86%E5%9B%A2%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8-4478209450) |
+| [沃尔玛](32-walmart.md) 山姆管培生 | 全国 | 7000–10000 | CNY/月 | 84000–120000 CNY（×12） | 雇主发布/合同；[出处](https://jy.ncu.edu.cn/detail/job?id=2610798) |
+| [好市多](33-costco.md) 在校生实习 | 上海浦东 | 40 | CNY/小时 | — | 雇主发布/合同；[出处](https://www.gj.ncss.cn/student/jobs/Hy2nrYjgFrV5hyCCMvcbFd/detail.html) |
+| [雷士照明](48-nvc.md) 产品专员 | 惠州 | 6000–8000 | CNY/月 | 72000–96000 CNY（×12） | 雇主发布/合同；[出处](https://career.gdufs.edu.cn/web/index/company-job?id=71479) |
+| [雷士照明](48-nvc.md) 工业设计 | 惠州 | 6000–8000 | CNY/月 | 72000–96000 CNY（×12） | 雇主发布/合同；[出处](https://career.gdufs.edu.cn/web/index/company-job?id=71479) |
+| [雷士照明](48-nvc.md) 电商运营 | 惠州 | 8000–10000 | CNY/月 | 96000–120000 CNY（×12） | 雇主发布/合同；[出处](https://career.gdufs.edu.cn/web/index/company-job?id=71479) |
+| [Under Armour](50-ua.md) Assistant Manager, Channel Planning | 上海 | 16000–19000 | CNY/月 | 192000–228000 CNY（×12） | 招聘平台/转载；[出处](https://cn.linkedin.com/jobs/view/assistant-manager-channel-planning-at-%E5%AE%89%E5%BE%B7%E9%98%BF%E9%95%86%E8%B4%B8%E6%98%93-%E4%B8%8A%E6%B5%B7-%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8-4476606517) |
+| [Under Armour](50-ua.md) Manager, Brand Creative | 上海 | 30000–35000 | CNY/月 | 360000–420000 CNY（×12） | 招聘平台/转载；[出处](https://cn.linkedin.com/jobs/view/manager-brand-creative-at-%E5%AE%89%E5%BE%B7%E9%98%BF%E9%95%86%E8%B4%B8%E6%98%93-%E4%B8%8A%E6%B5%B7-%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8-4446455918) |
+| [Under Armour](50-ua.md) Manager, Allocation | 上海 | 28000–35000 | CNY/月 | 336000–420000 CNY（×12） | 招聘平台/转载；[出处](https://cn.linkedin.com/jobs/view/manager-allocation-at-%E5%AE%89%E5%BE%B7%E9%98%BF%E9%95%86%E8%B4%B8%E6%98%93-%E4%B8%8A%E6%B5%B7-%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8-4447331091) |
+
+沃尔玛、Costco、星巴克官方统计口径不同（平均/起薪/职位范围），应分开解释。管理层另看各章，尤其沃尔玛 Supercenter 店经理总包218,000–530,000美元/年；不能当成工资底薪或所有经理均值。星巴克的美国平均小时报酬与中国14薪招聘并不具同工时可比性。加盟、授权店和装瓶商已在相关条目注明。
+
+## 工时与晋升时间
+
+**国家背景（非公司平均）：** [中国国家统计局2026年11月](https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966084.html) 企业就业人员周均工作48.3小时，统计范围见[指标定义](https://www.stats.gov.cn/hd/lyzx/zxgk/202504/t20250430_1959536.html)。[美国BLS 2026年11月就业报告](https://www.bls.gov/news.release/empsit.htm) 私营非农薪资单平均周工时34.4小时（制造业40.5、零售30.0），含兼职等，不同于中国调查口径；不直接据此求国别工时倍数，也不用于填补企业缺失值。
+
+| 企业 | 公开工时或职业成长指标 | 应如何理解 |
+| --- | --- | --- |
+| [沃尔玛](32-walmart.md) | 美国首次晋升平均9个月；FY2021–25平均每年超过16万美国员工获晋升 | 官方ESG/职业页面；未知未晋升者统计方法，不等于逐级晋升时长。 |
+| [宝洁](34-pg.md) | 通常2–3年换岗或晋升；经理平均2.5年达到晋升准备状态 | 官方职业官网；不是实际升职完成均值。 |
+| [星巴克](11-starbucks.md) | 多数美国伙伴希望25–28小时/周；公司称近85%得到偏好排班 | 2026公司自报偏好和排班指标，不是全员工时或晋升时长。 |
+| [联邦快递](24-fedex.md) | 美国包裹处理招聘列兼职3–6小时/天；全职6–10小时/天 | 职缺排班预期，非实际平均。 |
+| [亚马逊](01-amazon.md) | 美国仓库招聘指南历史班表全职4–5天、8–12小时/天 | 排班选项，不是AWS软件工程或实际全员平均。 |
+| [美团](44-meituan.md) | 骑手职业报告旺季日均上线7.79小时、送单6.9小时；淡季6.2/5.1小时 | 2024–25样本；不等于总部员工工时。 |
+| [携程](23-ctrip.md) | Nature随机试验显示混合办公未发现晋升受损 | 研究特定人群，非平均晋升年限。 |
+| [Costco](33-costco.md) | 美国员工平均任期超过9年；排班提前至少两周 | 任期/排班制度非晋升耗时。 |
+| [特斯拉](42-tesla.md) | 2022特殊时期报道上海厂12小时班×每周6天 | 历史特殊条件非2026普遍工时。 |
+| [拼多多](28-pdd.md) | 2021媒体引述前员工长工时证词 | 个案非当前公司平均。 |
+
+没有可靠的逐职级平均晋升时间、通过率或实际周均工时的公司，一律保留缺失；尤其不把年资或内部提拔比率加工成晋升年限。请使用各章的风险、工时来源、福利和SMART核验证据，不做无依据的强度评分或公司好坏排名。
+
+## 55 家企业逐项薪酬与成长研究
+
+| 公司 | 美国薪酬观测 | 中国大陆薪酬观测 | 薪酬/福利/晋升详解 |
+| --- | ---: | ---: | --- |
+| [亚马逊](../cases/01-amazon.md) | 8 | 3 | [薪酬专题](01-amazon.md) · [文化](../culture/01-amazon.md) |
+| [谷歌](../cases/02-google.md) | 5 | 5 | [薪酬专题](02-google.md) · [文化](../culture/02-google.md) |
+| [苹果](../cases/03-apple.md) | 5 | 4 | [薪酬专题](03-apple.md) · [文化](../culture/03-apple.md) |
+| [Facebook](../cases/04-facebook.md) | 5 | 未核实 | [薪酬专题](04-facebook.md) · [文化](../culture/04-facebook.md) |
+| [腾讯](../cases/05-tencent.md) | 4 | 8 | [薪酬专题](05-tencent.md) · [文化](../culture/05-tencent.md) |
+| [京东](../cases/06-jd.md) | 2 | 1 | [薪酬专题](06-jd.md) · [文化](../culture/06-jd.md) |
+| [阿里巴巴](../cases/07-alibaba.md) | 4 | 6 | [薪酬专题](07-alibaba.md) · [文化](../culture/07-alibaba.md) |
+| [英特尔](../cases/08-intel.md) | 2 | 8 | [薪酬专题](08-intel.md) · [文化](../culture/08-intel.md) |
+| [乐高](../cases/09-lego.md) | 3 | 1 | [薪酬专题](09-lego.md) · [文化](../culture/09-lego.md) |
+| [微软](../cases/10-microsoft.md) | 7 | 8 | [薪酬专题](10-microsoft.md) · [文化](../culture/10-microsoft.md) |
+| [星巴克](../cases/11-starbucks.md) | 6 | 3 | [薪酬专题](11-starbucks.md) · [文化](../culture/11-starbucks.md) |
+| [麦当劳](../cases/12-mcdonalds.md) | 2 | 2 | [薪酬专题](12-mcdonalds.md) · [文化](../culture/12-mcdonalds.md) |
+| [耐克](../cases/13-nike.md) | 2 | 2 | [薪酬专题](13-nike.md) · [文化](../culture/13-nike.md) |
+| [无印良品](../cases/14-muji.md) | 3 | 1 | [薪酬专题](14-muji.md) · [文化](../culture/14-muji.md) |
+| [爱马仕](../cases/15-hermes.md) | 1 | 3 | [薪酬专题](15-hermes.md) · [文化](../culture/15-hermes.md) |
+| [迪士尼](../cases/16-disney.md) | 1 | 未核实 | [薪酬专题](16-disney.md) · [文化](../culture/16-disney.md) |
+| [皮克斯](../cases/17-pixar.md) | 3 | 未核实 | [薪酬专题](17-pixar.md) · [文化](../culture/17-pixar.md) |
+| [Netflix](../cases/18-netflix.md) | 5 | 未核实 | [薪酬专题](18-netflix.md) · [文化](../culture/18-netflix.md) |
+| [Y Combinator](../cases/19-yc.md) | 3 | 未核实 | [薪酬专题](19-yc.md) · [文化](../culture/19-yc.md) |
+| [Uber](../cases/20-uber.md) | 4 | 未核实 | [薪酬专题](20-uber.md) · [文化](../culture/20-uber.md) |
+| [PayPal](../cases/21-paypal.md) | 5 | 7 | [薪酬专题](21-paypal.md) · [文化](../culture/21-paypal.md) |
+| [Airbnb](../cases/22-airbnb.md) | 4 | 6 | [薪酬专题](22-airbnb.md) · [文化](../culture/22-airbnb.md) |
+| [携程](../cases/23-ctrip.md) | 2 | 1 | [薪酬专题](23-ctrip.md) · [文化](../culture/23-ctrip.md) |
+| [联邦快递](../cases/24-fedex.md) | 1 | 未核实 | [薪酬专题](24-fedex.md) · [文化](../culture/24-fedex.md) |
+| [健力宝](../cases/25-jianlibao.md) | 未核实 | 3 | [薪酬专题](25-jianlibao.md) · [文化](../culture/25-jianlibao.md) |
+| [保时捷](../cases/26-porsche.md) | 2 | 2 | [薪酬专题](26-porsche.md) · [文化](../culture/26-porsche.md) |
+| [西南航空](../cases/27-southwest.md) | 2 | 未核实 | [薪酬专题](27-southwest.md) · [文化](../culture/27-southwest.md) |
+| [拼多多](../cases/28-pdd.md) | 2 | 1 | [薪酬专题](28-pdd.md) · [文化](../culture/28-pdd.md) |
+| [路易威登](../cases/29-lv.md) | 1 | 1 | [薪酬专题](29-lv.md) · [文化](../culture/29-lv.md) |
+| [迪奥](../cases/30-dior.md) | 1 | 未核实 | [薪酬专题](30-dior.md) · [文化](../culture/30-dior.md) |
+| [古驰](../cases/31-gucci.md) | 2 | 2 | [薪酬专题](31-gucci.md) · [文化](../culture/31-gucci.md) |
+| [沃尔玛](../cases/32-walmart.md) | 6 | 1 | [薪酬专题](32-walmart.md) · [文化](../culture/32-walmart.md) |
+| [好市多](../cases/33-costco.md) | 2 | 1 | [薪酬专题](33-costco.md) · [文化](../culture/33-costco.md) |
+| [宝洁](../cases/34-pg.md) | 2 | 1 | [薪酬专题](34-pg.md) · [文化](../culture/34-pg.md) |
+| [Dollar Shave Club](../cases/35-dsc.md) | 3 | 未核实 | [薪酬专题](35-dsc.md) · [文化](../culture/35-dsc.md) |
+| [雅达利](../cases/36-atari.md) | 2 | 未核实 | [薪酬专题](36-atari.md) · [文化](../culture/36-atari.md) |
+| [任天堂](../cases/37-nintendo.md) | 4 | 未核实 | [薪酬专题](37-nintendo.md) · [文化](../culture/37-nintendo.md) |
+| [索尼](../cases/38-sony.md) | 5 | 3 | [薪酬专题](38-sony.md) · [文化](../culture/38-sony.md) |
+| [伯克希尔·哈撒韦](../cases/39-berkshire.md) | 1 | 未核实 | [薪酬专题](39-berkshire.md) · [文化](../culture/39-berkshire.md) |
+| [美国运通](../cases/40-amex.md) | 6 | 未核实 | [薪酬专题](40-amex.md) · [文化](../culture/40-amex.md) |
+| [可口可乐](../cases/41-coke.md) | 2 | 1 | [薪酬专题](41-coke.md) · [文化](../culture/41-coke.md) |
+| [特斯拉](../cases/42-tesla.md) | 5 | 1 | [薪酬专题](42-tesla.md) · [文化](../culture/42-tesla.md) |
+| [SpaceX](../cases/43-spacex.md) | 5 | 未核实 | [薪酬专题](43-spacex.md) · [文化](../culture/43-spacex.md) |
+| [美团](../cases/44-meituan.md) | 1 | 2 | [薪酬专题](44-meituan.md) · [文化](../culture/44-meituan.md) |
+| [易到用车](../cases/45-yidao.md) | 未核实 | 未核实 | [薪酬专题](45-yidao.md) · [文化](../culture/45-yidao.md) |
+| [盛大](../cases/46-shanda.md) | 未核实 | 3 | [薪酬专题](46-shanda.md) · [文化](../culture/46-shanda.md) |
+| [太子奶](../cases/47-taizi.md) | 未核实 | 未核实 | [薪酬专题](47-taizi.md) · [文化](../culture/47-taizi.md) |
+| [雷士照明](../cases/48-nvc.md) | 未核实 | 3 | [薪酬专题](48-nvc.md) · [文化](../culture/48-nvc.md) |
+| [GoPro](../cases/49-gopro.md) | 1 | 未核实 | [薪酬专题](49-gopro.md) · [文化](../culture/49-gopro.md) |
+| [Under Armour](../cases/50-ua.md) | 2 | 3 | [薪酬专题](50-ua.md) · [文化](../culture/50-ua.md) |
+| [NVIDIA](../cases/51-nvidia.md) | 5 | 8 | [薪酬专题](51-nvidia.md) · [文化](../culture/51-nvidia.md) |
+| [OpenAI](../cases/52-openai.md) | 3 | 未核实 | [薪酬专题](52-openai.md) · [文化](../culture/52-openai.md) |
+| [Anthropic](../cases/53-anthropic.md) | 4 | 未核实 | [薪酬专题](53-anthropic.md) · [文化](../culture/53-anthropic.md) |
+| [DeepMind](../cases/54-deepmind.md) | 2 | 未核实 | [薪酬专题](54-deepmind.md) · [文化](../culture/54-deepmind.md) |
+| [AMD](../cases/55-amd.md) | 5 | 2 | [薪酬专题](55-amd.md) · [文化](../culture/55-amd.md) |
+
+## 数据维护
+
+- CSV每行是一条源观察，不是独立员工；`base`、`bonus`、`stock`、`tc`、`reported` 取自原文数字/范围或明示口径，空字段就是缺口。`annual_illustration` 为公式计算并标注乘数，绝不填作实际TC。
+- 依次按 market、role、level、location、unit、kind、date 筛选；只有同薪酬定义、同工种、相近资历及地点，才考虑横向比较。
+- 申请前向HR核实最近两周期的实际奖金、股票发放与变现、社保/401(k)等福利、过去一年实际工时及晋升候选分母。美国或中国子公司的政策必须单独取得。
+- 报价会失效；下次更新保留观察日期及历史，不能无依据改成当前政策。各章节保留可点击来源；原页面变更或失效时尽量查历史版本或最新招聘并标明新日期。

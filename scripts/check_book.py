@@ -131,3 +131,24 @@ for p in articles:
     culture_total += 1
 assert culture_total >= 55
 print(f"Verified {culture_total} employee culture, career, benefits and risk dossiers")
+
+# Compensation research: separate markets, evidence traceability, and CSV integrity.
+import csv
+compdir = root / "compensation"
+comp_index = (compdir / "README.md").read_text()
+with (compdir / "data.csv").open(encoding="utf-8-sig", newline="") as f:
+    observations = list(csv.DictReader(f))
+assert len(observations) >= 250
+assert len({r["slug"] for r in observations}) >= 50
+for row in observations:
+    assert row["market"] in ("cn", "us") and row["unit"] and row["kind"], row
+    assert row["url"].startswith("https://") and row["date"] and row["sourceType"], row
+    assert any(row[k] for k in ("base", "bonus", "stock", "tc", "reported")), row
+    assert (compdir / (row["slug"] + ".md")).is_file(), row
+for p in articles:
+    s = (compdir / p.name).read_text()
+    for label in ("## 美国薪酬与不同职级", "## 中国大陆薪酬与不同职级", "## 福利、奖金及股票", "## 工作强度与平均晋升时间", "### 平均晋升实际耗时", "## 参考资料"):
+        assert label in s, (p, label)
+    assert "2026-12-30" in s and f"]({p.name})" in comp_index, p
+    assert f"](../compensation/{p.name})" in (root / "culture" / p.name).read_text(), p
+print(f"Verified {len(articles)} compensation dossiers, {len(observations)} sourced observations and market separation")
