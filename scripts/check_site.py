@@ -138,3 +138,15 @@ for r in atlas["cases"]:
     check_path("history/civilization/deep/decisions.html#case-"+r["slug"])
 assert len(atlas["relations"])==19 and len(atlas["quiz"])==5
 print("PASS: atlas figure paths, data and 60 new article anchors")
+
+journey=data["civilization"]["journey"]
+assert len(journey["cards"])==50 and len(journey["figures"])==8
+for g in journey["figures"]:
+    check_path(g["src"])
+    check_path(g["path"].replace(".md",".html"))
+for c in journey["cards"]:
+    check_path("history/civilization/deep/journey-cards.html#journey-"+c["slug"])
+    check_path(c["path"].replace(".md",".html"))
+for c in journey["cases"]:
+    check_path("history/civilization/deep/journey-decisions.html#story-"+c["slug"])
+print("PASS: history journey assets and 62 unique study anchors")

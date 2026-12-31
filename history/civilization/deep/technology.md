@@ -107,3 +107,8 @@
 - [来源 10](https://www.who.int/news-room/spotlight/history-of-vaccination/history-of-polio-vaccination)
 
 上列 WHO、Lilly、博物馆、ASML 等原页包含实物照片或历史档案。本站的时间轴为原创图解，未复制第三方照片。
+
+
+## V3.2 进阶：从器件到可用系统的两张机制图
+
+[继续阅读历史旅程进阶内容](journey-mechanisms.md) · [全部50张因果卡](journey-cards.md)。

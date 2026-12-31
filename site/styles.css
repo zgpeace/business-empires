@@ -305,3 +305,23 @@ body:has(dialog[open]){overflow:hidden}
 .atlas-list details summary,.atlas-case summary{cursor:pointer;font-weight:600;color:var(--link);line-height:1.45}
 .atlas-subhead{margin-top:30px}
 @media(max-width:720px){.atlas-list{grid-template-columns:1fr}.atlas-map .visual-open{overflow-x:auto}.atlas-map .visual-open img{width:100%;min-width:0}.atlas-metric h3{font-size:26px}}
+
+/* Five historical chapters and classroom bottleneck simulations. */
+.journey-eras{display:grid;gap:10px;grid-template-columns:repeat(5,minmax(0,1fr));margin:12px 0}
+.journey-era{min-width:0;text-align:left;color:var(--ink);display:flex;flex-direction:column;gap:7px;cursor:pointer;overflow-wrap:anywhere}
+.journey-era[aria-pressed="true"]{outline:2px solid var(--link);outline-offset:-2px}
+.journey-era strong{font-size:16px;line-height:1.4}
+.journey-card{min-width:0;overflow-wrap:anywhere}
+.journey-card h3{margin:8px 0;font-size:20px}
+.journey-card p{margin:7px 0;line-height:1.65}
+.journey-card summary{cursor:pointer;font-weight:600;color:var(--link)}
+.journey-simulation{margin:20px 0;min-width:0;overflow-wrap:anywhere}
+.journey-simulation input[type="range"]{width:100%;accent-color:var(--link)}
+.journey-bars{display:grid;gap:14px;margin-top:15px}
+.journey-bar-row .linkrow{justify-content:space-between;gap:8px;flex-wrap:wrap}
+.journey-track{height:12px;background:var(--line);border-radius:12px;overflow:hidden}
+.journey-track span{display:block;height:100%;background:var(--link);border-radius:12px}
+.journey-result{margin-top:22px;background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:16px}
+.journey-result strong{display:block;font-size:32px;color:var(--link);font-variant-numeric:tabular-nums;margin:4px 0}
+.journey-result p{margin:4px 0;font-size:14px}
+@media(max-width:800px){.journey-eras{grid-template-columns:repeat(2,minmax(0,1fr))}.journey-era{padding:12px}.journey-era:last-child{grid-column:1/-1}}

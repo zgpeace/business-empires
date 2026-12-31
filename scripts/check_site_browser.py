@@ -38,6 +38,24 @@ try:
         expect(page.locator(".civil-card")).to_have_count(50)
         expect(page.locator(".lesson-card")).to_have_count(5)
         expect(page.locator(".deep-topic-card")).to_have_count(4)
+        page.goto(base+"#journey")
+        expect(page.locator("#journey-count")).to_contain_text("50 / 50")
+        expect(page.locator(".atlas-relation")).to_have_count(8)
+        page.locator(".journey-era[data-era='lifeai']").click()
+        expect(page.locator("#journey-count")).to_contain_text("6 / 50")
+        page.locator("#journey-clear").click()
+        page.locator("#journey-q").fill("青霉素")
+        expect(page.locator("#journey-card-list")).to_contain_text("辉瑞")
+        page.goto(base+"#journey/pfizer")
+        expect(page.locator("#journey-count")).to_contain_text("1 / 50")
+        expect(page.locator(".journey-card details")).to_have_attribute("open","")
+        expect(page.locator(".journey-result strong")).to_contain_text("35 → 45")
+        page.locator("#journey-stage").select_option("0")
+        expect(page.locator(".journey-result strong")).to_contain_text("35 → 35")
+        page.locator("#journey-sim").select_option("medicine")
+        expect(page.locator(".journey-result strong")).to_contain_text("16 → 20")
+        page.goto(base+"history/civilization/deep/journey-cards.html#journey-pfizer")
+        expect(page.locator("a[name='journey-pfizer']")).to_be_attached()
         page.goto(base+"#atlas")
         expect(page.locator("#atlas-map-result img")).to_be_visible()
         page.locator("#atlas-map").select_option("atlas-digital")
@@ -155,13 +173,13 @@ try:
         for route, selector in [("home",".hero"), ("companies","#company-q"),
                                 ("products/01-amazon","#product-q"), ("gallery","#gallery-q"),
                                 ("timeline","#timeline-company"), ("topics",".card"),
-                                ("data","#dataset"), ("practice","#practice-problem"), ("atlas","#atlas-map")]:
+                                ("data","#dataset"), ("practice","#practice-problem"), ("atlas","#atlas-map"), ("journey",".journey-era")]:
             mobile.goto(base + "#" + route)
             expect(mobile.locator(selector).first).to_be_visible()
             assert mobile.evaluate("document.documentElement.scrollWidth <= innerWidth + 1"), route
         assert not errors, errors
         browser.close()
-    print("PASS: desktop and mobile browser interactions, 9 mobile views, theme sharing and catalogue reset, local SMART export and persistence.")
+    print("PASS: desktop and mobile browser interactions, 10 mobile views, theme sharing and catalogue reset, local SMART export and persistence.")
 finally:
     server.shutdown()
     server.server_close()

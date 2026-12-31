@@ -40,6 +40,18 @@
 
 [十个长篇商业决策案例、50个 SMART 决策实验](history/civilization/deep/decisions.md) · [19条关系证据台账](history/civilization/deep/industry.md) · [影响力指标与小练习](history/civilization/deep/impact.md)。保留全部50席，不把技术发明归于单一企业，不凭示意推定供应合同。
 
+### V3.2 · 五个历史章节：从工厂到 AI 与基因编辑
+
+[打开互动历史旅程](https://zgpeace.github.io/business-empires/#journey) · [五章时间轴](history/civilization/deep/journey.md) · [50张文明因果卡](history/civilization/deep/journey-cards.md)
+
+![第一轮数字化革命](history/civilization/deep/journey-electronics.svg)
+
+不按市值或成立年份排列：用每家公司一个关键转折事件作为阅读锚点，依次理解当时难题、已有技术、关键决策、产业分工、生活改变和未解决的代价。50席恰好覆盖一次，企业的其他历史贡献仍保留在完整个案中。
+
+- [十二个新增商业决策深度故事](history/civilization/deep/journey-decisions.md)：从失败的早期晶体管方案、Intel退出DRAM到GE分拆与安全纠偏，和上一版十个故事共同学习。
+- [两张机制图、八条新增证据关系与三个可计算的瓶颈实验](history/civilization/deep/journey-mechanisms.md)：生命科学从研究到患者、AI从器件到可用答案；在网页上调整单个环节产能，观察整体结果。
+- [六项新增历史社会影响证据](history/civilization/deep/journey-impact.md)：全球海运、航空、儿童生存、HPV感染、农业固氮和数据中心用电，明确时间、单位和归因限制。
+
 ## 选题覆盖审计：健康与其他基础能力
 
 **新版50席已正式启用。** 新增17席，覆盖抗生素、疫苗、癌症治疗、基因检测/编辑、医疗器械、科研工具、清洁水、冷链与新能源。原有完整案例保留在档案中。[选题审计与调整依据](history/civilization/coverage-audit.md) · [17个新增席位](history/civilization/new-companies.md) · [中美薪酬对照](history/civilization/new-compensation.md)。
@@ -118,7 +130,7 @@
 
 **最近核实的经营节点：** 原合伙已结束；不把现代动力公司收入算作其收入。 [来源](https://collection.sciencemuseumgroup.org.uk/objects/co50950/model-boulton-and-watt-condensing-engine-c-1800) · [经营资料](history/civilization/current-business.md#current-60-boulton-watt)
 
-[关键商业决策](history/civilization/deep/decisions.md#decision-60-boulton-watt) · [看企业图解](visuals/60-boulton-watt.svg) · [完整故事](cases/60-boulton-watt.md) · [重量级产品](products/60-boulton-watt.md) · [员工文化](culture/60-boulton-watt.md) · [中美薪酬与晋升](compensation/60-boulton-watt.md)
+[关键商业决策](history/civilization/deep/decisions.md#decision-60-boulton-watt) · [文明因果卡](history/civilization/deep/journey-cards.md#journey-60-boulton-watt) · [看企业图解](visuals/60-boulton-watt.svg) · [完整故事](cases/60-boulton-watt.md) · [重量级产品](products/60-boulton-watt.md) · [员工文化](culture/60-boulton-watt.md) · [中美薪酬与晋升](compensation/60-boulton-watt.md)
 
 ### 02. [标准石油](cases/56-standard-oil.md) · 1870 创立；1911 拆分
 
@@ -144,7 +156,7 @@
 
 **最近核实的经营节点：** 1911拆分；埃克森美孚、雪佛龙等后继企业独立核算。 [来源](https://civics.supremecourthistory.org/article/standard-oil-company-v-united-states/) · [经营资料](history/civilization/current-business.md#current-56-standard-oil)
 
-[关键商业决策](history/civilization/deep/decisions.md#decision-56-standard-oil) · [看企业图解](visuals/56-standard-oil.svg) · [完整故事](cases/56-standard-oil.md) · [重量级产品](products/56-standard-oil.md) · [员工文化](culture/56-standard-oil.md) · [中美薪酬与晋升](compensation/56-standard-oil.md)
+[关键商业决策](history/civilization/deep/decisions.md#decision-56-standard-oil) · [文明因果卡](history/civilization/deep/journey-cards.md#journey-56-standard-oil) · [看企业图解](visuals/56-standard-oil.svg) · [完整故事](cases/56-standard-oil.md) · [重量级产品](products/56-standard-oil.md) · [员工文化](culture/56-standard-oil.md) · [中美薪酬与晋升](compensation/56-standard-oil.md)
 
 ### 03. [通用电气 GE](cases/58-general-electric.md) · 1892 合并成立
 
@@ -170,7 +182,7 @@
 
 **最近核实的经营节点：** 2026 Q3达成GE Aerospace披露节点；不能把三家财报相加称为旧GE。 [来源](https://www.geaerospace.com/news/investor-relations/ir-updates/ge-aerospace-releases-its-3q26-results) · [经营资料](history/civilization/current-business.md#current-58-general-electric)
 
-[关键商业决策](history/civilization/deep/decisions.md#decision-58-general-electric) · [看企业图解](visuals/58-general-electric.svg) · [完整故事](cases/58-general-electric.md) · [重量级产品](products/58-general-electric.md) · [员工文化](culture/58-general-electric.md) · [中美薪酬与晋升](compensation/58-general-electric.md)
+[关键商业决策](history/civilization/deep/decisions.md#decision-58-general-electric) · [文明因果卡](history/civilization/deep/journey-cards.md#journey-58-general-electric) · [看企业图解](visuals/58-general-electric.svg) · [完整故事](cases/58-general-electric.md) · [重量级产品](products/58-general-electric.md) · [员工文化](culture/58-general-electric.md) · [中美薪酬与晋升](compensation/58-general-electric.md)
 
 ### 04. [西屋电气 / 西屋技术传承](cases/69-westinghouse.md) · 1886 交流电系统
 
@@ -196,7 +208,7 @@
 
 **最近核实的经营节点：** 2026 Q3 Cameco披露其49%权益份额经调整EBITDA为1.43亿加元、净亏损份额0.24亿加元；不是西屋总收入。 [来源](https://www.cameco.com/invest/financial-information/quarterly-reports/2026/q3) · [经营资料](history/civilization/current-business.md#current-69-westinghouse)
 
-[关键商业决策](history/civilization/deep/decisions.md#decision-69-westinghouse) · [看企业图解](visuals/69-westinghouse.svg) · [完整故事](cases/69-westinghouse.md) · [重量级产品](products/69-westinghouse.md) · [员工文化](culture/69-westinghouse.md) · [中美薪酬与晋升](compensation/69-westinghouse.md)
+[关键商业决策](history/civilization/deep/decisions.md#decision-69-westinghouse) · [文明因果卡](history/civilization/deep/journey-cards.md#journey-69-westinghouse) · [看企业图解](visuals/69-westinghouse.svg) · [完整故事](cases/69-westinghouse.md) · [重量级产品](products/69-westinghouse.md) · [员工文化](culture/69-westinghouse.md) · [中美薪酬与晋升](compensation/69-westinghouse.md)
 
 ### 05. [宁德时代](cases/126-catl.md) · 2011 动力电池产业化
 
@@ -222,7 +234,7 @@
 
 **最近核实的经营节点：** 2026 Q3营收1652.21亿元人民币（+58.58%），归母净利润212.46亿元（+14.54%）。 [来源](https://disc.static.szse.cn/disc/disk03/finalpage/2026-10-21/0b788700-eb1b-45d1-a7a9-c6e5646b386b.PDF#page=1) · [经营资料](history/civilization/current-business.md#current-126-catl)
 
-[关键商业决策](history/civilization/deep/decisions.md#decision-126-catl) · [看企业图解](visuals/126-catl.svg) · [完整故事](cases/126-catl.md) · [重量级产品](products/126-catl.md) · [员工文化](culture/126-catl.md) · [中美薪酬与晋升](compensation/126-catl.md)
+[关键商业决策](history/civilization/deep/decisions.md#decision-126-catl) · [文明因果卡](history/civilization/deep/journey-cards.md#journey-126-catl) · [看企业图解](visuals/126-catl.svg) · [完整故事](cases/126-catl.md) · [重量级产品](products/126-catl.md) · [员工文化](culture/126-catl.md) · [中美薪酬与晋升](compensation/126-catl.md)
 
 ### 06. [隆基绿能 LONGi](history/civilization/companies/longi.md) · 单晶硅片规模化到光伏组件
 
@@ -248,7 +260,7 @@
 
 **最近核实的经营节点：** 2026 Q3营收168.19亿元人民币（-7.08%），归母净亏损10.29亿元；前三季度营收438.64亿，归母净亏损47.13亿。 [来源](https://static.longi.com/LON_Gi_Third_Quarter_Report_2026_7a5c048af1.pdf#page=2) · [经营资料](history/civilization/current-business.md#current-longi)
 
-[关键商业决策](history/civilization/deep/decisions.md#decision-longi) · [看企业图解](history/civilization/companies/longi.svg) · [完整故事](history/civilization/companies/longi.md) · [重量级产品](history/civilization/companies/longi-products.md) · [员工文化](history/civilization/companies/longi.md#culture) · [中美薪酬与晋升](history/civilization/companies/longi.md#pay)
+[关键商业决策](history/civilization/deep/decisions.md#decision-longi) · [文明因果卡](history/civilization/deep/journey-cards.md#journey-longi) · [看企业图解](history/civilization/companies/longi.svg) · [完整故事](history/civilization/companies/longi.md) · [重量级产品](history/civilization/companies/longi-products.md) · [员工文化](history/civilization/companies/longi.md#culture) · [中美薪酬与晋升](history/civilization/companies/longi.md#pay)
 
 ## 02 制造、材料与公共基础设施
 
@@ -280,7 +292,7 @@
 
 **最近核实的经营节点：** 原工厂体系不再按历史主体经营；遗址运营不等于原企业营收。 [来源](https://www.cromfordmills.org.uk/news/have-your-say/) · [经营资料](history/civilization/current-business.md#current-80-arkwright)
 
-[关键商业决策](history/civilization/deep/decisions.md#decision-80-arkwright) · [看企业图解](visuals/80-arkwright.svg) · [完整故事](cases/80-arkwright.md) · [重量级产品](products/80-arkwright.md) · [员工文化](culture/80-arkwright.md) · [中美薪酬与晋升](compensation/80-arkwright.md)
+[关键商业决策](history/civilization/deep/decisions.md#decision-80-arkwright) · [文明因果卡](history/civilization/deep/journey-cards.md#journey-80-arkwright) · [看企业图解](visuals/80-arkwright.svg) · [完整故事](cases/80-arkwright.md) · [重量级产品](products/80-arkwright.md) · [员工文化](culture/80-arkwright.md) · [中美薪酬与晋升](compensation/80-arkwright.md)
 
 ### 08. [卡内基钢铁／美国钢铁](cases/64-us-steel.md) · 1901 美国钢铁成立
 
@@ -308,7 +320,7 @@
 
 **最近核实的经营节点：** 2026年10月30日新DRI工厂动工，投资约19亿美元；投资非收入。 [来源](https://www.ussteel.com/media/newsroom/-/blogs/u-s-steel-breaks-ground-on-1-9-billion-arkansas-direct-reduced-iron-production-plant) · [经营资料](history/civilization/current-business.md#current-64-us-steel)
 
-[关键商业决策](history/civilization/deep/decisions.md#decision-64-us-steel) · [看企业图解](visuals/64-us-steel.svg) · [完整故事](cases/64-us-steel.md) · [重量级产品](products/64-us-steel.md) · [员工文化](culture/64-us-steel.md) · [中美薪酬与晋升](compensation/64-us-steel.md)
+[关键商业决策](history/civilization/deep/decisions.md#decision-64-us-steel) · [文明因果卡](history/civilization/deep/journey-cards.md#journey-64-us-steel) · [看企业图解](visuals/64-us-steel.svg) · [完整故事](cases/64-us-steel.md) · [重量级产品](products/64-us-steel.md) · [员工文化](culture/64-us-steel.md) · [中美薪酬与晋升](compensation/64-us-steel.md)
 
 ### 09. [巴斯夫](cases/70-basf.md) · 1913 工业合成氨
 
@@ -334,7 +346,7 @@
 
 **最近核实的经营节点：** 2026 Q3销售163.6亿欧元（+14.2%）；调整后EBITDA 16.43亿欧元、EBIT -0.98亿欧元。 [来源](https://www.basf.com/global/en/investors/basf-at-a-glance/key-financial-data) · [经营资料](history/civilization/current-business.md#current-70-basf)
 
-[关键商业决策](history/civilization/deep/decisions.md#decision-70-basf) · [看企业图解](visuals/70-basf.svg) · [完整故事](cases/70-basf.md) · [重量级产品](products/70-basf.md) · [员工文化](culture/70-basf.md) · [中美薪酬与晋升](compensation/70-basf.md)
+[关键商业决策](history/civilization/deep/decisions.md#decision-70-basf) · [文明因果卡](history/civilization/deep/journey-cards.md#journey-70-basf) · [看企业图解](visuals/70-basf.svg) · [完整故事](cases/70-basf.md) · [重量级产品](products/70-basf.md) · [员工文化](culture/70-basf.md) · [中美薪酬与晋升](compensation/70-basf.md)
 
 ### 10. [约翰迪尔](cases/82-john-deere.md) · 1837 钢犁
 
@@ -362,7 +374,7 @@
 
 **最近核实的经营节点：** FY2026总销售与收入477.04亿美元，同比增长4%。 [来源](https://www.deere.com/en-us/john-deere-news/fy26-fourth-quarter-earnings) · [经营资料](history/civilization/current-business.md#current-82-john-deere)
 
-[关键商业决策](history/civilization/deep/decisions.md#decision-82-john-deere) · [看企业图解](visuals/82-john-deere.svg) · [完整故事](cases/82-john-deere.md) · [重量级产品](products/82-john-deere.md) · [员工文化](culture/82-john-deere.md) · [中美薪酬与晋升](compensation/82-john-deere.md)
+[关键商业决策](history/civilization/deep/decisions.md#decision-82-john-deere) · [文明因果卡](history/civilization/deep/journey-cards.md#journey-82-john-deere) · [看企业图解](visuals/82-john-deere.svg) · [完整故事](cases/82-john-deere.md) · [重量级产品](products/82-john-deere.md) · [员工文化](culture/82-john-deere.md) · [中美薪酬与晋升](compensation/82-john-deere.md)
 
 ### 11. [福特](cases/59-ford.md) · 1913 移动装配线
 
@@ -390,7 +402,7 @@
 
 **最近核实的经营节点：** 2026 Q3财报；2025美国F-Series销量828,832辆，不代表集团所有汽车。 [来源](https://www.shareholder.ford.com/events/event-details/2026/Ford-Motor-Company-Third-Quarter-2026-Earnings/default.aspx) · [经营资料](history/civilization/current-business.md#current-59-ford)
 
-[关键商业决策](history/civilization/deep/decisions.md#decision-59-ford) · [看企业图解](visuals/59-ford.svg) · [完整故事](cases/59-ford.md) · [重量级产品](products/59-ford.md) · [员工文化](culture/59-ford.md) · [中美薪酬与晋升](compensation/59-ford.md)
+[关键商业决策](history/civilization/deep/decisions.md#decision-59-ford) · [文明因果卡](history/civilization/deep/journey-cards.md#journey-59-ford) · [看企业图解](visuals/59-ford.svg) · [完整故事](cases/59-ford.md) · [重量级产品](products/59-ford.md) · [员工文化](culture/59-ford.md) · [中美薪酬与晋升](compensation/59-ford.md)
 
 ### 12. [开利 Carrier](history/civilization/companies/carrier.md) · 1902 现代空气调节
 
@@ -416,7 +428,7 @@
 
 **最近核实的经营节点：** 2026 Q3净销售62.63亿美元（同比+12%，有机+15%）；GAAP EPS -3.16美元，调整后0.87美元；自由现金流6.74亿美元。公司称数据中心订单同比约+300%（非收入）。 [来源](https://www.sec.gov/Archives/edgar/data/1783180/000178318026000035/a99-q32026earningsexhibit.htm) · [经营资料](history/civilization/current-business.md#current-carrier)
 
-[关键商业决策](history/civilization/deep/decisions.md#decision-carrier) · [看企业图解](history/civilization/companies/carrier.svg) · [完整故事](history/civilization/companies/carrier.md) · [重量级产品](history/civilization/companies/carrier-products.md) · [员工文化](history/civilization/companies/carrier.md#culture) · [中美薪酬与晋升](history/civilization/companies/carrier.md#pay)
+[关键商业决策](history/civilization/deep/decisions.md#decision-carrier) · [文明因果卡](history/civilization/deep/journey-cards.md#journey-carrier) · [看企业图解](history/civilization/companies/carrier.svg) · [完整故事](history/civilization/companies/carrier.md) · [重量级产品](history/civilization/companies/carrier-products.md) · [员工文化](history/civilization/companies/carrier.md#culture) · [中美薪酬与晋升](history/civilization/companies/carrier.md#pay)
 
 ### 13. [威立雅 Veolia](history/civilization/companies/veolia.md) · 1853 公共供水服务
 
@@ -442,7 +454,7 @@
 
 **最近核实的经营节点：** 2026年前9个月集团收入333.10亿欧元，同比增长2.6%（公司可比口径），EBITDA 54.04亿，利润率16.2%。 [来源](https://www.veolia.com/en/our-media/press-releases/nine-months-2026-key-figures) · [经营资料](history/civilization/current-business.md#current-veolia)
 
-[关键商业决策](history/civilization/deep/decisions.md#decision-veolia) · [看企业图解](history/civilization/companies/veolia.svg) · [完整故事](history/civilization/companies/veolia.md) · [重量级产品](history/civilization/companies/veolia-products.md) · [员工文化](history/civilization/companies/veolia.md#culture) · [中美薪酬与晋升](history/civilization/companies/veolia.md#pay)
+[关键商业决策](history/civilization/deep/decisions.md#decision-veolia) · [文明因果卡](history/civilization/deep/journey-cards.md#journey-veolia) · [看企业图解](history/civilization/companies/veolia.svg) · [完整故事](history/civilization/companies/veolia.md) · [重量级产品](history/civilization/companies/veolia-products.md) · [员工文化](history/civilization/companies/veolia.md#culture) · [中美薪酬与晋升](history/civilization/companies/veolia.md#pay)
 
 ### 14. [西门子](cases/62-siemens.md) · 1847 电报；后扩张电气
 
@@ -470,7 +482,7 @@
 
 **最近核实的经营节点：** 2026财年第四季度集团营收237亿欧元。 [来源](https://press.siemens.com/global/en/pressrelease/earnings-release-and-financial-results-q4-fy-2026) · [经营资料](history/civilization/current-business.md#current-62-siemens)
 
-[关键商业决策](history/civilization/deep/decisions.md#decision-62-siemens) · [看企业图解](visuals/62-siemens.svg) · [完整故事](cases/62-siemens.md) · [重量级产品](products/62-siemens.md) · [员工文化](culture/62-siemens.md) · [中美薪酬与晋升](compensation/62-siemens.md)
+[关键商业决策](history/civilization/deep/decisions.md#decision-62-siemens) · [文明因果卡](history/civilization/deep/journey-cards.md#journey-62-siemens) · [看企业图解](visuals/62-siemens.svg) · [完整故事](cases/62-siemens.md) · [重量级产品](products/62-siemens.md) · [员工文化](culture/62-siemens.md) · [中美薪酬与晋升](compensation/62-siemens.md)
 
 ### 15. [马士基](cases/84-maersk.md) · 1904 创立；后全球集装箱运输
 
@@ -498,7 +510,7 @@
 
 **最近核实的经营节点：** 2026 Q3集团EBITDA 47亿美元（不是营收），EBIT 33亿美元；物流与服务收入同比+13%。 [来源](https://www.maersk.com/news/articles/2026/11/05/maersk-higher-earnings-raises-full-year-guidance) · [经营资料](history/civilization/current-business.md#current-84-maersk)
 
-[关键商业决策](history/civilization/deep/decisions.md#decision-84-maersk) · [看企业图解](visuals/84-maersk.svg) · [完整故事](cases/84-maersk.md) · [重量级产品](products/84-maersk.md) · [员工文化](culture/84-maersk.md) · [中美薪酬与晋升](compensation/84-maersk.md)
+[关键商业决策](history/civilization/deep/decisions.md#decision-84-maersk) · [文明因果卡](history/civilization/deep/journey-cards.md#journey-84-maersk) · [看企业图解](visuals/84-maersk.svg) · [完整故事](cases/84-maersk.md) · [重量级产品](products/84-maersk.md) · [员工文化](culture/84-maersk.md) · [中美薪酬与晋升](compensation/84-maersk.md)
 
 ### 16. [波音](cases/73-boeing.md) · 1958 707 商用喷气机进入服务
 
@@ -524,7 +536,7 @@
 
 **最近核实的经营节点：** 2026 Q3商业飞机分部收入107亿美元、经营利润率-6.5%（非集团）。 [来源](https://investors.boeing.com/investors/news/press-release-details/2026/Boeing-Reports-Third-Quarter-Results/) · [经营资料](history/civilization/current-business.md#current-73-boeing)
 
-[关键商业决策](history/civilization/deep/decisions.md#decision-73-boeing) · [看企业图解](visuals/73-boeing.svg) · [完整故事](cases/73-boeing.md) · [重量级产品](products/73-boeing.md) · [员工文化](culture/73-boeing.md) · [中美薪酬与晋升](compensation/73-boeing.md)
+[关键商业决策](history/civilization/deep/decisions.md#decision-73-boeing) · [文明因果卡](history/civilization/deep/journey-cards.md#journey-73-boeing) · [看企业图解](visuals/73-boeing.svg) · [完整故事](cases/73-boeing.md) · [重量级产品](products/73-boeing.md) · [员工文化](culture/73-boeing.md) · [中美薪酬与晋升](compensation/73-boeing.md)
 
 ## 03 激光、光纤与精密制造
 
@@ -558,7 +570,7 @@
 
 **最近核实的经营节点：** 2000年Boeing收购空间与通信业务；原企业没有2026独立财报。 [来源](https://boeing.mediaroom.com/2000-10-06-Boeing-Concludes-Acquisition-of-Hughes-Space-and-Communications-Businesses) · [经营资料](history/civilization/current-business.md#current-195-hughes)
 
-[关键商业决策](history/civilization/deep/decisions.md#decision-195-hughes) · [看企业图解](visuals/195-hughes.svg) · [完整故事](cases/195-hughes.md) · [重量级产品](products/195-hughes.md) · [员工文化](culture/195-hughes.md) · [中美薪酬与晋升](compensation/195-hughes.md)
+[关键商业决策](history/civilization/deep/decisions.md#decision-195-hughes) · [文明因果卡](history/civilization/deep/journey-cards.md#journey-195-hughes) · [看企业图解](visuals/195-hughes.svg) · [完整故事](cases/195-hughes.md) · [重量级产品](products/195-hughes.md) · [员工文化](culture/195-hughes.md) · [中美薪酬与晋升](compensation/195-hughes.md)
 
 ### 18. [康宁 Corning](history/civilization/corning.md) · 1970 低损耗光纤
 
@@ -584,7 +596,7 @@
 
 **最近核实的经营节点：** 2026 Q3光通信分部销售23.79亿美元，同比增长44%；2026重组分部。 [来源](https://investor.corning.com/news-and-events/news/news-details/2026/Corning-Delivers-Outstanding-Third-Quarter-Results1/default.aspx) · [经营资料](history/civilization/current-business.md#current-corning)
 
-[关键商业决策](history/civilization/deep/decisions.md#decision-corning) · [看企业图解](history/civilization/corning.svg) · [完整故事](history/civilization/corning.md)
+[关键商业决策](history/civilization/deep/decisions.md#decision-corning) · [文明因果卡](history/civilization/deep/journey-cards.md#journey-corning) · [看企业图解](history/civilization/corning.svg) · [完整故事](history/civilization/corning.md)
 
 ### 19. [通快 TRUMPF](history/civilization/trumpf.md) · 1985 自研 CO₂ 激光器
 
@@ -610,7 +622,7 @@
 
 **最近核实的经营节点：** FY2025/26机床业务营收23.77亿欧元；激光技术11.69亿欧元（分部，不等于集团总额）。 [来源](https://www.trumpf.com/filestorage/TRUMPF_Master/Corporate/Newsroom/Fiscal_year_figures/2026/20261015-Annual-Press-Conference-Presentation-2026.pdf#page=5) · [经营资料](history/civilization/current-business.md#current-trumpf)
 
-[关键商业决策](history/civilization/deep/decisions.md#decision-trumpf) · [看企业图解](history/civilization/trumpf.svg) · [完整故事](history/civilization/trumpf.md)
+[关键商业决策](history/civilization/deep/decisions.md#decision-trumpf) · [文明因果卡](history/civilization/deep/journey-cards.md#journey-trumpf) · [看企业图解](history/civilization/trumpf.svg) · [完整故事](history/civilization/trumpf.md)
 
 ### 20. [阿斯麦 ASML](cases/92-asml.md) · 1984 创立；EUV 进入量产
 
@@ -636,7 +648,7 @@
 
 **最近核实的经营节点：** 2026 Q3净销售117亿欧元，毛利率57.5%。 [来源](https://www.investor.asml.com/news-releases/news-release-details/asml-reports-eu11.7-billion-total-net-sales-and-eu5.0-billion-net-income-q3-2026) · [经营资料](history/civilization/current-business.md#current-92-asml)
 
-[关键商业决策](history/civilization/deep/decisions.md#decision-92-asml) · [看企业图解](visuals/92-asml.svg) · [完整故事](cases/92-asml.md) · [重量级产品](products/92-asml.md) · [员工文化](culture/92-asml.md) · [中美薪酬与晋升](compensation/92-asml.md)
+[关键商业决策](history/civilization/deep/decisions.md#decision-92-asml) · [文明因果卡](history/civilization/deep/journey-cards.md#journey-92-asml) · [看企业图解](visuals/92-asml.svg) · [完整故事](cases/92-asml.md) · [重量级产品](products/92-asml.md) · [员工文化](culture/92-asml.md) · [中美薪酬与晋升](compensation/92-asml.md)
 
 ## 04 电脑与集成电路
 
@@ -668,7 +680,7 @@
 
 **最近核实的经营节点：** 现AT&T与Verizon等单独经营；2026 Q3 AT&T财报非原贝尔体系收入。 [来源](https://about.att.com/story/2026/3q-earnings.html) · [经营资料](history/civilization/current-business.md#current-57-bell-system)
 
-[关键商业决策](history/civilization/deep/decisions.md#decision-57-bell-system) · [看企业图解](visuals/57-bell-system.svg) · [完整故事](cases/57-bell-system.md) · [重量级产品](products/57-bell-system.md) · [员工文化](culture/57-bell-system.md) · [中美薪酬与晋升](compensation/57-bell-system.md)
+[关键商业决策](history/civilization/deep/decisions.md#decision-57-bell-system) · [文明因果卡](history/civilization/deep/journey-cards.md#journey-57-bell-system) · [看企业图解](visuals/57-bell-system.svg) · [完整故事](cases/57-bell-system.md) · [重量级产品](products/57-bell-system.md) · [员工文化](culture/57-bell-system.md) · [中美薪酬与晋升](compensation/57-bell-system.md)
 
 ### 22. [德州仪器 TI](cases/95-texas-instruments.md) · 1958 基尔比集成电路
 
@@ -694,7 +706,7 @@
 
 **最近核实的经营节点：** 2026 Q3营收60.6亿美元，净利24.3亿美元。 [来源](https://www.ti.com/en-us/about-ti/newsroom/news-releases/2026/2026-10-21-ti-reports-third-quarter-2026-financial-results-and-shareholder-returns) · [经营资料](history/civilization/current-business.md#current-95-texas-instruments)
 
-[关键商业决策](history/civilization/deep/decisions.md#decision-95-texas-instruments) · [看企业图解](visuals/95-texas-instruments.svg) · [完整故事](cases/95-texas-instruments.md) · [重量级产品](products/95-texas-instruments.md) · [员工文化](culture/95-texas-instruments.md) · [中美薪酬与晋升](compensation/95-texas-instruments.md)
+[关键商业决策](history/civilization/deep/decisions.md#decision-95-texas-instruments) · [文明因果卡](history/civilization/deep/journey-cards.md#journey-95-texas-instruments) · [看企业图解](visuals/95-texas-instruments.svg) · [完整故事](cases/95-texas-instruments.md) · [重量级产品](products/95-texas-instruments.md) · [员工文化](culture/95-texas-instruments.md) · [中美薪酬与晋升](compensation/95-texas-instruments.md)
 
 ### 23. [仙童半导体](cases/96-fairchild.md) · 1959 平面工艺与单片集成电路方案
 
@@ -722,7 +734,7 @@
 
 **最近核实的经营节点：** 2016年onsemi收购；后继企业财报不能算作原仙童。 [来源](https://www.onsemi.com/company/about-onsemi/company-history) · [经营资料](history/civilization/current-business.md#current-96-fairchild)
 
-[关键商业决策](history/civilization/deep/decisions.md#decision-96-fairchild) · [看企业图解](visuals/96-fairchild.svg) · [完整故事](cases/96-fairchild.md) · [重量级产品](products/96-fairchild.md) · [员工文化](culture/96-fairchild.md) · [中美薪酬与晋升](compensation/96-fairchild.md)
+[关键商业决策](history/civilization/deep/decisions.md#decision-96-fairchild) · [文明因果卡](history/civilization/deep/journey-cards.md#journey-96-fairchild) · [看企业图解](visuals/96-fairchild.svg) · [完整故事](cases/96-fairchild.md) · [重量级产品](products/96-fairchild.md) · [员工文化](culture/96-fairchild.md) · [中美薪酬与晋升](compensation/96-fairchild.md)
 
 ### 24. [IBM](cases/66-ibm.md) · 1964 System/360
 
@@ -750,7 +762,7 @@
 
 **最近核实的经营节点：** 2026 Q3正式业绩；不是昔日个人电脑厂商（PC业务已出售）。 [来源](https://newsroom.ibm.com/2026-10-21-IBM-RELEASES-THIRD-QUARTER-RESULTS) · [经营资料](history/civilization/current-business.md#current-66-ibm)
 
-[关键商业决策](history/civilization/deep/decisions.md#decision-66-ibm) · [看企业图解](visuals/66-ibm.svg) · [完整故事](cases/66-ibm.md) · [重量级产品](products/66-ibm.md) · [员工文化](culture/66-ibm.md) · [中美薪酬与晋升](compensation/66-ibm.md)
+[关键商业决策](history/civilization/deep/decisions.md#decision-66-ibm) · [文明因果卡](history/civilization/deep/journey-cards.md#journey-66-ibm) · [看企业图解](visuals/66-ibm.svg) · [完整故事](cases/66-ibm.md) · [重量级产品](products/66-ibm.md) · [员工文化](culture/66-ibm.md) · [中美薪酬与晋升](compensation/66-ibm.md)
 
 ### 25. [英特尔](cases/08-intel.md) · 1971 4004；1978 8086
 
@@ -778,7 +790,7 @@
 
 **最近核实的经营节点：** 2026 Q3财报，客户端/服务器CPU与制造业务并行。 [来源](https://www.intc.com/news-events/press-releases/detail/1786/intel-reports-third-quarter-2026-financial-results) · [经营资料](history/civilization/current-business.md#current-08-intel)
 
-[关键商业决策](history/civilization/deep/decisions.md#decision-08-intel) · [看企业图解](visuals/08-intel.svg) · [完整故事](cases/08-intel.md) · [重量级产品](products/08-intel.md) · [员工文化](culture/08-intel.md) · [中美薪酬与晋升](compensation/08-intel.md)
+[关键商业决策](history/civilization/deep/decisions.md#decision-08-intel) · [文明因果卡](history/civilization/deep/journey-cards.md#journey-08-intel) · [看企业图解](visuals/08-intel.svg) · [完整故事](cases/08-intel.md) · [重量级产品](products/08-intel.md) · [员工文化](culture/08-intel.md) · [中美薪酬与晋升](compensation/08-intel.md)
 
 ### 26. [Arm](cases/102-arm.md) · 1990 公司成立；低功耗指令集
 
@@ -804,7 +816,7 @@
 
 **最近核实的经营节点：** FY2027 Q2营收14.4亿美元，同比增长27%。 [来源](https://www.sec.gov/Archives/edgar/data/1973239/000197323926000141/exhibit992fye27q230-sepx26.htm) · [经营资料](history/civilization/current-business.md#current-102-arm)
 
-[关键商业决策](history/civilization/deep/decisions.md#decision-102-arm) · [看企业图解](visuals/102-arm.svg) · [完整故事](cases/102-arm.md) · [重量级产品](products/102-arm.md) · [员工文化](culture/102-arm.md) · [中美薪酬与晋升](compensation/102-arm.md)
+[关键商业决策](history/civilization/deep/decisions.md#decision-102-arm) · [文明因果卡](history/civilization/deep/journey-cards.md#journey-102-arm) · [看企业图解](visuals/102-arm.svg) · [完整故事](cases/102-arm.md) · [重量级产品](products/102-arm.md) · [员工文化](culture/102-arm.md) · [中美薪酬与晋升](compensation/102-arm.md)
 
 ### 27. [台积电 TSMC](cases/93-tsmc.md) · 1987 专业晶圆代工
 
@@ -830,7 +842,7 @@
 
 **最近核实的经营节点：** 2026 Q3合并营收1.49424万亿新台币。 [来源](https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/526b65af7305df2dde6b9ece6812b1fdf1e49f9b/3Q26%20EarningsRelease.pdf#page=1) · [经营资料](history/civilization/current-business.md#current-93-tsmc)
 
-[关键商业决策](history/civilization/deep/decisions.md#decision-93-tsmc) · [看企业图解](visuals/93-tsmc.svg) · [完整故事](cases/93-tsmc.md) · [重量级产品](products/93-tsmc.md) · [员工文化](culture/93-tsmc.md) · [中美薪酬与晋升](compensation/93-tsmc.md)
+[关键商业决策](history/civilization/deep/decisions.md#decision-93-tsmc) · [文明因果卡](history/civilization/deep/journey-cards.md#journey-93-tsmc) · [看企业图解](visuals/93-tsmc.svg) · [完整故事](cases/93-tsmc.md) · [重量级产品](products/93-tsmc.md) · [员工文化](culture/93-tsmc.md) · [中美薪酬与晋升](compensation/93-tsmc.md)
 
 ### 28. [三星电子](cases/94-samsung.md) · 1980年代 存储芯片；后发展显示
 
@@ -856,7 +868,7 @@
 
 **最近核实的经营节点：** 2026 Q3集团营收195.3万亿韩元。 [来源](https://news.samsung.com/global/samsung-electronics-announces-third-quarter-2026-results) · [经营资料](history/civilization/current-business.md#current-94-samsung)
 
-[关键商业决策](history/civilization/deep/decisions.md#decision-94-samsung) · [看企业图解](visuals/94-samsung.svg) · [完整故事](cases/94-samsung.md) · [重量级产品](products/94-samsung.md) · [员工文化](culture/94-samsung.md) · [中美薪酬与晋升](compensation/94-samsung.md)
+[关键商业决策](history/civilization/deep/decisions.md#decision-94-samsung) · [文明因果卡](history/civilization/deep/journey-cards.md#journey-94-samsung) · [看企业图解](visuals/94-samsung.svg) · [完整故事](cases/94-samsung.md) · [重量级产品](products/94-samsung.md) · [员工文化](culture/94-samsung.md) · [中美薪酬与晋升](compensation/94-samsung.md)
 
 ### 29. [苹果](cases/03-apple.md) · 1977 Apple II；2007 iPhone
 
@@ -884,7 +896,7 @@
 
 **最近核实的经营节点：** FY2026 Q4总收入1144.77亿美元，iPhone 575.83亿约50.3%，服务315.73亿约27.6%。 [来源](https://www.apple.com/newsroom/pdfs/fy2026q4/FY26_Q4_Consolidated_Financial_Statements.pdf#page=1) · [经营资料](history/civilization/current-business.md#current-03-apple)
 
-[关键商业决策](history/civilization/deep/decisions.md#decision-03-apple) · [看企业图解](visuals/03-apple.svg) · [完整故事](cases/03-apple.md) · [重量级产品](products/03-apple.md) · [员工文化](culture/03-apple.md) · [中美薪酬与晋升](compensation/03-apple.md)
+[关键商业决策](history/civilization/deep/decisions.md#decision-03-apple) · [文明因果卡](history/civilization/deep/journey-cards.md#journey-03-apple) · [看企业图解](visuals/03-apple.svg) · [完整故事](cases/03-apple.md) · [重量级产品](products/03-apple.md) · [员工文化](culture/03-apple.md) · [中美薪酬与晋升](compensation/03-apple.md)
 
 ### 30. [微软](cases/10-microsoft.md) · 1980年代 MS-DOS；Windows
 
@@ -912,7 +924,7 @@
 
 **最近核实的经营节点：** FY2027 Q1营收923亿美元（截至2026年9月30日），同比+19%。 [来源](https://www.microsoft.com/en-us/Investor/earnings/FY-2027-Q1/press-release-webcast) · [经营资料](history/civilization/current-business.md#current-10-microsoft)
 
-[关键商业决策](history/civilization/deep/decisions.md#decision-10-microsoft) · [看企业图解](visuals/10-microsoft.svg) · [完整故事](cases/10-microsoft.md) · [重量级产品](products/10-microsoft.md) · [员工文化](culture/10-microsoft.md) · [中美薪酬与晋升](compensation/10-microsoft.md)
+[关键商业决策](history/civilization/deep/decisions.md#decision-10-microsoft) · [文明因果卡](history/civilization/deep/journey-cards.md#journey-10-microsoft) · [看企业图解](visuals/10-microsoft.svg) · [完整故事](cases/10-microsoft.md) · [重量级产品](products/10-microsoft.md) · [员工文化](culture/10-microsoft.md) · [中美薪酬与晋升](compensation/10-microsoft.md)
 
 ## 05 互联网、通信与数字交易
 
@@ -944,7 +956,7 @@
 
 **最近核实的经营节点：** FY2027 Q1收入185亿美元，同比增长24%。 [来源](https://investor.cisco.com/news/news-details/2026/CISCO-REPORTS-FIRST-QUARTER-EARNINGS/default.aspx) · [经营资料](history/civilization/current-business.md#current-115-cisco)
 
-[关键商业决策](history/civilization/deep/decisions.md#decision-115-cisco) · [看企业图解](visuals/115-cisco.svg) · [完整故事](cases/115-cisco.md) · [重量级产品](products/115-cisco.md) · [员工文化](culture/115-cisco.md) · [中美薪酬与晋升](compensation/115-cisco.md)
+[关键商业决策](history/civilization/deep/decisions.md#decision-115-cisco) · [文明因果卡](history/civilization/deep/journey-cards.md#journey-115-cisco) · [看企业图解](visuals/115-cisco.svg) · [完整故事](cases/115-cisco.md) · [重量级产品](products/115-cisco.md) · [员工文化](culture/115-cisco.md) · [中美薪酬与晋升](compensation/115-cisco.md)
 
 ### 32. [华为](cases/113-huawei.md) · 1987 创立；交换机到移动通信
 
@@ -970,7 +982,7 @@
 
 **最近核实的经营节点：** 2025正式年报营收8809.41亿元；ICT 3750.14亿元、消费者3444.73亿元。云跨分部收入不可重复相加。 [来源](https://www-file.huawei.com/dam/asset/view/dec782afd1544f558c32fc76e3141334.pdf#page=23) · [经营资料](history/civilization/current-business.md#current-113-huawei)
 
-[关键商业决策](history/civilization/deep/decisions.md#decision-113-huawei) · [看企业图解](visuals/113-huawei.svg) · [完整故事](cases/113-huawei.md) · [重量级产品](products/113-huawei.md) · [员工文化](culture/113-huawei.md) · [中美薪酬与晋升](compensation/113-huawei.md)
+[关键商业决策](history/civilization/deep/decisions.md#decision-113-huawei) · [文明因果卡](history/civilization/deep/journey-cards.md#journey-113-huawei) · [看企业图解](visuals/113-huawei.svg) · [完整故事](cases/113-huawei.md) · [重量级产品](products/113-huawei.md) · [员工文化](culture/113-huawei.md) · [中美薪酬与晋升](compensation/113-huawei.md)
 
 ### 33. [谷歌](cases/02-google.md) · 1998 搜索；2017 Transformer 论文
 
@@ -998,7 +1010,7 @@
 
 **最近核实的经营节点：** 2026 Q3 Alphabet营收1276亿美元：搜索及其他633.50亿、YouTube广告112.07亿、Google Cloud 307.09亿。 [来源](https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/R11.htm) · [经营资料](history/civilization/current-business.md#current-02-google)
 
-[关键商业决策](history/civilization/deep/decisions.md#decision-02-google) · [看企业图解](visuals/02-google.svg) · [完整故事](cases/02-google.md) · [重量级产品](products/02-google.md) · [员工文化](culture/02-google.md) · [中美薪酬与晋升](compensation/02-google.md)
+[关键商业决策](history/civilization/deep/decisions.md#decision-02-google) · [文明因果卡](history/civilization/deep/journey-cards.md#journey-02-google) · [看企业图解](visuals/02-google.svg) · [完整故事](cases/02-google.md) · [重量级产品](products/02-google.md) · [员工文化](culture/02-google.md) · [中美薪酬与晋升](compensation/02-google.md)
 
 ### 34. [亚马逊／AWS](cases/01-amazon.md) · 1995 网上书店；2006 S3、EC2
 
@@ -1026,7 +1038,7 @@
 
 **最近核实的经营节点：** 2026 Q3集团销售2019亿美元；AWS销售460亿（22.8%），营业利润178亿（集团281亿的约63.3%）。 [来源](https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/) · [经营资料](history/civilization/current-business.md#current-01-amazon)
 
-[关键商业决策](history/civilization/deep/decisions.md#decision-01-amazon) · [看企业图解](visuals/01-amazon.svg) · [完整故事](cases/01-amazon.md) · [重量级产品](products/01-amazon.md) · [员工文化](culture/01-amazon.md) · [中美薪酬与晋升](compensation/01-amazon.md)
+[关键商业决策](history/civilization/deep/decisions.md#decision-01-amazon) · [文明因果卡](history/civilization/deep/journey-cards.md#journey-01-amazon) · [看企业图解](visuals/01-amazon.svg) · [完整故事](cases/01-amazon.md) · [重量级产品](products/01-amazon.md) · [员工文化](culture/01-amazon.md) · [中美薪酬与晋升](compensation/01-amazon.md)
 
 ### 35. [腾讯](cases/05-tencent.md) · 1999 QQ；2011 微信
 
@@ -1052,7 +1064,7 @@
 
 **最近核实的经营节点：** 2026 Q3集团营收2073.36亿元；国内游戏476亿（+11%）、国际游戏189亿（-9%），合计665亿约32.1%；金融科技及企业服务636.55亿、广告430.49亿。 [来源](https://www.tencent.com/wp-content/uploads/2026/11/E700_3Qresults.pdf#page=6) · [经营资料](history/civilization/current-business.md#current-05-tencent)
 
-[关键商业决策](history/civilization/deep/decisions.md#decision-05-tencent) · [看企业图解](visuals/05-tencent.svg) · [完整故事](cases/05-tencent.md) · [重量级产品](products/05-tencent.md) · [员工文化](culture/05-tencent.md) · [中美薪酬与晋升](compensation/05-tencent.md)
+[关键商业决策](history/civilization/deep/decisions.md#decision-05-tencent) · [文明因果卡](history/civilization/deep/journey-cards.md#journey-05-tencent) · [看企业图解](visuals/05-tencent.svg) · [完整故事](cases/05-tencent.md) · [重量级产品](products/05-tencent.md) · [员工文化](culture/05-tencent.md) · [中美薪酬与晋升](compensation/05-tencent.md)
 
 ### 36. [Visa](cases/137-visa.md) · 1958 BankAmericard；后来 Visa 网络
 
@@ -1078,7 +1090,7 @@
 
 **最近核实的经营节点：** FY2026净营收459亿美元，同比增长15%，处理2813亿笔交易。 [来源](https://www.sec.gov/Archives/edgar/data/1403161/000140316126000126/q42026earningsrelease.htm) · [经营资料](history/civilization/current-business.md#current-137-visa)
 
-[关键商业决策](history/civilization/deep/decisions.md#decision-137-visa) · [看企业图解](visuals/137-visa.svg) · [完整故事](cases/137-visa.md) · [重量级产品](products/137-visa.md) · [员工文化](culture/137-visa.md) · [中美薪酬与晋升](compensation/137-visa.md)
+[关键商业决策](history/civilization/deep/decisions.md#decision-137-visa) · [文明因果卡](history/civilization/deep/journey-cards.md#journey-137-visa) · [看企业图解](visuals/137-visa.svg) · [完整故事](cases/137-visa.md) · [重量级产品](products/137-visa.md) · [员工文化](culture/137-visa.md) · [中美薪酬与晋升](compensation/137-visa.md)
 
 ### 37. [摩根大通](cases/78-jpmorgan.md) · 2000 现代金融集团合并
 
@@ -1104,7 +1116,7 @@
 
 **最近核实的经营节点：** 2026 Q3总净收入501.72亿美元，净利润153.05亿美元（季度报告口径）。 [来源](https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/quarterly-earnings/2026/3rd-quarter/corp-q3-2026.pdf#page=3) · [经营资料](history/civilization/current-business.md#current-78-jpmorgan)
 
-[关键商业决策](history/civilization/deep/decisions.md#decision-78-jpmorgan) · [看企业图解](visuals/78-jpmorgan.svg) · [完整故事](cases/78-jpmorgan.md) · [重量级产品](products/78-jpmorgan.md) · [员工文化](culture/78-jpmorgan.md) · [中美薪酬与晋升](compensation/78-jpmorgan.md)
+[关键商业决策](history/civilization/deep/decisions.md#decision-78-jpmorgan) · [文明因果卡](history/civilization/deep/journey-cards.md#journey-78-jpmorgan) · [看企业图解](visuals/78-jpmorgan.svg) · [完整故事](cases/78-jpmorgan.md) · [重量级产品](products/78-jpmorgan.md) · [员工文化](culture/78-jpmorgan.md) · [中美薪酬与晋升](compensation/78-jpmorgan.md)
 
 ## 06 AI与前沿工程
 
@@ -1138,7 +1150,7 @@
 
 **最近核实的经营节点：** FY2027 Q3（截至2026年10月25日）营收1158亿美元，其中数据中心1076亿，约92.9%。 [来源](https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027) · [经营资料](history/civilization/current-business.md#current-51-nvidia)
 
-[关键商业决策](history/civilization/deep/decisions.md#decision-51-nvidia) · [看企业图解](visuals/51-nvidia.svg) · [完整故事](cases/51-nvidia.md) · [重量级产品](products/51-nvidia.md) · [员工文化](culture/51-nvidia.md) · [中美薪酬与晋升](compensation/51-nvidia.md)
+[关键商业决策](history/civilization/deep/decisions.md#decision-51-nvidia) · [文明因果卡](history/civilization/deep/journey-cards.md#journey-51-nvidia) · [看企业图解](visuals/51-nvidia.svg) · [完整故事](cases/51-nvidia.md) · [重量级产品](products/51-nvidia.md) · [员工文化](culture/51-nvidia.md) · [中美薪酬与晋升](compensation/51-nvidia.md)
 
 ### 39. [OpenAI](cases/52-openai.md) · 2015 创立；2022 ChatGPT
 
@@ -1166,7 +1178,7 @@
 
 **最近核实的经营节点：** 2026年12月产品发布记录；本次未获得可核验的完整同期合并财报，不填估算收入。 [来源](https://openai.com/news/product-releases/?display=list) · [经营资料](history/civilization/current-business.md#current-52-openai)
 
-[关键商业决策](history/civilization/deep/decisions.md#decision-52-openai) · [看企业图解](visuals/52-openai.svg) · [完整故事](cases/52-openai.md) · [重量级产品](products/52-openai.md) · [员工文化](culture/52-openai.md) · [中美薪酬与晋升](compensation/52-openai.md)
+[关键商业决策](history/civilization/deep/decisions.md#decision-52-openai) · [文明因果卡](history/civilization/deep/journey-cards.md#journey-52-openai) · [看企业图解](visuals/52-openai.svg) · [完整故事](cases/52-openai.md) · [重量级产品](products/52-openai.md) · [员工文化](culture/52-openai.md) · [中美薪酬与晋升](compensation/52-openai.md)
 
 ### 40. [SpaceX](cases/43-spacex.md) · 2010 Falcon 9；2015 一级回收
 
@@ -1192,7 +1204,7 @@
 
 **最近核实的经营节点：** 2026-06-12以SPCX挂牌；2026 Q3正式披露总营收146亿美元（+161%），净利44亿美元。 [来源](https://www.sec.gov/Archives/edgar/data/1181412/000162828026066482/spaceexplorationtechnologi.htm) · [经营资料](history/civilization/current-business.md#current-43-spacex)
 
-[关键商业决策](history/civilization/deep/decisions.md#decision-43-spacex) · [看企业图解](visuals/43-spacex.svg) · [完整故事](cases/43-spacex.md) · [重量级产品](products/43-spacex.md) · [员工文化](culture/43-spacex.md) · [中美薪酬与晋升](compensation/43-spacex.md)
+[关键商业决策](history/civilization/deep/decisions.md#decision-43-spacex) · [文明因果卡](history/civilization/deep/journey-cards.md#journey-43-spacex) · [看企业图解](visuals/43-spacex.svg) · [完整故事](cases/43-spacex.md) · [重量级产品](products/43-spacex.md) · [员工文化](culture/43-spacex.md) · [中美薪酬与晋升](compensation/43-spacex.md)
 
 ## 07 生命健康与生物技术
 
@@ -1224,7 +1236,7 @@
 
 **最近核实的经营节点：** 2026 Q3营收166亿美元；新上市及收购产品贡献38亿美元，按运营口径增长32%。 [来源](https://www.pfizer.com/news/articles/pfizer_s_third_quarter_results_reflect_confidence_and_momentum) · [经营资料](history/civilization/current-business.md#current-pfizer)
 
-[关键商业决策](history/civilization/deep/decisions.md#decision-pfizer) · [看企业图解](history/civilization/companies/pfizer.svg) · [完整故事](history/civilization/companies/pfizer.md) · [重量级产品](history/civilization/companies/pfizer-products.md) · [员工文化](history/civilization/companies/pfizer.md#culture) · [中美薪酬与晋升](history/civilization/companies/pfizer.md#pay)
+[关键商业决策](history/civilization/deep/decisions.md#decision-pfizer) · [文明因果卡](history/civilization/deep/journey-cards.md#journey-pfizer) · [看企业图解](history/civilization/companies/pfizer.svg) · [完整故事](history/civilization/companies/pfizer.md) · [重量级产品](history/civilization/companies/pfizer-products.md) · [员工文化](history/civilization/companies/pfizer.md#culture) · [中美薪酬与晋升](history/civilization/companies/pfizer.md#pay)
 
 ### 42. [默沙东 Merck & Co.](history/civilization/companies/merck.md) · 从化学品走向疫苗及创新药
 
@@ -1250,7 +1262,7 @@
 
 **最近核实的经营节点：** 2026 Q3全球销售181亿美元，同比增长5%；Keytruda/Qlex合计86.01亿；动物健康17亿美元。 [来源](https://www.sec.gov/Archives/edgar/data/310158/000110465926119825/tm2628203d1_ex99-1.htm) · [经营资料](history/civilization/current-business.md#current-merck)
 
-[关键商业决策](history/civilization/deep/decisions.md#decision-merck) · [看企业图解](history/civilization/companies/merck.svg) · [完整故事](history/civilization/companies/merck.md) · [重量级产品](history/civilization/companies/merck-products.md) · [员工文化](history/civilization/companies/merck.md#culture) · [中美薪酬与晋升](history/civilization/companies/merck.md#pay)
+[关键商业决策](history/civilization/deep/decisions.md#decision-merck) · [文明因果卡](history/civilization/deep/journey-cards.md#journey-merck) · [看企业图解](history/civilization/companies/merck.svg) · [完整故事](history/civilization/companies/merck.md) · [重量级产品](history/civilization/companies/merck-products.md) · [员工文化](history/civilization/companies/merck.md#culture) · [中美薪酬与晋升](history/civilization/companies/merck.md#pay)
 
 ### 43. [罗氏 Roche（含Genentech）](history/civilization/companies/roche.md) · 1976 重组DNA商业化；1998 Herceptin
 
@@ -1276,7 +1288,7 @@
 
 **最近核实的经营节点：** 截至2026年9月十个月销售464.93亿瑞郎；药品362.12亿（77.9%），诊断102.81亿（22.1%）。 [来源](https://www.roche.com/investors/updates/inv-update-2026-10-22) · [经营资料](history/civilization/current-business.md#current-roche)
 
-[关键商业决策](history/civilization/deep/decisions.md#decision-roche) · [看企业图解](history/civilization/companies/roche.svg) · [完整故事](history/civilization/companies/roche.md) · [重量级产品](history/civilization/companies/roche-products.md) · [员工文化](history/civilization/companies/roche.md#culture) · [中美薪酬与晋升](history/civilization/companies/roche.md#pay)
+[关键商业决策](history/civilization/deep/decisions.md#decision-roche) · [文明因果卡](history/civilization/deep/journey-cards.md#journey-roche) · [看企业图解](history/civilization/companies/roche.svg) · [完整故事](history/civilization/companies/roche.md) · [重量级产品](history/civilization/companies/roche-products.md) · [员工文化](history/civilization/companies/roche.md#culture) · [中美薪酬与晋升](history/civilization/companies/roche.md#pay)
 
 ### 44. [诺华 Novartis](history/civilization/companies/novartis.md) · 2001 Gleevec；2017 Kymriah
 
@@ -1302,7 +1314,7 @@
 
 **最近核实的经营节点：** 2026 Q3净销售145.22亿美元（+4%）；GAAP/IFRS营业利润18.43亿，核心营业利润60.36亿，口径不同。 [来源](https://www.novartis.com/investors/financial-data/quarterly-results) · [经营资料](history/civilization/current-business.md#current-novartis)
 
-[关键商业决策](history/civilization/deep/decisions.md#decision-novartis) · [看企业图解](history/civilization/companies/novartis.svg) · [完整故事](history/civilization/companies/novartis.md) · [重量级产品](history/civilization/companies/novartis-products.md) · [员工文化](history/civilization/companies/novartis.md#culture) · [中美薪酬与晋升](history/civilization/companies/novartis.md#pay)
+[关键商业决策](history/civilization/deep/decisions.md#decision-novartis) · [文明因果卡](history/civilization/deep/journey-cards.md#journey-novartis) · [看企业图解](history/civilization/companies/novartis.svg) · [完整故事](history/civilization/companies/novartis.md) · [重量级产品](history/civilization/companies/novartis-products.md) · [员工文化](history/civilization/companies/novartis.md#culture) · [中美薪酬与晋升](history/civilization/companies/novartis.md#pay)
 
 ### 45. [礼来 Eli Lilly](history/civilization/companies/lilly.md) · 1923 胰岛素商业供给
 
@@ -1328,7 +1340,7 @@
 
 **最近核实的经营节点：** 2026 Q3营收243.97亿美元（+39%），Mounjaro 107.23亿，Zepbound 53.52亿；两品牌同活性成分、非同适应证。 [来源](https://investor.lilly.com/static-files/f5a89e04-cf8b-4d6f-838d-5d57521004d0#page=10) · [经营资料](history/civilization/current-business.md#current-lilly)
 
-[关键商业决策](history/civilization/deep/decisions.md#decision-lilly) · [看企业图解](history/civilization/companies/lilly.svg) · [完整故事](history/civilization/companies/lilly.md) · [重量级产品](history/civilization/companies/lilly-products.md) · [员工文化](history/civilization/companies/lilly.md#culture) · [中美薪酬与晋升](history/civilization/companies/lilly.md#pay)
+[关键商业决策](history/civilization/deep/decisions.md#decision-lilly) · [文明因果卡](history/civilization/deep/journey-cards.md#journey-lilly) · [看企业图解](history/civilization/companies/lilly.svg) · [完整故事](history/civilization/companies/lilly.md) · [重量级产品](history/civilization/companies/lilly-products.md) · [员工文化](history/civilization/companies/lilly.md#culture) · [中美薪酬与晋升](history/civilization/companies/lilly.md#pay)
 
 ### 46. [因美纳 Illumina](history/civilization/companies/illumina.md) · 2007 测序平台商业化
 
@@ -1354,7 +1366,7 @@
 
 **最近核实的经营节点：** 2026 Q3公司报告营收11.3亿美元（+4.2%），GAAP营业利润率27.0%，NovaSeq X部署为驱动之一。 [来源](https://investor.illumina.com/static-files/190910e3-0e68-493e-b78d-bb59549a1bd0#page=7) · [经营资料](history/civilization/current-business.md#current-illumina)
 
-[关键商业决策](history/civilization/deep/decisions.md#decision-illumina) · [看企业图解](history/civilization/companies/illumina.svg) · [完整故事](history/civilization/companies/illumina.md) · [重量级产品](history/civilization/companies/illumina-products.md) · [员工文化](history/civilization/companies/illumina.md#culture) · [中美薪酬与晋升](history/civilization/companies/illumina.md#pay)
+[关键商业决策](history/civilization/deep/decisions.md#decision-illumina) · [文明因果卡](history/civilization/deep/journey-cards.md#journey-illumina) · [看企业图解](history/civilization/companies/illumina.svg) · [完整故事](history/civilization/companies/illumina.md) · [重量级产品](history/civilization/companies/illumina-products.md) · [员工文化](history/civilization/companies/illumina.md#culture) · [中美薪酬与晋升](history/civilization/companies/illumina.md#pay)
 
 ### 47. [CRISPR Therapeutics](history/civilization/companies/crispr.md) · 2023 Casgevy 首次FDA批准
 
@@ -1380,7 +1392,7 @@
 
 **最近核实的经营节点：** 2026 Q3公司总营收1266.9万美元、营业亏损1.30045亿美元；Casgevy合作产品销售9900万美元（不等于CRISPR自身收入）。 [来源](https://ir.crisprtx.com/static-files/8e207f1f-005f-4bcf-8080-751bfcb80349#page=10) · [经营资料](history/civilization/current-business.md#current-crispr)
 
-[关键商业决策](history/civilization/deep/decisions.md#decision-crispr) · [看企业图解](history/civilization/companies/crispr.svg) · [完整故事](history/civilization/companies/crispr.md) · [重量级产品](history/civilization/companies/crispr-products.md) · [员工文化](history/civilization/companies/crispr.md#culture) · [中美薪酬与晋升](history/civilization/companies/crispr.md#pay)
+[关键商业决策](history/civilization/deep/decisions.md#decision-crispr) · [文明因果卡](history/civilization/deep/journey-cards.md#journey-crispr) · [看企业图解](history/civilization/companies/crispr.svg) · [完整故事](history/civilization/companies/crispr.md) · [重量级产品](history/civilization/companies/crispr-products.md) · [员工文化](history/civilization/companies/crispr.md#culture) · [中美薪酬与晋升](history/civilization/companies/crispr.md#pay)
 
 ### 48. [BioNTech](history/civilization/companies/biontech.md) · 2020-21 mRNA疫苗
 
@@ -1406,7 +1418,7 @@
 
 **最近核实的经营节点：** 2026 Q3 IFRS收入12.892亿欧元、净利1.845亿；2026年前9个月净亏损11.682亿欧元。 [来源](https://www.biontech.com/int/en/home/mediaroom/news/press-releases/2026/11/BioNTech-Announces-Third-Quarter-2026-Financial-Results-and-Corporate-Update.html) · [经营资料](history/civilization/current-business.md#current-biontech)
 
-[关键商业决策](history/civilization/deep/decisions.md#decision-biontech) · [看企业图解](history/civilization/companies/biontech.svg) · [完整故事](history/civilization/companies/biontech.md) · [重量级产品](history/civilization/companies/biontech-products.md) · [员工文化](history/civilization/companies/biontech.md#culture) · [中美薪酬与晋升](history/civilization/companies/biontech.md#pay)
+[关键商业决策](history/civilization/deep/decisions.md#decision-biontech) · [文明因果卡](history/civilization/deep/journey-cards.md#journey-biontech) · [看企业图解](history/civilization/companies/biontech.svg) · [完整故事](history/civilization/companies/biontech.md) · [重量级产品](history/civilization/companies/biontech-products.md) · [员工文化](history/civilization/companies/biontech.md#culture) · [中美薪酬与晋升](history/civilization/companies/biontech.md#pay)
 
 ### 49. [美敦力 Medtronic](history/civilization/companies/medtronic.md) · 1957 电池供电起搏器
 
@@ -1432,7 +1444,7 @@
 
 **最近核实的经营节点：** FY2027 Q2截至2026-10-30营收94亿美元，同比增长4.5%（报告口径）。 [来源](https://news.medtronic.com/2026-11-24-Medtronic-reports-second-quarter-fiscal-2027-results-performance-reflects-consistent-execution-across-the-portfolio) · [经营资料](history/civilization/current-business.md#current-medtronic)
 
-[关键商业决策](history/civilization/deep/decisions.md#decision-medtronic) · [看企业图解](history/civilization/companies/medtronic.svg) · [完整故事](history/civilization/companies/medtronic.md) · [重量级产品](history/civilization/companies/medtronic-products.md) · [员工文化](history/civilization/companies/medtronic.md#culture) · [中美薪酬与晋升](history/civilization/companies/medtronic.md#pay)
+[关键商业决策](history/civilization/deep/decisions.md#decision-medtronic) · [文明因果卡](history/civilization/deep/journey-cards.md#journey-medtronic) · [看企业图解](history/civilization/companies/medtronic.svg) · [完整故事](history/civilization/companies/medtronic.md) · [重量级产品](history/civilization/companies/medtronic-products.md) · [员工文化](history/civilization/companies/medtronic.md#culture) · [中美薪酬与晋升](history/civilization/companies/medtronic.md#pay)
 
 ### 50. [赛默飞 Thermo Fisher](history/civilization/companies/thermofisher.md) · 2006 科研仪器与耗材平台
 
@@ -1458,7 +1470,7 @@
 
 **最近核实的经营节点：** 2026 Q3截至2026-09-26营收121.4亿美元（+9%，有机增长6%），GAAP稀释EPS 4.64美元。 [来源](https://ir.thermofisher.com/investors/news-events/news/news-details/2026/Thermo-Fisher-Scientific-Reports-Third-Quarter-2026-Results/) · [经营资料](history/civilization/current-business.md#current-thermofisher)
 
-[关键商业决策](history/civilization/deep/decisions.md#decision-thermofisher) · [看企业图解](history/civilization/companies/thermofisher.svg) · [完整故事](history/civilization/companies/thermofisher.md) · [重量级产品](history/civilization/companies/thermofisher-products.md) · [员工文化](history/civilization/companies/thermofisher.md#culture) · [中美薪酬与晋升](history/civilization/companies/thermofisher.md#pay)
+[关键商业决策](history/civilization/deep/decisions.md#decision-thermofisher) · [文明因果卡](history/civilization/deep/journey-cards.md#journey-thermofisher) · [看企业图解](history/civilization/companies/thermofisher.svg) · [完整故事](history/civilization/companies/thermofisher.md) · [重量级产品](history/civilization/companies/thermofisher-products.md) · [员工文化](history/civilization/companies/thermofisher.md#culture) · [中美薪酬与晋升](history/civilization/companies/thermofisher.md#pay)
 
 ## 读懂 50 家之后，试着回答三个问题
 

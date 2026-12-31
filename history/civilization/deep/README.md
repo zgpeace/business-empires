@@ -40,3 +40,8 @@
 - [一款新药，为什么需要整个生态？](atlas-medical-ecosystem.svg)
 - [看不见的实体产业：出行、能源和早餐](atlas-physical-ecosystem.svg)
 - [历史影响力：全球真实指标](atlas-impact.svg)
+
+
+## V3.2：从图谱到完整历史旅程
+
+[五个历史阶段](journey.md) · [50张因果卡](journey-cards.md) · [12个新增案例](journey-decisions.md) · [两张系统图与三个实验](journey-mechanisms.md) · [六项事实指标](journey-impact.md)。[打开可筛选的历史旅程](https://zgpeace.github.io/business-empires/#journey)。

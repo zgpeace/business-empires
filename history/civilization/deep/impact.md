@@ -136,3 +136,8 @@ GPU并行计算与语言模型协作；要核验、保护隐私和控制成本�
 - 信息：延迟、带宽、可靠性、隐私、信息质量；不能用token数量当作知识或正确率。
 
 [WHO关于疫苗历史的资料](https://www.who.int/news-room/spotlight/history-of-vaccination/history-of-polio-vaccination) · [美国国家人类基因组研究所：基因组计划](https://www.genome.gov/about-genomics/educational-resources/fact-sheets/human-genome-project)
+
+
+## V3.2 进阶：补充六项世界社会成果与代价
+
+[继续阅读历史旅程进阶内容](journey-impact.md) · [全部50张因果卡](journey-cards.md)。

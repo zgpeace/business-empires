@@ -382,3 +382,32 @@ for g in atlas["figures"]:
     assert (root/g["path"]).is_file()
 assert len(atlas["quiz"])==5
 print("PASS: six new atlas diagrams, 19 scoped relationships, ten researched cases, 50 inquiry labs, four societal metrics")
+
+# V3.2: each curated company must have exactly one historical anchor, social and ecosystem layer.
+journey=json.loads((root/"history/civilization/deep/journey.json").read_text())
+assert len(journey["eras"])==5 and len(journey["cards"])==50
+assert {r["slug"] for r in journey["cards"]}==slugs
+assert len({r["slug"] for r in journey["cards"]})==50
+era_ids={e["id"] for e in journey["eras"]}
+for c in journey["cards"]:
+    assert c["era"] in era_ids and c["peer"] in slugs and c["peer"]!=c["slug"]
+    assert c["source"].startswith("https://") and (root/c["path"]).is_file()
+    assert all(c[k] for k in ("problem","bridge","role","impact","boundary","compare","milestone","stamp"))
+    assert f'<a name="journey-{c["slug"]}"></a>' in (root/"history/civilization/deep/journey-cards.md").read_text()
+assert len(journey["cases"])==12 and len({c["slug"] for c in journey["cases"]})==12
+assert all(c["source"].startswith("https://") and c["slug"] in slugs for c in journey["cases"])
+assert len(journey["outcomes"])==6 and all(m["source"].startswith("https://") and set(m["related"])<=slugs for m in journey["outcomes"])
+assert len(journey["figures"])==8
+for g in journey["figures"]:
+    x=ElementTree.parse(root/g["src"]).getroot()
+    assert x.get("viewBox") and x.find("s:title",ns) is not None and x.find("s:desc",ns) is not None
+    assert (root/g["path"]).is_file()
+for s in journey["sims"]:
+    assert len(s["steps"])==4 and all(n>0 and slug in slugs for _,n,slug in s["steps"])
+assert len(journey["sims"])==3
+print("PASS: 5 history eras, 50 unique civilization cause cards, 8 original diagrams, 12 more turning points, 6 sourced social metrics and 3 teaching simulations")
+
+assert len(journey["relations"])==8
+for r in journey["relations"]:
+    assert r["a"] in slugs and r["b"] in slugs and r["source"].startswith("https://")
+assert home.count("[文明因果卡](history/civilization/deep/journey-cards.md#journey-")==50

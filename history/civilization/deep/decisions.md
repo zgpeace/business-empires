@@ -1323,3 +1323,8 @@
 - **标准石油**：降低炼油成本与垄断争议可以同时成立；拆分后不能以继承企业营收反推原公司规模。
 - **隆基**：即便新组件效率有提升，2026第三季度仍发生公司层面的亏损。技术领先、市场份额、现金与利润不是同一件事。 [财报](https://static.longi.com/LON_Gi_Third_Quarter_Report_2026_7a5c048af1.pdf#page=2)
 - **BioNTech**：mRNA疫苗验证了某个产品路径，2026一项个体化癌症试验终止并不说明所有研究终止，也不证明疫苗技术必然能成功迁移到癌症。 [公司更新](https://www.biontech.com/us/en/home/mediaroom/news/statements/2026/08/BioNTech-Provides-Update-on-Phase-2-Clinical-Trial-of-Autogene-Cevumeran-in-Resected-Colorectal-Cancer.html)
+
+
+## V3.2 进阶：十二个真实决策转折与纠偏故事
+
+[继续阅读历史旅程进阶内容](journey-decisions.md) · [全部50张因果卡](journey-cards.md)。
