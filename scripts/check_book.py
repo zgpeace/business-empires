@@ -306,3 +306,18 @@ for lesson in lessons:
     assert "小实验" in md and "参考答案" in md and "查证与继续阅读" in md
     ElementTree.parse(root/lesson["diagram"])
 print("PASS: five visual beginner lessons linked with explanations, exercises and answers")
+
+# Founding-person coverage: full bilingual corporate names and cited biographical stories.
+assert home.count("**英文名：**") == home.count("**创始人及关键人物：**") == 50
+for c in selected:
+    p=c["people"]
+    assert all(p.get(k) for k in ("english","origin","founders","bio","story","lesson","path","source")), c
+    file,anchor=p["path"].split("#",1)
+    assert f'<a name="{anchor}"></a>' in (root/file).read_text(), p
+    assert f"]({p['path']})" in home and p["source"].startswith("https://")
+    if "quote" in p:
+        assert all(p["quote"].get(k) for k in ("who","text","translation","note","url")), p
+        assert p["quote"]["url"].startswith("https://")
+assert sum("quote" in c["people"] for c in selected)==curated["founderOverview"]["quoteCount"]==21
+ElementTree.parse(root/curated["founderOverview"]["diagram"])
+print("PASS: 50 bilingual company and founder profiles; 21 cited remarks or statements")

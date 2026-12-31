@@ -18,7 +18,18 @@
           "path": "cases/60-boulton-watt.md",
           "diagram": "visuals/60-boulton-watt.svg",
           "products": "products/60-boulton-watt.md",
-          "extra": false
+          "extra": false,
+          "people": {
+            "english": "Boulton & Watt",
+            "origin": "1775，英国伯明翰；合伙企业",
+            "founders": "马修·博尔顿 Matthew Boulton（1728–1809）；詹姆斯·瓦特 James Watt（1736–1819）",
+            "bio": "博尔顿早年进入父亲的金属制品生意，积累工厂、资金和销售经验；瓦特是受过技艺训练的仪器制造工，在格拉斯哥大学修理仪器时研究蒸汽机。",
+            "story": "瓦特想到用单独的冷凝室减少热量浪费，却缺少产业化资源。博尔顿组织制造、投资及销售，两人让改良蒸汽机进入矿山和工厂。",
+            "lesson": "伟大发明需要商业化伙伴：技术、资本、工艺和售后缺一不可。",
+            "source": "https://collection.sciencemuseumgroup.org.uk/people/ap24713/boulton-matthew",
+            "source2": "https://collection.sciencemuseumgroup.org.uk/people/cp1232/boulton-watt-company",
+            "path": "history/civilization/founders-foundation.md#bio-60-boulton-watt"
+          }
         },
         {
           "slug": "80-arkwright",
@@ -32,7 +43,17 @@
           "path": "cases/80-arkwright.md",
           "diagram": "visuals/80-arkwright.svg",
           "products": "products/80-arkwright.md",
-          "extra": false
+          "extra": false,
+          "people": {
+            "english": "Richard Arkwright's Cromford Mill / Factory System",
+            "origin": "1771，英国克罗姆福德；历史工厂体系",
+            "founders": "理查德·阿克莱特 Richard Arkwright（1732–1792）；合作伙伴 Jedediah Strutt、Samuel Need 等",
+            "bio": "阿克莱特做过理发师、假发商，以营销和实际经营经验进入纺纱机械领域，并与机械师、投资伙伴合作。",
+            "story": "他没有满足于售卖单台纺纱机，而是把水力、机器、工人集中进工厂，形成稳定产量。工人的艰苦条件和专利争议也是这个故事的一部分。",
+            "lesson": "工作流程的重组有时比单一机器更具影响力。",
+            "source": "https://www.derwentvalleymills.org/discover/derwent-valley-mills-history/derwent-valley-mills-key-figures/key-figures-richard-arkwright-1732-92/",
+            "path": "history/civilization/founders-foundation.md#bio-80-arkwright"
+          }
         },
         {
           "slug": "56-standard-oil",
@@ -46,7 +67,18 @@
           "path": "cases/56-standard-oil.md",
           "diagram": "visuals/56-standard-oil.svg",
           "products": "products/56-standard-oil.md",
-          "extra": false
+          "extra": false,
+          "people": {
+            "english": "Standard Oil Company",
+            "origin": "1870，美国俄亥俄州克利夫兰；1911 依法拆分",
+            "founders": "约翰·D·洛克菲勒 John D. Rockefeller（1839–1937）；William Rockefeller、Henry Flagler、Samuel Andrews、Stephen Harkness、Oliver B. Jennings（共同组建者）",
+            "bio": "约翰早年在商行记账，1859 年与伙伴经营商品贸易，随后进入炼油。弗拉格勒擅长融资、谈判与扩展渠道，安德鲁斯具备炼油技术经验。",
+            "story": "在石油发现潮中，洛克菲勒把主要精力放在加工、运输和销售，而不只是开采赌新油井；规模提高效率，也形成集中控制与反垄断争议。",
+            "lesson": "降低成本与控制市场是两回事；持久的商业价值需要公平竞争规则。",
+            "source": "https://rockarch.org/resources/about-the-rockefellers/john-d-rockefeller-sr/",
+            "source2": "https://www.pbs.org/wgbh/americanexperience/features/rockefellers-john/",
+            "path": "history/civilization/founders-foundation.md#bio-56-standard-oil"
+          }
         },
         {
           "slug": "64-us-steel",
@@ -60,7 +92,24 @@
           "path": "cases/64-us-steel.md",
           "diagram": "visuals/64-us-steel.svg",
           "products": "products/64-us-steel.md",
-          "extra": false
+          "extra": false,
+          "people": {
+            "english": "Carnegie Steel Company / United States Steel Corporation",
+            "origin": "1892 卡内基钢铁；1901 美国钢铁成立于美国",
+            "founders": "安德鲁·卡内基 Andrew Carnegie（1835–1919，前身企业）；J. P. Morgan（1837–1913）及 Elbert H. Gary（1846–1927，组建集团）",
+            "bio": "卡内基从苏格兰移民美国，少年从事纺织厂和电报工作，后进入铁路与钢铁投资。摩根是金融家，加里负责工业企业管理与合并。",
+            "story": "1901 年摩根和加里组织收购卡内基钢铁等企业组成 U.S. Steel。卡内基不是新公司的长期经营者；他的事业有规模化成就，也有劳资冲突。",
+            "lesson": "真正的工业能力不只是资本并购，还需要材料、运输、工人和管理。",
+            "source": "https://www.ussteel.com/about-us/history",
+            "path": "history/civilization/founders-foundation.md#bio-64-us-steel",
+            "quote": {
+              "who": "Andrew Carnegie｜1889《The Gospel of Wealth》",
+              "text": "The man who dies thus rich dies disgraced.",
+              "translation": "一个人若死时仍囤积本可用于公共利益的巨额财富，便是可耻的。",
+              "note": "原文讨论财富的社会责任，不代表其钢铁企业的劳动实践没有争议。",
+              "url": "https://media.carnegie.org/filer_public/ab/c9/abc9fb4b-dc86-4ce8-ae31-a983b9a326ed/ccny_essay_1889_thegospelofwealth.pdf#page=10"
+            }
+          }
         },
         {
           "slug": "58-general-electric",
@@ -74,7 +123,17 @@
           "path": "cases/58-general-electric.md",
           "diagram": "visuals/58-general-electric.svg",
           "products": "products/58-general-electric.md",
-          "extra": false
+          "extra": false,
+          "people": {
+            "english": "General Electric Company (GE)",
+            "origin": "1892，美国；Edison General Electric 与 Thomson-Houston 合并",
+            "founders": "托马斯·爱迪生 Thomas Edison（1847–1931，重要前身创办者）；Elihu Thomson、Edwin Houston（另一前身）；Charles A. Coffin（首任总裁）",
+            "bio": "爱迪生从电报员走向发明与实验室经营；汤姆森、休斯敦推动电气技术，科芬负责企业扩张和整合。",
+            "story": "电灯需要发电机、线路、设备和供电系统。1892 年通过企业合并把两条电气产业路线连接成 GE；不能简单把全部归为爱迪生一人创建。",
+            "lesson": "让一项发明真正普及，往往需要一整套配套设施。",
+            "source": "https://www.ge.com/history-ge",
+            "path": "history/civilization/founders-foundation.md#bio-58-general-electric"
+          }
         },
         {
           "slug": "62-siemens",
@@ -88,7 +147,24 @@
           "path": "cases/62-siemens.md",
           "diagram": "visuals/62-siemens.svg",
           "products": "products/62-siemens.md",
-          "extra": false
+          "extra": false,
+          "people": {
+            "english": "Siemens AG (Telegraphen-Bauanstalt von Siemens & Halske)",
+            "origin": "1847，德国柏林",
+            "founders": "维尔纳·冯·西门子 Werner von Siemens（1816–1892）；约翰·格奥尔格·哈尔斯克 Johann Georg Halske（1814–1890）",
+            "bio": "西门子在普鲁士军队接受技术训练并研究电气；哈尔斯克是精密机械师，擅长把设计变成可靠装置。",
+            "story": "两人从指针电报切入。工程设计与精密加工结合，让通讯设备可以重复制造，后来业务延伸至电力和工业控制。",
+            "lesson": "好的工程创业是原理、制造和现场需求的交会。",
+            "source": "https://www.siemens.com/en-us/company/history-heritage/personalities/",
+            "path": "history/civilization/founders-foundation.md#bio-62-siemens",
+            "quote": {
+              "who": "Werner von Siemens｜公司2003年责任报告转引",
+              "text": "I will not sell the future for a quick profit.",
+              "translation": "我不会为了快速获利而出卖未来。",
+              "note": "公司档案转引；不是逐字校验过的原始德语手稿。",
+              "url": "https://www.siemens.com/investor/pool/en/investor_relations/downloadcenter/CR-Report_2003_en.pdf#page=15"
+            }
+          }
         },
         {
           "slug": "59-ford",
@@ -102,7 +178,24 @@
           "path": "cases/59-ford.md",
           "diagram": "visuals/59-ford.svg",
           "products": "products/59-ford.md",
-          "extra": false
+          "extra": false,
+          "people": {
+            "english": "Ford Motor Company",
+            "origin": "1903，美国密歇根州底特律",
+            "founders": "亨利·福特 Henry Ford（1863–1947）；亚历山大·马尔科姆森 Alexander Malcomson 等创办期投资伙伴",
+            "bio": "福特生于农场，做过机修学徒，进入爱迪生照明公司任工程师，1896 年完成 Quadricycle 四轮试验车；此前办汽车公司的尝试并不成功。",
+            "story": "他把工程实验和大众买得起汽车的需求结合，1908 年 Model T、1913 年移动装配线扩大产量。团队、工人和之前各行业的生产技术均有贡献。",
+            "lesson": "不要只造出第一台产品，还要让普通人能买得起。",
+            "source": "https://www.thehenryford.org/collections/explore/sets/detail/henry-fords-first-car",
+            "path": "history/civilization/founders-foundation.md#bio-59-ford",
+            "quote": {
+              "who": "Henry Ford｜1923年4月1日 Ford News",
+              "text": "Thinking calls for facts; facts are found by digging.",
+              "translation": "思考需要事实，事实要靠深入探究来发现。",
+              "note": "由 The Henry Ford 研究中心整理，节录。",
+              "url": "https://findingaids.thehenryford.org/xtf/data/pdf/RC_HenryFordQuotes.pdf#page=11"
+            }
+          }
         },
         {
           "slug": "67-toyota",
@@ -116,7 +209,24 @@
           "path": "cases/67-toyota.md",
           "diagram": "visuals/67-toyota.svg",
           "products": "products/67-toyota.md",
-          "extra": false
+          "extra": false,
+          "people": {
+            "english": "Toyota Motor Corporation",
+            "origin": "1937，日本；来自丰田自动织机的汽车部门",
+            "founders": "丰田喜一郎 Kiichiro Toyoda（1894–1952）；父亲丰田佐吉 Sakichi Toyoda（1867–1930，纺织机械事业奠基人）；大野耐一 Taiichi Ohno（生产体系推动者）",
+            "bio": "喜一郎在东京帝国大学学习机械工程，曾参与自动织机事业，逐步主持汽车研制；佐吉长期研究织机，后来的大野耐一等把生产原则落实到汽车工厂。",
+            "story": "当资源有限时，喜一郎主张生产与需求同步。丰田后来通过准时生产与发现异常及时处理，逐步形成精益生产方法。",
+            "lesson": "先问顾客需要什么，再决定什么时候生产多少。",
+            "source": "https://www.toyota-global.com/company/history_of_toyota/75years/data/automotive_business/production/system/change.html",
+            "path": "history/civilization/founders-foundation.md#bio-67-toyota",
+            "quote": {
+              "who": "Kiichiro Toyoda｜丰田75年史所载生产理念，引自英文译文",
+              "text": "There is no waste and there is no excess.",
+              "translation": "不要浪费，也不要过剩。",
+              "note": "是准时生产概念的一部分；不能理解为没有安全库存。",
+              "url": "https://www.toyota-global.com/company/history_of_toyota/75years/text/taking_on_the_automotive_business/chapter2/section4/item5.html"
+            }
+          }
         },
         {
           "slug": "82-john-deere",
@@ -130,7 +240,24 @@
           "path": "cases/82-john-deere.md",
           "diagram": "visuals/82-john-deere.svg",
           "products": "products/82-john-deere.md",
-          "extra": false
+          "extra": false,
+          "people": {
+            "english": "Deere & Company (John Deere)",
+            "origin": "1837，美国伊利诺伊州格兰德迪图尔的农具事业",
+            "founders": "约翰·迪尔 John Deere（1804–1886）",
+            "bio": "迪尔原是铁匠，在美国中西部工作时观察到当地黏重土壤容易附着普通犁；对金属加工的经验帮助他改良农具。",
+            "story": "他制作抛光钢犁，减少土壤黏附带来的麻烦，并把工具由逐个定制发展为面向农民的生产。",
+            "lesson": "从客户每天遇到的小痛点出发，可能诞生影响整个行业的公司。",
+            "source": "https://www.deere.com/en-us/our-company/explore-john-deere/history-heritage",
+            "path": "history/civilization/founders-foundation.md#bio-82-john-deere",
+            "quote": {
+              "who": "John Deere｜公司产品档案转引",
+              "text": "I will never put my name to a product that does not have in it the best that is in me.",
+              "translation": "我绝不在没有倾注自己最佳能力的产品上署名。",
+              "note": "公司后世宣传资料转引，不是手稿原件。",
+              "url": "https://www.deere.com/assets/pdfs/region-1/products/lawn-tractors/riding_lawn_equipment_brochure.pdf#page=18"
+            }
+          }
         }
       ]
     },
@@ -152,7 +279,25 @@
           "path": "cases/195-hughes.md",
           "diagram": "visuals/195-hughes.svg",
           "products": "products/195-hughes.md",
-          "extra": false
+          "extra": false,
+          "people": {
+            "english": "Hughes Aircraft Company / Hughes Research Laboratories",
+            "origin": "1932，美国；飞机事业；实验室研究是后续阶段",
+            "founders": "霍华德·休斯 Howard Hughes（1905–1976，飞机事业创办者）；西奥多·梅曼 Theodore H. Maiman（1927–2007，激光发明者，不是公司创始人）",
+            "bio": "休斯继承家族工业资产，投身飞机工程及企业投资；梅曼学习工程物理、电气工程与物理，获斯坦福博士，进入 Hughes Research Laboratories 从事研究。",
+            "story": "1960 年梅曼以红宝石验证首个可工作的激光器。公司和科研团队的角色不同；休斯后来也经历业务拆分，激光应用广泛来自全球研究者。",
+            "lesson": "允许研究者验证不成熟但可能重要的技术问题。",
+            "source": "https://www.hrl.com/about/laser",
+            "source2": "https://special.library.unlv.edu/ark%3A/62930/f12615",
+            "path": "history/civilization/founders-light.md#bio-195-hughes",
+            "quote": {
+              "who": "Theodore H. Maiman｜1960年7月7日纽约发布会",
+              "text": "man has succeeded in achieving a goal that scientists have sought for many years.",
+              "translation": "人类终于实现了科学家多年来追求的目标。",
+              "note": "关于激光实验成功的节录。梅曼是研究者，不是休斯公司的创办人。",
+              "url": "https://hrl.com/about/laser/1960-Delmonico-Speech.pdf#page=1"
+            }
+          }
         },
         {
           "slug": "corning",
@@ -166,7 +311,17 @@
           "path": "history/civilization/corning.md",
           "diagram": "history/civilization/corning.svg",
           "products": "",
-          "extra": true
+          "extra": true,
+          "people": {
+            "english": "Corning Incorporated",
+            "origin": "1851，美国麻萨诸塞州事业起点；1868 迁往纽约州康宁",
+            "founders": "阿莫里·霍顿 Amory Houghton Sr.（1813–1882，玻璃事业奠基人）；霍顿家族；Robert Maurer、Donald Keck、Peter Schultz（低损耗光纤研究团队）",
+            "bio": "霍顿由商业经营进入玻璃制造，1864 年与家人取得 Brooklyn Flint Glass Works；后迁至燃料、运输条件较合适的康宁。",
+            "story": "1970 年，研究团队把光在玻璃中的损耗降到通信可用目标以下。商业玻璃企业因此参与奠定高速网络的物理基础。",
+            "lesson": "持续积累材料和生产知识，才能发现原产品之外的新用途。",
+            "source": "https://libguides.cmog.org/corning_incorporated/houghton",
+            "path": "history/civilization/founders-light.md#bio-corning"
+          }
         },
         {
           "slug": "trumpf",
@@ -180,7 +335,17 @@
           "path": "history/civilization/trumpf.md",
           "diagram": "history/civilization/trumpf.svg",
           "products": "",
-          "extra": true
+          "extra": true,
+          "people": {
+            "english": "TRUMPF SE + Co. KG",
+            "origin": "1923，德国斯图加特",
+            "founders": "克里斯蒂安·通快 Christian Trumpf 与两位合作伙伴（收购 Julius Geiger 机械工场）；Berthold Leibinger（后续关键工程与经营领导者）",
+            "bio": "通快早期经营柔性轴和可装配机械工具；后续由工程团队发展数控机床、激光加工与自研光源。",
+            "story": "1985 年企业推出自研 CO₂ 激光器，后参与 EUV 光源供应链。该成果是长期迭代及合作，而非1923年创始人发明了激光。",
+            "lesson": "先理解工厂的加工问题，再选择并掌握关键工具技术。",
+            "source": "https://www.trumpf.com/en_US/company/history/1923-1933/",
+            "path": "history/civilization/founders-light.md#bio-trumpf"
+          }
         },
         {
           "slug": "98-xerox",
@@ -194,7 +359,18 @@
           "path": "cases/98-xerox.md",
           "diagram": "visuals/98-xerox.svg",
           "products": "products/98-xerox.md",
-          "extra": false
+          "extra": false,
+          "people": {
+            "english": "Xerox Corporation (formerly The Haloid Company)",
+            "origin": "1906，美国罗切斯特；1961 更名 Xerox",
+            "founders": "George C. Seager（Haloid 1906 年前身创办人）；约瑟夫·C·威尔逊 Joseph C. Wilson（1909–1971，重塑为 Xerox 的经营者）；切斯特·卡尔森 Chester Carlson（1906–1968，静电复印发明者）",
+            "bio": "前身 Haloid 经营摄影纸，早期创办人 Seager 的个人履历尚未核实完整；Wilson 在 Rochester 和 Harvard 商学院学习，毕业后加入父亲经营的 Haloid；Carlson 受复制文件不便启发研究静电成像。",
+            "story": "卡尔森的发明需要可规模生产的设备，Haloid/Wilson 承担了技术转化风险；1959 年推出 Xerox 914，办公室复印方式发生改变。威尔逊和卡尔森都不应被称为1906年的唯一创始人。",
+            "lesson": "一项研究能否改变世界，常取决于谁愿意承受商业化试验。",
+            "source": "https://www.ebsco.com/research-starters/business-and-management/xerox-corporation/",
+            "source2": "https://www.rochester.edu/newscenter/review-sept-oct-2013-chester-carlson-haloid-xerox-electrophotography/",
+            "path": "history/civilization/founders-light.md#bio-98-xerox"
+          }
         },
         {
           "slug": "99-canon",
@@ -208,7 +384,18 @@
           "path": "cases/99-canon.md",
           "diagram": "visuals/99-canon.svg",
           "products": "products/99-canon.md",
-          "extra": false
+          "extra": false,
+          "people": {
+            "english": "Canon Inc. (Precision Optical Instruments Laboratory / Precision Optical Industry)",
+            "origin": "1933 研究所，1937 公司；日本东京",
+            "founders": "吉田五郎 Goro Yoshida、内田三郎 Saburo Uchida、前田武男 Takeo Maeda 等早期研究与创业成员；御手洗毅 Takeshi Mitarai（早期支持者、后任社长）",
+            "bio": "吉田具有相机及精密器械维修经验，内田等组织制造研究；御手洗原为医生，后参与企业经营。",
+            "story": "团队想让日本拥有高质量照相机，先从相机的机械和光学难题做起，逐步建立相机与精密光学制造能力。",
+            "lesson": "模仿不是终点，掌握精密制造和可靠性才是关键。",
+            "source": "https://global.canon/en/corporate/history/01.html",
+            "source2": "https://global.canon/en/c-museum/history/story02.html",
+            "path": "history/civilization/founders-light.md#bio-99-canon"
+          }
         },
         {
           "slug": "92-asml",
@@ -222,7 +409,17 @@
           "path": "cases/92-asml.md",
           "diagram": "visuals/92-asml.svg",
           "products": "products/92-asml.md",
-          "extra": false
+          "extra": false,
+          "people": {
+            "english": "ASML Holding N.V. (ASM Lithography)",
+            "origin": "1984，荷兰埃因霍温",
+            "founders": "飞利浦 Philips 与 ASM International（法人共同创办）；Arthur del Prado（ASM 创办人、联合事业推动者）；初期技术及经营团队",
+            "bio": "ASML 并非一个人的车库创业，而源于两家公司的技术资源、工程师和合作安排；Del Prado 有半导体设备行业创业经验。",
+            "story": "从条件艰苦的棚屋开始，团队把光刻研究转为设备，在晶圆厂客户与供应商反馈中改进。之后的 EUV 又需要光源、精密镜片和控制系统伙伴。",
+            "lesson": "复杂技术靠产业共同体，不靠单一英雄。",
+            "source": "https://www.asml.com/en/company/stories/2024/asml-founding-story",
+            "path": "history/civilization/founders-light.md#bio-92-asml"
+          }
         }
       ]
     },
@@ -244,7 +441,18 @@
           "path": "cases/57-bell-system.md",
           "diagram": "visuals/57-bell-system.svg",
           "products": "products/57-bell-system.md",
-          "extra": false
+          "extra": false,
+          "people": {
+            "english": "Bell Telephone Company / American Telephone and Telegraph Company (AT&T) / Bell Labs",
+            "origin": "1877 贝尔电话公司；1885 AT&T；1925 贝尔实验室，美国",
+            "founders": "亚历山大·格雷厄姆·贝尔 Alexander Graham Bell（1847–1922）；Gardiner Greene Hubbard、Thomas Sanders、Thomas Watson（资助与技术伙伴）；贝尔实验室为后续组织",
+            "bio": "贝尔出生于苏格兰，研究语音与听觉，教导聋人；Watson 负责共同试验装置，Hubbard 等参与商业组织。晶体管则由1947年贝尔实验室的 Bardeen、Brattain、Shockley 等研究者发展。",
+            "story": "从电话传音到电话网络，再到实验室探索电子元件和新通信理论。公司法律边界、后续科研团队与个人发明史不能混为一谈。",
+            "lesson": "通信网络不仅需要研究，还需要覆盖、标准和长期维护。",
+            "source": "https://about.att.com/innovation/intellectualproperty/ip_brands/ip_history.html",
+            "source2": "https://www.computerhistory.org/siliconengine/timeline/",
+            "path": "history/civilization/founders-compute.md#bio-57-bell-system"
+          }
         },
         {
           "slug": "95-texas-instruments",
@@ -258,7 +466,18 @@
           "path": "cases/95-texas-instruments.md",
           "diagram": "visuals/95-texas-instruments.svg",
           "products": "products/95-texas-instruments.md",
-          "extra": false
+          "extra": false,
+          "people": {
+            "english": "Texas Instruments Incorporated (TI), formerly Geophysical Service Inc.",
+            "origin": "1930 前身，1951 更名；美国得克萨斯州",
+            "founders": "Eugene McDermott、J. Clarence Karcher（GSI 早期）；Cecil Green、J. Erik Jonsson、Patrick Haggerty 等发展团队；Jack Kilby（IC 发明者，1958 年入职）",
+            "bio": "早期团队来自地球物理、地震勘探和电子仪器；Kilby 是电气工程师，加入 TI 后研究把多个电路器件集成起来。",
+            "story": "油气勘探的信号处理能力后来用于电子产品，1958 年 Kilby 展示集成电路。不能把他称为1930年的公司创办人。",
+            "lesson": "让既有技术能力迁移到更大、更新的问题。",
+            "source": "https://www.tshaonline.org/handbook/entries/texas-instruments",
+            "source2": "https://www.ti.com/en-us/about-ti",
+            "path": "history/civilization/founders-compute.md#bio-95-texas-instruments"
+          }
         },
         {
           "slug": "96-fairchild",
@@ -272,7 +491,24 @@
           "path": "cases/96-fairchild.md",
           "diagram": "visuals/96-fairchild.svg",
           "products": "products/96-fairchild.md",
-          "extra": false
+          "extra": false,
+          "people": {
+            "english": "Fairchild Semiconductor",
+            "origin": "1957，美国加利福尼亚州",
+            "founders": "八位共同创办者：Julius Blank、Victor Grinich、Jean Hoerni、Eugene Kleiner、Jay Last、Gordon Moore、Robert Noyce、Sheldon Roberts",
+            "bio": "八名工程与科研人员曾在 Shockley Semiconductor Laboratory 工作。Hoerni 发展平面工艺，Noyce 提出可规模制造的单片集成方案，Moore 后来共同创办 Intel。",
+            "story": "1957 年八人离开原实验室，获 Fairchild Camera and Instrument 支持成立新公司。许多技术人才和企业后来从此扩散，成为硅谷创业史的重要一页。",
+            "lesson": "人才流动和知识传承可能比一家公司存续更有长期价值。",
+            "source": "https://computerhistory.org/stories/spinoff-fairchild/",
+            "path": "history/civilization/founders-compute.md#bio-96-fairchild",
+            "quote": {
+              "who": "Gordon Moore｜计算机历史博物馆转引",
+              "text": "Everytime we came up with a new idea, we spawned two or three companies trying to exploit it.",
+              "translation": "每次我们有新想法，就会催生两三家尝试把它商业化的公司。",
+              "note": "回顾人才及技术衍生，不是定量统计。",
+              "url": "https://computerhistory.org/stories/spinoff-fairchild/"
+            }
+          }
         },
         {
           "slug": "66-ibm",
@@ -286,7 +522,24 @@
           "path": "cases/66-ibm.md",
           "diagram": "visuals/66-ibm.svg",
           "products": "products/66-ibm.md",
-          "extra": false
+          "extra": false,
+          "people": {
+            "english": "International Business Machines Corporation (IBM), formerly Computing-Tabulating-Recording Company",
+            "origin": "1911 企业合并；1924 改称 IBM，美国",
+            "founders": "Charles Ranlett Flint（1850–1934，组织合并）；Thomas J. Watson Sr.（1874–1956，1914 年加入的关键经营者）",
+            "bio": "Flint 是企业组织与合并的推动者；Watson 曾在 NCR 销售和管理岗位工作，后来推动统一销售团队与工业企业经营。",
+            "story": "CTR 的前身已有制表机、称重和时间记录设备；Watson 推动业务整合与品牌形成。1964 年 System/360 是后续团队与领导者完成的重大转型。",
+            "lesson": "兼容平台让客户能在保留软件投资的同时升级设备。",
+            "source": "https://www.ibm.com/history/ctr-and-ibm",
+            "path": "history/civilization/founders-compute.md#bio-66-ibm",
+            "quote": {
+              "who": "Thomas J. Watson Sr.｜IBM官方历史中的口号",
+              "text": "THINK",
+              "translation": "思考。",
+              "note": "Watson 推广的企业座右铭，并非他在1911年创建CTR。",
+              "url": "https://www.ibm.com/history/think"
+            }
+          }
         },
         {
           "slug": "08-intel",
@@ -300,7 +553,24 @@
           "path": "cases/08-intel.md",
           "diagram": "visuals/08-intel.svg",
           "products": "products/08-intel.md",
-          "extra": false
+          "extra": false,
+          "people": {
+            "english": "Intel Corporation (Integrated Electronics)",
+            "origin": "1968，美国加州",
+            "founders": "罗伯特·诺伊斯 Robert Noyce（1927–1990）；戈登·摩尔 Gordon Moore（1929–2023）；Andy Grove（早期关键员工、后任CEO）",
+            "bio": "诺伊斯和摩尔均是仙童半导体共同创办者；诺伊斯具有物理研究背景，摩尔在加州理工取得化学博士并参与硅半导体研发。格罗夫是化学工程师，推动管理与制造。",
+            "story": "两人离开仙童创办 Intel，先做存储器，再逐步发展微处理器；面对竞争退出部分存储器业务并重新配置资源。",
+            "lesson": "技术公司不能只凭历史领先；需要在市场变化时重新选择重点。",
+            "source": "https://www.intel.com/content/www/us/en/history/virtual-vault/articles/intels-founding.html",
+            "path": "history/civilization/founders-compute.md#bio-08-intel",
+            "quote": {
+              "who": "Gordon Moore｜1965年文章《Cramming more components onto integrated circuits》",
+              "text": "The advantages of integration will bring about a proliferation of electronics, pushing this science into many new areas.",
+              "translation": "集成技术的优势会促进电子产品普及，将这门科学带入许多新领域。",
+              "note": "写于 Intel 成立之前，表达对集成电路长期影响的判断。",
+              "url": "https://www.computerhistory.org/semiconductor/assets/media/classic-papers-pdfs/Moore_1965_Article.pdf#page=1"
+            }
+          }
         },
         {
           "slug": "55-amd",
@@ -314,7 +584,17 @@
           "path": "cases/55-amd.md",
           "diagram": "visuals/55-amd.svg",
           "products": "products/55-amd.md",
-          "extra": false
+          "extra": false,
+          "people": {
+            "english": "Advanced Micro Devices, Inc. (AMD)",
+            "origin": "1969，美国加州",
+            "founders": "杰里·桑德斯 Jerry Sanders III（1936–）；与七位曾在 Fairchild 等半导体组织工作的创业伙伴",
+            "bio": "Sanders 学习电气工程，曾在半导体行业担任销售与市场相关职位，带领团队建立替代芯片供应能力。",
+            "story": "AMD 从提供和改进其他通用器件出发，逐步转向处理器设计；创办者的市场经验与工程团队协作，帮助公司在强对手占据的市场中竞争。",
+            "lesson": "从兼容客户已有工具开始，也能用质量、效率和价格逐步建立竞争。",
+            "source": "https://www.amd.com/en/blogs/2024/amd-55th-anniversary-special-relive-history-with-.html",
+            "path": "history/civilization/founders-compute.md#bio-55-amd"
+          }
         },
         {
           "slug": "102-arm",
@@ -328,7 +608,17 @@
           "path": "cases/102-arm.md",
           "diagram": "visuals/102-arm.svg",
           "products": "products/102-arm.md",
-          "extra": false
+          "extra": false,
+          "people": {
+            "english": "Arm Holdings plc (Advanced RISC Machines)",
+            "origin": "1990，英国剑桥",
+            "founders": "Acorn Computers、Apple、VLSI Technology（合资创办）；Robin Saxby（首任CEO）；Sophie Wilson、Steve Furber（前期 ARM 架构工程师）",
+            "bio": "Wilson 和 Furber 在 Acorn 设计早期处理器；Saxby 有电子产业经营背景，加入后推动授权体系。",
+            "story": "不是自己生产完所有芯片，而是把低功耗处理器设计授权给众多客户。合资企业与早期技术发明者应分别描述。",
+            "lesson": "有时出售设计和标准，比出售每颗成品更能扩大生态。",
+            "source": "https://newsroom.arm.com/blog/arm-official-history",
+            "path": "history/civilization/founders-compute.md#bio-102-arm"
+          }
         },
         {
           "slug": "93-tsmc",
@@ -342,7 +632,17 @@
           "path": "cases/93-tsmc.md",
           "diagram": "visuals/93-tsmc.svg",
           "products": "products/93-tsmc.md",
-          "extra": false
+          "extra": false,
+          "people": {
+            "english": "Taiwan Semiconductor Manufacturing Company Limited (TSMC)",
+            "origin": "1987，中国台湾新竹",
+            "founders": "张忠谋 Morris Chang（1931–，创办董事长）；公共投资、工研院与早期合作股东",
+            "bio": "张忠谋在 MIT 学机械工程，斯坦福获电气工程博士；在德州仪器任职25年，后参与台湾工业技术研究院领导。",
+            "story": "他看见芯片公司有设计能力却缺少昂贵工厂，于是创建专注替别人制造的晶圆代工体系。",
+            "lesson": "把产业链中高成本的共通能力做成服务，能让更多人参与创新。",
+            "source": "https://computerhistory.org/profile/morris-chang-honorary-council/",
+            "path": "history/civilization/founders-compute.md#bio-93-tsmc"
+          }
         },
         {
           "slug": "94-samsung",
@@ -356,7 +656,17 @@
           "path": "cases/94-samsung.md",
           "diagram": "visuals/94-samsung.svg",
           "products": "products/94-samsung.md",
-          "extra": false
+          "extra": false,
+          "people": {
+            "english": "Samsung Electronics Co., Ltd.",
+            "origin": "1969，韩国；三星集团创立于1938年",
+            "founders": "李秉喆 Lee Byung-chul（1910–1987，三星集团创办人、电子业务创建领导者）；三星电子成立团队与技术伙伴",
+            "bio": "李秉喆从贸易经营起步，进入食品等制造业，后发展电子业务。三星电子并非1938年就成立。",
+            "story": "1968 年推动电子企业筹建，1969 年三星电子成立；从家电制造逐步投入半导体、存储器及显示技术。",
+            "lesson": "长期制造能力需要产业投资、人才培养和反复验证。",
+            "source": "https://news.samsung.com/global/the-history-of-samsung-electronics-1-paving-a-new-path-19681970",
+            "path": "history/civilization/founders-compute.md#bio-94-samsung"
+          }
         },
         {
           "slug": "03-apple",
@@ -370,7 +680,25 @@
           "path": "cases/03-apple.md",
           "diagram": "visuals/03-apple.svg",
           "products": "products/03-apple.md",
-          "extra": false
+          "extra": false,
+          "people": {
+            "english": "Apple Inc. (Apple Computer Company)",
+            "origin": "1976，美国加州",
+            "founders": "史蒂夫·乔布斯 Steve Jobs（1955–2011）、史蒂夫·沃兹尼亚克 Steve Wozniak（1950–）、罗纳德·韦恩 Ronald Wayne（1934–）",
+            "bio": "乔布斯曾短期就读里德学院、在 Atari 工作，擅长产品与商业表达；沃兹曾在惠普任工程师，擅长电路设计；韦恩帮助早期组织工作。",
+            "story": "沃兹设计 Apple I，乔布斯推动销售，两人把电脑从爱好者手里的板卡逐步变成家庭可买的产品。乔布斯后来离开并在1997年重返苹果。",
+            "lesson": "组合技术与设计，才能让复杂工具变得易用。",
+            "source": "https://news.stanford.edu/stories/2005/06/youve-got-find-love-jobs-says",
+            "source2": "https://www.apple.com/newsroom/",
+            "path": "history/civilization/founders-compute.md#bio-03-apple",
+            "quote": {
+              "who": "Steve Jobs｜2005年斯坦福大学毕业演讲，转述《Whole Earth Catalog》",
+              "text": "Stay hungry. Stay foolish.",
+              "translation": "保持求知欲，保持敢于尝试的精神。",
+              "note": "乔布斯引用该杂志的告别语，并非他原创。",
+              "url": "https://news.stanford.edu/stories/2005/06/youve-got-find-love-jobs-says"
+            }
+          }
         },
         {
           "slug": "10-microsoft",
@@ -384,7 +712,24 @@
           "path": "cases/10-microsoft.md",
           "diagram": "visuals/10-microsoft.svg",
           "products": "products/10-microsoft.md",
-          "extra": false
+          "extra": false,
+          "people": {
+            "english": "Microsoft Corporation",
+            "origin": "1975，美国新墨西哥州阿尔伯克基",
+            "founders": "比尔·盖茨 Bill Gates（1955–）；保罗·艾伦 Paul Allen（1953–2018）",
+            "bio": "两人在西雅图上学时就接触计算机；盖茨在哈佛学习期间创业，艾伦离开华盛顿州立大学，曾任程序员。",
+            "story": "1975 年看到 Altair 微型计算机机会，两人开发 BASIC 解释器；他们判断电脑越普及，软件越有独立市场。",
+            "lesson": "不要只看硬件销量，还要看用户要在机器上完成什么。",
+            "source": "https://news.microsoft.com/about/",
+            "path": "history/civilization/founders-compute.md#bio-10-microsoft",
+            "quote": {
+              "who": "Bill Gates｜2013年微软研究峰会回顾1975年的口号",
+              "text": "a computer on every desk in every home",
+              "translation": "每个家庭的每张书桌上都有一台电脑。",
+              "note": "公司早年的共同愿景，来自盖茨的后续回忆。",
+              "url": "https://news.microsoft.com/speeches/bill-gates-2013-microsoft-research-faculty-summit/"
+            }
+          }
         },
         {
           "slug": "103-qualcomm",
@@ -398,7 +743,17 @@
           "path": "cases/103-qualcomm.md",
           "diagram": "visuals/103-qualcomm.svg",
           "products": "products/103-qualcomm.md",
-          "extra": false
+          "extra": false,
+          "people": {
+            "english": "Qualcomm Incorporated",
+            "origin": "1985，美国加州圣迭戈",
+            "founders": "Irwin M. Jacobs、Andrew J. Viterbi、Harvey White、Franklin Antonio、Adelia Coffman、Andrew Cohen、Klein Gilhousen 等七位前 Linkabit 同事",
+            "bio": "Jacobs 和 Viterbi 都有通信工程研究背景，曾共同创办 Linkabit；其他伙伴负责硬件、软件与经营。",
+            "story": "七人希望把通信技术转为产品，选择具有技术不确定性的 CDMA 路线，经过研发、测试、标准及商业合作扩大应用。",
+            "lesson": "面对标准之争，要用可验证的技术性能与生态合作证明选择。",
+            "source": "https://www.qualcomm.com/company",
+            "path": "history/civilization/founders-compute.md#bio-103-qualcomm"
+          }
         }
       ]
     },
@@ -420,7 +775,17 @@
           "path": "cases/115-cisco.md",
           "diagram": "visuals/115-cisco.svg",
           "products": "products/115-cisco.md",
-          "extra": false
+          "extra": false,
+          "people": {
+            "english": "Cisco Systems, Inc.",
+            "origin": "1984，美国加州",
+            "founders": "伦纳德·博萨克 Leonard Bosack、桑迪·勒纳 Sandy Lerner",
+            "bio": "Bosack 管理斯坦福大学计算机科学系计算设施，Lerner 管理商学院计算设施，曾学习统计及计算机；两人遇到网络互联的实际需求。",
+            "story": "校园里不同计算机网络难以交流。他们研究互联技术并成立公司；早期路由技术源自团队和大学合作环境，并非与知识产权历史无关。",
+            "lesson": "先解决身边真实的互操作问题，再把它做成通用产品。",
+            "source": "https://heritage.cisco.com/1984_roots/",
+            "path": "history/civilization/founders-network.md#bio-115-cisco"
+          }
         },
         {
           "slug": "113-huawei",
@@ -434,7 +799,17 @@
           "path": "cases/113-huawei.md",
           "diagram": "visuals/113-huawei.svg",
           "products": "products/113-huawei.md",
-          "extra": false
+          "extra": false,
+          "people": {
+            "english": "Huawei Technologies Co., Ltd.",
+            "origin": "1987，中国深圳",
+            "founders": "任正非 Ren Zhengfei（1944–，主要创办人）；早期创业团队",
+            "bio": "任正非学习土木建筑工程，曾做工程技术人员，参与化纤工厂建设，1983 年退役后进入企业经营，1987 年创办华为。",
+            "story": "企业从通信设备贸易与代理起步，逐步通过研发交换、传输及无线设备建立自有技术能力。",
+            "lesson": "做研发要承受长期投入；独立技术、客户信任与合规都重要。",
+            "source": "https://www.huawei.com/en/executives/board-of-directors/ren-zhengfei",
+            "path": "history/civilization/founders-network.md#bio-113-huawei"
+          }
         },
         {
           "slug": "110-nokia",
@@ -448,7 +823,17 @@
           "path": "cases/110-nokia.md",
           "diagram": "visuals/110-nokia.svg",
           "products": "products/110-nokia.md",
-          "extra": false
+          "extra": false,
+          "people": {
+            "english": "Nokia Corporation (Nokia Oyj)",
+            "origin": "1865 纸浆厂起点；1871 Nokia 公司；芬兰",
+            "founders": "弗雷德里克·伊德斯塔姆 Fredrik Idestam（1838–1916）；列奥·梅凯林 Leo Mechelin（1839–1914，早期合伙经营者）",
+            "bio": "Idestam 是采矿工程背景的企业家，Mechelin 具有法律、政治和商业经验；1967 年合并和后来的电信转型由其他团队完成。",
+            "story": "纸浆、橡胶和电缆事业逐渐整合。后来手机与电信网络发展，让一个传统制造集团参与移动通信历史。",
+            "lesson": "企业可以更新业务，但不能把既有品牌优势误当成新技术能力。",
+            "source": "https://www.nokia.com/sites/default/files/2021-03/Nokia_Annual_Report_2020_English.pdf",
+            "path": "history/civilization/founders-network.md#bio-110-nokia"
+          }
         },
         {
           "slug": "02-google",
@@ -462,7 +847,24 @@
           "path": "cases/02-google.md",
           "diagram": "visuals/02-google.svg",
           "products": "products/02-google.md",
-          "extra": false
+          "extra": false,
+          "people": {
+            "english": "Google LLC (Alphabet Inc. 旗下)",
+            "origin": "1998，美国加州",
+            "founders": "拉里·佩奇 Larry Page（1973–）；谢尔盖·布林 Sergey Brin（1973–）",
+            "bio": "Page 在密歇根大学学习计算机工程，Brin 在马里兰大学学习数学与计算机；两人在斯坦福攻读研究生时合作研究网页链接。",
+            "story": "网页数量迅速增长，传统目录难以追上。两人用链接关系辅助判断相关性，逐步创建能处理大量网页搜索的公司。",
+            "lesson": "优先让用户找到更有价值的信息，而不仅是让页面好看。",
+            "source": "https://about.google/company-info/our-story/",
+            "path": "history/civilization/founders-network.md#bio-02-google",
+            "quote": {
+              "who": "Larry Page、Sergey Brin｜2004年上市创始人信",
+              "text": "Google is not a conventional company.",
+              "translation": "谷歌不是一家传统意义上的公司。",
+              "note": "信件讨论公司长期治理与非短期导向。",
+              "url": "https://abc.xyz/investor/founders-letters/ipo-letter/"
+            }
+          }
         },
         {
           "slug": "01-amazon",
@@ -476,7 +878,24 @@
           "path": "cases/01-amazon.md",
           "diagram": "visuals/01-amazon.svg",
           "products": "products/01-amazon.md",
-          "extra": false
+          "extra": false,
+          "people": {
+            "english": "Amazon.com, Inc. / Amazon Web Services (AWS)",
+            "origin": "1994，美国华盛顿州区域；1995 网站上线",
+            "founders": "杰夫·贝索斯 Jeff Bezos（1964–）；早期团队；Andy Jassy（AWS 后续关键领导者）",
+            "bio": "贝索斯在普林斯顿学习电气工程及计算机科学，曾在金融科技与投资机构工作；Jassy 是后来推动 AWS 的经营者，并非亚马逊创立者。",
+            "story": "贝索斯从网上书店切入，将仓储、支付和物流能力扩展为电商平台；AWS 又把软件公司共同需要的存储与计算基础设施做成服务。",
+            "lesson": "从顾客需求倒推能力，长期投资，但必须用可验证成果复盘。",
+            "source": "https://www.aboutamazon.com/news/company-news/amazons-original-1997-letter-to-shareholders",
+            "path": "history/civilization/founders-network.md#bio-01-amazon",
+            "quote": {
+              "who": "Jeff Bezos｜1997年致股东信小标题",
+              "text": "It’s All About the Long Term",
+              "translation": "一切都着眼于长期。",
+              "note": "该信提出长期股东价值与市场领导策略，不是每项长期项目都会成功。",
+              "url": "https://www.aboutamazon.com/news/company-news/amazons-original-1997-letter-to-shareholders"
+            }
+          }
         },
         {
           "slug": "04-facebook",
@@ -490,7 +909,24 @@
           "path": "cases/04-facebook.md",
           "diagram": "visuals/04-facebook.svg",
           "products": "products/04-facebook.md",
-          "extra": false
+          "extra": false,
+          "people": {
+            "english": "Meta Platforms, Inc. (formerly Facebook, Inc.)",
+            "origin": "2004，美国马萨诸塞州剑桥",
+            "founders": "马克·扎克伯格 Mark Zuckerberg（1984–）、Eduardo Saverin、Dustin Moskovitz、Chris Hughes、Andrew McCollum（早期共同创办团队）",
+            "bio": "Zuckerberg 在哈佛学习计算机科学和心理学相关课程；共同创办者承担早期财务、工程、设计及传播工作。",
+            "story": "从学生身份网络切入，产品扩展到更多学校和公众。社交关系形成内容分发网络，但也产生隐私、治理和内容安全挑战。",
+            "lesson": "网络效应不只产生增长，也放大治理责任。",
+            "source": "https://www.sec.gov/Archives/edgar/data/1326801/000119312512208192/d287954ds1a.htm",
+            "path": "history/civilization/founders-network.md#bio-04-facebook",
+            "quote": {
+              "who": "Mark Zuckerberg｜2012年上市文件中的创始人信",
+              "text": "to make the world more open and connected",
+              "translation": "让世界更加开放、更加互联。",
+              "note": "创立时社会使命的节录；不等于隐私或内容管理已经解决。",
+              "url": "https://www.sec.gov/Archives/edgar/data/1326801/000119312512208192/d287954ds1a.htm"
+            }
+          }
         },
         {
           "slug": "07-alibaba",
@@ -504,7 +940,24 @@
           "path": "cases/07-alibaba.md",
           "diagram": "visuals/07-alibaba.svg",
           "products": "products/07-alibaba.md",
-          "extra": false
+          "extra": false,
+          "people": {
+            "english": "Alibaba Group Holding Limited",
+            "origin": "1999，中国杭州",
+            "founders": "马云 Jack Ma（1964–）领衔的18位创始人，包含蔡崇信 Joe Tsai 等",
+            "bio": "马云毕业于杭州师范学院，曾任英语教师并探索互联网创业；蔡崇信受过法律训练，曾在投资行业任职，参与组织和资本建设。",
+            "story": "创始团队在杭州创办 B2B 网络，把中小企业能发布商品、获得询盘的问题做成平台；再通过电商、信任机制和生态服务扩大。",
+            "lesson": "让原本难以接触客户的小商家有更低成本的商业入口。",
+            "source": "https://home.alibabagroup.com/en-US/about-alibaba",
+            "path": "history/civilization/founders-network.md#bio-07-alibaba",
+            "quote": {
+              "who": "阿里巴巴集团｜公开价值观（企业原文，非个人名言）",
+              "text": "Customers first, employees second, shareholders third",
+              "translation": "客户第一，员工第二，股东第三。",
+              "note": "企业公开价值观，不能仅凭此归为马云的逐字原话。",
+              "url": "https://home.alibabagroup.com/en-US/about-alibaba"
+            }
+          }
         },
         {
           "slug": "05-tencent",
@@ -518,7 +971,18 @@
           "path": "cases/05-tencent.md",
           "diagram": "visuals/05-tencent.svg",
           "products": "products/05-tencent.md",
-          "extra": false
+          "extra": false,
+          "people": {
+            "english": "Tencent Holdings Limited",
+            "origin": "1998，中国深圳",
+            "founders": "马化腾 Pony Ma、张志东 Tony Zhang、许晨晔 Daniel Xu、陈一丹 Charles Chen、曾李青 Jason Zeng",
+            "bio": "马化腾学计算机及应用，曾在润迅参与互联网传呼研发；张志东等承担技术，许晨晔有网络系统管理经验，其他合伙人参与行政与经营。",
+            "story": "他们从即时通信切入，把网络聊天发展为社交关系链；微信则是后续由张小龙等团队推出的产品。创始人和产品创办团队不混同。",
+            "lesson": "先打通真实沟通需求，再谨慎扩展交易和服务。",
+            "source": "https://www.tencent.com/en-us/articles/80153.html",
+            "source2": "https://www.tencent.com/zh-cn/team/ma-huateng-pony-ma/",
+            "path": "history/civilization/founders-network.md#bio-05-tencent"
+          }
         },
         {
           "slug": "137-visa",
@@ -532,7 +996,17 @@
           "path": "cases/137-visa.md",
           "diagram": "visuals/137-visa.svg",
           "products": "products/137-visa.md",
-          "extra": false
+          "extra": false,
+          "people": {
+            "english": "Visa Inc. (BankAmericard network heritage)",
+            "origin": "1958 BankAmericard；1970 联盟组织；1976 Visa 品牌；美国",
+            "founders": "Bank of America 发起早期卡项目；迪伊·霍克 Dee Hock（1929–2022，联盟组织创办领导者）",
+            "bio": "Hock 具有银行信用卡业务经验，1960年代参与银行间协调；后领衔组织跨银行支付网络。",
+            "story": "单家银行信用卡无法自动成为多银行网络，Hock 推动以规则协调多家发行及收单银行；Visa 通常并不自己向所有用户放贷。",
+            "lesson": "一套各方都愿意遵守的交易规则，也可以成为长期商业基础。",
+            "source": "https://www.deewhock.com/biography",
+            "path": "history/civilization/founders-network.md#bio-137-visa"
+          }
         },
         {
           "slug": "18-netflix",
@@ -546,7 +1020,17 @@
           "path": "cases/18-netflix.md",
           "diagram": "visuals/18-netflix.svg",
           "products": "products/18-netflix.md",
-          "extra": false
+          "extra": false,
+          "people": {
+            "english": "Netflix, Inc.",
+            "origin": "1997，美国加州",
+            "founders": "里德·哈斯廷斯 Reed Hastings（1960–）；马克·伦道夫 Marc Randolph（1958–）",
+            "bio": "Hastings 学数学及计算机、创办过 Pure Software；Randolph 有直销、产品与市场经营经验，担任早期 CEO。",
+            "story": "两人按公司历史记载尝试把 DVD 用邮寄方式寄给自己，验证运输可行，再发展订阅租赁。后来推出流媒体，将客户需求从租碟转成观看。",
+            "lesson": "小规模、低成本实验能帮助检验大胆的产品假设。",
+            "source": "https://about.netflix.com/en/leadership",
+            "path": "history/civilization/founders-network.md#bio-18-netflix"
+          }
         }
       ]
     },
@@ -568,7 +1052,24 @@
           "path": "cases/51-nvidia.md",
           "diagram": "visuals/51-nvidia.svg",
           "products": "products/51-nvidia.md",
-          "extra": false
+          "extra": false,
+          "people": {
+            "english": "NVIDIA Corporation",
+            "origin": "1993，美国加州",
+            "founders": "黄仁勋 Jensen Huang（1963–）、Chris Malachowsky、Curtis Priem",
+            "bio": "黄仁勋在 Oregon State 学电气工程、斯坦福获硕士，曾在 AMD、LSI Logic 工作；Malachowsky、Priem 具图形及硬件工程经验。",
+            "story": "三位伙伴创办图形芯片公司；在早期产品竞争后，继续投入 GPU 并发展 CUDA，把并行计算拓展至科研和 AI。",
+            "lesson": "研究最初不是主流用途的能力，也可能成为下一代产业基础。",
+            "source": "https://www.nvidia.com/en-us/about-nvidia/corporate-timeline/",
+            "path": "history/civilization/founders-ai.md#bio-51-nvidia",
+            "quote": {
+              "who": "Jensen Huang｜2023年台湾大学毕业演讲",
+              "text": "Whatever it is, run after it like we did. Don’t walk.",
+              "translation": "无论你追求什么，都像我们一样跑着去追，而不要慢慢走。",
+              "note": "演讲还强调谦逊和从失败中学习，而非不顾安全冒进。",
+              "url": "https://blogs.nvidia.com/blog/huang-ntu-commencement/"
+            }
+          }
         },
         {
           "slug": "54-deepmind",
@@ -582,7 +1083,17 @@
           "path": "cases/54-deepmind.md",
           "diagram": "visuals/54-deepmind.svg",
           "products": "products/54-deepmind.md",
-          "extra": false
+          "extra": false,
+          "people": {
+            "english": "Google DeepMind (DeepMind Technologies)",
+            "origin": "2010，英国伦敦；2014 由 Google 收购；2023 研究组织整合",
+            "founders": "德米斯·哈萨比斯 Demis Hassabis（1976–）、Shane Legg、Mustafa Suleyman",
+            "bio": "Hassabis 曾参与游戏开发，在剑桥学习计算机科学、UCL 获认知神经科学博士；Legg 从事机器学习研究，Suleyman 有社会创业与组织经验。",
+            "story": "利用游戏构造能反复测试的环境，再发展 AlphaGo 和 AlphaFold 等研究成果。DeepMind 当前属于 Google 研究体系，不是完全独立集团。",
+            "lesson": "先在可检验环境中证明能力，再探索更复杂的科学问题。",
+            "source": "https://www.ucl.ac.uk/health/news/2023/oct/demis-hassabis-give-ucl-prize-lecture-2023",
+            "path": "history/civilization/founders-ai.md#bio-54-deepmind"
+          }
         },
         {
           "slug": "52-openai",
@@ -596,7 +1107,24 @@
           "path": "cases/52-openai.md",
           "diagram": "visuals/52-openai.svg",
           "products": "products/52-openai.md",
-          "extra": false
+          "extra": false,
+          "people": {
+            "english": "OpenAI",
+            "origin": "2015，美国旧金山；最初为非营利 AI 研究组织",
+            "founders": "Sam Altman、Elon Musk（成立时联合主席）；Greg Brockman（初任 CTO）、Ilya Sutskever（研究总监）；Trevor Blackwell、Vicki Cheung、Andrej Karpathy、Durk Kingma、John Schulman、Pamela Vagata、Wojciech Zaremba（公告所列其他创办成员）",
+            "bio": "Altman 曾创办 Loopt、任 Y Combinator 负责人；Brockman 是 Stripe 早期技术领导者；Sutskever 在多伦多大学研究深度学习。Musk 在后续退出组织董事会。",
+            "story": "团队从研究通用 AI 的能力与风险出发，后来开发 GPT、通过 ChatGPT 把研究能力提供给大众。组织结构经历变化，不把早期承诺等同当前状态。",
+            "lesson": "能力提高必须同时推进可靠性、治理与对社会的实际价值。",
+            "source": "https://openai.com/index/introducing-openai/",
+            "path": "history/civilization/founders-ai.md#bio-52-openai",
+            "quote": {
+              "who": "OpenAI｜2015年成立公告（组织声明）",
+              "text": "Our goal is to advance digital intelligence in the way that is most likely to benefit humanity as a whole",
+              "translation": "我们的目标是以尽可能造福全人类的方式推进数字智能。",
+              "note": "创立公告的节录，不能当作单个创始人的个人原话或今天已实现的结果。",
+              "url": "https://openai.com/index/introducing-openai/"
+            }
+          }
         },
         {
           "slug": "53-anthropic",
@@ -610,7 +1138,25 @@
           "path": "cases/53-anthropic.md",
           "diagram": "visuals/53-anthropic.svg",
           "products": "products/53-anthropic.md",
-          "extra": false
+          "extra": false,
+          "people": {
+            "english": "Anthropic PBC",
+            "origin": "2021，美国旧金山",
+            "founders": "Dario Amodei、Daniela Amodei、Jack Clark、Tom Brown、Sam McCandlish、Jared Kaplan、Chris Olah 等共同创办者",
+            "bio": "Dario 具物理与机器学习研究背景，曾领导 OpenAI 研究工作；Daniela 曾在 Stripe 从事风险运营，并在 OpenAI 从事安全与政策相关管理；其他伙伴具有模型、解释性及政策能力。",
+            "story": "团队把模型可靠性、可解释性与安全研究作为业务重点，随后推出 Claude、MCP 等模型与工具连接能力。",
+            "lesson": "安全不是产品推出后的补丁；应进入训练、部署、权限和测试全过程。",
+            "source": "https://www.anthropic.com/company/leadership",
+            "source2": "https://investor.anthropic.com/leadership-governance/co-founders-executives/default.aspx",
+            "path": "history/civilization/founders-ai.md#bio-53-anthropic",
+            "quote": {
+              "who": "Dario Amodei｜2021年融资公告",
+              "text": "expect to concentrate on research in the immediate term",
+              "translation": "近期希望集中精力开展研究。",
+              "note": "早期融资声明节录，反映当时研究导向，不是对后来所有产品的承诺。",
+              "url": "https://www.anthropic.com/news/anthropic-raises-124-million-to-build-more-reliable-general-ai-systems"
+            }
+          }
         }
       ]
     },
@@ -632,7 +1178,24 @@
           "path": "cases/84-maersk.md",
           "diagram": "visuals/84-maersk.svg",
           "products": "products/84-maersk.md",
-          "extra": false
+          "extra": false,
+          "people": {
+            "english": "A.P. Moller – Maersk A/S",
+            "origin": "1904，丹麦斯文堡",
+            "founders": "Arnold Peter Møller（1876–1965）与父亲 Peter Mærsk Møller（1836–1927，船长）；后续 Mærsk Mc-Kinney Møller",
+            "bio": "Peter 有商船航海经验，并转向蒸汽船；A.P. Møller 在航运贸易中积累商业与经营经验，父子联手建立汽船公司。",
+            "story": "在帆船逐渐被蒸汽船替代的时代，他们选择新动力；后续几代团队将航线发展为全球运输和物流网络。",
+            "lesson": "选择可贯穿不同技术时代的能力：把货物可靠地送到目的地。",
+            "source": "https://www.maersk.com/about/our-history/explore-our-history",
+            "path": "history/civilization/founders-systems.md#bio-84-maersk",
+            "quote": {
+              "who": "A.P. Møller｜公司创始家族档案转引",
+              "text": "No loss should hit us which can be avoided with constant care.",
+              "translation": "凡是持续审慎能够避免的损失，都不应发生。",
+              "note": "公司价值观由此发展；并非所有风险都可完全消除。",
+              "url": "https://www.maersk.com/about/our-history/the-founding-family"
+            }
+          }
         },
         {
           "slug": "73-boeing",
@@ -646,7 +1209,18 @@
           "path": "cases/73-boeing.md",
           "diagram": "visuals/73-boeing.svg",
           "products": "products/73-boeing.md",
-          "extra": false
+          "extra": false,
+          "people": {
+            "english": "The Boeing Company",
+            "origin": "1916，美国西雅图；初名 Pacific Aero Products Co.",
+            "founders": "威廉·E·波音 William E. Boeing（1881–1956）；George Conrad Westervelt（早期飞机研发伙伴）",
+            "bio": "William Boeing 曾做木材经营，接触飞机后运用材料、商业及制造知识；Westervelt 是海军工程背景的伙伴。",
+            "story": "两人参与 B & W 飞机试制，Boeing 在1916年成立公司并开拓航空运输业务。后续商用喷气机是不同代工程团队的事业。",
+            "lesson": "飞机不靠创意就能飞；工程质量、试验、供应链和安全体系共同决定成败。",
+            "source": "https://www.boeing.com/content/dam/boeing/boeingdotcom/history-biography/pdf/william-e-boeing-biography.pdf",
+            "source2": "https://www.boeing.com/features/2026/02/how-william-boeings-foresight-kept-the-company-close-to-dc",
+            "path": "history/civilization/founders-systems.md#bio-73-boeing"
+          }
         },
         {
           "slug": "34-pg",
@@ -660,7 +1234,17 @@
           "path": "cases/34-pg.md",
           "diagram": "visuals/34-pg.svg",
           "products": "products/34-pg.md",
-          "extra": false
+          "extra": false,
+          "people": {
+            "english": "The Procter & Gamble Company (P&G)",
+            "origin": "1837，美国辛辛那提",
+            "founders": "William Procter（1801–1884，蜡烛制造商）；James Gamble（1803–1891，肥皂制造商）",
+            "bio": "两人分别从英国和爱尔兰移居美国，在辛辛那提从事蜡烛与肥皂生产，并因姻亲关系成为合作伙伴。",
+            "story": "他们把相关原料与制造业务合并，逐代建立质量控制和商品品牌；后来的洗涤产品、消费者研究和品牌管理来自长期团队积累。",
+            "lesson": "看似不同的家庭用品可能共享制造、渠道与客户需求。",
+            "source": "https://canary.us.pg.com/blogs/pg-misspelling-procter-and-gamble/",
+            "path": "history/civilization/founders-systems.md#bio-34-pg"
+          }
         },
         {
           "slug": "32-walmart",
@@ -674,7 +1258,24 @@
           "path": "cases/32-walmart.md",
           "diagram": "visuals/32-walmart.svg",
           "products": "products/32-walmart.md",
-          "extra": false
+          "extra": false,
+          "people": {
+            "english": "Walmart Inc. (Wal-Mart)",
+            "origin": "1962，美国阿肯色州罗杰斯",
+            "founders": "山姆·沃尔顿 Sam Walton（1918–1992）；Helen Robson Walton（家庭及早期零售事业伙伴）",
+            "bio": "Sam 学习商业学科，曾在零售商工作，在军旅服役后与 Helen 经营杂货零售门店；经过多年实践才创办 Walmart。",
+            "story": "他从小城镇低价商店切入，将采购、配送和库存管理连接起来，让顾客购买日常用品更方便。",
+            "lesson": "从小地方服务真实用户，建立可重复复制的低成本体系。",
+            "source": "https://corporate.walmart.com/about/sam-walton",
+            "path": "history/civilization/founders-systems.md#bio-32-walmart",
+            "quote": {
+              "who": "Sam Walton｜1992年总统自由勋章演讲，公司档案转引",
+              "text": "If we work together, we'll lower the cost of living for everyone",
+              "translation": "如果我们一起努力，就能降低每个人的生活成本。",
+              "note": "节录；理解时也要考虑员工待遇、供应商及社区。",
+              "url": "https://corporate.walmart.com/about/sam-walton"
+            }
+          }
         },
         {
           "slug": "79-bayer",
@@ -688,7 +1289,17 @@
           "path": "cases/79-bayer.md",
           "diagram": "visuals/79-bayer.svg",
           "products": "products/79-bayer.md",
-          "extra": false
+          "extra": false,
+          "people": {
+            "english": "Bayer AG",
+            "origin": "1863，德国巴门（今伍珀塔尔一带）",
+            "founders": "Friedrich Bayer（1825–1880，商人）；Johann Friedrich Weskott（1821–1876，染料技术伙伴）",
+            "bio": "Bayer 从事染料贸易；Weskott 具有染色技术实践，两人把商业渠道与化学制造结合。",
+            "story": "从合成染料生产开始，企业逐渐扩展到药品和农业化学品；阿司匹林研发、营销与归属涉及后续研究者，非两位创始人完成。",
+            "lesson": "化学技术商业化须重视质量、健康影响及长期独立检验。",
+            "source": "https://www.bayer.com/en/about-us/history/history-timeline",
+            "path": "history/civilization/founders-systems.md#bio-79-bayer"
+          }
         },
         {
           "slug": "61-dupont",
@@ -702,7 +1313,17 @@
           "path": "cases/61-dupont.md",
           "diagram": "visuals/61-dupont.svg",
           "products": "products/61-dupont.md",
-          "extra": false
+          "extra": false,
+          "people": {
+            "english": "DuPont de Nemours, Inc. (E. I. du Pont de Nemours & Company heritage)",
+            "origin": "1802，美国特拉华州；后续企业多次重组",
+            "founders": "Éleuthère Irénée du Pont（1771–1834）；家族与初创时期投资合伙人",
+            "bio": "Du Pont 出身法国，学习化学及制造技术，移民美国后以材料生产创业。早期企业与今天的公司受多次并购、分拆影响，法律及业务边界不可混用。",
+            "story": "通过逐步建立化学实验和生产能力，后代团队发展新材料；尼龙等显著成果不是1802年创始人的发明。",
+            "lesson": "积累材料研究平台能够打开多个产业，但不能忽略污染和产品安全。",
+            "source": "https://blogs.loc.gov/inside_adams/2021/07/du-pont/",
+            "path": "history/civilization/founders-systems.md#bio-61-dupont"
+          }
         },
         {
           "slug": "188-caterpillar",
@@ -716,7 +1337,17 @@
           "path": "cases/188-caterpillar.md",
           "diagram": "visuals/188-caterpillar.svg",
           "products": "products/188-caterpillar.md",
-          "extra": false
+          "extra": false,
+          "people": {
+            "english": "Caterpillar Inc. (Caterpillar Tractor Co.)",
+            "origin": "1925，美国；Holt Manufacturing 与 C. L. Best Tractor 合并",
+            "founders": "Benjamin Holt（1849–1920，前身创办者）；Clarence Leo Best（1878–1951，另一前身创办者，合并公司首任董事长）",
+            "bio": "Holt 在农业机械家庭及工厂工作，发展履带设备；Best 在农机企业成长，组织拖拉机技术及生产。Holt 在合并成立前已经去世。",
+            "story": "农机在松软地面易陷入泥土，履带技术帮助解决承载问题。1925 年竞争企业合并，形成更大工程机械与服务体系。",
+            "lesson": "解决现场工况比追求漂亮的产品参数更重要。",
+            "source": "https://www.caterpillar.com/en/company/about-caterpillar/history.html",
+            "path": "history/civilization/founders-systems.md#bio-188-caterpillar"
+          }
         },
         {
           "slug": "42-tesla",
@@ -730,7 +1361,25 @@
           "path": "cases/42-tesla.md",
           "diagram": "visuals/42-tesla.svg",
           "products": "products/42-tesla.md",
-          "extra": false
+          "extra": false,
+          "people": {
+            "english": "Tesla, Inc. (formerly Tesla Motors)",
+            "origin": "2003，美国加州",
+            "founders": "Martin Eberhard、Marc Tarpenning（最初创建）；Elon Musk（2004年领投并任董事长）；Ian Wright、JB Straubel（早期共同创办/团队成员；五人创始人称谓来自后续安排）",
+            "bio": "Eberhard 与 Tarpenning 曾联合创业电子书业务；Musk 先做互联网公司并投资早期 Tesla；Straubel 有电池与工程经验。",
+            "story": "最初团队想证明电动车有良好性能，之后用高价 Roadster 建立市场认知，再逐步开发更大众化车辆。Musk 不是2003年唯一或最早创办者。",
+            "lesson": "先验证最难的技术和付费需求，再决定规模化；承诺必须通过真实质量检验。",
+            "source": "https://documents1.worldbank.org/curated/en/138681585111567659/pdf/Technology-Transfer-and-Innovation-for-Low-Carbon-Development.pdf#page=139",
+            "source2": "https://www.tesla.com/elon-musk",
+            "path": "history/civilization/founders-systems.md#bio-42-tesla",
+            "quote": {
+              "who": "Elon Musk｜2006年《The Secret Tesla Motors Master Plan》",
+              "text": "The strategy of Tesla is to enter at the high end of the market",
+              "translation": "特斯拉的策略是从市场高端切入。",
+              "note": "原文节录，说明造跑车作为阶段性商业选择，并不等于后续目标已全达成。",
+              "url": "https://www.tesla.com/es_mx/secret-master-plan"
+            }
+          }
         },
         {
           "slug": "43-spacex",
@@ -744,7 +1393,17 @@
           "path": "cases/43-spacex.md",
           "diagram": "visuals/43-spacex.svg",
           "products": "products/43-spacex.md",
-          "extra": false
+          "extra": false,
+          "people": {
+            "english": "Space Exploration Technologies Corp. (SpaceX)",
+            "origin": "2002，美国加州",
+            "founders": "埃隆·马斯克 Elon Musk（1971–，创办人）；Tom Mueller（早期推进工程领导者）、Gwynne Shotwell（早期业务与后续经营领导者）",
+            "bio": "Musk 在大学主修物理、经济相关学科，先创业互联网软件和支付公司，再投入航天；Mueller 有发动机工程经验，Shotwell 有航空航天工程与商业背景。",
+            "story": "用较低成本进入商业航天，早期 Falcon 1 经历失败后成功入轨，再在 NASA 合作及工程迭代中扩大业务；复用是长期试验结果。",
+            "lesson": "大胆设想需要可检查的试验、资金边界与风险管理。",
+            "source": "https://www.nasa.gov/news-release/first-contracted-spacex-resupply-mission-launches-with-nasa-cargo-to-space-station/",
+            "path": "history/civilization/founders-systems.md#bio-43-spacex"
+          }
         }
       ]
     }
@@ -829,5 +1488,10 @@
       "path": "history/civilization/lesson-ai.md",
       "diagram": "history/civilization/lesson-ai.svg"
     }
-  ]
+  ],
+  "founderOverview": {
+    "path": "history/civilization/founders.md",
+    "diagram": "history/civilization/founders-paths.svg",
+    "quoteCount": 21
+  }
 }

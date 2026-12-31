@@ -50,6 +50,9 @@ for c in selection:
     check_path(c["diagram"])
     if c["products"]: check_path(c["products"].replace(".md",".html"))
 for g in data["civilization"]["groups"]: check_path(g["figure"])
+for c in selection: check_path(c["people"]["path"].replace(".md",".html"))
+check_path(data["civilization"]["founderOverview"]["diagram"])
+check_path(data["civilization"]["founderOverview"]["path"].replace(".md",".html"))
 check_path(data["civilization"]["overview"])
 assert len(data["civilization"]["lessons"])==5
 for lesson in data["civilization"]["lessons"]:
