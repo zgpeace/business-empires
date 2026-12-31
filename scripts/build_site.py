@@ -111,10 +111,17 @@ def build_data():
                 galleries.append(dict(title=clean(label),src=path,path=f"{folder}/README.html",kind="其他图解",slug=""))
                 seen.add(path)
     galleries.append(dict(title="工业革命以来的企业帝国历史地图",src="images/industrial-timeline.svg",path="history/README.html",kind="历史地图",slug=""))
+    civilization=json.loads(read("history/civilization50.json"))
+    for g in civilization["groups"]:
+        galleries.append(dict(title=g["title"],src=g["figure"],path="README.html",kind="商业文明精选",slug=""))
+        for c in g["companies"]:
+            if c["extra"]:
+                galleries.append(dict(title=c["name"]+" · 文明精选",src=c["diagram"],path=c["path"].replace(".md",".html"),kind="商业文明精选",slug=""))
+    galleries.append(dict(title="商业文明技术接力",src=civilization["overview"],path="README.html",kind="商业文明精选",slug=""))
     datasets={key:dataset(p) for key,p in (
         ("industry","comparisons/data.csv"),("models","frameworks/data.csv"),
         ("pay","compensation/data.csv"),("career","compensation/career-metrics.csv"))}
-    return dict(companies=sorted(companies.values(),key=lambda x:int(x["slug"].split("-",1)[0])),products=products,
+    return dict(civilization=civilization,companies=sorted(companies.values(),key=lambda x:int(x["slug"].split("-",1)[0])),products=products,
                 topics=topics, galleries=galleries, datasets=datasets,
                 categories=list(CATEGORIES.values()), stats=dict(companies=len(companies),
                     products=len(products),figures=len(galleries),topics=len(topics),
@@ -122,7 +129,7 @@ def build_data():
                     models=len(datasets["models"]),career=len(datasets["career"])))
 
 def nav(base):
-    return f'<header class="topbar"><div class="navwrap"><a class="brand" href="{base}index.html"><span class="brandmark">图</span> 图解商业帝国</a><nav aria-label="主导航"><a href="{base}index.html#companies">企业</a><a href="{base}index.html#products">产品</a><a href="{base}index.html#gallery">图解</a><a href="{base}index.html#timeline">时间轴</a><a href="{base}index.html#topics">专题</a><a href="{base}index.html#data">数据</a><a href="{base}index.html#practice">练习</a></nav><div class="header-tools"><a class="home-link" href="https://zgpeace.github.io/" aria-label="返回 zgpeace 首页">总站</a><a class="github" href="https://github.com/zgpeace/business-empires">GitHub ↗</a><button class="theme-toggle" id="theme" type="button" aria-label="切换深色模式">☾</button></div></div></header>'
+    return f'<header class="topbar"><div class="navwrap"><a class="brand" href="{base}index.html"><span class="brandmark">图</span> 图解商业帝国</a><nav aria-label="主导航"><a href="{base}index.html#home">精选50</a><a href="{base}index.html#companies">企业档案</a><a href="{base}index.html#products">产品</a><a href="{base}index.html#gallery">图解</a><a href="{base}index.html#timeline">时间轴</a><a href="{base}index.html#topics">专题</a><a href="{base}index.html#data">数据</a><a href="{base}index.html#practice">练习</a></nav><div class="header-tools"><a class="home-link" href="https://zgpeace.github.io/" aria-label="返回 zgpeace 首页">总站</a><a class="github" href="https://github.com/zgpeace/business-empires">GitHub ↗</a><button class="theme-toggle" id="theme" type="button" aria-label="切换深色模式">☾</button></div></div></header>'
 
 def rewrite_link(href,rel,mdset,assetset):
     split=urlsplit(html.unescape(href))
@@ -197,7 +204,7 @@ def article(p,out,mdset,assetset):
     quick=""
     if re.fullmatch(r"\d{2,}-[\w-]+",slug) and p.parent.name in {"cases","products","culture","compensation"}:
         quick='<div class="quicklinks">'+''.join(f'<a{" aria-current=\"page\"" if p.parent.name==folder else ""} href="{base}{folder}/{slug}.html">{label}</a>' for folder,label in (("cases","企业故事"),("products","产品成长史"),("culture","员工文化"),("compensation","薪酬与晋升")))+f'<a href="{base}index.html#timeline/{slug}">时间轴</a></div>'
-    page=f'''<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{html.escape(title)} · 图解商业帝国</title><link rel="stylesheet" href="{base}assets/styles.css?v=apple-20261230"><script src="{base}assets/theme.js?v=apple-20261230"></script><script defer src="{base}assets/article.js?v=apple-20261230"></script></head><body>{nav(base)}<main class="article-shell"><div class="article-toolbar"><a href="{base}index.html#companies">← 返回企业图鉴</a><button id="mark-read" data-path="{html.escape(rel)}">标为已读</button><a href="{REPO}{rel}">原始 Markdown ↗</a></div>{quick}<div class="article-layout"><article class="prose">{body}</article>{toc_html}</div></main><footer class="footer">图解商业帝国 · 案例与公开证据 · <a href="{base}index.html">探索全书</a></footer><dialog id="image-dialog"><button aria-label="关闭放大图">关闭</button><img alt=""></dialog></body></html>'''
+    page=f'''<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{html.escape(title)} · 图解商业帝国</title><link rel="stylesheet" href="{base}assets/styles.css?v=civilization50-20261231"><script src="{base}assets/theme.js?v=civilization50-20261231"></script><script defer src="{base}assets/article.js?v=civilization50-20261231"></script></head><body>{nav(base)}<main class="article-shell"><div class="article-toolbar"><a href="{base}index.html#companies">← 返回企业图鉴</a><button id="mark-read" data-path="{html.escape(rel)}">标为已读</button><a href="{REPO}{rel}">原始 Markdown ↗</a></div>{quick}<div class="article-layout"><article class="prose">{body}</article>{toc_html}</div></main><footer class="footer">图解商业帝国 · 案例与公开证据 · <a href="{base}index.html">探索全书</a></footer><dialog id="image-dialog"><button aria-label="关闭放大图">关闭</button><img alt=""></dialog></body></html>'''
     dest=out/Path(rel).with_suffix(".html")
     dest.parent.mkdir(parents=True,exist_ok=True);dest.write_text(page,encoding="utf-8")
     return rel

@@ -41,6 +41,16 @@ for name in ["index.html", ".nojekyll", "assets/app.js", "assets/article.js", "a
 assert len(data["companies"]) >= 235 and len(data["products"]) >= 1115
 assert [int(c["slug"].split("-",1)[0]) for c in data["companies"]] == list(range(1,len(data["companies"])+1))
 check_path("history/README.html")
+check_path("ARCHIVE.html")
+check_path("README.html")
+selection=[c for g in data["civilization"]["groups"] for c in g["companies"]]
+assert len(selection)==len({c["slug"] for c in selection})==50
+for c in selection:
+    check_path(c["path"].replace(".md",".html"))
+    check_path(c["diagram"])
+    if c["products"]: check_path(c["products"].replace(".md",".html"))
+for g in data["civilization"]["groups"]: check_path(g["figure"])
+check_path(data["civilization"]["overview"])
 check_path("images/industrial-timeline.svg")
 assert all(c.get("era") and c.get("foundedYear") for c in data["companies"])
 for company in ("56-standard-oil","57-bell-system","58-general-electric","59-ford"):

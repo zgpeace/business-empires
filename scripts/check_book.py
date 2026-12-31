@@ -29,7 +29,7 @@ for p in articles:
         assert cells[0] not in products, (p, line)
         products.add(cells[0])
     product_rows += len(products)
-    for page in ("README.md", "outline.md", "videos.md", "atlas/README.md"):
+    for page in ("ARCHIVE.md", "outline.md", "videos.md", "atlas/README.md"):
         assert f"cases/{p.name}" in (root / page).read_text(), (page, p)
     assert f"../cases/{p.name}" in index, p
     assert f"](../atlas/{p.stem}.svg)" in s, p
@@ -280,3 +280,20 @@ for r in framework_data:
 assert "SMART" in (framework / "worksheet.md").read_text() and "frameworks/README.md" in (root / "README.md").read_text()
 print(f"Verified {len(framework_docs)} business models, {len(framework_figures)} original diagrams, {len(articles)} cross-linked company cases and {len(framework_data)} sourced observations")
 
+
+# The root README is a curated, exactly fifty-entry visual story; archive remains exhaustive.
+import json
+curated = json.loads((root / "history/civilization50.json").read_text())
+selected = [c for g in curated["groups"] for c in g["companies"]]
+home = (root / "README.md").read_text()
+assert len(selected) == len({c["slug"] for c in selected}) == 50
+assert len(re.findall(r"^### \d{2}\. \[", home, re.M)) == 50
+for c in selected:
+    assert f"]({c['path']})" in home and f"]({c['diagram']})" in home, c
+    assert (root / c['path']).is_file() and (root / c['diagram']).is_file(), c
+    assert all(c.get(k) for k in ("why","past","present","future")), c
+for g in curated["groups"]:
+    ElementTree.parse(root / g["figure"])
+ElementTree.parse(root / curated["overview"])
+assert "ARCHIVE.md" in home and home.count("**未来可能影响什么：**") == 50
+print("PASS: exactly 50 curated civilization stories, all with past, present, future and diagrams")
