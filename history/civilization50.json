@@ -29,6 +29,16 @@
             "source": "https://collection.sciencemuseumgroup.org.uk/people/ap24713/boulton-matthew",
             "source2": "https://collection.sciencemuseumgroup.org.uk/people/cp1232/boulton-watt-company",
             "path": "history/civilization/founders-foundation.md#bio-60-boulton-watt"
+          },
+          "current": {
+            "status": "历史主体",
+            "business": "销售、安装和维护改良蒸汽机，部分早期合同与节煤收益挂钩",
+            "products": "矿井抽水、工厂动力、旋转式蒸汽机",
+            "latest": "原合伙已结束；不把现代动力公司收入算作其收入。",
+            "source": "https://collection.sciencemuseumgroup.org.uk/objects/co50950/model-boulton-and-watt-condensing-engine-c-1800",
+            "note": "",
+            "checked": "2026-12-31",
+            "path": "history/civilization/current-business.md#current-60-boulton-watt"
           }
         },
         {
@@ -53,6 +63,16 @@
             "lesson": "工作流程的重组有时比单一机器更具影响力。",
             "source": "https://www.derwentvalleymills.org/discover/derwent-valley-mills-history/derwent-valley-mills-key-figures/key-figures-richard-arkwright-1732-92/",
             "path": "history/civilization/founders-foundation.md#bio-80-arkwright"
+          },
+          "current": {
+            "status": "历史主体",
+            "business": "机械纺纱、棉纱销售与工厂组织模式",
+            "products": "水力纺纱机、克罗姆福德工厂",
+            "latest": "原工厂体系不再按历史主体经营；遗址运营不等于原企业营收。",
+            "source": "https://www.cromfordmills.org.uk/news/have-your-say/",
+            "note": "",
+            "checked": "2026-12-31",
+            "path": "history/civilization/current-business.md#current-80-arkwright"
           }
         },
         {
@@ -78,6 +98,16 @@
             "source": "https://rockarch.org/resources/about-the-rockefellers/john-d-rockefeller-sr/",
             "source2": "https://www.pbs.org/wgbh/americanexperience/features/rockefellers-john/",
             "path": "history/civilization/founders-foundation.md#bio-56-standard-oil"
+          },
+          "current": {
+            "status": "历史主体",
+            "business": "炼油、运输、储存和石油销售曾形成一体化规模",
+            "products": "煤油、润滑油、炼油及管线",
+            "latest": "1911拆分；埃克森美孚、雪佛龙等后继企业独立核算。",
+            "source": "https://civics.supremecourthistory.org/article/standard-oil-company-v-united-states/",
+            "note": "",
+            "checked": "2026-12-31",
+            "path": "history/civilization/current-business.md#current-56-standard-oil"
           }
         },
         {
@@ -109,6 +139,16 @@
               "note": "原文讨论财富的社会责任，不代表其钢铁企业的劳动实践没有争议。",
               "url": "https://media.carnegie.org/filer_public/ab/c9/abc9fb4b-dc86-4ce8-ae31-a983b9a326ed/ccny_essay_1889_thegospelofwealth.pdf#page=10"
             }
+          },
+          "current": {
+            "status": "现存企业",
+            "business": "向汽车、建筑、能源和制造客户销售钢材；现为日本制铁旗下企业",
+            "products": "板材、钢管、电工钢、DRI低碳炼钢",
+            "latest": "2026年10月30日新DRI工厂动工，投资约19亿美元；投资非收入。",
+            "source": "https://www.ussteel.com/media/newsroom/-/blogs/u-s-steel-breaks-ground-on-1-9-billion-arkansas-direct-reduced-iron-production-plant",
+            "note": "",
+            "checked": "2026-12-31",
+            "path": "history/civilization/current-business.md#current-64-us-steel"
           }
         },
         {
@@ -133,6 +173,16 @@
             "lesson": "让一项发明真正普及，往往需要一整套配套设施。",
             "source": "https://www.ge.com/history-ge",
             "path": "history/civilization/founders-foundation.md#bio-58-general-electric"
+          },
+          "current": {
+            "status": "拆分后主体",
+            "business": "旧GE已拆成独立企业；GE Aerospace靠飞机发动机、零部件和维修服务收费",
+            "products": "LEAP、GE9X、GEnx、航发维护；GE Vernova能源、GE HealthCare医疗各属独立公司",
+            "latest": "2026 Q3达成GE Aerospace披露节点；不能把三家财报相加称为旧GE。",
+            "source": "https://www.geaerospace.com/news/investor-relations/ir-updates/ge-aerospace-releases-its-3q26-results",
+            "note": "",
+            "checked": "2026-12-31",
+            "path": "history/civilization/current-business.md#current-58-general-electric"
           }
         },
         {
@@ -164,6 +214,16 @@
               "note": "公司档案转引；不是逐字校验过的原始德语手稿。",
               "url": "https://www.siemens.com/investor/pool/en/investor_relations/downloadcenter/CR-Report_2003_en.pdf#page=15"
             }
+          },
+          "current": {
+            "status": "现存企业",
+            "business": "工厂自动化、工业软件、智能基础设施、交通设备与服务；医疗业务须按集团合并口径阅读",
+            "products": "PLC、TIA Portal、NX、楼宇和电网设备、列车",
+            "latest": "2026财年第四季度集团营收237亿欧元。",
+            "source": "https://press.siemens.com/global/en/pressrelease/earnings-release-and-financial-results-q4-fy-2026",
+            "note": "",
+            "checked": "2026-12-31",
+            "path": "history/civilization/current-business.md#current-62-siemens"
           }
         },
         {
@@ -195,6 +255,16 @@
               "note": "由 The Henry Ford 研究中心整理，节录。",
               "url": "https://findingaids.thehenryford.org/xtf/data/pdf/RC_HenryFordQuotes.pdf#page=11"
             }
+          },
+          "current": {
+            "status": "现存企业",
+            "business": "燃油及混动汽车（Ford Blue）、商用车与车队服务（Ford Pro）、电动车（Model e）、Ford Credit金融",
+            "products": "F-Series、Transit、Mustang、Mach-E",
+            "latest": "2026 Q3财报；2025美国F-Series销量828,832辆，不代表集团所有汽车。",
+            "source": "https://www.shareholder.ford.com/events/event-details/2026/Ford-Motor-Company-Third-Quarter-2026-Earnings/default.aspx",
+            "note": "",
+            "checked": "2026-12-31",
+            "path": "history/civilization/current-business.md#current-59-ford"
           }
         },
         {
@@ -226,6 +296,16 @@
               "note": "是准时生产概念的一部分；不能理解为没有安全库存。",
               "url": "https://www.toyota-global.com/company/history_of_toyota/75years/text/taking_on_the_automotive_business/chapter2/section4/item5.html"
             }
+          },
+          "current": {
+            "status": "现存企业",
+            "business": "汽车制造销售、零部件及汽车贷款租赁；丰田、雷克萨斯与混合动力是核心",
+            "products": "Corolla、Camry、RAV4、Prius、Lexus、汽车金融",
+            "latest": "2027财年上半年（截至2026年9月30日）财报。",
+            "source": "https://global.toyota/pages/global_toyota/ir/financial-results/2027_2q_summary_en.pdf",
+            "note": "",
+            "checked": "2026-12-31",
+            "path": "history/civilization/current-business.md#current-67-toyota"
           }
         },
         {
@@ -257,6 +337,16 @@
               "note": "公司后世宣传资料转引，不是手稿原件。",
               "url": "https://www.deere.com/assets/pdfs/region-1/products/lawn-tractors/riding_lawn_equipment_brochure.pdf#page=18"
             }
+          },
+          "current": {
+            "status": "现存企业",
+            "business": "生产与精准农业设备、小型农机及草坪设备、建筑林业设备、金融服务",
+            "products": "拖拉机、联合收割机、精准农业导航、挖掘机",
+            "latest": "FY2026总销售与收入477.04亿美元，同比增长4%。",
+            "source": "https://www.deere.com/en-us/john-deere-news/fy26-fourth-quarter-earnings",
+            "note": "",
+            "checked": "2026-12-31",
+            "path": "history/civilization/current-business.md#current-82-john-deere"
           }
         }
       ]
@@ -297,6 +387,16 @@
               "note": "关于激光实验成功的节录。梅曼是研究者，不是休斯公司的创办人。",
               "url": "https://hrl.com/about/laser/1960-Delmonico-Speech.pdf#page=1"
             }
+          },
+          "current": {
+            "status": "历史主体",
+            "business": "原业务包括航空电子、雷达、通信卫星；不再独立经营",
+            "products": "激光研究、通信卫星、电子系统",
+            "latest": "2000年Boeing收购空间与通信业务；原企业没有2026独立财报。",
+            "source": "https://boeing.mediaroom.com/2000-10-06-Boeing-Concludes-Acquisition-of-Hughes-Space-and-Communications-Businesses",
+            "note": "",
+            "checked": "2026-12-31",
+            "path": "history/civilization/current-business.md#current-195-hughes"
           }
         },
         {
@@ -321,6 +421,16 @@
             "lesson": "持续积累材料和生产知识，才能发现原产品之外的新用途。",
             "source": "https://libguides.cmog.org/corning_incorporated/houghton",
             "path": "history/civilization/founders-light.md#bio-corning"
+          },
+          "current": {
+            "status": "现存企业",
+            "business": "光通信、玻璃创新（原显示与特种材料）、太阳能、汽车、生命科学及新兴业务",
+            "products": "光纤光缆、Gorilla Glass、显示玻璃、太阳能材料",
+            "latest": "2026 Q3光通信分部销售23.79亿美元，同比增长44%；2026重组分部。",
+            "source": "https://investor.corning.com/news-and-events/news/news-details/2026/Corning-Delivers-Outstanding-Third-Quarter-Results1/default.aspx",
+            "note": "",
+            "checked": "2026-12-31",
+            "path": "history/civilization/current-business.md#current-corning"
           }
         },
         {
@@ -345,6 +455,16 @@
             "lesson": "先理解工厂的加工问题，再选择并掌握关键工具技术。",
             "source": "https://www.trumpf.com/en_US/company/history/1923-1933/",
             "path": "history/civilization/founders-light.md#bio-trumpf"
+          },
+          "current": {
+            "status": "现存企业",
+            "business": "工厂购买机床完成切割、折弯等加工；工业激光设备与光源也是独立重要业务",
+            "products": "激光切割机、数控机床、焊接激光、EUV驱动激光",
+            "latest": "FY2025/26机床业务营收23.77亿欧元；激光技术11.69亿欧元（分部，不等于集团总额）。",
+            "source": "https://www.trumpf.com/filestorage/TRUMPF_Master/Corporate/Newsroom/Fiscal_year_figures/2026/20261015-Annual-Press-Conference-Presentation-2026.pdf#page=5",
+            "note": "",
+            "checked": "2026-12-31",
+            "path": "history/civilization/current-business.md#current-trumpf"
           }
         },
         {
@@ -370,6 +490,16 @@
             "source": "https://www.ebsco.com/research-starters/business-and-management/xerox-corporation/",
             "source2": "https://www.rochester.edu/newscenter/review-sept-oct-2013-chester-carlson-haloid-xerox-electrophotography/",
             "path": "history/civilization/founders-light.md#bio-98-xerox"
+          },
+          "current": {
+            "status": "现存企业",
+            "business": "打印设备、耗材、文档与管理打印服务，以及IT服务；包含收购Lexmark后的业务",
+            "products": "办公打印、生产型打印、Lexmark设备、数字文档服务",
+            "latest": "2026 Q3营收18.7亿美元，GAAP净亏损10.15亿美元；规模不等于盈利。",
+            "source": "https://investors.xerox.com/node/31701",
+            "note": "",
+            "checked": "2026-12-31",
+            "path": "history/civilization/current-business.md#current-98-xerox"
           }
         },
         {
@@ -395,6 +525,16 @@
             "source": "https://global.canon/en/corporate/history/01.html",
             "source2": "https://global.canon/en/c-museum/history/story02.html",
             "path": "history/civilization/founders-light.md#bio-99-canon"
+          },
+          "current": {
+            "status": "现存企业",
+            "business": "打印、影像、医疗设备、工业设备等，不只是卖相机",
+            "products": "EOS、打印机、彩印系统、医疗影像、光刻设备",
+            "latest": "2026前九月净销售3.433357万亿日元；营业利润3276.86亿日元。",
+            "source": "https://global.canon/en/ir/results/2026/rslt2026q3e.pdf#page=2",
+            "note": "",
+            "checked": "2026-12-31",
+            "path": "history/civilization/current-business.md#current-99-canon"
           }
         },
         {
@@ -419,6 +559,16 @@
             "lesson": "复杂技术靠产业共同体，不靠单一英雄。",
             "source": "https://www.asml.com/en/company/stories/2024/asml-founding-story",
             "path": "history/civilization/founders-light.md#bio-92-asml"
+          },
+          "current": {
+            "status": "现存企业",
+            "business": "向晶圆厂销售光刻机并收取装机后的升级与维护服务收入",
+            "products": "EUV、High-NA EUV、DUV光刻机",
+            "latest": "2026 Q3净销售117亿欧元，毛利率57.5%。",
+            "source": "https://www.investor.asml.com/news-releases/news-release-details/asml-reports-eu11.7-billion-total-net-sales-and-eu5.0-billion-net-income-q3-2026",
+            "note": "",
+            "checked": "2026-12-31",
+            "path": "history/civilization/current-business.md#current-92-asml"
           }
         }
       ]
@@ -452,6 +602,16 @@
             "source": "https://about.att.com/innovation/intellectualproperty/ip_brands/ip_history.html",
             "source2": "https://www.computerhistory.org/siliconengine/timeline/",
             "path": "history/civilization/founders-compute.md#bio-57-bell-system"
+          },
+          "current": {
+            "status": "历史主体",
+            "business": "曾靠电话接入、长途通信和设备服务收入；1984拆分",
+            "products": "固定电话网、交换机、贝尔实验室研究",
+            "latest": "现AT&T与Verizon等单独经营；2026 Q3 AT&T财报非原贝尔体系收入。",
+            "source": "https://about.att.com/story/2026/3q-earnings.html",
+            "note": "",
+            "checked": "2026-12-31",
+            "path": "history/civilization/current-business.md#current-57-bell-system"
           }
         },
         {
@@ -477,6 +637,16 @@
             "source": "https://www.tshaonline.org/handbook/entries/texas-instruments",
             "source2": "https://www.ti.com/en-us/about-ti",
             "path": "history/civilization/founders-compute.md#bio-95-texas-instruments"
+          },
+          "current": {
+            "status": "现存企业",
+            "business": "销售模拟芯片和嵌入式处理器，客户主要是工业、汽车、消费电子等制造商",
+            "products": "电源管理、放大器、转换器、微控制器",
+            "latest": "2026 Q3营收60.6亿美元，净利24.3亿美元。",
+            "source": "https://www.ti.com/en-us/about-ti/newsroom/news-releases/2026/2026-10-21-ti-reports-third-quarter-2026-financial-results-and-shareholder-returns",
+            "note": "",
+            "checked": "2026-12-31",
+            "path": "history/civilization/current-business.md#current-95-texas-instruments"
           }
         },
         {
@@ -508,6 +678,16 @@
               "note": "回顾人才及技术衍生，不是定量统计。",
               "url": "https://computerhistory.org/stories/spinoff-fairchild/"
             }
+          },
+          "current": {
+            "status": "历史主体",
+            "business": "曾销售晶体管、集成电路与功率半导体；原公司不再独立披露",
+            "products": "平面晶体管、早期集成电路、功率MOSFET",
+            "latest": "2016年onsemi收购；后继企业财报不能算作原仙童。",
+            "source": "https://www.onsemi.com/company/about-onsemi/company-history",
+            "note": "",
+            "checked": "2026-12-31",
+            "path": "history/civilization/current-business.md#current-96-fairchild"
           }
         },
         {
@@ -539,6 +719,16 @@
               "note": "Watson 推广的企业座右铭，并非他在1911年创建CTR。",
               "url": "https://www.ibm.com/history/think"
             }
+          },
+          "current": {
+            "status": "现存企业",
+            "business": "企业软件订阅、技术咨询、基础设施与融资；软件和基础设施是增长驱动",
+            "products": "Red Hat、watsonx、IBM Z、咨询服务",
+            "latest": "2026 Q3正式业绩；不是昔日个人电脑厂商（PC业务已出售）。",
+            "source": "https://newsroom.ibm.com/2026-10-21-IBM-RELEASES-THIRD-QUARTER-RESULTS",
+            "note": "",
+            "checked": "2026-12-31",
+            "path": "history/civilization/current-business.md#current-66-ibm"
           }
         },
         {
@@ -570,6 +760,16 @@
               "note": "写于 Intel 成立之前，表达对集成电路长期影响的判断。",
               "url": "https://www.computerhistory.org/semiconductor/assets/media/classic-papers-pdfs/Moore_1965_Article.pdf#page=1"
             }
+          },
+          "current": {
+            "status": "现存企业",
+            "business": "客户端及数据中心处理器、制造代工等；内部代工交易需抵销，不把分部相加",
+            "products": "Core、Xeon、Intel Foundry、制造工艺",
+            "latest": "2026 Q3财报，客户端/服务器CPU与制造业务并行。",
+            "source": "https://www.intc.com/news-events/press-releases/detail/1786/intel-reports-third-quarter-2026-financial-results",
+            "note": "",
+            "checked": "2026-12-31",
+            "path": "history/civilization/current-business.md#current-08-intel"
           }
         },
         {
@@ -594,6 +794,16 @@
             "lesson": "从兼容客户已有工具开始，也能用质量、效率和价格逐步建立竞争。",
             "source": "https://www.amd.com/en/blogs/2024/amd-55th-anniversary-special-relive-history-with-.html",
             "path": "history/civilization/founders-compute.md#bio-55-amd"
+          },
+          "current": {
+            "status": "现存企业",
+            "business": "数据中心CPU及AI加速器、客户端和游戏芯片、嵌入式产品",
+            "products": "EPYC、Instinct、Ryzen、Radeon、FPGA",
+            "latest": "2026 Q3财报，AI加速器不是唯一收入；游戏主机半定制芯片仍有业务。",
+            "source": "https://ir.amd.com/news-events/press-releases/detail/1303/amd-reports-third-quarter-2026-financial-results",
+            "note": "",
+            "checked": "2026-12-31",
+            "path": "history/civilization/current-business.md#current-55-amd"
           }
         },
         {
@@ -618,6 +828,16 @@
             "lesson": "有时出售设计和标准，比出售每颗成品更能扩大生态。",
             "source": "https://newsroom.arm.com/blog/arm-official-history",
             "path": "history/civilization/founders-compute.md#bio-102-arm"
+          },
+          "current": {
+            "status": "现存企业",
+            "business": "芯片架构与IP授权费、按出货计的版税；主要不是自己生产芯片",
+            "products": "Arm Cortex、Neoverse、架构授权",
+            "latest": "FY2027 Q2营收14.4亿美元，同比增长27%。",
+            "source": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000141/exhibit992fye27q230-sepx26.htm",
+            "note": "",
+            "checked": "2026-12-31",
+            "path": "history/civilization/current-business.md#current-102-arm"
           }
         },
         {
@@ -642,6 +862,16 @@
             "lesson": "把产业链中高成本的共通能力做成服务，能让更多人参与创新。",
             "source": "https://computerhistory.org/profile/morris-chang-honorary-council/",
             "path": "history/civilization/founders-compute.md#bio-93-tsmc"
+          },
+          "current": {
+            "status": "现存企业",
+            "business": "替客户生产设计好的芯片、先进封装等制造服务；不靠自有品牌手机赚钱",
+            "products": "先进制程、成熟制程、CoWoS、SoIC",
+            "latest": "2026 Q3合并营收1.49424万亿新台币。",
+            "source": "https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/526b65af7305df2dde6b9ece6812b1fdf1e49f9b/3Q26%20EarningsRelease.pdf#page=1",
+            "note": "",
+            "checked": "2026-12-31",
+            "path": "history/civilization/current-business.md#current-93-tsmc"
           }
         },
         {
@@ -666,6 +896,16 @@
             "lesson": "长期制造能力需要产业投资、人才培养和反复验证。",
             "source": "https://news.samsung.com/global/the-history-of-samsung-electronics-1-paving-a-new-path-19681970",
             "path": "history/civilization/founders-compute.md#bio-94-samsung"
+          },
+          "current": {
+            "status": "现存企业",
+            "business": "内存、代工及系统芯片；手机网络、电视家电、显示、Harman汽车及音频",
+            "products": "DRAM、NAND、HBM、Galaxy、OLED、家电",
+            "latest": "2026 Q3集团营收195.3万亿韩元。",
+            "source": "https://news.samsung.com/global/samsung-electronics-announces-third-quarter-2026-results",
+            "note": "",
+            "checked": "2026-12-31",
+            "path": "history/civilization/current-business.md#current-94-samsung"
           }
         },
         {
@@ -698,6 +938,16 @@
               "note": "乔布斯引用该杂志的告别语，并非他原创。",
               "url": "https://news.stanford.edu/stories/2005/06/youve-got-find-love-jobs-says"
             }
+          },
+          "current": {
+            "status": "现存企业",
+            "business": "硬件销售与服务收费；iPhone是主要收入来源，服务增长不能忽略",
+            "products": "iPhone、Mac、iPad、Apple Watch、AirPods、App Store、iCloud",
+            "latest": "FY2026 Q4总收入1144.77亿美元，iPhone 575.83亿约50.3%，服务315.73亿约27.6%。",
+            "source": "https://www.apple.com/newsroom/pdfs/fy2026q4/FY26_Q4_Consolidated_Financial_Statements.pdf#page=1",
+            "note": "",
+            "checked": "2026-12-31",
+            "path": "history/civilization/current-business.md#current-03-apple"
           }
         },
         {
@@ -729,6 +979,16 @@
               "note": "公司早年的共同愿景，来自盖茨的后续回忆。",
               "url": "https://news.microsoft.com/speeches/bill-gates-2013-microsoft-research-faculty-summit/"
             }
+          },
+          "current": {
+            "status": "现存企业",
+            "business": "生产力和业务软件、智能云、个人计算；订阅软件、Azure用量及游戏等收费",
+            "products": "Microsoft 365、Azure、Windows、Dynamics、LinkedIn、GitHub、Xbox、Copilot",
+            "latest": "FY2027 Q1营收923亿美元（截至2026年9月30日），同比+19%。",
+            "source": "https://www.microsoft.com/en-us/Investor/earnings/FY-2027-Q1/press-release-webcast",
+            "note": "",
+            "checked": "2026-12-31",
+            "path": "history/civilization/current-business.md#current-10-microsoft"
           }
         },
         {
@@ -753,6 +1013,16 @@
             "lesson": "面对标准之争，要用可验证的技术性能与生态合作证明选择。",
             "source": "https://www.qualcomm.com/company",
             "path": "history/civilization/founders-compute.md#bio-103-qualcomm"
+          },
+          "current": {
+            "status": "现存企业",
+            "business": "QCT芯片与QTL专利授权两条收费路径；覆盖手机、汽车及物联网",
+            "products": "Snapdragon、调制解调器、汽车数字平台、无线专利授权",
+            "latest": "FY2026合并营收431.20亿美元。",
+            "source": "https://s204.q4cdn.com/645488518/files/content_files/QCOM-09-27-26-10-K_Final-v2-IR.pdf#page=57",
+            "note": "",
+            "checked": "2026-12-31",
+            "path": "history/civilization/current-business.md#current-103-qualcomm"
           }
         }
       ]
@@ -785,6 +1055,16 @@
             "lesson": "先解决身边真实的互操作问题，再把它做成通用产品。",
             "source": "https://heritage.cisco.com/1984_roots/",
             "path": "history/civilization/founders-network.md#bio-115-cisco"
+          },
+          "current": {
+            "status": "现存企业",
+            "business": "网络设备、安全、协作、可观测性产品和相关订阅服务；Splunk是现代组合的一部分",
+            "products": "交换机、路由器、Webex、Splunk、安全软件、AI网络",
+            "latest": "FY2027 Q1收入185亿美元，同比增长24%。",
+            "source": "https://investor.cisco.com/news/news-details/2026/CISCO-REPORTS-FIRST-QUARTER-EARNINGS/default.aspx",
+            "note": "",
+            "checked": "2026-12-31",
+            "path": "history/civilization/current-business.md#current-115-cisco"
           }
         },
         {
@@ -809,6 +1089,16 @@
             "lesson": "做研发要承受长期投入；独立技术、客户信任与合规都重要。",
             "source": "https://www.huawei.com/en/executives/board-of-directors/ren-zhengfei",
             "path": "history/civilization/founders-network.md#bio-113-huawei"
+          },
+          "current": {
+            "status": "现存企业",
+            "business": "通信及算力等ICT基础设施、消费产品、云、数字能源、智能汽车解决方案",
+            "products": "基站、Mate/Pura、昇腾、鲲鹏、华为云、FusionSolar、智能驾驶解决方案",
+            "latest": "2025正式年报营收8809.41亿元；ICT 3750.14亿元、消费者3444.73亿元。云跨分部收入不可重复相加。",
+            "source": "https://www-file.huawei.com/dam/asset/view/dec782afd1544f558c32fc76e3141334.pdf#page=23",
+            "note": "最新核实的官方完整分部年报；2026上半年公开融资资料报道见原案例，勿当年报。",
+            "checked": "2026-12-31",
+            "path": "history/civilization/current-business.md#current-113-huawei"
           }
         },
         {
@@ -833,6 +1123,16 @@
             "lesson": "企业可以更新业务，但不能把既有品牌优势误当成新技术能力。",
             "source": "https://www.nokia.com/sites/default/files/2021-03/Nokia_Annual_Report_2020_English.pdf",
             "path": "history/civilization/founders-network.md#bio-110-nokia"
+          },
+          "current": {
+            "status": "现存企业",
+            "business": "通信网络基础设施、移动网络技术与设备、专利授权；不再是昔日手机零售巨头",
+            "products": "光网络、IP路由、5G无线网络、专利许可",
+            "latest": "2026 Q3净销售51.54亿欧元，上年同期47亿欧元。",
+            "source": "https://www.nokia.com/newsroom/nokia-corporation-interim-report-for-q3-2026/",
+            "note": "",
+            "checked": "2026-12-31",
+            "path": "history/civilization/current-business.md#current-110-nokia"
           }
         },
         {
@@ -864,6 +1164,16 @@
               "note": "信件讨论公司长期治理与非短期导向。",
               "url": "https://abc.xyz/investor/founders-letters/ipo-letter/"
             }
+          },
+          "current": {
+            "status": "现存企业",
+            "business": "Alphabet旗下Google主要靠搜索与广告、YouTube广告、订阅/平台/设备和企业云；Other Bets另列",
+            "products": "Google Search、YouTube、Android、Ads、GCP、Gemini",
+            "latest": "2026 Q3 Alphabet营收1276亿美元：搜索及其他633.50亿、YouTube广告112.07亿、Google Cloud 307.09亿。",
+            "source": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/R11.htm",
+            "note": "",
+            "checked": "2026-12-31",
+            "path": "history/civilization/current-business.md#current-02-google"
           }
         },
         {
@@ -895,6 +1205,16 @@
               "note": "该信提出长期股东价值与市场领导策略，不是每项长期项目都会成功。",
               "url": "https://www.aboutamazon.com/news/company-news/amazons-original-1997-letter-to-shareholders"
             }
+          },
+          "current": {
+            "status": "现存企业",
+            "business": "自营和第三方电商、物流/卖家服务、Prime订阅、广告与AWS云；收入与利润来源不一样",
+            "products": "Marketplace、Prime、FBA、Amazon Ads、S3、EC2、Lambda、Bedrock",
+            "latest": "2026 Q3集团销售2019亿美元；AWS销售460亿（22.8%），营业利润178亿（集团281亿的约63.3%）。",
+            "source": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/",
+            "note": "",
+            "checked": "2026-12-31",
+            "path": "history/civilization/current-business.md#current-01-amazon"
           }
         },
         {
@@ -926,6 +1246,16 @@
               "note": "创立时社会使命的节录；不等于隐私或内容管理已经解决。",
               "url": "https://www.sec.gov/Archives/edgar/data/1326801/000119312512208192/d287954ds1a.htm"
             }
+          },
+          "current": {
+            "status": "现存企业",
+            "business": "Family of Apps主要依靠广告，另有其他服务收入；Reality Labs做虚拟/增强现实硬件与软件",
+            "products": "Facebook、Instagram、WhatsApp、Messenger、Meta Ads、Quest",
+            "latest": "2026 Q3总收入646.01亿美元；广告630.61亿约97.6%；Reality Labs营收4.43亿、营业亏损41.29亿。",
+            "source": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/",
+            "note": "",
+            "checked": "2026-12-31",
+            "path": "history/civilization/current-business.md#current-04-facebook"
           }
         },
         {
@@ -957,6 +1287,16 @@
               "note": "企业公开价值观，不能仅凭此归为马云的逐字原话。",
               "url": "https://home.alibabagroup.com/en-US/about-alibaba"
             }
+          },
+          "current": {
+            "status": "现存企业",
+            "business": "2026年调整分部：电商集团（国内电商、即时零售、国际电商、全球批发）、AI云与计算、AI实验室与应用、其他",
+            "products": "淘宝、天猫、速卖通、1688、淘宝闪购、阿里云、通义、平头哥；蚂蚁非合并业务",
+            "latest": "截至2026年9月30日半年合并收入5404.72亿元；电商集团4030.99亿、AI云计算1094.10亿（含分部内口径，合并抵销）。",
+            "source": "https://www.sec.gov/Archives/edgar/data/1577552/000110465926133074/tm2630976d1_ex99-1.pdf#page=6",
+            "note": "",
+            "checked": "2026-12-31",
+            "path": "history/civilization/current-business.md#current-07-alibaba"
           }
         },
         {
@@ -982,6 +1322,16 @@
             "source": "https://www.tencent.com/en-us/articles/80153.html",
             "source2": "https://www.tencent.com/zh-cn/team/ma-huateng-pony-ma/",
             "path": "history/civilization/founders-network.md#bio-05-tencent"
+          },
+          "current": {
+            "status": "现存企业",
+            "business": "游戏（国内+海外）是大支柱，此外是金融科技与企业服务、广告和社交增值服务。微信免费聊天本身不是全部商业模式",
+            "products": "王者荣耀、和平精英、三角洲行动、无畏契约、英雄联盟、PUBG MOBILE、Supercell游戏；微信/QQ、微信支付、视频号、小程序、腾讯云",
+            "latest": "2026 Q3集团营收2073.36亿元；国内游戏476亿（+11%）、国际游戏189亿（-9%），合计665亿约32.1%；金融科技及企业服务636.55亿、广告430.49亿。",
+            "source": "https://www.tencent.com/wp-content/uploads/2026/11/E700_3Qresults.pdf#page=6",
+            "note": "游戏与社交网络同属增值服务；不得与增值服务合计重复相加。",
+            "checked": "2026-12-31",
+            "path": "history/civilization/current-business.md#current-05-tencent"
           }
         },
         {
@@ -1006,6 +1356,16 @@
             "lesson": "一套各方都愿意遵守的交易规则，也可以成为长期商业基础。",
             "source": "https://www.deewhock.com/biography",
             "path": "history/civilization/founders-network.md#bio-137-visa"
+          },
+          "current": {
+            "status": "现存企业",
+            "business": "向参与支付网络的机构收服务、处理及跨境等费用，另有增值服务；不把消费者刷卡金额当营收",
+            "products": "Visa支付网络、Visa Direct、安全风控、商业解决方案",
+            "latest": "FY2026净营收459亿美元，同比增长15%，处理2813亿笔交易。",
+            "source": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000126/q42026earningsrelease.htm",
+            "note": "",
+            "checked": "2026-12-31",
+            "path": "history/civilization/current-business.md#current-137-visa"
           }
         },
         {
@@ -1030,6 +1390,16 @@
             "lesson": "小规模、低成本实验能帮助检验大胆的产品假设。",
             "source": "https://about.netflix.com/en/leadership",
             "path": "history/civilization/founders-network.md#bio-18-netflix"
+          },
+          "current": {
+            "status": "现存企业",
+            "business": "内容订阅费为主要模式，同时开展广告套餐、直播及游戏等；不能把观看时长当收入",
+            "products": "Netflix会员、广告套餐、原创剧集、直播内容、游戏",
+            "latest": "2026 Q3股东信；订阅与广告并行，单部剧收入未独立披露。",
+            "source": "https://s22.q4cdn.com/959853165/files/doc_financials/2026/q3/FINAL-Q3-26-Shareholder-Letter.pdf?trk=article-ssr-frontend-pulse_little-text-block#page=2",
+            "note": "",
+            "checked": "2026-12-31",
+            "path": "history/civilization/current-business.md#current-18-netflix"
           }
         }
       ]
@@ -1069,6 +1439,16 @@
               "note": "演讲还强调谦逊和从失败中学习，而非不顾安全冒进。",
               "url": "https://blogs.nvidia.com/blog/huang-ntu-commencement/"
             }
+          },
+          "current": {
+            "status": "现存企业",
+            "business": "数据中心AI计算和网络成为绝大部分收入，游戏GPU、专业可视化、汽车仍存在",
+            "products": "Vera Rubin、Blackwell、CUDA、NVLink、InfiniBand、GeForce、汽车计算",
+            "latest": "FY2027 Q3（截至2026年10月25日）营收1158亿美元，其中数据中心1076亿，约92.9%。",
+            "source": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027",
+            "note": "",
+            "checked": "2026-12-31",
+            "path": "history/civilization/current-business.md#current-51-nvidia"
           }
         },
         {
@@ -1093,6 +1473,16 @@
             "lesson": "先在可检验环境中证明能力，再探索更复杂的科学问题。",
             "source": "https://www.ucl.ac.uk/health/news/2023/oct/demis-hassabis-give-ucl-prize-lecture-2023",
             "path": "history/civilization/founders-ai.md#bio-54-deepmind"
+          },
+          "current": {
+            "status": "集团研究机构",
+            "business": "Google旗下研究及模型开发团队；成果通过Google产品、云和合作生态商业化，未作为独立公司披露收入",
+            "products": "Gemini、AlphaFold、科学研究模型",
+            "latest": "2026-12-10发布AlphaFold激酶相关研究；不得把Alphabet云收入等同于DeepMind收入。",
+            "source": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+            "note": "",
+            "checked": "2026-12-31",
+            "path": "history/civilization/current-business.md#current-54-deepmind"
           }
         },
         {
@@ -1124,6 +1514,16 @@
               "note": "创立公告的节录，不能当作单个创始人的个人原话或今天已实现的结果。",
               "url": "https://openai.com/index/introducing-openai/"
             }
+          },
+          "current": {
+            "status": "非独立公开财报",
+            "business": "通过ChatGPT付费订阅、API调用与企业服务商业化，并继续扩展开发工具",
+            "products": "ChatGPT、API、Codex、模型与企业工作流",
+            "latest": "2026年12月产品发布记录；本次未获得可核验的完整同期合并财报，不填估算收入。",
+            "source": "https://openai.com/news/product-releases/?display=list",
+            "note": "",
+            "checked": "2026-12-31",
+            "path": "history/civilization/current-business.md#current-52-openai"
           }
         },
         {
@@ -1156,6 +1556,16 @@
               "note": "早期融资声明节录，反映当时研究导向，不是对后来所有产品的承诺。",
               "url": "https://www.anthropic.com/news/anthropic-raises-124-million-to-build-more-reliable-general-ai-systems"
             }
+          },
+          "current": {
+            "status": "非独立公开财报",
+            "business": "通过Claude订阅、API、企业与合作云平台提供模型服务",
+            "products": "Claude、Claude Code、API、MCP生态",
+            "latest": "2026-12-21产品更新；本次未获得可核验的完整同期合并财报，不填估算收入。",
+            "source": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+            "note": "",
+            "checked": "2026-12-31",
+            "path": "history/civilization/current-business.md#current-53-anthropic"
           }
         }
       ]
@@ -1195,6 +1605,16 @@
               "note": "公司价值观由此发展；并非所有风险都可完全消除。",
               "url": "https://www.maersk.com/about/our-history/the-founding-family"
             }
+          },
+          "current": {
+            "status": "现存企业",
+            "business": "船运运费、港口码头收费、仓储及端到端物流服务",
+            "products": "集装箱海运、APM Terminals、仓储、供应链管理",
+            "latest": "2026 Q3集团EBITDA 47亿美元（不是营收），EBIT 33亿美元；物流与服务收入同比+13%。",
+            "source": "https://www.maersk.com/news/articles/2026/11/05/maersk-higher-earnings-raises-full-year-guidance",
+            "note": "",
+            "checked": "2026-12-31",
+            "path": "history/civilization/current-business.md#current-84-maersk"
           }
         },
         {
@@ -1220,6 +1640,16 @@
             "source": "https://www.boeing.com/content/dam/boeing/boeingdotcom/history-biography/pdf/william-e-boeing-biography.pdf",
             "source2": "https://www.boeing.com/features/2026/02/how-william-boeings-foresight-kept-the-company-close-to-dc",
             "path": "history/civilization/founders-systems.md#bio-73-boeing"
+          },
+          "current": {
+            "status": "现存企业",
+            "business": "商用客货机、国防航天项目、全球维修与备件服务",
+            "products": "737、787、777、航空航天系统、全球服务",
+            "latest": "2026 Q3商业飞机分部收入107亿美元、经营利润率-6.5%（非集团）。",
+            "source": "https://investors.boeing.com/investors/news/press-release-details/2026/Boeing-Reports-Third-Quarter-Results/",
+            "note": "",
+            "checked": "2026-12-31",
+            "path": "history/civilization/current-business.md#current-73-boeing"
           }
         },
         {
@@ -1244,6 +1674,16 @@
             "lesson": "看似不同的家庭用品可能共享制造、渠道与客户需求。",
             "source": "https://canary.us.pg.com/blogs/pg-misspelling-procter-and-gamble/",
             "path": "history/civilization/founders-systems.md#bio-34-pg"
+          },
+          "current": {
+            "status": "现存企业",
+            "business": "美妆、护理、健康、织物与家居、婴儿女性家庭护理等快消商品",
+            "products": "Tide、Pampers、Gillette、Oral-B、SK-II、Olay、Head & Shoulders",
+            "latest": "FY2027 Q1正式财报；品牌、分部、集团收入不可混用。",
+            "source": "https://us.pg.com/newsroom/news-releases/PG-Announces-Fiscal-Year-2027-First-Quarter-Results/",
+            "note": "",
+            "checked": "2026-12-31",
+            "path": "history/civilization/current-business.md#current-34-pg"
           }
         },
         {
@@ -1275,6 +1715,16 @@
               "note": "节录；理解时也要考虑员工待遇、供应商及社区。",
               "url": "https://corporate.walmart.com/about/sam-walton"
             }
+          },
+          "current": {
+            "status": "现存企业",
+            "business": "门店与线上零售、Sam’s Club会员、广告和平台服务；薄利高周转",
+            "products": "Walmart、Sam’s Club、Walmart+、Walmart Connect、门店履约",
+            "latest": "FY2027 Q3财报；包括美国、国际及Sam’s Club业务。",
+            "source": "https://stock.walmart.com/_assets/_4270e50c4c5947182b0216433ae2d92f/walmart/db/938/10001/earnings_release/Earnings_Release_%28FY27_Q3%29.pdf#page=1",
+            "note": "",
+            "checked": "2026-12-31",
+            "path": "history/civilization/current-business.md#current-32-walmart"
           }
         },
         {
@@ -1299,6 +1749,16 @@
             "lesson": "化学技术商业化须重视质量、健康影响及长期独立检验。",
             "source": "https://www.bayer.com/en/about-us/history/history-timeline",
             "path": "history/civilization/founders-systems.md#bio-79-bayer"
+          },
+          "current": {
+            "status": "现存企业",
+            "business": "处方药、农业种子及作物保护、非处方消费保健",
+            "products": "处方药、种子及植保、Aspirin等消费健康产品",
+            "latest": "2026 Q3集团销售100.53亿欧元，上年同期96.60亿欧元。",
+            "source": "https://reports.bayer.com/quarterly-statement-q3-2026/en/earnings-performance.html",
+            "note": "",
+            "checked": "2026-12-31",
+            "path": "history/civilization/current-business.md#current-79-bayer"
           }
         },
         {
@@ -1323,6 +1783,16 @@
             "lesson": "积累材料研究平台能够打开多个产业，但不能忽略污染和产品安全。",
             "source": "https://blogs.loc.gov/inside_adams/2021/07/du-pont/",
             "path": "history/civilization/founders-systems.md#bio-61-dupont"
+          },
+          "current": {
+            "status": "现存企业",
+            "business": "现杜邦聚焦医疗与水处理技术、多元工业材料；已拆分业务不再算入当前营收",
+            "products": "水过滤膜、医疗材料、工业特种材料；历史尼龙等不能直接等同当前分部",
+            "latest": "2026 Q3现集团净销售19亿美元；Qnity已独立。",
+            "source": "https://www.investors.dupont.com/news/news-details/2026/DuPont-Reports-Third-Quarter-2026-Results/default.aspx",
+            "note": "",
+            "checked": "2026-12-31",
+            "path": "history/civilization/current-business.md#current-61-dupont"
           }
         },
         {
@@ -1347,6 +1817,16 @@
             "lesson": "解决现场工况比追求漂亮的产品参数更重要。",
             "source": "https://www.caterpillar.com/en/company/about-caterpillar/history.html",
             "path": "history/civilization/founders-systems.md#bio-188-caterpillar"
+          },
+          "current": {
+            "status": "现存企业",
+            "business": "建筑、采矿、动力和能源设备及金融服务；销售设备也提供零件、维护与融资",
+            "products": "挖掘机、矿用卡车、发电机组、发动机、Cat Financial",
+            "latest": "2026 Q3销售及收入207亿美元（+17%），营业利润率20.4%。",
+            "source": "https://www.caterpillar.com/en/news/corporate-press-releases/h/3q26-results-caterpillar-inc.html",
+            "note": "",
+            "checked": "2026-12-31",
+            "path": "history/civilization/current-business.md#current-188-caterpillar"
           }
         },
         {
@@ -1379,6 +1859,16 @@
               "note": "原文节录，说明造跑车作为阶段性商业选择，并不等于后续目标已全达成。",
               "url": "https://www.tesla.com/es_mx/secret-master-plan"
             }
+          },
+          "current": {
+            "status": "现存企业",
+            "business": "汽车占营收大头，另有储能/发电和服务；自动驾驶与机器人长期机会不等于已实现收入",
+            "products": "Model 3/Y、Megapack、Powerwall、充电与服务、辅助驾驶",
+            "latest": "2026 Q3总营收280.46亿美元，其中汽车205.60亿（73.3%）、能源28.81亿、服务及其他46.05亿。",
+            "source": "https://ir.tesla.com/_flysystem/s3/sec/000162828026066738/tsla-20261021-gen.pdf#page=7",
+            "note": "",
+            "checked": "2026-12-31",
+            "path": "history/civilization/current-business.md#current-42-tesla"
           }
         },
         {
@@ -1403,6 +1893,16 @@
             "lesson": "大胆设想需要可检查的试验、资金边界与风险管理。",
             "source": "https://www.nasa.gov/news-release/first-contracted-spacex-resupply-mission-launches-with-nasa-cargo-to-space-station/",
             "path": "history/civilization/founders-systems.md#bio-43-spacex"
+          },
+          "current": {
+            "status": "现存企业",
+            "business": "2026年上市后披露航天发射、连接服务与Super Intelligence业务；不再仅是发射公司",
+            "products": "Falcon 9、Starship、Starlink、AI算力/应用（含Grok及Cursor相关业务）",
+            "latest": "2026-06-12以SPCX挂牌；2026 Q3正式披露总营收146亿美元（+161%），净利44亿美元。",
+            "source": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066482/spaceexplorationtechnologi.htm",
+            "note": "上市公告：https://s21.q4cdn.com/184289198/files/doc_news/2026/Jun/15/Apex-Greenshoe-Press-Release-FINAL.pdf#page=1",
+            "checked": "2026-12-31",
+            "path": "history/civilization/current-business.md#current-43-spacex"
           }
         }
       ]
@@ -1493,5 +1993,11 @@
     "path": "history/civilization/founders.md",
     "diagram": "history/civilization/founders-paths.svg",
     "quoteCount": 21
+  },
+  "currentOverview": {
+    "path": "history/civilization/current-business.md",
+    "diagram": "history/civilization/tencent-revenue-2026q3.svg",
+    "checked": "2026-12-31",
+    "count": 50
   }
 }

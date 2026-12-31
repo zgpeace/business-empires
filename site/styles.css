@@ -282,3 +282,10 @@ body:has(dialog[open]){overflow:hidden}
 .founder-overview h3{margin:0}
 .founder-overview .visual-open{border-radius:12px}
 @media(max-width:760px){.founder-overview{grid-template-columns:1fr}.people-details{padding:9px}.people-founders{font-size:13px}}
+
+.current-business{margin:16px 0;padding:14px 16px;background:var(--paper);border:1px solid var(--line,#d2d2d7);border-radius:14px;overflow-wrap:anywhere}
+.current-business p{font-size:14px;line-height:1.65;margin:8px 0}
+.current-business strong{font-weight:650}
+.current-overview{display:grid;grid-template-columns:1fr minmax(180px,380px);gap:20px;align-items:center;margin-top:18px}
+.current-overview h3{margin:0}
+@media(max-width:760px){.current-overview{grid-template-columns:1fr}.current-business{padding:12px}}

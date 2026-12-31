@@ -87,6 +87,10 @@ SpaceX 由埃隆·马斯克 2002 年创立，目标是降低进入太空的成�
 
 ---
 
+## 2026 年的新业务边界
+
+2026-06-12以SPCX挂牌；2026 Q3正式披露总营收146亿美元（+161%），净利44亿美元。 2026年上市后披露航天发射、连接服务与Super Intelligence业务；不再仅是发射公司。 [季度财报](https://www.sec.gov/Archives/edgar/data/1181412/000162828026066482/spaceexplorationtechnologi.htm) · [上市公告](https://s21.q4cdn.com/184289198/files/doc_news/2026/Jun/15/Apex-Greenshoe-Press-Release-FINAL.pdf#page=1)。历史发射故事仍然适用，但不能把它等同于当代集团收入。
+
 ## 公司档案
 
 <img src="../logos/spacex.svg" alt="SpaceX 单色品牌标志" width="120">
@@ -114,7 +118,7 @@ SpaceX 由埃隆·马斯克 2002 年创立，目标是降低进入太空的成�
 - 2017 首次重复发射已飞过的一级
 - 2019 开始批量发射 Starlink 卫星
 - 2020 载人龙飞船
-- **最新核对节点**：[2026-10 Falcon 9 一级重复飞行](https://www.spacex.com/launches/sl-15-18)（2026-12-30 核对）
+- **最新核对节点**：[2026 Q3上市公司财报：营收146亿美元](https://www.sec.gov/Archives/edgar/data/1181412/000162828026066482/spaceexplorationtechnologi.htm)（2026-12-31 核对）
 
 ### 商业亮点
 
@@ -162,3 +166,4 @@ SpaceX 由埃隆·马斯克 2002 年创立，目标是降低进入太空的成�
 ---
 
 上一篇 · [特斯拉](42-tesla.md)　｜　下一篇 · [美团](44-meituan.md)　｜　[回到目录](../README.md)
+

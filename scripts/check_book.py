@@ -321,3 +321,16 @@ for c in selected:
 assert sum("quote" in c["people"] for c in selected)==curated["founderOverview"]["quoteCount"]==21
 ElementTree.parse(root/curated["founderOverview"]["diagram"])
 print("PASS: 50 bilingual company and founder profiles; 21 cited remarks or statements")
+
+# Current business layer includes all 50, original source and a financial/organizational boundary.
+assert home.count("**当前核心业务（")==home.count("**最近核实的经营节点：**")==50
+for c in selected:
+    r=c["current"]
+    assert all(r.get(k) for k in ("status","business","products","latest","source","checked","path")),c
+    assert r["source"].startswith("https://")
+    file,anchor=r["path"].split("#",1)
+    assert f'<a name="{anchor}"></a>' in (root/file).read_text()
+    assert f"]({r['source']})" in home
+assert "665亿" in next(c for c in selected if c["slug"]=="05-tencent")["current"]["latest"]
+ElementTree.parse(root/curated["currentOverview"]["diagram"])
+print("PASS: all 50 current business profiles, original sources and Tencent revenue chart")

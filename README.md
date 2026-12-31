@@ -44,6 +44,14 @@
 
 [人物档案总览：50 家创始团队、简历、创业故事与名言](history/civilization/founders.md)。每个企业条目新增英文名称、成立信息和人物故事。对于合并、合资或研究机构，把组织创办者、关键发明者、早期投资人与后来经营者分别标明。21 家收录可查证的引语、公司口号或组织声明；其他条目保留明确标注的编辑启示，不编造名人原话。
 
+## 今天这些公司靠什么经营？
+
+历史贡献不等于现在的主业。**50 家精选公司均补充当前核心业务、代表产品、最新已核实的经营节点和资料链接（2026-12-31 更新）。** 例如：腾讯游戏约占集团营收三成；英伟达数据中心已成为主要收入来源；亚马逊 AWS 收入占比与营业利润占比相差很大。没有独立主体或财报的机构按历史/组织边界标注，不编造营收。
+
+![腾讯2026年第三季度收入结构：游戏约占32%，与金融科技及企业服务同为重要支柱](history/civilization/tencent-revenue-2026q3.svg)
+
+[50 家企业的当前业务与经营数据总览](history/civilization/current-business.md) · [腾讯游戏与其他业务的收入拆解](cases/05-tencent.md#今天的收入结构)
+
 ## 01 机器、能源与规模生产
 
 把体力放大，让一件商品能被千万人买到。
@@ -68,6 +76,12 @@
 - **今天留下了什么：** 现代工厂的动力与设备投资逻辑，仍可追溯到蒸汽时代。
 - **未来可能影响什么：** 可借鉴节能设备按效果收费的做法；新动力能否普及仍由成本、效率和环境决定。
 
+**当前核心业务（历史主体）：** 销售、安装和维护改良蒸汽机，部分早期合同与节煤收益挂钩。
+
+**代表产品与服务：** 矿井抽水、工厂动力、旋转式蒸汽机。
+
+**最近核实的经营节点：** 原合伙已结束；不把现代动力公司收入算作其收入。 [来源](https://collection.sciencemuseumgroup.org.uk/objects/co50950/model-boulton-and-watt-condensing-engine-c-1800) · [经营资料](history/civilization/current-business.md#current-60-boulton-watt)
+
 [看企业图解](visuals/60-boulton-watt.svg) · [完整故事](cases/60-boulton-watt.md) · [重量级产品](products/60-boulton-watt.md)
 
 ### 02. [阿克莱特纺纱工厂](cases/80-arkwright.md) · 1771 克罗姆福德工厂
@@ -87,6 +101,12 @@
 - **当时改变了什么：** 纱线产量提高，也带来工时、童工和劳动条件问题。
 - **今天留下了什么：** 工厂分工、排班、质量管理成为工业常识。
 - **未来可能影响什么：** 机器人和智能工厂可能再次改变分工；不能以效率为由忽视员工权利。
+
+**当前核心业务（历史主体）：** 机械纺纱、棉纱销售与工厂组织模式。
+
+**代表产品与服务：** 水力纺纱机、克罗姆福德工厂。
+
+**最近核实的经营节点：** 原工厂体系不再按历史主体经营；遗址运营不等于原企业营收。 [来源](https://www.cromfordmills.org.uk/news/have-your-say/) · [经营资料](history/civilization/current-business.md#current-80-arkwright)
 
 [看企业图解](visuals/80-arkwright.svg) · [完整故事](cases/80-arkwright.md) · [重量级产品](products/80-arkwright.md)
 
@@ -108,6 +128,12 @@
 - **今天留下了什么：** 石化、能源供应链以及现代反垄断治理都留下其历史印记。
 - **未来可能影响什么：** 能源转型可能改变石油需求；规模经济仍需接受竞争与环保约束。
 
+**当前核心业务（历史主体）：** 炼油、运输、储存和石油销售曾形成一体化规模。
+
+**代表产品与服务：** 煤油、润滑油、炼油及管线。
+
+**最近核实的经营节点：** 1911拆分；埃克森美孚、雪佛龙等后继企业独立核算。 [来源](https://civics.supremecourthistory.org/article/standard-oil-company-v-united-states/) · [经营资料](history/civilization/current-business.md#current-56-standard-oil)
+
 [看企业图解](visuals/56-standard-oil.svg) · [完整故事](cases/56-standard-oil.md) · [重量级产品](products/56-standard-oil.md)
 
 ### 04. [卡内基钢铁／美国钢铁](cases/64-us-steel.md) · 1901 美国钢铁成立
@@ -127,6 +153,12 @@
 - **当时改变了什么：** 铁路、桥梁、楼宇和机械更适合大批量建设。
 - **今天留下了什么：** 钢材仍是建筑、交通、电力设施的底层材料。
 - **未来可能影响什么：** 低碳冶金和回收可减少排放，但需验证成本和能源供应。
+
+**当前核心业务（现存企业）：** 向汽车、建筑、能源和制造客户销售钢材；现为日本制铁旗下企业。
+
+**代表产品与服务：** 板材、钢管、电工钢、DRI低碳炼钢。
+
+**最近核实的经营节点：** 2026年10月30日新DRI工厂动工，投资约19亿美元；投资非收入。 [来源](https://www.ussteel.com/media/newsroom/-/blogs/u-s-steel-breaks-ground-on-1-9-billion-arkansas-direct-reduced-iron-production-plant) · [经营资料](history/civilization/current-business.md#current-64-us-steel)
 
 [看企业图解](visuals/64-us-steel.svg) · [完整故事](cases/64-us-steel.md) · [重量级产品](products/64-us-steel.md)
 
@@ -148,6 +180,12 @@
 - **今天留下了什么：** GE 历史业务后来拆分，航空、能源和医疗设备不再是同一母公司。
 - **未来可能影响什么：** 电网、航空发动机和医疗设备还将持续演进；不能把分拆后的成就都算回旧 GE。
 
+**当前核心业务（拆分后主体）：** 旧GE已拆成独立企业；GE Aerospace靠飞机发动机、零部件和维修服务收费。
+
+**代表产品与服务：** LEAP、GE9X、GEnx、航发维护；GE Vernova能源、GE HealthCare医疗各属独立公司。
+
+**最近核实的经营节点：** 2026 Q3达成GE Aerospace披露节点；不能把三家财报相加称为旧GE。 [来源](https://www.geaerospace.com/news/investor-relations/ir-updates/ge-aerospace-releases-its-3q26-results) · [经营资料](history/civilization/current-business.md#current-58-general-electric)
+
 [看企业图解](visuals/58-general-electric.svg) · [完整故事](cases/58-general-electric.md) · [重量级产品](products/58-general-electric.md)
 
 ### 06. [西门子](cases/62-siemens.md) · 1847 电报；后扩张电气
@@ -167,6 +205,12 @@
 - **当时改变了什么：** 城市通信、电力运输及自动化基础逐步扩大。
 - **今天留下了什么：** 工厂用控制器、传感器和软件管理复杂产线。
 - **未来可能影响什么：** 数字孪生（在电脑里模拟工厂）可帮助先试后造，但效果取决于数据和现场质量。
+
+**当前核心业务（现存企业）：** 工厂自动化、工业软件、智能基础设施、交通设备与服务；医疗业务须按集团合并口径阅读。
+
+**代表产品与服务：** PLC、TIA Portal、NX、楼宇和电网设备、列车。
+
+**最近核实的经营节点：** 2026财年第四季度集团营收237亿欧元。 [来源](https://press.siemens.com/global/en/pressrelease/earnings-release-and-financial-results-q4-fy-2026) · [经营资料](history/civilization/current-business.md#current-62-siemens)
 
 [看企业图解](visuals/62-siemens.svg) · [完整故事](cases/62-siemens.md) · [重量级产品](products/62-siemens.md)
 
@@ -188,6 +232,12 @@
 - **今天留下了什么：** 装配线的思想进入家电、电子、食品等行业。
 - **未来可能影响什么：** 自动化可提高产能；人的安全、技能与工作条件仍是系统的一部分。
 
+**当前核心业务（现存企业）：** 燃油及混动汽车（Ford Blue）、商用车与车队服务（Ford Pro）、电动车（Model e）、Ford Credit金融。
+
+**代表产品与服务：** F-Series、Transit、Mustang、Mach-E。
+
+**最近核实的经营节点：** 2026 Q3财报；2025美国F-Series销量828,832辆，不代表集团所有汽车。 [来源](https://www.shareholder.ford.com/events/event-details/2026/Ford-Motor-Company-Third-Quarter-2026-Earnings/default.aspx) · [经营资料](history/civilization/current-business.md#current-59-ford)
+
 [看企业图解](visuals/59-ford.svg) · [完整故事](cases/59-ford.md) · [重量级产品](products/59-ford.md)
 
 ### 08. [丰田](cases/67-toyota.md) · 战后 丰田生产方式
@@ -208,6 +258,12 @@
 - **今天留下了什么：** 看板、持续改善和按需求生产被全球制造和服务业学习。
 - **未来可能影响什么：** AI 可帮助预测故障、排程和质量，但虚假需求预测不能代替真实现场。
 
+**当前核心业务（现存企业）：** 汽车制造销售、零部件及汽车贷款租赁；丰田、雷克萨斯与混合动力是核心。
+
+**代表产品与服务：** Corolla、Camry、RAV4、Prius、Lexus、汽车金融。
+
+**最近核实的经营节点：** 2027财年上半年（截至2026年9月30日）财报。 [来源](https://global.toyota/pages/global_toyota/ir/financial-results/2027_2q_summary_en.pdf) · [经营资料](history/civilization/current-business.md#current-67-toyota)
+
 [看企业图解](visuals/67-toyota.svg) · [完整故事](cases/67-toyota.md) · [重量级产品](products/67-toyota.md)
 
 ### 09. [约翰迪尔](cases/82-john-deere.md) · 1837 钢犁
@@ -227,6 +283,12 @@
 - **当时改变了什么：** 农民能用机器替代一部分体力，扩大耕作规模。
 - **今天留下了什么：** 农业机械、卫星定位和精准农业提高作业能力。
 - **未来可能影响什么：** 自动驾驶农机和精细施肥或节省资源；维修权、数据归属与小农可负担性值得关注。
+
+**当前核心业务（现存企业）：** 生产与精准农业设备、小型农机及草坪设备、建筑林业设备、金融服务。
+
+**代表产品与服务：** 拖拉机、联合收割机、精准农业导航、挖掘机。
+
+**最近核实的经营节点：** FY2026总销售与收入477.04亿美元，同比增长4%。 [来源](https://www.deere.com/en-us/john-deere-news/fy26-fourth-quarter-earnings) · [经营资料](history/civilization/current-business.md#current-82-john-deere)
 
 [看企业图解](visuals/82-john-deere.svg) · [完整故事](cases/82-john-deere.md) · [重量级产品](products/82-john-deere.md)
 
@@ -254,6 +316,12 @@
 - **今天留下了什么：** 激光用于测量、制造、医疗和通信；这些应用由全球许多团队共同发展。
 - **未来可能影响什么：** 更精确的光学测量和材料加工可能帮助科研、医疗和工业，但需验证安全与成本。
 
+**当前核心业务（历史主体）：** 原业务包括航空电子、雷达、通信卫星；不再独立经营。
+
+**代表产品与服务：** 激光研究、通信卫星、电子系统。
+
+**最近核实的经营节点：** 2000年Boeing收购空间与通信业务；原企业没有2026独立财报。 [来源](https://boeing.mediaroom.com/2000-10-06-Boeing-Concludes-Acquisition-of-Hughes-Space-and-Communications-Businesses) · [经营资料](history/civilization/current-business.md#current-195-hughes)
+
 [看企业图解](visuals/195-hughes.svg) · [完整故事](cases/195-hughes.md) · [重量级产品](products/195-hughes.md) · [关键原始资料](https://www.hrl.com/about/laser)
 
 ### 11. [康宁 Corning](history/civilization/corning.md) · 1970 低损耗光纤
@@ -273,6 +341,12 @@
 - **当时改变了什么：** 把光纤从难以远传的实验材料推进为具有通信实用前景的技术。
 - **今天留下了什么：** 长途光通信、海底电缆和数据中心连接成为网络物理底座；康宁不是互联网的发明者。
 - **未来可能影响什么：** AI 数据中心、光互连和高速接入可能扩大需求；网络成本与材料创新决定落地速度。
+
+**当前核心业务（现存企业）：** 光通信、玻璃创新（原显示与特种材料）、太阳能、汽车、生命科学及新兴业务。
+
+**代表产品与服务：** 光纤光缆、Gorilla Glass、显示玻璃、太阳能材料。
+
+**最近核实的经营节点：** 2026 Q3光通信分部销售23.79亿美元，同比增长44%；2026重组分部。 [来源](https://investor.corning.com/news-and-events/news/news-details/2026/Corning-Delivers-Outstanding-Third-Quarter-Results1/default.aspx) · [经营资料](history/civilization/current-business.md#current-corning)
 
 [看企业图解](history/civilization/corning.svg) · [完整故事](history/civilization/corning.md) · [关键原始资料](https://www.corning.com/optical-communications/worldwide/en/home/products/fiber/optical-fiber-innovation.html)
 
@@ -294,6 +368,12 @@
 - **今天留下了什么：** 在汽车、机械等工业领域使用激光加工，且与先进芯片光源产业相互连接。
 - **未来可能影响什么：** 高精度制造、增材制造和更高效的光源可拓展用途；需对照传统工艺与整体能耗。
 
+**当前核心业务（现存企业）：** 工厂购买机床完成切割、折弯等加工；工业激光设备与光源也是独立重要业务。
+
+**代表产品与服务：** 激光切割机、数控机床、焊接激光、EUV驱动激光。
+
+**最近核实的经营节点：** FY2025/26机床业务营收23.77亿欧元；激光技术11.69亿欧元（分部，不等于集团总额）。 [来源](https://www.trumpf.com/filestorage/TRUMPF_Master/Corporate/Newsroom/Fiscal_year_figures/2026/20261015-Annual-Press-Conference-Presentation-2026.pdf#page=5) · [经营资料](history/civilization/current-business.md#current-trumpf)
+
 [看企业图解](history/civilization/trumpf.svg) · [完整故事](history/civilization/trumpf.md) · [关键原始资料](https://www.trumpf.com/en_US/company/history/1985-1995/)
 
 ### 13. [施乐 Xerox](cases/98-xerox.md) · 1959 914 复印机；1970年代 PARC
@@ -313,6 +393,12 @@
 - **当时改变了什么：** 办公室不用重新手抄每份文件，计算机和打印设备在办公环境中更紧密地连接。
 - **今天留下了什么：** 打印、图形化操作和以太网扩散到大量行业；这些成果并不等于施乐独自商业化全部技术。
 - **未来可能影响什么：** 纸面减少后，数字文档和人机界面仍重要；创新要有合适的商业化组织。
+
+**当前核心业务（现存企业）：** 打印设备、耗材、文档与管理打印服务，以及IT服务；包含收购Lexmark后的业务。
+
+**代表产品与服务：** 办公打印、生产型打印、Lexmark设备、数字文档服务。
+
+**最近核实的经营节点：** 2026 Q3营收18.7亿美元，GAAP净亏损10.15亿美元；规模不等于盈利。 [来源](https://investors.xerox.com/node/31701) · [经营资料](history/civilization/current-business.md#current-98-xerox)
 
 [看企业图解](visuals/98-xerox.svg) · [完整故事](cases/98-xerox.md) · [重量级产品](products/98-xerox.md)
 
@@ -334,6 +420,12 @@
 - **今天留下了什么：** 相机、精密光学、打印及半导体相关设备连接影像与制造。
 - **未来可能影响什么：** 机器视觉和精密成像可能成为机器人、医疗与制造工具；需面对手机影像等替代品。
 
+**当前核心业务（现存企业）：** 打印、影像、医疗设备、工业设备等，不只是卖相机。
+
+**代表产品与服务：** EOS、打印机、彩印系统、医疗影像、光刻设备。
+
+**最近核实的经营节点：** 2026前九月净销售3.433357万亿日元；营业利润3276.86亿日元。 [来源](https://global.canon/en/ir/results/2026/rslt2026q3e.pdf#page=2) · [经营资料](history/civilization/current-business.md#current-99-canon)
+
 [看企业图解](visuals/99-canon.svg) · [完整故事](cases/99-canon.md) · [重量级产品](products/99-canon.md)
 
 ### 15. [阿斯麦 ASML](cases/92-asml.md) · 1984 创立；EUV 进入量产
@@ -353,6 +445,12 @@
 - **当时改变了什么：** 与芯片厂及供应商协作，推动更精密电路图案进入大规模制造。
 - **今天留下了什么：** 先进制程芯片依赖光刻及其他工序，AI 和手机芯片受益；制程名称不等于线宽。
 - **未来可能影响什么：** 更高精度光刻可能延续芯片进步，但设备成本、良率、供应链和能耗共同决定收益。
+
+**当前核心业务（现存企业）：** 向晶圆厂销售光刻机并收取装机后的升级与维护服务收入。
+
+**代表产品与服务：** EUV、High-NA EUV、DUV光刻机。
+
+**最近核实的经营节点：** 2026 Q3净销售117亿欧元，毛利率57.5%。 [来源](https://www.investor.asml.com/news-releases/news-release-details/asml-reports-eu11.7-billion-total-net-sales-and-eu5.0-billion-net-income-q3-2026) · [经营资料](history/civilization/current-business.md#current-92-asml)
 
 [看企业图解](visuals/92-asml.svg) · [完整故事](cases/92-asml.md) · [重量级产品](products/92-asml.md) · [关键原始资料](https://www.asml.com/en/technology/lithography-principles/light-and-lasers)
 
@@ -380,6 +478,12 @@
 - **今天留下了什么：** 现代芯片、通信系统、Unix 等技术的历史里有贝尔实验室的重要贡献。
 - **未来可能影响什么：** 长周期科研能为光通信和新计算方式种下种子；垄断也需要治理。
 
+**当前核心业务（历史主体）：** 曾靠电话接入、长途通信和设备服务收入；1984拆分。
+
+**代表产品与服务：** 固定电话网、交换机、贝尔实验室研究。
+
+**最近核实的经营节点：** 现AT&T与Verizon等单独经营；2026 Q3 AT&T财报非原贝尔体系收入。 [来源](https://about.att.com/story/2026/3q-earnings.html) · [经营资料](history/civilization/current-business.md#current-57-bell-system)
+
 [看企业图解](visuals/57-bell-system.svg) · [完整故事](cases/57-bell-system.md) · [重量级产品](products/57-bell-system.md) · [关键原始资料](https://www.computerhistory.org/siliconengine/timeline/)
 
 ### 17. [德州仪器 TI](cases/95-texas-instruments.md) · 1958 基尔比集成电路
@@ -399,6 +503,12 @@
 - **当时改变了什么：** 展示电路小型化的新路线，后来与其他研究者共同推动集成电路产业。
 - **今天留下了什么：** 模拟芯片和嵌入式控制器大量用于车辆、工业、消费电子。
 - **未来可能影响什么：** 现实世界的温度、速度和电流要转换成数据，模拟芯片和控制仍不可缺。
+
+**当前核心业务（现存企业）：** 销售模拟芯片和嵌入式处理器，客户主要是工业、汽车、消费电子等制造商。
+
+**代表产品与服务：** 电源管理、放大器、转换器、微控制器。
+
+**最近核实的经营节点：** 2026 Q3营收60.6亿美元，净利24.3亿美元。 [来源](https://www.ti.com/en-us/about-ti/newsroom/news-releases/2026/2026-10-21-ti-reports-third-quarter-2026-financial-results-and-shareholder-returns) · [经营资料](history/civilization/current-business.md#current-95-texas-instruments)
 
 [看企业图解](visuals/95-texas-instruments.svg) · [完整故事](cases/95-texas-instruments.md) · [重量级产品](products/95-texas-instruments.md) · [关键原始资料](https://www.computerhistory.org/siliconengine/timeline/)
 
@@ -420,6 +530,12 @@
 - **今天留下了什么：** 现代晶圆制造工艺和硅谷人才流动具有这段历史的重要源流。
 - **未来可能影响什么：** 技术平台加上人才创业网络能够扩散知识；历史企业本身已历经并购。
 
+**当前核心业务（历史主体）：** 曾销售晶体管、集成电路与功率半导体；原公司不再独立披露。
+
+**代表产品与服务：** 平面晶体管、早期集成电路、功率MOSFET。
+
+**最近核实的经营节点：** 2016年onsemi收购；后继企业财报不能算作原仙童。 [来源](https://www.onsemi.com/company/about-onsemi/company-history) · [经营资料](history/civilization/current-business.md#current-96-fairchild)
+
 [看企业图解](visuals/96-fairchild.svg) · [完整故事](cases/96-fairchild.md) · [重量级产品](products/96-fairchild.md) · [关键原始资料](https://www.computerhistory.org/siliconengine/practical-monolithic-integrated-circuit-concept-patented/)
 
 ### 19. [IBM](cases/66-ibm.md) · 1964 System/360
@@ -439,6 +555,12 @@
 - **当时改变了什么：** 让银行、政府、大企业更容易采用计算机处理业务。
 - **今天留下了什么：** 兼容架构、企业 IT 系统和平台生态成为计算产业的长期模式。
 - **未来可能影响什么：** 企业 AI 也需兼容旧系统、稳定交付和保护数据，不能只展示模型能力。
+
+**当前核心业务（现存企业）：** 企业软件订阅、技术咨询、基础设施与融资；软件和基础设施是增长驱动。
+
+**代表产品与服务：** Red Hat、watsonx、IBM Z、咨询服务。
+
+**最近核实的经营节点：** 2026 Q3正式业绩；不是昔日个人电脑厂商（PC业务已出售）。 [来源](https://newsroom.ibm.com/2026-10-21-IBM-RELEASES-THIRD-QUARTER-RESULTS) · [经营资料](history/civilization/current-business.md#current-66-ibm)
 
 [看企业图解](visuals/66-ibm.svg) · [完整故事](cases/66-ibm.md) · [重量级产品](products/66-ibm.md) · [关键原始资料](https://www.ibm.com/history/system-360)
 
@@ -460,6 +582,12 @@
 - **今天留下了什么：** PC 和服务器软件生态长期围绕 x86 等架构发展。
 - **未来可能影响什么：** 新制造路线、芯粒和 AI 处理器可能重塑竞争；并非所有计算都靠一种 CPU。
 
+**当前核心业务（现存企业）：** 客户端及数据中心处理器、制造代工等；内部代工交易需抵销，不把分部相加。
+
+**代表产品与服务：** Core、Xeon、Intel Foundry、制造工艺。
+
+**最近核实的经营节点：** 2026 Q3财报，客户端/服务器CPU与制造业务并行。 [来源](https://www.intc.com/news-events/press-releases/detail/1786/intel-reports-third-quarter-2026-financial-results) · [经营资料](history/civilization/current-business.md#current-08-intel)
+
 [看企业图解](visuals/08-intel.svg) · [完整故事](cases/08-intel.md) · [重量级产品](products/08-intel.md)
 
 ### 21. [超威半导体 AMD](cases/55-amd.md) · 2003 AMD64；2017 Ryzen
@@ -479,6 +607,12 @@
 - **当时改变了什么：** 推动 x86 进入 64 位应用，客户有更多供应选择。
 - **今天留下了什么：** CPU、GPU 与数据中心产品提高计算平台竞争程度。
 - **未来可能影响什么：** 异构计算（不同芯片分工）与开放软件可能增加选择，关键仍是应用兼容性和实际性能。
+
+**当前核心业务（现存企业）：** 数据中心CPU及AI加速器、客户端和游戏芯片、嵌入式产品。
+
+**代表产品与服务：** EPYC、Instinct、Ryzen、Radeon、FPGA。
+
+**最近核实的经营节点：** 2026 Q3财报，AI加速器不是唯一收入；游戏主机半定制芯片仍有业务。 [来源](https://ir.amd.com/news-events/press-releases/detail/1303/amd-reports-third-quarter-2026-financial-results) · [经营资料](history/civilization/current-business.md#current-55-amd)
 
 [看企业图解](visuals/55-amd.svg) · [完整故事](cases/55-amd.md) · [重量级产品](products/55-amd.md)
 
@@ -500,6 +634,12 @@
 - **今天留下了什么：** 从手机到嵌入式、服务器，越来越多设备采用 Arm 架构。
 - **未来可能影响什么：** 低功耗端侧 AI 和服务器可能扩大用途；竞争来自其他架构和客户自研。
 
+**当前核心业务（现存企业）：** 芯片架构与IP授权费、按出货计的版税；主要不是自己生产芯片。
+
+**代表产品与服务：** Arm Cortex、Neoverse、架构授权。
+
+**最近核实的经营节点：** FY2027 Q2营收14.4亿美元，同比增长27%。 [来源](https://www.sec.gov/Archives/edgar/data/1973239/000197323926000141/exhibit992fye27q230-sepx26.htm) · [经营资料](history/civilization/current-business.md#current-102-arm)
+
 [看企业图解](visuals/102-arm.svg) · [完整故事](cases/102-arm.md) · [重量级产品](products/102-arm.md)
 
 ### 23. [台积电 TSMC](cases/93-tsmc.md) · 1987 专业晶圆代工
@@ -519,6 +659,12 @@
 - **当时改变了什么：** 让芯片设计公司专注创新，并共享专业制造能力。
 - **今天留下了什么：** 全球大量芯片由专业代工体系生产，先进制程和封装成为重要基础设施。
 - **未来可能影响什么：** 新工艺、先进封装和区域产能可支撑更多算力，但投资与地缘风险很高。
+
+**当前核心业务（现存企业）：** 替客户生产设计好的芯片、先进封装等制造服务；不靠自有品牌手机赚钱。
+
+**代表产品与服务：** 先进制程、成熟制程、CoWoS、SoIC。
+
+**最近核实的经营节点：** 2026 Q3合并营收1.49424万亿新台币。 [来源](https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/526b65af7305df2dde6b9ece6812b1fdf1e49f9b/3Q26%20EarningsRelease.pdf#page=1) · [经营资料](history/civilization/current-business.md#current-93-tsmc)
 
 [看企业图解](visuals/93-tsmc.svg) · [完整故事](cases/93-tsmc.md) · [重量级产品](products/93-tsmc.md)
 
@@ -540,6 +686,12 @@
 - **今天留下了什么：** 手机、电脑和数据中心依赖 DRAM、NAND 等存储技术；不同业务竞争不同。
 - **未来可能影响什么：** AI 需要快速搬运数据，高带宽内存和新显示可能有增长机会，但周期性和技术竞争仍在。
 
+**当前核心业务（现存企业）：** 内存、代工及系统芯片；手机网络、电视家电、显示、Harman汽车及音频。
+
+**代表产品与服务：** DRAM、NAND、HBM、Galaxy、OLED、家电。
+
+**最近核实的经营节点：** 2026 Q3集团营收195.3万亿韩元。 [来源](https://news.samsung.com/global/samsung-electronics-announces-third-quarter-2026-results) · [经营资料](history/civilization/current-business.md#current-94-samsung)
+
 [看企业图解](visuals/94-samsung.svg) · [完整故事](cases/94-samsung.md) · [重量级产品](products/94-samsung.md)
 
 ### 25. [苹果](cases/03-apple.md) · 1977 Apple II；2007 iPhone
@@ -559,6 +711,12 @@
 - **当时改变了什么：** 个人电脑与触屏智能手机进入普通家庭和日常生活。
 - **今天留下了什么：** 手机成为相机、地图、银行、商店与软件平台的共同入口。
 - **未来可能影响什么：** 端侧 AI 和新交互方式可能再降低使用门槛；隐私、维修和平台规则决定用户能否真正受益。
+
+**当前核心业务（现存企业）：** 硬件销售与服务收费；iPhone是主要收入来源，服务增长不能忽略。
+
+**代表产品与服务：** iPhone、Mac、iPad、Apple Watch、AirPods、App Store、iCloud。
+
+**最近核实的经营节点：** FY2026 Q4总收入1144.77亿美元，iPhone 575.83亿约50.3%，服务315.73亿约27.6%。 [来源](https://www.apple.com/newsroom/pdfs/fy2026q4/FY26_Q4_Consolidated_Financial_Statements.pdf#page=1) · [经营资料](history/civilization/current-business.md#current-03-apple)
 
 [看企业图解](visuals/03-apple.svg) · [完整故事](cases/03-apple.md) · [重量级产品](products/03-apple.md)
 
@@ -580,6 +738,12 @@
 - **今天留下了什么：** Office、Windows、Azure 和开发工具连接个人及企业工作。
 - **未来可能影响什么：** AI 助手可参与办公与编程；真正价值是减少重复劳动且能检查错误，不是按钮数量。
 
+**当前核心业务（现存企业）：** 生产力和业务软件、智能云、个人计算；订阅软件、Azure用量及游戏等收费。
+
+**代表产品与服务：** Microsoft 365、Azure、Windows、Dynamics、LinkedIn、GitHub、Xbox、Copilot。
+
+**最近核实的经营节点：** FY2027 Q1营收923亿美元（截至2026年9月30日），同比+19%。 [来源](https://www.microsoft.com/en-us/Investor/earnings/FY-2027-Q1/press-release-webcast) · [经营资料](history/civilization/current-business.md#current-10-microsoft)
+
 [看企业图解](visuals/10-microsoft.svg) · [完整故事](cases/10-microsoft.md) · [重量级产品](products/10-microsoft.md)
 
 ### 27. [高通](cases/103-qualcomm.md) · 1990年代 CDMA；后移动芯片
@@ -599,6 +763,12 @@
 - **当时改变了什么：** 移动语音和数据业务扩张，更多厂商可以采用成熟方案。
 - **今天留下了什么：** 智能手机的通信芯片、移动处理器及其相关专利生态广泛应用。
 - **未来可能影响什么：** 下一代网络、汽车和端侧 AI 可能拓展用法；标准公平性、芯片竞争与能耗是约束。
+
+**当前核心业务（现存企业）：** QCT芯片与QTL专利授权两条收费路径；覆盖手机、汽车及物联网。
+
+**代表产品与服务：** Snapdragon、调制解调器、汽车数字平台、无线专利授权。
+
+**最近核实的经营节点：** FY2026合并营收431.20亿美元。 [来源](https://s204.q4cdn.com/645488518/files/content_files/QCOM-09-27-26-10-K_Final-v2-IR.pdf#page=57) · [经营资料](history/civilization/current-business.md#current-103-qualcomm)
 
 [看企业图解](visuals/103-qualcomm.svg) · [完整故事](cases/103-qualcomm.md) · [重量级产品](products/103-qualcomm.md)
 
@@ -626,6 +796,12 @@
 - **今天留下了什么：** 企业网络、数据中心、网络安全和通信设备成为数字经济的重要基础。
 - **未来可能影响什么：** AI 数据中心需低延迟、高带宽连接；设备是否值得买取决于真实负载和可靠性。
 
+**当前核心业务（现存企业）：** 网络设备、安全、协作、可观测性产品和相关订阅服务；Splunk是现代组合的一部分。
+
+**代表产品与服务：** 交换机、路由器、Webex、Splunk、安全软件、AI网络。
+
+**最近核实的经营节点：** FY2027 Q1收入185亿美元，同比增长24%。 [来源](https://investor.cisco.com/news/news-details/2026/CISCO-REPORTS-FIRST-QUARTER-EARNINGS/default.aspx) · [经营资料](history/civilization/current-business.md#current-115-cisco)
+
 [看企业图解](visuals/115-cisco.svg) · [完整故事](cases/115-cisco.md) · [重量级产品](products/115-cisco.md)
 
 ### 29. [华为](cases/113-huawei.md) · 1987 创立；交换机到移动通信
@@ -645,6 +821,12 @@
 - **当时改变了什么：** 通信网络建设扩张，更多用户和地区得以接通移动通信。
 - **今天留下了什么：** 通信网络设备与终端、云等产品连接实体网络和数字服务。
 - **未来可能影响什么：** 更高速无线、光网络和智能制造可能提升连接能力；标准、供应链和合规会制约部署。
+
+**当前核心业务（现存企业）：** 通信及算力等ICT基础设施、消费产品、云、数字能源、智能汽车解决方案。
+
+**代表产品与服务：** 基站、Mate/Pura、昇腾、鲲鹏、华为云、FusionSolar、智能驾驶解决方案。
+
+**最近核实的经营节点：** 2025正式年报营收8809.41亿元；ICT 3750.14亿元、消费者3444.73亿元。云跨分部收入不可重复相加。 最新核实的官方完整分部年报；2026上半年公开融资资料报道见原案例，勿当年报。 [来源](https://www-file.huawei.com/dam/asset/view/dec782afd1544f558c32fc76e3141334.pdf#page=23) · [经营资料](history/civilization/current-business.md#current-113-huawei)
 
 [看企业图解](visuals/113-huawei.svg) · [完整故事](cases/113-huawei.md) · [重量级产品](products/113-huawei.md)
 
@@ -666,6 +848,12 @@
 - **今天留下了什么：** 传统手机业务已发生出售和授权等变化，现有公司侧重网络技术。
 - **未来可能影响什么：** 工业网络和下一代通信可能延续贡献；不能把历史手机销量当作现公司业务规模。
 
+**当前核心业务（现存企业）：** 通信网络基础设施、移动网络技术与设备、专利授权；不再是昔日手机零售巨头。
+
+**代表产品与服务：** 光网络、IP路由、5G无线网络、专利许可。
+
+**最近核实的经营节点：** 2026 Q3净销售51.54亿欧元，上年同期47亿欧元。 [来源](https://www.nokia.com/newsroom/nokia-corporation-interim-report-for-q3-2026/) · [经营资料](history/civilization/current-business.md#current-110-nokia)
+
 [看企业图解](visuals/110-nokia.svg) · [完整故事](cases/110-nokia.md) · [重量级产品](products/110-nokia.md)
 
 ### 31. [谷歌](cases/02-google.md) · 1998 搜索；2017 Transformer 论文
@@ -685,6 +873,12 @@
 - **当时改变了什么：** 找资料由翻目录或碰运气变成输入关键词；网站和广告因此改变。
 - **今天留下了什么：** 搜索、Android、云与 AI 连接知识、分发和计算；Transformer 是现代模型的重要技术基础。
 - **未来可能影响什么：** 从找资料到辅助理解和执行任务可能改变知识工作；错误信息、隐私及入口集中是风险。
+
+**当前核心业务（现存企业）：** Alphabet旗下Google主要靠搜索与广告、YouTube广告、订阅/平台/设备和企业云；Other Bets另列。
+
+**代表产品与服务：** Google Search、YouTube、Android、Ads、GCP、Gemini。
+
+**最近核实的经营节点：** 2026 Q3 Alphabet营收1276亿美元：搜索及其他633.50亿、YouTube广告112.07亿、Google Cloud 307.09亿。 [来源](https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/R11.htm) · [经营资料](history/civilization/current-business.md#current-02-google)
 
 [看企业图解](visuals/02-google.svg) · [完整故事](cases/02-google.md) · [重量级产品](products/02-google.md) · [关键原始资料](https://arxiv.org/abs/1706.03762)
 
@@ -706,6 +900,12 @@
 - **今天留下了什么：** S3 像网络仓库，EC2 像出租电脑，Lambda 让代码按事件运行，三者改变软件部署。
 - **未来可能影响什么：** AI、云和物流可能继续降低创业门槛；需留意云锁定、能源和市场集中。
 
+**当前核心业务（现存企业）：** 自营和第三方电商、物流/卖家服务、Prime订阅、广告与AWS云；收入与利润来源不一样。
+
+**代表产品与服务：** Marketplace、Prime、FBA、Amazon Ads、S3、EC2、Lambda、Bedrock。
+
+**最近核实的经营节点：** 2026 Q3集团销售2019亿美元；AWS销售460亿（22.8%），营业利润178亿（集团281亿的约63.3%）。 [来源](https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/) · [经营资料](history/civilization/current-business.md#current-01-amazon)
+
 [看企业图解](visuals/01-amazon.svg) · [完整故事](cases/01-amazon.md) · [重量级产品](products/01-amazon.md)
 
 ### 33. [Meta／Facebook](cases/04-facebook.md) · 2004 社交网络；后移动端
@@ -725,6 +925,12 @@
 - **当时改变了什么：** 跨距离的人际联系、传播和广告方式迅速变化。
 - **今天留下了什么：** 社交媒体、即时通信与推荐系统成为内容分发基础。
 - **未来可能影响什么：** 开源权重模型、协作工具和新终端可改变互动；推荐偏差、青少年保护、隐私不可忽视。
+
+**当前核心业务（现存企业）：** Family of Apps主要依靠广告，另有其他服务收入；Reality Labs做虚拟/增强现实硬件与软件。
+
+**代表产品与服务：** Facebook、Instagram、WhatsApp、Messenger、Meta Ads、Quest。
+
+**最近核实的经营节点：** 2026 Q3总收入646.01亿美元；广告630.61亿约97.6%；Reality Labs营收4.43亿、营业亏损41.29亿。 [来源](https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/) · [经营资料](history/civilization/current-business.md#current-04-facebook)
 
 [看企业图解](visuals/04-facebook.svg) · [完整故事](cases/04-facebook.md) · [重量级产品](products/04-facebook.md)
 
@@ -746,6 +952,12 @@
 - **今天留下了什么：** 电商、云计算和相关数字支付生态与零售供应链深度连接。
 - **未来可能影响什么：** AI 工具可帮助商家服务客户、管理库存；平台规则、商户成本和竞争决定长期价值。
 
+**当前核心业务（现存企业）：** 2026年调整分部：电商集团（国内电商、即时零售、国际电商、全球批发）、AI云与计算、AI实验室与应用、其他。
+
+**代表产品与服务：** 淘宝、天猫、速卖通、1688、淘宝闪购、阿里云、通义、平头哥；蚂蚁非合并业务。
+
+**最近核实的经营节点：** 截至2026年9月30日半年合并收入5404.72亿元；电商集团4030.99亿、AI云计算1094.10亿（含分部内口径，合并抵销）。 [来源](https://www.sec.gov/Archives/edgar/data/1577552/000110465926133074/tm2630976d1_ex99-1.pdf#page=6) · [经营资料](history/civilization/current-business.md#current-07-alibaba)
+
 [看企业图解](visuals/07-alibaba.svg) · [完整故事](cases/07-alibaba.md) · [重量级产品](products/07-alibaba.md)
 
 ### 35. [腾讯](cases/05-tencent.md) · 1999 QQ；2011 微信
@@ -765,6 +977,12 @@
 - **当时改变了什么：** 朋友沟通更方便，后来商户和服务也可在社交场景触达用户。
 - **今天留下了什么：** 微信与视频、游戏及企业服务共同成为数字生活工具。
 - **未来可能影响什么：** 智能助手可能帮助用户办事；联系人隐私、交易权限和人工确认必须可控。
+
+**当前核心业务（现存企业）：** 游戏（国内+海外）是大支柱，此外是金融科技与企业服务、广告和社交增值服务。微信免费聊天本身不是全部商业模式。
+
+**代表产品与服务：** 王者荣耀、和平精英、三角洲行动、无畏契约、英雄联盟、PUBG MOBILE、Supercell游戏；微信/QQ、微信支付、视频号、小程序、腾讯云。
+
+**最近核实的经营节点：** 2026 Q3集团营收2073.36亿元；国内游戏476亿（+11%）、国际游戏189亿（-9%），合计665亿约32.1%；金融科技及企业服务636.55亿、广告430.49亿。 游戏与社交网络同属增值服务；不得与增值服务合计重复相加。 [来源](https://www.tencent.com/wp-content/uploads/2026/11/E700_3Qresults.pdf#page=6) · [经营资料](history/civilization/current-business.md#current-05-tencent)
 
 [看企业图解](visuals/05-tencent.svg) · [完整故事](cases/05-tencent.md) · [重量级产品](products/05-tencent.md)
 
@@ -786,6 +1004,12 @@
 - **今天留下了什么：** 全球支付网络连接银行、商家和消费者；Visa 通常不是发卡银行。
 - **未来可能影响什么：** 实时支付与数字钱包可能重塑支付方式；手续费、欺诈和隐私是长期问题。
 
+**当前核心业务（现存企业）：** 向参与支付网络的机构收服务、处理及跨境等费用，另有增值服务；不把消费者刷卡金额当营收。
+
+**代表产品与服务：** Visa支付网络、Visa Direct、安全风控、商业解决方案。
+
+**最近核实的经营节点：** FY2026净营收459亿美元，同比增长15%，处理2813亿笔交易。 [来源](https://www.sec.gov/Archives/edgar/data/1403161/000140316126000126/q42026earningsrelease.htm) · [经营资料](history/civilization/current-business.md#current-137-visa)
+
 [看企业图解](visuals/137-visa.svg) · [完整故事](cases/137-visa.md) · [重量级产品](products/137-visa.md)
 
 ### 37. [Netflix](cases/18-netflix.md) · 1997 DVD 租赁；2007 流媒体
@@ -805,6 +1029,12 @@
 - **当时改变了什么：** 观众不必到店租碟或等待固定播出时间。
 - **今天留下了什么：** 改变影视发行、订阅收费和内容投资方式，但未发明互联网视频。
 - **未来可能影响什么：** 个性化与互动内容可能扩展体验；创作多样性、版权与订阅经济性是约束。
+
+**当前核心业务（现存企业）：** 内容订阅费为主要模式，同时开展广告套餐、直播及游戏等；不能把观看时长当收入。
+
+**代表产品与服务：** Netflix会员、广告套餐、原创剧集、直播内容、游戏。
+
+**最近核实的经营节点：** 2026 Q3股东信；订阅与广告并行，单部剧收入未独立披露。 [来源](https://s22.q4cdn.com/959853165/files/doc_financials/2026/q3/FINAL-Q3-26-Shareholder-Letter.pdf?trk=article-ssr-frontend-pulse_little-text-block#page=2) · [经营资料](history/civilization/current-business.md#current-18-netflix)
 
 [看企业图解](visuals/18-netflix.svg) · [完整故事](cases/18-netflix.md) · [重量级产品](products/18-netflix.md)
 
@@ -832,6 +1062,12 @@
 - **今天留下了什么：** GPU、软件和互连构成现代 AI 训练与推理的重要底座。
 - **未来可能影响什么：** 更快和更节能的计算可扩大 AI 用途；开放软件、替代芯片和供电决定未来竞争。
 
+**当前核心业务（现存企业）：** 数据中心AI计算和网络成为绝大部分收入，游戏GPU、专业可视化、汽车仍存在。
+
+**代表产品与服务：** Vera Rubin、Blackwell、CUDA、NVLink、InfiniBand、GeForce、汽车计算。
+
+**最近核实的经营节点：** FY2027 Q3（截至2026年10月25日）营收1158亿美元，其中数据中心1076亿，约92.9%。 [来源](https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027) · [经营资料](history/civilization/current-business.md#current-51-nvidia)
+
 [看企业图解](visuals/51-nvidia.svg) · [完整故事](cases/51-nvidia.md) · [重量级产品](products/51-nvidia.md) · [关键原始资料](https://docs.nvidia.com/cuda/cuda-programming-guide/01-introduction/introduction.html)
 
 ### 39. [Google DeepMind](cases/54-deepmind.md) · 2016 AlphaGo；2020 AlphaFold 2
@@ -851,6 +1087,12 @@
 - **当时改变了什么：** AlphaGo 让大众看到机器学习的能力，AlphaFold 2 在结构预测测评中取得关键突破。
 - **今天留下了什么：** AI 结构预测帮助研究者提出实验假设；不是直接发现所有药物。
 - **未来可能影响什么：** AI 与实验室协作可能缩短科研周期，仍需真实实验验证。它属于 Google 关联研究体系，不是独立集团。
+
+**当前核心业务（集团研究机构）：** Google旗下研究及模型开发团队；成果通过Google产品、云和合作生态商业化，未作为独立公司披露收入。
+
+**代表产品与服务：** Gemini、AlphaFold、科学研究模型。
+
+**最近核实的经营节点：** 2026-12-10发布AlphaFold激酶相关研究；不得把Alphabet云收入等同于DeepMind收入。 [来源](https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/) · [经营资料](history/civilization/current-business.md#current-54-deepmind)
 
 [看企业图解](visuals/54-deepmind.svg) · [完整故事](cases/54-deepmind.md) · [重量级产品](products/54-deepmind.md)
 
@@ -872,6 +1114,12 @@
 - **今天留下了什么：** 推动企业探索生成式 AI、API、工具调用与工作流。
 - **未来可能影响什么：** 如果可靠性和成本改善，助手可能承担更多重复知识任务；不可把输出当作自动正确的结论。
 
+**当前核心业务（非独立公开财报）：** 通过ChatGPT付费订阅、API调用与企业服务商业化，并继续扩展开发工具。
+
+**代表产品与服务：** ChatGPT、API、Codex、模型与企业工作流。
+
+**最近核实的经营节点：** 2026年12月产品发布记录；本次未获得可核验的完整同期合并财报，不填估算收入。 [来源](https://openai.com/news/product-releases/?display=list) · [经营资料](history/civilization/current-business.md#current-52-openai)
+
 [看企业图解](visuals/52-openai.svg) · [完整故事](cases/52-openai.md) · [重量级产品](products/52-openai.md) · [关键原始资料](https://openai.com/index/chatgpt/)
 
 ### 41. [Anthropic](cases/53-anthropic.md) · 2021 创立；2024 MCP
@@ -891,6 +1139,12 @@
 - **当时改变了什么：** Claude 与模型安全研究推动用户关注能力和可靠性；MCP 为应用连接数据提供开放标准。
 - **今天留下了什么：** 企业使用模型处理文档、代码和工作流；工具接入需要权限、日志和人工检查。
 - **未来可能影响什么：** AI 代理可能成为软件之间的协作者，但权限越大越需限制、审计和验收。
+
+**当前核心业务（非独立公开财报）：** 通过Claude订阅、API、企业与合作云平台提供模型服务。
+
+**代表产品与服务：** Claude、Claude Code、API、MCP生态。
+
+**最近核实的经营节点：** 2026-12-21产品更新；本次未获得可核验的完整同期合并财报，不填估算收入。 [来源](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) · [经营资料](history/civilization/current-business.md#current-53-anthropic)
 
 [看企业图解](visuals/53-anthropic.svg) · [完整故事](cases/53-anthropic.md) · [重量级产品](products/53-anthropic.md) · [关键原始资料](https://www.anthropic.com/news/model-context-protocol)
 
@@ -918,6 +1172,12 @@
 - **今天留下了什么：** 全球商品贸易、供应链与跨境电商依靠包括船运、铁路、公路在内的运输网络。
 - **未来可能影响什么：** 低碳燃料和数字物流可改善追踪与排放；港口、航道、劳工和需求变化仍决定成本。
 
+**当前核心业务（现存企业）：** 船运运费、港口码头收费、仓储及端到端物流服务。
+
+**代表产品与服务：** 集装箱海运、APM Terminals、仓储、供应链管理。
+
+**最近核实的经营节点：** 2026 Q3集团EBITDA 47亿美元（不是营收），EBIT 33亿美元；物流与服务收入同比+13%。 [来源](https://www.maersk.com/news/articles/2026/11/05/maersk-higher-earnings-raises-full-year-guidance) · [经营资料](history/civilization/current-business.md#current-84-maersk)
+
 [看企业图解](visuals/84-maersk.svg) · [完整故事](cases/84-maersk.md) · [重量级产品](products/84-maersk.md)
 
 ### 43. [波音](cases/73-boeing.md) · 1958 707 商用喷气机进入服务
@@ -937,6 +1197,12 @@
 - **当时改变了什么：** 跨洲商务和旅行更便利，现代喷气运输发展。
 - **今天留下了什么：** 航空制造、维护及全球供应链仍影响大量工作与出行。
 - **未来可能影响什么：** 节能飞机可能减少出行负担；安全、独立监管和质量优先于交付速度。
+
+**当前核心业务（现存企业）：** 商用客货机、国防航天项目、全球维修与备件服务。
+
+**代表产品与服务：** 737、787、777、航空航天系统、全球服务。
+
+**最近核实的经营节点：** 2026 Q3商业飞机分部收入107亿美元、经营利润率-6.5%（非集团）。 [来源](https://investors.boeing.com/investors/news/press-release-details/2026/Boeing-Reports-Third-Quarter-Results/) · [经营资料](history/civilization/current-business.md#current-73-boeing)
 
 [看企业图解](visuals/73-boeing.svg) · [完整故事](cases/73-boeing.md) · [重量级产品](products/73-boeing.md)
 
@@ -958,6 +1224,12 @@
 - **今天留下了什么：** 消费品研发、渠道管理和品牌经营方法在许多行业中被采用。
 - **未来可能影响什么：** 更省水、可再填充的产品可能减少资源浪费，真实效果与价格需要验证。
 
+**当前核心业务（现存企业）：** 美妆、护理、健康、织物与家居、婴儿女性家庭护理等快消商品。
+
+**代表产品与服务：** Tide、Pampers、Gillette、Oral-B、SK-II、Olay、Head & Shoulders。
+
+**最近核实的经营节点：** FY2027 Q1正式财报；品牌、分部、集团收入不可混用。 [来源](https://us.pg.com/newsroom/news-releases/PG-Announces-Fiscal-Year-2027-First-Quarter-Results/) · [经营资料](history/civilization/current-business.md#current-34-pg)
+
 [看企业图解](visuals/34-pg.svg) · [完整故事](cases/34-pg.md) · [重量级产品](products/34-pg.md)
 
 ### 45. [沃尔玛](cases/32-walmart.md) · 1962 首店；后配送与信息系统
@@ -977,6 +1249,12 @@
 - **当时改变了什么：** 大规模低价零售改变了消费者购物与供应商供货方式。
 - **今天留下了什么：** 零售数据、库存管理和线上线下交付成为商业能力。
 - **未来可能影响什么：** 自动化仓储和需求预测或改善效率；工资、供应商议价与社区影响也要衡量。
+
+**当前核心业务（现存企业）：** 门店与线上零售、Sam’s Club会员、广告和平台服务；薄利高周转。
+
+**代表产品与服务：** Walmart、Sam’s Club、Walmart+、Walmart Connect、门店履约。
+
+**最近核实的经营节点：** FY2027 Q3财报；包括美国、国际及Sam’s Club业务。 [来源](https://stock.walmart.com/_assets/_4270e50c4c5947182b0216433ae2d92f/walmart/db/938/10001/earnings_release/Earnings_Release_%28FY27_Q3%29.pdf#page=1) · [经营资料](history/civilization/current-business.md#current-32-walmart)
 
 [看企业图解](visuals/32-walmart.svg) · [完整故事](cases/32-walmart.md) · [重量级产品](products/32-walmart.md)
 
@@ -998,6 +1276,12 @@
 - **今天留下了什么：** 药品和农业科研促进健康与食品供给，但化学品安全与历史法律争议不能忽视。
 - **未来可能影响什么：** 精准农业与新药研发可能受益于数据及 AI；有效性必须经过试验，风险需独立评估。
 
+**当前核心业务（现存企业）：** 处方药、农业种子及作物保护、非处方消费保健。
+
+**代表产品与服务：** 处方药、种子及植保、Aspirin等消费健康产品。
+
+**最近核实的经营节点：** 2026 Q3集团销售100.53亿欧元，上年同期96.60亿欧元。 [来源](https://reports.bayer.com/quarterly-statement-q3-2026/en/earnings-performance.html) · [经营资料](history/civilization/current-business.md#current-79-bayer)
+
 [看企业图解](visuals/79-bayer.svg) · [完整故事](cases/79-bayer.md) · [重量级产品](products/79-bayer.md)
 
 ### 47. [杜邦](cases/61-dupont.md) · 1802 创立；1930年代 尼龙
@@ -1017,6 +1301,12 @@
 - **当时改变了什么：** 新型合成材料进入服装、工业和生活，部分产品替代稀缺天然材料。
 - **今天留下了什么：** 材料科学支撑电子封装、轻量化、工业防护等；企业经历多次重组。
 - **未来可能影响什么：** 新材料和循环利用可改善能耗，但必须正视污染、长期健康和废弃物问题。
+
+**当前核心业务（现存企业）：** 现杜邦聚焦医疗与水处理技术、多元工业材料；已拆分业务不再算入当前营收。
+
+**代表产品与服务：** 水过滤膜、医疗材料、工业特种材料；历史尼龙等不能直接等同当前分部。
+
+**最近核实的经营节点：** 2026 Q3现集团净销售19亿美元；Qnity已独立。 [来源](https://www.investors.dupont.com/news/news-details/2026/DuPont-Reports-Third-Quarter-2026-Results/default.aspx) · [经营资料](history/civilization/current-business.md#current-61-dupont)
 
 [看企业图解](visuals/61-dupont.svg) · [完整故事](cases/61-dupont.md) · [重量级产品](products/61-dupont.md)
 
@@ -1038,6 +1328,12 @@
 - **今天留下了什么：** 挖掘、运输、发电和长期维修帮助基础设施运行。
 - **未来可能影响什么：** 电动与自主设备可能降低某些工地风险和排放；需用真实工况测试可靠性和费用。
 
+**当前核心业务（现存企业）：** 建筑、采矿、动力和能源设备及金融服务；销售设备也提供零件、维护与融资。
+
+**代表产品与服务：** 挖掘机、矿用卡车、发电机组、发动机、Cat Financial。
+
+**最近核实的经营节点：** 2026 Q3销售及收入207亿美元（+17%），营业利润率20.4%。 [来源](https://www.caterpillar.com/en/news/corporate-press-releases/h/3q26-results-caterpillar-inc.html) · [经营资料](history/civilization/current-business.md#current-188-caterpillar)
+
 [看企业图解](visuals/188-caterpillar.svg) · [完整故事](cases/188-caterpillar.md) · [重量级产品](products/188-caterpillar.md)
 
 ### 49. [特斯拉](cases/42-tesla.md) · 2008 Roadster；后 Model 3
@@ -1058,6 +1354,12 @@
 - **今天留下了什么：** 电动车、能源储存和软件更新成为汽车竞赛的一部分；并非独自发明电动车。
 - **未来可能影响什么：** 电池、储能和辅助驾驶可能改变交通与用电，自动驾驶能力必须按实际验证和监管判断。
 
+**当前核心业务（现存企业）：** 汽车占营收大头，另有储能/发电和服务；自动驾驶与机器人长期机会不等于已实现收入。
+
+**代表产品与服务：** Model 3/Y、Megapack、Powerwall、充电与服务、辅助驾驶。
+
+**最近核实的经营节点：** 2026 Q3总营收280.46亿美元，其中汽车205.60亿（73.3%）、能源28.81亿、服务及其他46.05亿。 [来源](https://ir.tesla.com/_flysystem/s3/sec/000162828026066738/tsla-20261021-gen.pdf#page=7) · [经营资料](history/civilization/current-business.md#current-42-tesla)
+
 [看企业图解](visuals/42-tesla.svg) · [完整故事](cases/42-tesla.md) · [重量级产品](products/42-tesla.md)
 
 ### 50. [SpaceX](cases/43-spacex.md) · 2010 Falcon 9；2015 一级回收
@@ -1077,6 +1379,12 @@
 - **当时改变了什么：** 商业航天客户获得更多发射选择，复用实践逐步发展。
 - **今天留下了什么：** 可复用发射与卫星互联网扩大空间服务能力，离不开公共机构采购及法规。
 - **未来可能影响什么：** 更低成本的空间运输或帮助通信和科研；轨道碎片、频谱、发射环境与商业可持续性均重要。
+
+**当前核心业务（现存企业）：** 2026年上市后披露航天发射、连接服务与Super Intelligence业务；不再仅是发射公司。
+
+**代表产品与服务：** Falcon 9、Starship、Starlink、AI算力/应用（含Grok及Cursor相关业务）。
+
+**最近核实的经营节点：** 2026-06-12以SPCX挂牌；2026 Q3正式披露总营收146亿美元（+161%），净利44亿美元。 上市公告：https://s21.q4cdn.com/184289198/files/doc_news/2026/Jun/15/Apex-Greenshoe-Press-Release-FINAL.pdf#page=1 [来源](https://www.sec.gov/Archives/edgar/data/1181412/000162828026066482/spaceexplorationtechnologi.htm) · [经营资料](history/civilization/current-business.md#current-43-spacex)
 
 [看企业图解](visuals/43-spacex.svg) · [完整故事](cases/43-spacex.md) · [重量级产品](products/43-spacex.md)
 

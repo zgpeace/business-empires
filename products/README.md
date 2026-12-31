@@ -20,7 +20,7 @@
 | [谷歌](../cases/02-google.md#重量级产品成长史) | [17 项逐项详解](02-google.md) | 从雅虎的搜索供应商到 AI 答案与云算力 | 2026 Q3 搜索与云并行成长 | [核对资料](https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm) |
 | [苹果](../cases/03-apple.md#重量级产品成长史) | [13 项逐项详解](03-apple.md) | 从一部 iPhone 到硬件、软件与服务的共同生意 | 2026 FY26 Q4 iPhone 与服务刷新纪录 | [核对资料](https://www.apple.com/newsroom/2026/11/apple-reports-fourth-quarter-results/) |
 | [Facebook](../cases/04-facebook.md#重量级产品成长史) | [7 项逐项详解](04-facebook.md) | 从桌面动态到手机广告，再到推荐与 AI | 2026 Q3 移动广告仍支撑增长 | [核对资料](https://www.sec.gov/ixviewer/ix.html?doc=%2FArchives%2Fedgar%2Fdata%2F1326801%2F000162828026066773%2Fmeta-20260930.htm) |
-| [腾讯](../cases/05-tencent.md#重量级产品成长史) | [10 项逐项详解](05-tencent.md) | 从发红包到交易、服务和企业连接 | 2026 Q3 微信和云继续扩展 | [核对资料](https://www.tencent.com/wp-content/uploads/2026/11/Tencent-Announces-2026-Third-Quarter-Results.pdf#page=2) |
+| [腾讯](../cases/05-tencent.md#重量级产品成长史) | [10 项逐项详解](05-tencent.md) | 从QQ与微信到国内外游戏、广告、支付和企业服务 | 2026 Q3 游戏营收约665亿元，集团约32.1% | [核对资料](https://www.tencent.com/wp-content/uploads/2026/11/E700_3Qresults.pdf#page=6) |
 | [京东](../cases/06-jd.md#重量级产品成长史) | [4 项逐项详解](06-jd.md) | 为什么把一次送货做成能卖给别人的服务 | 2026 Q3 集团经营与海外零售延伸 | [核对资料](https://ir.jd.com/news-releases/news-release-details/jdcom-announces-third-quarter-2026-results) |
 | [阿里巴巴](../cases/07-alibaba.md#重量级产品成长史) | [8 项逐项详解](07-alibaba.md) | 从一笔放心的网购到商家操作系统与云 | 2026 九月季度云外部经常性收入扩张 | [核对资料](https://www.sec.gov/Archives/edgar/data/1577552/000110465926130115/tm2630263d1_ex99-1.htm) |
 | [英特尔](../cases/08-intel.md#重量级产品成长史) | [8 项逐项详解](08-intel.md) | 从存储芯片退到处理器，再接受制造模式考验 | 2026 Q3 CPU 与制造转型继续 | [核对资料](https://www.intc.com/news-events/press-releases/detail/1786/intel-reports-third-quarter-2026-financial-results) |
@@ -58,7 +58,7 @@
 | [美国运通](../cases/40-amex.md#重量级产品成长史) | [4 项逐项详解](40-amex.md) | 从旅行支票到一张让持卡人与商户共同付费的卡 | 2026 Q3 高价值客群与网络业务继续 | [核对资料](https://www.sec.gov/Archives/edgar/data/4962/000000496226000405/q326exhibit991.htm) |
 | [可口可乐](../cases/41-coke.md#重量级产品成长史) | [5 项逐项详解](41-coke.md) | 一杯糖浆怎样变成遍及世界的品牌，再面对无糖选择 | 2026 Q3 无糖产品继续扩量 | [核对资料](https://www.coca-colacompany.com/media-center/coca-cola-reports-third-quarter-2026-results) |
 | [特斯拉](../cases/42-tesla.md#重量级产品成长史) | [8 项逐项详解](42-tesla.md) | 先造昂贵跑车，再把电池、工厂和储能用到更大市场 | 2026 Q3 汽车规模及储能部署验证 | [核对资料](https://ir.tesla.com/press-release/tesla-third-quarter-2026-production-deliveries-and-deployments) |
-| [SpaceX](../cases/43-spacex.md#重量级产品成长史) | [6 项逐项详解](43-spacex.md) | 从一次发射失败到反复使用的火箭与宽带网络 | 2026-10 Falcon 9 一级重复飞行 | [核对资料](https://www.spacex.com/launches/sl-15-18) |
+| [SpaceX](../cases/43-spacex.md#重量级产品成长史) | [6 项逐项详解](43-spacex.md) | 从一次发射失败到反复使用的火箭与宽带网络 | 2026 Q3上市公司财报：营收146亿美元 | [核对资料](https://www.sec.gov/Archives/edgar/data/1181412/000162828026066482/spaceexplorationtechnologi.htm) |
 | [美团](../cases/44-meituan.md#重量级产品成长史) | [4 项逐项详解](44-meituan.md) | 从团购券向一顿午饭的分钟级履约 | 2026 Q3 核心本地商业分部转正 | [核对资料](https://www.hkexnews.hk/listedco/listconews/sehk/2026/1127/2026112700341.pdf#page=1) |
 | [易到用车](../cases/45-yidao.md#重量级产品成长史) | [4 项逐项详解](45-yidao.md) | 充值让平台先拿到钱，但能否准时给司机结算 | 2025 最新可核实个案，2026 运营未验证 | [核对资料](https://finance.sina.com.cn/jjxw/2025-02-20/doc-inemcarn2496729.shtml) |
 | [盛大](../cases/46-shanda.md#重量级产品成长史) | [5 项逐项详解](46-shanda.md) | 从网络游戏点卡到长期运营，何时失去下一批玩家 | 2019 后继品牌，2026 经营口径不可比 | [核对资料](https://www.2211.com.cn/) |

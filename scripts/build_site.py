@@ -120,6 +120,8 @@ def build_data():
     galleries.append(dict(title="商业文明技术接力",src=civilization["overview"],path="README.html",kind="商业文明精选",slug=""))
     founder= civilization["founderOverview"]
     galleries.append(dict(title="创始人：六种创业能力路径",src=founder["diagram"],path=founder["path"].replace(".md",".html"),kind="创始人与关键人物",slug=""))
+    current=civilization["currentOverview"]
+    galleries.append(dict(title="腾讯游戏与其他业务收入结构（2026 Q3）",src=current["diagram"],path=current["path"].replace(".md",".html"),kind="企业经营数据",slug="05-tencent"))
     for lesson in civilization["lessons"]:
         galleries.append(dict(title=lesson["name"]+"第一课："+lesson["question"],src=lesson["diagram"],path=lesson["path"].replace(".md",".html"),kind="核心技术第一课",slug=""))
     datasets={key:dataset(p) for key,p in (

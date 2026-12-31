@@ -50,6 +50,11 @@ for c in selection:
     check_path(c["diagram"])
     if c["products"]: check_path(c["products"].replace(".md",".html"))
 for g in data["civilization"]["groups"]: check_path(g["figure"])
+for c in selection:
+    assert c["current"]["source"].startswith("https://")
+    check_path(c["current"]["path"].replace(".md",".html"))
+check_path(data["civilization"]["currentOverview"]["diagram"])
+check_path(data["civilization"]["currentOverview"]["path"].replace(".md",".html"))
 for c in selection: check_path(c["people"]["path"].replace(".md",".html"))
 check_path(data["civilization"]["founderOverview"]["diagram"])
 check_path(data["civilization"]["founderOverview"]["path"].replace(".md",".html"))
