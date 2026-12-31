@@ -4,7 +4,7 @@
 
 想象你用手机发一张照片：电脑把照片变成数字，集成电路完成计算，光纤通过光传输，互联网把数据送到对方，AI 还能帮助理解照片。这些能力不是凭空出现的，也不是某一家公司独自发明的；它们是一棒接一棒的成果。
 
-![商业文明六层技术接力](history/civilization/overview.svg)
+![商业文明七种基础能力](history/civilization/overview-v2.svg)
 
 **如何读这 50 家：** 选改变基础能力、带动其他产业、让技术普及并长久留下影响的代表。不是市值榜，不是全球唯一的 50 家，也不是预测谁会赢。按主题而非影响力排名，历史企业、企业集团内研究机构和现存公司均明确标识。未来栏是条件性的分析，不是公司承诺。
 
@@ -12,7 +12,7 @@
 
 ## 选题覆盖审计：健康与其他基础能力
 
-当前50家以信息技术与工业化为主，医疗、生命科学、食物、水卫生、冷链及新能源等覆盖不足。[查看重要漏项与新版50席候选方案](history/civilization/coverage-audit.md)。这是新版候选方案，正式50家暂保持不变，新公司需补齐正式案例再整体切换。
+**新版50席已正式启用。** 新增17席，覆盖抗生素、疫苗、癌症治疗、基因检测/编辑、医疗器械、科研工具、清洁水、冷链与新能源。原有完整案例保留在档案中。[选题审计与调整依据](history/civilization/coverage-audit.md) · [17个新增席位](history/civilization/new-companies.md) · [中美薪酬对照](history/civilization/new-compensation.md)。
 
 ## 三项核心能力与集成电路、AI 如何相互支持？
 
@@ -44,9 +44,9 @@
 
 ## 50 家公司的创始人与关键人物
 
-![从早期技能到商业成果的六种路径](history/civilization/founders-paths.svg)
+![从早期技能到商业成果的路径](history/civilization/founders-paths-v2.svg)
 
-[人物档案总览：50 家创始团队、简历、创业故事与名言](history/civilization/founders.md)。每个企业条目新增英文名称、成立信息和人物故事。对于合并、合资或研究机构，把组织创办者、关键发明者、早期投资人与后来经营者分别标明。21 家收录可查证的引语、公司口号或组织声明；其他条目保留明确标注的编辑启示，不编造名人原话。
+[人物档案总览：50 家创始团队、简历、创业故事与名言](history/civilization/founders.md)。每个企业条目新增英文名称、成立信息和人物故事。对于合并、合资或研究机构，把组织创办者、关键发明者、早期投资人与后来经营者分别标明。15 家收录可查证的引语、公司口号或组织声明；其他条目保留明确标注的编辑启示，不编造名人原话。
 
 ## 今天这些公司靠什么经营？
 
@@ -56,11 +56,11 @@
 
 [50 家企业的当前业务与经营数据总览](history/civilization/current-business.md) · [腾讯游戏与其他业务的收入拆解](cases/05-tencent.md#今天的收入结构)
 
-## 01 机器、能源与规模生产
+## 01 动力、电力与新能源
 
-把体力放大，让一件商品能被千万人买到。
+让机器获得稳定动力，让电能走进千家万户。
 
-![把体力放大，让一件商品能被千万人买到。](history/civilization/power.svg)
+![让机器获得稳定动力，让电能走进千家万户。](history/civilization/v2-energy.svg)
 
 ### 01. [博尔顿与瓦特](cases/60-boulton-watt.md) · 1775 蒸汽机伙伴关系
 
@@ -72,7 +72,7 @@
 
 **经营启示（编辑总结，非原话）：** 伟大发明需要商业化伙伴：技术、资本、工艺和售后缺一不可。
 
-[创始人完整简历、故事与资料](history/civilization/founders-foundation.md#bio-60-boulton-watt)
+[创始人完整简历、故事与资料](history/civilization/founders-v2.md#bio-60-boulton-watt)
 
 **为什么重要：** 用煤烧水产生蒸汽，把热变成持续的机械动力；不再完全依赖河水和人力。
 
@@ -86,35 +86,9 @@
 
 **最近核实的经营节点：** 原合伙已结束；不把现代动力公司收入算作其收入。 [来源](https://collection.sciencemuseumgroup.org.uk/objects/co50950/model-boulton-and-watt-condensing-engine-c-1800) · [经营资料](history/civilization/current-business.md#current-60-boulton-watt)
 
-[看企业图解](visuals/60-boulton-watt.svg) · [完整故事](cases/60-boulton-watt.md) · [重量级产品](products/60-boulton-watt.md)
+[看企业图解](visuals/60-boulton-watt.svg) · [完整故事](cases/60-boulton-watt.md) · [重量级产品](products/60-boulton-watt.md) · [员工文化](culture/60-boulton-watt.md) · [中美薪酬与晋升](compensation/60-boulton-watt.md)
 
-### 02. [阿克莱特纺纱工厂](cases/80-arkwright.md) · 1771 克罗姆福德工厂
-
-**英文名：** Richard Arkwright's Cromford Mill / Factory System　·　**成立：** 1771，英国克罗姆福德；历史工厂体系
-
-**创始人及关键人物：** 理查德·阿克莱特 Richard Arkwright（1732–1792）；合作伙伴 Jedediah Strutt、Samuel Need 等
-
-**早期故事：** 他没有满足于售卖单台纺纱机，而是把水力、机器、工人集中进工厂，形成稳定产量。工人的艰苦条件和专利争议也是这个故事的一部分。
-
-**经营启示（编辑总结，非原话）：** 工作流程的重组有时比单一机器更具影响力。
-
-[创始人完整简历、故事与资料](history/civilization/founders-foundation.md#bio-80-arkwright)
-
-**为什么重要：** 让纺纱机、动力和工人集中在一个地方，像把小作坊变成一套可重复的流水系统。
-
-- **当时改变了什么：** 纱线产量提高，也带来工时、童工和劳动条件问题。
-- **今天留下了什么：** 工厂分工、排班、质量管理成为工业常识。
-- **未来可能影响什么：** 机器人和智能工厂可能再次改变分工；不能以效率为由忽视员工权利。
-
-**当前核心业务（历史主体）：** 机械纺纱、棉纱销售与工厂组织模式。
-
-**代表产品与服务：** 水力纺纱机、克罗姆福德工厂。
-
-**最近核实的经营节点：** 原工厂体系不再按历史主体经营；遗址运营不等于原企业营收。 [来源](https://www.cromfordmills.org.uk/news/have-your-say/) · [经营资料](history/civilization/current-business.md#current-80-arkwright)
-
-[看企业图解](visuals/80-arkwright.svg) · [完整故事](cases/80-arkwright.md) · [重量级产品](products/80-arkwright.md)
-
-### 03. [标准石油](cases/56-standard-oil.md) · 1870 创立；1911 拆分
+### 02. [标准石油](cases/56-standard-oil.md) · 1870 创立；1911 拆分
 
 **英文名：** Standard Oil Company　·　**成立：** 1870，美国俄亥俄州克利夫兰；1911 依法拆分
 
@@ -124,7 +98,7 @@
 
 **经营启示（编辑总结，非原话）：** 降低成本与控制市场是两回事；持久的商业价值需要公平竞争规则。
 
-[创始人完整简历、故事与资料](history/civilization/founders-foundation.md#bio-56-standard-oil)
+[创始人完整简历、故事与资料](history/civilization/founders-v2.md#bio-56-standard-oil)
 
 **为什么重要：** 用规模炼油、管道、铁路运输和销售渠道，把油从零散货品变成标准商品。
 
@@ -138,35 +112,9 @@
 
 **最近核实的经营节点：** 1911拆分；埃克森美孚、雪佛龙等后继企业独立核算。 [来源](https://civics.supremecourthistory.org/article/standard-oil-company-v-united-states/) · [经营资料](history/civilization/current-business.md#current-56-standard-oil)
 
-[看企业图解](visuals/56-standard-oil.svg) · [完整故事](cases/56-standard-oil.md) · [重量级产品](products/56-standard-oil.md)
+[看企业图解](visuals/56-standard-oil.svg) · [完整故事](cases/56-standard-oil.md) · [重量级产品](products/56-standard-oil.md) · [员工文化](culture/56-standard-oil.md) · [中美薪酬与晋升](compensation/56-standard-oil.md)
 
-### 04. [卡内基钢铁／美国钢铁](cases/64-us-steel.md) · 1901 美国钢铁成立
-
-**英文名：** Carnegie Steel Company / United States Steel Corporation　·　**成立：** 1892 卡内基钢铁；1901 美国钢铁成立于美国
-
-**创始人及关键人物：** 安德鲁·卡内基 Andrew Carnegie（1835–1919，前身企业）；J. P. Morgan（1837–1913）及 Elbert H. Gary（1846–1927，组建集团）
-
-**早期故事：** 1901 年摩根和加里组织收购卡内基钢铁等企业组成 U.S. Steel。卡内基不是新公司的长期经营者；他的事业有规模化成就，也有劳资冲突。
-
-**名言／公开声明（有出处）：** 一个人若死时仍囤积本可用于公共利益的巨额财富，便是可耻的。 — Andrew Carnegie｜1889《The Gospel of Wealth》。[原文与语境](https://media.carnegie.org/filer_public/ab/c9/abc9fb4b-dc86-4ce8-ae31-a983b9a326ed/ccny_essay_1889_thegospelofwealth.pdf#page=10)
-
-[创始人完整简历、故事与资料](history/civilization/founders-foundation.md#bio-64-us-steel)
-
-**为什么重要：** 将矿石、炼钢和运输连接起来；钢像现代城市的骨架。
-
-- **当时改变了什么：** 铁路、桥梁、楼宇和机械更适合大批量建设。
-- **今天留下了什么：** 钢材仍是建筑、交通、电力设施的底层材料。
-- **未来可能影响什么：** 低碳冶金和回收可减少排放，但需验证成本和能源供应。
-
-**当前核心业务（现存企业）：** 向汽车、建筑、能源和制造客户销售钢材；现为日本制铁旗下企业。
-
-**代表产品与服务：** 板材、钢管、电工钢、DRI低碳炼钢。
-
-**最近核实的经营节点：** 2026年10月30日新DRI工厂动工，投资约19亿美元；投资非收入。 [来源](https://www.ussteel.com/media/newsroom/-/blogs/u-s-steel-breaks-ground-on-1-9-billion-arkansas-direct-reduced-iron-production-plant) · [经营资料](history/civilization/current-business.md#current-64-us-steel)
-
-[看企业图解](visuals/64-us-steel.svg) · [完整故事](cases/64-us-steel.md) · [重量级产品](products/64-us-steel.md)
-
-### 05. [通用电气 GE](cases/58-general-electric.md) · 1892 合并成立
+### 03. [通用电气 GE](cases/58-general-electric.md) · 1892 合并成立
 
 **英文名：** General Electric Company (GE)　·　**成立：** 1892，美国；Edison General Electric 与 Thomson-Houston 合并
 
@@ -176,7 +124,7 @@
 
 **经营启示（编辑总结，非原话）：** 让一项发明真正普及，往往需要一整套配套设施。
 
-[创始人完整简历、故事与资料](history/civilization/founders-foundation.md#bio-58-general-electric)
+[创始人完整简历、故事与资料](history/civilization/founders-v2.md#bio-58-general-electric)
 
 **为什么重要：** 让发电、供电和电器能成套使用，而不只是卖灯泡。
 
@@ -190,87 +138,173 @@
 
 **最近核实的经营节点：** 2026 Q3达成GE Aerospace披露节点；不能把三家财报相加称为旧GE。 [来源](https://www.geaerospace.com/news/investor-relations/ir-updates/ge-aerospace-releases-its-3q26-results) · [经营资料](history/civilization/current-business.md#current-58-general-electric)
 
-[看企业图解](visuals/58-general-electric.svg) · [完整故事](cases/58-general-electric.md) · [重量级产品](products/58-general-electric.md)
+[看企业图解](visuals/58-general-electric.svg) · [完整故事](cases/58-general-electric.md) · [重量级产品](products/58-general-electric.md) · [员工文化](culture/58-general-electric.md) · [中美薪酬与晋升](compensation/58-general-electric.md)
 
-### 06. [西门子](cases/62-siemens.md) · 1847 电报；后扩张电气
+### 04. [西屋电气 / 西屋技术传承](cases/69-westinghouse.md) · 1886 交流电系统
 
-**英文名：** Siemens AG (Telegraphen-Bauanstalt von Siemens & Halske)　·　**成立：** 1847，德国柏林
+**英文名：** Westinghouse Electric Corporation / Westinghouse Electric Company　·　**成立：** 1886，美国匹兹堡；历史电气集团与当代核电公司须区分
 
-**创始人及关键人物：** 维尔纳·冯·西门子 Werner von Siemens（1816–1892）；约翰·格奥尔格·哈尔斯克 Johann Georg Halske（1814–1890）
+**创始人及关键人物：** 乔治·威斯汀豪斯 George Westinghouse（1846–1914）
 
-**早期故事：** 两人从指针电报切入。工程设计与精密加工结合，让通讯设备可以重复制造，后来业务延伸至电力和工业控制。
+**早期故事：** 早年机械工程、铁路空气制动器发明，后把铁路系统工程经验带进电力。 交流发电输电与直流方案竞争，推进大范围电气化。
 
-**名言／公开声明（有出处）：** 我不会为了快速获利而出卖未来。 — Werner von Siemens｜公司2003年责任报告转引。[原文与语境](https://www.siemens.com/investor/pool/en/investor_relations/downloadcenter/CR-Report_2003_en.pdf#page=15)
+**经营启示（编辑总结，非原话）：** 真正的系统创新需要配套网络、安全保护、设备和客户共同采用。
 
-[创始人完整简历、故事与资料](history/civilization/founders-foundation.md#bio-62-siemens)
+[创始人完整简历、故事与资料](history/civilization/founders-v2.md#bio-69-westinghouse)
 
-**为什么重要：** 由远距离发送信号走向电网、铁路和工厂控制，让机器按程序协调。
+**为什么重要：** 以变压器改变电压，让电能更高效地远距离输送并分配。
 
-- **当时改变了什么：** 城市通信、电力运输及自动化基础逐步扩大。
-- **今天留下了什么：** 工厂用控制器、传感器和软件管理复杂产线。
-- **未来可能影响什么：** 数字孪生（在电脑里模拟工厂）可帮助先试后造，但效果取决于数据和现场质量。
+- **当时改变了什么：** 交流发电输电与直流方案竞争，推进大范围电气化。
+- **今天留下了什么：** 现代电网仍需要发电、升降压、输电和安全调度；核电技术是当代部分传承。
+- **未来可能影响什么：** 低碳电网需要可靠供给、储能、输配电与安全监管。
 
-**当前核心业务（现存企业）：** 工厂自动化、工业软件、智能基础设施、交通设备与服务；医疗业务须按集团合并口径阅读。
+**当前核心业务（历史主体已重组；当代核电技术公司）：** 核电设备、反应堆设计、燃料和服务；并非历史电气集团整体。
 
-**代表产品与服务：** PLC、TIA Portal、NX、楼宇和电网设备、列车。
+**代表产品与服务：** 空压制动、交流配电、AP1000（不同历史主体）。
 
-**最近核实的经营节点：** 2026财年第四季度集团营收237亿欧元。 [来源](https://press.siemens.com/global/en/pressrelease/earnings-release-and-financial-results-q4-fy-2026) · [经营资料](history/civilization/current-business.md#current-62-siemens)
+**最近核实的经营节点：** 2026 Q3 Cameco披露其49%权益份额经调整EBITDA为1.43亿加元、净亏损份额0.24亿加元；不是西屋总收入。 [来源](https://www.cameco.com/invest/financial-information/quarterly-reports/2026/q3) · [经营资料](history/civilization/current-business.md#current-69-westinghouse)
 
-[看企业图解](visuals/62-siemens.svg) · [完整故事](cases/62-siemens.md) · [重量级产品](products/62-siemens.md)
+[看企业图解](visuals/69-westinghouse.svg) · [完整故事](cases/69-westinghouse.md) · [重量级产品](products/69-westinghouse.md) · [员工文化](culture/69-westinghouse.md) · [中美薪酬与晋升](compensation/69-westinghouse.md)
 
-### 07. [福特](cases/59-ford.md) · 1913 移动装配线
+### 05. [宁德时代](cases/126-catl.md) · 2011 动力电池产业化
 
-**英文名：** Ford Motor Company　·　**成立：** 1903，美国密歇根州底特律
+**英文名：** Contemporary Amperex Technology Co., Limited (CATL)　·　**成立：** 2011，中国福建宁德
 
-**创始人及关键人物：** 亨利·福特 Henry Ford（1863–1947）；亚历山大·马尔科姆森 Alexander Malcomson 等创办期投资伙伴
+**创始人及关键人物：** 曾毓群 Robin Zeng；早期动力电池团队
 
-**早期故事：** 他把工程实验和大众买得起汽车的需求结合，1908 年 Model T、1913 年移动装配线扩大产量。团队、工人和之前各行业的生产技术均有贡献。
+**早期故事：** 曾毓群1999年参与创办ATL；积累消费电子锂电制造，2011年创办CATL转向动力与储能。 电动汽车获得可量产、可充电的动力来源。
 
-**名言／公开声明（有出处）：** 思考需要事实，事实要靠深入探究来发现。 — Henry Ford｜1923年4月1日 Ford News。[原文与语境](https://findingaids.thehenryford.org/xtf/data/pdf/RC_HenryFordQuotes.pdf#page=11)
+**经营启示（编辑总结，非原话）：** 从消费类电池进入动力电池需要重新验证安全、寿命、成本和产能。
 
-[创始人完整简历、故事与资料](history/civilization/founders-foundation.md#bio-59-ford)
+[创始人完整简历、故事与资料](history/civilization/founders-v2.md#bio-126-catl)
 
-**为什么重要：** 让汽车沿着生产线移动，工人只做一小步，而非每个人造整辆车。
+**为什么重要：** 将锂电池从小型电子设备延伸至电动车和电网储能，用电池包和电池管理系统控制风险。
 
-- **当时改变了什么：** Model T 的规模生产降低制造成本，汽车进入更多家庭。
-- **今天留下了什么：** 装配线的思想进入家电、电子、食品等行业。
-- **未来可能影响什么：** 自动化可提高产能；人的安全、技能与工作条件仍是系统的一部分。
+- **当时改变了什么：** 电动汽车获得可量产、可充电的动力来源。
+- **今天留下了什么：** 电池成本、续航、安全、材料供应和回收成为能源转型的基础能力。
+- **未来可能影响什么：** 储能、电网调节和循环利用潜力取决于成本、寿命与安全。
 
-**当前核心业务（现存企业）：** 燃油及混动汽车（Ford Blue）、商用车与车队服务（Ford Pro）、电动车（Model e）、Ford Credit金融。
+**当前核心业务（现存企业）：** 动力电池、储能电池及相关材料、回收与服务。
 
-**代表产品与服务：** F-Series、Transit、Mustang、Mach-E。
+**代表产品与服务：** CTP电池包、磷酸铁锂/三元电池、储能系统。
 
-**最近核实的经营节点：** 2026 Q3财报；2025美国F-Series销量828,832辆，不代表集团所有汽车。 [来源](https://www.shareholder.ford.com/events/event-details/2026/Ford-Motor-Company-Third-Quarter-2026-Earnings/default.aspx) · [经营资料](history/civilization/current-business.md#current-59-ford)
+**最近核实的经营节点：** 2026 Q3营收1652.21亿元人民币（+58.58%），归母净利润212.46亿元（+14.54%）。 [来源](https://disc.static.szse.cn/disc/disk03/finalpage/2026-10-21/0b788700-eb1b-45d1-a7a9-c6e5646b386b.PDF#page=1) · [经营资料](history/civilization/current-business.md#current-126-catl)
 
-[看企业图解](visuals/59-ford.svg) · [完整故事](cases/59-ford.md) · [重量级产品](products/59-ford.md)
+[看企业图解](visuals/126-catl.svg) · [完整故事](cases/126-catl.md) · [重量级产品](products/126-catl.md) · [员工文化](culture/126-catl.md) · [中美薪酬与晋升](compensation/126-catl.md)
 
-### 08. [丰田](cases/67-toyota.md) · 战后 丰田生产方式
+### 06. [隆基绿能 LONGi](history/civilization/companies/longi.md) · 单晶硅片规模化到光伏组件
 
-**英文名：** Toyota Motor Corporation　·　**成立：** 1937，日本；来自丰田自动织机的汽车部门
+**英文名：** LONGi Green Energy Technology Co., Ltd.　·　**成立：** 2000，中国西安（前身西安新盟）
 
-**创始人及关键人物：** 丰田喜一郎 Kiichiro Toyoda（1894–1952）；父亲丰田佐吉 Sakichi Toyoda（1867–1930，纺织机械事业奠基人）；大野耐一 Taiichi Ohno（生产体系推动者）
+**创始人及关键人物：** 李振国 Li Zhenguo、钟宝申 Zhong Baoshen 等创业经营团队
 
-**早期故事：** 当资源有限时，喜一郎主张生产与需求同步。丰田后来通过准时生产与发现异常及时处理，逐步形成精益生产方法。
+**早期故事：** 在单晶硅片规模化到光伏组件这一关键转折中，用半导体材料把阳光转为电，硅片、电池、组件、系统各环节成本决定大规模普及。 单晶硅产业化与竞争推动光伏技术路线、成本和效率演进。
 
-**名言／公开声明（有出处）：** 不要浪费，也不要过剩。 — Kiichiro Toyoda｜丰田75年史所载生产理念，引自英文译文。[原文与语境](https://www.toyota-global.com/company/history_of_toyota/75years/text/taking_on_the_automotive_business/chapter2/section4/item5.html)
+**经营启示（编辑总结，非原话）：** 大规模制造和技术创新不等于恒定盈利，价格周期及效率须一起看。
 
-[创始人完整简历、故事与资料](history/civilization/founders-foundation.md#bio-67-toyota)
+[创始人完整简历、故事与资料](history/civilization/founders-v2.md#bio-longi)
 
-**为什么重要：** 尽量只在需要时生产；遇到问题让产线及时发现和处理，而不是堆满库存。
+**为什么重要：** 用半导体材料把阳光转为电，硅片、电池、组件、系统各环节成本决定大规模普及。
 
-- **当时改变了什么：** 在资源有限的环境下改善效率和质量，形成精益生产体系。
-- **今天留下了什么：** 看板、持续改善和按需求生产被全球制造和服务业学习。
-- **未来可能影响什么：** AI 可帮助预测故障、排程和质量，但虚假需求预测不能代替真实现场。
+- **当时改变了什么：** 单晶硅产业化与竞争推动光伏技术路线、成本和效率演进。
+- **今天留下了什么：** 硅片、电池、组件与光伏方案支撑发电，承担价格周期、产能及技术转型风险。
+- **未来可能影响什么：** 光伏、储能、电网协作推动低碳电力，市场竞争和回收、用地等影响长期价值。
 
-**当前核心业务（现存企业）：** 汽车制造销售、零部件及汽车贷款租赁；丰田、雷克萨斯与混合动力是核心。
+**当前核心业务（现存企业）：** 太阳能单晶硅片、电池及组件、分布式与地面电站解决方案。
 
-**代表产品与服务：** Corolla、Camry、RAV4、Prius、Lexus、汽车金融。
+**代表产品与服务：** 单晶硅片、Hi-MO X10组件、HPBC背接触技术。
 
-**最近核实的经营节点：** 2027财年上半年（截至2026年9月30日）财报。 [来源](https://global.toyota/pages/global_toyota/ir/financial-results/2027_2q_summary_en.pdf) · [经营资料](history/civilization/current-business.md#current-67-toyota)
+**最近核实的经营节点：** 2026 Q3营收168.19亿元人民币（-7.08%），归母净亏损10.29亿元；前三季度营收438.64亿，归母净亏损47.13亿。 [来源](https://static.longi.com/LON_Gi_Third_Quarter_Report_2026_7a5c048af1.pdf#page=2) · [经营资料](history/civilization/current-business.md#current-longi)
 
-[看企业图解](visuals/67-toyota.svg) · [完整故事](cases/67-toyota.md) · [重量级产品](products/67-toyota.md)
+[看企业图解](history/civilization/companies/longi.svg) · [完整故事](history/civilization/companies/longi.md) · [重量级产品](history/civilization/companies/longi-products.md) · [员工文化](history/civilization/companies/longi.md#culture) · [中美薪酬与晋升](history/civilization/companies/longi.md#pay)
 
-### 09. [约翰迪尔](cases/82-john-deere.md) · 1837 钢犁
+## 02 制造、材料与公共基础设施
+
+把食物、材料、交通、清洁水和冷链做成可持续的系统。
+
+![把食物、材料、交通、清洁水和冷链做成可持续的系统。](history/civilization/v2-foundation.svg)
+
+### 07. [阿克莱特纺纱工厂](cases/80-arkwright.md) · 1771 克罗姆福德工厂
+
+**英文名：** Richard Arkwright's Cromford Mill / Factory System　·　**成立：** 1771，英国克罗姆福德；历史工厂体系
+
+**创始人及关键人物：** 理查德·阿克莱特 Richard Arkwright（1732–1792）；合作伙伴 Jedediah Strutt、Samuel Need 等
+
+**早期故事：** 他没有满足于售卖单台纺纱机，而是把水力、机器、工人集中进工厂，形成稳定产量。工人的艰苦条件和专利争议也是这个故事的一部分。
+
+**经营启示（编辑总结，非原话）：** 工作流程的重组有时比单一机器更具影响力。
+
+[创始人完整简历、故事与资料](history/civilization/founders-v2.md#bio-80-arkwright)
+
+**为什么重要：** 让纺纱机、动力和工人集中在一个地方，像把小作坊变成一套可重复的流水系统。
+
+- **当时改变了什么：** 纱线产量提高，也带来工时、童工和劳动条件问题。
+- **今天留下了什么：** 工厂分工、排班、质量管理成为工业常识。
+- **未来可能影响什么：** 机器人和智能工厂可能再次改变分工；不能以效率为由忽视员工权利。
+
+**当前核心业务（历史主体）：** 机械纺纱、棉纱销售与工厂组织模式。
+
+**代表产品与服务：** 水力纺纱机、克罗姆福德工厂。
+
+**最近核实的经营节点：** 原工厂体系不再按历史主体经营；遗址运营不等于原企业营收。 [来源](https://www.cromfordmills.org.uk/news/have-your-say/) · [经营资料](history/civilization/current-business.md#current-80-arkwright)
+
+[看企业图解](visuals/80-arkwright.svg) · [完整故事](cases/80-arkwright.md) · [重量级产品](products/80-arkwright.md) · [员工文化](culture/80-arkwright.md) · [中美薪酬与晋升](compensation/80-arkwright.md)
+
+### 08. [卡内基钢铁／美国钢铁](cases/64-us-steel.md) · 1901 美国钢铁成立
+
+**英文名：** Carnegie Steel Company / United States Steel Corporation　·　**成立：** 1892 卡内基钢铁；1901 美国钢铁成立于美国
+
+**创始人及关键人物：** 安德鲁·卡内基 Andrew Carnegie（1835–1919，前身企业）；J. P. Morgan（1837–1913）及 Elbert H. Gary（1846–1927，组建集团）
+
+**早期故事：** 1901 年摩根和加里组织收购卡内基钢铁等企业组成 U.S. Steel。卡内基不是新公司的长期经营者；他的事业有规模化成就，也有劳资冲突。
+
+**可查证引语/公开声明：** Andrew Carnegie｜1889《The Gospel of Wealth》：“The man who dies thus rich dies disgraced.” — 一个人若死时仍囤积本可用于公共利益的巨额财富，便是可耻的。。原文讨论财富的社会责任，不代表其钢铁企业的劳动实践没有争议。 [来源](https://media.carnegie.org/filer_public/ab/c9/abc9fb4b-dc86-4ce8-ae31-a983b9a326ed/ccny_essay_1889_thegospelofwealth.pdf#page=10)。
+
+**经营启示（编辑总结，非原话）：** 真正的工业能力不只是资本并购，还需要材料、运输、工人和管理。
+
+[创始人完整简历、故事与资料](history/civilization/founders-v2.md#bio-64-us-steel)
+
+**为什么重要：** 将矿石、炼钢和运输连接起来；钢像现代城市的骨架。
+
+- **当时改变了什么：** 铁路、桥梁、楼宇和机械更适合大批量建设。
+- **今天留下了什么：** 钢材仍是建筑、交通、电力设施的底层材料。
+- **未来可能影响什么：** 低碳冶金和回收可减少排放，但需验证成本和能源供应。
+
+**当前核心业务（现存企业）：** 向汽车、建筑、能源和制造客户销售钢材；现为日本制铁旗下企业。
+
+**代表产品与服务：** 板材、钢管、电工钢、DRI低碳炼钢。
+
+**最近核实的经营节点：** 2026年10月30日新DRI工厂动工，投资约19亿美元；投资非收入。 [来源](https://www.ussteel.com/media/newsroom/-/blogs/u-s-steel-breaks-ground-on-1-9-billion-arkansas-direct-reduced-iron-production-plant) · [经营资料](history/civilization/current-business.md#current-64-us-steel)
+
+[看企业图解](visuals/64-us-steel.svg) · [完整故事](cases/64-us-steel.md) · [重量级产品](products/64-us-steel.md) · [员工文化](culture/64-us-steel.md) · [中美薪酬与晋升](compensation/64-us-steel.md)
+
+### 09. [巴斯夫](cases/70-basf.md) · 1913 工业合成氨
+
+**英文名：** BASF SE　·　**成立：** 1865，德国曼海姆创立，后在路德维希港生产
+
+**创始人及关键人物：** 弗里德里希·恩格尔霍恩 Friedrich Engelhorn；August与Carl Clemm等早期合作者
+
+**早期故事：** 恩格尔霍恩早年为金匠，经营煤气厂后看到煤焦油作为化工资源的机会。 哈伯研究与博施工业化使合成氨走向规模生产，化肥大幅改变农业生产。
+
+**经营启示（编辑总结，非原话）：** 从实验室化学到工业工厂需要反应设备、能源、工艺与环境治理。
+
+[创始人完整简历、故事与资料](history/civilization/founders-v2.md#bio-70-basf)
+
+**为什么重要：** 用工业化学把原料变成染料、化肥、聚合物等基础材料；以连续规模化供应服务其他产业。
+
+- **当时改变了什么：** 哈伯研究与博施工业化使合成氨走向规模生产，化肥大幅改变农业生产。
+- **今天留下了什么：** 材料、农业和化工供应链支撑衣食住行，也带来能耗和污染问题。
+- **未来可能影响什么：** 绿色化学、低碳氨与材料循环要验证能耗、成本、安全及环境代价。
+
+**当前核心业务（现存企业）：** 综合化学品、材料、工业解决方案、农业解决方案等。
+
+**代表产品与服务：** 合成氨、染料、工程塑料、作物保护。
+
+**最近核实的经营节点：** 2026 Q3销售163.6亿欧元（+14.2%）；调整后EBITDA 16.43亿欧元、EBIT -0.98亿欧元。 [来源](https://www.basf.com/global/en/investors/basf-at-a-glance/key-financial-data) · [经营资料](history/civilization/current-business.md#current-70-basf)
+
+[看企业图解](visuals/70-basf.svg) · [完整故事](cases/70-basf.md) · [重量级产品](products/70-basf.md) · [员工文化](culture/70-basf.md) · [中美薪酬与晋升](compensation/70-basf.md)
+
+### 10. [约翰迪尔](cases/82-john-deere.md) · 1837 钢犁
 
 **英文名：** Deere & Company (John Deere)　·　**成立：** 1837，美国伊利诺伊州格兰德迪图尔的农具事业
 
@@ -278,9 +312,11 @@
 
 **早期故事：** 他制作抛光钢犁，减少土壤黏附带来的麻烦，并把工具由逐个定制发展为面向农民的生产。
 
-**名言／公开声明（有出处）：** 我绝不在没有倾注自己最佳能力的产品上署名。 — John Deere｜公司产品档案转引。[原文与语境](https://www.deere.com/assets/pdfs/region-1/products/lawn-tractors/riding_lawn_equipment_brochure.pdf#page=18)
+**可查证引语/公开声明：** John Deere｜公司产品档案转引：“I will never put my name to a product that does not have in it the best that is in me.” — 我绝不在没有倾注自己最佳能力的产品上署名。。公司后世宣传资料转引，不是手稿原件。 [来源](https://www.deere.com/assets/pdfs/region-1/products/lawn-tractors/riding_lawn_equipment_brochure.pdf#page=18)。
 
-[创始人完整简历、故事与资料](history/civilization/founders-foundation.md#bio-82-john-deere)
+**经营启示（编辑总结，非原话）：** 从客户每天遇到的小痛点出发，可能诞生影响整个行业的公司。
+
+[创始人完整简历、故事与资料](history/civilization/founders-v2.md#bio-82-john-deere)
 
 **为什么重要：** 让硬土更容易翻耕，后来把拖拉机、播种机和收割机结合到农场工作中。
 
@@ -294,871 +330,117 @@
 
 **最近核实的经营节点：** FY2026总销售与收入477.04亿美元，同比增长4%。 [来源](https://www.deere.com/en-us/john-deere-news/fy26-fourth-quarter-earnings) · [经营资料](history/civilization/current-business.md#current-82-john-deere)
 
-[看企业图解](visuals/82-john-deere.svg) · [完整故事](cases/82-john-deere.md) · [重量级产品](products/82-john-deere.md)
+[看企业图解](visuals/82-john-deere.svg) · [完整故事](cases/82-john-deere.md) · [重量级产品](products/82-john-deere.md) · [员工文化](culture/82-john-deere.md) · [中美薪酬与晋升](compensation/82-john-deere.md)
 
-## 02 激光、光纤与精密制造
+### 11. [福特](cases/59-ford.md) · 1913 移动装配线
 
-把光变成一把刀、一条路和一支极细的笔。
+**英文名：** Ford Motor Company　·　**成立：** 1903，美国密歇根州底特律
 
-![把光变成一把刀、一条路和一支极细的笔。](history/civilization/light.svg)
+**创始人及关键人物：** 亨利·福特 Henry Ford（1863–1947）；亚历山大·马尔科姆森 Alexander Malcomson 等创办期投资伙伴
 
-### 10. [休斯飞机／休斯研究实验室](cases/195-hughes.md) · 1960 首个可工作的激光器
+**早期故事：** 他把工程实验和大众买得起汽车的需求结合，1908 年 Model T、1913 年移动装配线扩大产量。团队、工人和之前各行业的生产技术均有贡献。
 
-**英文名：** Hughes Aircraft Company / Hughes Research Laboratories　·　**成立：** 1932，美国；飞机事业；实验室研究是后续阶段
+**可查证引语/公开声明：** Henry Ford｜1923年4月1日 Ford News：“Thinking calls for facts; facts are found by digging.” — 思考需要事实，事实要靠深入探究来发现。。由 The Henry Ford 研究中心整理，节录。 [来源](https://findingaids.thehenryford.org/xtf/data/pdf/RC_HenryFordQuotes.pdf#page=11)。
 
-**创始人及关键人物：** 霍华德·休斯 Howard Hughes（1905–1976，飞机事业创办者）；西奥多·梅曼 Theodore H. Maiman（1927–2007，激光发明者，不是公司创始人）
+**经营启示（编辑总结，非原话）：** 不要只造出第一台产品，还要让普通人能买得起。
 
-**早期故事：** 1960 年梅曼以红宝石验证首个可工作的激光器。公司和科研团队的角色不同；休斯后来也经历业务拆分，激光应用广泛来自全球研究者。
+[创始人完整简历、故事与资料](history/civilization/founders-v2.md#bio-59-ford)
 
-**名言／公开声明（有出处）：** 人类终于实现了科学家多年来追求的目标。 — Theodore H. Maiman｜1960年7月7日纽约发布会。[原文与语境](https://hrl.com/about/laser/1960-Delmonico-Speech.pdf#page=1)
+**为什么重要：** 让汽车沿着生产线移动，工人只做一小步，而非每个人造整辆车。
 
-[创始人完整简历、故事与资料](history/civilization/founders-light.md#bio-195-hughes)
+- **当时改变了什么：** Model T 的规模生产降低制造成本，汽车进入更多家庭。
+- **今天留下了什么：** 装配线的思想进入家电、电子、食品等行业。
+- **未来可能影响什么：** 自动化可提高产能；人的安全、技能与工作条件仍是系统的一部分。
 
-**为什么重要：** 研究员梅曼用红宝石做出可工作的激光，让光可以非常集中、有规律地发出。
+**当前核心业务（现存企业）：** 燃油及混动汽车（Ford Blue）、商用车与车队服务（Ford Pro）、电动车（Model e）、Ford Credit金融。
 
-- **当时改变了什么：** 证明激光不只停留在理论上，研究者开始探索不同激光材料。
-- **今天留下了什么：** 激光用于测量、制造、医疗和通信；这些应用由全球许多团队共同发展。
-- **未来可能影响什么：** 更精确的光学测量和材料加工可能帮助科研、医疗和工业，但需验证安全与成本。
+**代表产品与服务：** F-Series、Transit、Mustang、Mach-E。
 
-**当前核心业务（历史主体）：** 原业务包括航空电子、雷达、通信卫星；不再独立经营。
+**最近核实的经营节点：** 2026 Q3财报；2025美国F-Series销量828,832辆，不代表集团所有汽车。 [来源](https://www.shareholder.ford.com/events/event-details/2026/Ford-Motor-Company-Third-Quarter-2026-Earnings/default.aspx) · [经营资料](history/civilization/current-business.md#current-59-ford)
 
-**代表产品与服务：** 激光研究、通信卫星、电子系统。
+[看企业图解](visuals/59-ford.svg) · [完整故事](cases/59-ford.md) · [重量级产品](products/59-ford.md) · [员工文化](culture/59-ford.md) · [中美薪酬与晋升](compensation/59-ford.md)
 
-**最近核实的经营节点：** 2000年Boeing收购空间与通信业务；原企业没有2026独立财报。 [来源](https://boeing.mediaroom.com/2000-10-06-Boeing-Concludes-Acquisition-of-Hughes-Space-and-Communications-Businesses) · [经营资料](history/civilization/current-business.md#current-195-hughes)
+### 12. [开利 Carrier](history/civilization/companies/carrier.md) · 1902 现代空气调节
 
-[看企业图解](visuals/195-hughes.svg) · [完整故事](cases/195-hughes.md) · [重量级产品](products/195-hughes.md) · [关键原始资料](https://www.hrl.com/about/laser)
+**英文名：** Carrier Global Corporation　·　**成立：** 1915，美国；现代主体2020独立上市
 
-### 11. [康宁 Corning](history/civilization/corning.md) · 1970 低损耗光纤
+**创始人及关键人物：** Willis Haviland Carrier（1876–1950，工程师）；创业合作工程团队
 
-**英文名：** Corning Incorporated　·　**成立：** 1851，美国麻萨诸塞州事业起点；1868 迁往纽约州康宁
+**早期故事：** 在1902 现代空气调节这一关键转折中，不是简单吹冷风，而是控制温度、湿度、空气流动，为制造、建筑和冷链提供环境。 开辟现代空调工程，帮助工厂产品质量和环境稳定。
 
-**创始人及关键人物：** 阿莫里·霍顿 Amory Houghton Sr.（1813–1882，玻璃事业奠基人）；霍顿家族；Robert Maurer、Donald Keck、Peter Schultz（低损耗光纤研究团队）
+**经营启示（编辑总结，非原话）：** 一项工程技术能跨行业服务，但性能必须在实际环境测量。
 
-**早期故事：** 1970 年，研究团队把光在玻璃中的损耗降到通信可用目标以下。商业玻璃企业因此参与奠定高速网络的物理基础。
+[创始人完整简历、故事与资料](history/civilization/founders-v2.md#bio-carrier)
 
-**经营启示（编辑总结，非原话）：** 持续积累材料和生产知识，才能发现原产品之外的新用途。
+**为什么重要：** 不是简单吹冷风，而是控制温度、湿度、空气流动，为制造、建筑和冷链提供环境。
 
-[创始人完整简历、故事与资料](history/civilization/founders-light.md#bio-corning)
+- **当时改变了什么：** 开辟现代空调工程，帮助工厂产品质量和环境稳定。
+- **今天留下了什么：** 住宅、商业暖通、制冷、智能控制和服务影响医院、食品及数据中心。
+- **未来可能影响什么：** 节能设备、低环境影响制冷剂与精细热管理对电力需求至关重要。
 
-**为什么重要：** 把光关在非常细的玻璃丝里，引导它走很远；研究者解决了玻璃太容易吸收光的问题。
+**当前核心业务（现存企业）：** 暖通空调与热泵、商业制冷、运输制冷及服务（按现集团口径）。
 
-- **当时改变了什么：** 把光纤从难以远传的实验材料推进为具有通信实用前景的技术。
-- **今天留下了什么：** 长途光通信、海底电缆和数据中心连接成为网络物理底座；康宁不是互联网的发明者。
-- **未来可能影响什么：** AI 数据中心、光互连和高速接入可能扩大需求；网络成本与材料创新决定落地速度。
+**代表产品与服务：** AquaEdge冷水机组、暖通控制、运输冷藏设备。
 
-**当前核心业务（现存企业）：** 光通信、玻璃创新（原显示与特种材料）、太阳能、汽车、生命科学及新兴业务。
+**最近核实的经营节点：** 2026 Q3净销售同比+12%，有机销售+15%；GAAP EPS -3.16美元，调整后0.87美元；自由现金流6.74亿美元。 [来源](https://www.sec.gov/Archives/edgar/data/1783180/000178318026000035/a99-q32026earningsexhibit.htm) · [经营资料](history/civilization/current-business.md#current-carrier)
 
-**代表产品与服务：** 光纤光缆、Gorilla Glass、显示玻璃、太阳能材料。
+[看企业图解](history/civilization/companies/carrier.svg) · [完整故事](history/civilization/companies/carrier.md) · [重量级产品](history/civilization/companies/carrier-products.md) · [员工文化](history/civilization/companies/carrier.md#culture) · [中美薪酬与晋升](history/civilization/companies/carrier.md#pay)
 
-**最近核实的经营节点：** 2026 Q3光通信分部销售23.79亿美元，同比增长44%；2026重组分部。 [来源](https://investor.corning.com/news-and-events/news/news-details/2026/Corning-Delivers-Outstanding-Third-Quarter-Results1/default.aspx) · [经营资料](history/civilization/current-business.md#current-corning)
+### 13. [威立雅 Veolia](history/civilization/companies/veolia.md) · 1853 公共供水服务
 
-[看企业图解](history/civilization/corning.svg) · [完整故事](history/civilization/corning.md) · [关键原始资料](https://www.corning.com/optical-communications/worldwide/en/home/products/fiber/optical-fiber-innovation.html)
+**英文名：** Veolia Environnement S.A.　·　**成立：** 1853，法国；前身Compagnie Générale des Eaux
 
-### 12. [通快 TRUMPF](history/civilization/trumpf.md) · 1985 自研 CO₂ 激光器
+**创始人及关键人物：** 1853法国特许供水企业的设立者与市政合作伙伴；非单人发明净水技术，创办个人资料未核实
 
-**英文名：** TRUMPF SE + Co. KG　·　**成立：** 1923，德国斯图加特
+**早期故事：** 在1853 公共供水服务这一关键转折中，城市用水不是卖一瓶水，而是原水净化、输送、污水处理与长期维护系统。 供水设施参与改善城市卫生和可靠供给；公共治理、医生和工程团队共同贡献。
 
-**创始人及关键人物：** 克里斯蒂安·通快 Christian Trumpf 与两位合作伙伴（收购 Julius Geiger 机械工场）；Berthold Leibinger（后续关键工程与经营领导者）
+**经营启示（编辑总结，非原话）：** 把基础设施按长期服务经营，水质、安全和公平可及性必须可监督。
 
-**早期故事：** 1985 年企业推出自研 CO₂ 激光器，后参与 EUV 光源供应链。该成果是长期迭代及合作，而非1923年创始人发明了激光。
+[创始人完整简历、故事与资料](history/civilization/founders-v2.md#bio-veolia)
 
-**经营启示（编辑总结，非原话）：** 先理解工厂的加工问题，再选择并掌握关键工具技术。
+**为什么重要：** 城市用水不是卖一瓶水，而是原水净化、输送、污水处理与长期维护系统。
 
-[创始人完整简历、故事与资料](history/civilization/founders-light.md#bio-trumpf)
+- **当时改变了什么：** 供水设施参与改善城市卫生和可靠供给；公共治理、医生和工程团队共同贡献。
+- **今天留下了什么：** 水资源管理、污废处理和能源服务为城市与制造提供基础设施。
+- **未来可能影响什么：** 缺水、污染治理与循环经济更重要，需要公平水价、监管、生态及技术验证。
 
-**为什么重要：** 用聚焦的激光切割金属、焊接零件，再配合数控机床精确控制轨迹。
+**当前核心业务（现存企业）：** 水务、污废处理、能源管理及工业水技术。
 
-- **当时改变了什么：** 使工厂能加工复杂形状且减少某些机械接触工序。
-- **今天留下了什么：** 在汽车、机械等工业领域使用激光加工，且与先进芯片光源产业相互连接。
-- **未来可能影响什么：** 高精度制造、增材制造和更高效的光源可拓展用途；需对照传统工艺与整体能耗。
+**代表产品与服务：** 市政供排水、RO+EDI高纯水、危险废物及资源回收。
 
-**当前核心业务（现存企业）：** 工厂购买机床完成切割、折弯等加工；工业激光设备与光源也是独立重要业务。
+**最近核实的经营节点：** 2026年前9个月集团收入333.10亿欧元，同比增长2.6%（公司可比口径），EBITDA 54.04亿，利润率16.2%。 [来源](https://www.veolia.com/en/our-media/press-releases/nine-months-2026-key-figures) · [经营资料](history/civilization/current-business.md#current-veolia)
 
-**代表产品与服务：** 激光切割机、数控机床、焊接激光、EUV驱动激光。
+[看企业图解](history/civilization/companies/veolia.svg) · [完整故事](history/civilization/companies/veolia.md) · [重量级产品](history/civilization/companies/veolia-products.md) · [员工文化](history/civilization/companies/veolia.md#culture) · [中美薪酬与晋升](history/civilization/companies/veolia.md#pay)
 
-**最近核实的经营节点：** FY2025/26机床业务营收23.77亿欧元；激光技术11.69亿欧元（分部，不等于集团总额）。 [来源](https://www.trumpf.com/filestorage/TRUMPF_Master/Corporate/Newsroom/Fiscal_year_figures/2026/20261015-Annual-Press-Conference-Presentation-2026.pdf#page=5) · [经营资料](history/civilization/current-business.md#current-trumpf)
+### 14. [西门子](cases/62-siemens.md) · 1847 电报；后扩张电气
 
-[看企业图解](history/civilization/trumpf.svg) · [完整故事](history/civilization/trumpf.md) · [关键原始资料](https://www.trumpf.com/en_US/company/history/1985-1995/)
+**英文名：** Siemens AG (Telegraphen-Bauanstalt von Siemens & Halske)　·　**成立：** 1847，德国柏林
 
-### 13. [施乐 Xerox](cases/98-xerox.md) · 1959 914 复印机；1970年代 PARC
+**创始人及关键人物：** 维尔纳·冯·西门子 Werner von Siemens（1816–1892）；约翰·格奥尔格·哈尔斯克 Johann Georg Halske（1814–1890）
 
-**英文名：** Xerox Corporation (formerly The Haloid Company)　·　**成立：** 1906，美国罗切斯特；1961 更名 Xerox
+**早期故事：** 两人从指针电报切入。工程设计与精密加工结合，让通讯设备可以重复制造，后来业务延伸至电力和工业控制。
 
-**创始人及关键人物：** George C. Seager（Haloid 1906 年前身创办人）；约瑟夫·C·威尔逊 Joseph C. Wilson（1909–1971，重塑为 Xerox 的经营者）；切斯特·卡尔森 Chester Carlson（1906–1968，静电复印发明者）
+**可查证引语/公开声明：** Werner von Siemens｜公司2003年责任报告转引：“I will not sell the future for a quick profit.” — 我不会为了快速获利而出卖未来。。公司档案转引；不是逐字校验过的原始德语手稿。 [来源](https://www.siemens.com/investor/pool/en/investor_relations/downloadcenter/CR-Report_2003_en.pdf#page=15)。
 
-**早期故事：** 卡尔森的发明需要可规模生产的设备，Haloid/Wilson 承担了技术转化风险；1959 年推出 Xerox 914，办公室复印方式发生改变。威尔逊和卡尔森都不应被称为1906年的唯一创始人。
+**经营启示（编辑总结，非原话）：** 好的工程创业是原理、制造和现场需求的交会。
 
-**经营启示（编辑总结，非原话）：** 一项研究能否改变世界，常取决于谁愿意承受商业化试验。
+[创始人完整简历、故事与资料](history/civilization/founders-v2.md#bio-62-siemens)
 
-[创始人完整简历、故事与资料](history/civilization/founders-light.md#bio-98-xerox)
+**为什么重要：** 由远距离发送信号走向电网、铁路和工厂控制，让机器按程序协调。
 
-**为什么重要：** 把文件复制变得快捷；其研究中心探索激光打印、图形界面和局域网络。
+- **当时改变了什么：** 城市通信、电力运输及自动化基础逐步扩大。
+- **今天留下了什么：** 工厂用控制器、传感器和软件管理复杂产线。
+- **未来可能影响什么：** 数字孪生（在电脑里模拟工厂）可帮助先试后造，但效果取决于数据和现场质量。
 
-- **当时改变了什么：** 办公室不用重新手抄每份文件，计算机和打印设备在办公环境中更紧密地连接。
-- **今天留下了什么：** 打印、图形化操作和以太网扩散到大量行业；这些成果并不等于施乐独自商业化全部技术。
-- **未来可能影响什么：** 纸面减少后，数字文档和人机界面仍重要；创新要有合适的商业化组织。
+**当前核心业务（现存企业）：** 工厂自动化、工业软件、智能基础设施、交通设备与服务；医疗业务须按集团合并口径阅读。
 
-**当前核心业务（现存企业）：** 打印设备、耗材、文档与管理打印服务，以及IT服务；包含收购Lexmark后的业务。
+**代表产品与服务：** PLC、TIA Portal、NX、楼宇和电网设备、列车。
 
-**代表产品与服务：** 办公打印、生产型打印、Lexmark设备、数字文档服务。
+**最近核实的经营节点：** 2026财年第四季度集团营收237亿欧元。 [来源](https://press.siemens.com/global/en/pressrelease/earnings-release-and-financial-results-q4-fy-2026) · [经营资料](history/civilization/current-business.md#current-62-siemens)
 
-**最近核实的经营节点：** 2026 Q3营收18.7亿美元，GAAP净亏损10.15亿美元；规模不等于盈利。 [来源](https://investors.xerox.com/node/31701) · [经营资料](history/civilization/current-business.md#current-98-xerox)
+[看企业图解](visuals/62-siemens.svg) · [完整故事](cases/62-siemens.md) · [重量级产品](products/62-siemens.md) · [员工文化](culture/62-siemens.md) · [中美薪酬与晋升](compensation/62-siemens.md)
 
-[看企业图解](visuals/98-xerox.svg) · [完整故事](cases/98-xerox.md) · [重量级产品](products/98-xerox.md)
-
-### 14. [佳能](cases/99-canon.md) · 1930年代 相机；后布局光学设备
-
-**英文名：** Canon Inc. (Precision Optical Instruments Laboratory / Precision Optical Industry)　·　**成立：** 1933 研究所，1937 公司；日本东京
-
-**创始人及关键人物：** 吉田五郎 Goro Yoshida、内田三郎 Saburo Uchida、前田武男 Takeo Maeda 等早期研究与创业成员；御手洗毅 Takeshi Mitarai（早期支持者、后任社长）
-
-**早期故事：** 团队想让日本拥有高质量照相机，先从相机的机械和光学难题做起，逐步建立相机与精密光学制造能力。
-
-**经营启示（编辑总结，非原话）：** 模仿不是终点，掌握精密制造和可靠性才是关键。
-
-[创始人完整简历、故事与资料](history/civilization/founders-light.md#bio-99-canon)
-
-**为什么重要：** 通过镜头控制光，把画面准确记录下来；把光学知识扩展到办公和工业设备。
-
-- **当时改变了什么：** 摄影、复印与打印产品更便于企业和家庭使用。
-- **今天留下了什么：** 相机、精密光学、打印及半导体相关设备连接影像与制造。
-- **未来可能影响什么：** 机器视觉和精密成像可能成为机器人、医疗与制造工具；需面对手机影像等替代品。
-
-**当前核心业务（现存企业）：** 打印、影像、医疗设备、工业设备等，不只是卖相机。
-
-**代表产品与服务：** EOS、打印机、彩印系统、医疗影像、光刻设备。
-
-**最近核实的经营节点：** 2026前九月净销售3.433357万亿日元；营业利润3276.86亿日元。 [来源](https://global.canon/en/ir/results/2026/rslt2026q3e.pdf#page=2) · [经营资料](history/civilization/current-business.md#current-99-canon)
-
-[看企业图解](visuals/99-canon.svg) · [完整故事](cases/99-canon.md) · [重量级产品](products/99-canon.md)
-
-### 15. [阿斯麦 ASML](cases/92-asml.md) · 1984 创立；EUV 进入量产
-
-**英文名：** ASML Holding N.V. (ASM Lithography)　·　**成立：** 1984，荷兰埃因霍温
-
-**创始人及关键人物：** 飞利浦 Philips 与 ASM International（法人共同创办）；Arthur del Prado（ASM 创办人、联合事业推动者）；初期技术及经营团队
-
-**早期故事：** 从条件艰苦的棚屋开始，团队把光刻研究转为设备，在晶圆厂客户与供应商反馈中改进。之后的 EUV 又需要光源、精密镜片和控制系统伙伴。
-
-**经营启示（编辑总结，非原话）：** 复杂技术靠产业共同体，不靠单一英雄。
-
-[创始人完整简历、故事与资料](history/civilization/founders-light.md#bio-92-asml)
-
-**为什么重要：** 像用极细的笔把电路图印在硅片上。EUV 设备用激光打击微小锡滴产生短波光。
-
-- **当时改变了什么：** 与芯片厂及供应商协作，推动更精密电路图案进入大规模制造。
-- **今天留下了什么：** 先进制程芯片依赖光刻及其他工序，AI 和手机芯片受益；制程名称不等于线宽。
-- **未来可能影响什么：** 更高精度光刻可能延续芯片进步，但设备成本、良率、供应链和能耗共同决定收益。
-
-**当前核心业务（现存企业）：** 向晶圆厂销售光刻机并收取装机后的升级与维护服务收入。
-
-**代表产品与服务：** EUV、High-NA EUV、DUV光刻机。
-
-**最近核实的经营节点：** 2026 Q3净销售117亿欧元，毛利率57.5%。 [来源](https://www.investor.asml.com/news-releases/news-release-details/asml-reports-eu11.7-billion-total-net-sales-and-eu5.0-billion-net-income-q3-2026) · [经营资料](history/civilization/current-business.md#current-92-asml)
-
-[看企业图解](visuals/92-asml.svg) · [完整故事](cases/92-asml.md) · [重量级产品](products/92-asml.md) · [关键原始资料](https://www.asml.com/en/technology/lithography-principles/light-and-lasers)
-
-## 03 电脑与集成电路
-
-让大机器缩到芯片，让每个人都能用计算机。
-
-![让大机器缩到芯片，让每个人都能用计算机。](history/civilization/compute.svg)
-
-### 16. [贝尔电话体系／贝尔实验室](cases/57-bell-system.md) · 1877 电话公司；1947 晶体管
-
-**英文名：** Bell Telephone Company / American Telephone and Telegraph Company (AT&T) / Bell Labs　·　**成立：** 1877 贝尔电话公司；1885 AT&T；1925 贝尔实验室，美国
-
-**创始人及关键人物：** 亚历山大·格雷厄姆·贝尔 Alexander Graham Bell（1847–1922）；Gardiner Greene Hubbard、Thomas Sanders、Thomas Watson（资助与技术伙伴）；贝尔实验室为后续组织
-
-**早期故事：** 从电话传音到电话网络，再到实验室探索电子元件和新通信理论。公司法律边界、后续科研团队与个人发明史不能混为一谈。
-
-**经营启示（编辑总结，非原话）：** 通信网络不仅需要研究，还需要覆盖、标准和长期维护。
-
-[创始人完整简历、故事与资料](history/civilization/founders-compute.md#bio-57-bell-system)
-
-**为什么重要：** 先让声音走远，再让电信号能被小元件放大、开关；研究实验室推动晶体管、通信与软件。
-
-- **当时改变了什么：** 电话网络扩张，晶体管为后来的小型电子设备奠定基础。
-- **今天留下了什么：** 现代芯片、通信系统、Unix 等技术的历史里有贝尔实验室的重要贡献。
-- **未来可能影响什么：** 长周期科研能为光通信和新计算方式种下种子；垄断也需要治理。
-
-**当前核心业务（历史主体）：** 曾靠电话接入、长途通信和设备服务收入；1984拆分。
-
-**代表产品与服务：** 固定电话网、交换机、贝尔实验室研究。
-
-**最近核实的经营节点：** 现AT&T与Verizon等单独经营；2026 Q3 AT&T财报非原贝尔体系收入。 [来源](https://about.att.com/story/2026/3q-earnings.html) · [经营资料](history/civilization/current-business.md#current-57-bell-system)
-
-[看企业图解](visuals/57-bell-system.svg) · [完整故事](cases/57-bell-system.md) · [重量级产品](products/57-bell-system.md) · [关键原始资料](https://www.computerhistory.org/siliconengine/timeline/)
-
-### 17. [德州仪器 TI](cases/95-texas-instruments.md) · 1958 基尔比集成电路
-
-**英文名：** Texas Instruments Incorporated (TI), formerly Geophysical Service Inc.　·　**成立：** 1930 前身，1951 更名；美国得克萨斯州
-
-**创始人及关键人物：** Eugene McDermott、J. Clarence Karcher（GSI 早期）；Cecil Green、J. Erik Jonsson、Patrick Haggerty 等发展团队；Jack Kilby（IC 发明者，1958 年入职）
-
-**早期故事：** 油气勘探的信号处理能力后来用于电子产品，1958 年 Kilby 展示集成电路。不能把他称为1930年的公司创办人。
-
-**经营启示（编辑总结，非原话）：** 让既有技术能力迁移到更大、更新的问题。
-
-[创始人完整简历、故事与资料](history/civilization/founders-compute.md#bio-95-texas-instruments)
-
-**为什么重要：** 不再用一堆导线把零件拼起来，把多个电子元件做进同一块半导体材料。
-
-- **当时改变了什么：** 展示电路小型化的新路线，后来与其他研究者共同推动集成电路产业。
-- **今天留下了什么：** 模拟芯片和嵌入式控制器大量用于车辆、工业、消费电子。
-- **未来可能影响什么：** 现实世界的温度、速度和电流要转换成数据，模拟芯片和控制仍不可缺。
-
-**当前核心业务（现存企业）：** 销售模拟芯片和嵌入式处理器，客户主要是工业、汽车、消费电子等制造商。
-
-**代表产品与服务：** 电源管理、放大器、转换器、微控制器。
-
-**最近核实的经营节点：** 2026 Q3营收60.6亿美元，净利24.3亿美元。 [来源](https://www.ti.com/en-us/about-ti/newsroom/news-releases/2026/2026-10-21-ti-reports-third-quarter-2026-financial-results-and-shareholder-returns) · [经营资料](history/civilization/current-business.md#current-95-texas-instruments)
-
-[看企业图解](visuals/95-texas-instruments.svg) · [完整故事](cases/95-texas-instruments.md) · [重量级产品](products/95-texas-instruments.md) · [关键原始资料](https://www.computerhistory.org/siliconengine/timeline/)
-
-### 18. [仙童半导体](cases/96-fairchild.md) · 1959 平面工艺与单片集成电路方案
-
-**英文名：** Fairchild Semiconductor　·　**成立：** 1957，美国加利福尼亚州
-
-**创始人及关键人物：** 八位共同创办者：Julius Blank、Victor Grinich、Jean Hoerni、Eugene Kleiner、Jay Last、Gordon Moore、Robert Noyce、Sheldon Roberts
-
-**早期故事：** 1957 年八人离开原实验室，获 Fairchild Camera and Instrument 支持成立新公司。许多技术人才和企业后来从此扩散，成为硅谷创业史的重要一页。
-
-**名言／公开声明（有出处）：** 每次我们有新想法，就会催生两三家尝试把它商业化的公司。 — Gordon Moore｜计算机历史博物馆转引。[原文与语境](https://computerhistory.org/stories/spinoff-fairchild/)
-
-[创始人完整简历、故事与资料](history/civilization/founders-compute.md#bio-96-fairchild)
-
-**为什么重要：** 像用印刷术做电路，通过平面工艺在硅片上制造并连接元件，更适合重复生产。
-
-- **当时改变了什么：** 推动可规模制造的硅集成电路，与 TI 的早期成果互补，也孕育许多硅谷创业者。
-- **今天留下了什么：** 现代晶圆制造工艺和硅谷人才流动具有这段历史的重要源流。
-- **未来可能影响什么：** 技术平台加上人才创业网络能够扩散知识；历史企业本身已历经并购。
-
-**当前核心业务（历史主体）：** 曾销售晶体管、集成电路与功率半导体；原公司不再独立披露。
-
-**代表产品与服务：** 平面晶体管、早期集成电路、功率MOSFET。
-
-**最近核实的经营节点：** 2016年onsemi收购；后继企业财报不能算作原仙童。 [来源](https://www.onsemi.com/company/about-onsemi/company-history) · [经营资料](history/civilization/current-business.md#current-96-fairchild)
-
-[看企业图解](visuals/96-fairchild.svg) · [完整故事](cases/96-fairchild.md) · [重量级产品](products/96-fairchild.md) · [关键原始资料](https://www.computerhistory.org/siliconengine/practical-monolithic-integrated-circuit-concept-patented/)
-
-### 19. [IBM](cases/66-ibm.md) · 1964 System/360
-
-**英文名：** International Business Machines Corporation (IBM), formerly Computing-Tabulating-Recording Company　·　**成立：** 1911 企业合并；1924 改称 IBM，美国
-
-**创始人及关键人物：** Charles Ranlett Flint（1850–1934，组织合并）；Thomas J. Watson Sr.（1874–1956，1914 年加入的关键经营者）
-
-**早期故事：** CTR 的前身已有制表机、称重和时间记录设备；Watson 推动业务整合与品牌形成。1964 年 System/360 是后续团队与领导者完成的重大转型。
-
-**名言／公开声明（有出处）：** 思考。 — Thomas J. Watson Sr.｜IBM官方历史中的口号。[原文与语境](https://www.ibm.com/history/think)
-
-[创始人完整简历、故事与资料](history/civilization/founders-compute.md#bio-66-ibm)
-
-**为什么重要：** 把不同大小的电脑做成能运行相容软件的家族，企业升级机器不必全部重写程序。
-
-- **当时改变了什么：** 让银行、政府、大企业更容易采用计算机处理业务。
-- **今天留下了什么：** 兼容架构、企业 IT 系统和平台生态成为计算产业的长期模式。
-- **未来可能影响什么：** 企业 AI 也需兼容旧系统、稳定交付和保护数据，不能只展示模型能力。
-
-**当前核心业务（现存企业）：** 企业软件订阅、技术咨询、基础设施与融资；软件和基础设施是增长驱动。
-
-**代表产品与服务：** Red Hat、watsonx、IBM Z、咨询服务。
-
-**最近核实的经营节点：** 2026 Q3正式业绩；不是昔日个人电脑厂商（PC业务已出售）。 [来源](https://newsroom.ibm.com/2026-10-21-IBM-RELEASES-THIRD-QUARTER-RESULTS) · [经营资料](history/civilization/current-business.md#current-66-ibm)
-
-[看企业图解](visuals/66-ibm.svg) · [完整故事](cases/66-ibm.md) · [重量级产品](products/66-ibm.md) · [关键原始资料](https://www.ibm.com/history/system-360)
-
-### 20. [英特尔](cases/08-intel.md) · 1971 4004；1978 8086
-
-**英文名：** Intel Corporation (Integrated Electronics)　·　**成立：** 1968，美国加州
-
-**创始人及关键人物：** 罗伯特·诺伊斯 Robert Noyce（1927–1990）；戈登·摩尔 Gordon Moore（1929–2023）；Andy Grove（早期关键员工、后任CEO）
-
-**早期故事：** 两人离开仙童创办 Intel，先做存储器，再逐步发展微处理器；面对竞争退出部分存储器业务并重新配置资源。
-
-**名言／公开声明（有出处）：** 集成技术的优势会促进电子产品普及，将这门科学带入许多新领域。 — Gordon Moore｜1965年文章《Cramming more components onto integrated circuits》。[原文与语境](https://www.computerhistory.org/semiconductor/assets/media/classic-papers-pdfs/Moore_1965_Article.pdf#page=1)
-
-[创始人完整简历、故事与资料](history/civilization/founders-compute.md#bio-08-intel)
-
-**为什么重要：** 把处理器主要功能集成到芯片，并沿架构和制造工艺推出多代 CPU。
-
-- **当时改变了什么：** 小型计算设备与个人电脑获得更标准化的处理器。
-- **今天留下了什么：** PC 和服务器软件生态长期围绕 x86 等架构发展。
-- **未来可能影响什么：** 新制造路线、芯粒和 AI 处理器可能重塑竞争；并非所有计算都靠一种 CPU。
-
-**当前核心业务（现存企业）：** 客户端及数据中心处理器、制造代工等；内部代工交易需抵销，不把分部相加。
-
-**代表产品与服务：** Core、Xeon、Intel Foundry、制造工艺。
-
-**最近核实的经营节点：** 2026 Q3财报，客户端/服务器CPU与制造业务并行。 [来源](https://www.intc.com/news-events/press-releases/detail/1786/intel-reports-third-quarter-2026-financial-results) · [经营资料](history/civilization/current-business.md#current-08-intel)
-
-[看企业图解](visuals/08-intel.svg) · [完整故事](cases/08-intel.md) · [重量级产品](products/08-intel.md)
-
-### 21. [超威半导体 AMD](cases/55-amd.md) · 2003 AMD64；2017 Ryzen
-
-**英文名：** Advanced Micro Devices, Inc. (AMD)　·　**成立：** 1969，美国加州
-
-**创始人及关键人物：** 杰里·桑德斯 Jerry Sanders III（1936–）；与七位曾在 Fairchild 等半导体组织工作的创业伙伴
-
-**早期故事：** AMD 从提供和改进其他通用器件出发，逐步转向处理器设计；创办者的市场经验与工程团队协作，帮助公司在强对手占据的市场中竞争。
-
-**经营启示（编辑总结，非原话）：** 从兼容客户已有工具开始，也能用质量、效率和价格逐步建立竞争。
-
-[创始人完整简历、故事与资料](history/civilization/founders-compute.md#bio-55-amd)
-
-**为什么重要：** 提供兼容原有软件的替代处理器，在相同计算任务下用性能、价格与能耗竞争。
-
-- **当时改变了什么：** 推动 x86 进入 64 位应用，客户有更多供应选择。
-- **今天留下了什么：** CPU、GPU 与数据中心产品提高计算平台竞争程度。
-- **未来可能影响什么：** 异构计算（不同芯片分工）与开放软件可能增加选择，关键仍是应用兼容性和实际性能。
-
-**当前核心业务（现存企业）：** 数据中心CPU及AI加速器、客户端和游戏芯片、嵌入式产品。
-
-**代表产品与服务：** EPYC、Instinct、Ryzen、Radeon、FPGA。
-
-**最近核实的经营节点：** 2026 Q3财报，AI加速器不是唯一收入；游戏主机半定制芯片仍有业务。 [来源](https://ir.amd.com/news-events/press-releases/detail/1303/amd-reports-third-quarter-2026-financial-results) · [经营资料](history/civilization/current-business.md#current-55-amd)
-
-[看企业图解](visuals/55-amd.svg) · [完整故事](cases/55-amd.md) · [重量级产品](products/55-amd.md)
-
-### 22. [Arm](cases/102-arm.md) · 1990 公司成立；低功耗指令集
-
-**英文名：** Arm Holdings plc (Advanced RISC Machines)　·　**成立：** 1990，英国剑桥
-
-**创始人及关键人物：** Acorn Computers、Apple、VLSI Technology（合资创办）；Robin Saxby（首任CEO）；Sophie Wilson、Steve Furber（前期 ARM 架构工程师）
-
-**早期故事：** 不是自己生产完所有芯片，而是把低功耗处理器设计授权给众多客户。合资企业与早期技术发明者应分别描述。
-
-**经营启示（编辑总结，非原话）：** 有时出售设计和标准，比出售每颗成品更能扩大生态。
-
-[创始人完整简历、故事与资料](history/civilization/founders-compute.md#bio-102-arm)
-
-**为什么重要：** 不是只卖芯片成品，而是授权芯片的设计规则和核心设计，让多家公司各自制造。
-
-- **当时改变了什么：** 低功耗设计更适合电池供电设备，授权模式扩张。
-- **今天留下了什么：** 从手机到嵌入式、服务器，越来越多设备采用 Arm 架构。
-- **未来可能影响什么：** 低功耗端侧 AI 和服务器可能扩大用途；竞争来自其他架构和客户自研。
-
-**当前核心业务（现存企业）：** 芯片架构与IP授权费、按出货计的版税；主要不是自己生产芯片。
-
-**代表产品与服务：** Arm Cortex、Neoverse、架构授权。
-
-**最近核实的经营节点：** FY2027 Q2营收14.4亿美元，同比增长27%。 [来源](https://www.sec.gov/Archives/edgar/data/1973239/000197323926000141/exhibit992fye27q230-sepx26.htm) · [经营资料](history/civilization/current-business.md#current-102-arm)
-
-[看企业图解](visuals/102-arm.svg) · [完整故事](cases/102-arm.md) · [重量级产品](products/102-arm.md)
-
-### 23. [台积电 TSMC](cases/93-tsmc.md) · 1987 专业晶圆代工
-
-**英文名：** Taiwan Semiconductor Manufacturing Company Limited (TSMC)　·　**成立：** 1987，中国台湾新竹
-
-**创始人及关键人物：** 张忠谋 Morris Chang（1931–，创办董事长）；公共投资、工研院与早期合作股东
-
-**早期故事：** 他看见芯片公司有设计能力却缺少昂贵工厂，于是创建专注替别人制造的晶圆代工体系。
-
-**经营启示（编辑总结，非原话）：** 把产业链中高成本的共通能力做成服务，能让更多人参与创新。
-
-[创始人完整简历、故事与资料](history/civilization/founders-compute.md#bio-93-tsmc)
-
-**为什么重要：** 把“设计芯片”和“造芯片”拆开；创业公司不必先建一座昂贵工厂。
-
-- **当时改变了什么：** 让芯片设计公司专注创新，并共享专业制造能力。
-- **今天留下了什么：** 全球大量芯片由专业代工体系生产，先进制程和封装成为重要基础设施。
-- **未来可能影响什么：** 新工艺、先进封装和区域产能可支撑更多算力，但投资与地缘风险很高。
-
-**当前核心业务（现存企业）：** 替客户生产设计好的芯片、先进封装等制造服务；不靠自有品牌手机赚钱。
-
-**代表产品与服务：** 先进制程、成熟制程、CoWoS、SoIC。
-
-**最近核实的经营节点：** 2026 Q3合并营收1.49424万亿新台币。 [来源](https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/526b65af7305df2dde6b9ece6812b1fdf1e49f9b/3Q26%20EarningsRelease.pdf#page=1) · [经营资料](history/civilization/current-business.md#current-93-tsmc)
-
-[看企业图解](visuals/93-tsmc.svg) · [完整故事](cases/93-tsmc.md) · [重量级产品](products/93-tsmc.md)
-
-### 24. [三星电子](cases/94-samsung.md) · 1980年代 存储芯片；后发展显示
-
-**英文名：** Samsung Electronics Co., Ltd.　·　**成立：** 1969，韩国；三星集团创立于1938年
-
-**创始人及关键人物：** 李秉喆 Lee Byung-chul（1910–1987，三星集团创办人、电子业务创建领导者）；三星电子成立团队与技术伙伴
-
-**早期故事：** 1968 年推动电子企业筹建，1969 年三星电子成立；从家电制造逐步投入半导体、存储器及显示技术。
-
-**经营启示（编辑总结，非原话）：** 长期制造能力需要产业投资、人才培养和反复验证。
-
-[创始人完整简历、故事与资料](history/civilization/founders-compute.md#bio-94-samsung)
-
-**为什么重要：** 把存储器、显示屏和电子设备的制造能力做到大规模，既供零件也卖终端。
-
-- **当时改变了什么：** 推动个人电子产品获得更大存储量和更好的显示。
-- **今天留下了什么：** 手机、电脑和数据中心依赖 DRAM、NAND 等存储技术；不同业务竞争不同。
-- **未来可能影响什么：** AI 需要快速搬运数据，高带宽内存和新显示可能有增长机会，但周期性和技术竞争仍在。
-
-**当前核心业务（现存企业）：** 内存、代工及系统芯片；手机网络、电视家电、显示、Harman汽车及音频。
-
-**代表产品与服务：** DRAM、NAND、HBM、Galaxy、OLED、家电。
-
-**最近核实的经营节点：** 2026 Q3集团营收195.3万亿韩元。 [来源](https://news.samsung.com/global/samsung-electronics-announces-third-quarter-2026-results) · [经营资料](history/civilization/current-business.md#current-94-samsung)
-
-[看企业图解](visuals/94-samsung.svg) · [完整故事](cases/94-samsung.md) · [重量级产品](products/94-samsung.md)
-
-### 25. [苹果](cases/03-apple.md) · 1977 Apple II；2007 iPhone
-
-**英文名：** Apple Inc. (Apple Computer Company)　·　**成立：** 1976，美国加州
-
-**创始人及关键人物：** 史蒂夫·乔布斯 Steve Jobs（1955–2011）、史蒂夫·沃兹尼亚克 Steve Wozniak（1950–）、罗纳德·韦恩 Ronald Wayne（1934–）
-
-**早期故事：** 沃兹设计 Apple I，乔布斯推动销售，两人把电脑从爱好者手里的板卡逐步变成家庭可买的产品。乔布斯后来离开并在1997年重返苹果。
-
-**名言／公开声明（有出处）：** 保持求知欲，保持敢于尝试的精神。 — Steve Jobs｜2005年斯坦福大学毕业演讲，转述《Whole Earth Catalog》。[原文与语境](https://news.stanford.edu/stories/2005/06/youve-got-find-love-jobs-says)
-
-[创始人完整简历、故事与资料](history/civilization/founders-compute.md#bio-03-apple)
-
-**为什么重要：** 把复杂技术藏在容易使用的界面里，把硬件、软件和服务做成配合的产品。
-
-- **当时改变了什么：** 个人电脑与触屏智能手机进入普通家庭和日常生活。
-- **今天留下了什么：** 手机成为相机、地图、银行、商店与软件平台的共同入口。
-- **未来可能影响什么：** 端侧 AI 和新交互方式可能再降低使用门槛；隐私、维修和平台规则决定用户能否真正受益。
-
-**当前核心业务（现存企业）：** 硬件销售与服务收费；iPhone是主要收入来源，服务增长不能忽略。
-
-**代表产品与服务：** iPhone、Mac、iPad、Apple Watch、AirPods、App Store、iCloud。
-
-**最近核实的经营节点：** FY2026 Q4总收入1144.77亿美元，iPhone 575.83亿约50.3%，服务315.73亿约27.6%。 [来源](https://www.apple.com/newsroom/pdfs/fy2026q4/FY26_Q4_Consolidated_Financial_Statements.pdf#page=1) · [经营资料](history/civilization/current-business.md#current-03-apple)
-
-[看企业图解](visuals/03-apple.svg) · [完整故事](cases/03-apple.md) · [重量级产品](products/03-apple.md)
-
-### 26. [微软](cases/10-microsoft.md) · 1980年代 MS-DOS；Windows
-
-**英文名：** Microsoft Corporation　·　**成立：** 1975，美国新墨西哥州阿尔伯克基
-
-**创始人及关键人物：** 比尔·盖茨 Bill Gates（1955–）；保罗·艾伦 Paul Allen（1953–2018）
-
-**早期故事：** 1975 年看到 Altair 微型计算机机会，两人开发 BASIC 解释器；他们判断电脑越普及，软件越有独立市场。
-
-**名言／公开声明（有出处）：** 每个家庭的每张书桌上都有一台电脑。 — Bill Gates｜2013年微软研究峰会回顾1975年的口号。[原文与语境](https://news.microsoft.com/speeches/bill-gates-2013-microsoft-research-faculty-summit/)
-
-[创始人完整简历、故事与资料](history/civilization/founders-compute.md#bio-10-microsoft)
-
-**为什么重要：** 先让不同电脑能用相似的软件，再用办公工具让普通人编辑文档和处理表格。
-
-- **当时改变了什么：** 个人电脑应用快速扩大，企业积累可重复使用的软件和文件。
-- **今天留下了什么：** Office、Windows、Azure 和开发工具连接个人及企业工作。
-- **未来可能影响什么：** AI 助手可参与办公与编程；真正价值是减少重复劳动且能检查错误，不是按钮数量。
-
-**当前核心业务（现存企业）：** 生产力和业务软件、智能云、个人计算；订阅软件、Azure用量及游戏等收费。
-
-**代表产品与服务：** Microsoft 365、Azure、Windows、Dynamics、LinkedIn、GitHub、Xbox、Copilot。
-
-**最近核实的经营节点：** FY2027 Q1营收923亿美元（截至2026年9月30日），同比+19%。 [来源](https://www.microsoft.com/en-us/Investor/earnings/FY-2027-Q1/press-release-webcast) · [经营资料](history/civilization/current-business.md#current-10-microsoft)
-
-[看企业图解](visuals/10-microsoft.svg) · [完整故事](cases/10-microsoft.md) · [重量级产品](products/10-microsoft.md)
-
-### 27. [高通](cases/103-qualcomm.md) · 1990年代 CDMA；后移动芯片
-
-**英文名：** Qualcomm Incorporated　·　**成立：** 1985，美国加州圣迭戈
-
-**创始人及关键人物：** Irwin M. Jacobs、Andrew J. Viterbi、Harvey White、Franklin Antonio、Adelia Coffman、Andrew Cohen、Klein Gilhousen 等七位前 Linkabit 同事
-
-**早期故事：** 七人希望把通信技术转为产品，选择具有技术不确定性的 CDMA 路线，经过研发、测试、标准及商业合作扩大应用。
-
-**经营启示（编辑总结，非原话）：** 面对标准之争，要用可验证的技术性能与生态合作证明选择。
-
-[创始人完整简历、故事与资料](history/civilization/founders-compute.md#bio-103-qualcomm)
-
-**为什么重要：** 把无线通信的研究、标准、专利与芯片组合起来，让手机能接入移动网络。
-
-- **当时改变了什么：** 移动语音和数据业务扩张，更多厂商可以采用成熟方案。
-- **今天留下了什么：** 智能手机的通信芯片、移动处理器及其相关专利生态广泛应用。
-- **未来可能影响什么：** 下一代网络、汽车和端侧 AI 可能拓展用法；标准公平性、芯片竞争与能耗是约束。
-
-**当前核心业务（现存企业）：** QCT芯片与QTL专利授权两条收费路径；覆盖手机、汽车及物联网。
-
-**代表产品与服务：** Snapdragon、调制解调器、汽车数字平台、无线专利授权。
-
-**最近核实的经营节点：** FY2026合并营收431.20亿美元。 [来源](https://s204.q4cdn.com/645488518/files/content_files/QCOM-09-27-26-10-K_Final-v2-IR.pdf#page=57) · [经营资料](history/civilization/current-business.md#current-103-qualcomm)
-
-[看企业图解](visuals/103-qualcomm.svg) · [完整故事](cases/103-qualcomm.md) · [重量级产品](products/103-qualcomm.md)
-
-## 04 互联网、移动通信与数字交易
-
-让电脑彼此交流，让信息和交易跨越距离。
-
-![让电脑彼此交流，让信息和交易跨越距离。](history/civilization/network.svg)
-
-### 28. [思科](cases/115-cisco.md) · 1984 创立；网络路由器
-
-**英文名：** Cisco Systems, Inc.　·　**成立：** 1984，美国加州
-
-**创始人及关键人物：** 伦纳德·博萨克 Leonard Bosack、桑迪·勒纳 Sandy Lerner
-
-**早期故事：** 校园里不同计算机网络难以交流。他们研究互联技术并成立公司；早期路由技术源自团队和大学合作环境，并非与知识产权历史无关。
-
-**经营启示（编辑总结，非原话）：** 先解决身边真实的互操作问题，再把它做成通用产品。
-
-[创始人完整简历、故事与资料](history/civilization/founders-network.md#bio-115-cisco)
-
-**为什么重要：** 互联网像大量道路组成的城市；路由器负责把数据包送向下一段正确道路。
-
-- **当时改变了什么：** 企业、校园和运营商更方便连接彼此不同的计算机网络。
-- **今天留下了什么：** 企业网络、数据中心、网络安全和通信设备成为数字经济的重要基础。
-- **未来可能影响什么：** AI 数据中心需低延迟、高带宽连接；设备是否值得买取决于真实负载和可靠性。
-
-**当前核心业务（现存企业）：** 网络设备、安全、协作、可观测性产品和相关订阅服务；Splunk是现代组合的一部分。
-
-**代表产品与服务：** 交换机、路由器、Webex、Splunk、安全软件、AI网络。
-
-**最近核实的经营节点：** FY2027 Q1收入185亿美元，同比增长24%。 [来源](https://investor.cisco.com/news/news-details/2026/CISCO-REPORTS-FIRST-QUARTER-EARNINGS/default.aspx) · [经营资料](history/civilization/current-business.md#current-115-cisco)
-
-[看企业图解](visuals/115-cisco.svg) · [完整故事](cases/115-cisco.md) · [重量级产品](products/115-cisco.md)
-
-### 29. [华为](cases/113-huawei.md) · 1987 创立；交换机到移动通信
-
-**英文名：** Huawei Technologies Co., Ltd.　·　**成立：** 1987，中国深圳
-
-**创始人及关键人物：** 任正非 Ren Zhengfei（1944–，主要创办人）；早期创业团队
-
-**早期故事：** 企业从通信设备贸易与代理起步，逐步通过研发交换、传输及无线设备建立自有技术能力。
-
-**经营启示（编辑总结，非原话）：** 做研发要承受长期投入；独立技术、客户信任与合规都重要。
-
-[创始人完整简历、故事与资料](history/civilization/founders-network.md#bio-113-huawei)
-
-**为什么重要：** 以交换机、无线基站、光网络和终端方案解决“把信号送到人身边”的问题。
-
-- **当时改变了什么：** 通信网络建设扩张，更多用户和地区得以接通移动通信。
-- **今天留下了什么：** 通信网络设备与终端、云等产品连接实体网络和数字服务。
-- **未来可能影响什么：** 更高速无线、光网络和智能制造可能提升连接能力；标准、供应链和合规会制约部署。
-
-**当前核心业务（现存企业）：** 通信及算力等ICT基础设施、消费产品、云、数字能源、智能汽车解决方案。
-
-**代表产品与服务：** 基站、Mate/Pura、昇腾、鲲鹏、华为云、FusionSolar、智能驾驶解决方案。
-
-**最近核实的经营节点：** 2025正式年报营收8809.41亿元；ICT 3750.14亿元、消费者3444.73亿元。云跨分部收入不可重复相加。 最新核实的官方完整分部年报；2026上半年公开融资资料报道见原案例，勿当年报。 [来源](https://www-file.huawei.com/dam/asset/view/dec782afd1544f558c32fc76e3141334.pdf#page=23) · [经营资料](history/civilization/current-business.md#current-113-huawei)
-
-[看企业图解](visuals/113-huawei.svg) · [完整故事](cases/113-huawei.md) · [重量级产品](products/113-huawei.md)
-
-### 30. [诺基亚](cases/110-nokia.md) · 1990年代 GSM；后网络设备
-
-**英文名：** Nokia Corporation (Nokia Oyj)　·　**成立：** 1865 纸浆厂起点；1871 Nokia 公司；芬兰
-
-**创始人及关键人物：** 弗雷德里克·伊德斯塔姆 Fredrik Idestam（1838–1916）；列奥·梅凯林 Leo Mechelin（1839–1914，早期合伙经营者）
-
-**早期故事：** 纸浆、橡胶和电缆事业逐渐整合。后来手机与电信网络发展，让一个传统制造集团参与移动通信历史。
-
-**经营启示（编辑总结，非原话）：** 企业可以更新业务，但不能把既有品牌优势误当成新技术能力。
-
-[创始人完整简历、故事与资料](history/civilization/founders-network.md#bio-110-nokia)
-
-**为什么重要：** 把移动电话从少数人的昂贵设备变成大众产品，并参与移动网络标准与设备供应。
-
-- **当时改变了什么：** 电话可以随人移动，短信和移动通信进入日常生活。
-- **今天留下了什么：** 传统手机业务已发生出售和授权等变化，现有公司侧重网络技术。
-- **未来可能影响什么：** 工业网络和下一代通信可能延续贡献；不能把历史手机销量当作现公司业务规模。
-
-**当前核心业务（现存企业）：** 通信网络基础设施、移动网络技术与设备、专利授权；不再是昔日手机零售巨头。
-
-**代表产品与服务：** 光网络、IP路由、5G无线网络、专利许可。
-
-**最近核实的经营节点：** 2026 Q3净销售51.54亿欧元，上年同期47亿欧元。 [来源](https://www.nokia.com/newsroom/nokia-corporation-interim-report-for-q3-2026/) · [经营资料](history/civilization/current-business.md#current-110-nokia)
-
-[看企业图解](visuals/110-nokia.svg) · [完整故事](cases/110-nokia.md) · [重量级产品](products/110-nokia.md)
-
-### 31. [谷歌](cases/02-google.md) · 1998 搜索；2017 Transformer 论文
-
-**英文名：** Google LLC (Alphabet Inc. 旗下)　·　**成立：** 1998，美国加州
-
-**创始人及关键人物：** 拉里·佩奇 Larry Page（1973–）；谢尔盖·布林 Sergey Brin（1973–）
-
-**早期故事：** 网页数量迅速增长，传统目录难以追上。两人用链接关系辅助判断相关性，逐步创建能处理大量网页搜索的公司。
-
-**名言／公开声明（有出处）：** 谷歌不是一家传统意义上的公司。 — Larry Page、Sergey Brin｜2004年上市创始人信。[原文与语境](https://abc.xyz/investor/founders-letters/ipo-letter/)
-
-[创始人完整简历、故事与资料](history/civilization/founders-network.md#bio-02-google)
-
-**为什么重要：** 让搜索引擎从网页链接和信号中寻找有用信息，之后探索浏览器、移动系统和 AI。
-
-- **当时改变了什么：** 找资料由翻目录或碰运气变成输入关键词；网站和广告因此改变。
-- **今天留下了什么：** 搜索、Android、云与 AI 连接知识、分发和计算；Transformer 是现代模型的重要技术基础。
-- **未来可能影响什么：** 从找资料到辅助理解和执行任务可能改变知识工作；错误信息、隐私及入口集中是风险。
-
-**当前核心业务（现存企业）：** Alphabet旗下Google主要靠搜索与广告、YouTube广告、订阅/平台/设备和企业云；Other Bets另列。
-
-**代表产品与服务：** Google Search、YouTube、Android、Ads、GCP、Gemini。
-
-**最近核实的经营节点：** 2026 Q3 Alphabet营收1276亿美元：搜索及其他633.50亿、YouTube广告112.07亿、Google Cloud 307.09亿。 [来源](https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/R11.htm) · [经营资料](history/civilization/current-business.md#current-02-google)
-
-[看企业图解](visuals/02-google.svg) · [完整故事](cases/02-google.md) · [重量级产品](products/02-google.md) · [关键原始资料](https://arxiv.org/abs/1706.03762)
-
-### 32. [亚马逊／AWS](cases/01-amazon.md) · 1995 网上书店；2006 S3、EC2
-
-**英文名：** Amazon.com, Inc. / Amazon Web Services (AWS)　·　**成立：** 1994，美国华盛顿州区域；1995 网站上线
-
-**创始人及关键人物：** 杰夫·贝索斯 Jeff Bezos（1964–）；早期团队；Andy Jassy（AWS 后续关键领导者）
-
-**早期故事：** 贝索斯从网上书店切入，将仓储、支付和物流能力扩展为电商平台；AWS 又把软件公司共同需要的存储与计算基础设施做成服务。
-
-**名言／公开声明（有出处）：** 一切都着眼于长期。 — Jeff Bezos｜1997年致股东信小标题。[原文与语境](https://www.aboutamazon.com/news/company-news/amazons-original-1997-letter-to-shareholders)
-
-[创始人完整简历、故事与资料](history/civilization/founders-network.md#bio-01-amazon)
-
-**为什么重要：** 先把买东西搬到网上，再把自己需要的储存、服务器等能力做成可按需租用的服务。
-
-- **当时改变了什么：** 电商扩大商品选择；AWS 让创业者不必先购置大量服务器。
-- **今天留下了什么：** S3 像网络仓库，EC2 像出租电脑，Lambda 让代码按事件运行，三者改变软件部署。
-- **未来可能影响什么：** AI、云和物流可能继续降低创业门槛；需留意云锁定、能源和市场集中。
-
-**当前核心业务（现存企业）：** 自营和第三方电商、物流/卖家服务、Prime订阅、广告与AWS云；收入与利润来源不一样。
-
-**代表产品与服务：** Marketplace、Prime、FBA、Amazon Ads、S3、EC2、Lambda、Bedrock。
-
-**最近核实的经营节点：** 2026 Q3集团销售2019亿美元；AWS销售460亿（22.8%），营业利润178亿（集团281亿的约63.3%）。 [来源](https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/) · [经营资料](history/civilization/current-business.md#current-01-amazon)
-
-[看企业图解](visuals/01-amazon.svg) · [完整故事](cases/01-amazon.md) · [重量级产品](products/01-amazon.md)
-
-### 33. [Meta／Facebook](cases/04-facebook.md) · 2004 社交网络；后移动端
-
-**英文名：** Meta Platforms, Inc. (formerly Facebook, Inc.)　·　**成立：** 2004，美国马萨诸塞州剑桥
-
-**创始人及关键人物：** 马克·扎克伯格 Mark Zuckerberg（1984–）、Eduardo Saverin、Dustin Moskovitz、Chris Hughes、Andrew McCollum（早期共同创办团队）
-
-**早期故事：** 从学生身份网络切入，产品扩展到更多学校和公众。社交关系形成内容分发网络，但也产生隐私、治理和内容安全挑战。
-
-**名言／公开声明（有出处）：** 让世界更加开放、更加互联。 — Mark Zuckerberg｜2012年上市文件中的创始人信。[原文与语境](https://www.sec.gov/Archives/edgar/data/1326801/000119312512208192/d287954ds1a.htm)
-
-[创始人完整简历、故事与资料](history/civilization/founders-network.md#bio-04-facebook)
-
-**为什么重要：** 从网页目录变成“人与人”的关系网，朋友和创作者自己生产内容。
-
-- **当时改变了什么：** 跨距离的人际联系、传播和广告方式迅速变化。
-- **今天留下了什么：** 社交媒体、即时通信与推荐系统成为内容分发基础。
-- **未来可能影响什么：** 开源权重模型、协作工具和新终端可改变互动；推荐偏差、青少年保护、隐私不可忽视。
-
-**当前核心业务（现存企业）：** Family of Apps主要依靠广告，另有其他服务收入；Reality Labs做虚拟/增强现实硬件与软件。
-
-**代表产品与服务：** Facebook、Instagram、WhatsApp、Messenger、Meta Ads、Quest。
-
-**最近核实的经营节点：** 2026 Q3总收入646.01亿美元；广告630.61亿约97.6%；Reality Labs营收4.43亿、营业亏损41.29亿。 [来源](https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/) · [经营资料](history/civilization/current-business.md#current-04-facebook)
-
-[看企业图解](visuals/04-facebook.svg) · [完整故事](cases/04-facebook.md) · [重量级产品](products/04-facebook.md)
-
-### 34. [阿里巴巴](cases/07-alibaba.md) · 1999 B2B；2003 淘宝
-
-**英文名：** Alibaba Group Holding Limited　·　**成立：** 1999，中国杭州
-
-**创始人及关键人物：** 马云 Jack Ma（1964–）领衔的18位创始人，包含蔡崇信 Joe Tsai 等
-
-**早期故事：** 创始团队在杭州创办 B2B 网络，把中小企业能发布商品、获得询盘的问题做成平台；再通过电商、信任机制和生态服务扩大。
-
-**名言／公开声明（有出处）：** 客户第一，员工第二，股东第三。 — 阿里巴巴集团｜公开价值观（企业原文，非个人名言）。[原文与语境](https://home.alibabagroup.com/en-US/about-alibaba)
-
-[创始人完整简历、故事与资料](history/civilization/founders-network.md#bio-07-alibaba)
-
-**为什么重要：** 让买卖双方在网上相遇，用担保交易等配套减少对陌生商家不放心的问题。
-
-- **当时改变了什么：** 中小商家可以接触远方客户，消费者获得更多线上商品选择。
-- **今天留下了什么：** 电商、云计算和相关数字支付生态与零售供应链深度连接。
-- **未来可能影响什么：** AI 工具可帮助商家服务客户、管理库存；平台规则、商户成本和竞争决定长期价值。
-
-**当前核心业务（现存企业）：** 2026年调整分部：电商集团（国内电商、即时零售、国际电商、全球批发）、AI云与计算、AI实验室与应用、其他。
-
-**代表产品与服务：** 淘宝、天猫、速卖通、1688、淘宝闪购、阿里云、通义、平头哥；蚂蚁非合并业务。
-
-**最近核实的经营节点：** 截至2026年9月30日半年合并收入5404.72亿元；电商集团4030.99亿、AI云计算1094.10亿（含分部内口径，合并抵销）。 [来源](https://www.sec.gov/Archives/edgar/data/1577552/000110465926133074/tm2630976d1_ex99-1.pdf#page=6) · [经营资料](history/civilization/current-business.md#current-07-alibaba)
-
-[看企业图解](visuals/07-alibaba.svg) · [完整故事](cases/07-alibaba.md) · [重量级产品](products/07-alibaba.md)
-
-### 35. [腾讯](cases/05-tencent.md) · 1999 QQ；2011 微信
-
-**英文名：** Tencent Holdings Limited　·　**成立：** 1998，中国深圳
-
-**创始人及关键人物：** 马化腾 Pony Ma、张志东 Tony Zhang、许晨晔 Daniel Xu、陈一丹 Charles Chen、曾李青 Jason Zeng
-
-**早期故事：** 他们从即时通信切入，把网络聊天发展为社交关系链；微信则是后续由张小龙等团队推出的产品。创始人和产品创办团队不混同。
-
-**经营启示（编辑总结，非原话）：** 先打通真实沟通需求，再谨慎扩展交易和服务。
-
-[创始人完整简历、故事与资料](history/civilization/founders-network.md#bio-05-tencent)
-
-**为什么重要：** 从文字聊天走向群、语音、支付、小程序，把沟通入口变成应用平台。
-
-- **当时改变了什么：** 朋友沟通更方便，后来商户和服务也可在社交场景触达用户。
-- **今天留下了什么：** 微信与视频、游戏及企业服务共同成为数字生活工具。
-- **未来可能影响什么：** 智能助手可能帮助用户办事；联系人隐私、交易权限和人工确认必须可控。
-
-**当前核心业务（现存企业）：** 游戏（国内+海外）是大支柱，此外是金融科技与企业服务、广告和社交增值服务。微信免费聊天本身不是全部商业模式。
-
-**代表产品与服务：** 王者荣耀、和平精英、三角洲行动、无畏契约、英雄联盟、PUBG MOBILE、Supercell游戏；微信/QQ、微信支付、视频号、小程序、腾讯云。
-
-**最近核实的经营节点：** 2026 Q3集团营收2073.36亿元；国内游戏476亿（+11%）、国际游戏189亿（-9%），合计665亿约32.1%；金融科技及企业服务636.55亿、广告430.49亿。 游戏与社交网络同属增值服务；不得与增值服务合计重复相加。 [来源](https://www.tencent.com/wp-content/uploads/2026/11/E700_3Qresults.pdf#page=6) · [经营资料](history/civilization/current-business.md#current-05-tencent)
-
-[看企业图解](visuals/05-tencent.svg) · [完整故事](cases/05-tencent.md) · [重量级产品](products/05-tencent.md)
-
-### 36. [Visa](cases/137-visa.md) · 1958 BankAmericard；后来 Visa 网络
-
-**英文名：** Visa Inc. (BankAmericard network heritage)　·　**成立：** 1958 BankAmericard；1970 联盟组织；1976 Visa 品牌；美国
-
-**创始人及关键人物：** Bank of America 发起早期卡项目；迪伊·霍克 Dee Hock（1929–2022，联盟组织创办领导者）
-
-**早期故事：** 单家银行信用卡无法自动成为多银行网络，Hock 推动以规则协调多家发行及收单银行；Visa 通常并不自己向所有用户放贷。
-
-**经营启示（编辑总结，非原话）：** 一套各方都愿意遵守的交易规则，也可以成为长期商业基础。
-
-[创始人完整简历、故事与资料](history/civilization/founders-network.md#bio-137-visa)
-
-**为什么重要：** 像跨银行的通行证，统一商户、银行与持卡人之间的交易传递规则。
-
-- **当时改变了什么：** 使跨商户、跨地区信用卡支付更方便，而不必随身携带大量现金。
-- **今天留下了什么：** 全球支付网络连接银行、商家和消费者；Visa 通常不是发卡银行。
-- **未来可能影响什么：** 实时支付与数字钱包可能重塑支付方式；手续费、欺诈和隐私是长期问题。
-
-**当前核心业务（现存企业）：** 向参与支付网络的机构收服务、处理及跨境等费用，另有增值服务；不把消费者刷卡金额当营收。
-
-**代表产品与服务：** Visa支付网络、Visa Direct、安全风控、商业解决方案。
-
-**最近核实的经营节点：** FY2026净营收459亿美元，同比增长15%，处理2813亿笔交易。 [来源](https://www.sec.gov/Archives/edgar/data/1403161/000140316126000126/q42026earningsrelease.htm) · [经营资料](history/civilization/current-business.md#current-137-visa)
-
-[看企业图解](visuals/137-visa.svg) · [完整故事](cases/137-visa.md) · [重量级产品](products/137-visa.md)
-
-### 37. [Netflix](cases/18-netflix.md) · 1997 DVD 租赁；2007 流媒体
-
-**英文名：** Netflix, Inc.　·　**成立：** 1997，美国加州
-
-**创始人及关键人物：** 里德·哈斯廷斯 Reed Hastings（1960–）；马克·伦道夫 Marc Randolph（1958–）
-
-**早期故事：** 两人按公司历史记载尝试把 DVD 用邮寄方式寄给自己，验证运输可行，再发展订阅租赁。后来推出流媒体，将客户需求从租碟转成观看。
-
-**经营启示（编辑总结，非原话）：** 小规模、低成本实验能帮助检验大胆的产品假设。
-
-[创始人完整简历、故事与资料](history/civilization/founders-network.md#bio-18-netflix)
-
-**为什么重要：** 用数据和互联网把电影从邮寄光盘变成点开就看，并逐步投资原创内容。
-
-- **当时改变了什么：** 观众不必到店租碟或等待固定播出时间。
-- **今天留下了什么：** 改变影视发行、订阅收费和内容投资方式，但未发明互联网视频。
-- **未来可能影响什么：** 个性化与互动内容可能扩展体验；创作多样性、版权与订阅经济性是约束。
-
-**当前核心业务（现存企业）：** 内容订阅费为主要模式，同时开展广告套餐、直播及游戏等；不能把观看时长当收入。
-
-**代表产品与服务：** Netflix会员、广告套餐、原创剧集、直播内容、游戏。
-
-**最近核实的经营节点：** 2026 Q3股东信；订阅与广告并行，单部剧收入未独立披露。 [来源](https://s22.q4cdn.com/959853165/files/doc_financials/2026/q3/FINAL-Q3-26-Shareholder-Letter.pdf?trk=article-ssr-frontend-pulse_little-text-block#page=2) · [经营资料](history/civilization/current-business.md#current-18-netflix)
-
-[看企业图解](visuals/18-netflix.svg) · [完整故事](cases/18-netflix.md) · [重量级产品](products/18-netflix.md)
-
-## 05 人工智能：让机器协助思考
-
-算力、算法、数据、工具和人工复核，需要共同工作。
-
-![算力、算法、数据、工具和人工复核，需要共同工作。](history/civilization/ai.svg)
-
-### 38. [英伟达 NVIDIA](cases/51-nvidia.md) · 1999 GPU；2006 CUDA
-
-**英文名：** NVIDIA Corporation　·　**成立：** 1993，美国加州
-
-**创始人及关键人物：** 黄仁勋 Jensen Huang（1963–）、Chris Malachowsky、Curtis Priem
-
-**早期故事：** 三位伙伴创办图形芯片公司；在早期产品竞争后，继续投入 GPU 并发展 CUDA，把并行计算拓展至科研和 AI。
-
-**名言／公开声明（有出处）：** 无论你追求什么，都像我们一样跑着去追，而不要慢慢走。 — Jensen Huang｜2023年台湾大学毕业演讲。[原文与语境](https://blogs.nvidia.com/blog/huang-ntu-commencement/)
-
-[创始人完整简历、故事与资料](history/civilization/founders-ai.md#bio-51-nvidia)
-
-**为什么重要：** 让一个芯片同时做很多类似计算；CUDA 让程序员把这种并行能力用于图形之外的任务。
-
-- **当时改变了什么：** 科学计算与图像处理获得新工具，后来深度学习训练更适合 GPU。
-- **今天留下了什么：** GPU、软件和互连构成现代 AI 训练与推理的重要底座。
-- **未来可能影响什么：** 更快和更节能的计算可扩大 AI 用途；开放软件、替代芯片和供电决定未来竞争。
-
-**当前核心业务（现存企业）：** 数据中心AI计算和网络成为绝大部分收入，游戏GPU、专业可视化、汽车仍存在。
-
-**代表产品与服务：** Vera Rubin、Blackwell、CUDA、NVLink、InfiniBand、GeForce、汽车计算。
-
-**最近核实的经营节点：** FY2027 Q3（截至2026年10月25日）营收1158亿美元，其中数据中心1076亿，约92.9%。 [来源](https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027) · [经营资料](history/civilization/current-business.md#current-51-nvidia)
-
-[看企业图解](visuals/51-nvidia.svg) · [完整故事](cases/51-nvidia.md) · [重量级产品](products/51-nvidia.md) · [关键原始资料](https://docs.nvidia.com/cuda/cuda-programming-guide/01-introduction/introduction.html)
-
-### 39. [Google DeepMind](cases/54-deepmind.md) · 2016 AlphaGo；2020 AlphaFold 2
-
-**英文名：** Google DeepMind (DeepMind Technologies)　·　**成立：** 2010，英国伦敦；2014 由 Google 收购；2023 研究组织整合
-
-**创始人及关键人物：** 德米斯·哈萨比斯 Demis Hassabis（1976–）、Shane Legg、Mustafa Suleyman
-
-**早期故事：** 利用游戏构造能反复测试的环境，再发展 AlphaGo 和 AlphaFold 等研究成果。DeepMind 当前属于 Google 研究体系，不是完全独立集团。
-
-**经营启示（编辑总结，非原话）：** 先在可检验环境中证明能力，再探索更复杂的科学问题。
-
-[创始人完整简历、故事与资料](history/civilization/founders-ai.md#bio-54-deepmind)
-
-**为什么重要：** 把学习与搜索、科学预测结合起来；从围棋策略扩展到蛋白质结构等问题。
-
-- **当时改变了什么：** AlphaGo 让大众看到机器学习的能力，AlphaFold 2 在结构预测测评中取得关键突破。
-- **今天留下了什么：** AI 结构预测帮助研究者提出实验假设；不是直接发现所有药物。
-- **未来可能影响什么：** AI 与实验室协作可能缩短科研周期，仍需真实实验验证。它属于 Google 关联研究体系，不是独立集团。
-
-**当前核心业务（集团研究机构）：** Google旗下研究及模型开发团队；成果通过Google产品、云和合作生态商业化，未作为独立公司披露收入。
-
-**代表产品与服务：** Gemini、AlphaFold、科学研究模型。
-
-**最近核实的经营节点：** 2026-12-10发布AlphaFold激酶相关研究；不得把Alphabet云收入等同于DeepMind收入。 [来源](https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/) · [经营资料](history/civilization/current-business.md#current-54-deepmind)
-
-[看企业图解](visuals/54-deepmind.svg) · [完整故事](cases/54-deepmind.md) · [重量级产品](products/54-deepmind.md)
-
-### 40. [OpenAI](cases/52-openai.md) · 2015 创立；2022 ChatGPT
-
-**英文名：** OpenAI　·　**成立：** 2015，美国旧金山；最初为非营利 AI 研究组织
-
-**创始人及关键人物：** Sam Altman、Elon Musk（成立时联合主席）；Greg Brockman（初任 CTO）、Ilya Sutskever（研究总监）；Trevor Blackwell、Vicki Cheung、Andrej Karpathy、Durk Kingma、John Schulman、Pamela Vagata、Wojciech Zaremba（公告所列其他创办成员）
-
-**早期故事：** 团队从研究通用 AI 的能力与风险出发，后来开发 GPT、通过 ChatGPT 把研究能力提供给大众。组织结构经历变化，不把早期承诺等同当前状态。
-
-**名言／公开声明（有出处）：** 我们的目标是以尽可能造福全人类的方式推进数字智能。 — OpenAI｜2015年成立公告（组织声明）。[原文与语境](https://openai.com/index/introducing-openai/)
-
-[创始人完整简历、故事与资料](history/civilization/founders-ai.md#bio-52-openai)
-
-**为什么重要：** 把语言模型包装成人人能尝试的聊天工具，通过人类反馈等方法改进使用体验。
-
-- **当时改变了什么：** 让公众直接用自然语言提问、写作和尝试编程；也暴露事实错误等限制。
-- **今天留下了什么：** 推动企业探索生成式 AI、API、工具调用与工作流。
-- **未来可能影响什么：** 如果可靠性和成本改善，助手可能承担更多重复知识任务；不可把输出当作自动正确的结论。
-
-**当前核心业务（非独立公开财报）：** 通过ChatGPT付费订阅、API调用与企业服务商业化，并继续扩展开发工具。
-
-**代表产品与服务：** ChatGPT、API、Codex、模型与企业工作流。
-
-**最近核实的经营节点：** 2026年12月产品发布记录；本次未获得可核验的完整同期合并财报，不填估算收入。 [来源](https://openai.com/news/product-releases/?display=list) · [经营资料](history/civilization/current-business.md#current-52-openai)
-
-[看企业图解](visuals/52-openai.svg) · [完整故事](cases/52-openai.md) · [重量级产品](products/52-openai.md) · [关键原始资料](https://openai.com/index/chatgpt/)
-
-### 41. [Anthropic](cases/53-anthropic.md) · 2021 创立；2024 MCP
-
-**英文名：** Anthropic PBC　·　**成立：** 2021，美国旧金山
-
-**创始人及关键人物：** Dario Amodei、Daniela Amodei、Jack Clark、Tom Brown、Sam McCandlish、Jared Kaplan、Chris Olah 等共同创办者
-
-**早期故事：** 团队把模型可靠性、可解释性与安全研究作为业务重点，随后推出 Claude、MCP 等模型与工具连接能力。
-
-**名言／公开声明（有出处）：** 近期希望集中精力开展研究。 — Dario Amodei｜2021年融资公告。[原文与语境](https://www.anthropic.com/news/anthropic-raises-124-million-to-build-more-reliable-general-ai-systems)
-
-[创始人完整简历、故事与资料](history/civilization/founders-ai.md#bio-53-anthropic)
-
-**为什么重要：** 探索更可控的语言模型和连接工具的统一接口，减少各系统重复对接。
-
-- **当时改变了什么：** Claude 与模型安全研究推动用户关注能力和可靠性；MCP 为应用连接数据提供开放标准。
-- **今天留下了什么：** 企业使用模型处理文档、代码和工作流；工具接入需要权限、日志和人工检查。
-- **未来可能影响什么：** AI 代理可能成为软件之间的协作者，但权限越大越需限制、审计和验收。
-
-**当前核心业务（非独立公开财报）：** 通过Claude订阅、API、企业与合作云平台提供模型服务。
-
-**代表产品与服务：** Claude、Claude Code、API、MCP生态。
-
-**最近核实的经营节点：** 2026-12-21产品更新；本次未获得可核验的完整同期合并财报，不填估算收入。 [来源](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) · [经营资料](history/civilization/current-business.md#current-53-anthropic)
-
-[看企业图解](visuals/53-anthropic.svg) · [完整故事](cases/53-anthropic.md) · [重量级产品](products/53-anthropic.md) · [关键原始资料](https://www.anthropic.com/news/model-context-protocol)
-
-## 06 让文明成果走入真实世界
-
-技术只有进入交通、健康、零售、物流和能源系统，才会改变多数人的生活。
-
-![技术只有进入交通、健康、零售、物流和能源系统，才会改变多数人的生活。](history/civilization/systems.svg)
-
-### 42. [马士基](cases/84-maersk.md) · 1904 创立；后全球集装箱运输
+### 15. [马士基](cases/84-maersk.md) · 1904 创立；后全球集装箱运输
 
 **英文名：** A.P. Moller – Maersk A/S　·　**成立：** 1904，丹麦斯文堡
 
@@ -1166,9 +448,11 @@
 
 **早期故事：** 在帆船逐渐被蒸汽船替代的时代，他们选择新动力；后续几代团队将航线发展为全球运输和物流网络。
 
-**名言／公开声明（有出处）：** 凡是持续审慎能够避免的损失，都不应发生。 — A.P. Møller｜公司创始家族档案转引。[原文与语境](https://www.maersk.com/about/our-history/the-founding-family)
+**可查证引语/公开声明：** A.P. Møller｜公司创始家族档案转引：“No loss should hit us which can be avoided with constant care.” — 凡是持续审慎能够避免的损失，都不应发生。。公司价值观由此发展；并非所有风险都可完全消除。 [来源](https://www.maersk.com/about/our-history/the-founding-family)。
 
-[创始人完整简历、故事与资料](history/civilization/founders-systems.md#bio-84-maersk)
+**经营启示（编辑总结，非原话）：** 选择可贯穿不同技术时代的能力：把货物可靠地送到目的地。
+
+[创始人完整简历、故事与资料](history/civilization/founders-v2.md#bio-84-maersk)
 
 **为什么重要：** 让货物装在尺寸标准的箱子里，船、港口、卡车能用同一种装卸办法；参与全球集装箱规模化。
 
@@ -1182,9 +466,9 @@
 
 **最近核实的经营节点：** 2026 Q3集团EBITDA 47亿美元（不是营收），EBIT 33亿美元；物流与服务收入同比+13%。 [来源](https://www.maersk.com/news/articles/2026/11/05/maersk-higher-earnings-raises-full-year-guidance) · [经营资料](history/civilization/current-business.md#current-84-maersk)
 
-[看企业图解](visuals/84-maersk.svg) · [完整故事](cases/84-maersk.md) · [重量级产品](products/84-maersk.md)
+[看企业图解](visuals/84-maersk.svg) · [完整故事](cases/84-maersk.md) · [重量级产品](products/84-maersk.md) · [员工文化](culture/84-maersk.md) · [中美薪酬与晋升](compensation/84-maersk.md)
 
-### 43. [波音](cases/73-boeing.md) · 1958 707 商用喷气机进入服务
+### 16. [波音](cases/73-boeing.md) · 1958 707 商用喷气机进入服务
 
 **英文名：** The Boeing Company　·　**成立：** 1916，美国西雅图；初名 Pacific Aero Products Co.
 
@@ -1194,7 +478,7 @@
 
 **经营启示（编辑总结，非原话）：** 飞机不靠创意就能飞；工程质量、试验、供应链和安全体系共同决定成败。
 
-[创始人完整简历、故事与资料](history/civilization/founders-systems.md#bio-73-boeing)
+[创始人完整简历、故事与资料](history/civilization/founders-v2.md#bio-73-boeing)
 
 **为什么重要：** 把航空工程、生产、供应商、航空公司与维修连成一个系统，使远距离飞行更普及。
 
@@ -1208,165 +492,651 @@
 
 **最近核实的经营节点：** 2026 Q3商业飞机分部收入107亿美元、经营利润率-6.5%（非集团）。 [来源](https://investors.boeing.com/investors/news/press-release-details/2026/Boeing-Reports-Third-Quarter-Results/) · [经营资料](history/civilization/current-business.md#current-73-boeing)
 
-[看企业图解](visuals/73-boeing.svg) · [完整故事](cases/73-boeing.md) · [重量级产品](products/73-boeing.md)
+[看企业图解](visuals/73-boeing.svg) · [完整故事](cases/73-boeing.md) · [重量级产品](products/73-boeing.md) · [员工文化](culture/73-boeing.md) · [中美薪酬与晋升](compensation/73-boeing.md)
 
-### 44. [宝洁](cases/34-pg.md) · 1837 创立；20世纪 品牌管理
+## 03 激光、光纤与精密制造
 
-**英文名：** The Procter & Gamble Company (P&G)　·　**成立：** 1837，美国辛辛那提
+光不仅能照明，还能通信、测量、加工芯片。
 
-**创始人及关键人物：** William Procter（1801–1884，蜡烛制造商）；James Gamble（1803–1891，肥皂制造商）
+![光不仅能照明，还能通信、测量、加工芯片。](history/civilization/v2-light.svg)
 
-**早期故事：** 他们把相关原料与制造业务合并，逐代建立质量控制和商品品牌；后来的洗涤产品、消费者研究和品牌管理来自长期团队积累。
+### 17. [休斯飞机／休斯研究实验室](cases/195-hughes.md) · 1960 首个可工作的激光器
 
-**经营启示（编辑总结，非原话）：** 看似不同的家庭用品可能共享制造、渠道与客户需求。
+**英文名：** Hughes Aircraft Company / Hughes Research Laboratories　·　**成立：** 1932，美国；飞机事业；实验室研究是后续阶段
 
-[创始人完整简历、故事与资料](history/civilization/founders-systems.md#bio-34-pg)
+**创始人及关键人物：** 霍华德·休斯 Howard Hughes（1905–1976，飞机事业创办者）；西奥多·梅曼 Theodore H. Maiman（1927–2007，激光发明者，不是公司创始人）
 
-**为什么重要：** 用配方、生产、用户调查和品牌分工，把肥皂、洗涤等日常需求做成稳定商品。
+**早期故事：** 1960 年梅曼以红宝石验证首个可工作的激光器。公司和科研团队的角色不同；休斯后来也经历业务拆分，激光应用广泛来自全球研究者。
 
-- **当时改变了什么：** 家庭更容易获得一致的清洁与护理产品，零售与广告模式随之变化。
-- **今天留下了什么：** 消费品研发、渠道管理和品牌经营方法在许多行业中被采用。
-- **未来可能影响什么：** 更省水、可再填充的产品可能减少资源浪费，真实效果与价格需要验证。
+**可查证引语/公开声明：** Theodore H. Maiman｜1960年7月7日纽约发布会：“man has succeeded in achieving a goal that scientists have sought for many years.” — 人类终于实现了科学家多年来追求的目标。。关于激光实验成功的节录。梅曼是研究者，不是休斯公司的创办人。 [来源](https://hrl.com/about/laser/1960-Delmonico-Speech.pdf#page=1)。
 
-**当前核心业务（现存企业）：** 美妆、护理、健康、织物与家居、婴儿女性家庭护理等快消商品。
+**经营启示（编辑总结，非原话）：** 允许研究者验证不成熟但可能重要的技术问题。
 
-**代表产品与服务：** Tide、Pampers、Gillette、Oral-B、SK-II、Olay、Head & Shoulders。
+[创始人完整简历、故事与资料](history/civilization/founders-v2.md#bio-195-hughes)
 
-**最近核实的经营节点：** FY2027 Q1正式财报；品牌、分部、集团收入不可混用。 [来源](https://us.pg.com/newsroom/news-releases/PG-Announces-Fiscal-Year-2027-First-Quarter-Results/) · [经营资料](history/civilization/current-business.md#current-34-pg)
+**为什么重要：** 研究员梅曼用红宝石做出可工作的激光，让光可以非常集中、有规律地发出。
 
-[看企业图解](visuals/34-pg.svg) · [完整故事](cases/34-pg.md) · [重量级产品](products/34-pg.md)
+- **当时改变了什么：** 证明激光不只停留在理论上，研究者开始探索不同激光材料。
+- **今天留下了什么：** 激光用于测量、制造、医疗和通信；这些应用由全球许多团队共同发展。
+- **未来可能影响什么：** 更精确的光学测量和材料加工可能帮助科研、医疗和工业，但需验证安全与成本。
 
-### 45. [沃尔玛](cases/32-walmart.md) · 1962 首店；后配送与信息系统
+**当前核心业务（历史主体）：** 原业务包括航空电子、雷达、通信卫星；不再独立经营。
 
-**英文名：** Walmart Inc. (Wal-Mart)　·　**成立：** 1962，美国阿肯色州罗杰斯
+**代表产品与服务：** 激光研究、通信卫星、电子系统。
 
-**创始人及关键人物：** 山姆·沃尔顿 Sam Walton（1918–1992）；Helen Robson Walton（家庭及早期零售事业伙伴）
+**最近核实的经营节点：** 2000年Boeing收购空间与通信业务；原企业没有2026独立财报。 [来源](https://boeing.mediaroom.com/2000-10-06-Boeing-Concludes-Acquisition-of-Hughes-Space-and-Communications-Businesses) · [经营资料](history/civilization/current-business.md#current-195-hughes)
 
-**早期故事：** 他从小城镇低价商店切入，将采购、配送和库存管理连接起来，让顾客购买日常用品更方便。
+[看企业图解](visuals/195-hughes.svg) · [完整故事](cases/195-hughes.md) · [重量级产品](products/195-hughes.md) · [员工文化](culture/195-hughes.md) · [中美薪酬与晋升](compensation/195-hughes.md)
 
-**名言／公开声明（有出处）：** 如果我们一起努力，就能降低每个人的生活成本。 — Sam Walton｜1992年总统自由勋章演讲，公司档案转引。[原文与语境](https://corporate.walmart.com/about/sam-walton)
+### 18. [康宁 Corning](history/civilization/corning.md) · 1970 低损耗光纤
 
-[创始人完整简历、故事与资料](history/civilization/founders-systems.md#bio-32-walmart)
+**英文名：** Corning Incorporated　·　**成立：** 1851，美国麻萨诸塞州事业起点；1868 迁往纽约州康宁
 
-**为什么重要：** 让门店、仓库、卡车和数据一起运转，尽量减少重复搬运和库存成本。
+**创始人及关键人物：** 阿莫里·霍顿 Amory Houghton Sr.（1813–1882，玻璃事业奠基人）；霍顿家族；Robert Maurer、Donald Keck、Peter Schultz（低损耗光纤研究团队）
 
-- **当时改变了什么：** 大规模低价零售改变了消费者购物与供应商供货方式。
-- **今天留下了什么：** 零售数据、库存管理和线上线下交付成为商业能力。
-- **未来可能影响什么：** 自动化仓储和需求预测或改善效率；工资、供应商议价与社区影响也要衡量。
+**早期故事：** 1970 年，研究团队把光在玻璃中的损耗降到通信可用目标以下。商业玻璃企业因此参与奠定高速网络的物理基础。
 
-**当前核心业务（现存企业）：** 门店与线上零售、Sam’s Club会员、广告和平台服务；薄利高周转。
+**经营启示（编辑总结，非原话）：** 持续积累材料和生产知识，才能发现原产品之外的新用途。
 
-**代表产品与服务：** Walmart、Sam’s Club、Walmart+、Walmart Connect、门店履约。
+[创始人完整简历、故事与资料](history/civilization/founders-v2.md#bio-corning)
 
-**最近核实的经营节点：** FY2027 Q3财报；包括美国、国际及Sam’s Club业务。 [来源](https://stock.walmart.com/_assets/_4270e50c4c5947182b0216433ae2d92f/walmart/db/938/10001/earnings_release/Earnings_Release_%28FY27_Q3%29.pdf#page=1) · [经营资料](history/civilization/current-business.md#current-32-walmart)
+**为什么重要：** 把光关在非常细的玻璃丝里，引导它走很远；研究者解决了玻璃太容易吸收光的问题。
 
-[看企业图解](visuals/32-walmart.svg) · [完整故事](cases/32-walmart.md) · [重量级产品](products/32-walmart.md)
+- **当时改变了什么：** 把光纤从难以远传的实验材料推进为具有通信实用前景的技术。
+- **今天留下了什么：** 长途光通信、海底电缆和数据中心连接成为网络物理底座；康宁不是互联网的发明者。
+- **未来可能影响什么：** AI 数据中心、光互连和高速接入可能扩大需求；网络成本与材料创新决定落地速度。
 
-### 46. [拜耳](cases/79-bayer.md) · 1863 染料；1899 阿司匹林上市
+**当前核心业务（现存企业）：** 光通信、玻璃创新（原显示与特种材料）、太阳能、汽车、生命科学及新兴业务。
 
-**英文名：** Bayer AG　·　**成立：** 1863，德国巴门（今伍珀塔尔一带）
+**代表产品与服务：** 光纤光缆、Gorilla Glass、显示玻璃、太阳能材料。
 
-**创始人及关键人物：** Friedrich Bayer（1825–1880，商人）；Johann Friedrich Weskott（1821–1876，染料技术伙伴）
+**最近核实的经营节点：** 2026 Q3光通信分部销售23.79亿美元，同比增长44%；2026重组分部。 [来源](https://investor.corning.com/news-and-events/news/news-details/2026/Corning-Delivers-Outstanding-Third-Quarter-Results1/default.aspx) · [经营资料](history/civilization/current-business.md#current-corning)
 
-**早期故事：** 从合成染料生产开始，企业逐渐扩展到药品和农业化学品；阿司匹林研发、营销与归属涉及后续研究者，非两位创始人完成。
+[看企业图解](history/civilization/corning.svg) · [完整故事](history/civilization/corning.md)
 
-**经营启示（编辑总结，非原话）：** 化学技术商业化须重视质量、健康影响及长期独立检验。
+### 19. [通快 TRUMPF](history/civilization/trumpf.md) · 1985 自研 CO₂ 激光器
 
-[创始人完整简历、故事与资料](history/civilization/founders-systems.md#bio-79-bayer)
+**英文名：** TRUMPF SE + Co. KG　·　**成立：** 1923，德国斯图加特
 
-**为什么重要：** 从化学合成能力出发，发展药品与农业投入品；让研究转成可检验、可规模制造的产品。
+**创始人及关键人物：** 克里斯蒂安·通快 Christian Trumpf 与两位合作伙伴（收购 Julius Geiger 机械工场）；Berthold Leibinger（后续关键工程与经营领导者）
 
-- **当时改变了什么：** 阿司匹林等产品改变部分医疗用药选择，化学工业也进入农业。
-- **今天留下了什么：** 药品和农业科研促进健康与食品供给，但化学品安全与历史法律争议不能忽视。
-- **未来可能影响什么：** 精准农业与新药研发可能受益于数据及 AI；有效性必须经过试验，风险需独立评估。
+**早期故事：** 1985 年企业推出自研 CO₂ 激光器，后参与 EUV 光源供应链。该成果是长期迭代及合作，而非1923年创始人发明了激光。
 
-**当前核心业务（现存企业）：** 处方药、农业种子及作物保护、非处方消费保健。
+**经营启示（编辑总结，非原话）：** 先理解工厂的加工问题，再选择并掌握关键工具技术。
 
-**代表产品与服务：** 处方药、种子及植保、Aspirin等消费健康产品。
+[创始人完整简历、故事与资料](history/civilization/founders-v2.md#bio-trumpf)
 
-**最近核实的经营节点：** 2026 Q3集团销售100.53亿欧元，上年同期96.60亿欧元。 [来源](https://reports.bayer.com/quarterly-statement-q3-2026/en/earnings-performance.html) · [经营资料](history/civilization/current-business.md#current-79-bayer)
+**为什么重要：** 用聚焦的激光切割金属、焊接零件，再配合数控机床精确控制轨迹。
 
-[看企业图解](visuals/79-bayer.svg) · [完整故事](cases/79-bayer.md) · [重量级产品](products/79-bayer.md)
+- **当时改变了什么：** 使工厂能加工复杂形状且减少某些机械接触工序。
+- **今天留下了什么：** 在汽车、机械等工业领域使用激光加工，且与先进芯片光源产业相互连接。
+- **未来可能影响什么：** 高精度制造、增材制造和更高效的光源可拓展用途；需对照传统工艺与整体能耗。
 
-### 47. [杜邦](cases/61-dupont.md) · 1802 创立；1930年代 尼龙
+**当前核心业务（现存企业）：** 工厂购买机床完成切割、折弯等加工；工业激光设备与光源也是独立重要业务。
 
-**英文名：** DuPont de Nemours, Inc. (E. I. du Pont de Nemours & Company heritage)　·　**成立：** 1802，美国特拉华州；后续企业多次重组
+**代表产品与服务：** 激光切割机、数控机床、焊接激光、EUV驱动激光。
 
-**创始人及关键人物：** Éleuthère Irénée du Pont（1771–1834）；家族与初创时期投资合伙人
+**最近核实的经营节点：** FY2025/26机床业务营收23.77亿欧元；激光技术11.69亿欧元（分部，不等于集团总额）。 [来源](https://www.trumpf.com/filestorage/TRUMPF_Master/Corporate/Newsroom/Fiscal_year_figures/2026/20261015-Annual-Press-Conference-Presentation-2026.pdf#page=5) · [经营资料](history/civilization/current-business.md#current-trumpf)
 
-**早期故事：** 通过逐步建立化学实验和生产能力，后代团队发展新材料；尼龙等显著成果不是1802年创始人的发明。
+[看企业图解](history/civilization/trumpf.svg) · [完整故事](history/civilization/trumpf.md)
 
-**经营启示（编辑总结，非原话）：** 积累材料研究平台能够打开多个产业，但不能忽略污染和产品安全。
+### 20. [阿斯麦 ASML](cases/92-asml.md) · 1984 创立；EUV 进入量产
 
-[创始人完整简历、故事与资料](history/civilization/founders-systems.md#bio-61-dupont)
+**英文名：** ASML Holding N.V. (ASM Lithography)　·　**成立：** 1984，荷兰埃因霍温
 
-**为什么重要：** 通过化学实验改变材料性能，使纤维、塑料等能满足不同使用场景。
+**创始人及关键人物：** 飞利浦 Philips 与 ASM International（法人共同创办）；Arthur del Prado（ASM 创办人、联合事业推动者）；初期技术及经营团队
 
-- **当时改变了什么：** 新型合成材料进入服装、工业和生活，部分产品替代稀缺天然材料。
-- **今天留下了什么：** 材料科学支撑电子封装、轻量化、工业防护等；企业经历多次重组。
-- **未来可能影响什么：** 新材料和循环利用可改善能耗，但必须正视污染、长期健康和废弃物问题。
+**早期故事：** 从条件艰苦的棚屋开始，团队把光刻研究转为设备，在晶圆厂客户与供应商反馈中改进。之后的 EUV 又需要光源、精密镜片和控制系统伙伴。
 
-**当前核心业务（现存企业）：** 现杜邦聚焦医疗与水处理技术、多元工业材料；已拆分业务不再算入当前营收。
+**经营启示（编辑总结，非原话）：** 复杂技术靠产业共同体，不靠单一英雄。
 
-**代表产品与服务：** 水过滤膜、医疗材料、工业特种材料；历史尼龙等不能直接等同当前分部。
+[创始人完整简历、故事与资料](history/civilization/founders-v2.md#bio-92-asml)
 
-**最近核实的经营节点：** 2026 Q3现集团净销售19亿美元；Qnity已独立。 [来源](https://www.investors.dupont.com/news/news-details/2026/DuPont-Reports-Third-Quarter-2026-Results/default.aspx) · [经营资料](history/civilization/current-business.md#current-61-dupont)
+**为什么重要：** 像用极细的笔把电路图印在硅片上。EUV 设备用激光打击微小锡滴产生短波光。
 
-[看企业图解](visuals/61-dupont.svg) · [完整故事](cases/61-dupont.md) · [重量级产品](products/61-dupont.md)
+- **当时改变了什么：** 与芯片厂及供应商协作，推动更精密电路图案进入大规模制造。
+- **今天留下了什么：** 先进制程芯片依赖光刻及其他工序，AI 和手机芯片受益；制程名称不等于线宽。
+- **未来可能影响什么：** 更高精度光刻可能延续芯片进步，但设备成本、良率、供应链和能耗共同决定收益。
 
-### 48. [卡特彼勒](cases/188-caterpillar.md) · 1925 合并；履带式机械
+**当前核心业务（现存企业）：** 向晶圆厂销售光刻机并收取装机后的升级与维护服务收入。
 
-**英文名：** Caterpillar Inc. (Caterpillar Tractor Co.)　·　**成立：** 1925，美国；Holt Manufacturing 与 C. L. Best Tractor 合并
+**代表产品与服务：** EUV、High-NA EUV、DUV光刻机。
 
-**创始人及关键人物：** Benjamin Holt（1849–1920，前身创办者）；Clarence Leo Best（1878–1951，另一前身创办者，合并公司首任董事长）
+**最近核实的经营节点：** 2026 Q3净销售117亿欧元，毛利率57.5%。 [来源](https://www.investor.asml.com/news-releases/news-release-details/asml-reports-eu11.7-billion-total-net-sales-and-eu5.0-billion-net-income-q3-2026) · [经营资料](history/civilization/current-business.md#current-92-asml)
 
-**早期故事：** 农机在松软地面易陷入泥土，履带技术帮助解决承载问题。1925 年竞争企业合并，形成更大工程机械与服务体系。
+[看企业图解](visuals/92-asml.svg) · [完整故事](cases/92-asml.md) · [重量级产品](products/92-asml.md) · [员工文化](culture/92-asml.md) · [中美薪酬与晋升](compensation/92-asml.md)
 
-**经营启示（编辑总结，非原话）：** 解决现场工况比追求漂亮的产品参数更重要。
+## 04 电脑与集成电路
 
-[创始人完整简历、故事与资料](history/civilization/founders-systems.md#bio-188-caterpillar)
+从电子元件到芯片、操作系统和个人电脑。
 
-**为什么重要：** 让重型机器用履带或轮胎走过泥地，配合铲斗等工具完成大规模施工。
+![从电子元件到芯片、操作系统和个人电脑。](history/civilization/v2-compute.svg)
 
-- **当时改变了什么：** 道路、矿山、农田和重大工程更容易进行机械化施工。
-- **今天留下了什么：** 挖掘、运输、发电和长期维修帮助基础设施运行。
-- **未来可能影响什么：** 电动与自主设备可能降低某些工地风险和排放；需用真实工况测试可靠性和费用。
+### 21. [贝尔电话体系／贝尔实验室](cases/57-bell-system.md) · 1877 电话公司；1947 晶体管
 
-**当前核心业务（现存企业）：** 建筑、采矿、动力和能源设备及金融服务；销售设备也提供零件、维护与融资。
+**英文名：** Bell Telephone Company / American Telephone and Telegraph Company (AT&T) / Bell Labs　·　**成立：** 1877 贝尔电话公司；1885 AT&T；1925 贝尔实验室，美国
 
-**代表产品与服务：** 挖掘机、矿用卡车、发电机组、发动机、Cat Financial。
+**创始人及关键人物：** 亚历山大·格雷厄姆·贝尔 Alexander Graham Bell（1847–1922）；Gardiner Greene Hubbard、Thomas Sanders、Thomas Watson（资助与技术伙伴）；贝尔实验室为后续组织
 
-**最近核实的经营节点：** 2026 Q3销售及收入207亿美元（+17%），营业利润率20.4%。 [来源](https://www.caterpillar.com/en/news/corporate-press-releases/h/3q26-results-caterpillar-inc.html) · [经营资料](history/civilization/current-business.md#current-188-caterpillar)
+**早期故事：** 从电话传音到电话网络，再到实验室探索电子元件和新通信理论。公司法律边界、后续科研团队与个人发明史不能混为一谈。
 
-[看企业图解](visuals/188-caterpillar.svg) · [完整故事](cases/188-caterpillar.md) · [重量级产品](products/188-caterpillar.md)
+**经营启示（编辑总结，非原话）：** 通信网络不仅需要研究，还需要覆盖、标准和长期维护。
 
-### 49. [特斯拉](cases/42-tesla.md) · 2008 Roadster；后 Model 3
+[创始人完整简历、故事与资料](history/civilization/founders-v2.md#bio-57-bell-system)
 
-**英文名：** Tesla, Inc. (formerly Tesla Motors)　·　**成立：** 2003，美国加州
+**为什么重要：** 先让声音走远，再让电信号能被小元件放大、开关；研究实验室推动晶体管、通信与软件。
 
-**创始人及关键人物：** Martin Eberhard、Marc Tarpenning（最初创建）；Elon Musk（2004年领投并任董事长）；Ian Wright、JB Straubel（早期共同创办/团队成员；五人创始人称谓来自后续安排）
+- **当时改变了什么：** 电话网络扩张，晶体管为后来的小型电子设备奠定基础。
+- **今天留下了什么：** 现代芯片、通信系统、Unix 等技术的历史里有贝尔实验室的重要贡献。
+- **未来可能影响什么：** 长周期科研能为光通信和新计算方式种下种子；垄断也需要治理。
 
-**早期故事：** 最初团队想证明电动车有良好性能，之后用高价 Roadster 建立市场认知，再逐步开发更大众化车辆。Musk 不是2003年唯一或最早创办者。
+**当前核心业务（历史主体）：** 曾靠电话接入、长途通信和设备服务收入；1984拆分。
 
-**名言／公开声明（有出处）：** 特斯拉的策略是从市场高端切入。 — Elon Musk｜2006年《The Secret Tesla Motors Master Plan》。[原文与语境](https://www.tesla.com/es_mx/secret-master-plan)
+**代表产品与服务：** 固定电话网、交换机、贝尔实验室研究。
 
-[创始人完整简历、故事与资料](history/civilization/founders-systems.md#bio-42-tesla)
+**最近核实的经营节点：** 现AT&T与Verizon等单独经营；2026 Q3 AT&T财报非原贝尔体系收入。 [来源](https://about.att.com/story/2026/3q-earnings.html) · [经营资料](history/civilization/current-business.md#current-57-bell-system)
 
-**为什么重要：** 把电池、电机、软件与充电设施配成可销售汽车，让电动车也能吸引普通购车者。
+[看企业图解](visuals/57-bell-system.svg) · [完整故事](cases/57-bell-system.md) · [重量级产品](products/57-bell-system.md) · [员工文化](culture/57-bell-system.md) · [中美薪酬与晋升](compensation/57-bell-system.md)
 
-- **当时改变了什么：** 推动市场关注长续航电动车，促使传统厂商加快电动化。
-- **今天留下了什么：** 电动车、能源储存和软件更新成为汽车竞赛的一部分；并非独自发明电动车。
-- **未来可能影响什么：** 电池、储能和辅助驾驶可能改变交通与用电，自动驾驶能力必须按实际验证和监管判断。
+### 22. [德州仪器 TI](cases/95-texas-instruments.md) · 1958 基尔比集成电路
 
-**当前核心业务（现存企业）：** 汽车占营收大头，另有储能/发电和服务；自动驾驶与机器人长期机会不等于已实现收入。
+**英文名：** Texas Instruments Incorporated (TI), formerly Geophysical Service Inc.　·　**成立：** 1930 前身，1951 更名；美国得克萨斯州
 
-**代表产品与服务：** Model 3/Y、Megapack、Powerwall、充电与服务、辅助驾驶。
+**创始人及关键人物：** Eugene McDermott、J. Clarence Karcher（GSI 早期）；Cecil Green、J. Erik Jonsson、Patrick Haggerty 等发展团队；Jack Kilby（IC 发明者，1958 年入职）
 
-**最近核实的经营节点：** 2026 Q3总营收280.46亿美元，其中汽车205.60亿（73.3%）、能源28.81亿、服务及其他46.05亿。 [来源](https://ir.tesla.com/_flysystem/s3/sec/000162828026066738/tsla-20261021-gen.pdf#page=7) · [经营资料](history/civilization/current-business.md#current-42-tesla)
+**早期故事：** 油气勘探的信号处理能力后来用于电子产品，1958 年 Kilby 展示集成电路。不能把他称为1930年的公司创办人。
 
-[看企业图解](visuals/42-tesla.svg) · [完整故事](cases/42-tesla.md) · [重量级产品](products/42-tesla.md)
+**经营启示（编辑总结，非原话）：** 让既有技术能力迁移到更大、更新的问题。
 
-### 50. [SpaceX](cases/43-spacex.md) · 2010 Falcon 9；2015 一级回收
+[创始人完整简历、故事与资料](history/civilization/founders-v2.md#bio-95-texas-instruments)
+
+**为什么重要：** 不再用一堆导线把零件拼起来，把多个电子元件做进同一块半导体材料。
+
+- **当时改变了什么：** 展示电路小型化的新路线，后来与其他研究者共同推动集成电路产业。
+- **今天留下了什么：** 模拟芯片和嵌入式控制器大量用于车辆、工业、消费电子。
+- **未来可能影响什么：** 现实世界的温度、速度和电流要转换成数据，模拟芯片和控制仍不可缺。
+
+**当前核心业务（现存企业）：** 销售模拟芯片和嵌入式处理器，客户主要是工业、汽车、消费电子等制造商。
+
+**代表产品与服务：** 电源管理、放大器、转换器、微控制器。
+
+**最近核实的经营节点：** 2026 Q3营收60.6亿美元，净利24.3亿美元。 [来源](https://www.ti.com/en-us/about-ti/newsroom/news-releases/2026/2026-10-21-ti-reports-third-quarter-2026-financial-results-and-shareholder-returns) · [经营资料](history/civilization/current-business.md#current-95-texas-instruments)
+
+[看企业图解](visuals/95-texas-instruments.svg) · [完整故事](cases/95-texas-instruments.md) · [重量级产品](products/95-texas-instruments.md) · [员工文化](culture/95-texas-instruments.md) · [中美薪酬与晋升](compensation/95-texas-instruments.md)
+
+### 23. [仙童半导体](cases/96-fairchild.md) · 1959 平面工艺与单片集成电路方案
+
+**英文名：** Fairchild Semiconductor　·　**成立：** 1957，美国加利福尼亚州
+
+**创始人及关键人物：** 八位共同创办者：Julius Blank、Victor Grinich、Jean Hoerni、Eugene Kleiner、Jay Last、Gordon Moore、Robert Noyce、Sheldon Roberts
+
+**早期故事：** 1957 年八人离开原实验室，获 Fairchild Camera and Instrument 支持成立新公司。许多技术人才和企业后来从此扩散，成为硅谷创业史的重要一页。
+
+**可查证引语/公开声明：** Gordon Moore｜计算机历史博物馆转引：“Everytime we came up with a new idea, we spawned two or three companies trying to exploit it.” — 每次我们有新想法，就会催生两三家尝试把它商业化的公司。。回顾人才及技术衍生，不是定量统计。 [来源](https://computerhistory.org/stories/spinoff-fairchild/)。
+
+**经营启示（编辑总结，非原话）：** 人才流动和知识传承可能比一家公司存续更有长期价值。
+
+[创始人完整简历、故事与资料](history/civilization/founders-v2.md#bio-96-fairchild)
+
+**为什么重要：** 像用印刷术做电路，通过平面工艺在硅片上制造并连接元件，更适合重复生产。
+
+- **当时改变了什么：** 推动可规模制造的硅集成电路，与 TI 的早期成果互补，也孕育许多硅谷创业者。
+- **今天留下了什么：** 现代晶圆制造工艺和硅谷人才流动具有这段历史的重要源流。
+- **未来可能影响什么：** 技术平台加上人才创业网络能够扩散知识；历史企业本身已历经并购。
+
+**当前核心业务（历史主体）：** 曾销售晶体管、集成电路与功率半导体；原公司不再独立披露。
+
+**代表产品与服务：** 平面晶体管、早期集成电路、功率MOSFET。
+
+**最近核实的经营节点：** 2016年onsemi收购；后继企业财报不能算作原仙童。 [来源](https://www.onsemi.com/company/about-onsemi/company-history) · [经营资料](history/civilization/current-business.md#current-96-fairchild)
+
+[看企业图解](visuals/96-fairchild.svg) · [完整故事](cases/96-fairchild.md) · [重量级产品](products/96-fairchild.md) · [员工文化](culture/96-fairchild.md) · [中美薪酬与晋升](compensation/96-fairchild.md)
+
+### 24. [IBM](cases/66-ibm.md) · 1964 System/360
+
+**英文名：** International Business Machines Corporation (IBM), formerly Computing-Tabulating-Recording Company　·　**成立：** 1911 企业合并；1924 改称 IBM，美国
+
+**创始人及关键人物：** Charles Ranlett Flint（1850–1934，组织合并）；Thomas J. Watson Sr.（1874–1956，1914 年加入的关键经营者）
+
+**早期故事：** CTR 的前身已有制表机、称重和时间记录设备；Watson 推动业务整合与品牌形成。1964 年 System/360 是后续团队与领导者完成的重大转型。
+
+**可查证引语/公开声明：** Thomas J. Watson Sr.｜IBM官方历史中的口号：“THINK” — 思考。。Watson 推广的企业座右铭，并非他在1911年创建CTR。 [来源](https://www.ibm.com/history/think)。
+
+**经营启示（编辑总结，非原话）：** 兼容平台让客户能在保留软件投资的同时升级设备。
+
+[创始人完整简历、故事与资料](history/civilization/founders-v2.md#bio-66-ibm)
+
+**为什么重要：** 把不同大小的电脑做成能运行相容软件的家族，企业升级机器不必全部重写程序。
+
+- **当时改变了什么：** 让银行、政府、大企业更容易采用计算机处理业务。
+- **今天留下了什么：** 兼容架构、企业 IT 系统和平台生态成为计算产业的长期模式。
+- **未来可能影响什么：** 企业 AI 也需兼容旧系统、稳定交付和保护数据，不能只展示模型能力。
+
+**当前核心业务（现存企业）：** 企业软件订阅、技术咨询、基础设施与融资；软件和基础设施是增长驱动。
+
+**代表产品与服务：** Red Hat、watsonx、IBM Z、咨询服务。
+
+**最近核实的经营节点：** 2026 Q3正式业绩；不是昔日个人电脑厂商（PC业务已出售）。 [来源](https://newsroom.ibm.com/2026-10-21-IBM-RELEASES-THIRD-QUARTER-RESULTS) · [经营资料](history/civilization/current-business.md#current-66-ibm)
+
+[看企业图解](visuals/66-ibm.svg) · [完整故事](cases/66-ibm.md) · [重量级产品](products/66-ibm.md) · [员工文化](culture/66-ibm.md) · [中美薪酬与晋升](compensation/66-ibm.md)
+
+### 25. [英特尔](cases/08-intel.md) · 1971 4004；1978 8086
+
+**英文名：** Intel Corporation (Integrated Electronics)　·　**成立：** 1968，美国加州
+
+**创始人及关键人物：** 罗伯特·诺伊斯 Robert Noyce（1927–1990）；戈登·摩尔 Gordon Moore（1929–2023）；Andy Grove（早期关键员工、后任CEO）
+
+**早期故事：** 两人离开仙童创办 Intel，先做存储器，再逐步发展微处理器；面对竞争退出部分存储器业务并重新配置资源。
+
+**可查证引语/公开声明：** Gordon Moore｜1965年文章《Cramming more components onto integrated circuits》：“The advantages of integration will bring about a proliferation of electronics, pushing this science into many new areas.” — 集成技术的优势会促进电子产品普及，将这门科学带入许多新领域。。写于 Intel 成立之前，表达对集成电路长期影响的判断。 [来源](https://www.computerhistory.org/semiconductor/assets/media/classic-papers-pdfs/Moore_1965_Article.pdf#page=1)。
+
+**经营启示（编辑总结，非原话）：** 技术公司不能只凭历史领先；需要在市场变化时重新选择重点。
+
+[创始人完整简历、故事与资料](history/civilization/founders-v2.md#bio-08-intel)
+
+**为什么重要：** 把处理器主要功能集成到芯片，并沿架构和制造工艺推出多代 CPU。
+
+- **当时改变了什么：** 小型计算设备与个人电脑获得更标准化的处理器。
+- **今天留下了什么：** PC 和服务器软件生态长期围绕 x86 等架构发展。
+- **未来可能影响什么：** 新制造路线、芯粒和 AI 处理器可能重塑竞争；并非所有计算都靠一种 CPU。
+
+**当前核心业务（现存企业）：** 客户端及数据中心处理器、制造代工等；内部代工交易需抵销，不把分部相加。
+
+**代表产品与服务：** Core、Xeon、Intel Foundry、制造工艺。
+
+**最近核实的经营节点：** 2026 Q3财报，客户端/服务器CPU与制造业务并行。 [来源](https://www.intc.com/news-events/press-releases/detail/1786/intel-reports-third-quarter-2026-financial-results) · [经营资料](history/civilization/current-business.md#current-08-intel)
+
+[看企业图解](visuals/08-intel.svg) · [完整故事](cases/08-intel.md) · [重量级产品](products/08-intel.md) · [员工文化](culture/08-intel.md) · [中美薪酬与晋升](compensation/08-intel.md)
+
+### 26. [Arm](cases/102-arm.md) · 1990 公司成立；低功耗指令集
+
+**英文名：** Arm Holdings plc (Advanced RISC Machines)　·　**成立：** 1990，英国剑桥
+
+**创始人及关键人物：** Acorn Computers、Apple、VLSI Technology（合资创办）；Robin Saxby（首任CEO）；Sophie Wilson、Steve Furber（前期 ARM 架构工程师）
+
+**早期故事：** 不是自己生产完所有芯片，而是把低功耗处理器设计授权给众多客户。合资企业与早期技术发明者应分别描述。
+
+**经营启示（编辑总结，非原话）：** 有时出售设计和标准，比出售每颗成品更能扩大生态。
+
+[创始人完整简历、故事与资料](history/civilization/founders-v2.md#bio-102-arm)
+
+**为什么重要：** 不是只卖芯片成品，而是授权芯片的设计规则和核心设计，让多家公司各自制造。
+
+- **当时改变了什么：** 低功耗设计更适合电池供电设备，授权模式扩张。
+- **今天留下了什么：** 从手机到嵌入式、服务器，越来越多设备采用 Arm 架构。
+- **未来可能影响什么：** 低功耗端侧 AI 和服务器可能扩大用途；竞争来自其他架构和客户自研。
+
+**当前核心业务（现存企业）：** 芯片架构与IP授权费、按出货计的版税；主要不是自己生产芯片。
+
+**代表产品与服务：** Arm Cortex、Neoverse、架构授权。
+
+**最近核实的经营节点：** FY2027 Q2营收14.4亿美元，同比增长27%。 [来源](https://www.sec.gov/Archives/edgar/data/1973239/000197323926000141/exhibit992fye27q230-sepx26.htm) · [经营资料](history/civilization/current-business.md#current-102-arm)
+
+[看企业图解](visuals/102-arm.svg) · [完整故事](cases/102-arm.md) · [重量级产品](products/102-arm.md) · [员工文化](culture/102-arm.md) · [中美薪酬与晋升](compensation/102-arm.md)
+
+### 27. [台积电 TSMC](cases/93-tsmc.md) · 1987 专业晶圆代工
+
+**英文名：** Taiwan Semiconductor Manufacturing Company Limited (TSMC)　·　**成立：** 1987，中国台湾新竹
+
+**创始人及关键人物：** 张忠谋 Morris Chang（1931–，创办董事长）；公共投资、工研院与早期合作股东
+
+**早期故事：** 他看见芯片公司有设计能力却缺少昂贵工厂，于是创建专注替别人制造的晶圆代工体系。
+
+**经营启示（编辑总结，非原话）：** 把产业链中高成本的共通能力做成服务，能让更多人参与创新。
+
+[创始人完整简历、故事与资料](history/civilization/founders-v2.md#bio-93-tsmc)
+
+**为什么重要：** 把“设计芯片”和“造芯片”拆开；创业公司不必先建一座昂贵工厂。
+
+- **当时改变了什么：** 让芯片设计公司专注创新，并共享专业制造能力。
+- **今天留下了什么：** 全球大量芯片由专业代工体系生产，先进制程和封装成为重要基础设施。
+- **未来可能影响什么：** 新工艺、先进封装和区域产能可支撑更多算力，但投资与地缘风险很高。
+
+**当前核心业务（现存企业）：** 替客户生产设计好的芯片、先进封装等制造服务；不靠自有品牌手机赚钱。
+
+**代表产品与服务：** 先进制程、成熟制程、CoWoS、SoIC。
+
+**最近核实的经营节点：** 2026 Q3合并营收1.49424万亿新台币。 [来源](https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/526b65af7305df2dde6b9ece6812b1fdf1e49f9b/3Q26%20EarningsRelease.pdf#page=1) · [经营资料](history/civilization/current-business.md#current-93-tsmc)
+
+[看企业图解](visuals/93-tsmc.svg) · [完整故事](cases/93-tsmc.md) · [重量级产品](products/93-tsmc.md) · [员工文化](culture/93-tsmc.md) · [中美薪酬与晋升](compensation/93-tsmc.md)
+
+### 28. [三星电子](cases/94-samsung.md) · 1980年代 存储芯片；后发展显示
+
+**英文名：** Samsung Electronics Co., Ltd.　·　**成立：** 1969，韩国；三星集团创立于1938年
+
+**创始人及关键人物：** 李秉喆 Lee Byung-chul（1910–1987，三星集团创办人、电子业务创建领导者）；三星电子成立团队与技术伙伴
+
+**早期故事：** 1968 年推动电子企业筹建，1969 年三星电子成立；从家电制造逐步投入半导体、存储器及显示技术。
+
+**经营启示（编辑总结，非原话）：** 长期制造能力需要产业投资、人才培养和反复验证。
+
+[创始人完整简历、故事与资料](history/civilization/founders-v2.md#bio-94-samsung)
+
+**为什么重要：** 把存储器、显示屏和电子设备的制造能力做到大规模，既供零件也卖终端。
+
+- **当时改变了什么：** 推动个人电子产品获得更大存储量和更好的显示。
+- **今天留下了什么：** 手机、电脑和数据中心依赖 DRAM、NAND 等存储技术；不同业务竞争不同。
+- **未来可能影响什么：** AI 需要快速搬运数据，高带宽内存和新显示可能有增长机会，但周期性和技术竞争仍在。
+
+**当前核心业务（现存企业）：** 内存、代工及系统芯片；手机网络、电视家电、显示、Harman汽车及音频。
+
+**代表产品与服务：** DRAM、NAND、HBM、Galaxy、OLED、家电。
+
+**最近核实的经营节点：** 2026 Q3集团营收195.3万亿韩元。 [来源](https://news.samsung.com/global/samsung-electronics-announces-third-quarter-2026-results) · [经营资料](history/civilization/current-business.md#current-94-samsung)
+
+[看企业图解](visuals/94-samsung.svg) · [完整故事](cases/94-samsung.md) · [重量级产品](products/94-samsung.md) · [员工文化](culture/94-samsung.md) · [中美薪酬与晋升](compensation/94-samsung.md)
+
+### 29. [苹果](cases/03-apple.md) · 1977 Apple II；2007 iPhone
+
+**英文名：** Apple Inc. (Apple Computer Company)　·　**成立：** 1976，美国加州
+
+**创始人及关键人物：** 史蒂夫·乔布斯 Steve Jobs（1955–2011）、史蒂夫·沃兹尼亚克 Steve Wozniak（1950–）、罗纳德·韦恩 Ronald Wayne（1934–）
+
+**早期故事：** 沃兹设计 Apple I，乔布斯推动销售，两人把电脑从爱好者手里的板卡逐步变成家庭可买的产品。乔布斯后来离开并在1997年重返苹果。
+
+**可查证引语/公开声明：** Steve Jobs｜2005年斯坦福大学毕业演讲，转述《Whole Earth Catalog》：“Stay hungry. Stay foolish.” — 保持求知欲，保持敢于尝试的精神。。乔布斯引用该杂志的告别语，并非他原创。 [来源](https://news.stanford.edu/stories/2005/06/youve-got-find-love-jobs-says)。
+
+**经营启示（编辑总结，非原话）：** 组合技术与设计，才能让复杂工具变得易用。
+
+[创始人完整简历、故事与资料](history/civilization/founders-v2.md#bio-03-apple)
+
+**为什么重要：** 把复杂技术藏在容易使用的界面里，把硬件、软件和服务做成配合的产品。
+
+- **当时改变了什么：** 个人电脑与触屏智能手机进入普通家庭和日常生活。
+- **今天留下了什么：** 手机成为相机、地图、银行、商店与软件平台的共同入口。
+- **未来可能影响什么：** 端侧 AI 和新交互方式可能再降低使用门槛；隐私、维修和平台规则决定用户能否真正受益。
+
+**当前核心业务（现存企业）：** 硬件销售与服务收费；iPhone是主要收入来源，服务增长不能忽略。
+
+**代表产品与服务：** iPhone、Mac、iPad、Apple Watch、AirPods、App Store、iCloud。
+
+**最近核实的经营节点：** FY2026 Q4总收入1144.77亿美元，iPhone 575.83亿约50.3%，服务315.73亿约27.6%。 [来源](https://www.apple.com/newsroom/pdfs/fy2026q4/FY26_Q4_Consolidated_Financial_Statements.pdf#page=1) · [经营资料](history/civilization/current-business.md#current-03-apple)
+
+[看企业图解](visuals/03-apple.svg) · [完整故事](cases/03-apple.md) · [重量级产品](products/03-apple.md) · [员工文化](culture/03-apple.md) · [中美薪酬与晋升](compensation/03-apple.md)
+
+### 30. [微软](cases/10-microsoft.md) · 1980年代 MS-DOS；Windows
+
+**英文名：** Microsoft Corporation　·　**成立：** 1975，美国新墨西哥州阿尔伯克基
+
+**创始人及关键人物：** 比尔·盖茨 Bill Gates（1955–）；保罗·艾伦 Paul Allen（1953–2018）
+
+**早期故事：** 1975 年看到 Altair 微型计算机机会，两人开发 BASIC 解释器；他们判断电脑越普及，软件越有独立市场。
+
+**可查证引语/公开声明：** Bill Gates｜2013年微软研究峰会回顾1975年的口号：“a computer on every desk in every home” — 每个家庭的每张书桌上都有一台电脑。。公司早年的共同愿景，来自盖茨的后续回忆。 [来源](https://news.microsoft.com/speeches/bill-gates-2013-microsoft-research-faculty-summit/)。
+
+**经营启示（编辑总结，非原话）：** 不要只看硬件销量，还要看用户要在机器上完成什么。
+
+[创始人完整简历、故事与资料](history/civilization/founders-v2.md#bio-10-microsoft)
+
+**为什么重要：** 先让不同电脑能用相似的软件，再用办公工具让普通人编辑文档和处理表格。
+
+- **当时改变了什么：** 个人电脑应用快速扩大，企业积累可重复使用的软件和文件。
+- **今天留下了什么：** Office、Windows、Azure 和开发工具连接个人及企业工作。
+- **未来可能影响什么：** AI 助手可参与办公与编程；真正价值是减少重复劳动且能检查错误，不是按钮数量。
+
+**当前核心业务（现存企业）：** 生产力和业务软件、智能云、个人计算；订阅软件、Azure用量及游戏等收费。
+
+**代表产品与服务：** Microsoft 365、Azure、Windows、Dynamics、LinkedIn、GitHub、Xbox、Copilot。
+
+**最近核实的经营节点：** FY2027 Q1营收923亿美元（截至2026年9月30日），同比+19%。 [来源](https://www.microsoft.com/en-us/Investor/earnings/FY-2027-Q1/press-release-webcast) · [经营资料](history/civilization/current-business.md#current-10-microsoft)
+
+[看企业图解](visuals/10-microsoft.svg) · [完整故事](cases/10-microsoft.md) · [重量级产品](products/10-microsoft.md) · [员工文化](culture/10-microsoft.md) · [中美薪酬与晋升](compensation/10-microsoft.md)
+
+## 05 互联网、通信与数字交易
+
+信息、商品、钱和服务跨越距离。
+
+![信息、商品、钱和服务跨越距离。](history/civilization/v2-network.svg)
+
+### 31. [思科](cases/115-cisco.md) · 1984 创立；网络路由器
+
+**英文名：** Cisco Systems, Inc.　·　**成立：** 1984，美国加州
+
+**创始人及关键人物：** 伦纳德·博萨克 Leonard Bosack、桑迪·勒纳 Sandy Lerner
+
+**早期故事：** 校园里不同计算机网络难以交流。他们研究互联技术并成立公司；早期路由技术源自团队和大学合作环境，并非与知识产权历史无关。
+
+**经营启示（编辑总结，非原话）：** 先解决身边真实的互操作问题，再把它做成通用产品。
+
+[创始人完整简历、故事与资料](history/civilization/founders-v2.md#bio-115-cisco)
+
+**为什么重要：** 互联网像大量道路组成的城市；路由器负责把数据包送向下一段正确道路。
+
+- **当时改变了什么：** 企业、校园和运营商更方便连接彼此不同的计算机网络。
+- **今天留下了什么：** 企业网络、数据中心、网络安全和通信设备成为数字经济的重要基础。
+- **未来可能影响什么：** AI 数据中心需低延迟、高带宽连接；设备是否值得买取决于真实负载和可靠性。
+
+**当前核心业务（现存企业）：** 网络设备、安全、协作、可观测性产品和相关订阅服务；Splunk是现代组合的一部分。
+
+**代表产品与服务：** 交换机、路由器、Webex、Splunk、安全软件、AI网络。
+
+**最近核实的经营节点：** FY2027 Q1收入185亿美元，同比增长24%。 [来源](https://investor.cisco.com/news/news-details/2026/CISCO-REPORTS-FIRST-QUARTER-EARNINGS/default.aspx) · [经营资料](history/civilization/current-business.md#current-115-cisco)
+
+[看企业图解](visuals/115-cisco.svg) · [完整故事](cases/115-cisco.md) · [重量级产品](products/115-cisco.md) · [员工文化](culture/115-cisco.md) · [中美薪酬与晋升](compensation/115-cisco.md)
+
+### 32. [华为](cases/113-huawei.md) · 1987 创立；交换机到移动通信
+
+**英文名：** Huawei Technologies Co., Ltd.　·　**成立：** 1987，中国深圳
+
+**创始人及关键人物：** 任正非 Ren Zhengfei（1944–，主要创办人）；早期创业团队
+
+**早期故事：** 企业从通信设备贸易与代理起步，逐步通过研发交换、传输及无线设备建立自有技术能力。
+
+**经营启示（编辑总结，非原话）：** 做研发要承受长期投入；独立技术、客户信任与合规都重要。
+
+[创始人完整简历、故事与资料](history/civilization/founders-v2.md#bio-113-huawei)
+
+**为什么重要：** 以交换机、无线基站、光网络和终端方案解决“把信号送到人身边”的问题。
+
+- **当时改变了什么：** 通信网络建设扩张，更多用户和地区得以接通移动通信。
+- **今天留下了什么：** 通信网络设备与终端、云等产品连接实体网络和数字服务。
+- **未来可能影响什么：** 更高速无线、光网络和智能制造可能提升连接能力；标准、供应链和合规会制约部署。
+
+**当前核心业务（现存企业）：** 通信及算力等ICT基础设施、消费产品、云、数字能源、智能汽车解决方案。
+
+**代表产品与服务：** 基站、Mate/Pura、昇腾、鲲鹏、华为云、FusionSolar、智能驾驶解决方案。
+
+**最近核实的经营节点：** 2025正式年报营收8809.41亿元；ICT 3750.14亿元、消费者3444.73亿元。云跨分部收入不可重复相加。 [来源](https://www-file.huawei.com/dam/asset/view/dec782afd1544f558c32fc76e3141334.pdf#page=23) · [经营资料](history/civilization/current-business.md#current-113-huawei)
+
+[看企业图解](visuals/113-huawei.svg) · [完整故事](cases/113-huawei.md) · [重量级产品](products/113-huawei.md) · [员工文化](culture/113-huawei.md) · [中美薪酬与晋升](compensation/113-huawei.md)
+
+### 33. [谷歌](cases/02-google.md) · 1998 搜索；2017 Transformer 论文
+
+**英文名：** Google LLC (Alphabet Inc. 旗下)　·　**成立：** 1998，美国加州
+
+**创始人及关键人物：** 拉里·佩奇 Larry Page（1973–）；谢尔盖·布林 Sergey Brin（1973–）
+
+**早期故事：** 网页数量迅速增长，传统目录难以追上。两人用链接关系辅助判断相关性，逐步创建能处理大量网页搜索的公司。
+
+**可查证引语/公开声明：** Larry Page、Sergey Brin｜2004年上市创始人信：“Google is not a conventional company.” — 谷歌不是一家传统意义上的公司。。信件讨论公司长期治理与非短期导向。 [来源](https://abc.xyz/investor/founders-letters/ipo-letter/)。
+
+**经营启示（编辑总结，非原话）：** 优先让用户找到更有价值的信息，而不仅是让页面好看。
+
+[创始人完整简历、故事与资料](history/civilization/founders-v2.md#bio-02-google)
+
+**为什么重要：** 让搜索引擎从网页链接和信号中寻找有用信息，之后探索浏览器、移动系统和 AI。
+
+- **当时改变了什么：** 找资料由翻目录或碰运气变成输入关键词；网站和广告因此改变。
+- **今天留下了什么：** 搜索、Android、云与 AI 连接知识、分发和计算；Transformer 是现代模型的重要技术基础。
+- **未来可能影响什么：** 从找资料到辅助理解和执行任务可能改变知识工作；错误信息、隐私及入口集中是风险。
+
+**当前核心业务（现存企业）：** Alphabet旗下Google主要靠搜索与广告、YouTube广告、订阅/平台/设备和企业云；Other Bets另列。
+
+**代表产品与服务：** Google Search、YouTube、Android、Ads、GCP、Gemini。
+
+**最近核实的经营节点：** 2026 Q3 Alphabet营收1276亿美元：搜索及其他633.50亿、YouTube广告112.07亿、Google Cloud 307.09亿。 [来源](https://www.sec.gov/Archives/edgar/data/1652044/000165204426000084/R11.htm) · [经营资料](history/civilization/current-business.md#current-02-google)
+
+[看企业图解](visuals/02-google.svg) · [完整故事](cases/02-google.md) · [重量级产品](products/02-google.md) · [员工文化](culture/02-google.md) · [中美薪酬与晋升](compensation/02-google.md)
+
+### 34. [亚马逊／AWS](cases/01-amazon.md) · 1995 网上书店；2006 S3、EC2
+
+**英文名：** Amazon.com, Inc. / Amazon Web Services (AWS)　·　**成立：** 1994，美国华盛顿州区域；1995 网站上线
+
+**创始人及关键人物：** 杰夫·贝索斯 Jeff Bezos（1964–）；早期团队；Andy Jassy（AWS 后续关键领导者）
+
+**早期故事：** 贝索斯从网上书店切入，将仓储、支付和物流能力扩展为电商平台；AWS 又把软件公司共同需要的存储与计算基础设施做成服务。
+
+**可查证引语/公开声明：** Jeff Bezos｜1997年致股东信小标题：“It’s All About the Long Term” — 一切都着眼于长期。。该信提出长期股东价值与市场领导策略，不是每项长期项目都会成功。 [来源](https://www.aboutamazon.com/news/company-news/amazons-original-1997-letter-to-shareholders)。
+
+**经营启示（编辑总结，非原话）：** 从顾客需求倒推能力，长期投资，但必须用可验证成果复盘。
+
+[创始人完整简历、故事与资料](history/civilization/founders-v2.md#bio-01-amazon)
+
+**为什么重要：** 先把买东西搬到网上，再把自己需要的储存、服务器等能力做成可按需租用的服务。
+
+- **当时改变了什么：** 电商扩大商品选择；AWS 让创业者不必先购置大量服务器。
+- **今天留下了什么：** S3 像网络仓库，EC2 像出租电脑，Lambda 让代码按事件运行，三者改变软件部署。
+- **未来可能影响什么：** AI、云和物流可能继续降低创业门槛；需留意云锁定、能源和市场集中。
+
+**当前核心业务（现存企业）：** 自营和第三方电商、物流/卖家服务、Prime订阅、广告与AWS云；收入与利润来源不一样。
+
+**代表产品与服务：** Marketplace、Prime、FBA、Amazon Ads、S3、EC2、Lambda、Bedrock。
+
+**最近核实的经营节点：** 2026 Q3集团销售2019亿美元；AWS销售460亿（22.8%），营业利润178亿（集团281亿的约63.3%）。 [来源](https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/) · [经营资料](history/civilization/current-business.md#current-01-amazon)
+
+[看企业图解](visuals/01-amazon.svg) · [完整故事](cases/01-amazon.md) · [重量级产品](products/01-amazon.md) · [员工文化](culture/01-amazon.md) · [中美薪酬与晋升](compensation/01-amazon.md)
+
+### 35. [腾讯](cases/05-tencent.md) · 1999 QQ；2011 微信
+
+**英文名：** Tencent Holdings Limited　·　**成立：** 1998，中国深圳
+
+**创始人及关键人物：** 马化腾 Pony Ma、张志东 Tony Zhang、许晨晔 Daniel Xu、陈一丹 Charles Chen、曾李青 Jason Zeng
+
+**早期故事：** 他们从即时通信切入，把网络聊天发展为社交关系链；微信则是后续由张小龙等团队推出的产品。创始人和产品创办团队不混同。
+
+**经营启示（编辑总结，非原话）：** 先打通真实沟通需求，再谨慎扩展交易和服务。
+
+[创始人完整简历、故事与资料](history/civilization/founders-v2.md#bio-05-tencent)
+
+**为什么重要：** 从文字聊天走向群、语音、支付、小程序，把沟通入口变成应用平台。
+
+- **当时改变了什么：** 朋友沟通更方便，后来商户和服务也可在社交场景触达用户。
+- **今天留下了什么：** 微信与视频、游戏及企业服务共同成为数字生活工具。
+- **未来可能影响什么：** 智能助手可能帮助用户办事；联系人隐私、交易权限和人工确认必须可控。
+
+**当前核心业务（现存企业）：** 游戏（国内+海外）是大支柱，此外是金融科技与企业服务、广告和社交增值服务。微信免费聊天本身不是全部商业模式。
+
+**代表产品与服务：** 王者荣耀、和平精英、三角洲行动、无畏契约、英雄联盟、PUBG MOBILE、Supercell游戏；微信/QQ、微信支付、视频号、小程序、腾讯云。
+
+**最近核实的经营节点：** 2026 Q3集团营收2073.36亿元；国内游戏476亿（+11%）、国际游戏189亿（-9%），合计665亿约32.1%；金融科技及企业服务636.55亿、广告430.49亿。 [来源](https://www.tencent.com/wp-content/uploads/2026/11/E700_3Qresults.pdf#page=6) · [经营资料](history/civilization/current-business.md#current-05-tencent)
+
+[看企业图解](visuals/05-tencent.svg) · [完整故事](cases/05-tencent.md) · [重量级产品](products/05-tencent.md) · [员工文化](culture/05-tencent.md) · [中美薪酬与晋升](compensation/05-tencent.md)
+
+### 36. [Visa](cases/137-visa.md) · 1958 BankAmericard；后来 Visa 网络
+
+**英文名：** Visa Inc. (BankAmericard network heritage)　·　**成立：** 1958 BankAmericard；1970 联盟组织；1976 Visa 品牌；美国
+
+**创始人及关键人物：** Bank of America 发起早期卡项目；迪伊·霍克 Dee Hock（1929–2022，联盟组织创办领导者）
+
+**早期故事：** 单家银行信用卡无法自动成为多银行网络，Hock 推动以规则协调多家发行及收单银行；Visa 通常并不自己向所有用户放贷。
+
+**经营启示（编辑总结，非原话）：** 一套各方都愿意遵守的交易规则，也可以成为长期商业基础。
+
+[创始人完整简历、故事与资料](history/civilization/founders-v2.md#bio-137-visa)
+
+**为什么重要：** 像跨银行的通行证，统一商户、银行与持卡人之间的交易传递规则。
+
+- **当时改变了什么：** 使跨商户、跨地区信用卡支付更方便，而不必随身携带大量现金。
+- **今天留下了什么：** 全球支付网络连接银行、商家和消费者；Visa 通常不是发卡银行。
+- **未来可能影响什么：** 实时支付与数字钱包可能重塑支付方式；手续费、欺诈和隐私是长期问题。
+
+**当前核心业务（现存企业）：** 向参与支付网络的机构收服务、处理及跨境等费用，另有增值服务；不把消费者刷卡金额当营收。
+
+**代表产品与服务：** Visa支付网络、Visa Direct、安全风控、商业解决方案。
+
+**最近核实的经营节点：** FY2026净营收459亿美元，同比增长15%，处理2813亿笔交易。 [来源](https://www.sec.gov/Archives/edgar/data/1403161/000140316126000126/q42026earningsrelease.htm) · [经营资料](history/civilization/current-business.md#current-137-visa)
+
+[看企业图解](visuals/137-visa.svg) · [完整故事](cases/137-visa.md) · [重量级产品](products/137-visa.md) · [员工文化](culture/137-visa.md) · [中美薪酬与晋升](compensation/137-visa.md)
+
+### 37. [摩根大通](cases/78-jpmorgan.md) · 2000 现代金融集团合并
+
+**英文名：** JPMorgan Chase & Co.　·　**成立：** 2000，J.P. Morgan与Chase合并；企业传承可追溯1799
+
+**创始人及关键人物：** 历史组织人物 Aaron Burr、John Pierpont Morgan 等；非单一现代集团创始人
+
+**早期故事：** Burr参与创办Manhattan Company；J.P. Morgan从银行业发展到组织大型企业融资，现代集团经过多次合并。 大型工业项目通过金融机构获得资本；金融危机揭示过度杠杆和集中风险。
+
+**经营启示（编辑总结，非原话）：** 金融不是只发放贷款，更要管理跨周期信用、流动性与操作风险。
+
+[创始人完整简历、故事与资料](history/civilization/founders-v2.md#bio-78-jpmorgan)
+
+**为什么重要：** 储蓄、信贷、支付与承销把分散的资金转化为持续商业投资，同时管理信用与流动性风险。
+
+- **当时改变了什么：** 大型工业项目通过金融机构获得资本；金融危机揭示过度杠杆和集中风险。
+- **今天留下了什么：** 全球企业、居民及机构依赖信贷、结算、资本市场和风险管理。
+- **未来可能影响什么：** 数字支付、实时风险和AI可能改变服务效率，仍需稳健监管与信任。
+
+**当前核心业务（现存金融集团）：** 消费者和社区银行、商业与投资银行、资产与财富管理。
+
+**代表产品与服务：** 存贷、信用卡、支付、承销、企业融资与资产管理。
+
+**最近核实的经营节点：** 2026 Q3总净收入501.72亿美元，净利润153.05亿美元（季度报告口径）。 [来源](https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/quarterly-earnings/2026/3rd-quarter/corp-q3-2026.pdf#page=3) · [经营资料](history/civilization/current-business.md#current-78-jpmorgan)
+
+[看企业图解](visuals/78-jpmorgan.svg) · [完整故事](cases/78-jpmorgan.md) · [重量级产品](products/78-jpmorgan.md) · [员工文化](culture/78-jpmorgan.md) · [中美薪酬与晋升](compensation/78-jpmorgan.md)
+
+## 06 AI与前沿工程
+
+把计算力用于学习、推理与工程探索，同时接受安全和成本检验。
+
+![把计算力用于学习、推理与工程探索，同时接受安全和成本检验。](history/civilization/v2-ai.svg)
+
+### 38. [英伟达 NVIDIA](cases/51-nvidia.md) · 1999 GPU；2006 CUDA
+
+**英文名：** NVIDIA Corporation　·　**成立：** 1993，美国加州
+
+**创始人及关键人物：** 黄仁勋 Jensen Huang（1963–）、Chris Malachowsky、Curtis Priem
+
+**早期故事：** 三位伙伴创办图形芯片公司；在早期产品竞争后，继续投入 GPU 并发展 CUDA，把并行计算拓展至科研和 AI。
+
+**可查证引语/公开声明：** Jensen Huang｜2023年台湾大学毕业演讲：“Whatever it is, run after it like we did. Don’t walk.” — 无论你追求什么，都像我们一样跑着去追，而不要慢慢走。。演讲还强调谦逊和从失败中学习，而非不顾安全冒进。 [来源](https://blogs.nvidia.com/blog/huang-ntu-commencement/)。
+
+**经营启示（编辑总结，非原话）：** 研究最初不是主流用途的能力，也可能成为下一代产业基础。
+
+[创始人完整简历、故事与资料](history/civilization/founders-v2.md#bio-51-nvidia)
+
+**为什么重要：** 让一个芯片同时做很多类似计算；CUDA 让程序员把这种并行能力用于图形之外的任务。
+
+- **当时改变了什么：** 科学计算与图像处理获得新工具，后来深度学习训练更适合 GPU。
+- **今天留下了什么：** GPU、软件和互连构成现代 AI 训练与推理的重要底座。
+- **未来可能影响什么：** 更快和更节能的计算可扩大 AI 用途；开放软件、替代芯片和供电决定未来竞争。
+
+**当前核心业务（现存企业）：** 数据中心AI计算和网络成为绝大部分收入，游戏GPU、专业可视化、汽车仍存在。
+
+**代表产品与服务：** Vera Rubin、Blackwell、CUDA、NVLink、InfiniBand、GeForce、汽车计算。
+
+**最近核实的经营节点：** FY2027 Q3（截至2026年10月25日）营收1158亿美元，其中数据中心1076亿，约92.9%。 [来源](https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027) · [经营资料](history/civilization/current-business.md#current-51-nvidia)
+
+[看企业图解](visuals/51-nvidia.svg) · [完整故事](cases/51-nvidia.md) · [重量级产品](products/51-nvidia.md) · [员工文化](culture/51-nvidia.md) · [中美薪酬与晋升](compensation/51-nvidia.md)
+
+### 39. [OpenAI](cases/52-openai.md) · 2015 创立；2022 ChatGPT
+
+**英文名：** OpenAI　·　**成立：** 2015，美国旧金山；最初为非营利 AI 研究组织
+
+**创始人及关键人物：** Sam Altman、Elon Musk（成立时联合主席）；Greg Brockman（初任 CTO）、Ilya Sutskever（研究总监）；Trevor Blackwell、Vicki Cheung、Andrej Karpathy、Durk Kingma、John Schulman、Pamela Vagata、Wojciech Zaremba（公告所列其他创办成员）
+
+**早期故事：** 团队从研究通用 AI 的能力与风险出发，后来开发 GPT、通过 ChatGPT 把研究能力提供给大众。组织结构经历变化，不把早期承诺等同当前状态。
+
+**可查证引语/公开声明：** OpenAI｜2015年成立公告（组织声明）：“Our goal is to advance digital intelligence in the way that is most likely to benefit humanity as a whole” — 我们的目标是以尽可能造福全人类的方式推进数字智能。。创立公告的节录，不能当作单个创始人的个人原话或今天已实现的结果。 [来源](https://openai.com/index/introducing-openai/)。
+
+**经营启示（编辑总结，非原话）：** 能力提高必须同时推进可靠性、治理与对社会的实际价值。
+
+[创始人完整简历、故事与资料](history/civilization/founders-v2.md#bio-52-openai)
+
+**为什么重要：** 把语言模型包装成人人能尝试的聊天工具，通过人类反馈等方法改进使用体验。
+
+- **当时改变了什么：** 让公众直接用自然语言提问、写作和尝试编程；也暴露事实错误等限制。
+- **今天留下了什么：** 推动企业探索生成式 AI、API、工具调用与工作流。
+- **未来可能影响什么：** 如果可靠性和成本改善，助手可能承担更多重复知识任务；不可把输出当作自动正确的结论。
+
+**当前核心业务（非独立公开财报）：** 通过ChatGPT付费订阅、API调用与企业服务商业化，并继续扩展开发工具。
+
+**代表产品与服务：** ChatGPT、API、Codex、模型与企业工作流。
+
+**最近核实的经营节点：** 2026年12月产品发布记录；本次未获得可核验的完整同期合并财报，不填估算收入。 [来源](https://openai.com/news/product-releases/?display=list) · [经营资料](history/civilization/current-business.md#current-52-openai)
+
+[看企业图解](visuals/52-openai.svg) · [完整故事](cases/52-openai.md) · [重量级产品](products/52-openai.md) · [员工文化](culture/52-openai.md) · [中美薪酬与晋升](compensation/52-openai.md)
+
+### 40. [SpaceX](cases/43-spacex.md) · 2010 Falcon 9；2015 一级回收
 
 **英文名：** Space Exploration Technologies Corp. (SpaceX)　·　**成立：** 2002，美国加州
 
@@ -1376,7 +1146,7 @@
 
 **经营启示（编辑总结，非原话）：** 大胆设想需要可检查的试验、资金边界与风险管理。
 
-[创始人完整简历、故事与资料](history/civilization/founders-systems.md#bio-43-spacex)
+[创始人完整简历、故事与资料](history/civilization/founders-v2.md#bio-43-spacex)
 
 **为什么重要：** 让昂贵火箭的一部分可以回收再用，而不是每次都彻底丢掉。
 
@@ -1388,9 +1158,275 @@
 
 **代表产品与服务：** Falcon 9、Starship、Starlink、AI算力/应用（含Grok及Cursor相关业务）。
 
-**最近核实的经营节点：** 2026-06-12以SPCX挂牌；2026 Q3正式披露总营收146亿美元（+161%），净利44亿美元。 上市公告：https://s21.q4cdn.com/184289198/files/doc_news/2026/Jun/15/Apex-Greenshoe-Press-Release-FINAL.pdf#page=1 [来源](https://www.sec.gov/Archives/edgar/data/1181412/000162828026066482/spaceexplorationtechnologi.htm) · [经营资料](history/civilization/current-business.md#current-43-spacex)
+**最近核实的经营节点：** 2026-06-12以SPCX挂牌；2026 Q3正式披露总营收146亿美元（+161%），净利44亿美元。 [来源](https://www.sec.gov/Archives/edgar/data/1181412/000162828026066482/spaceexplorationtechnologi.htm) · [经营资料](history/civilization/current-business.md#current-43-spacex)
 
-[看企业图解](visuals/43-spacex.svg) · [完整故事](cases/43-spacex.md) · [重量级产品](products/43-spacex.md)
+[看企业图解](visuals/43-spacex.svg) · [完整故事](cases/43-spacex.md) · [重量级产品](products/43-spacex.md) · [员工文化](culture/43-spacex.md) · [中美薪酬与晋升](compensation/43-spacex.md)
+
+## 07 生命健康与生物技术
+
+预防、检测、治疗和生物研究让商业文明更重视人的生命与健康。
+
+![预防、检测、治疗和生物研究让商业文明更重视人的生命与健康。](history/civilization/v2-health.svg)
+
+### 41. [辉瑞 Pfizer](history/civilization/companies/pfizer.md) · 1940年代青霉素规模化
+
+**英文名：** Pfizer Inc.　·　**成立：** 1849，美国纽约布鲁克林
+
+**创始人及关键人物：** 查尔斯·辉瑞 Charles Pfizer（化学方向）；查尔斯·厄哈特 Charles Erhart（糖果制造技术、表兄弟）
+
+**早期故事：** 在1940年代青霉素规模化这一关键转折中，实验室发现只有微量物质，深罐发酵把产量放大，让药品走出实验室。 二战期间参与多方青霉素产业化，帮助扩大可获得性。
+
+**经营启示（编辑总结，非原话）：** 把低成本量产当成科学成果的一环；合作研发并不让所有发现都归属辉瑞。
+
+[创始人完整简历、故事与资料](history/civilization/founders-v2.md#bio-pfizer)
+
+**为什么重要：** 实验室发现只有微量物质，深罐发酵把产量放大，让药品走出实验室。
+
+- **当时改变了什么：** 二战期间参与多方青霉素产业化，帮助扩大可获得性。
+- **今天留下了什么：** 创新药、疫苗和规模化临床制造成为现代制药基础。
+- **未来可能影响什么：** 研发成功仍须监管、量产和公平可及性；抗菌耐药需要持续研究。
+
+**当前核心业务（现存企业）：** 创新药和疫苗（肿瘤、内科、免疫及感染疾病），专利产品与合作商业化。
+
+**代表产品与服务：** 青霉素历史、Comirnaty、Eliquis、Ibrance等。
+
+**最近核实的经营节点：** 2026 Q3营收166亿美元；新上市及收购产品贡献38亿美元，按运营口径增长32%。 [来源](https://www.pfizer.com/news/articles/pfizer_s_third_quarter_results_reflect_confidence_and_momentum) · [经营资料](history/civilization/current-business.md#current-pfizer)
+
+[看企业图解](history/civilization/companies/pfizer.svg) · [完整故事](history/civilization/companies/pfizer.md) · [重量级产品](history/civilization/companies/pfizer-products.md) · [员工文化](history/civilization/companies/pfizer.md#culture) · [中美薪酬与晋升](history/civilization/companies/pfizer.md#pay)
+
+### 42. [默沙东 Merck & Co.](history/civilization/companies/merck.md) · 从化学品走向疫苗及创新药
+
+**英文名：** Merck & Co., Inc.（美国；国际商号MSD）　·　**成立：** 1891，美国纽约
+
+**创始人及关键人物：** George Merck（创办美国公司）；George W. Merck（1925起经营领导者）；Maurice Hilleman（疫苗研发领导者）
+
+**早期故事：** 在从化学品走向疫苗及创新药这一关键转折中，医药企业从销售化学品走向有临床证据的疫苗、药物，以及规模生产和分发。 研究实验室及疫苗团队参与降低多种传染病负担。
+
+**经营启示（编辑总结，非原话）：** 将长期研究能力与患者需要联系起来，不能把利润收入当成公共卫生效益。
+
+[创始人完整简历、故事与资料](history/civilization/founders-v2.md#bio-merck)
+
+**为什么重要：** 医药企业从销售化学品走向有临床证据的疫苗、药物，以及规模生产和分发。
+
+- **当时改变了什么：** 研究实验室及疫苗团队参与降低多种传染病负担。
+- **今天留下了什么：** 疫苗、肿瘤免疫治疗、动物健康共同构成现有业务。
+- **未来可能影响什么：** 未来药物组合替代单品依赖的能力、全球接种可及性、长期证据均重要。
+
+**当前核心业务（现存企业）：** 处方药（肿瘤、疫苗、其他），动物健康。
+
+**代表产品与服务：** Gardasil、Keytruda/Keytruda Qlex、WINREVAIR、动物疫苗。
+
+**最近核实的经营节点：** 2026 Q3全球销售181亿美元，同比增长5%；Keytruda/Qlex合计86.01亿；动物健康17亿美元。 [来源](https://www.sec.gov/Archives/edgar/data/310158/000110465926119825/tm2628203d1_ex99-1.htm) · [经营资料](history/civilization/current-business.md#current-merck)
+
+[看企业图解](history/civilization/companies/merck.svg) · [完整故事](history/civilization/companies/merck.md) · [重量级产品](history/civilization/companies/merck-products.md) · [员工文化](history/civilization/companies/merck.md#culture) · [中美薪酬与晋升](history/civilization/companies/merck.md#pay)
+
+### 43. [罗氏 Roche（含Genentech）](history/civilization/companies/roche.md) · 1976 重组DNA商业化；1998 Herceptin
+
+**英文名：** Roche Holding AG；Genentech 是旗下公司　·　**成立：** 1896，瑞士巴塞尔
+
+**创始人及关键人物：** Fritz Hoffmann-La Roche；Genentech 创办人 Robert Swanson、Herbert Boyer（1976）
+
+**早期故事：** 在1976 重组DNA商业化；1998 Herceptin这一关键转折中，诊断识别病人群体，生物药对特定靶点发挥作用，形成检测和治疗相互支持的模式。 推动生物药和HER2相关精准治疗的产业化。
+
+**经营启示（编辑总结，非原话）：** 把检测与治疗组织在同一条价值链，但须分别证明有效性。
+
+[创始人完整简历、故事与资料](history/civilization/founders-v2.md#bio-roche)
+
+**为什么重要：** 诊断识别病人群体，生物药对特定靶点发挥作用，形成检测和治疗相互支持的模式。
+
+- **当时改变了什么：** 推动生物药和HER2相关精准治疗的产业化。
+- **今天留下了什么：** 药品与诊断是独立报告分部，Genentech的成果在集团内经营。
+- **未来可能影响什么：** 精准检测和靶向治疗可能减少无效治疗，但敏感性、临床效用、价格需验证。
+
+**当前核心业务（现存企业）：** 药品（肿瘤、免疫、神经、眼科等）和诊断（核心实验室、分子检测、病理等）。
+
+**代表产品与服务：** Herceptin、Ocrevus、Vabysmo、cobas诊断设备。
+
+**最近核实的经营节点：** 截至2026年9月九个月销售464.93亿瑞郎；药品362.12亿（77.9%），诊断102.81亿（22.1%）。 [来源](https://www.roche.com/investors/updates/inv-update-2026-10-22) · [经营资料](history/civilization/current-business.md#current-roche)
+
+[看企业图解](history/civilization/companies/roche.svg) · [完整故事](history/civilization/companies/roche.md) · [重量级产品](history/civilization/companies/roche-products.md) · [员工文化](history/civilization/companies/roche.md#culture) · [中美薪酬与晋升](history/civilization/companies/roche.md#pay)
+
+### 44. [诺华 Novartis](history/civilization/companies/novartis.md) · 2001 Gleevec；2017 Kymriah
+
+**英文名：** Novartis AG　·　**成立：** 1996，瑞士巴塞尔；Ciba-Geigy与Sandoz合并
+
+**创始人及关键人物：** 前身Geigy、Ciba、Sandoz企业经营者；Daniel Vasella（合并初期CEO）；不设虚构的单一创始人
+
+**早期故事：** 在2001 Gleevec；2017 Kymriah这一关键转折中，从广泛杀伤肿瘤细胞，走向针对特定异常分子、甚至利用工程化免疫细胞。 Gleevec改变某些慢性髓性白血病患者的治疗选择。
+
+**经营启示（编辑总结，非原话）：** 科学靶点、可检验临床终点与生产体系一起构成产品。
+
+[创始人完整简历、故事与资料](history/civilization/founders-v2.md#bio-novartis)
+
+**为什么重要：** 从广泛杀伤肿瘤细胞，走向针对特定异常分子、甚至利用工程化免疫细胞。
+
+- **当时改变了什么：** Gleevec改变某些慢性髓性白血病患者的治疗选择。
+- **今天留下了什么：** 全球创新药企业，在肿瘤、免疫、神经和心血管等领域经营。
+- **未来可能影响什么：** 放射配体、细胞疗法和小分子需证明疗效与成本效益，不能宣称普遍治愈。
+
+**当前核心业务（现存企业）：** 创新处方药；Sandoz已分拆，不算现诺华仿制药收入。
+
+**代表产品与服务：** Gleevec、Kymriah、Kisqali、Cosentyx、Entresto、Pluvicto。
+
+**最近核实的经营节点：** 2026 Q3净销售145.22亿美元（+4%）；GAAP/IFRS营业利润18.43亿，核心营业利润60.36亿，口径不同。 [来源](https://www.novartis.com/investors/financial-data/quarterly-results) · [经营资料](history/civilization/current-business.md#current-novartis)
+
+[看企业图解](history/civilization/companies/novartis.svg) · [完整故事](history/civilization/companies/novartis.md) · [重量级产品](history/civilization/companies/novartis-products.md) · [员工文化](history/civilization/companies/novartis.md#culture) · [中美薪酬与晋升](history/civilization/companies/novartis.md#pay)
+
+### 45. [礼来 Eli Lilly](history/civilization/companies/lilly.md) · 1923 胰岛素商业供给
+
+**英文名：** Eli Lilly and Company　·　**成立：** 1876，美国印第安纳波利斯
+
+**创始人及关键人物：** Eli Lilly（1838–1898，药剂师、内战退伍军人）
+
+**早期故事：** 在1923 胰岛素商业供给这一关键转折中，治疗药物把过去难以控制的慢病变为可管理疾病；科研发现需要可靠生产。 扩大胰岛素商业化供给；后续生物技术和慢病产品演进。
+
+**经营启示（编辑总结，非原话）：** 持续投入生产工艺及质量控制，并明确科研人员与企业产业化分工。
+
+[创始人完整简历、故事与资料](history/civilization/founders-v2.md#bio-lilly)
+
+**为什么重要：** 治疗药物把过去难以控制的慢病变为可管理疾病；科研发现需要可靠生产。
+
+- **当时改变了什么：** 扩大胰岛素商业化供给；后续生物技术和慢病产品演进。
+- **今天留下了什么：** 代谢、肿瘤、免疫、神经科学创新药。
+- **未来可能影响什么：** 慢病治疗技术继续发展，药品价格、供应、长期安全及公平获取至关重要。
+
+**当前核心业务（现存企业）：** 创新药；糖尿病及代谢、肿瘤、免疫和神经科学。
+
+**代表产品与服务：** 胰岛素、Mounjaro、Zepbound、Kisunla等。
+
+**最近核实的经营节点：** 2026 Q3营收243.97亿美元（+39%），Mounjaro 107.23亿，Zepbound 53.52亿；两品牌同活性成分、非同适应证。 [来源](https://investor.lilly.com/static-files/f5a89e04-cf8b-4d6f-838d-5d57521004d0#page=10) · [经营资料](history/civilization/current-business.md#current-lilly)
+
+[看企业图解](history/civilization/companies/lilly.svg) · [完整故事](history/civilization/companies/lilly.md) · [重量级产品](history/civilization/companies/lilly-products.md) · [员工文化](history/civilization/companies/lilly.md#culture) · [中美薪酬与晋升](history/civilization/companies/lilly.md#pay)
+
+### 46. [因美纳 Illumina](history/civilization/companies/illumina.md) · 2007 测序平台商业化
+
+**英文名：** Illumina, Inc.　·　**成立：** 1998，美国圣迭戈
+
+**创始人及关键人物：** David Walt、Larry Bock、John Stuelpnagel、Mark Chee、Anthony Czarnik等早期创办团队
+
+**早期故事：** 在2007 测序平台商业化这一关键转折中，测序像把DNA长文字拆成许多小片一起读取，然后由软件拼接与分析。 推动大规模基因组研究的成本和通量改善。
+
+**经营启示（编辑总结，非原话）：** 仪器加耗材和软件能促进整个科研生态；测序降价不是一家企业独有成果。
+
+[创始人完整简历、故事与资料](history/civilization/founders-v2.md#bio-illumina)
+
+**为什么重要：** 测序像把DNA长文字拆成许多小片一起读取，然后由软件拼接与分析。
+
+- **当时改变了什么：** 推动大规模基因组研究的成本和通量改善。
+- **今天留下了什么：** 测序设备、试剂耗材与分析软件服务研究和临床实验室。
+- **未来可能影响什么：** 分子诊断、罕见病及肿瘤检测可能扩大应用，隐私、误差、临床效用仍需验证。
+
+**当前核心业务（现存企业）：** 高通量测序设备、耗材和基因分析服务。
+
+**代表产品与服务：** Genome Analyzer、HiSeq、NovaSeq X、TruSight Oncology 500。
+
+**最近核实的经营节点：** 2026 Q3公司报告营收11.3亿美元（+4.2%），GAAP营业利润率27.0%，NovaSeq X部署为驱动之一。 [来源](https://investor.illumina.com/static-files/190910e3-0e68-493e-b78d-bb59549a1bd0#page=7) · [经营资料](history/civilization/current-business.md#current-illumina)
+
+[看企业图解](history/civilization/companies/illumina.svg) · [完整故事](history/civilization/companies/illumina.md) · [重量级产品](history/civilization/companies/illumina-products.md) · [员工文化](history/civilization/companies/illumina.md#culture) · [中美薪酬与晋升](history/civilization/companies/illumina.md#pay)
+
+### 47. [CRISPR Therapeutics](history/civilization/companies/crispr.md) · 2023 Casgevy 首次FDA批准
+
+**英文名：** CRISPR Therapeutics AG　·　**成立：** 2013，瑞士创业谱系；美国研发业务（公司自2013成立）
+
+**创始人及关键人物：** Emmanuelle Charpentier（微生物学家）；Rodger Novak（医生及生物科技创业者）；Shaun Foy（投资及经营）
+
+**早期故事：** 在2023 Casgevy 首次FDA批准这一关键转折中，把基因编辑转成特定患者细胞疗法，需要精确编辑、细胞制备、安全验证和医疗中心交付。 首款FDA批准使用CRISPR/Cas9的疗法出现。
+
+**经营启示（编辑总结，非原话）：** 不能把实验室编辑成功直接等同可用治疗；临床、制造和长期随访决定价值。
+
+[创始人完整简历、故事与资料](history/civilization/founders-v2.md#bio-crispr)
+
+**为什么重要：** 把基因编辑转成特定患者细胞疗法，需要精确编辑、细胞制备、安全验证和医疗中心交付。
+
+- **当时改变了什么：** 首款FDA批准使用CRISPR/Cas9的疗法出现。
+- **今天留下了什么：** Casgevy由Vertex合作商业化；公司以研发、合作收入与资金支持后续管线。
+- **未来可能影响什么：** 未来体内编辑和细胞产品仍需临床验证，不能假定所有DNA变异可改或生殖系编辑安全。
+
+**当前核心业务（现存企业）：** 基因编辑及细胞治疗研发、与Vertex合作、合作或补助收入。
+
+**代表产品与服务：** Casgevy、zugo-cel、CTX310（后两项为在研）。
+
+**最近核实的经营节点：** 2026 Q3公司总营收1266.9万美元、营业亏损1.30045亿美元；Casgevy合作产品销售9900万美元（不等于CRISPR自身收入）。 [来源](https://ir.crisprtx.com/static-files/8e207f1f-005f-4bcf-8080-751bfcb80349#page=10) · [经营资料](history/civilization/current-business.md#current-crispr)
+
+[看企业图解](history/civilization/companies/crispr.svg) · [完整故事](history/civilization/companies/crispr.md) · [重量级产品](history/civilization/companies/crispr-products.md) · [员工文化](history/civilization/companies/crispr.md#culture) · [中美薪酬与晋升](history/civilization/companies/crispr.md#pay)
+
+### 48. [BioNTech](history/civilization/companies/biontech.md) · 2020-21 mRNA疫苗
+
+**英文名：** BioNTech SE　·　**成立：** 2008，德国美因茨
+
+**创始人及关键人物：** Uğur Şahin（医生及癌症免疫研究者）；Özlem Türeci（医生及免疫学研究者）；Christoph Huber（临床肿瘤学研究者）
+
+**早期故事：** 在2020-21 mRNA疫苗这一关键转折中，mRNA承载短暂的蛋白表达信息；可较快改变候选序列但仍需验证稳定性、安全、保护效果及制造。 与Pfizer合作扩大COVID-19疫苗可获得性。
+
+**经营启示（编辑总结，非原话）：** 可复用技术平台不等于所有适应证一定成功，应允许有证据地停止项目。
+
+[创始人完整简历、故事与资料](history/civilization/founders-v2.md#bio-biontech)
+
+**为什么重要：** mRNA承载短暂的蛋白表达信息；可较快改变候选序列但仍需验证稳定性、安全、保护效果及制造。
+
+- **当时改变了什么：** 与Pfizer合作扩大COVID-19疫苗可获得性。
+- **今天留下了什么：** 疫苗/合作收入与肿瘤研发平台，不能把全部在研项目称为商业化药品。
+- **未来可能影响什么：** mRNA与其他免疫药可能改变某些治疗，失败试验和临床证据同样重要。
+
+**当前核心业务（现存企业）：** 疫苗、合作及研发平台；肿瘤领域多项候选项目。
+
+**代表产品与服务：** Comirnaty（合作）、BNT122（在研）、pumitamig（在研）。
+
+**最近核实的经营节点：** 2026 Q3 IFRS收入12.892亿欧元、净利1.845亿；2026年前9个月净亏损11.682亿欧元。 [来源](https://www.biontech.com/int/en/home/mediaroom/news/press-releases/2026/11/BioNTech-Announces-Third-Quarter-2026-Financial-Results-and-Corporate-Update.html) · [经营资料](history/civilization/current-business.md#current-biontech)
+
+[看企业图解](history/civilization/companies/biontech.svg) · [完整故事](history/civilization/companies/biontech.md) · [重量级产品](history/civilization/companies/biontech-products.md) · [员工文化](history/civilization/companies/biontech.md#culture) · [中美薪酬与晋升](history/civilization/companies/biontech.md#pay)
+
+### 49. [美敦力 Medtronic](history/civilization/companies/medtronic.md) · 1957 电池供电起搏器
+
+**英文名：** Medtronic plc　·　**成立：** 1949，美国明尼阿波利斯（历史起点）
+
+**创始人及关键人物：** Earl Bakken（电子工程师）；Palmer Hermundslie（共同创办者）；心外科医生 Walton Lillehei（早期合作）
+
+**早期故事：** 在1957 电池供电起搏器这一关键转折中，把电子设备变成能在临床安全使用的治疗工具，持续检测及控制身体功能。 起搏器技术改变特定心脏节律障碍患者的治疗选择。
+
+**经营启示（编辑总结，非原话）：** 用明确的临床问题定义工程产品，安全可靠优先于技术炫耀。
+
+[创始人完整简历、故事与资料](history/civilization/founders-v2.md#bio-medtronic)
+
+**为什么重要：** 把电子设备变成能在临床安全使用的治疗工具，持续检测及控制身体功能。
+
+- **当时改变了什么：** 起搏器技术改变特定心脏节律障碍患者的治疗选择。
+- **今天留下了什么：** 心血管、神经科学、医疗外科等医疗技术组合。
+- **未来可能影响什么：** 微型化、机器人和远程监测需以临床、安全、可靠性与监管为边界。
+
+**当前核心业务（现存企业）：** 心血管、神经科学、外科等医疗技术产品与服务（组合随拆分变化）。
+
+**代表产品与服务：** 心脏起搏器、Micra、神经调控、Hugo RAS。
+
+**最近核实的经营节点：** FY2027 Q2截至2026-10-30营收94亿美元，同比增长4.5%（报告口径）。 [来源](https://news.medtronic.com/2026-11-24-Medtronic-reports-second-quarter-fiscal-2027-results-performance-reflects-consistent-execution-across-the-portfolio) · [经营资料](history/civilization/current-business.md#current-medtronic)
+
+[看企业图解](history/civilization/companies/medtronic.svg) · [完整故事](history/civilization/companies/medtronic.md) · [重量级产品](history/civilization/companies/medtronic-products.md) · [员工文化](history/civilization/companies/medtronic.md#culture) · [中美薪酬与晋升](history/civilization/companies/medtronic.md#pay)
+
+### 50. [赛默飞 Thermo Fisher](history/civilization/companies/thermofisher.md) · 2006 科研仪器与耗材平台
+
+**英文名：** Thermo Fisher Scientific Inc.　·　**成立：** 2006，美国；Thermo Electron与Fisher Scientific合并
+
+**创始人及关键人物：** Chester G. Fisher（前身Fisher Scientific创办人）；George Hatsopoulos（Thermo Electron创办者）；2006合并领导团队
+
+**早期故事：** 在2006 科研仪器与耗材平台这一关键转折中，科研人员不仅需要理论，也需要可重复的测量、试剂、制造和服务能力。 仪器和用品平台降低实验室采购、测量与研究组织成本。
+
+**经营启示（编辑总结，非原话）：** 测量工具决定科研是否能够可靠重复；销售量不等同科学发现归属。
+
+[创始人完整简历、故事与资料](history/civilization/founders-v2.md#bio-thermofisher)
+
+**为什么重要：** 科研人员不仅需要理论，也需要可重复的测量、试剂、制造和服务能力。
+
+- **当时改变了什么：** 仪器和用品平台降低实验室采购、测量与研究组织成本。
+- **今天留下了什么：** 分析仪器、生命科学、诊断、临床/生物制药服务覆盖多个实验环节。
+- **未来可能影响什么：** 自动化实验室与AI分析可提高效率，仍需校准和独立验证。
+
+**当前核心业务（现存企业）：** 生命科学解决方案、分析仪器、专科诊断、实验室产品及生物制药服务。
+
+**代表产品与服务：** Orbitrap质谱、Applied Biosystems PCR、Fisher Scientific与Gibco产品。
+
+**最近核实的经营节点：** 2026 Q3截至2026-09-26营收121.4亿美元（+9%，有机增长6%），GAAP稀释EPS 4.64美元。 [来源](https://ir.thermofisher.com/investors/news-events/news/news-details/2026/Thermo-Fisher-Scientific-Reports-Third-Quarter-2026-Results/) · [经营资料](history/civilization/current-business.md#current-thermofisher)
+
+[看企业图解](history/civilization/companies/thermofisher.svg) · [完整故事](history/civilization/companies/thermofisher.md) · [重量级产品](history/civilization/companies/thermofisher-products.md) · [员工文化](history/civilization/companies/thermofisher.md#culture) · [中美薪酬与晋升](history/civilization/companies/thermofisher.md#pay)
 
 ## 读懂 50 家之后，试着回答三个问题
 
@@ -1399,6 +1435,8 @@
 2. 假如没有光纤，手机和云计算还能工作吗？速度、距离和成本会发生什么变化？
 
 3. 如果让 AI 帮你做一份作业，怎样判断它真的节省时间而且没有编造答案？
+
+4. 为什么要把药品、疫苗、水处理、冷链和清洁能源也纳入商业文明史？试着比较它们对生活基础条件的长期影响。
 
 ## 关键研究资料
 
@@ -1424,7 +1462,7 @@
 
 ## 完整研究档案
 
-精选首页只讲上述 50 家，不删除此前的 **235 家完整企业案例**。康宁、通快为此次新增的两个精选短章，暂不计入这 235 家完整档案。
+精选首页只讲上述 50 家，不删除此前的 **235 家完整企业案例**。康宁、通快及本轮13家新长章为精选层独立案例，暂不计入235家原档案；此前退出精选的17家仍可在档案中阅读。
 
 [完整档案](ARCHIVE.md) · [公司图鉴](companies/README.md) · [产品成长史](products/README.md) · [文化与员工发展](culture/README.md) · [中美薪酬](compensation/README.md) · [图解阅读室](visuals/README.md) · [SMART 商业练习](frameworks/README.md) · [跨企业对照](comparisons/README.md) · [原始资料及图片来源](credits.md)
 

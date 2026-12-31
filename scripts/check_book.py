@@ -318,9 +318,9 @@ for c in selected:
     if "quote" in p:
         assert all(p["quote"].get(k) for k in ("who","text","translation","note","url")), p
         assert p["quote"]["url"].startswith("https://")
-assert sum("quote" in c["people"] for c in selected)==curated["founderOverview"]["quoteCount"]==21
+assert sum("quote" in c["people"] for c in selected)==curated["founderOverview"]["quoteCount"]
 ElementTree.parse(root/curated["founderOverview"]["diagram"])
-print("PASS: 50 bilingual company and founder profiles; 21 cited remarks or statements")
+print("PASS: 50 bilingual company and founder profiles; cited remarks or statements")
 
 # Current business layer includes all 50, original source and a financial/organizational boundary.
 assert home.count("**当前核心业务（")==home.count("**最近核实的经营节点：**")==50
@@ -334,3 +334,17 @@ for c in selected:
 assert "665亿" in next(c for c in selected if c["slug"]=="05-tencent")["current"]["latest"]
 ElementTree.parse(root/curated["currentOverview"]["diagram"])
 print("PASS: all 50 current business profiles, original sources and Tencent revenue chart")
+
+# New selection: seven topics, 13 newly researched company chapters and 39 product stories.
+assert len(curated["groups"])==7 and len(curated["newCompanies"])==13
+assert len(curated["newProducts"])==39
+for c in selected:
+    if c["slug"] in curated["newCompanies"]:
+        for key in ("path","products","culture","pay"):
+            file=c[key].split("#")[0]
+            assert (root/file).is_file(),file
+for p in curated["newProducts"]:
+    ElementTree.parse(root/p["diagram"])
+    file,anchor=p["article"].split("#")
+    assert f'<a name="{anchor}"></a>' in (root/file.replace(".html",".md")).read_text()
+print("PASS: 13 researched company chapters and 39 separate product stories with diagrams")

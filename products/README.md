@@ -1,5 +1,7 @@
 # 重量级产品成长史 · 235 家公司 / 1115 项产品与业务
 
+**新版50家新增产品专题：** [13家、39个独立产品成长故事](../history/civilization/new-companies.md) · [中美薪酬与晋升](../history/civilization/new-compensation.md)。原有产品索引保留。
+
 [全书目录](../README.md) · [企业文化与员工发展](../culture/README.md) · [公司图鉴](../companies/README.md) · [生态位全景](../atlas/README.md)
 
 **从案例提炼方法：** [六种商业思维模型、235家公司对应表和SMART工作表](../frameworks/README.md)，以真实案例检验适用条件及反例。

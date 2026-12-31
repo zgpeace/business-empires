@@ -51,6 +51,13 @@ for c in selection:
     if c["products"]: check_path(c["products"].replace(".md",".html"))
 for g in data["civilization"]["groups"]: check_path(g["figure"])
 for c in selection:
+    for key in ("culture","pay"):
+        if c.get(key) and (not args.partial or c["slug"] in data["civilization"]["newCompanies"]):
+            check_path(c[key].replace(".md",".html"))
+for p in data["civilization"]["newProducts"]:
+    check_path(p["article"])
+    check_path(p["diagram"])
+for c in selection:
     assert c["current"]["source"].startswith("https://")
     check_path(c["current"]["path"].replace(".md",".html"))
 check_path(data["civilization"]["currentOverview"]["diagram"])

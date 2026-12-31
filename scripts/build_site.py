@@ -117,9 +117,11 @@ def build_data():
         for c in g["companies"]:
             if c["extra"]:
                 galleries.append(dict(title=c["name"]+" · 文明精选",src=c["diagram"],path=c["path"].replace(".md",".html"),kind="商业文明精选",slug=""))
+    for p in civilization["newProducts"]:
+        galleries.append(dict(title=p["company"]+" · "+p["name"],src=p["diagram"],path=p["article"],kind="新增精选产品",slug=p["slug"]))
     galleries.append(dict(title="商业文明技术接力",src=civilization["overview"],path="README.html",kind="商业文明精选",slug=""))
     founder= civilization["founderOverview"]
-    galleries.append(dict(title="创始人：六种创业能力路径",src=founder["diagram"],path=founder["path"].replace(".md",".html"),kind="创始人与关键人物",slug=""))
+    galleries.append(dict(title="创始人：创业能力路径",src=founder["diagram"],path=founder["path"].replace(".md",".html"),kind="创始人与关键人物",slug=""))
     current=civilization["currentOverview"]
     galleries.append(dict(title="腾讯游戏与其他业务收入结构（2026 Q3）",src=current["diagram"],path=current["path"].replace(".md",".html"),kind="企业经营数据",slug="05-tencent"))
     for lesson in civilization["lessons"]:
@@ -210,7 +212,7 @@ def article(p,out,mdset,assetset):
     quick=""
     if re.fullmatch(r"\d{2,}-[\w-]+",slug) and p.parent.name in {"cases","products","culture","compensation"}:
         quick='<div class="quicklinks">'+''.join(f'<a{" aria-current=\"page\"" if p.parent.name==folder else ""} href="{base}{folder}/{slug}.html">{label}</a>' for folder,label in (("cases","企业故事"),("products","产品成长史"),("culture","员工文化"),("compensation","薪酬与晋升")))+f'<a href="{base}index.html#timeline/{slug}">时间轴</a></div>'
-    page=f'''<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{html.escape(title)} · 图解商业帝国</title><link rel="stylesheet" href="{base}assets/styles.css?v=civilization-founders-20261231"><script src="{base}assets/theme.js?v=civilization-founders-20261231"></script><script defer src="{base}assets/article.js?v=civilization-founders-20261231"></script></head><body>{nav(base)}<main class="article-shell"><div class="article-toolbar"><a href="{base}index.html#companies">← 返回企业图鉴</a><button id="mark-read" data-path="{html.escape(rel)}">标为已读</button><a href="{REPO}{rel}">原始 Markdown ↗</a></div>{quick}<div class="article-layout"><article class="prose">{body}</article>{toc_html}</div></main><footer class="footer">图解商业帝国 · 案例与公开证据 · <a href="{base}index.html">探索全书</a></footer><dialog id="image-dialog"><button aria-label="关闭放大图">关闭</button><img alt=""></dialog></body></html>'''
+    page=f'''<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{html.escape(title)} · 图解商业帝国</title><link rel="stylesheet" href="{base}assets/styles.css?v=civilization-v2-20261231"><script src="{base}assets/theme.js?v=civilization-v2-20261231"></script><script defer src="{base}assets/article.js?v=civilization-v2-20261231"></script></head><body>{nav(base)}<main class="article-shell"><div class="article-toolbar"><a href="{base}index.html#companies">← 返回企业图鉴</a><button id="mark-read" data-path="{html.escape(rel)}">标为已读</button><a href="{REPO}{rel}">原始 Markdown ↗</a></div>{quick}<div class="article-layout"><article class="prose">{body}</article>{toc_html}</div></main><footer class="footer">图解商业帝国 · 案例与公开证据 · <a href="{base}index.html">探索全书</a></footer><dialog id="image-dialog"><button aria-label="关闭放大图">关闭</button><img alt=""></dialog></body></html>'''
     dest=out/Path(rel).with_suffix(".html")
     dest.parent.mkdir(parents=True,exist_ok=True);dest.write_text(page,encoding="utf-8")
     return rel

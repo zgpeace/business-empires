@@ -1,10 +1,10 @@
 {
   "groups": [
     {
-      "id": "foundation",
-      "title": "01 机器、能源与规模生产",
-      "description": "把体力放大，让一件商品能被千万人买到。",
-      "figure": "history/civilization/power.svg",
+      "id": "energy",
+      "title": "01 动力、电力与新能源",
+      "description": "让机器获得稳定动力，让电能走进千家万户。",
+      "figure": "history/civilization/v2-energy.svg",
       "companies": [
         {
           "slug": "60-boulton-watt",
@@ -28,7 +28,7 @@
             "lesson": "伟大发明需要商业化伙伴：技术、资本、工艺和售后缺一不可。",
             "source": "https://collection.sciencemuseumgroup.org.uk/people/ap24713/boulton-matthew",
             "source2": "https://collection.sciencemuseumgroup.org.uk/people/cp1232/boulton-watt-company",
-            "path": "history/civilization/founders-foundation.md#bio-60-boulton-watt"
+            "path": "history/civilization/founders-v2.md#bio-60-boulton-watt"
           },
           "current": {
             "status": "历史主体",
@@ -39,41 +39,9 @@
             "note": "",
             "checked": "2026-12-31",
             "path": "history/civilization/current-business.md#current-60-boulton-watt"
-          }
-        },
-        {
-          "slug": "80-arkwright",
-          "name": "阿克莱特纺纱工厂",
-          "pivot": "1771 克罗姆福德工厂",
-          "why": "让纺纱机、动力和工人集中在一个地方，像把小作坊变成一套可重复的流水系统。",
-          "past": "纱线产量提高，也带来工时、童工和劳动条件问题。",
-          "present": "工厂分工、排班、质量管理成为工业常识。",
-          "future": "机器人和智能工厂可能再次改变分工；不能以效率为由忽视员工权利。",
-          "source": "",
-          "path": "cases/80-arkwright.md",
-          "diagram": "visuals/80-arkwright.svg",
-          "products": "products/80-arkwright.md",
-          "extra": false,
-          "people": {
-            "english": "Richard Arkwright's Cromford Mill / Factory System",
-            "origin": "1771，英国克罗姆福德；历史工厂体系",
-            "founders": "理查德·阿克莱特 Richard Arkwright（1732–1792）；合作伙伴 Jedediah Strutt、Samuel Need 等",
-            "bio": "阿克莱特做过理发师、假发商，以营销和实际经营经验进入纺纱机械领域，并与机械师、投资伙伴合作。",
-            "story": "他没有满足于售卖单台纺纱机，而是把水力、机器、工人集中进工厂，形成稳定产量。工人的艰苦条件和专利争议也是这个故事的一部分。",
-            "lesson": "工作流程的重组有时比单一机器更具影响力。",
-            "source": "https://www.derwentvalleymills.org/discover/derwent-valley-mills-history/derwent-valley-mills-key-figures/key-figures-richard-arkwright-1732-92/",
-            "path": "history/civilization/founders-foundation.md#bio-80-arkwright"
           },
-          "current": {
-            "status": "历史主体",
-            "business": "机械纺纱、棉纱销售与工厂组织模式",
-            "products": "水力纺纱机、克罗姆福德工厂",
-            "latest": "原工厂体系不再按历史主体经营；遗址运营不等于原企业营收。",
-            "source": "https://www.cromfordmills.org.uk/news/have-your-say/",
-            "note": "",
-            "checked": "2026-12-31",
-            "path": "history/civilization/current-business.md#current-80-arkwright"
-          }
+          "culture": "culture/60-boulton-watt.md",
+          "pay": "compensation/60-boulton-watt.md"
         },
         {
           "slug": "56-standard-oil",
@@ -97,7 +65,7 @@
             "lesson": "降低成本与控制市场是两回事；持久的商业价值需要公平竞争规则。",
             "source": "https://rockarch.org/resources/about-the-rockefellers/john-d-rockefeller-sr/",
             "source2": "https://www.pbs.org/wgbh/americanexperience/features/rockefellers-john/",
-            "path": "history/civilization/founders-foundation.md#bio-56-standard-oil"
+            "path": "history/civilization/founders-v2.md#bio-56-standard-oil"
           },
           "current": {
             "status": "历史主体",
@@ -108,48 +76,9 @@
             "note": "",
             "checked": "2026-12-31",
             "path": "history/civilization/current-business.md#current-56-standard-oil"
-          }
-        },
-        {
-          "slug": "64-us-steel",
-          "name": "卡内基钢铁／美国钢铁",
-          "pivot": "1901 美国钢铁成立",
-          "why": "将矿石、炼钢和运输连接起来；钢像现代城市的骨架。",
-          "past": "铁路、桥梁、楼宇和机械更适合大批量建设。",
-          "present": "钢材仍是建筑、交通、电力设施的底层材料。",
-          "future": "低碳冶金和回收可减少排放，但需验证成本和能源供应。",
-          "source": "",
-          "path": "cases/64-us-steel.md",
-          "diagram": "visuals/64-us-steel.svg",
-          "products": "products/64-us-steel.md",
-          "extra": false,
-          "people": {
-            "english": "Carnegie Steel Company / United States Steel Corporation",
-            "origin": "1892 卡内基钢铁；1901 美国钢铁成立于美国",
-            "founders": "安德鲁·卡内基 Andrew Carnegie（1835–1919，前身企业）；J. P. Morgan（1837–1913）及 Elbert H. Gary（1846–1927，组建集团）",
-            "bio": "卡内基从苏格兰移民美国，少年从事纺织厂和电报工作，后进入铁路与钢铁投资。摩根是金融家，加里负责工业企业管理与合并。",
-            "story": "1901 年摩根和加里组织收购卡内基钢铁等企业组成 U.S. Steel。卡内基不是新公司的长期经营者；他的事业有规模化成就，也有劳资冲突。",
-            "lesson": "真正的工业能力不只是资本并购，还需要材料、运输、工人和管理。",
-            "source": "https://www.ussteel.com/about-us/history",
-            "path": "history/civilization/founders-foundation.md#bio-64-us-steel",
-            "quote": {
-              "who": "Andrew Carnegie｜1889《The Gospel of Wealth》",
-              "text": "The man who dies thus rich dies disgraced.",
-              "translation": "一个人若死时仍囤积本可用于公共利益的巨额财富，便是可耻的。",
-              "note": "原文讨论财富的社会责任，不代表其钢铁企业的劳动实践没有争议。",
-              "url": "https://media.carnegie.org/filer_public/ab/c9/abc9fb4b-dc86-4ce8-ae31-a983b9a326ed/ccny_essay_1889_thegospelofwealth.pdf#page=10"
-            }
           },
-          "current": {
-            "status": "现存企业",
-            "business": "向汽车、建筑、能源和制造客户销售钢材；现为日本制铁旗下企业",
-            "products": "板材、钢管、电工钢、DRI低碳炼钢",
-            "latest": "2026年10月30日新DRI工厂动工，投资约19亿美元；投资非收入。",
-            "source": "https://www.ussteel.com/media/newsroom/-/blogs/u-s-steel-breaks-ground-on-1-9-billion-arkansas-direct-reduced-iron-production-plant",
-            "note": "",
-            "checked": "2026-12-31",
-            "path": "history/civilization/current-business.md#current-64-us-steel"
-          }
+          "culture": "culture/56-standard-oil.md",
+          "pay": "compensation/56-standard-oil.md"
         },
         {
           "slug": "58-general-electric",
@@ -172,7 +101,7 @@
             "story": "电灯需要发电机、线路、设备和供电系统。1892 年通过企业合并把两条电气产业路线连接成 GE；不能简单把全部归为爱迪生一人创建。",
             "lesson": "让一项发明真正普及，往往需要一整套配套设施。",
             "source": "https://www.ge.com/history-ge",
-            "path": "history/civilization/founders-foundation.md#bio-58-general-electric"
+            "path": "history/civilization/founders-v2.md#bio-58-general-electric"
           },
           "current": {
             "status": "拆分后主体",
@@ -183,129 +112,239 @@
             "note": "",
             "checked": "2026-12-31",
             "path": "history/civilization/current-business.md#current-58-general-electric"
+          },
+          "culture": "culture/58-general-electric.md",
+          "pay": "compensation/58-general-electric.md"
+        },
+        {
+          "slug": "69-westinghouse",
+          "name": "西屋电气 / 西屋技术传承",
+          "pivot": "1886 交流电系统",
+          "why": "以变压器改变电压，让电能更高效地远距离输送并分配。",
+          "past": "交流发电输电与直流方案竞争，推进大范围电气化。",
+          "present": "现代电网仍需要发电、升降压、输电和安全调度；核电技术是当代部分传承。",
+          "future": "低碳电网需要可靠供给、储能、输配电与安全监管。",
+          "source": "https://westinghousenuclear.com/about/history",
+          "path": "cases/69-westinghouse.md",
+          "diagram": "visuals/69-westinghouse.svg",
+          "products": "products/69-westinghouse.md",
+          "culture": "culture/69-westinghouse.md",
+          "pay": "compensation/69-westinghouse.md",
+          "extra": false,
+          "people": {
+            "english": "Westinghouse Electric Corporation / Westinghouse Electric Company",
+            "origin": "1886，美国匹兹堡；历史电气集团与当代核电公司须区分",
+            "founders": "乔治·威斯汀豪斯 George Westinghouse（1846–1914）",
+            "bio": "早年机械工程、铁路空气制动器发明，后把铁路系统工程经验带进电力。",
+            "story": "早年机械工程、铁路空气制动器发明，后把铁路系统工程经验带进电力。 交流发电输电与直流方案竞争，推进大范围电气化。",
+            "lesson": "真正的系统创新需要配套网络、安全保护、设备和客户共同采用。",
+            "source": "https://westinghousenuclear.com/about/history",
+            "path": "history/civilization/founders-v2.md#bio-69-westinghouse"
+          },
+          "current": {
+            "status": "历史主体已重组；当代核电技术公司",
+            "business": "核电设备、反应堆设计、燃料和服务；并非历史电气集团整体",
+            "products": "空压制动、交流配电、AP1000（不同历史主体）",
+            "latest": "2026 Q3 Cameco披露其49%权益份额经调整EBITDA为1.43亿加元、净亏损份额0.24亿加元；不是西屋总收入。",
+            "source": "https://www.cameco.com/invest/financial-information/quarterly-reports/2026/q3",
+            "note": "财报与产品证据分别标注；不能把合作方收入当成自身收入。",
+            "checked": "2026-12-31",
+            "path": "history/civilization/current-business.md#current-69-westinghouse"
           }
         },
         {
-          "slug": "62-siemens",
-          "name": "西门子",
-          "pivot": "1847 电报；后扩张电气",
-          "why": "由远距离发送信号走向电网、铁路和工厂控制，让机器按程序协调。",
-          "past": "城市通信、电力运输及自动化基础逐步扩大。",
-          "present": "工厂用控制器、传感器和软件管理复杂产线。",
-          "future": "数字孪生（在电脑里模拟工厂）可帮助先试后造，但效果取决于数据和现场质量。",
-          "source": "",
-          "path": "cases/62-siemens.md",
-          "diagram": "visuals/62-siemens.svg",
-          "products": "products/62-siemens.md",
+          "slug": "126-catl",
+          "name": "宁德时代",
+          "pivot": "2011 动力电池产业化",
+          "why": "将锂电池从小型电子设备延伸至电动车和电网储能，用电池包和电池管理系统控制风险。",
+          "past": "电动汽车获得可量产、可充电的动力来源。",
+          "present": "电池成本、续航、安全、材料供应和回收成为能源转型的基础能力。",
+          "future": "储能、电网调节和循环利用潜力取决于成本、寿命与安全。",
+          "source": "https://www.catl.com/en/uploads/1/file/public/202505/20250512071033_9of2dqw816.pdf#page=174",
+          "path": "cases/126-catl.md",
+          "diagram": "visuals/126-catl.svg",
+          "products": "products/126-catl.md",
+          "culture": "culture/126-catl.md",
+          "pay": "compensation/126-catl.md",
           "extra": false,
           "people": {
-            "english": "Siemens AG (Telegraphen-Bauanstalt von Siemens & Halske)",
-            "origin": "1847，德国柏林",
-            "founders": "维尔纳·冯·西门子 Werner von Siemens（1816–1892）；约翰·格奥尔格·哈尔斯克 Johann Georg Halske（1814–1890）",
-            "bio": "西门子在普鲁士军队接受技术训练并研究电气；哈尔斯克是精密机械师，擅长把设计变成可靠装置。",
-            "story": "两人从指针电报切入。工程设计与精密加工结合，让通讯设备可以重复制造，后来业务延伸至电力和工业控制。",
-            "lesson": "好的工程创业是原理、制造和现场需求的交会。",
-            "source": "https://www.siemens.com/en-us/company/history-heritage/personalities/",
-            "path": "history/civilization/founders-foundation.md#bio-62-siemens",
+            "english": "Contemporary Amperex Technology Co., Limited (CATL)",
+            "origin": "2011，中国福建宁德",
+            "founders": "曾毓群 Robin Zeng；早期动力电池团队",
+            "bio": "曾毓群1999年参与创办ATL；积累消费电子锂电制造，2011年创办CATL转向动力与储能。",
+            "story": "曾毓群1999年参与创办ATL；积累消费电子锂电制造，2011年创办CATL转向动力与储能。 电动汽车获得可量产、可充电的动力来源。",
+            "lesson": "从消费类电池进入动力电池需要重新验证安全、寿命、成本和产能。",
+            "source": "https://www.catl.com/en/uploads/1/file/public/202505/20250512071033_9of2dqw816.pdf#page=174",
+            "path": "history/civilization/founders-v2.md#bio-126-catl"
+          },
+          "current": {
+            "status": "现存企业",
+            "business": "动力电池、储能电池及相关材料、回收与服务",
+            "products": "CTP电池包、磷酸铁锂/三元电池、储能系统",
+            "latest": "2026 Q3营收1652.21亿元人民币（+58.58%），归母净利润212.46亿元（+14.54%）。",
+            "source": "https://disc.static.szse.cn/disc/disk03/finalpage/2026-10-21/0b788700-eb1b-45d1-a7a9-c6e5646b386b.PDF#page=1",
+            "note": "财报与产品证据分别标注；不能把合作方收入当成自身收入。",
+            "checked": "2026-12-31",
+            "path": "history/civilization/current-business.md#current-126-catl"
+          }
+        },
+        {
+          "slug": "longi",
+          "name": "隆基绿能 LONGi",
+          "pivot": "单晶硅片规模化到光伏组件",
+          "why": "用半导体材料把阳光转为电，硅片、电池、组件、系统各环节成本决定大规模普及。",
+          "past": "单晶硅产业化与竞争推动光伏技术路线、成本和效率演进。",
+          "present": "硅片、电池、组件与光伏方案支撑发电，承担价格周期、产能及技术转型风险。",
+          "future": "光伏、储能、电网协作推动低碳电力，市场竞争和回收、用地等影响长期价值。",
+          "source": "https://www.longi.com/en/development/",
+          "path": "history/civilization/companies/longi.md",
+          "diagram": "history/civilization/companies/longi.svg",
+          "products": "history/civilization/companies/longi-products.md",
+          "culture": "history/civilization/companies/longi.md#culture",
+          "pay": "history/civilization/companies/longi.md#pay",
+          "extra": true,
+          "people": {
+            "english": "LONGi Green Energy Technology Co., Ltd.",
+            "origin": "2000，中国西安（前身西安新盟）",
+            "founders": "李振国 Li Zhenguo、钟宝申 Zhong Baoshen 等创业经营团队",
+            "bio": "李振国、钟宝申等与兰州大学物理相关学习经历和硅材料产业相连。前身从半导体硅材料起步，后押注光伏单晶硅规模化。",
+            "story": "在单晶硅片规模化到光伏组件这一关键转折中，用半导体材料把阳光转为电，硅片、电池、组件、系统各环节成本决定大规模普及。 单晶硅产业化与竞争推动光伏技术路线、成本和效率演进。",
+            "lesson": "大规模制造和技术创新不等于恒定盈利，价格周期及效率须一起看。",
+            "source": "https://www.longi.com/en/development/",
+            "path": "history/civilization/founders-v2.md#bio-longi"
+          },
+          "current": {
+            "status": "现存企业",
+            "business": "太阳能单晶硅片、电池及组件、分布式与地面电站解决方案",
+            "products": "单晶硅片、Hi-MO X10组件、HPBC背接触技术",
+            "latest": "2026 Q3营收168.19亿元人民币（-7.08%），归母净亏损10.29亿元；前三季度营收438.64亿，归母净亏损47.13亿。",
+            "source": "https://static.longi.com/LON_Gi_Third_Quarter_Report_2026_7a5c048af1.pdf#page=2",
+            "note": "财报与产品证据分别标注；不能把合作方收入当成自身收入。",
+            "checked": "2026-12-31",
+            "path": "history/civilization/current-business.md#current-longi"
+          }
+        }
+      ]
+    },
+    {
+      "id": "foundation",
+      "title": "02 制造、材料与公共基础设施",
+      "description": "把食物、材料、交通、清洁水和冷链做成可持续的系统。",
+      "figure": "history/civilization/v2-foundation.svg",
+      "companies": [
+        {
+          "slug": "80-arkwright",
+          "name": "阿克莱特纺纱工厂",
+          "pivot": "1771 克罗姆福德工厂",
+          "why": "让纺纱机、动力和工人集中在一个地方，像把小作坊变成一套可重复的流水系统。",
+          "past": "纱线产量提高，也带来工时、童工和劳动条件问题。",
+          "present": "工厂分工、排班、质量管理成为工业常识。",
+          "future": "机器人和智能工厂可能再次改变分工；不能以效率为由忽视员工权利。",
+          "source": "",
+          "path": "cases/80-arkwright.md",
+          "diagram": "visuals/80-arkwright.svg",
+          "products": "products/80-arkwright.md",
+          "extra": false,
+          "people": {
+            "english": "Richard Arkwright's Cromford Mill / Factory System",
+            "origin": "1771，英国克罗姆福德；历史工厂体系",
+            "founders": "理查德·阿克莱特 Richard Arkwright（1732–1792）；合作伙伴 Jedediah Strutt、Samuel Need 等",
+            "bio": "阿克莱特做过理发师、假发商，以营销和实际经营经验进入纺纱机械领域，并与机械师、投资伙伴合作。",
+            "story": "他没有满足于售卖单台纺纱机，而是把水力、机器、工人集中进工厂，形成稳定产量。工人的艰苦条件和专利争议也是这个故事的一部分。",
+            "lesson": "工作流程的重组有时比单一机器更具影响力。",
+            "source": "https://www.derwentvalleymills.org/discover/derwent-valley-mills-history/derwent-valley-mills-key-figures/key-figures-richard-arkwright-1732-92/",
+            "path": "history/civilization/founders-v2.md#bio-80-arkwright"
+          },
+          "current": {
+            "status": "历史主体",
+            "business": "机械纺纱、棉纱销售与工厂组织模式",
+            "products": "水力纺纱机、克罗姆福德工厂",
+            "latest": "原工厂体系不再按历史主体经营；遗址运营不等于原企业营收。",
+            "source": "https://www.cromfordmills.org.uk/news/have-your-say/",
+            "note": "",
+            "checked": "2026-12-31",
+            "path": "history/civilization/current-business.md#current-80-arkwright"
+          },
+          "culture": "culture/80-arkwright.md",
+          "pay": "compensation/80-arkwright.md"
+        },
+        {
+          "slug": "64-us-steel",
+          "name": "卡内基钢铁／美国钢铁",
+          "pivot": "1901 美国钢铁成立",
+          "why": "将矿石、炼钢和运输连接起来；钢像现代城市的骨架。",
+          "past": "铁路、桥梁、楼宇和机械更适合大批量建设。",
+          "present": "钢材仍是建筑、交通、电力设施的底层材料。",
+          "future": "低碳冶金和回收可减少排放，但需验证成本和能源供应。",
+          "source": "",
+          "path": "cases/64-us-steel.md",
+          "diagram": "visuals/64-us-steel.svg",
+          "products": "products/64-us-steel.md",
+          "extra": false,
+          "people": {
+            "english": "Carnegie Steel Company / United States Steel Corporation",
+            "origin": "1892 卡内基钢铁；1901 美国钢铁成立于美国",
+            "founders": "安德鲁·卡内基 Andrew Carnegie（1835–1919，前身企业）；J. P. Morgan（1837–1913）及 Elbert H. Gary（1846–1927，组建集团）",
+            "bio": "卡内基从苏格兰移民美国，少年从事纺织厂和电报工作，后进入铁路与钢铁投资。摩根是金融家，加里负责工业企业管理与合并。",
+            "story": "1901 年摩根和加里组织收购卡内基钢铁等企业组成 U.S. Steel。卡内基不是新公司的长期经营者；他的事业有规模化成就，也有劳资冲突。",
+            "lesson": "真正的工业能力不只是资本并购，还需要材料、运输、工人和管理。",
+            "source": "https://www.ussteel.com/about-us/history",
+            "path": "history/civilization/founders-v2.md#bio-64-us-steel",
             "quote": {
-              "who": "Werner von Siemens｜公司2003年责任报告转引",
-              "text": "I will not sell the future for a quick profit.",
-              "translation": "我不会为了快速获利而出卖未来。",
-              "note": "公司档案转引；不是逐字校验过的原始德语手稿。",
-              "url": "https://www.siemens.com/investor/pool/en/investor_relations/downloadcenter/CR-Report_2003_en.pdf#page=15"
+              "who": "Andrew Carnegie｜1889《The Gospel of Wealth》",
+              "text": "The man who dies thus rich dies disgraced.",
+              "translation": "一个人若死时仍囤积本可用于公共利益的巨额财富，便是可耻的。",
+              "note": "原文讨论财富的社会责任，不代表其钢铁企业的劳动实践没有争议。",
+              "url": "https://media.carnegie.org/filer_public/ab/c9/abc9fb4b-dc86-4ce8-ae31-a983b9a326ed/ccny_essay_1889_thegospelofwealth.pdf#page=10"
             }
           },
           "current": {
             "status": "现存企业",
-            "business": "工厂自动化、工业软件、智能基础设施、交通设备与服务；医疗业务须按集团合并口径阅读",
-            "products": "PLC、TIA Portal、NX、楼宇和电网设备、列车",
-            "latest": "2026财年第四季度集团营收237亿欧元。",
-            "source": "https://press.siemens.com/global/en/pressrelease/earnings-release-and-financial-results-q4-fy-2026",
+            "business": "向汽车、建筑、能源和制造客户销售钢材；现为日本制铁旗下企业",
+            "products": "板材、钢管、电工钢、DRI低碳炼钢",
+            "latest": "2026年10月30日新DRI工厂动工，投资约19亿美元；投资非收入。",
+            "source": "https://www.ussteel.com/media/newsroom/-/blogs/u-s-steel-breaks-ground-on-1-9-billion-arkansas-direct-reduced-iron-production-plant",
             "note": "",
             "checked": "2026-12-31",
-            "path": "history/civilization/current-business.md#current-62-siemens"
-          }
+            "path": "history/civilization/current-business.md#current-64-us-steel"
+          },
+          "culture": "culture/64-us-steel.md",
+          "pay": "compensation/64-us-steel.md"
         },
         {
-          "slug": "59-ford",
-          "name": "福特",
-          "pivot": "1913 移动装配线",
-          "why": "让汽车沿着生产线移动，工人只做一小步，而非每个人造整辆车。",
-          "past": "Model T 的规模生产降低制造成本，汽车进入更多家庭。",
-          "present": "装配线的思想进入家电、电子、食品等行业。",
-          "future": "自动化可提高产能；人的安全、技能与工作条件仍是系统的一部分。",
-          "source": "",
-          "path": "cases/59-ford.md",
-          "diagram": "visuals/59-ford.svg",
-          "products": "products/59-ford.md",
+          "slug": "70-basf",
+          "name": "巴斯夫",
+          "pivot": "1913 工业合成氨",
+          "why": "用工业化学把原料变成染料、化肥、聚合物等基础材料；以连续规模化供应服务其他产业。",
+          "past": "哈伯研究与博施工业化使合成氨走向规模生产，化肥大幅改变农业生产。",
+          "present": "材料、农业和化工供应链支撑衣食住行，也带来能耗和污染问题。",
+          "future": "绿色化学、低碳氨与材料循环要验证能耗、成本、安全及环境代价。",
+          "source": "https://www.basf.com/global/en/who-we-are/history/chronology/1865-1901/1865",
+          "path": "cases/70-basf.md",
+          "diagram": "visuals/70-basf.svg",
+          "products": "products/70-basf.md",
+          "culture": "culture/70-basf.md",
+          "pay": "compensation/70-basf.md",
           "extra": false,
           "people": {
-            "english": "Ford Motor Company",
-            "origin": "1903，美国密歇根州底特律",
-            "founders": "亨利·福特 Henry Ford（1863–1947）；亚历山大·马尔科姆森 Alexander Malcomson 等创办期投资伙伴",
-            "bio": "福特生于农场，做过机修学徒，进入爱迪生照明公司任工程师，1896 年完成 Quadricycle 四轮试验车；此前办汽车公司的尝试并不成功。",
-            "story": "他把工程实验和大众买得起汽车的需求结合，1908 年 Model T、1913 年移动装配线扩大产量。团队、工人和之前各行业的生产技术均有贡献。",
-            "lesson": "不要只造出第一台产品，还要让普通人能买得起。",
-            "source": "https://www.thehenryford.org/collections/explore/sets/detail/henry-fords-first-car",
-            "path": "history/civilization/founders-foundation.md#bio-59-ford",
-            "quote": {
-              "who": "Henry Ford｜1923年4月1日 Ford News",
-              "text": "Thinking calls for facts; facts are found by digging.",
-              "translation": "思考需要事实，事实要靠深入探究来发现。",
-              "note": "由 The Henry Ford 研究中心整理，节录。",
-              "url": "https://findingaids.thehenryford.org/xtf/data/pdf/RC_HenryFordQuotes.pdf#page=11"
-            }
+            "english": "BASF SE",
+            "origin": "1865，德国曼海姆创立，后在路德维希港生产",
+            "founders": "弗里德里希·恩格尔霍恩 Friedrich Engelhorn；August与Carl Clemm等早期合作者",
+            "bio": "恩格尔霍恩早年为金匠，经营煤气厂后看到煤焦油作为化工资源的机会。",
+            "story": "恩格尔霍恩早年为金匠，经营煤气厂后看到煤焦油作为化工资源的机会。 哈伯研究与博施工业化使合成氨走向规模生产，化肥大幅改变农业生产。",
+            "lesson": "从实验室化学到工业工厂需要反应设备、能源、工艺与环境治理。",
+            "source": "https://www.basf.com/global/en/who-we-are/history/chronology/1865-1901/1865",
+            "path": "history/civilization/founders-v2.md#bio-70-basf"
           },
           "current": {
             "status": "现存企业",
-            "business": "燃油及混动汽车（Ford Blue）、商用车与车队服务（Ford Pro）、电动车（Model e）、Ford Credit金融",
-            "products": "F-Series、Transit、Mustang、Mach-E",
-            "latest": "2026 Q3财报；2025美国F-Series销量828,832辆，不代表集团所有汽车。",
-            "source": "https://www.shareholder.ford.com/events/event-details/2026/Ford-Motor-Company-Third-Quarter-2026-Earnings/default.aspx",
-            "note": "",
+            "business": "综合化学品、材料、工业解决方案、农业解决方案等",
+            "products": "合成氨、染料、工程塑料、作物保护",
+            "latest": "2026 Q3销售163.6亿欧元（+14.2%）；调整后EBITDA 16.43亿欧元、EBIT -0.98亿欧元。",
+            "source": "https://www.basf.com/global/en/investors/basf-at-a-glance/key-financial-data",
+            "note": "财报与产品证据分别标注；不能把合作方收入当成自身收入。",
             "checked": "2026-12-31",
-            "path": "history/civilization/current-business.md#current-59-ford"
-          }
-        },
-        {
-          "slug": "67-toyota",
-          "name": "丰田",
-          "pivot": "战后 丰田生产方式",
-          "why": "尽量只在需要时生产；遇到问题让产线及时发现和处理，而不是堆满库存。",
-          "past": "在资源有限的环境下改善效率和质量，形成精益生产体系。",
-          "present": "看板、持续改善和按需求生产被全球制造和服务业学习。",
-          "future": "AI 可帮助预测故障、排程和质量，但虚假需求预测不能代替真实现场。",
-          "source": "",
-          "path": "cases/67-toyota.md",
-          "diagram": "visuals/67-toyota.svg",
-          "products": "products/67-toyota.md",
-          "extra": false,
-          "people": {
-            "english": "Toyota Motor Corporation",
-            "origin": "1937，日本；来自丰田自动织机的汽车部门",
-            "founders": "丰田喜一郎 Kiichiro Toyoda（1894–1952）；父亲丰田佐吉 Sakichi Toyoda（1867–1930，纺织机械事业奠基人）；大野耐一 Taiichi Ohno（生产体系推动者）",
-            "bio": "喜一郎在东京帝国大学学习机械工程，曾参与自动织机事业，逐步主持汽车研制；佐吉长期研究织机，后来的大野耐一等把生产原则落实到汽车工厂。",
-            "story": "当资源有限时，喜一郎主张生产与需求同步。丰田后来通过准时生产与发现异常及时处理，逐步形成精益生产方法。",
-            "lesson": "先问顾客需要什么，再决定什么时候生产多少。",
-            "source": "https://www.toyota-global.com/company/history_of_toyota/75years/data/automotive_business/production/system/change.html",
-            "path": "history/civilization/founders-foundation.md#bio-67-toyota",
-            "quote": {
-              "who": "Kiichiro Toyoda｜丰田75年史所载生产理念，引自英文译文",
-              "text": "There is no waste and there is no excess.",
-              "translation": "不要浪费，也不要过剩。",
-              "note": "是准时生产概念的一部分；不能理解为没有安全库存。",
-              "url": "https://www.toyota-global.com/company/history_of_toyota/75years/text/taking_on_the_automotive_business/chapter2/section4/item5.html"
-            }
-          },
-          "current": {
-            "status": "现存企业",
-            "business": "汽车制造销售、零部件及汽车贷款租赁；丰田、雷克萨斯与混合动力是核心",
-            "products": "Corolla、Camry、RAV4、Prius、Lexus、汽车金融",
-            "latest": "2027财年上半年（截至2026年9月30日）财报。",
-            "source": "https://global.toyota/pages/global_toyota/ir/financial-results/2027_2q_summary_en.pdf",
-            "note": "",
-            "checked": "2026-12-31",
-            "path": "history/civilization/current-business.md#current-67-toyota"
+            "path": "history/civilization/current-business.md#current-70-basf"
           }
         },
         {
@@ -329,7 +368,7 @@
             "story": "他制作抛光钢犁，减少土壤黏附带来的麻烦，并把工具由逐个定制发展为面向农民的生产。",
             "lesson": "从客户每天遇到的小痛点出发，可能诞生影响整个行业的公司。",
             "source": "https://www.deere.com/en-us/our-company/explore-john-deere/history-heritage",
-            "path": "history/civilization/founders-foundation.md#bio-82-john-deere",
+            "path": "history/civilization/founders-v2.md#bio-82-john-deere",
             "quote": {
               "who": "John Deere｜公司产品档案转引",
               "text": "I will never put my name to a product that does not have in it the best that is in me.",
@@ -347,15 +386,255 @@
             "note": "",
             "checked": "2026-12-31",
             "path": "history/civilization/current-business.md#current-82-john-deere"
+          },
+          "culture": "culture/82-john-deere.md",
+          "pay": "compensation/82-john-deere.md"
+        },
+        {
+          "slug": "59-ford",
+          "name": "福特",
+          "pivot": "1913 移动装配线",
+          "why": "让汽车沿着生产线移动，工人只做一小步，而非每个人造整辆车。",
+          "past": "Model T 的规模生产降低制造成本，汽车进入更多家庭。",
+          "present": "装配线的思想进入家电、电子、食品等行业。",
+          "future": "自动化可提高产能；人的安全、技能与工作条件仍是系统的一部分。",
+          "source": "",
+          "path": "cases/59-ford.md",
+          "diagram": "visuals/59-ford.svg",
+          "products": "products/59-ford.md",
+          "extra": false,
+          "people": {
+            "english": "Ford Motor Company",
+            "origin": "1903，美国密歇根州底特律",
+            "founders": "亨利·福特 Henry Ford（1863–1947）；亚历山大·马尔科姆森 Alexander Malcomson 等创办期投资伙伴",
+            "bio": "福特生于农场，做过机修学徒，进入爱迪生照明公司任工程师，1896 年完成 Quadricycle 四轮试验车；此前办汽车公司的尝试并不成功。",
+            "story": "他把工程实验和大众买得起汽车的需求结合，1908 年 Model T、1913 年移动装配线扩大产量。团队、工人和之前各行业的生产技术均有贡献。",
+            "lesson": "不要只造出第一台产品，还要让普通人能买得起。",
+            "source": "https://www.thehenryford.org/collections/explore/sets/detail/henry-fords-first-car",
+            "path": "history/civilization/founders-v2.md#bio-59-ford",
+            "quote": {
+              "who": "Henry Ford｜1923年4月1日 Ford News",
+              "text": "Thinking calls for facts; facts are found by digging.",
+              "translation": "思考需要事实，事实要靠深入探究来发现。",
+              "note": "由 The Henry Ford 研究中心整理，节录。",
+              "url": "https://findingaids.thehenryford.org/xtf/data/pdf/RC_HenryFordQuotes.pdf#page=11"
+            }
+          },
+          "current": {
+            "status": "现存企业",
+            "business": "燃油及混动汽车（Ford Blue）、商用车与车队服务（Ford Pro）、电动车（Model e）、Ford Credit金融",
+            "products": "F-Series、Transit、Mustang、Mach-E",
+            "latest": "2026 Q3财报；2025美国F-Series销量828,832辆，不代表集团所有汽车。",
+            "source": "https://www.shareholder.ford.com/events/event-details/2026/Ford-Motor-Company-Third-Quarter-2026-Earnings/default.aspx",
+            "note": "",
+            "checked": "2026-12-31",
+            "path": "history/civilization/current-business.md#current-59-ford"
+          },
+          "culture": "culture/59-ford.md",
+          "pay": "compensation/59-ford.md"
+        },
+        {
+          "slug": "carrier",
+          "name": "开利 Carrier",
+          "pivot": "1902 现代空气调节",
+          "why": "不是简单吹冷风，而是控制温度、湿度、空气流动，为制造、建筑和冷链提供环境。",
+          "past": "开辟现代空调工程，帮助工厂产品质量和环境稳定。",
+          "present": "住宅、商业暖通、制冷、智能控制和服务影响医院、食品及数据中心。",
+          "future": "节能设备、低环境影响制冷剂与精细热管理对电力需求至关重要。",
+          "source": "https://www.carrier.com/carrieruniversity/en/us/about-carrier/willis-carrier/",
+          "path": "history/civilization/companies/carrier.md",
+          "diagram": "history/civilization/companies/carrier.svg",
+          "products": "history/civilization/companies/carrier-products.md",
+          "culture": "history/civilization/companies/carrier.md#culture",
+          "pay": "history/civilization/companies/carrier.md#pay",
+          "extra": true,
+          "people": {
+            "english": "Carrier Global Corporation",
+            "origin": "1915，美国；现代主体2020独立上市",
+            "founders": "Willis Haviland Carrier（1876–1950，工程师）；创业合作工程团队",
+            "bio": "1901康奈尔大学工程学毕业，进入Buffalo Forge工作，1902为印刷等生产场景设计湿度控制系统；1915创建Carrier Engineering。",
+            "story": "在1902 现代空气调节这一关键转折中，不是简单吹冷风，而是控制温度、湿度、空气流动，为制造、建筑和冷链提供环境。 开辟现代空调工程，帮助工厂产品质量和环境稳定。",
+            "lesson": "一项工程技术能跨行业服务，但性能必须在实际环境测量。",
+            "source": "https://www.carrier.com/carrieruniversity/en/us/about-carrier/willis-carrier/",
+            "path": "history/civilization/founders-v2.md#bio-carrier"
+          },
+          "current": {
+            "status": "现存企业",
+            "business": "暖通空调与热泵、商业制冷、运输制冷及服务（按现集团口径）",
+            "products": "AquaEdge冷水机组、暖通控制、运输冷藏设备",
+            "latest": "2026 Q3净销售同比+12%，有机销售+15%；GAAP EPS -3.16美元，调整后0.87美元；自由现金流6.74亿美元。",
+            "source": "https://www.sec.gov/Archives/edgar/data/1783180/000178318026000035/a99-q32026earningsexhibit.htm",
+            "note": "财报与产品证据分别标注；不能把合作方收入当成自身收入。",
+            "checked": "2026-12-31",
+            "path": "history/civilization/current-business.md#current-carrier"
           }
+        },
+        {
+          "slug": "veolia",
+          "name": "威立雅 Veolia",
+          "pivot": "1853 公共供水服务",
+          "why": "城市用水不是卖一瓶水，而是原水净化、输送、污水处理与长期维护系统。",
+          "past": "供水设施参与改善城市卫生和可靠供给；公共治理、医生和工程团队共同贡献。",
+          "present": "水资源管理、污废处理和能源服务为城市与制造提供基础设施。",
+          "future": "缺水、污染治理与循环经济更重要，需要公平水价、监管、生态及技术验证。",
+          "source": "https://www.veolia.com/sites/g/files/dvc4206/files/imported-documents/2016/11/2015_Registration_Document_20160405_0.pdf#page=12",
+          "path": "history/civilization/companies/veolia.md",
+          "diagram": "history/civilization/companies/veolia.svg",
+          "products": "history/civilization/companies/veolia-products.md",
+          "culture": "history/civilization/companies/veolia.md#culture",
+          "pay": "history/civilization/companies/veolia.md#pay",
+          "extra": true,
+          "people": {
+            "english": "Veolia Environnement S.A.",
+            "origin": "1853，法国；前身Compagnie Générale des Eaux",
+            "founders": "1853法国特许供水企业的设立者与市政合作伙伴；非单人发明净水技术，创办个人资料未核实",
+            "bio": "前身通过法国帝国法令设立，1853获里昂供水特许，之后拓展其他城市；工业水处理、垃圾与能源项目逐步成为组合。",
+            "story": "在1853 公共供水服务这一关键转折中，城市用水不是卖一瓶水，而是原水净化、输送、污水处理与长期维护系统。 供水设施参与改善城市卫生和可靠供给；公共治理、医生和工程团队共同贡献。",
+            "lesson": "把基础设施按长期服务经营，水质、安全和公平可及性必须可监督。",
+            "source": "https://www.veolia.com/sites/g/files/dvc4206/files/imported-documents/2016/11/2015_Registration_Document_20160405_0.pdf#page=12",
+            "path": "history/civilization/founders-v2.md#bio-veolia"
+          },
+          "current": {
+            "status": "现存企业",
+            "business": "水务、污废处理、能源管理及工业水技术",
+            "products": "市政供排水、RO+EDI高纯水、危险废物及资源回收",
+            "latest": "2026年前9个月集团收入333.10亿欧元，同比增长2.6%（公司可比口径），EBITDA 54.04亿，利润率16.2%。",
+            "source": "https://www.veolia.com/en/our-media/press-releases/nine-months-2026-key-figures",
+            "note": "财报与产品证据分别标注；不能把合作方收入当成自身收入。",
+            "checked": "2026-12-31",
+            "path": "history/civilization/current-business.md#current-veolia"
+          }
+        },
+        {
+          "slug": "62-siemens",
+          "name": "西门子",
+          "pivot": "1847 电报；后扩张电气",
+          "why": "由远距离发送信号走向电网、铁路和工厂控制，让机器按程序协调。",
+          "past": "城市通信、电力运输及自动化基础逐步扩大。",
+          "present": "工厂用控制器、传感器和软件管理复杂产线。",
+          "future": "数字孪生（在电脑里模拟工厂）可帮助先试后造，但效果取决于数据和现场质量。",
+          "source": "",
+          "path": "cases/62-siemens.md",
+          "diagram": "visuals/62-siemens.svg",
+          "products": "products/62-siemens.md",
+          "extra": false,
+          "people": {
+            "english": "Siemens AG (Telegraphen-Bauanstalt von Siemens & Halske)",
+            "origin": "1847，德国柏林",
+            "founders": "维尔纳·冯·西门子 Werner von Siemens（1816–1892）；约翰·格奥尔格·哈尔斯克 Johann Georg Halske（1814–1890）",
+            "bio": "西门子在普鲁士军队接受技术训练并研究电气；哈尔斯克是精密机械师，擅长把设计变成可靠装置。",
+            "story": "两人从指针电报切入。工程设计与精密加工结合，让通讯设备可以重复制造，后来业务延伸至电力和工业控制。",
+            "lesson": "好的工程创业是原理、制造和现场需求的交会。",
+            "source": "https://www.siemens.com/en-us/company/history-heritage/personalities/",
+            "path": "history/civilization/founders-v2.md#bio-62-siemens",
+            "quote": {
+              "who": "Werner von Siemens｜公司2003年责任报告转引",
+              "text": "I will not sell the future for a quick profit.",
+              "translation": "我不会为了快速获利而出卖未来。",
+              "note": "公司档案转引；不是逐字校验过的原始德语手稿。",
+              "url": "https://www.siemens.com/investor/pool/en/investor_relations/downloadcenter/CR-Report_2003_en.pdf#page=15"
+            }
+          },
+          "current": {
+            "status": "现存企业",
+            "business": "工厂自动化、工业软件、智能基础设施、交通设备与服务；医疗业务须按集团合并口径阅读",
+            "products": "PLC、TIA Portal、NX、楼宇和电网设备、列车",
+            "latest": "2026财年第四季度集团营收237亿欧元。",
+            "source": "https://press.siemens.com/global/en/pressrelease/earnings-release-and-financial-results-q4-fy-2026",
+            "note": "",
+            "checked": "2026-12-31",
+            "path": "history/civilization/current-business.md#current-62-siemens"
+          },
+          "culture": "culture/62-siemens.md",
+          "pay": "compensation/62-siemens.md"
+        },
+        {
+          "slug": "84-maersk",
+          "name": "马士基",
+          "pivot": "1904 创立；后全球集装箱运输",
+          "why": "让货物装在尺寸标准的箱子里，船、港口、卡车能用同一种装卸办法；参与全球集装箱规模化。",
+          "past": "国际物流搬运环节变得更标准，货物更容易跨海运输。",
+          "present": "全球商品贸易、供应链与跨境电商依靠包括船运、铁路、公路在内的运输网络。",
+          "future": "低碳燃料和数字物流可改善追踪与排放；港口、航道、劳工和需求变化仍决定成本。",
+          "source": "",
+          "path": "cases/84-maersk.md",
+          "diagram": "visuals/84-maersk.svg",
+          "products": "products/84-maersk.md",
+          "extra": false,
+          "people": {
+            "english": "A.P. Moller – Maersk A/S",
+            "origin": "1904，丹麦斯文堡",
+            "founders": "Arnold Peter Møller（1876–1965）与父亲 Peter Mærsk Møller（1836–1927，船长）；后续 Mærsk Mc-Kinney Møller",
+            "bio": "Peter 有商船航海经验，并转向蒸汽船；A.P. Møller 在航运贸易中积累商业与经营经验，父子联手建立汽船公司。",
+            "story": "在帆船逐渐被蒸汽船替代的时代，他们选择新动力；后续几代团队将航线发展为全球运输和物流网络。",
+            "lesson": "选择可贯穿不同技术时代的能力：把货物可靠地送到目的地。",
+            "source": "https://www.maersk.com/about/our-history/explore-our-history",
+            "path": "history/civilization/founders-v2.md#bio-84-maersk",
+            "quote": {
+              "who": "A.P. Møller｜公司创始家族档案转引",
+              "text": "No loss should hit us which can be avoided with constant care.",
+              "translation": "凡是持续审慎能够避免的损失，都不应发生。",
+              "note": "公司价值观由此发展；并非所有风险都可完全消除。",
+              "url": "https://www.maersk.com/about/our-history/the-founding-family"
+            }
+          },
+          "current": {
+            "status": "现存企业",
+            "business": "船运运费、港口码头收费、仓储及端到端物流服务",
+            "products": "集装箱海运、APM Terminals、仓储、供应链管理",
+            "latest": "2026 Q3集团EBITDA 47亿美元（不是营收），EBIT 33亿美元；物流与服务收入同比+13%。",
+            "source": "https://www.maersk.com/news/articles/2026/11/05/maersk-higher-earnings-raises-full-year-guidance",
+            "note": "",
+            "checked": "2026-12-31",
+            "path": "history/civilization/current-business.md#current-84-maersk"
+          },
+          "culture": "culture/84-maersk.md",
+          "pay": "compensation/84-maersk.md"
+        },
+        {
+          "slug": "73-boeing",
+          "name": "波音",
+          "pivot": "1958 707 商用喷气机进入服务",
+          "why": "把航空工程、生产、供应商、航空公司与维修连成一个系统，使远距离飞行更普及。",
+          "past": "跨洲商务和旅行更便利，现代喷气运输发展。",
+          "present": "航空制造、维护及全球供应链仍影响大量工作与出行。",
+          "future": "节能飞机可能减少出行负担；安全、独立监管和质量优先于交付速度。",
+          "source": "",
+          "path": "cases/73-boeing.md",
+          "diagram": "visuals/73-boeing.svg",
+          "products": "products/73-boeing.md",
+          "extra": false,
+          "people": {
+            "english": "The Boeing Company",
+            "origin": "1916，美国西雅图；初名 Pacific Aero Products Co.",
+            "founders": "威廉·E·波音 William E. Boeing（1881–1956）；George Conrad Westervelt（早期飞机研发伙伴）",
+            "bio": "William Boeing 曾做木材经营，接触飞机后运用材料、商业及制造知识；Westervelt 是海军工程背景的伙伴。",
+            "story": "两人参与 B & W 飞机试制，Boeing 在1916年成立公司并开拓航空运输业务。后续商用喷气机是不同代工程团队的事业。",
+            "lesson": "飞机不靠创意就能飞；工程质量、试验、供应链和安全体系共同决定成败。",
+            "source": "https://www.boeing.com/content/dam/boeing/boeingdotcom/history-biography/pdf/william-e-boeing-biography.pdf",
+            "source2": "https://www.boeing.com/features/2026/02/how-william-boeings-foresight-kept-the-company-close-to-dc",
+            "path": "history/civilization/founders-v2.md#bio-73-boeing"
+          },
+          "current": {
+            "status": "现存企业",
+            "business": "商用客货机、国防航天项目、全球维修与备件服务",
+            "products": "737、787、777、航空航天系统、全球服务",
+            "latest": "2026 Q3商业飞机分部收入107亿美元、经营利润率-6.5%（非集团）。",
+            "source": "https://investors.boeing.com/investors/news/press-release-details/2026/Boeing-Reports-Third-Quarter-Results/",
+            "note": "",
+            "checked": "2026-12-31",
+            "path": "history/civilization/current-business.md#current-73-boeing"
+          },
+          "culture": "culture/73-boeing.md",
+          "pay": "compensation/73-boeing.md"
         }
       ]
     },
     {
       "id": "light",
-      "title": "02 激光、光纤与精密制造",
-      "description": "把光变成一把刀、一条路和一支极细的笔。",
-      "figure": "history/civilization/light.svg",
+      "title": "03 激光、光纤与精密制造",
+      "description": "光不仅能照明，还能通信、测量、加工芯片。",
+      "figure": "history/civilization/v2-light.svg",
       "companies": [
         {
           "slug": "195-hughes",
@@ -379,7 +658,7 @@
             "lesson": "允许研究者验证不成熟但可能重要的技术问题。",
             "source": "https://www.hrl.com/about/laser",
             "source2": "https://special.library.unlv.edu/ark%3A/62930/f12615",
-            "path": "history/civilization/founders-light.md#bio-195-hughes",
+            "path": "history/civilization/founders-v2.md#bio-195-hughes",
             "quote": {
               "who": "Theodore H. Maiman｜1960年7月7日纽约发布会",
               "text": "man has succeeded in achieving a goal that scientists have sought for many years.",
@@ -397,7 +676,9 @@
             "note": "",
             "checked": "2026-12-31",
             "path": "history/civilization/current-business.md#current-195-hughes"
-          }
+          },
+          "culture": "culture/195-hughes.md",
+          "pay": "compensation/195-hughes.md"
         },
         {
           "slug": "corning",
@@ -420,7 +701,7 @@
             "story": "1970 年，研究团队把光在玻璃中的损耗降到通信可用目标以下。商业玻璃企业因此参与奠定高速网络的物理基础。",
             "lesson": "持续积累材料和生产知识，才能发现原产品之外的新用途。",
             "source": "https://libguides.cmog.org/corning_incorporated/houghton",
-            "path": "history/civilization/founders-light.md#bio-corning"
+            "path": "history/civilization/founders-v2.md#bio-corning"
           },
           "current": {
             "status": "现存企业",
@@ -454,7 +735,7 @@
             "story": "1985 年企业推出自研 CO₂ 激光器，后参与 EUV 光源供应链。该成果是长期迭代及合作，而非1923年创始人发明了激光。",
             "lesson": "先理解工厂的加工问题，再选择并掌握关键工具技术。",
             "source": "https://www.trumpf.com/en_US/company/history/1923-1933/",
-            "path": "history/civilization/founders-light.md#bio-trumpf"
+            "path": "history/civilization/founders-v2.md#bio-trumpf"
           },
           "current": {
             "status": "现存企业",
@@ -465,76 +746,6 @@
             "note": "",
             "checked": "2026-12-31",
             "path": "history/civilization/current-business.md#current-trumpf"
-          }
-        },
-        {
-          "slug": "98-xerox",
-          "name": "施乐 Xerox",
-          "pivot": "1959 914 复印机；1970年代 PARC",
-          "why": "把文件复制变得快捷；其研究中心探索激光打印、图形界面和局域网络。",
-          "past": "办公室不用重新手抄每份文件，计算机和打印设备在办公环境中更紧密地连接。",
-          "present": "打印、图形化操作和以太网扩散到大量行业；这些成果并不等于施乐独自商业化全部技术。",
-          "future": "纸面减少后，数字文档和人机界面仍重要；创新要有合适的商业化组织。",
-          "source": "",
-          "path": "cases/98-xerox.md",
-          "diagram": "visuals/98-xerox.svg",
-          "products": "products/98-xerox.md",
-          "extra": false,
-          "people": {
-            "english": "Xerox Corporation (formerly The Haloid Company)",
-            "origin": "1906，美国罗切斯特；1961 更名 Xerox",
-            "founders": "George C. Seager（Haloid 1906 年前身创办人）；约瑟夫·C·威尔逊 Joseph C. Wilson（1909–1971，重塑为 Xerox 的经营者）；切斯特·卡尔森 Chester Carlson（1906–1968，静电复印发明者）",
-            "bio": "前身 Haloid 经营摄影纸，早期创办人 Seager 的个人履历尚未核实完整；Wilson 在 Rochester 和 Harvard 商学院学习，毕业后加入父亲经营的 Haloid；Carlson 受复制文件不便启发研究静电成像。",
-            "story": "卡尔森的发明需要可规模生产的设备，Haloid/Wilson 承担了技术转化风险；1959 年推出 Xerox 914，办公室复印方式发生改变。威尔逊和卡尔森都不应被称为1906年的唯一创始人。",
-            "lesson": "一项研究能否改变世界，常取决于谁愿意承受商业化试验。",
-            "source": "https://www.ebsco.com/research-starters/business-and-management/xerox-corporation/",
-            "source2": "https://www.rochester.edu/newscenter/review-sept-oct-2013-chester-carlson-haloid-xerox-electrophotography/",
-            "path": "history/civilization/founders-light.md#bio-98-xerox"
-          },
-          "current": {
-            "status": "现存企业",
-            "business": "打印设备、耗材、文档与管理打印服务，以及IT服务；包含收购Lexmark后的业务",
-            "products": "办公打印、生产型打印、Lexmark设备、数字文档服务",
-            "latest": "2026 Q3营收18.7亿美元，GAAP净亏损10.15亿美元；规模不等于盈利。",
-            "source": "https://investors.xerox.com/node/31701",
-            "note": "",
-            "checked": "2026-12-31",
-            "path": "history/civilization/current-business.md#current-98-xerox"
-          }
-        },
-        {
-          "slug": "99-canon",
-          "name": "佳能",
-          "pivot": "1930年代 相机；后布局光学设备",
-          "why": "通过镜头控制光，把画面准确记录下来；把光学知识扩展到办公和工业设备。",
-          "past": "摄影、复印与打印产品更便于企业和家庭使用。",
-          "present": "相机、精密光学、打印及半导体相关设备连接影像与制造。",
-          "future": "机器视觉和精密成像可能成为机器人、医疗与制造工具；需面对手机影像等替代品。",
-          "source": "",
-          "path": "cases/99-canon.md",
-          "diagram": "visuals/99-canon.svg",
-          "products": "products/99-canon.md",
-          "extra": false,
-          "people": {
-            "english": "Canon Inc. (Precision Optical Instruments Laboratory / Precision Optical Industry)",
-            "origin": "1933 研究所，1937 公司；日本东京",
-            "founders": "吉田五郎 Goro Yoshida、内田三郎 Saburo Uchida、前田武男 Takeo Maeda 等早期研究与创业成员；御手洗毅 Takeshi Mitarai（早期支持者、后任社长）",
-            "bio": "吉田具有相机及精密器械维修经验，内田等组织制造研究；御手洗原为医生，后参与企业经营。",
-            "story": "团队想让日本拥有高质量照相机，先从相机的机械和光学难题做起，逐步建立相机与精密光学制造能力。",
-            "lesson": "模仿不是终点，掌握精密制造和可靠性才是关键。",
-            "source": "https://global.canon/en/corporate/history/01.html",
-            "source2": "https://global.canon/en/c-museum/history/story02.html",
-            "path": "history/civilization/founders-light.md#bio-99-canon"
-          },
-          "current": {
-            "status": "现存企业",
-            "business": "打印、影像、医疗设备、工业设备等，不只是卖相机",
-            "products": "EOS、打印机、彩印系统、医疗影像、光刻设备",
-            "latest": "2026前九月净销售3.433357万亿日元；营业利润3276.86亿日元。",
-            "source": "https://global.canon/en/ir/results/2026/rslt2026q3e.pdf#page=2",
-            "note": "",
-            "checked": "2026-12-31",
-            "path": "history/civilization/current-business.md#current-99-canon"
           }
         },
         {
@@ -558,7 +769,7 @@
             "story": "从条件艰苦的棚屋开始，团队把光刻研究转为设备，在晶圆厂客户与供应商反馈中改进。之后的 EUV 又需要光源、精密镜片和控制系统伙伴。",
             "lesson": "复杂技术靠产业共同体，不靠单一英雄。",
             "source": "https://www.asml.com/en/company/stories/2024/asml-founding-story",
-            "path": "history/civilization/founders-light.md#bio-92-asml"
+            "path": "history/civilization/founders-v2.md#bio-92-asml"
           },
           "current": {
             "status": "现存企业",
@@ -569,15 +780,17 @@
             "note": "",
             "checked": "2026-12-31",
             "path": "history/civilization/current-business.md#current-92-asml"
-          }
+          },
+          "culture": "culture/92-asml.md",
+          "pay": "compensation/92-asml.md"
         }
       ]
     },
     {
       "id": "compute",
-      "title": "03 电脑与集成电路",
-      "description": "让大机器缩到芯片，让每个人都能用计算机。",
-      "figure": "history/civilization/compute.svg",
+      "title": "04 电脑与集成电路",
+      "description": "从电子元件到芯片、操作系统和个人电脑。",
+      "figure": "history/civilization/v2-compute.svg",
       "companies": [
         {
           "slug": "57-bell-system",
@@ -601,7 +814,7 @@
             "lesson": "通信网络不仅需要研究，还需要覆盖、标准和长期维护。",
             "source": "https://about.att.com/innovation/intellectualproperty/ip_brands/ip_history.html",
             "source2": "https://www.computerhistory.org/siliconengine/timeline/",
-            "path": "history/civilization/founders-compute.md#bio-57-bell-system"
+            "path": "history/civilization/founders-v2.md#bio-57-bell-system"
           },
           "current": {
             "status": "历史主体",
@@ -612,7 +825,9 @@
             "note": "",
             "checked": "2026-12-31",
             "path": "history/civilization/current-business.md#current-57-bell-system"
-          }
+          },
+          "culture": "culture/57-bell-system.md",
+          "pay": "compensation/57-bell-system.md"
         },
         {
           "slug": "95-texas-instruments",
@@ -636,7 +851,7 @@
             "lesson": "让既有技术能力迁移到更大、更新的问题。",
             "source": "https://www.tshaonline.org/handbook/entries/texas-instruments",
             "source2": "https://www.ti.com/en-us/about-ti",
-            "path": "history/civilization/founders-compute.md#bio-95-texas-instruments"
+            "path": "history/civilization/founders-v2.md#bio-95-texas-instruments"
           },
           "current": {
             "status": "现存企业",
@@ -647,7 +862,9 @@
             "note": "",
             "checked": "2026-12-31",
             "path": "history/civilization/current-business.md#current-95-texas-instruments"
-          }
+          },
+          "culture": "culture/95-texas-instruments.md",
+          "pay": "compensation/95-texas-instruments.md"
         },
         {
           "slug": "96-fairchild",
@@ -670,7 +887,7 @@
             "story": "1957 年八人离开原实验室，获 Fairchild Camera and Instrument 支持成立新公司。许多技术人才和企业后来从此扩散，成为硅谷创业史的重要一页。",
             "lesson": "人才流动和知识传承可能比一家公司存续更有长期价值。",
             "source": "https://computerhistory.org/stories/spinoff-fairchild/",
-            "path": "history/civilization/founders-compute.md#bio-96-fairchild",
+            "path": "history/civilization/founders-v2.md#bio-96-fairchild",
             "quote": {
               "who": "Gordon Moore｜计算机历史博物馆转引",
               "text": "Everytime we came up with a new idea, we spawned two or three companies trying to exploit it.",
@@ -688,7 +905,9 @@
             "note": "",
             "checked": "2026-12-31",
             "path": "history/civilization/current-business.md#current-96-fairchild"
-          }
+          },
+          "culture": "culture/96-fairchild.md",
+          "pay": "compensation/96-fairchild.md"
         },
         {
           "slug": "66-ibm",
@@ -711,7 +930,7 @@
             "story": "CTR 的前身已有制表机、称重和时间记录设备；Watson 推动业务整合与品牌形成。1964 年 System/360 是后续团队与领导者完成的重大转型。",
             "lesson": "兼容平台让客户能在保留软件投资的同时升级设备。",
             "source": "https://www.ibm.com/history/ctr-and-ibm",
-            "path": "history/civilization/founders-compute.md#bio-66-ibm",
+            "path": "history/civilization/founders-v2.md#bio-66-ibm",
             "quote": {
               "who": "Thomas J. Watson Sr.｜IBM官方历史中的口号",
               "text": "THINK",
@@ -729,7 +948,9 @@
             "note": "",
             "checked": "2026-12-31",
             "path": "history/civilization/current-business.md#current-66-ibm"
-          }
+          },
+          "culture": "culture/66-ibm.md",
+          "pay": "compensation/66-ibm.md"
         },
         {
           "slug": "08-intel",
@@ -752,7 +973,7 @@
             "story": "两人离开仙童创办 Intel，先做存储器，再逐步发展微处理器；面对竞争退出部分存储器业务并重新配置资源。",
             "lesson": "技术公司不能只凭历史领先；需要在市场变化时重新选择重点。",
             "source": "https://www.intel.com/content/www/us/en/history/virtual-vault/articles/intels-founding.html",
-            "path": "history/civilization/founders-compute.md#bio-08-intel",
+            "path": "history/civilization/founders-v2.md#bio-08-intel",
             "quote": {
               "who": "Gordon Moore｜1965年文章《Cramming more components onto integrated circuits》",
               "text": "The advantages of integration will bring about a proliferation of electronics, pushing this science into many new areas.",
@@ -770,41 +991,9 @@
             "note": "",
             "checked": "2026-12-31",
             "path": "history/civilization/current-business.md#current-08-intel"
-          }
-        },
-        {
-          "slug": "55-amd",
-          "name": "超威半导体 AMD",
-          "pivot": "2003 AMD64；2017 Ryzen",
-          "why": "提供兼容原有软件的替代处理器，在相同计算任务下用性能、价格与能耗竞争。",
-          "past": "推动 x86 进入 64 位应用，客户有更多供应选择。",
-          "present": "CPU、GPU 与数据中心产品提高计算平台竞争程度。",
-          "future": "异构计算（不同芯片分工）与开放软件可能增加选择，关键仍是应用兼容性和实际性能。",
-          "source": "",
-          "path": "cases/55-amd.md",
-          "diagram": "visuals/55-amd.svg",
-          "products": "products/55-amd.md",
-          "extra": false,
-          "people": {
-            "english": "Advanced Micro Devices, Inc. (AMD)",
-            "origin": "1969，美国加州",
-            "founders": "杰里·桑德斯 Jerry Sanders III（1936–）；与七位曾在 Fairchild 等半导体组织工作的创业伙伴",
-            "bio": "Sanders 学习电气工程，曾在半导体行业担任销售与市场相关职位，带领团队建立替代芯片供应能力。",
-            "story": "AMD 从提供和改进其他通用器件出发，逐步转向处理器设计；创办者的市场经验与工程团队协作，帮助公司在强对手占据的市场中竞争。",
-            "lesson": "从兼容客户已有工具开始，也能用质量、效率和价格逐步建立竞争。",
-            "source": "https://www.amd.com/en/blogs/2024/amd-55th-anniversary-special-relive-history-with-.html",
-            "path": "history/civilization/founders-compute.md#bio-55-amd"
           },
-          "current": {
-            "status": "现存企业",
-            "business": "数据中心CPU及AI加速器、客户端和游戏芯片、嵌入式产品",
-            "products": "EPYC、Instinct、Ryzen、Radeon、FPGA",
-            "latest": "2026 Q3财报，AI加速器不是唯一收入；游戏主机半定制芯片仍有业务。",
-            "source": "https://ir.amd.com/news-events/press-releases/detail/1303/amd-reports-third-quarter-2026-financial-results",
-            "note": "",
-            "checked": "2026-12-31",
-            "path": "history/civilization/current-business.md#current-55-amd"
-          }
+          "culture": "culture/08-intel.md",
+          "pay": "compensation/08-intel.md"
         },
         {
           "slug": "102-arm",
@@ -827,7 +1016,7 @@
             "story": "不是自己生产完所有芯片，而是把低功耗处理器设计授权给众多客户。合资企业与早期技术发明者应分别描述。",
             "lesson": "有时出售设计和标准，比出售每颗成品更能扩大生态。",
             "source": "https://newsroom.arm.com/blog/arm-official-history",
-            "path": "history/civilization/founders-compute.md#bio-102-arm"
+            "path": "history/civilization/founders-v2.md#bio-102-arm"
           },
           "current": {
             "status": "现存企业",
@@ -838,7 +1027,9 @@
             "note": "",
             "checked": "2026-12-31",
             "path": "history/civilization/current-business.md#current-102-arm"
-          }
+          },
+          "culture": "culture/102-arm.md",
+          "pay": "compensation/102-arm.md"
         },
         {
           "slug": "93-tsmc",
@@ -861,7 +1052,7 @@
             "story": "他看见芯片公司有设计能力却缺少昂贵工厂，于是创建专注替别人制造的晶圆代工体系。",
             "lesson": "把产业链中高成本的共通能力做成服务，能让更多人参与创新。",
             "source": "https://computerhistory.org/profile/morris-chang-honorary-council/",
-            "path": "history/civilization/founders-compute.md#bio-93-tsmc"
+            "path": "history/civilization/founders-v2.md#bio-93-tsmc"
           },
           "current": {
             "status": "现存企业",
@@ -872,7 +1063,9 @@
             "note": "",
             "checked": "2026-12-31",
             "path": "history/civilization/current-business.md#current-93-tsmc"
-          }
+          },
+          "culture": "culture/93-tsmc.md",
+          "pay": "compensation/93-tsmc.md"
         },
         {
           "slug": "94-samsung",
@@ -895,7 +1088,7 @@
             "story": "1968 年推动电子企业筹建，1969 年三星电子成立；从家电制造逐步投入半导体、存储器及显示技术。",
             "lesson": "长期制造能力需要产业投资、人才培养和反复验证。",
             "source": "https://news.samsung.com/global/the-history-of-samsung-electronics-1-paving-a-new-path-19681970",
-            "path": "history/civilization/founders-compute.md#bio-94-samsung"
+            "path": "history/civilization/founders-v2.md#bio-94-samsung"
           },
           "current": {
             "status": "现存企业",
@@ -906,7 +1099,9 @@
             "note": "",
             "checked": "2026-12-31",
             "path": "history/civilization/current-business.md#current-94-samsung"
-          }
+          },
+          "culture": "culture/94-samsung.md",
+          "pay": "compensation/94-samsung.md"
         },
         {
           "slug": "03-apple",
@@ -930,7 +1125,7 @@
             "lesson": "组合技术与设计，才能让复杂工具变得易用。",
             "source": "https://news.stanford.edu/stories/2005/06/youve-got-find-love-jobs-says",
             "source2": "https://www.apple.com/newsroom/",
-            "path": "history/civilization/founders-compute.md#bio-03-apple",
+            "path": "history/civilization/founders-v2.md#bio-03-apple",
             "quote": {
               "who": "Steve Jobs｜2005年斯坦福大学毕业演讲，转述《Whole Earth Catalog》",
               "text": "Stay hungry. Stay foolish.",
@@ -948,7 +1143,9 @@
             "note": "",
             "checked": "2026-12-31",
             "path": "history/civilization/current-business.md#current-03-apple"
-          }
+          },
+          "culture": "culture/03-apple.md",
+          "pay": "compensation/03-apple.md"
         },
         {
           "slug": "10-microsoft",
@@ -971,7 +1168,7 @@
             "story": "1975 年看到 Altair 微型计算机机会，两人开发 BASIC 解释器；他们判断电脑越普及，软件越有独立市场。",
             "lesson": "不要只看硬件销量，还要看用户要在机器上完成什么。",
             "source": "https://news.microsoft.com/about/",
-            "path": "history/civilization/founders-compute.md#bio-10-microsoft",
+            "path": "history/civilization/founders-v2.md#bio-10-microsoft",
             "quote": {
               "who": "Bill Gates｜2013年微软研究峰会回顾1975年的口号",
               "text": "a computer on every desk in every home",
@@ -989,49 +1186,17 @@
             "note": "",
             "checked": "2026-12-31",
             "path": "history/civilization/current-business.md#current-10-microsoft"
-          }
-        },
-        {
-          "slug": "103-qualcomm",
-          "name": "高通",
-          "pivot": "1990年代 CDMA；后移动芯片",
-          "why": "把无线通信的研究、标准、专利与芯片组合起来，让手机能接入移动网络。",
-          "past": "移动语音和数据业务扩张，更多厂商可以采用成熟方案。",
-          "present": "智能手机的通信芯片、移动处理器及其相关专利生态广泛应用。",
-          "future": "下一代网络、汽车和端侧 AI 可能拓展用法；标准公平性、芯片竞争与能耗是约束。",
-          "source": "",
-          "path": "cases/103-qualcomm.md",
-          "diagram": "visuals/103-qualcomm.svg",
-          "products": "products/103-qualcomm.md",
-          "extra": false,
-          "people": {
-            "english": "Qualcomm Incorporated",
-            "origin": "1985，美国加州圣迭戈",
-            "founders": "Irwin M. Jacobs、Andrew J. Viterbi、Harvey White、Franklin Antonio、Adelia Coffman、Andrew Cohen、Klein Gilhousen 等七位前 Linkabit 同事",
-            "bio": "Jacobs 和 Viterbi 都有通信工程研究背景，曾共同创办 Linkabit；其他伙伴负责硬件、软件与经营。",
-            "story": "七人希望把通信技术转为产品，选择具有技术不确定性的 CDMA 路线，经过研发、测试、标准及商业合作扩大应用。",
-            "lesson": "面对标准之争，要用可验证的技术性能与生态合作证明选择。",
-            "source": "https://www.qualcomm.com/company",
-            "path": "history/civilization/founders-compute.md#bio-103-qualcomm"
           },
-          "current": {
-            "status": "现存企业",
-            "business": "QCT芯片与QTL专利授权两条收费路径；覆盖手机、汽车及物联网",
-            "products": "Snapdragon、调制解调器、汽车数字平台、无线专利授权",
-            "latest": "FY2026合并营收431.20亿美元。",
-            "source": "https://s204.q4cdn.com/645488518/files/content_files/QCOM-09-27-26-10-K_Final-v2-IR.pdf#page=57",
-            "note": "",
-            "checked": "2026-12-31",
-            "path": "history/civilization/current-business.md#current-103-qualcomm"
-          }
+          "culture": "culture/10-microsoft.md",
+          "pay": "compensation/10-microsoft.md"
         }
       ]
     },
     {
       "id": "network",
-      "title": "04 互联网、移动通信与数字交易",
-      "description": "让电脑彼此交流，让信息和交易跨越距离。",
-      "figure": "history/civilization/network.svg",
+      "title": "05 互联网、通信与数字交易",
+      "description": "信息、商品、钱和服务跨越距离。",
+      "figure": "history/civilization/v2-network.svg",
       "companies": [
         {
           "slug": "115-cisco",
@@ -1054,7 +1219,7 @@
             "story": "校园里不同计算机网络难以交流。他们研究互联技术并成立公司；早期路由技术源自团队和大学合作环境，并非与知识产权历史无关。",
             "lesson": "先解决身边真实的互操作问题，再把它做成通用产品。",
             "source": "https://heritage.cisco.com/1984_roots/",
-            "path": "history/civilization/founders-network.md#bio-115-cisco"
+            "path": "history/civilization/founders-v2.md#bio-115-cisco"
           },
           "current": {
             "status": "现存企业",
@@ -1065,7 +1230,9 @@
             "note": "",
             "checked": "2026-12-31",
             "path": "history/civilization/current-business.md#current-115-cisco"
-          }
+          },
+          "culture": "culture/115-cisco.md",
+          "pay": "compensation/115-cisco.md"
         },
         {
           "slug": "113-huawei",
@@ -1088,7 +1255,7 @@
             "story": "企业从通信设备贸易与代理起步，逐步通过研发交换、传输及无线设备建立自有技术能力。",
             "lesson": "做研发要承受长期投入；独立技术、客户信任与合规都重要。",
             "source": "https://www.huawei.com/en/executives/board-of-directors/ren-zhengfei",
-            "path": "history/civilization/founders-network.md#bio-113-huawei"
+            "path": "history/civilization/founders-v2.md#bio-113-huawei"
           },
           "current": {
             "status": "现存企业",
@@ -1099,41 +1266,9 @@
             "note": "最新核实的官方完整分部年报；2026上半年公开融资资料报道见原案例，勿当年报。",
             "checked": "2026-12-31",
             "path": "history/civilization/current-business.md#current-113-huawei"
-          }
-        },
-        {
-          "slug": "110-nokia",
-          "name": "诺基亚",
-          "pivot": "1990年代 GSM；后网络设备",
-          "why": "把移动电话从少数人的昂贵设备变成大众产品，并参与移动网络标准与设备供应。",
-          "past": "电话可以随人移动，短信和移动通信进入日常生活。",
-          "present": "传统手机业务已发生出售和授权等变化，现有公司侧重网络技术。",
-          "future": "工业网络和下一代通信可能延续贡献；不能把历史手机销量当作现公司业务规模。",
-          "source": "",
-          "path": "cases/110-nokia.md",
-          "diagram": "visuals/110-nokia.svg",
-          "products": "products/110-nokia.md",
-          "extra": false,
-          "people": {
-            "english": "Nokia Corporation (Nokia Oyj)",
-            "origin": "1865 纸浆厂起点；1871 Nokia 公司；芬兰",
-            "founders": "弗雷德里克·伊德斯塔姆 Fredrik Idestam（1838–1916）；列奥·梅凯林 Leo Mechelin（1839–1914，早期合伙经营者）",
-            "bio": "Idestam 是采矿工程背景的企业家，Mechelin 具有法律、政治和商业经验；1967 年合并和后来的电信转型由其他团队完成。",
-            "story": "纸浆、橡胶和电缆事业逐渐整合。后来手机与电信网络发展，让一个传统制造集团参与移动通信历史。",
-            "lesson": "企业可以更新业务，但不能把既有品牌优势误当成新技术能力。",
-            "source": "https://www.nokia.com/sites/default/files/2021-03/Nokia_Annual_Report_2020_English.pdf",
-            "path": "history/civilization/founders-network.md#bio-110-nokia"
           },
-          "current": {
-            "status": "现存企业",
-            "business": "通信网络基础设施、移动网络技术与设备、专利授权；不再是昔日手机零售巨头",
-            "products": "光网络、IP路由、5G无线网络、专利许可",
-            "latest": "2026 Q3净销售51.54亿欧元，上年同期47亿欧元。",
-            "source": "https://www.nokia.com/newsroom/nokia-corporation-interim-report-for-q3-2026/",
-            "note": "",
-            "checked": "2026-12-31",
-            "path": "history/civilization/current-business.md#current-110-nokia"
-          }
+          "culture": "culture/113-huawei.md",
+          "pay": "compensation/113-huawei.md"
         },
         {
           "slug": "02-google",
@@ -1156,7 +1291,7 @@
             "story": "网页数量迅速增长，传统目录难以追上。两人用链接关系辅助判断相关性，逐步创建能处理大量网页搜索的公司。",
             "lesson": "优先让用户找到更有价值的信息，而不仅是让页面好看。",
             "source": "https://about.google/company-info/our-story/",
-            "path": "history/civilization/founders-network.md#bio-02-google",
+            "path": "history/civilization/founders-v2.md#bio-02-google",
             "quote": {
               "who": "Larry Page、Sergey Brin｜2004年上市创始人信",
               "text": "Google is not a conventional company.",
@@ -1174,7 +1309,9 @@
             "note": "",
             "checked": "2026-12-31",
             "path": "history/civilization/current-business.md#current-02-google"
-          }
+          },
+          "culture": "culture/02-google.md",
+          "pay": "compensation/02-google.md"
         },
         {
           "slug": "01-amazon",
@@ -1197,7 +1334,7 @@
             "story": "贝索斯从网上书店切入，将仓储、支付和物流能力扩展为电商平台；AWS 又把软件公司共同需要的存储与计算基础设施做成服务。",
             "lesson": "从顾客需求倒推能力，长期投资，但必须用可验证成果复盘。",
             "source": "https://www.aboutamazon.com/news/company-news/amazons-original-1997-letter-to-shareholders",
-            "path": "history/civilization/founders-network.md#bio-01-amazon",
+            "path": "history/civilization/founders-v2.md#bio-01-amazon",
             "quote": {
               "who": "Jeff Bezos｜1997年致股东信小标题",
               "text": "It’s All About the Long Term",
@@ -1215,89 +1352,9 @@
             "note": "",
             "checked": "2026-12-31",
             "path": "history/civilization/current-business.md#current-01-amazon"
-          }
-        },
-        {
-          "slug": "04-facebook",
-          "name": "Meta／Facebook",
-          "pivot": "2004 社交网络；后移动端",
-          "why": "从网页目录变成“人与人”的关系网，朋友和创作者自己生产内容。",
-          "past": "跨距离的人际联系、传播和广告方式迅速变化。",
-          "present": "社交媒体、即时通信与推荐系统成为内容分发基础。",
-          "future": "开源权重模型、协作工具和新终端可改变互动；推荐偏差、青少年保护、隐私不可忽视。",
-          "source": "",
-          "path": "cases/04-facebook.md",
-          "diagram": "visuals/04-facebook.svg",
-          "products": "products/04-facebook.md",
-          "extra": false,
-          "people": {
-            "english": "Meta Platforms, Inc. (formerly Facebook, Inc.)",
-            "origin": "2004，美国马萨诸塞州剑桥",
-            "founders": "马克·扎克伯格 Mark Zuckerberg（1984–）、Eduardo Saverin、Dustin Moskovitz、Chris Hughes、Andrew McCollum（早期共同创办团队）",
-            "bio": "Zuckerberg 在哈佛学习计算机科学和心理学相关课程；共同创办者承担早期财务、工程、设计及传播工作。",
-            "story": "从学生身份网络切入，产品扩展到更多学校和公众。社交关系形成内容分发网络，但也产生隐私、治理和内容安全挑战。",
-            "lesson": "网络效应不只产生增长，也放大治理责任。",
-            "source": "https://www.sec.gov/Archives/edgar/data/1326801/000119312512208192/d287954ds1a.htm",
-            "path": "history/civilization/founders-network.md#bio-04-facebook",
-            "quote": {
-              "who": "Mark Zuckerberg｜2012年上市文件中的创始人信",
-              "text": "to make the world more open and connected",
-              "translation": "让世界更加开放、更加互联。",
-              "note": "创立时社会使命的节录；不等于隐私或内容管理已经解决。",
-              "url": "https://www.sec.gov/Archives/edgar/data/1326801/000119312512208192/d287954ds1a.htm"
-            }
           },
-          "current": {
-            "status": "现存企业",
-            "business": "Family of Apps主要依靠广告，另有其他服务收入；Reality Labs做虚拟/增强现实硬件与软件",
-            "products": "Facebook、Instagram、WhatsApp、Messenger、Meta Ads、Quest",
-            "latest": "2026 Q3总收入646.01亿美元；广告630.61亿约97.6%；Reality Labs营收4.43亿、营业亏损41.29亿。",
-            "source": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Third-Quarter-2026-Results/",
-            "note": "",
-            "checked": "2026-12-31",
-            "path": "history/civilization/current-business.md#current-04-facebook"
-          }
-        },
-        {
-          "slug": "07-alibaba",
-          "name": "阿里巴巴",
-          "pivot": "1999 B2B；2003 淘宝",
-          "why": "让买卖双方在网上相遇，用担保交易等配套减少对陌生商家不放心的问题。",
-          "past": "中小商家可以接触远方客户，消费者获得更多线上商品选择。",
-          "present": "电商、云计算和相关数字支付生态与零售供应链深度连接。",
-          "future": "AI 工具可帮助商家服务客户、管理库存；平台规则、商户成本和竞争决定长期价值。",
-          "source": "",
-          "path": "cases/07-alibaba.md",
-          "diagram": "visuals/07-alibaba.svg",
-          "products": "products/07-alibaba.md",
-          "extra": false,
-          "people": {
-            "english": "Alibaba Group Holding Limited",
-            "origin": "1999，中国杭州",
-            "founders": "马云 Jack Ma（1964–）领衔的18位创始人，包含蔡崇信 Joe Tsai 等",
-            "bio": "马云毕业于杭州师范学院，曾任英语教师并探索互联网创业；蔡崇信受过法律训练，曾在投资行业任职，参与组织和资本建设。",
-            "story": "创始团队在杭州创办 B2B 网络，把中小企业能发布商品、获得询盘的问题做成平台；再通过电商、信任机制和生态服务扩大。",
-            "lesson": "让原本难以接触客户的小商家有更低成本的商业入口。",
-            "source": "https://home.alibabagroup.com/en-US/about-alibaba",
-            "path": "history/civilization/founders-network.md#bio-07-alibaba",
-            "quote": {
-              "who": "阿里巴巴集团｜公开价值观（企业原文，非个人名言）",
-              "text": "Customers first, employees second, shareholders third",
-              "translation": "客户第一，员工第二，股东第三。",
-              "note": "企业公开价值观，不能仅凭此归为马云的逐字原话。",
-              "url": "https://home.alibabagroup.com/en-US/about-alibaba"
-            }
-          },
-          "current": {
-            "status": "现存企业",
-            "business": "2026年调整分部：电商集团（国内电商、即时零售、国际电商、全球批发）、AI云与计算、AI实验室与应用、其他",
-            "products": "淘宝、天猫、速卖通、1688、淘宝闪购、阿里云、通义、平头哥；蚂蚁非合并业务",
-            "latest": "截至2026年9月30日半年合并收入5404.72亿元；电商集团4030.99亿、AI云计算1094.10亿（含分部内口径，合并抵销）。",
-            "source": "https://www.sec.gov/Archives/edgar/data/1577552/000110465926133074/tm2630976d1_ex99-1.pdf#page=6",
-            "note": "",
-            "checked": "2026-12-31",
-            "path": "history/civilization/current-business.md#current-07-alibaba"
-          }
+          "culture": "culture/01-amazon.md",
+          "pay": "compensation/01-amazon.md"
         },
         {
           "slug": "05-tencent",
@@ -1321,7 +1378,7 @@
             "lesson": "先打通真实沟通需求，再谨慎扩展交易和服务。",
             "source": "https://www.tencent.com/en-us/articles/80153.html",
             "source2": "https://www.tencent.com/zh-cn/team/ma-huateng-pony-ma/",
-            "path": "history/civilization/founders-network.md#bio-05-tencent"
+            "path": "history/civilization/founders-v2.md#bio-05-tencent"
           },
           "current": {
             "status": "现存企业",
@@ -1332,7 +1389,9 @@
             "note": "游戏与社交网络同属增值服务；不得与增值服务合计重复相加。",
             "checked": "2026-12-31",
             "path": "history/civilization/current-business.md#current-05-tencent"
-          }
+          },
+          "culture": "culture/05-tencent.md",
+          "pay": "compensation/05-tencent.md"
         },
         {
           "slug": "137-visa",
@@ -1355,7 +1414,7 @@
             "story": "单家银行信用卡无法自动成为多银行网络，Hock 推动以规则协调多家发行及收单银行；Visa 通常并不自己向所有用户放贷。",
             "lesson": "一套各方都愿意遵守的交易规则，也可以成为长期商业基础。",
             "source": "https://www.deewhock.com/biography",
-            "path": "history/civilization/founders-network.md#bio-137-visa"
+            "path": "history/civilization/founders-v2.md#bio-137-visa"
           },
           "current": {
             "status": "现存企业",
@@ -1366,49 +1425,53 @@
             "note": "",
             "checked": "2026-12-31",
             "path": "history/civilization/current-business.md#current-137-visa"
-          }
+          },
+          "culture": "culture/137-visa.md",
+          "pay": "compensation/137-visa.md"
         },
         {
-          "slug": "18-netflix",
-          "name": "Netflix",
-          "pivot": "1997 DVD 租赁；2007 流媒体",
-          "why": "用数据和互联网把电影从邮寄光盘变成点开就看，并逐步投资原创内容。",
-          "past": "观众不必到店租碟或等待固定播出时间。",
-          "present": "改变影视发行、订阅收费和内容投资方式，但未发明互联网视频。",
-          "future": "个性化与互动内容可能扩展体验；创作多样性、版权与订阅经济性是约束。",
-          "source": "",
-          "path": "cases/18-netflix.md",
-          "diagram": "visuals/18-netflix.svg",
-          "products": "products/18-netflix.md",
+          "slug": "78-jpmorgan",
+          "name": "摩根大通",
+          "pivot": "2000 现代金融集团合并",
+          "why": "储蓄、信贷、支付与承销把分散的资金转化为持续商业投资，同时管理信用与流动性风险。",
+          "past": "大型工业项目通过金融机构获得资本；金融危机揭示过度杠杆和集中风险。",
+          "present": "全球企业、居民及机构依赖信贷、结算、资本市场和风险管理。",
+          "future": "数字支付、实时风险和AI可能改变服务效率，仍需稳健监管与信任。",
+          "source": "https://www.jpmorganchase.com/about/our-history",
+          "path": "cases/78-jpmorgan.md",
+          "diagram": "visuals/78-jpmorgan.svg",
+          "products": "products/78-jpmorgan.md",
+          "culture": "culture/78-jpmorgan.md",
+          "pay": "compensation/78-jpmorgan.md",
           "extra": false,
           "people": {
-            "english": "Netflix, Inc.",
-            "origin": "1997，美国加州",
-            "founders": "里德·哈斯廷斯 Reed Hastings（1960–）；马克·伦道夫 Marc Randolph（1958–）",
-            "bio": "Hastings 学数学及计算机、创办过 Pure Software；Randolph 有直销、产品与市场经营经验，担任早期 CEO。",
-            "story": "两人按公司历史记载尝试把 DVD 用邮寄方式寄给自己，验证运输可行，再发展订阅租赁。后来推出流媒体，将客户需求从租碟转成观看。",
-            "lesson": "小规模、低成本实验能帮助检验大胆的产品假设。",
-            "source": "https://about.netflix.com/en/leadership",
-            "path": "history/civilization/founders-network.md#bio-18-netflix"
+            "english": "JPMorgan Chase & Co.",
+            "origin": "2000，J.P. Morgan与Chase合并；企业传承可追溯1799",
+            "founders": "历史组织人物 Aaron Burr、John Pierpont Morgan 等；非单一现代集团创始人",
+            "bio": "Burr参与创办Manhattan Company；J.P. Morgan从银行业发展到组织大型企业融资，现代集团经过多次合并。",
+            "story": "Burr参与创办Manhattan Company；J.P. Morgan从银行业发展到组织大型企业融资，现代集团经过多次合并。 大型工业项目通过金融机构获得资本；金融危机揭示过度杠杆和集中风险。",
+            "lesson": "金融不是只发放贷款，更要管理跨周期信用、流动性与操作风险。",
+            "source": "https://www.jpmorganchase.com/about/our-history",
+            "path": "history/civilization/founders-v2.md#bio-78-jpmorgan"
           },
           "current": {
-            "status": "现存企业",
-            "business": "内容订阅费为主要模式，同时开展广告套餐、直播及游戏等；不能把观看时长当收入",
-            "products": "Netflix会员、广告套餐、原创剧集、直播内容、游戏",
-            "latest": "2026 Q3股东信；订阅与广告并行，单部剧收入未独立披露。",
-            "source": "https://s22.q4cdn.com/959853165/files/doc_financials/2026/q3/FINAL-Q3-26-Shareholder-Letter.pdf?trk=article-ssr-frontend-pulse_little-text-block#page=2",
-            "note": "",
+            "status": "现存金融集团",
+            "business": "消费者和社区银行、商业与投资银行、资产与财富管理",
+            "products": "存贷、信用卡、支付、承销、企业融资与资产管理",
+            "latest": "2026 Q3总净收入501.72亿美元，净利润153.05亿美元（季度报告口径）。",
+            "source": "https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/quarterly-earnings/2026/3rd-quarter/corp-q3-2026.pdf#page=3",
+            "note": "财报与产品证据分别标注；不能把合作方收入当成自身收入。",
             "checked": "2026-12-31",
-            "path": "history/civilization/current-business.md#current-18-netflix"
+            "path": "history/civilization/current-business.md#current-78-jpmorgan"
           }
         }
       ]
     },
     {
       "id": "ai",
-      "title": "05 人工智能：让机器协助思考",
-      "description": "算力、算法、数据、工具和人工复核，需要共同工作。",
-      "figure": "history/civilization/ai.svg",
+      "title": "06 AI与前沿工程",
+      "description": "把计算力用于学习、推理与工程探索，同时接受安全和成本检验。",
+      "figure": "history/civilization/v2-ai.svg",
       "companies": [
         {
           "slug": "51-nvidia",
@@ -1431,7 +1494,7 @@
             "story": "三位伙伴创办图形芯片公司；在早期产品竞争后，继续投入 GPU 并发展 CUDA，把并行计算拓展至科研和 AI。",
             "lesson": "研究最初不是主流用途的能力，也可能成为下一代产业基础。",
             "source": "https://www.nvidia.com/en-us/about-nvidia/corporate-timeline/",
-            "path": "history/civilization/founders-ai.md#bio-51-nvidia",
+            "path": "history/civilization/founders-v2.md#bio-51-nvidia",
             "quote": {
               "who": "Jensen Huang｜2023年台湾大学毕业演讲",
               "text": "Whatever it is, run after it like we did. Don’t walk.",
@@ -1449,41 +1512,9 @@
             "note": "",
             "checked": "2026-12-31",
             "path": "history/civilization/current-business.md#current-51-nvidia"
-          }
-        },
-        {
-          "slug": "54-deepmind",
-          "name": "Google DeepMind",
-          "pivot": "2016 AlphaGo；2020 AlphaFold 2",
-          "why": "把学习与搜索、科学预测结合起来；从围棋策略扩展到蛋白质结构等问题。",
-          "past": "AlphaGo 让大众看到机器学习的能力，AlphaFold 2 在结构预测测评中取得关键突破。",
-          "present": "AI 结构预测帮助研究者提出实验假设；不是直接发现所有药物。",
-          "future": "AI 与实验室协作可能缩短科研周期，仍需真实实验验证。它属于 Google 关联研究体系，不是独立集团。",
-          "source": "",
-          "path": "cases/54-deepmind.md",
-          "diagram": "visuals/54-deepmind.svg",
-          "products": "products/54-deepmind.md",
-          "extra": false,
-          "people": {
-            "english": "Google DeepMind (DeepMind Technologies)",
-            "origin": "2010，英国伦敦；2014 由 Google 收购；2023 研究组织整合",
-            "founders": "德米斯·哈萨比斯 Demis Hassabis（1976–）、Shane Legg、Mustafa Suleyman",
-            "bio": "Hassabis 曾参与游戏开发，在剑桥学习计算机科学、UCL 获认知神经科学博士；Legg 从事机器学习研究，Suleyman 有社会创业与组织经验。",
-            "story": "利用游戏构造能反复测试的环境，再发展 AlphaGo 和 AlphaFold 等研究成果。DeepMind 当前属于 Google 研究体系，不是完全独立集团。",
-            "lesson": "先在可检验环境中证明能力，再探索更复杂的科学问题。",
-            "source": "https://www.ucl.ac.uk/health/news/2023/oct/demis-hassabis-give-ucl-prize-lecture-2023",
-            "path": "history/civilization/founders-ai.md#bio-54-deepmind"
           },
-          "current": {
-            "status": "集团研究机构",
-            "business": "Google旗下研究及模型开发团队；成果通过Google产品、云和合作生态商业化，未作为独立公司披露收入",
-            "products": "Gemini、AlphaFold、科学研究模型",
-            "latest": "2026-12-10发布AlphaFold激酶相关研究；不得把Alphabet云收入等同于DeepMind收入。",
-            "source": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-            "note": "",
-            "checked": "2026-12-31",
-            "path": "history/civilization/current-business.md#current-54-deepmind"
-          }
+          "culture": "culture/51-nvidia.md",
+          "pay": "compensation/51-nvidia.md"
         },
         {
           "slug": "52-openai",
@@ -1506,7 +1537,7 @@
             "story": "团队从研究通用 AI 的能力与风险出发，后来开发 GPT、通过 ChatGPT 把研究能力提供给大众。组织结构经历变化，不把早期承诺等同当前状态。",
             "lesson": "能力提高必须同时推进可靠性、治理与对社会的实际价值。",
             "source": "https://openai.com/index/introducing-openai/",
-            "path": "history/civilization/founders-ai.md#bio-52-openai",
+            "path": "history/civilization/founders-v2.md#bio-52-openai",
             "quote": {
               "who": "OpenAI｜2015年成立公告（组织声明）",
               "text": "Our goal is to advance digital intelligence in the way that is most likely to benefit humanity as a whole",
@@ -1524,352 +1555,9 @@
             "note": "",
             "checked": "2026-12-31",
             "path": "history/civilization/current-business.md#current-52-openai"
-          }
-        },
-        {
-          "slug": "53-anthropic",
-          "name": "Anthropic",
-          "pivot": "2021 创立；2024 MCP",
-          "why": "探索更可控的语言模型和连接工具的统一接口，减少各系统重复对接。",
-          "past": "Claude 与模型安全研究推动用户关注能力和可靠性；MCP 为应用连接数据提供开放标准。",
-          "present": "企业使用模型处理文档、代码和工作流；工具接入需要权限、日志和人工检查。",
-          "future": "AI 代理可能成为软件之间的协作者，但权限越大越需限制、审计和验收。",
-          "source": "https://www.anthropic.com/news/model-context-protocol",
-          "path": "cases/53-anthropic.md",
-          "diagram": "visuals/53-anthropic.svg",
-          "products": "products/53-anthropic.md",
-          "extra": false,
-          "people": {
-            "english": "Anthropic PBC",
-            "origin": "2021，美国旧金山",
-            "founders": "Dario Amodei、Daniela Amodei、Jack Clark、Tom Brown、Sam McCandlish、Jared Kaplan、Chris Olah 等共同创办者",
-            "bio": "Dario 具物理与机器学习研究背景，曾领导 OpenAI 研究工作；Daniela 曾在 Stripe 从事风险运营，并在 OpenAI 从事安全与政策相关管理；其他伙伴具有模型、解释性及政策能力。",
-            "story": "团队把模型可靠性、可解释性与安全研究作为业务重点，随后推出 Claude、MCP 等模型与工具连接能力。",
-            "lesson": "安全不是产品推出后的补丁；应进入训练、部署、权限和测试全过程。",
-            "source": "https://www.anthropic.com/company/leadership",
-            "source2": "https://investor.anthropic.com/leadership-governance/co-founders-executives/default.aspx",
-            "path": "history/civilization/founders-ai.md#bio-53-anthropic",
-            "quote": {
-              "who": "Dario Amodei｜2021年融资公告",
-              "text": "expect to concentrate on research in the immediate term",
-              "translation": "近期希望集中精力开展研究。",
-              "note": "早期融资声明节录，反映当时研究导向，不是对后来所有产品的承诺。",
-              "url": "https://www.anthropic.com/news/anthropic-raises-124-million-to-build-more-reliable-general-ai-systems"
-            }
           },
-          "current": {
-            "status": "非独立公开财报",
-            "business": "通过Claude订阅、API、企业与合作云平台提供模型服务",
-            "products": "Claude、Claude Code、API、MCP生态",
-            "latest": "2026-12-21产品更新；本次未获得可核验的完整同期合并财报，不填估算收入。",
-            "source": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-            "note": "",
-            "checked": "2026-12-31",
-            "path": "history/civilization/current-business.md#current-53-anthropic"
-          }
-        }
-      ]
-    },
-    {
-      "id": "systems",
-      "title": "06 让文明成果走入真实世界",
-      "description": "技术只有进入交通、健康、零售、物流和能源系统，才会改变多数人的生活。",
-      "figure": "history/civilization/systems.svg",
-      "companies": [
-        {
-          "slug": "84-maersk",
-          "name": "马士基",
-          "pivot": "1904 创立；后全球集装箱运输",
-          "why": "让货物装在尺寸标准的箱子里，船、港口、卡车能用同一种装卸办法；参与全球集装箱规模化。",
-          "past": "国际物流搬运环节变得更标准，货物更容易跨海运输。",
-          "present": "全球商品贸易、供应链与跨境电商依靠包括船运、铁路、公路在内的运输网络。",
-          "future": "低碳燃料和数字物流可改善追踪与排放；港口、航道、劳工和需求变化仍决定成本。",
-          "source": "",
-          "path": "cases/84-maersk.md",
-          "diagram": "visuals/84-maersk.svg",
-          "products": "products/84-maersk.md",
-          "extra": false,
-          "people": {
-            "english": "A.P. Moller – Maersk A/S",
-            "origin": "1904，丹麦斯文堡",
-            "founders": "Arnold Peter Møller（1876–1965）与父亲 Peter Mærsk Møller（1836–1927，船长）；后续 Mærsk Mc-Kinney Møller",
-            "bio": "Peter 有商船航海经验，并转向蒸汽船；A.P. Møller 在航运贸易中积累商业与经营经验，父子联手建立汽船公司。",
-            "story": "在帆船逐渐被蒸汽船替代的时代，他们选择新动力；后续几代团队将航线发展为全球运输和物流网络。",
-            "lesson": "选择可贯穿不同技术时代的能力：把货物可靠地送到目的地。",
-            "source": "https://www.maersk.com/about/our-history/explore-our-history",
-            "path": "history/civilization/founders-systems.md#bio-84-maersk",
-            "quote": {
-              "who": "A.P. Møller｜公司创始家族档案转引",
-              "text": "No loss should hit us which can be avoided with constant care.",
-              "translation": "凡是持续审慎能够避免的损失，都不应发生。",
-              "note": "公司价值观由此发展；并非所有风险都可完全消除。",
-              "url": "https://www.maersk.com/about/our-history/the-founding-family"
-            }
-          },
-          "current": {
-            "status": "现存企业",
-            "business": "船运运费、港口码头收费、仓储及端到端物流服务",
-            "products": "集装箱海运、APM Terminals、仓储、供应链管理",
-            "latest": "2026 Q3集团EBITDA 47亿美元（不是营收），EBIT 33亿美元；物流与服务收入同比+13%。",
-            "source": "https://www.maersk.com/news/articles/2026/11/05/maersk-higher-earnings-raises-full-year-guidance",
-            "note": "",
-            "checked": "2026-12-31",
-            "path": "history/civilization/current-business.md#current-84-maersk"
-          }
-        },
-        {
-          "slug": "73-boeing",
-          "name": "波音",
-          "pivot": "1958 707 商用喷气机进入服务",
-          "why": "把航空工程、生产、供应商、航空公司与维修连成一个系统，使远距离飞行更普及。",
-          "past": "跨洲商务和旅行更便利，现代喷气运输发展。",
-          "present": "航空制造、维护及全球供应链仍影响大量工作与出行。",
-          "future": "节能飞机可能减少出行负担；安全、独立监管和质量优先于交付速度。",
-          "source": "",
-          "path": "cases/73-boeing.md",
-          "diagram": "visuals/73-boeing.svg",
-          "products": "products/73-boeing.md",
-          "extra": false,
-          "people": {
-            "english": "The Boeing Company",
-            "origin": "1916，美国西雅图；初名 Pacific Aero Products Co.",
-            "founders": "威廉·E·波音 William E. Boeing（1881–1956）；George Conrad Westervelt（早期飞机研发伙伴）",
-            "bio": "William Boeing 曾做木材经营，接触飞机后运用材料、商业及制造知识；Westervelt 是海军工程背景的伙伴。",
-            "story": "两人参与 B & W 飞机试制，Boeing 在1916年成立公司并开拓航空运输业务。后续商用喷气机是不同代工程团队的事业。",
-            "lesson": "飞机不靠创意就能飞；工程质量、试验、供应链和安全体系共同决定成败。",
-            "source": "https://www.boeing.com/content/dam/boeing/boeingdotcom/history-biography/pdf/william-e-boeing-biography.pdf",
-            "source2": "https://www.boeing.com/features/2026/02/how-william-boeings-foresight-kept-the-company-close-to-dc",
-            "path": "history/civilization/founders-systems.md#bio-73-boeing"
-          },
-          "current": {
-            "status": "现存企业",
-            "business": "商用客货机、国防航天项目、全球维修与备件服务",
-            "products": "737、787、777、航空航天系统、全球服务",
-            "latest": "2026 Q3商业飞机分部收入107亿美元、经营利润率-6.5%（非集团）。",
-            "source": "https://investors.boeing.com/investors/news/press-release-details/2026/Boeing-Reports-Third-Quarter-Results/",
-            "note": "",
-            "checked": "2026-12-31",
-            "path": "history/civilization/current-business.md#current-73-boeing"
-          }
-        },
-        {
-          "slug": "34-pg",
-          "name": "宝洁",
-          "pivot": "1837 创立；20世纪 品牌管理",
-          "why": "用配方、生产、用户调查和品牌分工，把肥皂、洗涤等日常需求做成稳定商品。",
-          "past": "家庭更容易获得一致的清洁与护理产品，零售与广告模式随之变化。",
-          "present": "消费品研发、渠道管理和品牌经营方法在许多行业中被采用。",
-          "future": "更省水、可再填充的产品可能减少资源浪费，真实效果与价格需要验证。",
-          "source": "",
-          "path": "cases/34-pg.md",
-          "diagram": "visuals/34-pg.svg",
-          "products": "products/34-pg.md",
-          "extra": false,
-          "people": {
-            "english": "The Procter & Gamble Company (P&G)",
-            "origin": "1837，美国辛辛那提",
-            "founders": "William Procter（1801–1884，蜡烛制造商）；James Gamble（1803–1891，肥皂制造商）",
-            "bio": "两人分别从英国和爱尔兰移居美国，在辛辛那提从事蜡烛与肥皂生产，并因姻亲关系成为合作伙伴。",
-            "story": "他们把相关原料与制造业务合并，逐代建立质量控制和商品品牌；后来的洗涤产品、消费者研究和品牌管理来自长期团队积累。",
-            "lesson": "看似不同的家庭用品可能共享制造、渠道与客户需求。",
-            "source": "https://canary.us.pg.com/blogs/pg-misspelling-procter-and-gamble/",
-            "path": "history/civilization/founders-systems.md#bio-34-pg"
-          },
-          "current": {
-            "status": "现存企业",
-            "business": "美妆、护理、健康、织物与家居、婴儿女性家庭护理等快消商品",
-            "products": "Tide、Pampers、Gillette、Oral-B、SK-II、Olay、Head & Shoulders",
-            "latest": "FY2027 Q1正式财报；品牌、分部、集团收入不可混用。",
-            "source": "https://us.pg.com/newsroom/news-releases/PG-Announces-Fiscal-Year-2027-First-Quarter-Results/",
-            "note": "",
-            "checked": "2026-12-31",
-            "path": "history/civilization/current-business.md#current-34-pg"
-          }
-        },
-        {
-          "slug": "32-walmart",
-          "name": "沃尔玛",
-          "pivot": "1962 首店；后配送与信息系统",
-          "why": "让门店、仓库、卡车和数据一起运转，尽量减少重复搬运和库存成本。",
-          "past": "大规模低价零售改变了消费者购物与供应商供货方式。",
-          "present": "零售数据、库存管理和线上线下交付成为商业能力。",
-          "future": "自动化仓储和需求预测或改善效率；工资、供应商议价与社区影响也要衡量。",
-          "source": "",
-          "path": "cases/32-walmart.md",
-          "diagram": "visuals/32-walmart.svg",
-          "products": "products/32-walmart.md",
-          "extra": false,
-          "people": {
-            "english": "Walmart Inc. (Wal-Mart)",
-            "origin": "1962，美国阿肯色州罗杰斯",
-            "founders": "山姆·沃尔顿 Sam Walton（1918–1992）；Helen Robson Walton（家庭及早期零售事业伙伴）",
-            "bio": "Sam 学习商业学科，曾在零售商工作，在军旅服役后与 Helen 经营杂货零售门店；经过多年实践才创办 Walmart。",
-            "story": "他从小城镇低价商店切入，将采购、配送和库存管理连接起来，让顾客购买日常用品更方便。",
-            "lesson": "从小地方服务真实用户，建立可重复复制的低成本体系。",
-            "source": "https://corporate.walmart.com/about/sam-walton",
-            "path": "history/civilization/founders-systems.md#bio-32-walmart",
-            "quote": {
-              "who": "Sam Walton｜1992年总统自由勋章演讲，公司档案转引",
-              "text": "If we work together, we'll lower the cost of living for everyone",
-              "translation": "如果我们一起努力，就能降低每个人的生活成本。",
-              "note": "节录；理解时也要考虑员工待遇、供应商及社区。",
-              "url": "https://corporate.walmart.com/about/sam-walton"
-            }
-          },
-          "current": {
-            "status": "现存企业",
-            "business": "门店与线上零售、Sam’s Club会员、广告和平台服务；薄利高周转",
-            "products": "Walmart、Sam’s Club、Walmart+、Walmart Connect、门店履约",
-            "latest": "FY2027 Q3财报；包括美国、国际及Sam’s Club业务。",
-            "source": "https://stock.walmart.com/_assets/_4270e50c4c5947182b0216433ae2d92f/walmart/db/938/10001/earnings_release/Earnings_Release_%28FY27_Q3%29.pdf#page=1",
-            "note": "",
-            "checked": "2026-12-31",
-            "path": "history/civilization/current-business.md#current-32-walmart"
-          }
-        },
-        {
-          "slug": "79-bayer",
-          "name": "拜耳",
-          "pivot": "1863 染料；1899 阿司匹林上市",
-          "why": "从化学合成能力出发，发展药品与农业投入品；让研究转成可检验、可规模制造的产品。",
-          "past": "阿司匹林等产品改变部分医疗用药选择，化学工业也进入农业。",
-          "present": "药品和农业科研促进健康与食品供给，但化学品安全与历史法律争议不能忽视。",
-          "future": "精准农业与新药研发可能受益于数据及 AI；有效性必须经过试验，风险需独立评估。",
-          "source": "",
-          "path": "cases/79-bayer.md",
-          "diagram": "visuals/79-bayer.svg",
-          "products": "products/79-bayer.md",
-          "extra": false,
-          "people": {
-            "english": "Bayer AG",
-            "origin": "1863，德国巴门（今伍珀塔尔一带）",
-            "founders": "Friedrich Bayer（1825–1880，商人）；Johann Friedrich Weskott（1821–1876，染料技术伙伴）",
-            "bio": "Bayer 从事染料贸易；Weskott 具有染色技术实践，两人把商业渠道与化学制造结合。",
-            "story": "从合成染料生产开始，企业逐渐扩展到药品和农业化学品；阿司匹林研发、营销与归属涉及后续研究者，非两位创始人完成。",
-            "lesson": "化学技术商业化须重视质量、健康影响及长期独立检验。",
-            "source": "https://www.bayer.com/en/about-us/history/history-timeline",
-            "path": "history/civilization/founders-systems.md#bio-79-bayer"
-          },
-          "current": {
-            "status": "现存企业",
-            "business": "处方药、农业种子及作物保护、非处方消费保健",
-            "products": "处方药、种子及植保、Aspirin等消费健康产品",
-            "latest": "2026 Q3集团销售100.53亿欧元，上年同期96.60亿欧元。",
-            "source": "https://reports.bayer.com/quarterly-statement-q3-2026/en/earnings-performance.html",
-            "note": "",
-            "checked": "2026-12-31",
-            "path": "history/civilization/current-business.md#current-79-bayer"
-          }
-        },
-        {
-          "slug": "61-dupont",
-          "name": "杜邦",
-          "pivot": "1802 创立；1930年代 尼龙",
-          "why": "通过化学实验改变材料性能，使纤维、塑料等能满足不同使用场景。",
-          "past": "新型合成材料进入服装、工业和生活，部分产品替代稀缺天然材料。",
-          "present": "材料科学支撑电子封装、轻量化、工业防护等；企业经历多次重组。",
-          "future": "新材料和循环利用可改善能耗，但必须正视污染、长期健康和废弃物问题。",
-          "source": "",
-          "path": "cases/61-dupont.md",
-          "diagram": "visuals/61-dupont.svg",
-          "products": "products/61-dupont.md",
-          "extra": false,
-          "people": {
-            "english": "DuPont de Nemours, Inc. (E. I. du Pont de Nemours & Company heritage)",
-            "origin": "1802，美国特拉华州；后续企业多次重组",
-            "founders": "Éleuthère Irénée du Pont（1771–1834）；家族与初创时期投资合伙人",
-            "bio": "Du Pont 出身法国，学习化学及制造技术，移民美国后以材料生产创业。早期企业与今天的公司受多次并购、分拆影响，法律及业务边界不可混用。",
-            "story": "通过逐步建立化学实验和生产能力，后代团队发展新材料；尼龙等显著成果不是1802年创始人的发明。",
-            "lesson": "积累材料研究平台能够打开多个产业，但不能忽略污染和产品安全。",
-            "source": "https://blogs.loc.gov/inside_adams/2021/07/du-pont/",
-            "path": "history/civilization/founders-systems.md#bio-61-dupont"
-          },
-          "current": {
-            "status": "现存企业",
-            "business": "现杜邦聚焦医疗与水处理技术、多元工业材料；已拆分业务不再算入当前营收",
-            "products": "水过滤膜、医疗材料、工业特种材料；历史尼龙等不能直接等同当前分部",
-            "latest": "2026 Q3现集团净销售19亿美元；Qnity已独立。",
-            "source": "https://www.investors.dupont.com/news/news-details/2026/DuPont-Reports-Third-Quarter-2026-Results/default.aspx",
-            "note": "",
-            "checked": "2026-12-31",
-            "path": "history/civilization/current-business.md#current-61-dupont"
-          }
-        },
-        {
-          "slug": "188-caterpillar",
-          "name": "卡特彼勒",
-          "pivot": "1925 合并；履带式机械",
-          "why": "让重型机器用履带或轮胎走过泥地，配合铲斗等工具完成大规模施工。",
-          "past": "道路、矿山、农田和重大工程更容易进行机械化施工。",
-          "present": "挖掘、运输、发电和长期维修帮助基础设施运行。",
-          "future": "电动与自主设备可能降低某些工地风险和排放；需用真实工况测试可靠性和费用。",
-          "source": "",
-          "path": "cases/188-caterpillar.md",
-          "diagram": "visuals/188-caterpillar.svg",
-          "products": "products/188-caterpillar.md",
-          "extra": false,
-          "people": {
-            "english": "Caterpillar Inc. (Caterpillar Tractor Co.)",
-            "origin": "1925，美国；Holt Manufacturing 与 C. L. Best Tractor 合并",
-            "founders": "Benjamin Holt（1849–1920，前身创办者）；Clarence Leo Best（1878–1951，另一前身创办者，合并公司首任董事长）",
-            "bio": "Holt 在农业机械家庭及工厂工作，发展履带设备；Best 在农机企业成长，组织拖拉机技术及生产。Holt 在合并成立前已经去世。",
-            "story": "农机在松软地面易陷入泥土，履带技术帮助解决承载问题。1925 年竞争企业合并，形成更大工程机械与服务体系。",
-            "lesson": "解决现场工况比追求漂亮的产品参数更重要。",
-            "source": "https://www.caterpillar.com/en/company/about-caterpillar/history.html",
-            "path": "history/civilization/founders-systems.md#bio-188-caterpillar"
-          },
-          "current": {
-            "status": "现存企业",
-            "business": "建筑、采矿、动力和能源设备及金融服务；销售设备也提供零件、维护与融资",
-            "products": "挖掘机、矿用卡车、发电机组、发动机、Cat Financial",
-            "latest": "2026 Q3销售及收入207亿美元（+17%），营业利润率20.4%。",
-            "source": "https://www.caterpillar.com/en/news/corporate-press-releases/h/3q26-results-caterpillar-inc.html",
-            "note": "",
-            "checked": "2026-12-31",
-            "path": "history/civilization/current-business.md#current-188-caterpillar"
-          }
-        },
-        {
-          "slug": "42-tesla",
-          "name": "特斯拉",
-          "pivot": "2008 Roadster；后 Model 3",
-          "why": "把电池、电机、软件与充电设施配成可销售汽车，让电动车也能吸引普通购车者。",
-          "past": "推动市场关注长续航电动车，促使传统厂商加快电动化。",
-          "present": "电动车、能源储存和软件更新成为汽车竞赛的一部分；并非独自发明电动车。",
-          "future": "电池、储能和辅助驾驶可能改变交通与用电，自动驾驶能力必须按实际验证和监管判断。",
-          "source": "",
-          "path": "cases/42-tesla.md",
-          "diagram": "visuals/42-tesla.svg",
-          "products": "products/42-tesla.md",
-          "extra": false,
-          "people": {
-            "english": "Tesla, Inc. (formerly Tesla Motors)",
-            "origin": "2003，美国加州",
-            "founders": "Martin Eberhard、Marc Tarpenning（最初创建）；Elon Musk（2004年领投并任董事长）；Ian Wright、JB Straubel（早期共同创办/团队成员；五人创始人称谓来自后续安排）",
-            "bio": "Eberhard 与 Tarpenning 曾联合创业电子书业务；Musk 先做互联网公司并投资早期 Tesla；Straubel 有电池与工程经验。",
-            "story": "最初团队想证明电动车有良好性能，之后用高价 Roadster 建立市场认知，再逐步开发更大众化车辆。Musk 不是2003年唯一或最早创办者。",
-            "lesson": "先验证最难的技术和付费需求，再决定规模化；承诺必须通过真实质量检验。",
-            "source": "https://documents1.worldbank.org/curated/en/138681585111567659/pdf/Technology-Transfer-and-Innovation-for-Low-Carbon-Development.pdf#page=139",
-            "source2": "https://www.tesla.com/elon-musk",
-            "path": "history/civilization/founders-systems.md#bio-42-tesla",
-            "quote": {
-              "who": "Elon Musk｜2006年《The Secret Tesla Motors Master Plan》",
-              "text": "The strategy of Tesla is to enter at the high end of the market",
-              "translation": "特斯拉的策略是从市场高端切入。",
-              "note": "原文节录，说明造跑车作为阶段性商业选择，并不等于后续目标已全达成。",
-              "url": "https://www.tesla.com/es_mx/secret-master-plan"
-            }
-          },
-          "current": {
-            "status": "现存企业",
-            "business": "汽车占营收大头，另有储能/发电和服务；自动驾驶与机器人长期机会不等于已实现收入",
-            "products": "Model 3/Y、Megapack、Powerwall、充电与服务、辅助驾驶",
-            "latest": "2026 Q3总营收280.46亿美元，其中汽车205.60亿（73.3%）、能源28.81亿、服务及其他46.05亿。",
-            "source": "https://ir.tesla.com/_flysystem/s3/sec/000162828026066738/tsla-20261021-gen.pdf#page=7",
-            "note": "",
-            "checked": "2026-12-31",
-            "path": "history/civilization/current-business.md#current-42-tesla"
-          }
+          "culture": "culture/52-openai.md",
+          "pay": "compensation/52-openai.md"
         },
         {
           "slug": "43-spacex",
@@ -1892,7 +1580,7 @@
             "story": "用较低成本进入商业航天，早期 Falcon 1 经历失败后成功入轨，再在 NASA 合作及工程迭代中扩大业务；复用是长期试验结果。",
             "lesson": "大胆设想需要可检查的试验、资金边界与风险管理。",
             "source": "https://www.nasa.gov/news-release/first-contracted-spacex-resupply-mission-launches-with-nasa-cargo-to-space-station/",
-            "path": "history/civilization/founders-systems.md#bio-43-spacex"
+            "path": "history/civilization/founders-v2.md#bio-43-spacex"
           },
           "current": {
             "status": "现存企业",
@@ -1903,12 +1591,382 @@
             "note": "上市公告：https://s21.q4cdn.com/184289198/files/doc_news/2026/Jun/15/Apex-Greenshoe-Press-Release-FINAL.pdf#page=1",
             "checked": "2026-12-31",
             "path": "history/civilization/current-business.md#current-43-spacex"
+          },
+          "culture": "culture/43-spacex.md",
+          "pay": "compensation/43-spacex.md"
+        }
+      ]
+    },
+    {
+      "id": "health",
+      "title": "07 生命健康与生物技术",
+      "description": "预防、检测、治疗和生物研究让商业文明更重视人的生命与健康。",
+      "figure": "history/civilization/v2-health.svg",
+      "companies": [
+        {
+          "slug": "pfizer",
+          "name": "辉瑞 Pfizer",
+          "pivot": "1940年代青霉素规模化",
+          "why": "实验室发现只有微量物质，深罐发酵把产量放大，让药品走出实验室。",
+          "past": "二战期间参与多方青霉素产业化，帮助扩大可获得性。",
+          "present": "创新药、疫苗和规模化临床制造成为现代制药基础。",
+          "future": "研发成功仍须监管、量产和公平可及性；抗菌耐药需要持续研究。",
+          "source": "https://www.pfizer.com/about/history",
+          "path": "history/civilization/companies/pfizer.md",
+          "diagram": "history/civilization/companies/pfizer.svg",
+          "products": "history/civilization/companies/pfizer-products.md",
+          "culture": "history/civilization/companies/pfizer.md#culture",
+          "pay": "history/civilization/companies/pfizer.md#pay",
+          "extra": true,
+          "people": {
+            "english": "Pfizer Inc.",
+            "origin": "1849，美国纽约布鲁克林",
+            "founders": "查尔斯·辉瑞 Charles Pfizer（化学方向）；查尔斯·厄哈特 Charles Erhart（糖果制造技术、表兄弟）",
+            "bio": "两位德国移民把化学加工与生产技术结合，创业从精细化学品开始，后积累发酵能力。",
+            "story": "在1940年代青霉素规模化这一关键转折中，实验室发现只有微量物质，深罐发酵把产量放大，让药品走出实验室。 二战期间参与多方青霉素产业化，帮助扩大可获得性。",
+            "lesson": "把低成本量产当成科学成果的一环；合作研发并不让所有发现都归属辉瑞。",
+            "source": "https://www.pfizer.com/about/history",
+            "path": "history/civilization/founders-v2.md#bio-pfizer"
+          },
+          "current": {
+            "status": "现存企业",
+            "business": "创新药和疫苗（肿瘤、内科、免疫及感染疾病），专利产品与合作商业化",
+            "products": "青霉素历史、Comirnaty、Eliquis、Ibrance等",
+            "latest": "2026 Q3营收166亿美元；新上市及收购产品贡献38亿美元，按运营口径增长32%。",
+            "source": "https://www.pfizer.com/news/articles/pfizer_s_third_quarter_results_reflect_confidence_and_momentum",
+            "note": "财报与产品证据分别标注；不能把合作方收入当成自身收入。",
+            "checked": "2026-12-31",
+            "path": "history/civilization/current-business.md#current-pfizer"
+          }
+        },
+        {
+          "slug": "merck",
+          "name": "默沙东 Merck & Co.",
+          "pivot": "从化学品走向疫苗及创新药",
+          "why": "医药企业从销售化学品走向有临床证据的疫苗、药物，以及规模生产和分发。",
+          "past": "研究实验室及疫苗团队参与降低多种传染病负担。",
+          "present": "疫苗、肿瘤免疫治疗、动物健康共同构成现有业务。",
+          "future": "未来药物组合替代单品依赖的能力、全球接种可及性、长期证据均重要。",
+          "source": "https://www.merck.com/company-overview/history/",
+          "path": "history/civilization/companies/merck.md",
+          "diagram": "history/civilization/companies/merck.svg",
+          "products": "history/civilization/companies/merck-products.md",
+          "culture": "history/civilization/companies/merck.md#culture",
+          "pay": "history/civilization/companies/merck.md#pay",
+          "extra": true,
+          "people": {
+            "english": "Merck & Co., Inc.（美国；国际商号MSD）",
+            "origin": "1891，美国纽约",
+            "founders": "George Merck（创办美国公司）；George W. Merck（1925起经营领导者）；Maurice Hilleman（疫苗研发领导者）",
+            "bio": "George Merck 23岁成立化学品分销企业；其子从包装及运输部门轮岗，推动研究实验室建设。美国公司与德国 Merck KGaA 为独立主体。",
+            "story": "在从化学品走向疫苗及创新药这一关键转折中，医药企业从销售化学品走向有临床证据的疫苗、药物，以及规模生产和分发。 研究实验室及疫苗团队参与降低多种传染病负担。",
+            "lesson": "将长期研究能力与患者需要联系起来，不能把利润收入当成公共卫生效益。",
+            "source": "https://www.merck.com/company-overview/history/",
+            "path": "history/civilization/founders-v2.md#bio-merck"
+          },
+          "current": {
+            "status": "现存企业",
+            "business": "处方药（肿瘤、疫苗、其他），动物健康",
+            "products": "Gardasil、Keytruda/Keytruda Qlex、WINREVAIR、动物疫苗",
+            "latest": "2026 Q3全球销售181亿美元，同比增长5%；Keytruda/Qlex合计86.01亿；动物健康17亿美元。",
+            "source": "https://www.sec.gov/Archives/edgar/data/310158/000110465926119825/tm2628203d1_ex99-1.htm",
+            "note": "财报与产品证据分别标注；不能把合作方收入当成自身收入。",
+            "checked": "2026-12-31",
+            "path": "history/civilization/current-business.md#current-merck"
+          }
+        },
+        {
+          "slug": "roche",
+          "name": "罗氏 Roche（含Genentech）",
+          "pivot": "1976 重组DNA商业化；1998 Herceptin",
+          "why": "诊断识别病人群体，生物药对特定靶点发挥作用，形成检测和治疗相互支持的模式。",
+          "past": "推动生物药和HER2相关精准治疗的产业化。",
+          "present": "药品与诊断是独立报告分部，Genentech的成果在集团内经营。",
+          "future": "精准检测和靶向治疗可能减少无效治疗，但敏感性、临床效用、价格需验证。",
+          "source": "https://www.roche.com/about/history",
+          "path": "history/civilization/companies/roche.md",
+          "diagram": "history/civilization/companies/roche.svg",
+          "products": "history/civilization/companies/roche-products.md",
+          "culture": "history/civilization/companies/roche.md#culture",
+          "pay": "history/civilization/companies/roche.md#pay",
+          "extra": true,
+          "people": {
+            "english": "Roche Holding AG；Genentech 是旗下公司",
+            "origin": "1896，瑞士巴塞尔",
+            "founders": "Fritz Hoffmann-La Roche；Genentech 创办人 Robert Swanson、Herbert Boyer（1976）",
+            "bio": "Fritz Hoffmann见识霍乱的冲击，重视科学药品工业化与国际分发；Swanson是创业投资背景，Boyer是重组DNA研究者，两者合作形成生物技术企业，2009年并入罗氏。",
+            "story": "在1976 重组DNA商业化；1998 Herceptin这一关键转折中，诊断识别病人群体，生物药对特定靶点发挥作用，形成检测和治疗相互支持的模式。 推动生物药和HER2相关精准治疗的产业化。",
+            "lesson": "把检测与治疗组织在同一条价值链，但须分别证明有效性。",
+            "source": "https://www.roche.com/about/history",
+            "path": "history/civilization/founders-v2.md#bio-roche"
+          },
+          "current": {
+            "status": "现存企业",
+            "business": "药品（肿瘤、免疫、神经、眼科等）和诊断（核心实验室、分子检测、病理等）",
+            "products": "Herceptin、Ocrevus、Vabysmo、cobas诊断设备",
+            "latest": "截至2026年9月九个月销售464.93亿瑞郎；药品362.12亿（77.9%），诊断102.81亿（22.1%）。",
+            "source": "https://www.roche.com/investors/updates/inv-update-2026-10-22",
+            "note": "财报与产品证据分别标注；不能把合作方收入当成自身收入。",
+            "checked": "2026-12-31",
+            "path": "history/civilization/current-business.md#current-roche"
+          }
+        },
+        {
+          "slug": "novartis",
+          "name": "诺华 Novartis",
+          "pivot": "2001 Gleevec；2017 Kymriah",
+          "why": "从广泛杀伤肿瘤细胞，走向针对特定异常分子、甚至利用工程化免疫细胞。",
+          "past": "Gleevec改变某些慢性髓性白血病患者的治疗选择。",
+          "present": "全球创新药企业，在肿瘤、免疫、神经和心血管等领域经营。",
+          "future": "放射配体、细胞疗法和小分子需证明疗效与成本效益，不能宣称普遍治愈。",
+          "source": "https://www.novartis.com/uk-en/about/who-we-are/company-history",
+          "path": "history/civilization/companies/novartis.md",
+          "diagram": "history/civilization/companies/novartis.svg",
+          "products": "history/civilization/companies/novartis-products.md",
+          "culture": "history/civilization/companies/novartis.md#culture",
+          "pay": "history/civilization/companies/novartis.md#pay",
+          "extra": true,
+          "people": {
+            "english": "Novartis AG",
+            "origin": "1996，瑞士巴塞尔；Ciba-Geigy与Sandoz合并",
+            "founders": "前身Geigy、Ciba、Sandoz企业经营者；Daniel Vasella（合并初期CEO）；不设虚构的单一创始人",
+            "bio": "前身从染料、化学品扩展至制药，1996合并整合研发与商业渠道；Vasella是医生背景的经营者而非旧企业创办者。",
+            "story": "在2001 Gleevec；2017 Kymriah这一关键转折中，从广泛杀伤肿瘤细胞，走向针对特定异常分子、甚至利用工程化免疫细胞。 Gleevec改变某些慢性髓性白血病患者的治疗选择。",
+            "lesson": "科学靶点、可检验临床终点与生产体系一起构成产品。",
+            "source": "https://www.novartis.com/uk-en/about/who-we-are/company-history",
+            "path": "history/civilization/founders-v2.md#bio-novartis"
+          },
+          "current": {
+            "status": "现存企业",
+            "business": "创新处方药；Sandoz已分拆，不算现诺华仿制药收入",
+            "products": "Gleevec、Kymriah、Kisqali、Cosentyx、Entresto、Pluvicto",
+            "latest": "2026 Q3净销售145.22亿美元（+4%）；GAAP/IFRS营业利润18.43亿，核心营业利润60.36亿，口径不同。",
+            "source": "https://www.novartis.com/investors/financial-data/quarterly-results",
+            "note": "财报与产品证据分别标注；不能把合作方收入当成自身收入。",
+            "checked": "2026-12-31",
+            "path": "history/civilization/current-business.md#current-novartis"
+          }
+        },
+        {
+          "slug": "lilly",
+          "name": "礼来 Eli Lilly",
+          "pivot": "1923 胰岛素商业供给",
+          "why": "治疗药物把过去难以控制的慢病变为可管理疾病；科研发现需要可靠生产。",
+          "past": "扩大胰岛素商业化供给；后续生物技术和慢病产品演进。",
+          "present": "代谢、肿瘤、免疫、神经科学创新药。",
+          "future": "慢病治疗技术继续发展，药品价格、供应、长期安全及公平获取至关重要。",
+          "source": "https://investor.lilly.com/news-releases/news-release-details/lilly-celebrates-125-years",
+          "path": "history/civilization/companies/lilly.md",
+          "diagram": "history/civilization/companies/lilly.svg",
+          "products": "history/civilization/companies/lilly-products.md",
+          "culture": "history/civilization/companies/lilly.md#culture",
+          "pay": "history/civilization/companies/lilly.md#pay",
+          "extra": true,
+          "people": {
+            "english": "Eli Lilly and Company",
+            "origin": "1876，美国印第安纳波利斯",
+            "founders": "Eli Lilly（1838–1898，药剂师、内战退伍军人）",
+            "bio": "创办人经营小型药品作坊，希望以科学配方和质量标准减少不可靠药品带来的问题。后来的胰岛素发现来自多伦多大学研究者，与礼来产业化合作。",
+            "story": "在1923 胰岛素商业供给这一关键转折中，治疗药物把过去难以控制的慢病变为可管理疾病；科研发现需要可靠生产。 扩大胰岛素商业化供给；后续生物技术和慢病产品演进。",
+            "lesson": "持续投入生产工艺及质量控制，并明确科研人员与企业产业化分工。",
+            "source": "https://investor.lilly.com/news-releases/news-release-details/lilly-celebrates-125-years",
+            "path": "history/civilization/founders-v2.md#bio-lilly"
+          },
+          "current": {
+            "status": "现存企业",
+            "business": "创新药；糖尿病及代谢、肿瘤、免疫和神经科学",
+            "products": "胰岛素、Mounjaro、Zepbound、Kisunla等",
+            "latest": "2026 Q3营收243.97亿美元（+39%），Mounjaro 107.23亿，Zepbound 53.52亿；两品牌同活性成分、非同适应证。",
+            "source": "https://investor.lilly.com/static-files/f5a89e04-cf8b-4d6f-838d-5d57521004d0#page=10",
+            "note": "财报与产品证据分别标注；不能把合作方收入当成自身收入。",
+            "checked": "2026-12-31",
+            "path": "history/civilization/current-business.md#current-lilly"
+          }
+        },
+        {
+          "slug": "illumina",
+          "name": "因美纳 Illumina",
+          "pivot": "2007 测序平台商业化",
+          "why": "测序像把DNA长文字拆成许多小片一起读取，然后由软件拼接与分析。",
+          "past": "推动大规模基因组研究的成本和通量改善。",
+          "present": "测序设备、试剂耗材与分析软件服务研究和临床实验室。",
+          "future": "分子诊断、罕见病及肿瘤检测可能扩大应用，隐私、误差、临床效用仍需验证。",
+          "source": "https://www.ncbi.nlm.nih.gov/books/NBK11460/?report=reader",
+          "path": "history/civilization/companies/illumina.md",
+          "diagram": "history/civilization/companies/illumina.svg",
+          "products": "history/civilization/companies/illumina-products.md",
+          "culture": "history/civilization/companies/illumina.md#culture",
+          "pay": "history/civilization/companies/illumina.md#pay",
+          "extra": true,
+          "people": {
+            "english": "Illumina, Inc.",
+            "origin": "1998，美国圣迭戈",
+            "founders": "David Walt、Larry Bock、John Stuelpnagel、Mark Chee、Anthony Czarnik等早期创办团队",
+            "bio": "Walt等研究人员与创业投资及工程团队结合，把基因研究所需的高通量测量工具变成商品。早期亦获NIH相关项目支持。",
+            "story": "在2007 测序平台商业化这一关键转折中，测序像把DNA长文字拆成许多小片一起读取，然后由软件拼接与分析。 推动大规模基因组研究的成本和通量改善。",
+            "lesson": "仪器加耗材和软件能促进整个科研生态；测序降价不是一家企业独有成果。",
+            "source": "https://www.ncbi.nlm.nih.gov/books/NBK11460/?report=reader",
+            "path": "history/civilization/founders-v2.md#bio-illumina"
+          },
+          "current": {
+            "status": "现存企业",
+            "business": "高通量测序设备、耗材和基因分析服务",
+            "products": "Genome Analyzer、HiSeq、NovaSeq X、TruSight Oncology 500",
+            "latest": "2026 Q3公司报告营收11.3亿美元（+4.2%），GAAP营业利润率27.0%，NovaSeq X部署为驱动之一。",
+            "source": "https://investor.illumina.com/static-files/190910e3-0e68-493e-b78d-bb59549a1bd0#page=7",
+            "note": "财报与产品证据分别标注；不能把合作方收入当成自身收入。",
+            "checked": "2026-12-31",
+            "path": "history/civilization/current-business.md#current-illumina"
+          }
+        },
+        {
+          "slug": "crispr",
+          "name": "CRISPR Therapeutics",
+          "pivot": "2023 Casgevy 首次FDA批准",
+          "why": "把基因编辑转成特定患者细胞疗法，需要精确编辑、细胞制备、安全验证和医疗中心交付。",
+          "past": "首款FDA批准使用CRISPR/Cas9的疗法出现。",
+          "present": "Casgevy由Vertex合作商业化；公司以研发、合作收入与资金支持后续管线。",
+          "future": "未来体内编辑和细胞产品仍需临床验证，不能假定所有DNA变异可改或生殖系编辑安全。",
+          "source": "https://www.xaptherapeutics.com/rodger-novak",
+          "path": "history/civilization/companies/crispr.md",
+          "diagram": "history/civilization/companies/crispr.svg",
+          "products": "history/civilization/companies/crispr-products.md",
+          "culture": "history/civilization/companies/crispr.md#culture",
+          "pay": "history/civilization/companies/crispr.md#pay",
+          "extra": true,
+          "people": {
+            "english": "CRISPR Therapeutics AG",
+            "origin": "2013，瑞士创业谱系；美国研发业务（公司自2013成立）",
+            "founders": "Emmanuelle Charpentier（微生物学家）；Rodger Novak（医生及生物科技创业者）；Shaun Foy（投资及经营）",
+            "bio": "Novak曾在抗感染研究及Nabriva创业；Charpentier的CRISPR研究与Jennifer Doudna等科学界工作推动基础突破。企业联合不同背景团队将工具转向疗法。",
+            "story": "在2023 Casgevy 首次FDA批准这一关键转折中，把基因编辑转成特定患者细胞疗法，需要精确编辑、细胞制备、安全验证和医疗中心交付。 首款FDA批准使用CRISPR/Cas9的疗法出现。",
+            "lesson": "不能把实验室编辑成功直接等同可用治疗；临床、制造和长期随访决定价值。",
+            "source": "https://www.xaptherapeutics.com/rodger-novak",
+            "path": "history/civilization/founders-v2.md#bio-crispr"
+          },
+          "current": {
+            "status": "现存企业",
+            "business": "基因编辑及细胞治疗研发、与Vertex合作、合作或补助收入",
+            "products": "Casgevy、zugo-cel、CTX310（后两项为在研）",
+            "latest": "2026 Q3公司总营收1266.9万美元、营业亏损1.30045亿美元；Casgevy合作产品销售9900万美元（不等于CRISPR自身收入）。",
+            "source": "https://ir.crisprtx.com/static-files/8e207f1f-005f-4bcf-8080-751bfcb80349#page=10",
+            "note": "财报与产品证据分别标注；不能把合作方收入当成自身收入。",
+            "checked": "2026-12-31",
+            "path": "history/civilization/current-business.md#current-crispr"
+          }
+        },
+        {
+          "slug": "biontech",
+          "name": "BioNTech",
+          "pivot": "2020-21 mRNA疫苗",
+          "why": "mRNA承载短暂的蛋白表达信息；可较快改变候选序列但仍需验证稳定性、安全、保护效果及制造。",
+          "past": "与Pfizer合作扩大COVID-19疫苗可获得性。",
+          "present": "疫苗/合作收入与肿瘤研发平台，不能把全部在研项目称为商业化药品。",
+          "future": "mRNA与其他免疫药可能改变某些治疗，失败试验和临床证据同样重要。",
+          "source": "https://www.biontech.com/int/en/home/about/history.html",
+          "path": "history/civilization/companies/biontech.md",
+          "diagram": "history/civilization/companies/biontech.svg",
+          "products": "history/civilization/companies/biontech-products.md",
+          "culture": "history/civilization/companies/biontech.md#culture",
+          "pay": "history/civilization/companies/biontech.md#pay",
+          "extra": true,
+          "people": {
+            "english": "BioNTech SE",
+            "origin": "2008，德国美因茨",
+            "founders": "Uğur Şahin（医生及癌症免疫研究者）；Özlem Türeci（医生及免疫学研究者）；Christoph Huber（临床肿瘤学研究者）",
+            "bio": "三位医学科研者把肿瘤免疫和mRNA研究转为创业平台，以资本、试验和跨国合作弥合实验室与药物生产。",
+            "story": "在2020-21 mRNA疫苗这一关键转折中，mRNA承载短暂的蛋白表达信息；可较快改变候选序列但仍需验证稳定性、安全、保护效果及制造。 与Pfizer合作扩大COVID-19疫苗可获得性。",
+            "lesson": "可复用技术平台不等于所有适应证一定成功，应允许有证据地停止项目。",
+            "source": "https://www.biontech.com/int/en/home/about/history.html",
+            "path": "history/civilization/founders-v2.md#bio-biontech"
+          },
+          "current": {
+            "status": "现存企业",
+            "business": "疫苗、合作及研发平台；肿瘤领域多项候选项目",
+            "products": "Comirnaty（合作）、BNT122（在研）、pumitamig（在研）",
+            "latest": "2026 Q3 IFRS收入12.892亿欧元、净利1.845亿；2026年前9个月净亏损11.682亿欧元。",
+            "source": "https://www.biontech.com/int/en/home/mediaroom/news/press-releases/2026/11/BioNTech-Announces-Third-Quarter-2026-Financial-Results-and-Corporate-Update.html",
+            "note": "财报与产品证据分别标注；不能把合作方收入当成自身收入。",
+            "checked": "2026-12-31",
+            "path": "history/civilization/current-business.md#current-biontech"
+          }
+        },
+        {
+          "slug": "medtronic",
+          "name": "美敦力 Medtronic",
+          "pivot": "1957 电池供电起搏器",
+          "why": "把电子设备变成能在临床安全使用的治疗工具，持续检测及控制身体功能。",
+          "past": "起搏器技术改变特定心脏节律障碍患者的治疗选择。",
+          "present": "心血管、神经科学、医疗外科等医疗技术组合。",
+          "future": "微型化、机器人和远程监测需以临床、安全、可靠性与监管为边界。",
+          "source": "https://www.mnhs.org/mnopedia/search/index/group/medtronic",
+          "path": "history/civilization/companies/medtronic.md",
+          "diagram": "history/civilization/companies/medtronic.svg",
+          "products": "history/civilization/companies/medtronic-products.md",
+          "culture": "history/civilization/companies/medtronic.md#culture",
+          "pay": "history/civilization/companies/medtronic.md#pay",
+          "extra": true,
+          "people": {
+            "english": "Medtronic plc",
+            "origin": "1949，美国明尼阿波利斯（历史起点）",
+            "founders": "Earl Bakken（电子工程师）；Palmer Hermundslie（共同创办者）；心外科医生 Walton Lillehei（早期合作）",
+            "bio": "从维修医疗设备的车库起步，1957年临床医生提出停电时起搏器需要可靠供电，工程师与医生合作制成电池供电装置。",
+            "story": "在1957 电池供电起搏器这一关键转折中，把电子设备变成能在临床安全使用的治疗工具，持续检测及控制身体功能。 起搏器技术改变特定心脏节律障碍患者的治疗选择。",
+            "lesson": "用明确的临床问题定义工程产品，安全可靠优先于技术炫耀。",
+            "source": "https://www.mnhs.org/mnopedia/search/index/group/medtronic",
+            "path": "history/civilization/founders-v2.md#bio-medtronic"
+          },
+          "current": {
+            "status": "现存企业",
+            "business": "心血管、神经科学、外科等医疗技术产品与服务（组合随拆分变化）",
+            "products": "心脏起搏器、Micra、神经调控、Hugo RAS",
+            "latest": "FY2027 Q2截至2026-10-30营收94亿美元，同比增长4.5%（报告口径）。",
+            "source": "https://news.medtronic.com/2026-11-24-Medtronic-reports-second-quarter-fiscal-2027-results-performance-reflects-consistent-execution-across-the-portfolio",
+            "note": "财报与产品证据分别标注；不能把合作方收入当成自身收入。",
+            "checked": "2026-12-31",
+            "path": "history/civilization/current-business.md#current-medtronic"
+          }
+        },
+        {
+          "slug": "thermofisher",
+          "name": "赛默飞 Thermo Fisher",
+          "pivot": "2006 科研仪器与耗材平台",
+          "why": "科研人员不仅需要理论，也需要可重复的测量、试剂、制造和服务能力。",
+          "past": "仪器和用品平台降低实验室采购、测量与研究组织成本。",
+          "present": "分析仪器、生命科学、诊断、临床/生物制药服务覆盖多个实验环节。",
+          "future": "自动化实验室与AI分析可提高效率，仍需校准和独立验证。",
+          "source": "https://ir.thermofisher.com/investors/news-events/news/news-details/2006/Thermo-Electron-and-Fisher-Scientific-to-Combine-in-Industry-Transforming-Transaction-2006-5-8/default.aspx",
+          "path": "history/civilization/companies/thermofisher.md",
+          "diagram": "history/civilization/companies/thermofisher.svg",
+          "products": "history/civilization/companies/thermofisher-products.md",
+          "culture": "history/civilization/companies/thermofisher.md#culture",
+          "pay": "history/civilization/companies/thermofisher.md#pay",
+          "extra": true,
+          "people": {
+            "english": "Thermo Fisher Scientific Inc.",
+            "origin": "2006，美国；Thermo Electron与Fisher Scientific合并",
+            "founders": "Chester G. Fisher（前身Fisher Scientific创办人）；George Hatsopoulos（Thermo Electron创办者）；2006合并领导团队",
+            "bio": "Fisher早期从实验室供应进入科研工具，Hatsopoulos从工程热力学及仪器技术进入产业；2006合并测量设备、耗材及实验室渠道，不将现代集团视为单人创办。",
+            "story": "在2006 科研仪器与耗材平台这一关键转折中，科研人员不仅需要理论，也需要可重复的测量、试剂、制造和服务能力。 仪器和用品平台降低实验室采购、测量与研究组织成本。",
+            "lesson": "测量工具决定科研是否能够可靠重复；销售量不等同科学发现归属。",
+            "source": "https://ir.thermofisher.com/investors/news-events/news/news-details/2006/Thermo-Electron-and-Fisher-Scientific-to-Combine-in-Industry-Transforming-Transaction-2006-5-8/default.aspx",
+            "path": "history/civilization/founders-v2.md#bio-thermofisher"
+          },
+          "current": {
+            "status": "现存企业",
+            "business": "生命科学解决方案、分析仪器、专科诊断、实验室产品及生物制药服务",
+            "products": "Orbitrap质谱、Applied Biosystems PCR、Fisher Scientific与Gibco产品",
+            "latest": "2026 Q3截至2026-09-26营收121.4亿美元（+9%，有机增长6%），GAAP稀释EPS 4.64美元。",
+            "source": "https://ir.thermofisher.com/investors/news-events/news/news-details/2026/Thermo-Fisher-Scientific-Reports-Third-Quarter-2026-Results/",
+            "note": "财报与产品证据分别标注；不能把合作方收入当成自身收入。",
+            "checked": "2026-12-31",
+            "path": "history/civilization/current-business.md#current-thermofisher"
           }
         }
       ]
     }
   ],
-  "overview": "history/civilization/overview.svg",
+  "overview": "history/civilization/overview-v2.svg",
   "sources": [
     {
       "title": "科学基础：计算机历史博物馆半导体时间线",
@@ -1991,13 +2049,537 @@
   ],
   "founderOverview": {
     "path": "history/civilization/founders.md",
-    "diagram": "history/civilization/founders-paths.svg",
-    "quoteCount": 21
+    "diagram": "history/civilization/founders-paths-v2.svg",
+    "quoteCount": 15
   },
   "currentOverview": {
     "path": "history/civilization/current-business.md",
     "diagram": "history/civilization/tencent-revenue-2026q3.svg",
     "checked": "2026-12-31",
     "count": 50
-  }
+  },
+  "newProducts": [
+    {
+      "slug": "pfizer",
+      "company": "辉瑞 Pfizer",
+      "name": "深罐发酵：青霉素",
+      "background": "采用精细化工及已有发酵经验",
+      "article": "history/civilization/companies/pfizer-products.html#p01",
+      "diagram": "history/civilization/companies/pfizer-p01.svg",
+      "highlight": "ACS认为辉瑞成功使用深罐发酵扩大产量；并不是发现者，也不是唯一制造商。",
+      "choice": "1940年代政府、大学与药企共同开发，辉瑞投入深罐设备",
+      "competition": "Merck、Squibb、Abbott；比较合格产量、每剂成本、无菌质量",
+      "metric": "ACS认为辉瑞成功使用深罐发酵扩大产量；并不是发现者，也不是唯一制造商。",
+      "source": "https://www.acs.org/education/whatischemistry/landmarks/penicillin.html"
+    },
+    {
+      "slug": "pfizer",
+      "company": "辉瑞 Pfizer",
+      "name": "Comirnaty：mRNA疫苗",
+      "background": "疫情中急需能验证、量产并分发的疫苗",
+      "article": "history/civilization/companies/pfizer-products.html#p02",
+      "diagram": "history/civilization/companies/pfizer-p02.svg",
+      "highlight": "2021-08-23 FDA正式批准特定人群用途，后续标签变化以监管为准。",
+      "choice": "BioNTech与辉瑞合作临床、监管及供应链，2020美国EUA、2021正式批准",
+      "competition": "Moderna；比较经验证适应证、生产交付、供应链以及真实世界安全监测",
+      "metric": "2021-08-23 FDA正式批准特定人群用途，后续标签变化以监管为准。",
+      "source": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-covid-19-vaccine"
+    },
+    {
+      "slug": "pfizer",
+      "company": "辉瑞 Pfizer",
+      "name": "创新药：Eliquis等",
+      "background": "人口老龄化和慢性疾病长期治疗需要成熟循证证据",
+      "article": "history/civilization/companies/pfizer-products.html#p03",
+      "diagram": "history/civilization/companies/pfizer-p03.svg",
+      "highlight": "2026 Q3财报指出抗凝、癌症、偏头痛药物对营收有贡献；不是单品详细销售额。",
+      "choice": "与Bristol Myers Squibb合作商业化抗凝药Eliquis；肿瘤组合通过研发及并购拓展",
+      "competition": "其他抗凝药和创新药公司；按获批用途、试验、支付与安全评估",
+      "metric": "2026 Q3财报指出抗凝、癌症、偏头痛药物对营收有贡献；不是单品详细销售额。",
+      "source": "https://www.pfizer.com/news/articles/pfizer_s_third_quarter_results_reflect_confidence_and_momentum"
+    },
+    {
+      "slug": "merck",
+      "company": "默沙东 Merck & Co.",
+      "name": "Gardasil：HPV疫苗",
+      "background": "部分HPV感染与多种癌症相关，需要在疾病发生前降低感染相关风险",
+      "article": "history/civilization/companies/merck-products.html#p01",
+      "diagram": "history/civilization/companies/merck-p01.svg",
+      "highlight": "FDA标签初始批准2006；适应证以现行标签为准。",
+      "choice": "基于重组疫苗技术，2006年四价Gardasil获美国初始批准，后有九价疫苗",
+      "competition": "GSK Cervarix等；比较获批覆盖型别、证据、可及性",
+      "metric": "FDA标签初始批准2006；适应证以现行标签为准。",
+      "source": "https://www.merck.com/product/usa/pi_circulars/g/gardasil/gardasil_pi.pdf"
+    },
+    {
+      "slug": "merck",
+      "company": "默沙东 Merck & Co.",
+      "name": "Keytruda：肿瘤免疫治疗",
+      "background": "癌细胞可利用免疫检查点逃避免疫系统识别",
+      "article": "history/civilization/companies/merck-products.html#p02",
+      "diagram": "history/civilization/companies/merck-p02.svg",
+      "highlight": "2026 Q3 Keytruda/Qlex销售86.01亿美元，非所有癌症均适用。",
+      "choice": "以阻断PD-1通路的抗体推进适应证临床验证，再扩大多个获批用途及制剂形式",
+      "competition": "BMS Opdivo、Roche Tecentriq；按癌种及临床试验比较",
+      "metric": "2026 Q3 Keytruda/Qlex销售86.01亿美元，非所有癌症均适用。",
+      "source": "https://www.merck.com/wp-content/uploads/sites/124/2026/10/MRK-11.04.2026-10Q.pdf#page=34"
+    },
+    {
+      "slug": "merck",
+      "company": "默沙东 Merck & Co.",
+      "name": "动物健康",
+      "background": "食物供应链和伴侣动物需要预防、控制疾病",
+      "article": "history/civilization/companies/merck-products.html#p03",
+      "diagram": "history/civilization/companies/merck-p03.svg",
+      "highlight": "2026 Q3动物健康销售17亿美元；非人用疫苗收入。",
+      "choice": "把研发与制造能力延伸到兽用疫苗、药品及相关服务",
+      "competition": "Zoetis、Boehringer Ingelheim；比较动物种类、证据及供应",
+      "metric": "2026 Q3动物健康销售17亿美元；非人用疫苗收入。",
+      "source": "https://www.sec.gov/Archives/edgar/data/310158/000110465926119825/tm2628203d1_ex99-1.htm"
+    },
+    {
+      "slug": "roche",
+      "company": "罗氏 Roche（含Genentech）",
+      "name": "Herceptin：靶向抗体",
+      "background": "部分乳腺癌肿瘤具有HER2过表达",
+      "article": "history/civilization/companies/roche-products.html#p01",
+      "diagram": "history/civilization/companies/roche-p01.svg",
+      "highlight": "1998年首批美国销售3050万美元（当年部分年度），不能推算现今销售。",
+      "choice": "Genentech将针对HER2的抗体与受试者选择、试验和生产结合，1998美国获批",
+      "competition": "HER2靶向药物、化疗等；按疾病分期及证据评估",
+      "metric": "1998年首批美国销售3050万美元（当年部分年度），不能推算现今销售。",
+      "source": "https://www.gene.com/download/pdf/1998_annual-report.pdf#page=8"
+    },
+    {
+      "slug": "roche",
+      "company": "罗氏 Roche（含Genentech）",
+      "name": "cobas：检测平台",
+      "background": "临床实验室需准确、重复和规模化处理样本",
+      "article": "history/civilization/companies/roche-products.html#p02",
+      "diagram": "history/civilization/companies/roche-p02.svg",
+      "highlight": "2026年前九月诊断销售102.81亿瑞郎；2026公司披露pTau217检测已获得FDA clearance，不能等同于单独确诊全部疾病。",
+      "choice": "构建仪器、试剂、软件和维护服务；将技术扩展到免疫分析、分子、病理",
+      "competition": "Abbott、Siemens Healthineers、Thermo Fisher；验证灵敏度、特异性、周转时间",
+      "metric": "2026年前九月诊断销售102.81亿瑞郎；2026公司披露pTau217检测已获得FDA clearance，不能等同于单独确诊全部疾病。",
+      "source": "https://www.roche.com/media/releases/med-cor-2026-10-22"
+    },
+    {
+      "slug": "roche",
+      "company": "罗氏 Roche（含Genentech）",
+      "name": "Ocrevus：神经免疫药物",
+      "background": "某些多发性硬化患者需疾病修饰治疗",
+      "article": "history/civilization/companies/roche-products.html#p03",
+      "diagram": "history/civilization/companies/roche-p03.svg",
+      "highlight": "现药品分部九个月销售362.12亿瑞郎；不作为Ocrevus单品额，现行批准用途见监管标签。",
+      "choice": "研发针对B细胞的抗体，通过分型临床和监管后开展商业化，扩展剂型与服务",
+      "competition": "Novartis Kesimpta等；按病型、给药、证据和监测比较",
+      "metric": "现药品分部九个月销售362.12亿瑞郎；不作为Ocrevus单品额，现行批准用途见监管标签。",
+      "source": "https://www.roche.com/investors/updates/inv-update-2026-10-22"
+    },
+    {
+      "slug": "novartis",
+      "company": "诺华 Novartis",
+      "name": "Gleevec：分子靶向小分子",
+      "background": "CML与特定异常蛋白相关，需针对其功能",
+      "article": "history/civilization/companies/novartis-products.html#p01",
+      "diagram": "history/civilization/companies/novartis-p01.svg",
+      "highlight": "2001 FDA批准里程碑，不代表所有癌症适用。",
+      "choice": "基于研究与临床协作推进imatinib，2001美国加速批准；围绕不同适应证继续验证",
+      "competition": "后续TKI药物；按患者群体、长期疗效和耐受性比较",
+      "metric": "2001 FDA批准里程碑，不代表所有癌症适用。",
+      "source": "https://www.cancer.gov/about-nci/budget/about-budget-proposal/nci-plan-2004.pdf#page=41"
+    },
+    {
+      "slug": "novartis",
+      "company": "诺华 Novartis",
+      "name": "Kymriah：CAR-T",
+      "background": "部分复发或难治血液肿瘤缺少治疗选择",
+      "article": "history/civilization/companies/novartis-products.html#p02",
+      "diagram": "history/civilization/companies/novartis-p02.svg",
+      "highlight": "2017-08-30 FDA首次批准CAR-T产品用于特定儿童和青年患者群体。",
+      "choice": "与科研机构协作，改造患者T细胞以识别癌细胞，建立个体化细胞制备与监管流程",
+      "competition": "其他CAR-T、抗体及标准治疗；看适应证、临床效果、风险与交付周期",
+      "metric": "2017-08-30 FDA首次批准CAR-T产品用于特定儿童和青年患者群体。",
+      "source": "https://www.novartis.com/us-en/news/media-releases/novartis-receives-first-ever-fda-approval-car-t-cell-therapy-kymriahtm-tisagenlecleucel-ctl019-children-and-young-adults-b-cell-all-refractory-or-has-relapsed-least-twice"
+    },
+    {
+      "slug": "novartis",
+      "company": "诺华 Novartis",
+      "name": "Kisqali／Pluvicto：不同癌症技术路线",
+      "background": "不同肿瘤存在不同生物学靶点和患者需要",
+      "article": "history/civilization/companies/novartis-products.html#p03",
+      "diagram": "history/civilization/companies/novartis-p03.svg",
+      "highlight": "2026 Q3 Kisqali销售18.21亿美元，Pluvicto 6.74亿；不能把两者疗效互相套用。",
+      "choice": "开发CDK4/6抑制剂Kisqali；将放射性配体用于特定PSMA阳性前列腺癌的Pluvicto；分别试验及商业交付",
+      "competition": "Pfizer Ibrance、Lilly Verzenio及放射配体竞争者；分别核实适应证、供应能力",
+      "metric": "2026 Q3 Kisqali销售18.21亿美元，Pluvicto 6.74亿；不能把两者疗效互相套用。",
+      "source": "https://www.novartis.com/news/media-releases/novartis-delivered-sales-growth-and-core-margin-expansion-q3-raised-fy-core-operating-income-guidance"
+    },
+    {
+      "slug": "lilly",
+      "company": "礼来 Eli Lilly",
+      "name": "胰岛素：从发现到规模供应",
+      "background": "治疗用胰岛素发现后，制备规模和纯度决定可获得性",
+      "article": "history/civilization/companies/lilly-products.html#p01",
+      "diagram": "history/civilization/companies/lilly-p01.svg",
+      "highlight": "1923商业化节点；药物及剂量必须由专业医生判断。",
+      "choice": "礼来与多伦多大学等合作将胰岛素推进工业生产，1923商业供给；1980年代重组胰岛素扩大新工艺",
+      "competition": "Novo Nordisk、Sanofi；按适应证、供给和可及性",
+      "metric": "1923商业化节点；药物及剂量必须由专业医生判断。",
+      "source": "https://www.lilly.com/eu/story/the-story-of-insulin"
+    },
+    {
+      "slug": "lilly",
+      "company": "礼来 Eli Lilly",
+      "name": "Mounjaro：代谢创新药",
+      "background": "部分2型糖尿病患者需改善血糖控制",
+      "article": "history/civilization/companies/lilly-products.html#p02",
+      "diagram": "history/civilization/companies/lilly-p02.svg",
+      "highlight": "2026 Q3营收107.23亿美元，增长65%；不是任意减重适应证。",
+      "choice": "开发GIP和GLP-1受体激动剂tirzepatide；2022 FDA首次批准特定2型糖尿病用途，再全球申请和扩产",
+      "competition": "Novo Nordisk其他代谢药；按批准用途、试验和安全、药物可及性比较",
+      "metric": "2026 Q3营收107.23亿美元，增长65%；不是任意减重适应证。",
+      "source": "https://investor.lilly.com/news-releases/news-release-details/fda-approves-lillys-mounjarotm-tirzepatide-injection-first-and"
+    },
+    {
+      "slug": "lilly",
+      "company": "礼来 Eli Lilly",
+      "name": "Zepbound：同一成分不同适应证",
+      "background": "慢性体重管理等疾病场景需独立临床与监管证据",
+      "article": "history/civilization/companies/lilly-products.html#p03",
+      "diagram": "history/civilization/companies/lilly-p03.svg",
+      "highlight": "2026 Q3 Zepbound销售53.52亿美元；仅为品牌销售、并非体重改善量或疗效统计。",
+      "choice": "以tirzepatide另品牌开展针对相应群体的验证与申报，获批后建设供应",
+      "competition": "其他批准的慢病治疗方案；按地区标签、长期结局、风险及供应比较",
+      "metric": "2026 Q3 Zepbound销售53.52亿美元；仅为品牌销售、并非体重改善量或疗效统计。",
+      "source": "https://investor.lilly.com/static-files/f5a89e04-cf8b-4d6f-838d-5d57521004d0#page=10"
+    },
+    {
+      "slug": "illumina",
+      "company": "因美纳 Illumina",
+      "name": "Genome Analyzer／HiSeq：短读长测序",
+      "background": "传统逐片读取限制通量",
+      "article": "history/civilization/companies/illumina-products.html#p01",
+      "diagram": "history/civilization/companies/illumina-p01.svg",
+      "highlight": "Illumina 2023报告记录从Genome Analyzer到HiSeq/NovaSeq X的技术路线。",
+      "choice": "通过并行合成测序技术读取大量DNA片段，2007 Genome Analyzer上线、后续HiSeq扩大通量",
+      "competition": "Sanger、MGI及其他平台；比较错误率、通量、成本及适用任务",
+      "metric": "Illumina 2023报告记录从Genome Analyzer到HiSeq/NovaSeq X的技术路线。",
+      "source": "https://assets.illumina.com/content/dam/illumina/gcs/assembled-assets/marketing-literature/illumina-csr-report-2023/illumina-csr-report-2023-english.pdf#page=6"
+    },
+    {
+      "slug": "illumina",
+      "company": "因美纳 Illumina",
+      "name": "NovaSeq X：高通量平台",
+      "background": "科研中心需要更大规模、更低单位测序成本",
+      "article": "history/civilization/companies/illumina-products.html#p02",
+      "diagram": "history/civilization/companies/illumina-p02.svg",
+      "highlight": "2026 Q3集团11.3亿美元；设备收入未单列。测序成本不是完整临床检测费用。",
+      "choice": "在旧有SBS和生物信息技术基础上提升并行规模，2023开始发货，2026临床需求和部署继续推动业务",
+      "competition": "MGI、PacBio、Oxford Nanopore；比较任务需求、读长、每样本成本与数据质量",
+      "metric": "2026 Q3集团11.3亿美元；设备收入未单列。测序成本不是完整临床检测费用。",
+      "source": "https://investor.illumina.com/node/29331/ixbrl-viewer"
+    },
+    {
+      "slug": "illumina",
+      "company": "因美纳 Illumina",
+      "name": "TruSight Oncology 500：肿瘤测序组合",
+      "background": "单一标记不能满足所有科研或临床分析任务",
+      "article": "history/civilization/companies/illumina-products.html#p03",
+      "diagram": "history/civilization/companies/illumina-p03.svg",
+      "highlight": "v2规格资料包含不同系统的8至480样本/流动槽（非同设备比较）。",
+      "choice": "以DNA/RNA分析面板、测序及DRAGEN等软件组成工作流；必须按当地产品标识与用途验证",
+      "competition": "Foundation Medicine、其他NGS面板；比较目标基因、检测限和临床效用",
+      "metric": "v2规格资料包含不同系统的8至480样本/流动槽（非同设备比较）。",
+      "source": "https://support.illumina.com/content/dam/illumina/gcs/assembled-assets/marketing-literature/trusight-oncology-500-v2-datasheet-m-gl-03460/tso500-v2-datasheet-m-gl-03460.pdf#page=3"
+    },
+    {
+      "slug": "crispr",
+      "company": "CRISPR Therapeutics",
+      "name": "Casgevy：CRISPR协作疗法",
+      "background": "特定镰状细胞病、输血依赖型β地贫患者需要治疗选择",
+      "article": "history/civilization/companies/crispr-products.html#p01",
+      "diagram": "history/civilization/companies/crispr-p01.svg",
+      "highlight": "2026 Q3 Casgevy合作产品销售9900万美元；公司总营收1266.9万美元，不可混加。",
+      "choice": "CRISPR Therapeutics与Vertex开发体外编辑自体造血干细胞，验证后2023获FDA首项CRISPR疗法批准",
+      "competition": "其他基因疗法、移植及标准治疗；比较批准范围、长期结局、可及性",
+      "metric": "2026 Q3 Casgevy合作产品销售9900万美元；公司总营收1266.9万美元，不可混加。",
+      "source": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapies-treat-patients-sickle-cell-disease"
+    },
+    {
+      "slug": "crispr",
+      "company": "CRISPR Therapeutics",
+      "name": "zugo-cel：在研细胞疗法",
+      "background": "部分患者需要更可扩展的细胞治疗方式",
+      "article": "history/civilization/companies/crispr-products.html#p02",
+      "diagram": "history/civilization/companies/crispr-p02.svg",
+      "highlight": "2026 Q3更新提及zugo-cel Phase 1数据；无已确认商业销售。",
+      "choice": "研究异体CAR-T，探索肿瘤及特定免疫疾病；2026仍进行临床数据验证",
+      "competition": "其他异体与自体细胞疗法；看试验安全和有效性、免疫风险",
+      "metric": "2026 Q3更新提及zugo-cel Phase 1数据；无已确认商业销售。",
+      "source": "https://ir.crisprtx.com/node/15326/pdf#page=1"
+    },
+    {
+      "slug": "crispr",
+      "company": "CRISPR Therapeutics",
+      "name": "CTX310：在研体内编辑",
+      "background": "某些脂质代谢问题存在遗传和分子靶点",
+      "article": "history/civilization/companies/crispr-products.html#p03",
+      "diagram": "history/civilization/companies/crispr-p03.svg",
+      "highlight": "2026 Q3提及1b期数据及RMAT designation；不是FDA上市批准。",
+      "choice": "探索体内编辑ANGPTL3相关路线，按临床方案评估风险和效益",
+      "competition": "药物和其他基因编辑平台（如Intellia等）；比较临床证据及长期安全",
+      "metric": "2026 Q3提及1b期数据及RMAT designation；不是FDA上市批准。",
+      "source": "https://ir.crisprtx.com/node/15326/pdf#page=1"
+    },
+    {
+      "slug": "biontech",
+      "company": "BioNTech",
+      "name": "Comirnaty：mRNA疫苗",
+      "background": "疫情爆发需要快速验证免疫保护与量产",
+      "article": "history/civilization/companies/biontech-products.html#p01",
+      "diagram": "history/civilization/companies/biontech-p01.svg",
+      "highlight": "2021-08-23美国正式批准；集团2026 Q3收入12.892亿欧元非全部归该产品。",
+      "choice": "与Pfizer协作，候选mRNA、临床试验、生产、监管同步推进；2020美国EUA、2021正式批准",
+      "competition": "Moderna疫苗及其他批准疫苗；按当期标签、有效性和供应比较",
+      "metric": "2021-08-23美国正式批准；集团2026 Q3收入12.892亿欧元非全部归该产品。",
+      "source": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-covid-19-vaccine"
+    },
+    {
+      "slug": "biontech",
+      "company": "BioNTech",
+      "name": "BNT122：个体化mRNA癌症疗法（在研）",
+      "background": "肿瘤患者的分子特征可能不同",
+      "article": "history/civilization/companies/biontech-products.html#p02",
+      "diagram": "history/civilization/companies/biontech-p02.svg",
+      "highlight": "2026-08-28终止该特定试验；不是整个项目所有研究均已终止，也没有获批销售。",
+      "choice": "与合作伙伴研究个体化候选方案，通过分期试验寻找适用患者群体；2026宣布终止一项结直肠癌单药2期试验",
+      "competition": "Moderna等个体化免疫疗法研究；比较试验结论和局限",
+      "metric": "2026-08-28终止该特定试验；不是整个项目所有研究均已终止，也没有获批销售。",
+      "source": "https://www.biontech.com/us/en/home/mediaroom/news/statements/2026/08/BioNTech-Provides-Update-on-Phase-2-Clinical-Trial-of-Autogene-Cevumeran-in-Resected-Colorectal-Cancer.html"
+    },
+    {
+      "slug": "biontech",
+      "company": "BioNTech",
+      "name": "pumitamig：在研肿瘤组合",
+      "background": "单一靶向机制并不能覆盖全部患者",
+      "article": "history/civilization/companies/biontech-products.html#p03",
+      "diagram": "history/civilization/companies/biontech-p03.svg",
+      "highlight": "2026 Q3公司公告提及3期试验；无商业上市推断。",
+      "choice": "通过合作推进候选抗体及组合临床研究，2026财报讨论首个全球3期组合试验",
+      "competition": "其他免疫治疗/双特异抗体候选；按研究阶段、证据、安全比较",
+      "metric": "2026 Q3公司公告提及3期试验；无商业上市推断。",
+      "source": "https://www.biontech.com/int/en/home/mediaroom/news/press-releases/2026/11/BioNTech-Announces-Third-Quarter-2026-Financial-Results-and-Corporate-Update.html"
+    },
+    {
+      "slug": "medtronic",
+      "company": "美敦力 Medtronic",
+      "name": "起搏器：从外部装置到小型植入",
+      "background": "停电风险暴露外接电源设备的问题",
+      "article": "history/civilization/companies/medtronic-products.html#p01",
+      "diagram": "history/civilization/companies/medtronic-p01.svg",
+      "highlight": "1957年电池供电里程碑；早期植入技术有多个贡献者，不宣称唯一发明。",
+      "choice": "Bakken与临床专家组织电池供电起搏器，随后植入式、可编程及无导线设备技术迭代",
+      "competition": "Abbott、Boston Scientific；比较批准用途、植入风险、寿命与随访",
+      "metric": "1957年电池供电里程碑；早期植入技术有多个贡献者，不宣称唯一发明。",
+      "source": "https://www.medtronic.com/en-us/our-company/history.html"
+    },
+    {
+      "slug": "medtronic",
+      "company": "美敦力 Medtronic",
+      "name": "Micra：无导线起搏",
+      "background": "传统导线与装置结构在特定患者可能构成限制",
+      "article": "history/civilization/companies/medtronic-products.html#p02",
+      "diagram": "history/civilization/companies/medtronic-p02.svg",
+      "highlight": "不因小型化自动推论疗效更优；FY2027 Q2集团营收94亿美元，单品不能套用。",
+      "choice": "缩小并整合起搏系统、按临床和监管要求验证，拓展适用产品系列",
+      "competition": "Abbott无导线方案及传统设备；按适应证、并发症、服务比较",
+      "metric": "不因小型化自动推论疗效更优；FY2027 Q2集团营收94亿美元，单品不能套用。",
+      "source": "https://www.medtronic.com/en-us/our-company/history.html"
+    },
+    {
+      "slug": "medtronic",
+      "company": "美敦力 Medtronic",
+      "name": "Hugo：机器人辅助手术",
+      "background": "微创操作需要稳定的器械控制与可视化",
+      "article": "history/civilization/companies/medtronic-products.html#p03",
+      "diagram": "history/civilization/companies/medtronic-p03.svg",
+      "highlight": "官方产品页面列明特定成人术式及训练要求，不称为自动独立手术。",
+      "choice": "开发机器人辅助系统、器械及培训，按当地监管逐步拓展手术用途",
+      "competition": "Intuitive Surgical da Vinci、其他机器人系统；看临床证据、成本与培训",
+      "metric": "官方产品页面列明特定成人术式及训练要求，不称为自动独立手术。",
+      "source": "https://www.medtronic.com/en-us/healthcare-professionals/specialties/surgical-robotics/hugo-robotic-assisted-surgery/products-and-system.html"
+    },
+    {
+      "slug": "thermofisher",
+      "company": "赛默飞 Thermo Fisher",
+      "name": "Orbitrap：质谱测量",
+      "background": "实验室要辨别复杂样品的分子信号",
+      "article": "history/civilization/companies/thermofisher-products.html#p01",
+      "diagram": "history/civilization/companies/thermofisher-p01.svg",
+      "highlight": "2005年原始发布；集团2026 Q3收入121.4亿美元不能算作单一质谱。",
+      "choice": "Thermo Electron于2005推出LTQ Orbitrap，通过高分辨测量提升研究能力，后不断演进仪器和软件",
+      "competition": "Waters、Agilent、Bruker、SCIEX；比灵敏度、分辨率、重复性和成本",
+      "metric": "2005年原始发布；集团2026 Q3收入121.4亿美元不能算作单一质谱。",
+      "source": "https://ir.thermofisher.com/investors/news-events/news/news-details/2005/Thermo-Electron-Introduces-Breakthrough-Mass-Spectrometry-Technology-2005-6-6/default.aspx"
+    },
+    {
+      "slug": "thermofisher",
+      "company": "赛默飞 Thermo Fisher",
+      "name": "Applied Biosystems：PCR与分子检测工具",
+      "background": "DNA研究需获得足够可测样本与可重复检测",
+      "article": "history/civilization/companies/thermofisher-products.html#p02",
+      "diagram": "history/civilization/companies/thermofisher-p02.svg",
+      "highlight": "PCR可复制特定DNA片段；临床用途需专门监管验证，非所有研究用设备都能诊断。",
+      "choice": "通过设备、试剂和软件形成工作流，Life Technologies等业务纳入现代集团；PCR由Cetus等科研人员开发，不是赛默飞发明",
+      "competition": "Roche、Bio-Rad、Qiagen；比检测限、质量控制与用途",
+      "metric": "PCR可复制特定DNA片段；临床用途需专门监管验证，非所有研究用设备都能诊断。",
+      "source": "https://www.genome.gov/genetics-glossary/Polymerase-Chain-Reaction-PCR"
+    },
+    {
+      "slug": "thermofisher",
+      "company": "赛默飞 Thermo Fisher",
+      "name": "Fisher Scientific／生物制药服务",
+      "background": "实验室采购分散，药物从实验室放大到生产需要设施和耗材服务",
+      "article": "history/civilization/companies/thermofisher-products.html#p03",
+      "diagram": "history/civilization/companies/thermofisher-p03.svg",
+      "highlight": "2006宣布合并；2026 Q3财报PPI业务体系提升运营，新业务非一项药品。",
+      "choice": "2006合并利用仪器和渠道互补，后发展试剂、细胞培养材料和合同服务等",
+      "competition": "Danaher、Merck KGaA、其他CDMO和实验室供应商；比质量、供货、服务",
+      "metric": "2006宣布合并；2026 Q3财报PPI业务体系提升运营，新业务非一项药品。",
+      "source": "https://ir.thermofisher.com/investors/news-events/news/news-details/2026/Thermo-Fisher-Scientific-Reports-Third-Quarter-2026-Results/"
+    },
+    {
+      "slug": "carrier",
+      "company": "开利 Carrier",
+      "name": "早期空调：湿度控制",
+      "background": "纸张随湿度变化影响印刷质量",
+      "article": "history/civilization/companies/carrier-products.html#p01",
+      "diagram": "history/civilization/companies/carrier-p01.svg",
+      "highlight": "1902设计、1915公司化节点；并非发明所有制冷技术。",
+      "choice": "1902 Carrier在Buffalo Forge设计空气调节系统，1911形成湿空气计算方法，1915创业",
+      "competition": "Trane、Daikin、Johnson Controls；比温湿度稳定、能耗、维护",
+      "metric": "1902设计、1915公司化节点；并非发明所有制冷技术。",
+      "source": "https://www.carrier.com/carrieruniversity/en/us/about-carrier/willis-carrier/"
+    },
+    {
+      "slug": "carrier",
+      "company": "开利 Carrier",
+      "name": "AquaEdge冷水机组：大型建筑温控",
+      "background": "楼宇、数据中心要带走持续产生的热量",
+      "article": "history/civilization/companies/carrier-products.html#p02",
+      "diagram": "history/civilization/companies/carrier-p02.svg",
+      "highlight": "19DV产品页面披露特定工况IPLV低至0.295（以页面测试条件与单位为准）；非所有项目保证。",
+      "choice": "以制冷循环、换热器、压缩机和控制系统降低能耗并支持部分负荷",
+      "competition": "Trane、Daikin、Johnson Controls；同工况比较效率、可靠性和全生命周期成本",
+      "metric": "19DV产品页面披露特定工况IPLV低至0.295（以页面测试条件与单位为准）；非所有项目保证。",
+      "source": "https://www.carrier.com/us/en/commercial/chillers/19dv/"
+    },
+    {
+      "slug": "carrier",
+      "company": "开利 Carrier",
+      "name": "冷链：运输制冷",
+      "background": "食品、药品经过物流时温度变化会损坏品质",
+      "article": "history/civilization/companies/carrier-products.html#p03",
+      "diagram": "history/civilization/companies/carrier-p03.svg",
+      "highlight": "2026 Q3集团订单为财报口径，并无此单品准确销售；温度要求由货品和规范确定。",
+      "choice": "将制冷系统安装到运输设备，配合温控记录、运维、交付网络",
+      "competition": "Thermo King等；比温度波动、故障率、能耗和服务",
+      "metric": "2026 Q3集团订单为财报口径，并无此单品准确销售；温度要求由货品和规范确定。",
+      "source": "https://www.sec.gov/Archives/edgar/data/1783180/000178318026000035/a99-q32026earningsexhibit.htm"
+    },
+    {
+      "slug": "veolia",
+      "company": "威立雅 Veolia",
+      "name": "城市供排水服务",
+      "background": "城市人口集中增加供水与排污需求",
+      "article": "history/civilization/companies/veolia-products.html#p01",
+      "diagram": "history/civilization/companies/veolia-p01.svg",
+      "highlight": "2026前9个月集团收入333.10亿欧元，不等于水务单项。",
+      "choice": "1853特许供水起点，逐步运营管网、净水厂与污水处理，形成长期公私合作项目",
+      "competition": "市政公共水务、Suez；水质、损漏、水价、安全可及性",
+      "metric": "2026前9个月集团收入333.10亿欧元，不等于水务单项。",
+      "source": "https://www.veolia.com/sites/g/files/dvc4206/files/imported-documents/2016/11/2015_Registration_Document_20160405_0.pdf#page=12"
+    },
+    {
+      "slug": "veolia",
+      "company": "威立雅 Veolia",
+      "name": "RO+EDI：工业高纯水",
+      "background": "芯片、制药等行业需要可控水质",
+      "article": "history/civilization/companies/veolia-products.html#p02",
+      "diagram": "history/civilization/companies/veolia-p02.svg",
+      "highlight": "公司产品说明给出不同水源与规格配置；2026前9月Water Technologies收入34.03亿欧元，并非该系统单品。",
+      "choice": "反渗透膜拦截溶解盐和杂质，再用电去离子进一步改善水质，结合监测、维护",
+      "competition": "Suez、DuPont膜技术和其他工业水方案；比出水品质、能耗、总成本",
+      "metric": "公司产品说明给出不同水源与规格配置；2026前9月Water Technologies收入34.03亿欧元，并非该系统单品。",
+      "source": "https://watertech.veolia.com/global/en/solutions/technologies/ro-edi-treatment-systems"
+    },
+    {
+      "slug": "veolia",
+      "company": "威立雅 Veolia",
+      "name": "废弃物与能源服务",
+      "background": "工业城市需要规范处理废弃物及能源",
+      "article": "history/civilization/companies/veolia-products.html#p03",
+      "diagram": "history/civilization/companies/veolia-p03.svg",
+      "highlight": "2026前九月业绩记载Clean Earth整合等；是否实现环境收益依项目监测。",
+      "choice": "通过资源回收、危险废物处理与能源项目构成服务组合，并依靠长期合同和监管",
+      "competition": "Waste Management、Suez、当地公共服务；比合规、污染控制及回收率",
+      "metric": "2026前九月业绩记载Clean Earth整合等；是否实现环境收益依项目监测。",
+      "source": "https://www.veolia.com/en/our-media/press-releases/nine-months-2026-key-figures"
+    },
+    {
+      "slug": "longi",
+      "company": "隆基绿能 LONGi",
+      "name": "单晶硅片",
+      "background": "要降低每瓦太阳能电池成本，材料性能与切片良率很重要",
+      "article": "history/civilization/companies/longi-products.html#p01",
+      "diagram": "history/civilization/companies/longi-p01.svg",
+      "highlight": "2026 Q3集团营收168.19亿人民币、归母亏损10.29亿；硅片不等于集团全收入。",
+      "choice": "从硅材料制造积累扩展单晶硅棒和硅片产能，优化纯度、厚度、材料利用率",
+      "competition": "TCL中环、其他硅片公司；比质量、成本、良率和客户认证",
+      "metric": "2026 Q3集团营收168.19亿人民币、归母亏损10.29亿；硅片不等于集团全收入。",
+      "source": "https://www.longi.com/en/development/"
+    },
+    {
+      "slug": "longi",
+      "company": "隆基绿能 LONGi",
+      "name": "Hi-MO X10：光伏组件",
+      "background": "屋顶面积固定，发电效率及耐久性影响收益",
+      "article": "history/civilization/companies/longi-products.html#p02",
+      "diagram": "history/civilization/companies/longi-p02.svg",
+      "highlight": "官方2024发布最大量产功率670W、最大组件效率24.8%，为特定型号声明非全年发电保证。",
+      "choice": "2024发布Hi-MO X10，HPBC 2.0背接触电池与TaiRay硅片结合，做成分布式组件",
+      "competition": "晶科、晶澳、天合、First Solar；同工况比效率、衰减、系统成本",
+      "metric": "官方2024发布最大量产功率670W、最大组件效率24.8%，为特定型号声明非全年发电保证。",
+      "source": "https://www.longi.com/en/news/longi-hpbc-2-new-product-hi-mo-x10-launch/"
+    },
+    {
+      "slug": "longi",
+      "company": "隆基绿能 LONGi",
+      "name": "分布式及地面光伏方案",
+      "background": "组件不会自己成为完整电站",
+      "article": "history/civilization/companies/longi-products.html#p03",
+      "diagram": "history/civilization/companies/longi-p03.svg",
+      "highlight": "2026 Q3财报显示亏损与收入下降；不能由组件功率推算电站收入。",
+      "choice": "把组件、电气设备和结构与安装、并网、维护等方案匹配；实际由各供应商协作",
+      "competition": "其他组件和系统集成方；按地点模拟发电、并网及运维、回收",
+      "metric": "2026 Q3财报显示亏损与收入下降；不能由组件功率推算电站收入。",
+      "source": "https://www.longi.com/en/investor/"
+    }
+  ],
+  "newCompanies": [
+    "pfizer",
+    "merck",
+    "roche",
+    "novartis",
+    "lilly",
+    "illumina",
+    "crispr",
+    "biontech",
+    "medtronic",
+    "thermofisher",
+    "carrier",
+    "veolia",
+    "longi"
+  ]
 }
