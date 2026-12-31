@@ -212,3 +212,20 @@
 | [Visa](cases/137-visa.md) | [Visa总部照片](https://commons.wikimedia.org/wiki/File:Visa_headquarters_-_August_2025_-_Sarah_Stierch.jpg) | 为什么不发信用卡的公司可以服务全球支付？ |
 | [Mastercard](cases/138-mastercard.md) | [纽约州Purchase总部旧航空图](https://commons.wikimedia.org/wiki/File:2000PurchaseSt-USGS.jpg) | 第二个大型卡网络如何通过联盟和技术成长？ |
 | [Adyen](cases/139-adyen.md) | [Adyen办公室档案](https://commons.wikimedia.org/wiki/File:2024_06_24_Adyen_Office_0206.jpg) | 为什么跨国商户需要一个统一支付系统？ |
+
+## 工业革命以来 · 第八批档案影像（不是视频）
+
+| 案例 | 档案入口 | 阅读提示 |
+| --- | --- | --- |
+| [罗斯柴尔德（Rothschild & Co）](cases/140-rothschild.md) | [伦敦New Court办公楼；Logo为历史N M Rothschild & Sons版本](https://commons.wikimedia.org/wiki/File:New_Court_Rothschild_Building.jpg) | 为什么工业化之前就需要跨境金融网络？ |
+| [怡和洋行（Jardine Matheson）](cases/141-jardine-matheson.md) | [香港中环怡和大厦，品牌标志见官方历史页面；原创识别牌非官方Logo](https://commons.wikimedia.org/wiki/File:Jardine_House_HK_Central.jpg) | 为何19世纪的贸易洋行最终成了多产业投资集团？ |
+| [三井物产（Mitsui & Co.）](cases/142-mitsui.md) | [三井物产总部大楼档案](https://commons.wikimedia.org/wiki/File:Mitsui_%26_Co._Headquarters_Building.jpg) | 为什么日本商社不是简单买进卖出？ |
+| [住友商事（Sumitomo Corporation）](cases/143-sumitomo-corporation.md) | [住友家族别子铜山战前档案，非现代商事资产照片](https://commons.wikimedia.org/wiki/File:Besshi_copper_mine.JPG) | 矿业家族的经营原则如何变成现代商社？ |
+| [西尔斯（Sears, Roebuck & Co.）](cases/144-sears.md) | [1906芝加哥Sears设施历史影像](https://commons.wikimedia.org/wiki/File:Engine_Room_in_the_Power_Plant_-_Sears_Roebuck_Chicago_ILL_1906_%286043221102%29.jpg) | 纸质目录曾是世界最大的购物入口之一，为何最终式微？ |
+| [F. W. Woolworth（伍尔沃斯）](cases/145-woolworth.md) | [1913 Woolworth大楼档案；不同于澳洲Woolworths](https://commons.wikimedia.org/wiki/File:Woolworth_Building_New_York_1913_01.jpg) | 为什么小商品固定价是巨大零售创新，最终又被淘汰？ |
+| [DHL Group（敦豪）](cases/146-dhl.md) | [DHL涂装EAT Leipzig货机档案（2014）](https://commons.wikimedia.org/wiki/File:D-AEAN_%2814993906349%29.jpg) | 为什么提前送文件就能发展成全球物流网络？ |
+| [UPS（联合包裹）](cases/147-ups.md) | [UPS美国典型配送车，Logo为1961–2003历史版本](https://commons.wikimedia.org/wiki/File:Typical_UPS_delivery_truck.JPG) | 从西雅图100美元起家的信使如何实现全国覆盖？ |
+| [FedEx（联邦快递）](cases/148-fedex.md) | [2022年FedEx Express MD-11货机档案；Logo为1994–2021版本](https://commons.wikimedia.org/wiki/File:McDonnell_Douglas_MD-11%28F%29_%E2%80%98N591FE%E2%80%99_FedEx_Express_%2852048798204%29.jpg) | 为什么一家航空快递的核心产品是“明天送到”？ |
+| [华润集团（China Resources）](cases/149-china-resources.md) | [香港华润大厦；标志见公司官网及各上市披露（文字识别牌非官方Logo）](https://commons.wikimedia.org/wiki/File:Rlp_china_resources_building.JPG) | 从进出口贸易公司如何逐步转向大众消费与城乡基础设施？ |
+| [中国石油集团与中国石油股份（CNPC / PetroChina）](cases/150-cnpc.md) | [常州中国石油加油站；集团Logo见官方披露，此处名称识别牌非官方Logo](https://commons.wikimedia.org/wiki/File:PetroChina_station_%28Longhutang%2C_Xinbei%2C_Changzhou%29.jpg) | 从油田勘探到加油站的产业链为什么必须长期投资？ |
+| [中国一汽（FAW）](cases/151-faw.md) | [2019展出的1956解放CA10车型；一汽官方标志见集团官网，文字识别牌非官方Logo](https://commons.wikimedia.org/wiki/File:Jiefang_CA10_at_PRC70_Exhibition_%2820191203152134%29.jpg) | 从第一辆国产卡车到自主和合资并行的汽车集团，关键选择是什么？ |

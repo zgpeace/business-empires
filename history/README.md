@@ -6,7 +6,7 @@
 
 ![从蒸汽动力到AI的六个历史阶段](../images/industrial-timeline.svg)
 
-本页按案例起点组织全部 **139** 家已写企业（七批共84家新增、307个新增产品或业务故事），时间段用于导航，不代表每家公司只属于该时代。工业革命以来的企业没有统一、可穷尽的名单；下方另外列出拟建设主题。历史上存在特许经营、殖民剥削或垄断等情况，应结合制度、劳工、环境及竞争责任分析，而非只讲成功。
+本页按案例起点组织全部 **151** 家已写企业（八批共96家新增、358个新增产品或业务故事），时间段用于导航，不代表每家公司只属于该时代。工业革命以来的企业没有统一、可穷尽的名单；下方另外列出拟建设主题。历史上存在特许经营、殖民剥削或垄断等情况，应结合制度、劳工、环境及竞争责任分析，而非只讲成功。
 
 ## 先读12家新增企业：从工业底座到计算与汽车
 
@@ -135,24 +135,45 @@
 | [字节跳动（ByteDance） · 2012](../cases/128-bytedance.md) | 为什么一家新闻推荐创业公司能成为全球内容和AI平台？ | [6项](../products/128-bytedance.md) | 官方产品页称应用组合覆盖150多个市场、全球用户超20亿（组合口径，不是去重MAU）；WSJ 2026年报道上半年收入约1200亿美元、增长超30%（知情人士数据，未经公开审计） |
 | [滴滴出行（DiDi） · 2012](../cases/129-didi.md) | 为什么从手机叫出租车开始，滴滴能把城市运力变成线上平台？ | [4项](../products/129-didi.md) | 2026Q3收入657亿元（+12.2%），核心平台GTV1408亿元（+21.5%），订单52.26亿（+11.5%）；归母亏损约7.92亿元（非平台交易额） |
 
-## 全部139家：按创立时代浏览
+## 第八批12家：金融、贸易、零售、物流与中国工业
 
-### 1750–1849 · 蒸汽、机械化与早期工业（10 家）
+[物流枢纽辐射](../visuals/logistics-hub-spoke.svg) · [UPS合同工资阶梯](../visuals/ups-union-pay-progression.svg) · [两家零售帝国的演变](../visuals/sears-woolworth-trajectories.svg)
+
+| 企业与成立起点 | 商业问题 | 详细产品故事 | 最近核实节点 |
+| --- | --- | --- | --- |
+| [罗斯柴尔德（Rothschild & Co） · 1769](../cases/140-rothschild.md) | 为什么工业化之前就需要跨境金融网络？ | [4项](../products/140-rothschild.md) | 官网披露2025年投行参与694宗交易、总额6730亿美元；截至2026-06-30财富与资管AUM1500亿欧元，Five Arrows 340亿欧元。交易额与AUM均不是营收。 |
+| [怡和洋行（Jardine Matheson） · 1832](../cases/141-jardine-matheson.md) | 为何19世纪的贸易洋行最终成了多产业投资集团？ | [5项](../products/141-jardine-matheson.md) | 2026H1基础净利润7.35亿美元（调整处置等口径+9%），报告净利5.42亿美元，母公司自由现金流7.09亿美元（+21%）。 |
+| [F. W. Woolworth（伍尔沃斯） · 1879](../cases/145-woolworth.md) | 为什么小商品固定价是巨大零售创新，最终又被淘汰？ | [3项](../products/145-woolworth.md) | 1997美国历史连锁核心门店关闭；2001后继公司更名Foot Locker；2025-09-08 DICK’S完成收购，合并3,200多家门店（非Woolworth当代规模）。 |
+| [西尔斯（Sears, Roebuck & Co.） · 1886](../cases/144-sears.md) | 纸质目录曾是世界最大的购物入口之一，为何最终式微？ | [5项](../products/144-sears.md) | 2018 Sears Holdings申请Chapter 11，2019签订资产购买协议；截至2026官网仍提供品牌与服务入口，原公司不再有可比现行零售财报。 |
+| [UPS（联合包裹） · 1907](../cases/147-ups.md) | 从西雅图100美元起家的信使如何实现全国覆盖？ | [4项](../products/147-ups.md) | 2026Q3集团营收229亿美元（+6.7%），营业利润17亿美元（报告口径），营业利润率7.6%。 |
+| [住友商事（Sumitomo Corporation） · 1919](../cases/143-sumitomo-corporation.md) | 矿业家族的经营原则如何变成现代商社？ | [4项](../products/143-sumitomo-corporation.md) | 截至2026-09-30六个月营收3.919万亿日元（+10.8%），归母净利3478.65亿日元（+15.5%）。 |
+| [华润集团（China Resources） · 1938](../cases/149-china-resources.md) | 从进出口贸易公司如何逐步转向大众消费与城乡基础设施？ | [5项](../products/149-china-resources.md) | 2026H1华润啤酒营业额242.4亿元（+1.2%），2026年9月华润置地合同销售155亿元，华润医药控股前三季收入2035.28亿元；这些是不同主体，非集团合并营收。 |
+| [三井物产（Mitsui & Co.） · 1947](../cases/142-mitsui.md) | 为什么日本商社不是简单买进卖出？ | [4项](../products/142-mitsui.md) | 截至2026-09-30六个月营收8.322万亿日元（+23.1%），归母利润5748.62亿日元（+35.7%）。 |
+| [中国一汽（FAW） · 1953](../cases/151-faw.md) | 从第一辆国产卡车到自主和合资并行的汽车集团，关键选择是什么？ | [5项](../products/151-faw.md) | 2025整车销量330.2万辆（+3.2%），自主94万、合资236.2万，自主新能源36.6万；2026年11月一汽解放债券募集说明书披露集团2025营收5347.47亿元、净利润187.33亿元。 |
+| [DHL Group（敦豪） · 1969](../cases/146-dhl.md) | 为什么提前送文件就能发展成全球物流网络？ | [4项](../products/146-dhl.md) | 2026Q3集团收入226.58亿欧元（+12.6%），EBIT17.16亿欧元（+16.2%），期末员工583,977人含培训生。 |
+| [FedEx（联邦快递） · 1971](../cases/148-fedex.md) | 为什么一家航空快递的核心产品是“明天送到”？ | [4项](../products/148-fedex.md) | 2026自然年Q3继续经营收入229亿美元（2025同期204亿），报告营业利润10.7亿美元，调整12.0亿美元；Freight已于6月1日独立。 |
+| [中国石油集团与中国石油股份（CNPC / PetroChina） · 1998](../cases/150-cnpc.md) | 从油田勘探到加油站的产业链为什么必须长期投资？ | [4项](../products/150-cnpc.md) | PetroChina上市公司2026前三季营收2.321万亿元（+7.0%），归母净利1557.76亿元（+21.9%）；Q3营收7935.73亿元，不是CNPC集团合并数字。 |
+
+## 全部151家：按创立时代浏览
+
+### 1750–1849 · 蒸汽、机械化与早期工业（12 家）
 
 关键产业：纺织、机械动力、运河、早期铁路。
 
 - 1759 · [韦奇伍德陶瓷（Wedgwood）](../cases/81-wedgwood.md) — 陶瓷工艺与消费品牌
+- 1769 · [罗斯柴尔德（Rothschild & Co）](../cases/140-rothschild.md) — 跨境金融与投资银行
 - 1771 · [阿克莱特纺纱工厂体系](../cases/80-arkwright.md) — 机械纺纱、工厂与早期工业组织
 - 1775 · [博尔顿与瓦特 Boulton & Watt](../cases/60-boulton-watt.md) — 蒸汽动力与工业设备
 - 1802 · [杜邦 DuPont](../cases/61-dupont.md) — 化学工业、聚合物与先进材料
 - 1811 · [克虏伯 / 蒂森克虏伯](../cases/68-krupp.md) — 钢铁与工业工程
+- 1832 · [怡和洋行（Jardine Matheson）](../cases/141-jardine-matheson.md) — 亚太贸易与投资控股
 - 1837 · [Hermès 爱马仕](../cases/15-hermes.md) — 高端皮具、时装及配饰
 - 1837 · [Procter & Gamble 宝洁](../cases/34-pg.md) — 家用清洁、个人护理与消费品
 - 1837 · [约翰迪尔（John Deere）](../cases/82-john-deere.md) — 农业机械与精准农业
 - 1846 · [宾夕法尼亚铁路 Pennsylvania Railroad](../cases/63-pennsylvania-railroad.md) — 货运铁路、客运与车站工程
 - 1847 · [西门子 Siemens](../cases/62-siemens.md) — 电气工程、工业自动化与轨道交通
 
-### 1850–1913 · 钢铁、石油、电气与量产（33 家）
+### 1850–1913 · 钢铁、石油、电气与量产（36 家）
 
 关键产业：铁路、重工业、电力通信、城市与汽车。
 
@@ -170,8 +191,10 @@
 - 1875 · [东芝（Toshiba）](../cases/100-toshiba.md) — 电气、便携计算、存储与工业系统
 - 1876 · [爱立信（Ericsson）](../cases/111-ericsson.md) — 电信交换、移动网络、通信软件及服务
 - 1877 · [贝尔电话体系 Bell System / AT&T](../cases/57-bell-system.md) — 通信网络、交换设备与研发
+- 1879 · [F. W. Woolworth（伍尔沃斯）](../cases/145-woolworth.md) — 五分一角连锁零售
 - 1886 · [博世（Robert Bosch）](../cases/101-bosch.md) — 汽车零部件、传感与工业技术
 - 1886 · [梅赛德斯-奔驰集团](../cases/105-mercedes-benz.md) — 豪华乘用车、轻型商用车与金融服务
+- 1886 · [西尔斯（Sears, Roebuck & Co.）](../cases/144-sears.md) — 目录零售与百货
 - 1886 · [西屋电气（历史与核电后继）](../cases/69-westinghouse.md) — 交流电气与民用核能
 - 1888 · [伊士曼柯达（Kodak）](../cases/72-kodak.md) — 影像、胶片与印刷
 - 1889 · [Nintendo 任天堂](../cases/37-nintendo.md) — 游戏主机、游戏软件与 IP
@@ -183,6 +206,7 @@
 - 1904 · [马士基（A.P. Moller–Maersk）](../cases/84-maersk.md) — 集装箱航运、码头与供应链物流
 - 1906 · [施乐（Xerox）](../cases/98-xerox.md) — 办公复印、数字交互与文档服务
 - 1906 · [罗尔斯·罗伊斯（Rolls-Royce工程集团）](../cases/85-rolls-royce.md) — 民用航空动力与长期服务
+- 1907 · [UPS（联合包裹）](../cases/147-ups.md) — 包裹快递与供应链物流
 - 1907 · [壳牌（Shell）](../cases/71-shell.md) — 石油、天然气与零售能源
 - 1908 · [通用汽车 General Motors](../cases/65-general-motors.md) — 汽车多品牌、汽车金融及电动化
 - 1909 · [欧莱雅（L’Oréal）](../cases/89-loreal.md) — 美妆、专业美发及数字体验
@@ -190,13 +214,14 @@
 - 1910 · [日立制作所（Hitachi）](../cases/90-hitachi.md) — 电机、城市基础设施与数字工业
 - 1911 · [国际商业机器 IBM](../cases/66-ibm.md) — 数据处理、计算平台与混合云
 
-### 1914–1945 · 规模制造与组织革命（15 家）
+### 1914–1945 · 规模制造与组织革命（17 家）
 
 关键产业：企业管理、汽车、通信、材料与消费品牌。
 
 - 1916 · [宝马集团（BMW）](../cases/106-bmw.md) — 豪华汽车、摩托车与金融服务
 - 1916 · [波音（Boeing）](../cases/73-boeing.md) — 民用商用飞机
 - 1918 · [松下控股（Panasonic）](../cases/91-panasonic.md) — 家电、电子制造与电池
+- 1919 · [住友商事（Sumitomo Corporation）](../cases/143-sumitomo-corporation.md) — 综合商社与产业投资
 - 1921 · [Gucci 古驰](../cases/31-gucci.md) — 高端皮具、鞋履与时装
 - 1923 · [The Walt Disney Company 迪士尼](../cases/16-disney.md) — 影视内容、乐园与授权
 - 1928 · [摩托罗拉历史谱系（Motorola Solutions）](../cases/112-motorola.md) — 历史移动终端、专业双向无线、公共安全通信
@@ -207,16 +232,19 @@
 - 1937 · [丰田汽车 Toyota](../cases/67-toyota.md) — 汽车、生产系统与混合动力
 - 1937 · [佳能（Canon）](../cases/99-canon.md) — 照相机、办公影像与精密光学
 - 1937 · [大众集团（Volkswagen）](../cases/104-volkswagen.md) — 多品牌汽车、整车制造与平台
+- 1938 · [华润集团（China Resources）](../cases/149-china-resources.md) — 综合控股与消费、能源、城市服务
 - 1939 · [惠普（HP原公司及HP Inc.）](../cases/97-hp.md) — 电子测量、个人电脑与打印
 - 1940 · [McDonald's 麦当劳](../cases/12-mcdonalds.md) — 快餐与加盟经营
 
-### 1946–1979 · 战后消费、电子与计算机（24 家）
+### 1946–1979 · 战后消费、电子与计算机（28 家）
 
 关键产业：供应链、家电、航空、电视、半导体与计算。
 
 - 1946 · [Dior 迪奥](../cases/30-dior.md) — 高级时装、美妆与皮具
 - 1946 · [Sony 索尼](../cases/38-sony.md) — 电子产品、游戏与娱乐
+- 1947 · [三井物产（Mitsui & Co.）](../cases/142-mitsui.md) — 综合商社与产业投资
 - 1948 · [本田技研工业（Honda）](../cases/107-honda.md) — 发动机、摩托车、汽车与动力产品
+- 1953 · [中国一汽（FAW）](../cases/151-faw.md) — 汽车制造与自主及合资品牌
 - 1955 · [Berkshire Hathaway 伯克希尔·哈撒韦](../cases/39-berkshire.md) — 保险、铁路、能源及多元控股
 - 1957 · [仙童半导体（Fairchild Semiconductor）](../cases/96-fairchild.md) — 硅晶体管与平面集成电路
 - 1958 · [LG电子（LG Electronics）](../cases/109-lg-electronics.md) — 家电、显示终端、汽车电子与暖通
@@ -228,9 +256,11 @@
 - 1967 · [现代汽车（Hyundai Motor）](../cases/108-hyundai.md) — 汽车制造、整车平台和电气化
 - 1968 · [Intel 英特尔](../cases/08-intel.md) — 处理器、半导体与制造
 - 1969 · [AMD 超威半导体](../cases/55-amd.md) — CPU、GPU 与计算平台
+- 1969 · [DHL Group（敦豪）](../cases/146-dhl.md) — 国际快递与合同物流
 - 1969 · [三星电子（Samsung Electronics）](../cases/94-samsung.md) — 消费电子、存储与晶圆代工
 - 1970 · [空中客车（Airbus）](../cases/86-airbus.md) — 民用商用飞机
 - 1971 · [FedEx 联邦快递](../cases/24-fedex.md) — 快递、航空货运与物流
+- 1971 · [FedEx（联邦快递）](../cases/148-fedex.md) — 快递及一体化物流
 - 1971 · [Starbucks 星巴克](../cases/11-starbucks.md) — 咖啡饮品、食品与门店零售
 - 1971 · [台达电子](../cases/136-delta-electronics.md) — 电源与能源管理
 - 1972 · [Atari 雅达利](../cases/36-atari.md) — 电子游戏与游戏硬件
@@ -239,7 +269,7 @@
 - 1976 · [Apple 苹果](../cases/03-apple.md) — 消费电子、软件与服务
 - 1977 · [甲骨文（Oracle）](../cases/116-oracle.md) — 关系数据库、企业应用、云基础设施
 
-### 1980–1999 · 全球化与数字入口（32 家）
+### 1980–1999 · 全球化与数字入口（33 家）
 
 关键产业：PC、企业软件、互联网、移动通信。
 
@@ -270,6 +300,7 @@
 - 1998 · [NVC 雷士照明](../cases/48-nvc.md) — 商业、家居及工程照明
 - 1998 · [PayPal](../cases/21-paypal.md) — 数字钱包、商户收款与支付网络
 - 1998 · [Tencent 腾讯](../cases/05-tencent.md) — 社交、游戏、支付与数字服务
+- 1998 · [中国石油集团与中国石油股份（CNPC / PetroChina）](../cases/150-cnpc.md) — 油气能源及炼化一体化
 - 1999 · [Alibaba 阿里巴巴](../cases/07-alibaba.md) — 电商平台、云计算与物流协同
 - 1999 · [Ctrip / Trip.com Group 携程](../cases/23-ctrip.md) — 在线旅游与商旅服务
 - 1999 · [Mercado Libre（美客多）](../cases/133-mercado-libre.md) — 拉美电商与金融科技
@@ -312,10 +343,10 @@
 
 | 重点年代 | 待研究的企业或产业谱系（含部分既有公司扩展主题） |
 | --- | --- |
-| 1750–1849 | Cockerill、Vickers前身、Jardine Matheson、P&O、Cunard、B&O Railroad、Procter & Gamble（已写） |
-| 1850–1913 | Rothschild银行网络（起源较早，工业融资专题）、Coca-Cola（已写）、Sears、Woolworth、NCR、Mitsui、住友工业谱系、Nippon Steel前身、南满铁路（殖民历史须独立审慎处理）、开平矿务局、汉冶萍、张謇大生纱厂 |
-| 1914–1945 | RCA、Chrysler、Disney（已写）、China Resources华润 |
-| 1946–1979 | DHL、中国石油工业体系、中国一汽 |
+| 1750–1849 | Cockerill、Vickers前身、P&O、Cunard、B&O Railroad、Procter & Gamble（已写） |
+| 1850–1913 | Coca-Cola（已写）、NCR、Nippon Steel前身、南满铁路（殖民历史须独立审慎处理）、开平矿务局、汉冶萍、张謇大生纱厂 |
+| 1914–1945 | RCA、Chrysler、Disney（已写） |
+| 1946–1979 | POSCO、Nucor、现代日本钢铁工业 |
 | 1980–1999 | Alibaba（已写）、Amazon（已写） |
 | 2000–至今 | ARM与ASML后续产品扩展、Microsoft/Azure（已写，后续深化）、DeepMind（已写）、OpenAI（已写） |
 

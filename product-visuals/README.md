@@ -1,12 +1,12 @@
 # 产品图解阅读室｜从普通人的问题看产品如何长大
 
-[首页](../README.md) · [全部642项产品故事](../products/README.md) · [139家公司机制图](../visuals/README.md)
+[首页](../README.md) · [全部693项产品故事](../products/README.md) · [151家公司机制图](../visuals/README.md)
 
-**从案例提炼方法：** [六种商业思维模型、139家公司对应表和SMART工作表](../frameworks/README.md)，以真实案例检验适用条件及反例。
+**从案例提炼方法：** [六种商业思维模型、151家公司对应表和SMART工作表](../frameworks/README.md)，以真实案例检验适用条件及反例。
 
 **跨企业对照：** [5篇专题、19张图解与真实数据](../comparisons/README.md)，对比云计算、AI、芯片、零售及成败路径。
 
-这一阶段为 **392 项代表产品、业务、失败项目和研究系统** 单独制作决策与演进图，覆盖全部 139 家公司。每张图先问一个具体问题，画出原先的解决方式和新的选择，再以三个关键节点展示扩张过程。原档案中的产品实物、服务或历史照片全部保留；这些新图是原创机制或数据示意，不是历史实物照片、真实界面截图或公司宣传画。
+这一阶段为 **443 项代表产品、业务、失败项目和研究系统** 单独制作决策与演进图，覆盖全部 151 家公司。每张图先问一个具体问题，画出原先的解决方式和新的选择，再以三个关键节点展示扩张过程。原档案中的产品实物、服务或历史照片全部保留；这些新图是原创机制或数据示意，不是历史实物照片、真实界面截图或公司宣传画。
 
 ## 读图示范
 
@@ -26,7 +26,7 @@
 
 [图解 RDS](01-amazon-p07.svg) · [图解 Bedrock](01-amazon-p13.svg) · [图解 CUDA](51-nvidia-p03.svg) · [图解 DGX](51-nvidia-p05.svg) · [图解 MCP](53-anthropic-p06.svg)
 
-## 按产品查找：392张产品决策与成长图
+## 按产品查找：443张产品决策与成长图
 
 | 公司 | 产品或业务 | 先问一个问题 | 读图 | 读完整故事 |
 | --- | --- | --- | --- | --- |
@@ -422,6 +422,57 @@
 | Adyen | Unified Commerce线下支付 | 连锁商户线上与门店数据在多个系统中，退款和库存体验割裂。 | [图解](139-adyen-p02.svg) | [故事](../products/139-adyen.md#p02) |
 | Adyen | Adyen for Platforms与Issuing | 平台要服务用户身份核验、分账及支费。 | [图解](139-adyen-p03.svg) | [故事](../products/139-adyen.md#p03) |
 | Adyen | 风险与Adyen Uplift | 欺诈规则过于保守会误拒正常交易，支付流程优化困难。 | [图解](139-adyen-p04.svg) | [故事](../products/139-adyen.md#p04) |
+| 罗斯柴尔德（Rothschild & Co） | 主权债券与跨境发行 | 政府需要筹资但一国储蓄不一定足够，投资人担心汇率和还款。 | [图解](140-rothschild-p01.svg) | [故事](../products/140-rothschild.md#p01) |
+| 罗斯柴尔德（Rothschild & Co） | 铁路项目融资 | 铁路投资大、回收时间长，建设失败会损失投资。 | [图解](140-rothschild-p02.svg) | [故事](../products/140-rothschild.md#p02) |
+| 罗斯柴尔德（Rothschild & Co） | Global Advisory与并购顾问 | 企业并购、重组、融资需要估值和独立判断。 | [图解](140-rothschild-p03.svg) | [故事](../products/140-rothschild.md#p03) |
+| 罗斯柴尔德（Rothschild & Co） | 财富管理及Five Arrows | 家族与机构需长期资产配置、治理及私募投资。 | [图解](140-rothschild-p04.svg) | [故事](../products/140-rothschild.md#p04) |
+| 怡和洋行（Jardine Matheson） | 贸易代理、茶叶与航运网络 | 跨海货运周期长、市场信息差大，外商使用贸易代理及信用关系。 | [图解](141-jardine-matheson-p01.svg) | [故事](../products/141-jardine-matheson.md#p01) |
+| 怡和洋行（Jardine Matheson） | Hongkong Land置地 | 港口城市商贸增长需要办公、商铺和可靠管理。 | [图解](141-jardine-matheson-p02.svg) | [故事](../products/141-jardine-matheson.md#p02) |
+| 怡和洋行（Jardine Matheson） | DFI Retail亚洲零售 | 消费者希望稳定获得日常商品，商家面临采购、库存和选址难题。 | [图解](141-jardine-matheson-p03.svg) | [故事](../products/141-jardine-matheson.md#p03) |
+| 怡和洋行（Jardine Matheson） | 汽车业务JC&C与Astra | 汽车销售、售后和融资在东南亚具有不同渠道及物流要求。 | [图解](141-jardine-matheson-p04.svg) | [故事](../products/141-jardine-matheson.md#p04) |
+| 怡和洋行（Jardine Matheson） | Mandarin Oriental酒店与资产 | 高端旅游客户需要稳定服务，而酒店投资占用大量资本。 | [图解](141-jardine-matheson-p05.svg) | [故事](../products/141-jardine-matheson.md#p05) |
+| 三井物产（Mitsui & Co.） | 矿产资源与铁矿石供应 | 钢铁厂需要稳定矿石，供应国资源、运输和价格差异大。 | [图解](142-mitsui-p01.svg) | [故事](../products/142-mitsui.md#p01) |
+| 三井物产（Mitsui & Co.） | 油气与LNG能源项目 | 能源进口国需长期稳定供应，液化、运输、再气化需要巨额建设资本。 | [图解](142-mitsui-p02.svg) | [故事](../products/142-mitsui.md#p02) |
+| 三井物产（Mitsui & Co.） | 汽车与移动出行投资 | 汽车制造商进入海外需经销、融资和售后，单次卖车不是终点。 | [图解](142-mitsui-p03.svg) | [故事](../products/142-mitsui.md#p03) |
+| 三井物产（Mitsui & Co.） | 食品与Wellness生态 | 跨境食品采购需要质量、稳定供应与面向客户的服务。 | [图解](142-mitsui-p04.svg) | [故事](../products/142-mitsui.md#p04) |
+| 住友商事（Sumitomo Corporation） | 住友铜业谱系与矿产资源 | 冶炼、矿山开发需要技术、资金和多年经营。 | [图解](143-sumitomo-corporation-p01.svg) | [故事](../products/143-sumitomo-corporation.md#p01) |
+| 住友商事（Sumitomo Corporation） | 钢铁与金属贸易加工 | 制造商买钢需要规格、交付及质量保证。 | [图解](143-sumitomo-corporation-p02.svg) | [故事](../products/143-sumitomo-corporation.md#p02) |
+| 住友商事（Sumitomo Corporation） | 建设与矿山机械系统 | 工程设备昂贵，客户需要租赁、备件和停机保障。 | [图解](143-sumitomo-corporation-p03.svg) | [故事](../products/143-sumitomo-corporation.md#p03) |
+| 住友商事（Sumitomo Corporation） | 城市地产与媒体数字业务 | 城市发展需要土地、商业物业与通信媒体服务。 | [图解](143-sumitomo-corporation-p04.svg) | [故事](../products/143-sumitomo-corporation.md#p04) |
+| 西尔斯（Sears, Roebuck & Co.） | 邮购目录与仓储履约 | 乡镇消费者选品有限、议价能力弱，城市商品难送到家。 | [图解](144-sears-p01.svg) | [故事](../products/144-sears.md#p01) |
+| 西尔斯（Sears, Roebuck & Co.） | Sears实体百货 | 城镇化和汽车普及改变购物地点，顾客希望亲眼挑选产品。 | [图解](144-sears-p02.svg) | [故事](../products/144-sears.md#p02) |
+| 西尔斯（Sears, Roebuck & Co.） | Kenmore家用电器 | 大家电昂贵，顾客关心可靠性、售后与品牌。 | [图解](144-sears-p03.svg) | [故事](../products/144-sears.md#p03) |
+| 西尔斯（Sears, Roebuck & Co.） | Craftsman工具 | 家用及专业维修需要容易选购且耐用的工具。 | [图解](144-sears-p04.svg) | [故事](../products/144-sears.md#p04) |
+| 西尔斯（Sears, Roebuck & Co.） | Allstate和Discover金融扩展 | 购买汽车及消费品的家庭逐渐需要保险和信贷。 | [图解](144-sears-p05.svg) | [故事](../products/144-sears.md#p05) |
+| F. W. Woolworth（伍尔沃斯） | Five-and-Dime固定价店 | 低收入家庭希望便宜、简单地买到实用小商品。 | [图解](145-woolworth-p01.svg) | [故事](../products/145-woolworth.md#p01) |
+| F. W. Woolworth（伍尔沃斯） | 午餐柜台与门店服务 | 顾客购物中希望便利就餐，零售门店尝试附加服务。 | [图解](145-woolworth-p02.svg) | [故事](../products/145-woolworth.md#p02) |
+| F. W. Woolworth（伍尔沃斯） | Kinney鞋业与Foot Locker | 综合小商品零售增长放缓，鞋类专业渠道兴起。 | [图解](145-woolworth-p03.svg) | [故事](../products/145-woolworth.md#p03) |
+| DHL Group（敦豪） | DHL Express国际限时快递 | 海运文件滞后会使货物到港仍无法完成清关。 | [图解](146-dhl-p01.svg) | [故事](../products/146-dhl.md#p01) |
+| DHL Group（敦豪） | Global Forwarding全球货代 | 企业大量运输需要选择海、空、陆及关务组合。 | [图解](146-dhl-p02.svg) | [故事](../products/146-dhl.md#p02) |
+| DHL Group（敦豪） | DHL Supply Chain合同物流 | 零售商和制造商有复杂仓储、拣货、库存及配送需求。 | [图解](146-dhl-p03.svg) | [故事](../products/146-dhl.md#p03) |
+| DHL Group（敦豪） | DHL eCommerce与德国邮政 | 电商包裹重视低成本、覆盖和末端交付，德国邮政承担本地服务。 | [图解](146-dhl-p04.svg) | [故事](../products/146-dhl.md#p04) |
+| UPS（联合包裹） | UPS Ground地面包裹 | 大量同区域包裹逐件独立配送，线路重复和运费高。 | [图解](147-ups-p01.svg) | [故事](../products/147-ups.md#p01) |
+| UPS（联合包裹） | UPS Air及国际限时快递 | 紧急订单和跨境文件要求确定的交付时间。 | [图解](147-ups-p02.svg) | [故事](../products/147-ups.md#p02) |
+| UPS（联合包裹） | Supply Chain Solutions与医疗物流 | 医院、药企、制造商需要仓储、关务、可追溯与温控配送。 | [图解](147-ups-p03.svg) | [故事](../products/147-ups.md#p03) |
+| UPS（联合包裹） | 路线优化与追踪（ORION及数据） | 司机每天多站点配送，拥堵、距离及时间窗口增加成本。 | [图解](147-ups-p04.svg) | [故事](../products/147-ups.md#p04) |
+| FedEx（联邦快递） | Federal Express隔夜配送 | 紧急文件和配件不能等待常规地面运输。 | [图解](148-fedex-p01.svg) | [故事](../products/148-fedex.md#p01) |
+| FedEx（联邦快递） | FedEx Ground与综合空陆包裹 | 不是所有电商包裹都需要空运，客户想更低费用。 | [图解](148-fedex-p02.svg) | [故事](../products/148-fedex.md#p02) |
+| FedEx（联邦快递） | FedEx Freight零担货运（已分拆） | 单一客户货物不足整车，需要多客户拼载托盘。 | [图解](148-fedex-p03.svg) | [故事](../products/148-fedex.md#p03) |
+| FedEx（联邦快递） | FedEx Office与数字取件网络 | 小企业及个人无需自己管理大型打印设备或物流柜台。 | [图解](148-fedex-p04.svg) | [故事](../products/148-fedex.md#p04) |
+| 华润集团（China Resources） | 华润万家连锁超市 | 大众食品、日常用品需要稳定品类及邻近购买。 | [图解](149-china-resources-p01.svg) | [故事](../products/149-china-resources.md#p01) |
+| 华润集团（China Resources） | 华润啤酒与雪花 | 啤酒区域性强，生产、冷链、销售和品牌规模影响成本。 | [图解](149-china-resources-p02.svg) | [故事](../products/149-china-resources.md#p02) |
+| 华润集团（China Resources） | 华润置地与城市运营 | 城市居民和办公人群需要住宅、商场及物业服务。 | [图解](149-china-resources-p03.svg) | [故事](../products/149-china-resources.md#p03) |
+| 华润集团（China Resources） | 华润电力及能源服务 | 工业与城市需要稳定电力，同时能源转型改变发电结构。 | [图解](149-china-resources-p04.svg) | [故事](../products/149-china-resources.md#p04) |
+| 华润集团（China Resources） | 华润医药与医药商业 | 患者与医疗机构需要可靠药品供应、质量和可追踪。 | [图解](149-china-resources-p05.svg) | [故事](../products/149-china-resources.md#p05) |
+| 中国石油集团与中国石油股份（CNPC / PetroChina） | 油气勘探开发 | 城市工业需要稳定原料，地质探明、钻井和开发需长周期、大投资。 | [图解](150-cnpc-p01.svg) | [故事](../products/150-cnpc.md#p01) |
+| 中国石油集团与中国石油股份（CNPC / PetroChina） | 炼油及化工新材料 | 原油本身难直接满足汽柴油、化学原料与材料市场需要。 | [图解](150-cnpc-p02.svg) | [故事](../products/150-cnpc.md#p02) |
+| 中国石油集团与中国石油股份（CNPC / PetroChina） | 成品油销售与加油站网络 | 车主及运输企业需要覆盖、品质与便利，销售点要稳定配送。 | [图解](150-cnpc-p03.svg) | [故事](../products/150-cnpc.md#p03) |
+| 中国石油集团与中国石油股份（CNPC / PetroChina） | 天然气与新能源业务 | 天然气发电和用气需求增长，能源转型带来低碳供给机会。 | [图解](150-cnpc-p04.svg) | [故事](../products/150-cnpc.md#p04) |
+| 中国一汽（FAW） | 解放CA10及商用车 | 经济建设需要能运货的标准化卡车，国内缺现代量产生产线。 | [图解](151-faw-p01.svg) | [故事](../products/151-faw.md#p01) |
+| 中国一汽（FAW） | 红旗高级轿车及新红旗 | 1950年代高级轿车需要国产能力，后续大众高端市场需求不同。 | [图解](151-faw-p02.svg) | [故事](../products/151-faw.md#p02) |
+| 中国一汽（FAW） | 一汽大众及合资车型体系 | 改革开放后乘用车需求增长，需要平台、工艺及供应链规模。 | [图解](151-faw-p03.svg) | [故事](../products/151-faw.md#p03) |
+| 中国一汽（FAW） | 奔腾B70与自主乘用车 | 大众家庭用车需要适当价格、耐用和本地化体验。 | [图解](151-faw-p04.svg) | [故事](../products/151-faw.md#p04) |
+| 中国一汽（FAW） | 新能源与智能网联研发 | 燃油时代核心技术向电池、电驱、软件和辅助驾驶迁移。 | [图解](151-faw-p05.svg) | [故事](../products/151-faw.md#p05) |
 
 ## 算清楚一笔账：10张专题图
 

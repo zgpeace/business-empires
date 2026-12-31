@@ -300,3 +300,45 @@
 - Mastercard · Mastercard卡网络：[Master Charge与BankAmericard历史宣传招牌（2018拍摄）](https://commons.wikimedia.org/wiki/File:Mastercharge_and_Bankamericard.jpg)（作者和许可见文件页）
 - Mastercard · Maestro及Cirrus借记/ATM：[Maestro借记品牌官方标志的历史版本（非银行卡实拍）](https://commons.wikimedia.org/wiki/File:Maestro_logo.svg)（作者和许可见文件页）
 - 滴滴出行（DiDi） · 司机与能源汽车服务：[2024滴滴使用的比亚迪D1车型实拍，非自动驾驶车辆](https://commons.wikimedia.org/wiki/File:20240826_BYD_D1_of_Didi_at_Yanling_Railway_Station.jpg)（作者及许可见文件页）
+
+## 第八批工业革命档案与品牌图（远程引用）
+
+各图为 Wikimedia Commons 的源文件外链，作者、原始来源、版权与许可见文件页；商标归权利人，非合作或背书。历史图不是宣传图。若远程资源受限，可用资料页与本书原创图；不将档案照伪称当时广告。部分历史档案为后期设备或相关厂房，见图注。
+
+| 公司 | 标志出处 | 档案图片及许可 |
+| --- | --- | --- |
+| 罗斯柴尔德（Rothschild & Co） | [品牌标志](https://commons.wikimedia.org/wiki/File:Rothschild_logo.svg) | [伦敦New Court办公楼；Logo为历史N M Rothschild & Sons版本](https://commons.wikimedia.org/wiki/File:New_Court_Rothschild_Building.jpg) |
+| 怡和洋行（Jardine Matheson） | [原创文字识别牌名称资料](https://www.jardines.com/about-jardines/our-history-and-milestones-) | [香港中环怡和大厦，品牌标志见官方历史页面；原创识别牌非官方Logo](https://commons.wikimedia.org/wiki/File:Jardine_House_HK_Central.jpg) |
+| 三井物产（Mitsui & Co.） | [品牌标志](https://commons.wikimedia.org/wiki/File:Mitsui_%26_Co._Logo.gif) | [三井物产总部大楼档案](https://commons.wikimedia.org/wiki/File:Mitsui_%26_Co._Headquarters_Building.jpg) |
+| 住友商事（Sumitomo Corporation） | [品牌标志](https://commons.wikimedia.org/wiki/File:Sumitomo_Corporation_logo.png) | [住友家族别子铜山战前档案，非现代商事资产照片](https://commons.wikimedia.org/wiki/File:Besshi_copper_mine.JPG) |
+| 西尔斯（Sears, Roebuck & Co.） | [品牌标志](https://commons.wikimedia.org/wiki/File:Sears_Logo_1994.svg) | [1906芝加哥Sears设施历史影像](https://commons.wikimedia.org/wiki/File:Engine_Room_in_the_Power_Plant_-_Sears_Roebuck_Chicago_ILL_1906_%286043221102%29.jpg) |
+| F. W. Woolworth（伍尔沃斯） | [品牌标志](https://commons.wikimedia.org/wiki/File:Woolworth_Logo.svg) | [1913 Woolworth大楼档案；不同于澳洲Woolworths](https://commons.wikimedia.org/wiki/File:Woolworth_Building_New_York_1913_01.jpg) |
+| DHL Group（敦豪） | [品牌标志](https://commons.wikimedia.org/wiki/File:DHL_Logo.svg) | [DHL涂装EAT Leipzig货机档案（2014）](https://commons.wikimedia.org/wiki/File:D-AEAN_%2814993906349%29.jpg) |
+| UPS（联合包裹） | [品牌标志](https://commons.wikimedia.org/wiki/File:UPS_logo_%281961-2003%29.svg) | [UPS美国典型配送车，Logo为1961–2003历史版本](https://commons.wikimedia.org/wiki/File:Typical_UPS_delivery_truck.JPG) |
+| FedEx（联邦快递） | [品牌标志](https://commons.wikimedia.org/wiki/File:FedEx_Corporation_logo.svg) | [2022年FedEx Express MD-11货机档案；Logo为1994–2021版本](https://commons.wikimedia.org/wiki/File:McDonnell_Douglas_MD-11%28F%29_%E2%80%98N591FE%E2%80%99_FedEx_Express_%2852048798204%29.jpg) |
+| 华润集团（China Resources） | [原创文字识别牌名称资料](https://www.huaruntong.cn/crc-overview/index.html) | [香港华润大厦；标志见公司官网及各上市披露（文字识别牌非官方Logo）](https://commons.wikimedia.org/wiki/File:Rlp_china_resources_building.JPG) |
+| 中国石油集团与中国石油股份（CNPC / PetroChina） | [原创文字识别牌名称资料](https://static.sse.com.cn/disclosure/bond/announcement/company/c/new/2026-10-15/246213_20261015_QUKC.pdf#page=7) | [常州中国石油加油站；集团Logo见官方披露，此处名称识别牌非官方Logo](https://commons.wikimedia.org/wiki/File:PetroChina_station_%28Longhutang%2C_Xinbei%2C_Changzhou%29.jpg) |
+| 中国一汽（FAW） | [原创文字识别牌名称资料](https://www.faw.com.cn/fawcn/resource/cms/article/376127/5774651/%E4%B8%AD%E5%9B%BD%E4%B8%80%E6%B1%BD2023%E5%8F%AF%E6%8C%81%E7%BB%AD%E5%8F%91%E5%B1%95%E6%8A%A5%E5%91%8A.pdf#page=10) | [2019展出的1956解放CA10车型；一汽官方标志见集团官网，文字识别牌非官方Logo](https://commons.wikimedia.org/wiki/File:Jiefang_CA10_at_PRC70_Exhibition_%2820191203152134%29.jpg) |
+
+### 第八批逐产品实物与档案图片
+
+- 怡和洋行（Jardine Matheson） · 贸易代理、茶叶与航运网络：[天津原怡和洋行遗址铭牌（非广州创立地点）](https://commons.wikimedia.org/wiki/File:%E5%8E%9F%E6%80%A1%E5%92%8C%E6%B4%8B%E8%A1%8C%E5%A4%A7%E6%A5%BC%E9%93%AD%E7%89%8C.jpg)（作者和许可见文件页）
+- 怡和洋行（Jardine Matheson） · DFI Retail亚洲零售：[香港惠康超市2021年照片（DFI历史零售实例）](https://commons.wikimedia.org/wiki/File:HK_SYP_%E8%A5%BF%E7%92%B0_Sai_Ying_Pun_%E5%BE%B7%E8%BC%94%E9%81%93%E8%A5%BF_260_Des_Voeux_Road_West_%E6%AD%A3%E5%BE%B7%E5%A4%A7%E5%BB%88_Ching_Tak_Building_%E6%83%A0%E5%BA%B7%E8%B6%85%E7%B4%9A%E5%B8%82%E5%A0%B4_Wellcome_Supermarket_August_2021_SS2_01.jpg)（作者和许可见文件页）
+- 怡和洋行（Jardine Matheson） · Mandarin Oriental酒店与资产：[香港文华东方酒店2006年照片](https://commons.wikimedia.org/wiki/File:Mandarin_Oriental_Hong_Kong.jpg)（作者和许可见文件页）
+- 西尔斯（Sears, Roebuck & Co.） · 邮购目录与仓储履约：[1908年Sears目录房屋广告史料（具体历史目录页）](https://commons.wikimedia.org/wiki/File:SearsHome52.jpg)（作者和许可见文件页）
+- 西尔斯（Sears, Roebuck & Co.） · Kenmore家用电器：[2022年拍摄的旧Kenmore冰箱内饰实物](https://commons.wikimedia.org/wiki/File:2022-05-04_12_30_11_Interior_of_an_old_Kenmore_refrigerator-freezer_in_the_Franklin_Farm_section_of_Oak_Hill%2C_Fairfax_County%2C_Virginia.jpg)（作者和许可见文件页）
+- 西尔斯（Sears, Roebuck & Co.） · Craftsman工具：[Craftsman组合扳手实物档案](https://commons.wikimedia.org/wiki/File:Craftsman_raised_panel_wrench.jpg)（作者和许可见文件页）
+- F. W. Woolworth（伍尔沃斯） · 午餐柜台与门店服务：[Smithsonian保存的历史午餐柜台展品](https://commons.wikimedia.org/wiki/File:Greensboro_sit-in_counter.jpg)（作者和许可见文件页）
+- F. W. Woolworth（伍尔沃斯） · Kinney鞋业与Foot Locker：[Toronto Eaton Center Foot Locker门店（后继业务而非原五分店）](https://commons.wikimedia.org/wiki/File:FootLockerEaton.jpg)（作者和许可见文件页）
+- DHL Group（敦豪） · DHL eCommerce与德国邮政：[德国Neuwied包裹中心2017航空档案](https://commons.wikimedia.org/wiki/File:Paketzentrum_%28Deutsche_Post_DHL%29%2C_Neuwied_001.jpg)（作者和许可见文件页）
+- FedEx（联邦快递） · FedEx Ground与综合空陆包裹：[2005 FedEx Ground车辆档案](https://commons.wikimedia.org/wiki/File:Fedexgroundtruck.jpg)（作者和许可见文件页）
+- 华润集团（China Resources） · 华润万家连锁超市：[2007香港湾仔华润万家门店档案](https://commons.wikimedia.org/wiki/File:HK_WC_Stone_Nullah_Lane_China_Resources_Vanguard_Shop.JPG)（作者和许可见文件页）
+- 中国一汽（FAW） · 红旗高级轿车及新红旗：[红旗CA72 1959款展品档案（非首辆）](https://commons.wikimedia.org/wiki/File:Hongqi_CA72_1959.jpg)（作者和许可见文件页）
+- 中国一汽（FAW） · 奔腾B70与自主乘用车：[第三代2020奔腾B70（2023拍摄，非2006首款）](https://commons.wikimedia.org/wiki/File:2020_FAW_Bestune_B70.jpg)（作者和许可见文件页）
+- 怡和洋行（Jardine Matheson） · Hongkong Land置地：[香港中环怡和大厦，品牌标志见官方历史页面；原创识别牌非官方Logo](https://commons.wikimedia.org/wiki/File:Jardine_House_HK_Central.jpg)（作者及许可见文件页）
+- 住友商事（Sumitomo Corporation） · 住友铜业谱系与矿产资源：[住友家族别子铜山战前档案，非现代商事资产照片](https://commons.wikimedia.org/wiki/File:Besshi_copper_mine.JPG)（作者及许可见文件页）
+- DHL Group（敦豪） · DHL Express国际限时快递：[DHL涂装EAT Leipzig货机档案（2014）](https://commons.wikimedia.org/wiki/File:D-AEAN_%2814993906349%29.jpg)（作者及许可见文件页）
+- UPS（联合包裹） · UPS Ground地面包裹：[UPS美国典型配送车，Logo为1961–2003历史版本](https://commons.wikimedia.org/wiki/File:Typical_UPS_delivery_truck.JPG)（作者及许可见文件页）
+- FedEx（联邦快递） · Federal Express隔夜配送：[2022年FedEx Express MD-11货机档案；Logo为1994–2021版本](https://commons.wikimedia.org/wiki/File:McDonnell_Douglas_MD-11%28F%29_%E2%80%98N591FE%E2%80%99_FedEx_Express_%2852048798204%29.jpg)（作者及许可见文件页）
+- 中国石油集团与中国石油股份（CNPC / PetroChina） · 成品油销售与加油站网络：[常州中国石油加油站；集团Logo见官方披露，此处名称识别牌非官方Logo](https://commons.wikimedia.org/wiki/File:PetroChina_station_%28Longhutang%2C_Xinbei%2C_Changzhou%29.jpg)（作者及许可见文件页）
+- 中国一汽（FAW） · 解放CA10及商用车：[2019展出的1956解放CA10车型；一汽官方标志见集团官网，文字识别牌非官方Logo](https://commons.wikimedia.org/wiki/File:Jiefang_CA10_at_PRC70_Exhibition_%2820191203152134%29.jpg)（作者及许可见文件页）

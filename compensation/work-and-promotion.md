@@ -2,7 +2,7 @@
 
 [薪酬总览](README.md) · [同岗对照](same-role-benchmark.md) · [结构化职业指标CSV](career-metrics.csv)
 
-截至2026-12-31：95 条职业发展、工作强度、股权覆盖及合同工资阶梯指标（含已有证据的结构化记录与本轮新证据）。实际首次晋升平均时间、晋升准备、内部录用比例、员工晋升率、职业发展人数、工时偏好和实际工时**不能混排**。
+截至2026-12-31：108 条职业发展、工作强度、股权覆盖及合同工资阶梯指标（含已有证据的结构化记录与本轮新证据）。实际首次晋升平均时间、晋升准备、内部录用比例、员工晋升率、职业发展人数、工时偏好和实际工时**不能混排**。
 
 ## 1. 晋升速度的真正证据
 
@@ -204,6 +204,18 @@ Comparably非概率抽样；不能把其总评价人数当成某一道工时问�
 | [Visa](137-visa.md) | 2 | 未核实逐级实际晋升耗时；具体指标见专章 |
 | [Mastercard](138-mastercard.md) | 0 | 未核实逐级实际晋升耗时；具体指标见专章 |
 | [Adyen](139-adyen.md) | 0 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [罗斯柴尔德（Rothschild & Co）](140-rothschild.md) | 4 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [怡和洋行（Jardine Matheson）](141-jardine-matheson.md) | 1 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [三井物产（Mitsui & Co.）](142-mitsui.md) | 1 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [住友商事（Sumitomo Corporation）](143-sumitomo-corporation.md) | 0 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [西尔斯（Sears, Roebuck & Co.）](144-sears.md) | 1 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [F. W. Woolworth（伍尔沃斯）](145-woolworth.md) | 0 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [DHL Group（敦豪）](146-dhl.md) | 2 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [UPS（联合包裹）](147-ups.md) | 1 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [FedEx（联邦快递）](148-fedex.md) | 2 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [华润集团（China Resources）](149-china-resources.md) | 1 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [中国石油集团与中国石油股份（CNPC / PetroChina）](150-cnpc.md) | 0 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [中国一汽（FAW）](151-faw.md) | 0 | 未核实逐级实际晋升耗时；具体指标见专章 |
 
 ### 历史工业企业新增证据：工资档位不是晋升职位
 
@@ -299,3 +311,21 @@ Comparably非概率抽样；不能把其总评价人数当成某一道工时问�
 | [Zoom Communications](130-zoom.md) | 2026核对 | 6 月 | 符合条件美国员工育儿假资格等待；政策条件，非晋升时间。 | [Zoom美国福利官网](https://www.careers.zoom.us/united-states-salary) |
 | [Visa](137-visa.md) | FY2025 | 8.4 小时 | 学习活动平均时长；非工作时长或实际晋升耗时。 | [Visa企业责任报告](https://corporate.visa.com/content/dam/VCOM/corporate/about-visa/documents/2025-visa-corporate-responsibility-and-sustainability-report.pdf#page=49) |
 | [Visa](137-visa.md) | FY2025 | 100 % | 符合条件员工绩效评级率；不等于晋升率。 | [Visa企业责任报告](https://corporate.visa.com/content/dam/VCOM/corporate/about-visa/documents/2025-visa-corporate-responsibility-and-sustainability-report.pdf#page=49) |
+
+### 第八批：员工发展与福利资格指标（非实际晋升耗时）
+
+| 企业 | 时期 | 指标／数值 | 适用对象及局限 | 来源 |
+| --- | --- | --- | --- | --- |
+| [罗斯柴尔德（Rothschild & Co）](140-rothschild.md) | 2023 | 575 人 | 集团报告晋升人数；人数非晋升率与耗时；历史披露。 | [2023可持续报告](https://www.rothschildandco.com/siteassets/publications/rothschildandco/group/2023/en_randco_sustainability_report_2023.pdf#page=32) |
+| [罗斯柴尔德（Rothschild & Co）](140-rothschild.md) | 2023 | 74395 小时 | 集团培训合计；含适用培训与e-learning，非工作时间。 | [2023可持续报告](https://www.rothschildandco.com/siteassets/publications/rothschildandco/group/2023/en_randco_sustainability_report_2023.pdf#page=32) |
+| [罗斯柴尔德（Rothschild & Co）](140-rothschild.md) | 2023 | 76 % | 至少参加一项培训计划员工；非培训覆盖率或晋升率。 | [2023可持续报告](https://www.rothschildandco.com/siteassets/publications/rothschildandco/group/2023/en_randco_sustainability_report_2023.pdf#page=32) |
+| [怡和洋行（Jardine Matheson）](141-jardine-matheson.md) | 2024 | 22.8 小时/人 | 平均培训时数；旧报告口径，不推定晋升。 | [2024可持续报告](https://sustainability.jardines.com/2024/assets/pdf/Jardine_SR2024.pdf#page=4) |
+| [三井物产（Mitsui & Co.）](142-mitsui.md) | 2025-03-31 | 17.7 年 | 日本本社员工平均年资；非晋升耗时；不计美国或中国。 | [三井物产年度证券报告](https://www.mitsui.com/jp/en/ir/library/securities/__icsFiles/afieldfile/2025/06/20/en_106yuho.pdf#page=19) |
+| [西尔斯（Sears, Roebuck & Co.）](144-sears.md) | 1916 | 5 %净收益 | 历史储蓄利润分享基金公司计划；不等同个人利润分享比例、养老金金额或现代股权。 | [1916美国银行家协会期刊](https://upload.wikimedia.org/wikipedia/commons/3/39/Banking_1916-09-_Vol_9_Iss_3_%28IA_sim_american-bankers-association-aba-banking-journal_1916-09_9_3%29.pdf#page=54) |
+| [DHL Group（敦豪）](146-dhl.md) | 2026核对 | 2 次/年 | 美国CVG Hub岗位招聘所述加薪；不是升职次数或承诺全体员工；条件以岗位为准。 | [DHL招聘官网](https://careers.dhl.com/global/en/dhl-express-hub-cvg) |
+| [DHL Group（敦豪）](146-dhl.md) | 2026核对 | 4个月+1个工资期 条件期间 | CVG放弃指定保险增加时薪的等待期；不是晋升周期。 | [DHL招聘官网](https://careers.dhl.com/global/en/dhl-express-hub-cvg) |
+| [UPS（联合包裹）](147-ups.md) | 2023–2028 | 48 月 | 第41条§2(c)新进特定全职岗位top rate；不是管理职晋升或实际等待；适用例外看协议。 | [Teamsters全国合同](https://www.teamsterslocal17.org/contracts/UPS%20National%20Master%20Agreement%202023-2028.pdf#page=185) |
+| [FedEx（联邦快递）](148-fedex.md) | 2020历史招聘 | 40 小时/周 | 广州客服招聘岗位计划排班；岗位计划，不是实际平均工时；有轮班加班条件。 | [高校历史招聘](https://cddc.nfu.edu.cn/index.php/web/index/job-detail?id=38133) |
+| [FedEx（联邦快递）](148-fedex.md) | 2020历史招聘 | 8 小时/日 | 广州客服招聘岗位计划排班；非实际平均工时。 | [高校历史招聘](https://cddc.nfu.edu.cn/index.php/web/index/job-detail?id=38133) |
+| [华润集团（China Resources）](149-china-resources.md) | 2024历史招聘 | 3 年 | 华润万家管理培训生目标轮岗期；储备店总/职能管理培养目标，不是已发生晋升。 | [高校历史招聘](https://gdc.stu.edu.cn/Job/7740) |
+| [罗斯柴尔德（Rothschild & Co）](140-rothschild.md) | 2025 | 1 次/年 | 符合条件员工正式绩效评审；全年反馈+年度正式评审，非晋升频率。 | [2025可持续报告](https://www.rothschildandco.com/siteassets/publications/rothschildandco/group/2025/en_randco_sustainability_report_2025.pdf#page=11) |

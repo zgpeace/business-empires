@@ -1,8 +1,8 @@
-# 139家公司 × 六种经营模型：读完一家公司之后读什么？
+# 151家公司 × 六种经营模型：读完一家公司之后读什么？
 
 [模型目录](README.md) · [公司案例](../README.md) · [生态位地图](../atlas/README.md)
 
-本索引给139家公司各选择两个具有教学价值的观察角度和一个具体检查问题。它不是客观企业分类、得分、排名、或公司声称的战略。部分问题针对历史失败、产品或一段业务，不是集团当前状态。沿链接回到原公司故事、产品、员工资料，再找能回答问题的证据。
+本索引给151家公司各选择两个具有教学价值的观察角度和一个具体检查问题。它不是客观企业分类、得分、排名、或公司声称的战略。部分问题针对历史失败、产品或一段业务，不是集团当前状态。沿链接回到原公司故事、产品、员工资料，再找能回答问题的证据。
 
 | 公司 | 首选模型 | 交叉模型 | 带着这个问题读 |
 | --- | --- | --- | --- |
@@ -145,3 +145,15 @@
 | [137 Visa](../cases/137-visa.md) | [护城河](03-moat.md) | [商业飞轮](01-flywheel.md) | 为什么不发信用卡的公司可以服务全球支付？ |
 | [138 Mastercard](../cases/138-mastercard.md) | [护城河](03-moat.md) | [第二增长曲线](02-second-curve.md) | 第二个大型卡网络如何通过联盟和技术成长？ |
 | [139 Adyen](../cases/139-adyen.md) | [护城河](03-moat.md) | [第二增长曲线](02-second-curve.md) | 为什么跨国商户需要一个统一支付系统？ |
+| [140 罗斯柴尔德（Rothschild & Co）](../cases/140-rothschild.md) | [护城河](03-moat.md) | [资本配置](05-capital.md) | 为什么工业化之前就需要跨境金融网络？ |
+| [141 怡和洋行（Jardine Matheson）](../cases/141-jardine-matheson.md) | [资本配置](05-capital.md) | [组织能力](04-organization.md) | 为何19世纪的贸易洋行最终成了多产业投资集团？ |
+| [142 三井物产（Mitsui & Co.）](../cases/142-mitsui.md) | [资本配置](05-capital.md) | [护城河](03-moat.md) | 为什么日本商社不是简单买进卖出？ |
+| [143 住友商事（Sumitomo Corporation）](../cases/143-sumitomo-corporation.md) | [资本配置](05-capital.md) | [组织能力](04-organization.md) | 矿业家族的经营原则如何变成现代商社？ |
+| [144 西尔斯（Sears, Roebuck & Co.）](../cases/144-sears.md) | [商业飞轮](01-flywheel.md) | [衰败与恢复](06-decline.md) | 纸质目录曾是世界最大的购物入口之一，为何最终式微？ |
+| [145 F. W. Woolworth（伍尔沃斯）](../cases/145-woolworth.md) | [商业飞轮](01-flywheel.md) | [衰败与恢复](06-decline.md) | 为什么小商品固定价是巨大零售创新，最终又被淘汰？ |
+| [146 DHL Group（敦豪）](../cases/146-dhl.md) | [护城河](03-moat.md) | [商业飞轮](01-flywheel.md) | 为什么提前送文件就能发展成全球物流网络？ |
+| [147 UPS（联合包裹）](../cases/147-ups.md) | [护城河](03-moat.md) | [商业飞轮](01-flywheel.md) | 从西雅图100美元起家的信使如何实现全国覆盖？ |
+| [148 FedEx（联邦快递）](../cases/148-fedex.md) | [商业飞轮](01-flywheel.md) | [护城河](03-moat.md) | 为什么一家航空快递的核心产品是“明天送到”？ |
+| [149 华润集团（China Resources）](../cases/149-china-resources.md) | [资本配置](05-capital.md) | [组织能力](04-organization.md) | 从进出口贸易公司如何逐步转向大众消费与城乡基础设施？ |
+| [150 中国石油集团与中国石油股份（CNPC / PetroChina）](../cases/150-cnpc.md) | [护城河](03-moat.md) | [资本配置](05-capital.md) | 从油田勘探到加油站的产业链为什么必须长期投资？ |
+| [151 中国一汽（FAW）](../cases/151-faw.md) | [护城河](03-moat.md) | [第二增长曲线](02-second-curve.md) | 从第一辆国产卡车到自主和合资并行的汽车集团，关键选择是什么？ |

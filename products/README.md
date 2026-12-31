@@ -1,16 +1,16 @@
-# 重量级产品成长史 · 139 家公司 / 642 项产品与业务
+# 重量级产品成长史 · 151 家公司 / 693 项产品与业务
 
 [全书目录](../README.md) · [企业文化与员工发展](../culture/README.md) · [公司图鉴](../companies/README.md) · [生态位全景](../atlas/README.md)
 
-**从案例提炼方法：** [六种商业思维模型、139家公司对应表和SMART工作表](../frameworks/README.md)，以真实案例检验适用条件及反例。
+**从案例提炼方法：** [六种商业思维模型、151家公司对应表和SMART工作表](../frameworks/README.md)，以真实案例检验适用条件及反例。
 
 **跨企业对照：** [5篇专题、19张图解与真实数据](../comparisons/README.md)，对比云计算、AI、芯片、零售及成败路径。
 
 **资料核对截止：2026-12-30（北京时间）。** 原案例延续到最近有可靠公开证据的产品或经营节点；上市、预览、正式商用、交付、财务结果及未来计划分别标注。公司未公开的产品级营收、利润、市场份额不拿集团数据冒充。个别历史品牌无连续数据，明确记录可核实的最后节点与局限。
 
-[392项产品决策与成长图及10张专题图](../product-visuals/README.md)：覆盖139家公司，按真实需求、旧方案、新选择、扩张节点、数据与竞争边界阅读。原有335项及七批新纳入307项产品的史实、图片和资料保留。
+[443项产品决策与成长图及10张专题图](../product-visuals/README.md)：覆盖151家公司，按真实需求、旧方案、新选择、扩张节点、数据与竞争边界阅读。原有335项及八批新纳入358项产品的史实、图片和资料保留。
 
-**642 项各自独立展开**：背景与选择、成长故事、关键数据、竞争对手与验证、产品或服务视觉资料及出处。原有公司时间线继续保留；历史档案照片和原创机制图并列，逐产品入口直接跳至对应章节。历史业务、研究成果、失败项目和不同渠道按实际口径标明。图片为有出处的外链，少数难以取得合适照片的案例采用原创机制示意图；外部页面和图库可能变更。
+**693 项各自独立展开**：背景与选择、成长故事、关键数据、竞争对手与验证、产品或服务视觉资料及出处。原有公司时间线继续保留；历史档案照片和原创机制图并列，逐产品入口直接跳至对应章节。历史业务、研究成果、失败项目和不同渠道按实际口径标明。图片为有出处的外链，少数难以取得合适照片的案例采用原创机制示意图；外部页面和图库可能变更。
 
 每篇沿着真实需求、首版产品、产品化与扩张、规模证据和所遇限制展开；SMART（具体、可衡量、可实现、相关、有时限）是读者的复盘及试点验收框架，不是历史企业内部 KPI 的推定。
 
@@ -155,3 +155,15 @@
 | [Visa](../cases/137-visa.md#重量级产品成长史) | [4 项逐项详解](137-visa.md) | 为什么不发信用卡的公司可以服务全球支付？ | FY2026净营收459亿美元（+15%），处理交易2813亿笔（+9%）；不是交易本金或银行利息。 | [核对资料](https://www.sec.gov/Archives/edgar/data/1403161/000140316126000126/q42026earningsrelease.htm) |
 | [Mastercard](../cases/138-mastercard.md#重量级产品成长史) | [4 项逐项详解](138-mastercard.md) | 第二个大型卡网络如何通过联盟和技术成长？ | 2026Q3净营收98.07亿美元（+14%），净利润46亿美元；总交易金额及购买金额分别按当地币种增长7%和9%。 | [核对资料](https://www.sec.gov/Archives/edgar/data/1141391/000114139126000122/ma09302026-exx991xearnings.htm) |
 | [Adyen](../cases/139-adyen.md#重量级产品成长史) | [4 项逐项详解](139-adyen.md) | 为什么跨国商户需要一个统一支付系统？ | 2026Q3净营收7.381亿欧元（+23%），处理量4511亿欧元（+30%）；两者不可混同。 | [核对资料](https://www.adyen.com/press-and-media/adyen-publishes-q3-2026-business-update-6r9vz0) |
+| [罗斯柴尔德（Rothschild & Co）](../cases/140-rothschild.md#重量级产品成长史) | [4 项逐项详解](140-rothschild.md) | 为什么工业化之前就需要跨境金融网络？ | 官网披露2025年投行参与694宗交易、总额6730亿美元；截至2026-06-30财富与资管AUM1500亿欧元，Five Arrows 340亿欧元。交易额与AUM均不是营收。 | [核对资料](https://www.rothschildandco.com/en-us/) |
+| [怡和洋行（Jardine Matheson）](../cases/141-jardine-matheson.md#重量级产品成长史) | [5 项逐项详解](141-jardine-matheson.md) | 为何19世纪的贸易洋行最终成了多产业投资集团？ | 2026H1基础净利润7.35亿美元（调整处置等口径+9%），报告净利5.42亿美元，母公司自由现金流7.09亿美元（+21%）。 | [核对资料](https://www.jardines.com/newsroom/latest-news/press-release/2026/2026-half-year-results---positive-h1-performance-as-jardines-set) |
+| [三井物产（Mitsui & Co.）](../cases/142-mitsui.md#重量级产品成长史) | [4 项逐项详解](142-mitsui.md) | 为什么日本商社不是简单买进卖出？ | 截至2026-09-30六个月营收8.322万亿日元（+23.1%），归母利润5748.62亿日元（+35.7%）。 | [核对资料](https://www.mitsui.com/jp/en/ir/library/meeting/pdf/en_273_2q_ta.pdf#page=1) |
+| [住友商事（Sumitomo Corporation）](../cases/143-sumitomo-corporation.md#重量级产品成长史) | [4 项逐项详解](143-sumitomo-corporation.md) | 矿业家族的经营原则如何变成现代商社？ | 截至2026-09-30六个月营收3.919万亿日元（+10.8%），归母净利3478.65亿日元（+15.5%）。 | [核对资料](https://www.sumitomocorp.com/-/media/Files/hq/ir/report/summary/2026/2609Tanshin.pdf?sc_lang=en#page=1) |
+| [西尔斯（Sears, Roebuck & Co.）](../cases/144-sears.md#重量级产品成长史) | [5 项逐项详解](144-sears.md) | 纸质目录曾是世界最大的购物入口之一，为何最终式微？ | 2018 Sears Holdings申请Chapter 11，2019签订资产购买协议；截至2026官网仍提供品牌与服务入口，原公司不再有可比现行零售财报。 | [核对资料](https://www.sec.gov/Archives/edgar/data/1310067/000119312519016016/d689966d8k.htm) |
+| [F. W. Woolworth（伍尔沃斯）](../cases/145-woolworth.md#重量级产品成长史) | [3 项逐项详解](145-woolworth.md) | 为什么小商品固定价是巨大零售创新，最终又被淘汰？ | 1997美国历史连锁核心门店关闭；2001后继公司更名Foot Locker；2025-09-08 DICK’S完成收购，合并3,200多家门店（非Woolworth当代规模）。 | [核对资料](https://www.sec.gov/Archives/edgar/data/1089063/000114036125034244/ef20055283_ex99-1.htm) |
+| [DHL Group（敦豪）](../cases/146-dhl.md#重量级产品成长史) | [4 项逐项详解](146-dhl.md) | 为什么提前送文件就能发展成全球物流网络？ | 2026Q3集团收入226.58亿欧元（+12.6%），EBIT17.16亿欧元（+16.2%），期末员工583,977人含培训生。 | [核对资料](https://group.dhl.com/en/investors/key-figures.html) |
+| [UPS（联合包裹）](../cases/147-ups.md#重量级产品成长史) | [4 项逐项详解](147-ups.md) | 从西雅图100美元起家的信使如何实现全国覆盖？ | 2026Q3集团营收229亿美元（+6.7%），营业利润17亿美元（报告口径），营业利润率7.6%。 | [核对资料](https://investors.ups.com/news-events/press-releases/detail/2172/ups-releases-3q-2026-earnings) |
+| [FedEx（联邦快递）](../cases/148-fedex.md#重量级产品成长史) | [4 项逐项详解](148-fedex.md) | 为什么一家航空快递的核心产品是“明天送到”？ | 2026自然年Q3继续经营收入229亿美元（2025同期204亿），报告营业利润10.7亿美元，调整12.0亿美元；Freight已于6月1日独立。 | [核对资料](https://newsroom.fedex.com/newsroom/global-english/fedex-reports-strong-third-quarter-results-cy26) |
+| [华润集团（China Resources）](../cases/149-china-resources.md#重量级产品成长史) | [5 项逐项详解](149-china-resources.md) | 从进出口贸易公司如何逐步转向大众消费与城乡基础设施？ | 2026H1华润啤酒营业额242.4亿元（+1.2%），2026年9月华润置地合同销售155亿元，华润医药控股前三季收入2035.28亿元；这些是不同主体，非集团合并营收。 | [核对资料](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0819/2026081900245.pdf#page=1) |
+| [中国石油集团与中国石油股份（CNPC / PetroChina）](../cases/150-cnpc.md#重量级产品成长史) | [4 项逐项详解](150-cnpc.md) | 从油田勘探到加油站的产业链为什么必须长期投资？ | PetroChina上市公司2026前三季营收2.321万亿元（+7.0%），归母净利1557.76亿元（+21.9%）；Q3营收7935.73亿元，不是CNPC集团合并数字。 | [核对资料](https://www.petrochina.com.cn/ptr/jdbg/202610/b2628c3bf04040fd86e534f7241eefd3/files/70ec2330839d45fda971f01d40df5295.pdf#page=2) |
+| [中国一汽（FAW）](../cases/151-faw.md#重量级产品成长史) | [5 项逐项详解](151-faw.md) | 从第一辆国产卡车到自主和合资并行的汽车集团，关键选择是什么？ | 2025整车销量330.2万辆（+3.2%），自主94万、合资236.2万，自主新能源36.6万；2026年11月一汽解放债券募集说明书披露集团2025营收5347.47亿元、净利润187.33亿元。 | [核对资料](https://static.cninfo.com.cn/finalpage/2026-11-23/1225683802.PDF#page=43) |

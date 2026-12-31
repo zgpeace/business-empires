@@ -1,14 +1,14 @@
 # 图解阅读室：先看图，再读企业故事
 
-[全书目录](../README.md) · [公司图鉴](../companies/README.md) · [642项产品故事](../products/README.md) · [全景路线图](../atlas/README.md)
+[全书目录](../README.md) · [公司图鉴](../companies/README.md) · [693项产品故事](../products/README.md) · [全景路线图](../atlas/README.md)
 
-**从案例提炼方法：** [六种商业思维模型、139家公司对应表和SMART工作表](../frameworks/README.md)，以真实案例检验适用条件及反例。
+**从案例提炼方法：** [六种商业思维模型、151家公司对应表和SMART工作表](../frameworks/README.md)，以真实案例检验适用条件及反例。
 
 **跨企业对照：** [5篇专题、19张图解与真实数据](../comparisons/README.md)，对比云计算、AI、芯片、零售及成败路径。
 
 这里不是另一份企业数据清单。选择一张图，从一笔订单、一件产品或一个关键取舍看进一家企业。图中**机制示意**与**历史实测数据**、**算术假设**分开标注；箭头要结合标题理解，相关不是因果证明。完整来源和企业档案在原章。
 
-**继续深入产品：** [392张产品决策图与10张计算专题图](../product-visuals/README.md)，将企业级机制深入到逐个产品的取舍、成长、资金流与竞争。
+**继续深入产品：** [443张产品决策图与10张计算专题图](../product-visuals/README.md)，将企业级机制深入到逐个产品的取舍、成长、资金流与竞争。
 
 ## 先从三个生活场景开始
 
@@ -30,7 +30,7 @@
 
 [对象储存 S3](../products/01-amazon.md#p05) · [计算实例 EC2](../products/01-amazon.md#p06) · [事件函数 Lambda](../products/01-amazon.md#p08)
 
-## 139 家公司：按问题而不是术语阅读
+## 151 家公司：按问题而不是术语阅读
 
 | 公司 | 图解关键问题 | 图解 | 原章 |
 | --- | --- | --- | --- |
@@ -173,6 +173,18 @@
 | Visa | 为什么不发信用卡的公司可以服务全球支付？ | [成长路径](137-visa.svg) | [故事](../cases/137-visa.md#图解开场) |
 | Mastercard | 第二个大型卡网络如何通过联盟和技术成长？ | [成长路径](138-mastercard.svg) | [故事](../cases/138-mastercard.md#图解开场) |
 | Adyen | 为什么跨国商户需要一个统一支付系统？ | [成长路径](139-adyen.svg) | [故事](../cases/139-adyen.md#图解开场) |
+| 罗斯柴尔德（Rothschild & Co） | 为什么工业化之前就需要跨境金融网络？ | [成长路径](140-rothschild.svg) | [故事](../cases/140-rothschild.md#图解开场) |
+| 怡和洋行（Jardine Matheson） | 为何19世纪的贸易洋行最终成了多产业投资集团？ | [成长路径](141-jardine-matheson.svg) | [故事](../cases/141-jardine-matheson.md#图解开场) |
+| 三井物产（Mitsui & Co.） | 为什么日本商社不是简单买进卖出？ | [成长路径](142-mitsui.svg) | [故事](../cases/142-mitsui.md#图解开场) |
+| 住友商事（Sumitomo Corporation） | 矿业家族的经营原则如何变成现代商社？ | [成长路径](143-sumitomo-corporation.svg) | [故事](../cases/143-sumitomo-corporation.md#图解开场) |
+| 西尔斯（Sears, Roebuck & Co.） | 纸质目录曾是世界最大的购物入口之一，为何最终式微？ | [成长路径](144-sears.svg) | [故事](../cases/144-sears.md#图解开场) |
+| F. W. Woolworth（伍尔沃斯） | 为什么小商品固定价是巨大零售创新，最终又被淘汰？ | [成长路径](145-woolworth.svg) | [故事](../cases/145-woolworth.md#图解开场) |
+| DHL Group（敦豪） | 为什么提前送文件就能发展成全球物流网络？ | [成长路径](146-dhl.svg) | [故事](../cases/146-dhl.md#图解开场) |
+| UPS（联合包裹） | 从西雅图100美元起家的信使如何实现全国覆盖？ | [成长路径](147-ups.svg) | [故事](../cases/147-ups.md#图解开场) |
+| FedEx（联邦快递） | 为什么一家航空快递的核心产品是“明天送到”？ | [成长路径](148-fedex.svg) | [故事](../cases/148-fedex.md#图解开场) |
+| 华润集团（China Resources） | 从进出口贸易公司如何逐步转向大众消费与城乡基础设施？ | [成长路径](149-china-resources.svg) | [故事](../cases/149-china-resources.md#图解开场) |
+| 中国石油集团与中国石油股份（CNPC / PetroChina） | 从油田勘探到加油站的产业链为什么必须长期投资？ | [成长路径](150-cnpc.svg) | [故事](../cases/150-cnpc.md#图解开场) |
+| 中国一汽（FAW） | 从第一辆国产卡车到自主和合资并行的汽车集团，关键选择是什么？ | [成长路径](151-faw.svg) | [故事](../cases/151-faw.md#图解开场) |
 
 ## 算一算：十个最值得用数字画出来的问题
 
@@ -241,3 +253,7 @@
 ### 第七批支付网络、薪酬及流媒体专题图
 
 [全球支付分工](payments-value-chain.svg) · [字节跳动中美同职级薪酬](bytedance-us-cn-grade-pay.svg) · [Spotify订阅与月活](spotify-audience.svg)
+
+### 第八批：物流网络、合同工资与零售帝国转型
+
+[物流枢纽辐射](logistics-hub-spoke.svg) · [UPS合同工资阶梯](ups-union-pay-progression.svg) · [Sears与Woolworth不同路径](sears-woolworth-trajectories.svg)

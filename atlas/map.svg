@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="5138" viewBox="0 0 1360 5138" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>图解商业帝国 · 139家公司的商业全景</title>
-<rect x="0" y="0" width="1360" height="5138" fill="#f6f3e9" rx="0"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="5310" viewBox="0 0 1360 5310" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>图解商业帝国 · 151家公司的商业全景</title>
+<rect x="0" y="0" width="1360" height="5310" fill="#f6f3e9" rx="0"/>
 <rect x="0" y="0" width="1360" height="171" fill="#102f39" rx="0"/>
 <text x="53" y="82" fill="#fffdf6" font-size="54" font-weight="700">商业全景图</text>
 <text x="55" y="133" fill="#a8dbd0" font-size="28" font-weight="400">一家公司，靠解决哪一个问题占住位置？</text>
-<text x="999" y="84" fill="#ffd07a" font-size="32" font-weight="650">139 家  /  8 个视角</text>
+<text x="999" y="84" fill="#ffd07a" font-size="32" font-weight="650">151 家  /  8 个视角</text>
 <text x="999" y="132" fill="#fffdf6" font-size="24" font-weight="400">编号对应全书目录</text>
 <rect x="38" y="203" width="622" height="1131" fill="#fffdf6" rx="14"/>
 <rect x="38" y="203" width="622" height="91" fill="#b64729" rx="12"/>
@@ -16,26 +16,34 @@
 <text x="93" y="330" fill="#b64729" font-size="18" font-weight="700">01</text>
 <text x="130" y="331" fill="#102f39" font-size="23" font-weight="700">亚马逊</text>
 <text x="342" y="330" fill="#455e65" font-size="21" font-weight="500">零售、履约与云基础设施</text>
-<circle cx="72" cy="519" r="8" fill="#b64729"/>
-<text x="93" y="526" fill="#b64729" font-size="18" font-weight="700">06</text>
-<text x="130" y="527" fill="#102f39" font-size="23" font-weight="700">京东</text>
-<text x="342" y="526" fill="#455e65" font-size="21" font-weight="500">自营电商与仓配一体化</text>
-<circle cx="72" cy="715" r="8" fill="#b64729"/>
-<text x="93" y="722" fill="#b64729" font-size="18" font-weight="700">07</text>
-<text x="130" y="723" fill="#102f39" font-size="23" font-weight="700">阿里巴巴</text>
-<text x="342" y="722" fill="#455e65" font-size="21" font-weight="500">商家获客与线上交易</text>
-<circle cx="72" cy="911" r="8" fill="#b64729"/>
-<text x="93" y="918" fill="#b64729" font-size="18" font-weight="700">28</text>
-<text x="130" y="919" fill="#102f39" font-size="23" font-weight="700">拼多多</text>
-<text x="342" y="918" fill="#455e65" font-size="21" font-weight="500">社交拼单与需求聚合</text>
-<circle cx="72" cy="1107" r="8" fill="#b64729"/>
-<text x="93" y="1114" fill="#b64729" font-size="18" font-weight="700">32</text>
-<text x="130" y="1115" fill="#102f39" font-size="23" font-weight="700">沃尔玛</text>
-<text x="342" y="1114" fill="#455e65" font-size="21" font-weight="500">小城折扣零售与集中补货</text>
+<circle cx="72" cy="463" r="8" fill="#b64729"/>
+<text x="93" y="470" fill="#b64729" font-size="18" font-weight="700">06</text>
+<text x="130" y="471" fill="#102f39" font-size="23" font-weight="700">京东</text>
+<text x="342" y="470" fill="#455e65" font-size="21" font-weight="500">自营电商与仓配一体化</text>
+<circle cx="72" cy="603" r="8" fill="#b64729"/>
+<text x="93" y="610" fill="#b64729" font-size="18" font-weight="700">07</text>
+<text x="130" y="611" fill="#102f39" font-size="23" font-weight="700">阿里巴巴</text>
+<text x="342" y="610" fill="#455e65" font-size="21" font-weight="500">商家获客与线上交易</text>
+<circle cx="72" cy="743" r="8" fill="#b64729"/>
+<text x="93" y="750" fill="#b64729" font-size="18" font-weight="700">28</text>
+<text x="130" y="751" fill="#102f39" font-size="23" font-weight="700">拼多多</text>
+<text x="342" y="750" fill="#455e65" font-size="21" font-weight="500">社交拼单与需求聚合</text>
+<circle cx="72" cy="883" r="8" fill="#b64729"/>
+<text x="93" y="890" fill="#b64729" font-size="18" font-weight="700">32</text>
+<text x="130" y="891" fill="#102f39" font-size="23" font-weight="700">沃尔玛</text>
+<text x="342" y="890" fill="#455e65" font-size="21" font-weight="500">小城折扣零售与集中补货</text>
+<circle cx="72" cy="1023" r="8" fill="#b64729"/>
+<text x="93" y="1030" fill="#b64729" font-size="18" font-weight="700">33</text>
+<text x="130" y="1031" fill="#102f39" font-size="23" font-weight="700">好市多</text>
+<text x="342" y="1030" fill="#455e65" font-size="21" font-weight="500">仓储会员与精选采购</text>
+<circle cx="72" cy="1163" r="8" fill="#b64729"/>
+<text x="93" y="1170" fill="#b64729" font-size="18" font-weight="700">144</text>
+<text x="130" y="1171" fill="#102f39" font-size="11" font-weight="700">西尔斯（Sears, Roebuck &amp; Co.）</text>
+<text x="342" y="1170" fill="#455e65" font-size="15" font-weight="500">历史零售巨头；2018破产后资产由新主体经营</text>
 <circle cx="72" cy="1304" r="8" fill="#b64729"/>
-<text x="93" y="1311" fill="#b64729" font-size="18" font-weight="700">33</text>
-<text x="130" y="1312" fill="#102f39" font-size="23" font-weight="700">好市多</text>
-<text x="342" y="1311" fill="#455e65" font-size="21" font-weight="500">仓储会员与精选采购</text>
+<text x="93" y="1311" fill="#b64729" font-size="18" font-weight="700">145</text>
+<text x="130" y="1312" fill="#102f39" font-size="13" font-weight="700">F. W. Woolworth（伍尔沃斯）</text>
+<text x="342" y="1311" fill="#455e65" font-size="10" font-weight="500">历史五分一角店；法人后继更名Foot Locker，现由DICK’S持有</text>
 <rect x="700" y="203" width="622" height="1131" fill="#fffdf6" rx="14"/>
 <rect x="700" y="203" width="622" height="91" fill="#006b75" rx="12"/>
 <rect x="700" y="277" width="622" height="17" fill="#006b75" rx="0"/>
@@ -221,401 +229,441 @@
 <text x="755" y="1858" fill="#936114" font-size="18" font-weight="700">87</text>
 <text x="792" y="1859" fill="#102f39" font-size="18" font-weight="700">联合利华（Unilever）</text>
 <text x="1004" y="1858" fill="#455e65" font-size="7" font-weight="500">Lever Brothers与Margarine Unie合并形成的消费品集团；现冰淇淋业务2025已分离</text>
-<rect x="38" y="1899" width="622" height="658" fill="#fffdf6" rx="14"/>
+<rect x="38" y="1899" width="622" height="744" fill="#fffdf6" rx="14"/>
 <rect x="38" y="1899" width="622" height="91" fill="#a5375e" rx="12"/>
 <rect x="38" y="1973" width="622" height="17" fill="#a5375e" rx="0"/>
 <path transform="translate(60 1918)" d="M3 17l9-11h24l9 11-21 26Z M3 17h42 M12 6l12 37L36 6" fill="none" stroke="#fffdf6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="130" y="1938" fill="#fffdf6" font-size="29" font-weight="700">设计与品牌</text>
 <text x="130" y="1971" fill="#fffdf6" font-size="22" font-weight="400">顾客愿意为哪一种差别付钱？</text>
-<rect x="71" y="2019" width="3" height="508" fill="#a5375e" rx="0"/>
+<rect x="71" y="2019" width="3" height="594" fill="#a5375e" rx="0"/>
 <circle cx="72" cy="2019" r="8" fill="#a5375e"/>
 <text x="93" y="2026" fill="#a5375e" font-size="18" font-weight="700">13</text>
 <text x="130" y="2027" fill="#102f39" font-size="23" font-weight="700">耐克</text>
 <text x="342" y="2026" fill="#455e65" font-size="21" font-weight="500">运动产品研发与品牌营销</text>
-<circle cx="72" cy="2065" r="8" fill="#a5375e"/>
-<text x="93" y="2072" fill="#a5375e" font-size="18" font-weight="700">14</text>
-<text x="130" y="2073" fill="#102f39" font-size="23" font-weight="700">无印良品</text>
-<text x="342" y="2072" fill="#455e65" font-size="21" font-weight="500">日用品设计与自有零售</text>
-<circle cx="72" cy="2111" r="8" fill="#a5375e"/>
-<text x="93" y="2118" fill="#a5375e" font-size="18" font-weight="700">15</text>
-<text x="130" y="2119" fill="#102f39" font-size="23" font-weight="700">爱马仕</text>
-<text x="342" y="2118" fill="#455e65" font-size="21" font-weight="500">皮具工艺与长期售后</text>
-<circle cx="72" cy="2157" r="8" fill="#a5375e"/>
-<text x="93" y="2164" fill="#a5375e" font-size="18" font-weight="700">29</text>
-<text x="130" y="2165" fill="#102f39" font-size="23" font-weight="700">路易威登</text>
-<text x="342" y="2164" fill="#455e65" font-size="21" font-weight="500">旅行用品与奢侈皮具</text>
-<circle cx="72" cy="2203" r="8" fill="#a5375e"/>
-<text x="93" y="2210" fill="#a5375e" font-size="18" font-weight="700">30</text>
-<text x="130" y="2211" fill="#102f39" font-size="23" font-weight="700">迪奥</text>
-<text x="342" y="2210" fill="#455e65" font-size="21" font-weight="500">高级时装与品牌延展</text>
-<circle cx="72" cy="2249" r="8" fill="#a5375e"/>
-<text x="93" y="2256" fill="#a5375e" font-size="18" font-weight="700">31</text>
-<text x="130" y="2257" fill="#102f39" font-size="23" font-weight="700">古驰</text>
-<text x="342" y="2256" fill="#455e65" font-size="21" font-weight="500">皮具设计与品牌经营</text>
-<circle cx="72" cy="2296" r="8" fill="#a5375e"/>
-<text x="93" y="2303" fill="#a5375e" font-size="18" font-weight="700">50</text>
-<text x="130" y="2304" fill="#102f39" font-size="23" font-weight="700">Under Armour</text>
-<text x="342" y="2303" fill="#455e65" font-size="21" font-weight="500">运动功能服与专业渠道</text>
-<circle cx="72" cy="2342" r="8" fill="#a5375e"/>
-<text x="93" y="2349" fill="#a5375e" font-size="18" font-weight="700">72</text>
-<text x="130" y="2350" fill="#102f39" font-size="20" font-weight="700">伊士曼柯达（Kodak）</text>
-<text x="342" y="2349" fill="#455e65" font-size="11" font-weight="500">大众摄影史的重要先驱，重组后的公司侧重印刷与材料等业务</text>
-<circle cx="72" cy="2388" r="8" fill="#a5375e"/>
-<text x="93" y="2395" fill="#a5375e" font-size="18" font-weight="700">81</text>
-<text x="130" y="2396" fill="#102f39" font-size="15" font-weight="700">韦奇伍德陶瓷（Wedgwood）</text>
-<text x="342" y="2395" fill="#455e65" font-size="6" font-weight="500">英国工业化前夜创立的陶瓷品牌；现代Wedgwood为Fiskars Group旗下品牌，非创办人企业原样延续</text>
-<circle cx="72" cy="2434" r="8" fill="#a5375e"/>
-<text x="93" y="2441" fill="#a5375e" font-size="18" font-weight="700">89</text>
-<text x="130" y="2442" fill="#102f39" font-size="21" font-weight="700">欧莱雅（L’Oréal）</text>
-<text x="342" y="2441" fill="#455e65" font-size="15" font-weight="500">多价位消费与高端美妆、专业渠道并行的集团</text>
-<circle cx="72" cy="2480" r="8" fill="#a5375e"/>
-<text x="93" y="2487" fill="#a5375e" font-size="18" font-weight="700">105</text>
-<text x="130" y="2488" fill="#102f39" font-size="23" font-weight="700">梅赛德斯-奔驰集团</text>
-<text x="342" y="2487" fill="#455e65" font-size="6" font-weight="500">1886专利汽车为技术前史；1926 Daimler-Benz合并；2021 Daimler Truck分拆，现集团不是重卡公司</text>
-<circle cx="72" cy="2527" r="8" fill="#a5375e"/>
-<text x="93" y="2534" fill="#a5375e" font-size="18" font-weight="700">106</text>
-<text x="130" y="2535" fill="#102f39" font-size="23" font-weight="700">宝马集团（BMW）</text>
-<text x="342" y="2534" fill="#455e65" font-size="4" font-weight="500">1916 BFW为官方成立日；现BMW Group含MINI、BMW Motorrad及Rolls-Royce Motor Cars，非航空发动机公司Rolls-Royce plc</text>
-<rect x="700" y="1899" width="622" height="658" fill="#fffdf6" rx="14"/>
+<circle cx="72" cy="2073" r="8" fill="#a5375e"/>
+<text x="93" y="2080" fill="#a5375e" font-size="18" font-weight="700">14</text>
+<text x="130" y="2081" fill="#102f39" font-size="23" font-weight="700">无印良品</text>
+<text x="342" y="2080" fill="#455e65" font-size="21" font-weight="500">日用品设计与自有零售</text>
+<circle cx="72" cy="2127" r="8" fill="#a5375e"/>
+<text x="93" y="2134" fill="#a5375e" font-size="18" font-weight="700">15</text>
+<text x="130" y="2135" fill="#102f39" font-size="23" font-weight="700">爱马仕</text>
+<text x="342" y="2134" fill="#455e65" font-size="21" font-weight="500">皮具工艺与长期售后</text>
+<circle cx="72" cy="2181" r="8" fill="#a5375e"/>
+<text x="93" y="2188" fill="#a5375e" font-size="18" font-weight="700">29</text>
+<text x="130" y="2189" fill="#102f39" font-size="23" font-weight="700">路易威登</text>
+<text x="342" y="2188" fill="#455e65" font-size="21" font-weight="500">旅行用品与奢侈皮具</text>
+<circle cx="72" cy="2235" r="8" fill="#a5375e"/>
+<text x="93" y="2242" fill="#a5375e" font-size="18" font-weight="700">30</text>
+<text x="130" y="2243" fill="#102f39" font-size="23" font-weight="700">迪奥</text>
+<text x="342" y="2242" fill="#455e65" font-size="21" font-weight="500">高级时装与品牌延展</text>
+<circle cx="72" cy="2289" r="8" fill="#a5375e"/>
+<text x="93" y="2296" fill="#a5375e" font-size="18" font-weight="700">31</text>
+<text x="130" y="2297" fill="#102f39" font-size="23" font-weight="700">古驰</text>
+<text x="342" y="2296" fill="#455e65" font-size="21" font-weight="500">皮具设计与品牌经营</text>
+<circle cx="72" cy="2343" r="8" fill="#a5375e"/>
+<text x="93" y="2350" fill="#a5375e" font-size="18" font-weight="700">50</text>
+<text x="130" y="2351" fill="#102f39" font-size="23" font-weight="700">Under Armour</text>
+<text x="342" y="2350" fill="#455e65" font-size="21" font-weight="500">运动功能服与专业渠道</text>
+<circle cx="72" cy="2397" r="8" fill="#a5375e"/>
+<text x="93" y="2404" fill="#a5375e" font-size="18" font-weight="700">72</text>
+<text x="130" y="2405" fill="#102f39" font-size="20" font-weight="700">伊士曼柯达（Kodak）</text>
+<text x="342" y="2404" fill="#455e65" font-size="11" font-weight="500">大众摄影史的重要先驱，重组后的公司侧重印刷与材料等业务</text>
+<circle cx="72" cy="2451" r="8" fill="#a5375e"/>
+<text x="93" y="2458" fill="#a5375e" font-size="18" font-weight="700">81</text>
+<text x="130" y="2459" fill="#102f39" font-size="15" font-weight="700">韦奇伍德陶瓷（Wedgwood）</text>
+<text x="342" y="2458" fill="#455e65" font-size="6" font-weight="500">英国工业化前夜创立的陶瓷品牌；现代Wedgwood为Fiskars Group旗下品牌，非创办人企业原样延续</text>
+<circle cx="72" cy="2505" r="8" fill="#a5375e"/>
+<text x="93" y="2512" fill="#a5375e" font-size="18" font-weight="700">89</text>
+<text x="130" y="2513" fill="#102f39" font-size="21" font-weight="700">欧莱雅（L’Oréal）</text>
+<text x="342" y="2512" fill="#455e65" font-size="15" font-weight="500">多价位消费与高端美妆、专业渠道并行的集团</text>
+<circle cx="72" cy="2559" r="8" fill="#a5375e"/>
+<text x="93" y="2566" fill="#a5375e" font-size="18" font-weight="700">105</text>
+<text x="130" y="2567" fill="#102f39" font-size="23" font-weight="700">梅赛德斯-奔驰集团</text>
+<text x="342" y="2566" fill="#455e65" font-size="6" font-weight="500">1886专利汽车为技术前史；1926 Daimler-Benz合并；2021 Daimler Truck分拆，现集团不是重卡公司</text>
+<circle cx="72" cy="2613" r="8" fill="#a5375e"/>
+<text x="93" y="2620" fill="#a5375e" font-size="18" font-weight="700">106</text>
+<text x="130" y="2621" fill="#102f39" font-size="23" font-weight="700">宝马集团（BMW）</text>
+<text x="342" y="2620" fill="#455e65" font-size="4" font-weight="500">1916 BFW为官方成立日；现BMW Group含MINI、BMW Motorrad及Rolls-Royce Motor Cars，非航空发动机公司Rolls-Royce plc</text>
+<rect x="700" y="1899" width="622" height="744" fill="#fffdf6" rx="14"/>
 <rect x="700" y="1899" width="622" height="91" fill="#32618c" rx="12"/>
 <rect x="700" y="1973" width="622" height="17" fill="#32618c" rx="0"/>
 <path transform="translate(722 1918)" d="M3 15L24 4l21 11Z M5 42h38 M9 35h30 M12 21v14 M24 21v14 M36 21v14" fill="none" stroke="#fffdf6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="792" y="1938" fill="#fffdf6" font-size="29" font-weight="700">资金与信任</text>
 <text x="792" y="1971" fill="#fffdf6" font-size="22" font-weight="400">谁把资金送到需要它的地方？</text>
-<rect x="733" y="2019" width="3" height="508" fill="#32618c" rx="0"/>
+<rect x="733" y="2019" width="3" height="594" fill="#32618c" rx="0"/>
 <circle cx="734" cy="2019" r="8" fill="#32618c"/>
 <text x="755" y="2026" fill="#32618c" font-size="18" font-weight="700">19</text>
 <text x="792" y="2027" fill="#102f39" font-size="23" font-weight="700">YC</text>
 <text x="1004" y="2026" fill="#455e65" font-size="21" font-weight="500">种子投资与批次辅导</text>
-<circle cx="734" cy="2082" r="8" fill="#32618c"/>
-<text x="755" y="2089" fill="#32618c" font-size="18" font-weight="700">21</text>
-<text x="792" y="2090" fill="#102f39" font-size="23" font-weight="700">PayPal</text>
-<text x="1004" y="2089" fill="#455e65" font-size="21" font-weight="500">线上收款与交易保障</text>
-<circle cx="734" cy="2146" r="8" fill="#32618c"/>
-<text x="755" y="2153" fill="#32618c" font-size="18" font-weight="700">39</text>
-<text x="792" y="2154" fill="#102f39" font-size="23" font-weight="700">伯克希尔·哈撒韦</text>
-<text x="1004" y="2153" fill="#455e65" font-size="21" font-weight="500">保险经营与跨行业资本配置</text>
-<circle cx="734" cy="2209" r="8" fill="#32618c"/>
-<text x="755" y="2216" fill="#32618c" font-size="18" font-weight="700">40</text>
-<text x="792" y="2217" fill="#102f39" font-size="23" font-weight="700">美国运通</text>
-<text x="1004" y="2216" fill="#455e65" font-size="21" font-weight="500">跨地支付与信用服务</text>
-<circle cx="734" cy="2273" r="8" fill="#32618c"/>
-<text x="755" y="2280" fill="#32618c" font-size="18" font-weight="700">78</text>
-<text x="792" y="2281" fill="#102f39" font-size="11" font-weight="700">摩根大通（J.P. Morgan / Chase）</text>
-<text x="1004" y="2280" fill="#455e65" font-size="7" font-weight="500">源于众多前身机构的现代金融集团；1871指摩根商号谱系起点，集团最早前身追溯1799</text>
-<circle cx="734" cy="2336" r="8" fill="#32618c"/>
-<text x="755" y="2343" fill="#32618c" font-size="18" font-weight="700">131</text>
-<text x="792" y="2344" fill="#102f39" font-size="23" font-weight="700">Stripe</text>
-<text x="1004" y="2343" fill="#455e65" font-size="20" font-weight="500">面向商户和开发者的金融基础设施</text>
-<circle cx="734" cy="2400" r="8" fill="#32618c"/>
-<text x="755" y="2407" fill="#32618c" font-size="18" font-weight="700">137</text>
-<text x="792" y="2408" fill="#102f39" font-size="23" font-weight="700">Visa</text>
-<text x="1004" y="2407" fill="#455e65" font-size="19" font-weight="500">连接发卡与收单机构的全球支付网络</text>
-<circle cx="734" cy="2463" r="8" fill="#32618c"/>
-<text x="755" y="2470" fill="#32618c" font-size="18" font-weight="700">138</text>
-<text x="792" y="2471" fill="#102f39" font-size="23" font-weight="700">Mastercard</text>
-<text x="1004" y="2470" fill="#455e65" font-size="21" font-weight="500">全球卡与支付科技网络</text>
-<circle cx="734" cy="2527" r="8" fill="#32618c"/>
-<text x="755" y="2534" fill="#32618c" font-size="18" font-weight="700">139</text>
-<text x="792" y="2535" fill="#102f39" font-size="23" font-weight="700">Adyen</text>
-<text x="1004" y="2534" fill="#455e65" font-size="21" font-weight="500">全球单一支付平台和收单服务商</text>
-<rect x="38" y="2575" width="622" height="2507" fill="#fffdf6" rx="14"/>
-<rect x="38" y="2575" width="622" height="91" fill="#287349" rx="12"/>
-<rect x="38" y="2649" width="622" height="17" fill="#287349" rx="0"/>
-<path transform="translate(60 2594)" d="M3 10h26v24H3Z M29 19h9l7 9v6H29 M16 37a5 5 0 1 1-10 0 5 5 0 1 1 10 0 M42 37a5 5 0 1 1-10 0 5 5 0 1 1 10 0" fill="none" stroke="#fffdf6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="130" y="2614" fill="#fffdf6" font-size="29" font-weight="700">出行与交付</text>
-<text x="130" y="2647" fill="#fffdf6" font-size="22" font-weight="400">谁能在约定时间把人或货送到？</text>
-<rect x="71" y="2695" width="3" height="2357" fill="#287349" rx="0"/>
-<circle cx="72" cy="2695" r="8" fill="#287349"/>
-<text x="93" y="2702" fill="#287349" font-size="18" font-weight="700">20</text>
-<text x="130" y="2703" fill="#102f39" font-size="23" font-weight="700">Uber</text>
-<text x="342" y="2702" fill="#455e65" font-size="21" font-weight="500">城市出行供需调度</text>
-<circle cx="72" cy="2852" r="8" fill="#287349"/>
-<text x="93" y="2859" fill="#287349" font-size="18" font-weight="700">22</text>
-<text x="130" y="2860" fill="#102f39" font-size="23" font-weight="700">Airbnb</text>
-<text x="342" y="2859" fill="#455e65" font-size="21" font-weight="500">非标准住宿与信任服务</text>
-<circle cx="72" cy="3009" r="8" fill="#287349"/>
-<text x="93" y="3016" fill="#287349" font-size="18" font-weight="700">23</text>
-<text x="130" y="3017" fill="#102f39" font-size="23" font-weight="700">携程</text>
-<text x="342" y="3016" fill="#455e65" font-size="21" font-weight="500">旅行分销与跨商家服务</text>
-<circle cx="72" cy="3166" r="8" fill="#287349"/>
-<text x="93" y="3173" fill="#287349" font-size="18" font-weight="700">24</text>
-<text x="130" y="3174" fill="#102f39" font-size="23" font-weight="700">联邦快递</text>
-<text x="342" y="3173" fill="#455e65" font-size="21" font-weight="500">限时运输与航空中转</text>
+<circle cx="734" cy="2064" r="8" fill="#32618c"/>
+<text x="755" y="2071" fill="#32618c" font-size="18" font-weight="700">21</text>
+<text x="792" y="2072" fill="#102f39" font-size="23" font-weight="700">PayPal</text>
+<text x="1004" y="2071" fill="#455e65" font-size="21" font-weight="500">线上收款与交易保障</text>
+<circle cx="734" cy="2110" r="8" fill="#32618c"/>
+<text x="755" y="2117" fill="#32618c" font-size="18" font-weight="700">39</text>
+<text x="792" y="2118" fill="#102f39" font-size="23" font-weight="700">伯克希尔·哈撒韦</text>
+<text x="1004" y="2117" fill="#455e65" font-size="21" font-weight="500">保险经营与跨行业资本配置</text>
+<circle cx="734" cy="2156" r="8" fill="#32618c"/>
+<text x="755" y="2163" fill="#32618c" font-size="18" font-weight="700">40</text>
+<text x="792" y="2164" fill="#102f39" font-size="23" font-weight="700">美国运通</text>
+<text x="1004" y="2163" fill="#455e65" font-size="21" font-weight="500">跨地支付与信用服务</text>
+<circle cx="734" cy="2201" r="8" fill="#32618c"/>
+<text x="755" y="2208" fill="#32618c" font-size="18" font-weight="700">78</text>
+<text x="792" y="2209" fill="#102f39" font-size="11" font-weight="700">摩根大通（J.P. Morgan / Chase）</text>
+<text x="1004" y="2208" fill="#455e65" font-size="7" font-weight="500">源于众多前身机构的现代金融集团；1871指摩根商号谱系起点，集团最早前身追溯1799</text>
+<circle cx="734" cy="2247" r="8" fill="#32618c"/>
+<text x="755" y="2254" fill="#32618c" font-size="18" font-weight="700">131</text>
+<text x="792" y="2255" fill="#102f39" font-size="23" font-weight="700">Stripe</text>
+<text x="1004" y="2254" fill="#455e65" font-size="20" font-weight="500">面向商户和开发者的金融基础设施</text>
+<circle cx="734" cy="2293" r="8" fill="#32618c"/>
+<text x="755" y="2300" fill="#32618c" font-size="18" font-weight="700">137</text>
+<text x="792" y="2301" fill="#102f39" font-size="23" font-weight="700">Visa</text>
+<text x="1004" y="2300" fill="#455e65" font-size="19" font-weight="500">连接发卡与收单机构的全球支付网络</text>
+<circle cx="734" cy="2338" r="8" fill="#32618c"/>
+<text x="755" y="2345" fill="#32618c" font-size="18" font-weight="700">138</text>
+<text x="792" y="2346" fill="#102f39" font-size="23" font-weight="700">Mastercard</text>
+<text x="1004" y="2345" fill="#455e65" font-size="21" font-weight="500">全球卡与支付科技网络</text>
+<circle cx="734" cy="2384" r="8" fill="#32618c"/>
+<text x="755" y="2391" fill="#32618c" font-size="18" font-weight="700">139</text>
+<text x="792" y="2392" fill="#102f39" font-size="23" font-weight="700">Adyen</text>
+<text x="1004" y="2391" fill="#455e65" font-size="21" font-weight="500">全球单一支付平台和收单服务商</text>
+<circle cx="734" cy="2430" r="8" fill="#32618c"/>
+<text x="755" y="2437" fill="#32618c" font-size="18" font-weight="700">140</text>
+<text x="792" y="2438" fill="#102f39" font-size="12" font-weight="700">罗斯柴尔德（Rothschild &amp; Co）</text>
+<text x="1004" y="2437" fill="#455e65" font-size="14" font-weight="500">独立金融服务集团；历史家族银行非当代单一法人</text>
+<circle cx="734" cy="2475" r="8" fill="#32618c"/>
+<text x="755" y="2482" fill="#32618c" font-size="18" font-weight="700">141</text>
+<text x="792" y="2483" fill="#102f39" font-size="12" font-weight="700">怡和洋行（Jardine Matheson）</text>
+<text x="1004" y="2482" fill="#455e65" font-size="14" font-weight="500">亚太投资控股；历史贸易包含鸦片及殖民不平等</text>
+<circle cx="734" cy="2521" r="8" fill="#32618c"/>
+<text x="755" y="2528" fill="#32618c" font-size="18" font-weight="700">142</text>
+<text x="792" y="2529" fill="#102f39" font-size="15" font-weight="700">三井物产（Mitsui &amp; Co.）</text>
+<text x="1004" y="2528" fill="#455e65" font-size="12" font-weight="500">多产业贸易、资产投资与项目组织商；战后独立重组主体</text>
+<circle cx="734" cy="2567" r="8" fill="#32618c"/>
+<text x="755" y="2574" fill="#32618c" font-size="18" font-weight="700">143</text>
+<text x="792" y="2575" fill="#102f39" font-size="11" font-weight="700">住友商事（Sumitomo Corporation）</text>
+<text x="1004" y="2574" fill="#455e65" font-size="12" font-weight="500">综合商社；不等同住友集团、三井住友银行或住友化学</text>
+<circle cx="734" cy="2613" r="8" fill="#32618c"/>
+<text x="755" y="2620" fill="#32618c" font-size="18" font-weight="700">149</text>
+<text x="792" y="2621" fill="#102f39" font-size="13" font-weight="700">华润集团（China Resources）</text>
+<text x="1004" y="2620" fill="#455e65" font-size="11" font-weight="500">中央管理的多元化控股集团，旗下多个独立法人及上市公司</text>
+<rect x="38" y="2661" width="622" height="2593" fill="#fffdf6" rx="14"/>
+<rect x="38" y="2661" width="622" height="91" fill="#287349" rx="12"/>
+<rect x="38" y="2735" width="622" height="17" fill="#287349" rx="0"/>
+<path transform="translate(60 2680)" d="M3 10h26v24H3Z M29 19h9l7 9v6H29 M16 37a5 5 0 1 1-10 0 5 5 0 1 1 10 0 M42 37a5 5 0 1 1-10 0 5 5 0 1 1 10 0" fill="none" stroke="#fffdf6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="130" y="2700" fill="#fffdf6" font-size="29" font-weight="700">出行与交付</text>
+<text x="130" y="2733" fill="#fffdf6" font-size="22" font-weight="400">谁能在约定时间把人或货送到？</text>
+<rect x="71" y="2781" width="3" height="2443" fill="#287349" rx="0"/>
+<circle cx="72" cy="2781" r="8" fill="#287349"/>
+<text x="93" y="2788" fill="#287349" font-size="18" font-weight="700">20</text>
+<text x="130" y="2789" fill="#102f39" font-size="23" font-weight="700">Uber</text>
+<text x="342" y="2788" fill="#455e65" font-size="21" font-weight="500">城市出行供需调度</text>
+<circle cx="72" cy="2916" r="8" fill="#287349"/>
+<text x="93" y="2923" fill="#287349" font-size="18" font-weight="700">22</text>
+<text x="130" y="2924" fill="#102f39" font-size="23" font-weight="700">Airbnb</text>
+<text x="342" y="2923" fill="#455e65" font-size="21" font-weight="500">非标准住宿与信任服务</text>
+<circle cx="72" cy="3052" r="8" fill="#287349"/>
+<text x="93" y="3059" fill="#287349" font-size="18" font-weight="700">23</text>
+<text x="130" y="3060" fill="#102f39" font-size="23" font-weight="700">携程</text>
+<text x="342" y="3059" fill="#455e65" font-size="21" font-weight="500">旅行分销与跨商家服务</text>
+<circle cx="72" cy="3188" r="8" fill="#287349"/>
+<text x="93" y="3195" fill="#287349" font-size="18" font-weight="700">24</text>
+<text x="130" y="3196" fill="#102f39" font-size="23" font-weight="700">联邦快递</text>
+<text x="342" y="3195" fill="#455e65" font-size="21" font-weight="500">限时运输与航空中转</text>
 <circle cx="72" cy="3323" r="8" fill="#287349"/>
 <text x="93" y="3330" fill="#287349" font-size="18" font-weight="700">27</text>
 <text x="130" y="3331" fill="#102f39" font-size="23" font-weight="700">西南航空</text>
 <text x="342" y="3330" fill="#455e65" font-size="21" font-weight="500">短途航空与快速过站</text>
-<circle cx="72" cy="3480" r="8" fill="#287349"/>
-<text x="93" y="3487" fill="#287349" font-size="18" font-weight="700">44</text>
-<text x="130" y="3488" fill="#102f39" font-size="23" font-weight="700">美团</text>
-<text x="342" y="3487" fill="#455e65" font-size="21" font-weight="500">本地交易与即时配送</text>
-<circle cx="72" cy="3637" r="8" fill="#287349"/>
-<text x="93" y="3644" fill="#287349" font-size="18" font-weight="700">45</text>
-<text x="130" y="3645" fill="#102f39" font-size="23" font-weight="700">易到用车</text>
-<text x="342" y="3644" fill="#455e65" font-size="21" font-weight="500">预约专车与司机结算</text>
-<circle cx="72" cy="3794" r="8" fill="#287349"/>
-<text x="93" y="3801" fill="#287349" font-size="18" font-weight="700">59</text>
-<text x="130" y="3802" fill="#102f39" font-size="23" font-weight="700">福特汽车 Ford</text>
-<text x="342" y="3801" fill="#455e65" font-size="21" font-weight="500">大众汽车、流水线与规模制造</text>
-<circle cx="72" cy="3952" r="8" fill="#287349"/>
-<text x="93" y="3959" fill="#287349" font-size="18" font-weight="700">63</text>
-<text x="130" y="3960" fill="#102f39" font-size="9" font-weight="700">宾夕法尼亚铁路 Pennsylvania Railroad</text>
-<text x="342" y="3959" fill="#455e65" font-size="18" font-weight="500">线路、枢纽与运输服务组成的铁路网络</text>
-<circle cx="72" cy="4109" r="8" fill="#287349"/>
-<text x="93" y="4116" fill="#287349" font-size="18" font-weight="700">65</text>
-<text x="130" y="4117" fill="#102f39" font-size="15" font-weight="700">通用汽车 General Motors</text>
-<text x="342" y="4116" fill="#455e65" font-size="20" font-weight="500">多个品牌和车型服务不同人生阶段</text>
-<circle cx="72" cy="4266" r="8" fill="#287349"/>
-<text x="93" y="4273" fill="#287349" font-size="18" font-weight="700">67</text>
-<text x="130" y="4274" fill="#102f39" font-size="23" font-weight="700">丰田汽车 Toyota</text>
-<text x="342" y="4273" fill="#455e65" font-size="21" font-weight="500">精益生产、质量反馈与多代汽车</text>
-<circle cx="72" cy="4423" r="8" fill="#287349"/>
-<text x="93" y="4430" fill="#287349" font-size="18" font-weight="700">73</text>
-<text x="130" y="4431" fill="#102f39" font-size="23" font-weight="700">波音（Boeing）</text>
-<text x="342" y="4430" fill="#455e65" font-size="10" font-weight="500">大型商业飞机制造商，与航空公司、供应商和监管方组成复杂交付体系</text>
-<circle cx="72" cy="4580" r="8" fill="#287349"/>
-<text x="93" y="4587" fill="#287349" font-size="18" font-weight="700">77</text>
-<text x="130" y="4588" fill="#102f39" font-size="23" font-weight="700">招商局集团</text>
-<text x="342" y="4587" fill="#455e65" font-size="7" font-weight="500">中国近代民族工商与现代综合央企的重要案例；招商局集团、招商港口与招商银行不是同一报表口径</text>
-<circle cx="72" cy="4737" r="8" fill="#287349"/>
-<text x="93" y="4744" fill="#287349" font-size="18" font-weight="700">84</text>
-<text x="130" y="4745" fill="#102f39" font-size="12" font-weight="700">马士基（A.P. Moller–Maersk）</text>
-<text x="342" y="4744" fill="#455e65" font-size="11" font-weight="500">全球航运与综合物流代表，经营海运、物流服务、码头等业务</text>
-<circle cx="72" cy="4894" r="8" fill="#287349"/>
-<text x="93" y="4901" fill="#287349" font-size="18" font-weight="700">86</text>
-<text x="130" y="4902" fill="#102f39" font-size="21" font-weight="700">空中客车（Airbus）</text>
-<text x="342" y="4901" fill="#455e65" font-size="7" font-weight="500">欧洲跨国产业协作的民用飞机制造代表，早期合作组织与现代Airbus SE法律结构不同</text>
-<circle cx="72" cy="5052" r="8" fill="#287349"/>
-<text x="93" y="5059" fill="#287349" font-size="18" font-weight="700">129</text>
-<text x="130" y="5060" fill="#102f39" font-size="23" font-weight="700">滴滴出行（DiDi）</text>
-<text x="342" y="5059" fill="#455e65" font-size="5" font-weight="500">2012中国业务启动；2013设立境外控股主体，2021更名DiDi Global；员工、平台司机与合作车队不是同一劳动口径</text>
-<rect x="700" y="2575" width="622" height="2507" fill="#fffdf6" rx="14"/>
-<rect x="700" y="2575" width="622" height="91" fill="#505899" rx="12"/>
-<rect x="700" y="2649" width="622" height="17" fill="#505899" rx="0"/>
-<path transform="translate(722 2594)" d="M3 44V19l13 8V15l14 8V5h10l4 39Z M11 35h4 M22 35h4 M33 35h4" fill="none" stroke="#fffdf6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="792" y="2614" fill="#fffdf6" font-size="29" font-weight="700">工程与制造</text>
-<text x="792" y="2647" fill="#fffdf6" font-size="22" font-weight="400">谁把一次突破变成可靠产品？</text>
-<rect x="733" y="2695" width="3" height="2357" fill="#505899" rx="0"/>
-<circle cx="734" cy="2695" r="8" fill="#505899"/>
-<text x="755" y="2702" fill="#505899" font-size="18" font-weight="700">26</text>
-<text x="792" y="2703" fill="#102f39" font-size="23" font-weight="700">保时捷</text>
-<text x="1004" y="2702" fill="#455e65" font-size="21" font-weight="500">跑车工程与高端整车</text>
-<circle cx="734" cy="2738" r="8" fill="#505899"/>
-<text x="755" y="2745" fill="#505899" font-size="18" font-weight="700">42</text>
-<text x="792" y="2746" fill="#102f39" font-size="23" font-weight="700">特斯拉</text>
-<text x="1004" y="2745" fill="#455e65" font-size="21" font-weight="500">电动车、软件与充电网络</text>
-<circle cx="734" cy="2782" r="8" fill="#505899"/>
-<text x="755" y="2789" fill="#505899" font-size="18" font-weight="700">43</text>
-<text x="792" y="2790" fill="#102f39" font-size="23" font-weight="700">SpaceX</text>
-<text x="1004" y="2789" fill="#455e65" font-size="21" font-weight="500">商业发射与航天运输</text>
-<circle cx="734" cy="2825" r="8" fill="#505899"/>
-<text x="755" y="2832" fill="#505899" font-size="18" font-weight="700">48</text>
-<text x="792" y="2833" fill="#102f39" font-size="23" font-weight="700">雷士照明</text>
-<text x="1004" y="2832" fill="#455e65" font-size="21" font-weight="500">商业照明与工程经销网络</text>
-<circle cx="734" cy="2869" r="8" fill="#505899"/>
-<text x="755" y="2876" fill="#505899" font-size="18" font-weight="700">49</text>
-<text x="792" y="2877" fill="#102f39" font-size="23" font-weight="700">GoPro</text>
-<text x="1004" y="2876" fill="#455e65" font-size="21" font-weight="500">第一视角拍摄与安装配件</text>
-<circle cx="734" cy="2913" r="8" fill="#505899"/>
-<text x="755" y="2920" fill="#505899" font-size="18" font-weight="700">51</text>
-<text x="792" y="2921" fill="#102f39" font-size="23" font-weight="700">NVIDIA</text>
-<text x="1004" y="2920" fill="#455e65" font-size="21" font-weight="500">图形芯片与并行计算平台</text>
-<circle cx="734" cy="2956" r="8" fill="#505899"/>
-<text x="755" y="2963" fill="#505899" font-size="18" font-weight="700">55</text>
-<text x="792" y="2964" fill="#102f39" font-size="23" font-weight="700">AMD</text>
-<text x="1004" y="2963" fill="#455e65" font-size="21" font-weight="500">兼容处理器与计算加速器</text>
-<circle cx="734" cy="3000" r="8" fill="#505899"/>
-<text x="755" y="3007" fill="#505899" font-size="18" font-weight="700">56</text>
-<text x="792" y="3008" fill="#102f39" font-size="16" font-weight="700">标准石油 Standard Oil</text>
-<text x="1004" y="3007" fill="#455e65" font-size="19" font-weight="500">把易波动的原油变成稳定的煤油供应</text>
-<circle cx="734" cy="3044" r="8" fill="#505899"/>
-<text x="755" y="3051" fill="#505899" font-size="18" font-weight="700">58</text>
-<text x="792" y="3052" fill="#102f39" font-size="13" font-weight="700">通用电气 General Electric</text>
-<text x="1004" y="3051" fill="#455e65" font-size="20" font-weight="500">发电、用电设备与服务的工程体系</text>
-<circle cx="734" cy="3087" r="8" fill="#505899"/>
-<text x="755" y="3094" fill="#505899" font-size="18" font-weight="700">60</text>
-<text x="792" y="3095" fill="#102f39" font-size="13" font-weight="700">博尔顿与瓦特 Boulton &amp; Watt</text>
-<text x="1004" y="3094" fill="#455e65" font-size="20" font-weight="500">把节煤技术变成可交付的工厂动力</text>
-<circle cx="734" cy="3131" r="8" fill="#505899"/>
-<text x="755" y="3138" fill="#505899" font-size="18" font-weight="700">61</text>
-<text x="792" y="3139" fill="#102f39" font-size="23" font-weight="700">杜邦 DuPont</text>
-<text x="1004" y="3138" fill="#455e65" font-size="21" font-weight="500">化学研发、材料工程及客户应用</text>
-<circle cx="734" cy="3175" r="8" fill="#505899"/>
-<text x="755" y="3182" fill="#505899" font-size="18" font-weight="700">62</text>
-<text x="792" y="3183" fill="#102f39" font-size="23" font-weight="700">西门子 Siemens</text>
-<text x="1004" y="3182" fill="#455e65" font-size="21" font-weight="500">电气基础设施与工业数字化</text>
-<circle cx="734" cy="3218" r="8" fill="#505899"/>
-<text x="755" y="3225" fill="#505899" font-size="18" font-weight="700">64</text>
-<text x="792" y="3226" fill="#102f39" font-size="11" font-weight="700">卡内基钢铁 / 美国钢铁 U.S. Steel</text>
-<text x="1004" y="3225" fill="#455e65" font-size="18" font-weight="500">大宗材料、一体化制造与资本密集生产</text>
-<circle cx="734" cy="3262" r="8" fill="#505899"/>
-<text x="755" y="3269" fill="#505899" font-size="18" font-weight="700">68</text>
-<text x="792" y="3270" fill="#102f39" font-size="20" font-weight="700">克虏伯 / 蒂森克虏伯</text>
-<text x="1004" y="3269" fill="#455e65" font-size="8" font-weight="500">德国工业化时期的钢铁与重工业代表，1999年合并后的蒂森克虏伯不是原家族企业</text>
-<circle cx="734" cy="3306" r="8" fill="#505899"/>
-<text x="755" y="3313" fill="#505899" font-size="18" font-weight="700">69</text>
-<text x="792" y="3314" fill="#102f39" font-size="15" font-weight="700">西屋电气（历史与核电后继）</text>
-<text x="1004" y="3313" fill="#455e65" font-size="5" font-weight="500">交流电力商业化的代表；现代Westinghouse Electric Company以民用核电为主要业务，不等于所有旧家电资产</text>
-<circle cx="734" cy="3349" r="8" fill="#505899"/>
-<text x="755" y="3356" fill="#505899" font-size="18" font-weight="700">70</text>
-<text x="792" y="3357" fill="#102f39" font-size="23" font-weight="700">巴斯夫（BASF）</text>
-<text x="1004" y="3356" fill="#455e65" font-size="13" font-weight="500">大型综合化工企业，Verbund生产网络与多材料组合</text>
-<circle cx="734" cy="3393" r="8" fill="#505899"/>
-<text x="755" y="3400" fill="#505899" font-size="18" font-weight="700">71</text>
-<text x="792" y="3401" fill="#102f39" font-size="23" font-weight="700">壳牌（Shell）</text>
-<text x="1004" y="3400" fill="#455e65" font-size="8" font-weight="500">Royal Dutch与Shell历史联合形成的全球能源公司；现代Shell plc口径独立</text>
-<circle cx="734" cy="3437" r="8" fill="#505899"/>
-<text x="755" y="3444" fill="#505899" font-size="18" font-weight="700">75</text>
-<text x="792" y="3445" fill="#102f39" font-size="23" font-weight="700">塔塔集团（Tata）</text>
-<text x="1004" y="3444" fill="#455e65" font-size="8" font-weight="500">印度跨产业企业谱系，Tata Sons、Tata Steel、TCS及汽车相关公司须分别核算</text>
-<circle cx="734" cy="3480" r="8" fill="#505899"/>
-<text x="755" y="3487" fill="#505899" font-size="18" font-weight="700">76</text>
-<text x="792" y="3488" fill="#102f39" font-size="16" font-weight="700">三菱集团（Mitsubishi）</text>
-<text x="1004" y="3487" fill="#455e65" font-size="8" font-weight="500">日本明治工业化的代表谱系；现代三菱重工、三菱电机、三菱商事等是不同公司</text>
-<circle cx="734" cy="3524" r="8" fill="#505899"/>
-<text x="755" y="3531" fill="#505899" font-size="18" font-weight="700">79</text>
-<text x="792" y="3532" fill="#102f39" font-size="23" font-weight="700">拜耳（Bayer）</text>
-<text x="1004" y="3531" fill="#455e65" font-size="9" font-weight="500">德国生命科学和化工历史代表；现拜耳、历史化工资产与独立科思创不等同</text>
-<circle cx="734" cy="3567" r="8" fill="#505899"/>
-<text x="755" y="3574" fill="#505899" font-size="18" font-weight="700">80</text>
-<text x="792" y="3575" fill="#102f39" font-size="20" font-weight="700">阿克莱特纺纱工厂体系</text>
-<text x="1004" y="3574" fill="#455e65" font-size="6" font-weight="500">18世纪棉纺机械化与工厂组织代表；以1771年Cromford工厂为案例起点，并非仍在营业的现代集团</text>
-<circle cx="734" cy="3611" r="8" fill="#505899"/>
-<text x="755" y="3618" fill="#505899" font-size="18" font-weight="700">82</text>
-<text x="792" y="3619" fill="#102f39" font-size="16" font-weight="700">约翰迪尔（John Deere）</text>
-<text x="1004" y="3618" fill="#455e65" font-size="14" font-weight="500">农业机械、服务网络及精准农业技术的典型企业</text>
-<circle cx="734" cy="3655" r="8" fill="#505899"/>
-<text x="755" y="3662" fill="#505899" font-size="18" font-weight="700">83</text>
-<text x="792" y="3663" fill="#102f39" font-size="23" font-weight="700">英国石油（bp）</text>
-<text x="1004" y="3662" fill="#455e65" font-size="8" font-weight="500">全球综合能源企业；1909 Anglo-Persian Oil Company为法律谱系起点</text>
-<circle cx="734" cy="3698" r="8" fill="#505899"/>
-<text x="755" y="3705" fill="#505899" font-size="18" font-weight="700">85</text>
-<text x="792" y="3706" fill="#102f39" font-size="10" font-weight="700">罗尔斯·罗伊斯（Rolls-Royce工程集团）</text>
-<text x="1004" y="3705" fill="#455e65" font-size="7" font-weight="500">航空发动机及工业动力代表；1904汽车合作、1906公司起点；现代豪华汽车品牌是独立法律主体</text>
-<circle cx="734" cy="3742" r="8" fill="#505899"/>
-<text x="755" y="3749" fill="#505899" font-size="18" font-weight="700">88</text>
-<text x="792" y="3750" fill="#102f39" font-size="15" font-weight="700">3M（明尼苏达矿业制造公司）</text>
-<text x="1004" y="3749" fill="#455e65" font-size="7" font-weight="500">以材料技术、客户应用与跨实验室创新著称的综合制造企业，现代公司不含已独立健康业务</text>
-<circle cx="734" cy="3786" r="8" fill="#505899"/>
-<text x="755" y="3793" fill="#505899" font-size="18" font-weight="700">90</text>
-<text x="792" y="3794" fill="#102f39" font-size="18" font-weight="700">日立制作所（Hitachi）</text>
-<text x="1004" y="3793" fill="#455e65" font-size="7" font-weight="500">日本工业电气与现代数字基础设施代表；日立能源、日立轨道等子公司具有独立经营口径</text>
-<circle cx="734" cy="3829" r="8" fill="#505899"/>
-<text x="755" y="3836" fill="#505899" font-size="18" font-weight="700">91</text>
-<text x="792" y="3837" fill="#102f39" font-size="17" font-weight="700">松下控股（Panasonic）</text>
-<text x="1004" y="3836" fill="#455e65" font-size="8" font-weight="500">日本消费电子和现代工业解决方案代表；2022后控股架构下各经营公司有独立职责</text>
-<circle cx="734" cy="3873" r="8" fill="#505899"/>
-<text x="755" y="3880" fill="#505899" font-size="18" font-weight="700">92</text>
-<text x="792" y="3881" fill="#102f39" font-size="23" font-weight="700">阿斯麦（ASML）</text>
-<text x="1004" y="3880" fill="#455e65" font-size="12" font-weight="500">光刻设备与服务供应商，先进EUV商业供货的重要参与者</text>
-<circle cx="734" cy="3917" r="8" fill="#505899"/>
-<text x="755" y="3924" fill="#505899" font-size="18" font-weight="700">93</text>
-<text x="792" y="3925" fill="#102f39" font-size="23" font-weight="700">台积电（TSMC）</text>
-<text x="1004" y="3924" fill="#455e65" font-size="10" font-weight="500">专业晶圆代工模式的开创者；制造、工艺和封装服务而非客户芯片品牌</text>
-<circle cx="734" cy="3960" r="8" fill="#505899"/>
-<text x="755" y="3967" fill="#505899" font-size="18" font-weight="700">94</text>
-<text x="792" y="3968" fill="#102f39" font-size="11" font-weight="700">三星电子（Samsung Electronics）</text>
-<text x="1004" y="3967" fill="#455e65" font-size="6" font-weight="500">以1969年成立的Samsung Electronics为主体，不将1938年三星集团成立日或其他关联公司业绩混用</text>
-<circle cx="734" cy="4004" r="8" fill="#505899"/>
-<text x="755" y="4011" fill="#505899" font-size="18" font-weight="700">95</text>
-<text x="792" y="4012" fill="#102f39" font-size="12" font-weight="700">德州仪器（Texas Instruments）</text>
-<text x="1004" y="4011" fill="#455e65" font-size="7" font-weight="500">1930年Geophysical Service Inc为历史起点，1951年转为Texas Instruments</text>
-<circle cx="734" cy="4048" r="8" fill="#505899"/>
-<text x="755" y="4055" fill="#505899" font-size="18" font-weight="700">96</text>
-<text x="792" y="4056" fill="#102f39" font-size="9" font-weight="700">仙童半导体（Fairchild Semiconductor）</text>
-<text x="1004" y="4055" fill="#455e65" font-size="9" font-weight="500">1957年创办的原仙童半导体；2016年由onsemi收购，非现在独立上市集团</text>
-<circle cx="734" cy="4091" r="8" fill="#505899"/>
-<text x="755" y="4098" fill="#505899" font-size="18" font-weight="700">97</text>
-<text x="792" y="4099" fill="#102f39" font-size="15" font-weight="700">惠普（HP原公司及HP Inc.）</text>
-<text x="1004" y="4098" fill="#455e65" font-size="6" font-weight="500">1939年原Hewlett-Packard起点；2015年分拆后本章当前主体明确为HP Inc.，HPE与Keysight不混同</text>
-<circle cx="734" cy="4135" r="8" fill="#505899"/>
-<text x="755" y="4142" fill="#505899" font-size="18" font-weight="700">98</text>
-<text x="792" y="4143" fill="#102f39" font-size="23" font-weight="700">施乐（Xerox）</text>
-<text x="1004" y="4142" fill="#455e65" font-size="7" font-weight="500">1906 Haloid为历史前身，现为Xerox Holdings，PARC与Lexmark主体演变另列</text>
-<circle cx="734" cy="4179" r="8" fill="#505899"/>
-<text x="755" y="4186" fill="#505899" font-size="18" font-weight="700">99</text>
-<text x="792" y="4187" fill="#102f39" font-size="23" font-weight="700">佳能（Canon）</text>
-<text x="1004" y="4186" fill="#455e65" font-size="8" font-weight="500">1937年Precision Optical Industry公司正式成立；1933实验室为前史</text>
-<circle cx="734" cy="4222" r="8" fill="#505899"/>
-<text x="755" y="4229" fill="#505899" font-size="18" font-weight="700">100</text>
-<text x="792" y="4230" fill="#102f39" font-size="23" font-weight="700">东芝（Toshiba）</text>
-<text x="1004" y="4229" fill="#455e65" font-size="8" font-weight="500">1875田中制造所前身为历史起点，1939两企业合并形成东京芝浦电气；2023退市</text>
-<circle cx="734" cy="4266" r="8" fill="#505899"/>
-<text x="755" y="4273" fill="#505899" font-size="18" font-weight="700">101</text>
-<text x="792" y="4274" fill="#102f39" font-size="17" font-weight="700">博世（Robert Bosch）</text>
-<text x="1004" y="4273" fill="#455e65" font-size="12" font-weight="500">1886年精密机械及电气工程工场起点，现Bosch Group</text>
-<circle cx="734" cy="4309" r="8" fill="#505899"/>
-<text x="755" y="4316" fill="#505899" font-size="18" font-weight="700">103</text>
-<text x="792" y="4317" fill="#102f39" font-size="22" font-weight="700">高通（Qualcomm）</text>
-<text x="1004" y="4316" fill="#455e65" font-size="8" font-weight="500">1985年创办，Qualcomm Incorporated含QCT芯片和QTL技术授权等不同业务</text>
-<circle cx="734" cy="4353" r="8" fill="#505899"/>
-<text x="755" y="4360" fill="#505899" font-size="18" font-weight="700">104</text>
-<text x="792" y="4361" fill="#102f39" font-size="16" font-weight="700">大众集团（Volkswagen）</text>
-<text x="1004" y="4360" fill="#455e65" font-size="6" font-weight="500">1937公司起点；现Volkswagen AG，品牌Volkswagen乘用车不同于集团，保时捷AG与Porsche SE另读</text>
-<circle cx="734" cy="4397" r="8" fill="#505899"/>
-<text x="755" y="4404" fill="#505899" font-size="18" font-weight="700">107</text>
-<text x="792" y="4405" fill="#102f39" font-size="18" font-weight="700">本田技研工业（Honda）</text>
-<text x="1004" y="4404" fill="#455e65" font-size="10" font-weight="500">1948 Honda Motor创立；摩托、汽车及动力产品按不同业务核对</text>
-<circle cx="734" cy="4440" r="8" fill="#505899"/>
-<text x="755" y="4447" fill="#505899" font-size="18" font-weight="700">108</text>
-<text x="792" y="4448" fill="#102f39" font-size="14" font-weight="700">现代汽车（Hyundai Motor）</text>
-<text x="1004" y="4447" fill="#455e65" font-size="6" font-weight="500">1967 Hyundai Motor Company成立；Hyundai Motor Group成员及Kia、相关零件法人区别</text>
-<circle cx="734" cy="4484" r="8" fill="#505899"/>
-<text x="755" y="4491" fill="#505899" font-size="18" font-weight="700">109</text>
-<text x="792" y="4492" fill="#102f39" font-size="14" font-weight="700">LG电子（LG Electronics）</text>
-<text x="1004" y="4491" fill="#455e65" font-size="6" font-weight="500">1958 GoldStar前身；现LG Electronics不同于LG集团、LG Display面板和LG Energy Solution电池</text>
-<circle cx="734" cy="4528" r="8" fill="#505899"/>
-<text x="755" y="4535" fill="#505899" font-size="18" font-weight="700">110</text>
-<text x="792" y="4536" fill="#102f39" font-size="23" font-weight="700">诺基亚（Nokia）</text>
-<text x="1004" y="4535" fill="#455e65" font-size="6" font-weight="500">1865造纸厂前史；2014移动设备业务出售微软，现Nokia Corporation不是HMD或后来品牌授权手机厂</text>
-<circle cx="734" cy="4571" r="8" fill="#505899"/>
-<text x="755" y="4578" fill="#505899" font-size="18" font-weight="700">111</text>
-<text x="792" y="4579" fill="#102f39" font-size="20" font-weight="700">爱立信（Ericsson）</text>
-<text x="1004" y="4578" fill="#455e65" font-size="5" font-weight="500">1876 Lars Magnus Ericsson电报维修工场谱系；现Ericsson，历史Sony Ericsson手机业务不可与现集团混同</text>
-<circle cx="734" cy="4615" r="8" fill="#505899"/>
-<text x="755" y="4622" fill="#505899" font-size="18" font-weight="700">112</text>
-<text x="792" y="4623" fill="#102f39" font-size="9" font-weight="700">摩托罗拉历史谱系（Motorola Solutions）</text>
-<text x="1004" y="4622" fill="#455e65" font-size="5" font-weight="500">1928 Galvin前身；2011拆分Motorola Solutions与Motorola Mobility；2014 Mobility归Lenovo，现财务以MSI为主</text>
-<circle cx="734" cy="4659" r="8" fill="#505899"/>
-<text x="755" y="4666" fill="#505899" font-size="18" font-weight="700">113</text>
-<text x="792" y="4667" fill="#102f39" font-size="23" font-weight="700">华为（Huawei）</text>
-<text x="1004" y="4666" fill="#455e65" font-size="8" font-weight="500">1987深圳起步；现华为投资控股及业务子公司；未上市，员工持股不等于上市RSU</text>
-<circle cx="734" cy="4702" r="8" fill="#505899"/>
-<text x="755" y="4709" fill="#505899" font-size="18" font-weight="700">114</text>
-<text x="792" y="4710" fill="#102f39" font-size="21" font-weight="700">联想集团（Lenovo）</text>
-<text x="1004" y="4709" fill="#455e65" font-size="5" font-weight="500">1984 Legend前身；现Lenovo Group Limited，不等同控股股东联想控股；Motorola Mobility归Lenovo</text>
-<circle cx="734" cy="4746" r="8" fill="#505899"/>
-<text x="755" y="4753" fill="#505899" font-size="18" font-weight="700">122</text>
-<text x="792" y="4754" fill="#102f39" font-size="12" font-weight="700">戴尔科技（Dell Technologies）</text>
-<text x="1004" y="4753" fill="#455e65" font-size="7" font-weight="500">1984 PC’s Limited起点；2016 Dell Technologies与EMC合并后口径；FY为公司财政年</text>
-<circle cx="734" cy="4790" r="8" fill="#505899"/>
-<text x="755" y="4797" fill="#505899" font-size="18" font-weight="700">123</text>
-<text x="792" y="4798" fill="#102f39" font-size="12" font-weight="700">海尔智家（Haier Smart Home）</text>
-<text x="1004" y="4797" fill="#455e65" font-size="8" font-weight="500">1984海尔集团历史起点；财务为上市公司海尔智家，不把集团及全部关联公司相加</text>
-<circle cx="734" cy="4833" r="8" fill="#505899"/>
-<text x="755" y="4840" fill="#505899" font-size="18" font-weight="700">124</text>
-<text x="792" y="4841" fill="#102f39" font-size="23" font-weight="700">格力电器</text>
-<text x="1004" y="4840" fill="#455e65" font-size="11" font-weight="500">1991格力电器历史起点；财务为珠海格力电器股份有限公司</text>
-<circle cx="734" cy="4877" r="8" fill="#505899"/>
-<text x="755" y="4884" fill="#505899" font-size="18" font-weight="700">125</text>
-<text x="792" y="4885" fill="#102f39" font-size="23" font-weight="700">比亚迪（BYD）</text>
-<text x="1004" y="4884" fill="#455e65" font-size="8" font-weight="500">1995为公司历史业务起点，招聘资料列1994-11-18注册；财务为比亚迪股份</text>
-<circle cx="734" cy="4921" r="8" fill="#505899"/>
-<text x="755" y="4928" fill="#505899" font-size="18" font-weight="700">126</text>
-<text x="792" y="4929" fill="#102f39" font-size="23" font-weight="700">宁德时代（CATL）</text>
-<text x="1004" y="4928" fill="#455e65" font-size="8" font-weight="500">2011 CATL历史起点；ATL消费电池创业经历是技术渊源，不是同一上市公司</text>
-<circle cx="734" cy="4964" r="8" fill="#505899"/>
-<text x="755" y="4971" fill="#505899" font-size="18" font-weight="700">127</text>
-<text x="792" y="4972" fill="#102f39" font-size="23" font-weight="700">中芯国际（SMIC）</text>
-<text x="1004" y="4971" fill="#455e65" font-size="10" font-weight="500">2000创办；财务使用中芯国际披露美元季度口径；不推断未公开制程</text>
-<circle cx="734" cy="5008" r="8" fill="#505899"/>
-<text x="755" y="5015" fill="#505899" font-size="18" font-weight="700">135</text>
-<text x="792" y="5016" fill="#102f39" font-size="23" font-weight="700">中兴通讯</text>
-<text x="1004" y="5015" fill="#455e65" font-size="20" font-weight="500">运营商网络、政企及消费者设备商</text>
-<circle cx="734" cy="5052" r="8" fill="#505899"/>
-<text x="755" y="5059" fill="#505899" font-size="18" font-weight="700">136</text>
-<text x="792" y="5060" fill="#102f39" font-size="23" font-weight="700">台达电子</text>
-<text x="1004" y="5059" fill="#455e65" font-size="19" font-weight="500">电源管理、自动化和基础设施供应商</text>
-<text x="48" y="5118" fill="#455e65" font-size="21" font-weight="400">每篇选取一个观察角度  /  同一家公司可能跨越多个市场</text>
+<circle cx="72" cy="3459" r="8" fill="#287349"/>
+<text x="93" y="3466" fill="#287349" font-size="18" font-weight="700">44</text>
+<text x="130" y="3467" fill="#102f39" font-size="23" font-weight="700">美团</text>
+<text x="342" y="3466" fill="#455e65" font-size="21" font-weight="500">本地交易与即时配送</text>
+<circle cx="72" cy="3595" r="8" fill="#287349"/>
+<text x="93" y="3602" fill="#287349" font-size="18" font-weight="700">45</text>
+<text x="130" y="3603" fill="#102f39" font-size="23" font-weight="700">易到用车</text>
+<text x="342" y="3602" fill="#455e65" font-size="21" font-weight="500">预约专车与司机结算</text>
+<circle cx="72" cy="3731" r="8" fill="#287349"/>
+<text x="93" y="3738" fill="#287349" font-size="18" font-weight="700">59</text>
+<text x="130" y="3739" fill="#102f39" font-size="23" font-weight="700">福特汽车 Ford</text>
+<text x="342" y="3738" fill="#455e65" font-size="21" font-weight="500">大众汽车、流水线与规模制造</text>
+<circle cx="72" cy="3866" r="8" fill="#287349"/>
+<text x="93" y="3873" fill="#287349" font-size="18" font-weight="700">63</text>
+<text x="130" y="3874" fill="#102f39" font-size="9" font-weight="700">宾夕法尼亚铁路 Pennsylvania Railroad</text>
+<text x="342" y="3873" fill="#455e65" font-size="18" font-weight="500">线路、枢纽与运输服务组成的铁路网络</text>
+<circle cx="72" cy="4002" r="8" fill="#287349"/>
+<text x="93" y="4009" fill="#287349" font-size="18" font-weight="700">65</text>
+<text x="130" y="4010" fill="#102f39" font-size="15" font-weight="700">通用汽车 General Motors</text>
+<text x="342" y="4009" fill="#455e65" font-size="20" font-weight="500">多个品牌和车型服务不同人生阶段</text>
+<circle cx="72" cy="4138" r="8" fill="#287349"/>
+<text x="93" y="4145" fill="#287349" font-size="18" font-weight="700">67</text>
+<text x="130" y="4146" fill="#102f39" font-size="23" font-weight="700">丰田汽车 Toyota</text>
+<text x="342" y="4145" fill="#455e65" font-size="21" font-weight="500">精益生产、质量反馈与多代汽车</text>
+<circle cx="72" cy="4273" r="8" fill="#287349"/>
+<text x="93" y="4280" fill="#287349" font-size="18" font-weight="700">73</text>
+<text x="130" y="4281" fill="#102f39" font-size="23" font-weight="700">波音（Boeing）</text>
+<text x="342" y="4280" fill="#455e65" font-size="10" font-weight="500">大型商业飞机制造商，与航空公司、供应商和监管方组成复杂交付体系</text>
+<circle cx="72" cy="4409" r="8" fill="#287349"/>
+<text x="93" y="4416" fill="#287349" font-size="18" font-weight="700">77</text>
+<text x="130" y="4417" fill="#102f39" font-size="23" font-weight="700">招商局集团</text>
+<text x="342" y="4416" fill="#455e65" font-size="7" font-weight="500">中国近代民族工商与现代综合央企的重要案例；招商局集团、招商港口与招商银行不是同一报表口径</text>
+<circle cx="72" cy="4545" r="8" fill="#287349"/>
+<text x="93" y="4552" fill="#287349" font-size="18" font-weight="700">84</text>
+<text x="130" y="4553" fill="#102f39" font-size="12" font-weight="700">马士基（A.P. Moller–Maersk）</text>
+<text x="342" y="4552" fill="#455e65" font-size="11" font-weight="500">全球航运与综合物流代表，经营海运、物流服务、码头等业务</text>
+<circle cx="72" cy="4681" r="8" fill="#287349"/>
+<text x="93" y="4688" fill="#287349" font-size="18" font-weight="700">86</text>
+<text x="130" y="4689" fill="#102f39" font-size="21" font-weight="700">空中客车（Airbus）</text>
+<text x="342" y="4688" fill="#455e65" font-size="7" font-weight="500">欧洲跨国产业协作的民用飞机制造代表，早期合作组织与现代Airbus SE法律结构不同</text>
+<circle cx="72" cy="4816" r="8" fill="#287349"/>
+<text x="93" y="4823" fill="#287349" font-size="18" font-weight="700">129</text>
+<text x="130" y="4824" fill="#102f39" font-size="23" font-weight="700">滴滴出行（DiDi）</text>
+<text x="342" y="4823" fill="#455e65" font-size="5" font-weight="500">2012中国业务启动；2013设立境外控股主体，2021更名DiDi Global；员工、平台司机与合作车队不是同一劳动口径</text>
+<circle cx="72" cy="4952" r="8" fill="#287349"/>
+<text x="93" y="4959" fill="#287349" font-size="18" font-weight="700">146</text>
+<text x="130" y="4960" fill="#102f39" font-size="21" font-weight="700">DHL Group（敦豪）</text>
+<text x="342" y="4959" fill="#455e65" font-size="8" font-weight="500">国际快递、货代、合同物流、电商包裹与德国邮政；2026上市主体更名DHL AG</text>
+<circle cx="72" cy="5088" r="8" fill="#287349"/>
+<text x="93" y="5095" fill="#287349" font-size="18" font-weight="700">147</text>
+<text x="130" y="5096" fill="#102f39" font-size="23" font-weight="700">UPS（联合包裹）</text>
+<text x="342" y="5095" fill="#455e65" font-size="16" font-weight="500">美国国内及国际包裹网络、供应链解决方案</text>
+<circle cx="72" cy="5224" r="8" fill="#287349"/>
+<text x="93" y="5231" fill="#287349" font-size="18" font-weight="700">148</text>
+<text x="130" y="5232" fill="#102f39" font-size="22" font-weight="700">FedEx（联邦快递）</text>
+<text x="342" y="5231" fill="#455e65" font-size="11" font-weight="500">美国国内与国际综合空陆快递网；2026分拆FedEx Freight</text>
+<rect x="700" y="2661" width="622" height="2593" fill="#fffdf6" rx="14"/>
+<rect x="700" y="2661" width="622" height="91" fill="#505899" rx="12"/>
+<rect x="700" y="2735" width="622" height="17" fill="#505899" rx="0"/>
+<path transform="translate(722 2680)" d="M3 44V19l13 8V15l14 8V5h10l4 39Z M11 35h4 M22 35h4 M33 35h4" fill="none" stroke="#fffdf6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="792" y="2700" fill="#fffdf6" font-size="29" font-weight="700">工程与制造</text>
+<text x="792" y="2733" fill="#fffdf6" font-size="22" font-weight="400">谁把一次突破变成可靠产品？</text>
+<rect x="733" y="2781" width="3" height="2443" fill="#505899" rx="0"/>
+<circle cx="734" cy="2781" r="8" fill="#505899"/>
+<text x="755" y="2788" fill="#505899" font-size="18" font-weight="700">26</text>
+<text x="792" y="2789" fill="#102f39" font-size="23" font-weight="700">保时捷</text>
+<text x="1004" y="2788" fill="#455e65" font-size="21" font-weight="500">跑车工程与高端整车</text>
+<circle cx="734" cy="2824" r="8" fill="#505899"/>
+<text x="755" y="2831" fill="#505899" font-size="18" font-weight="700">42</text>
+<text x="792" y="2832" fill="#102f39" font-size="23" font-weight="700">特斯拉</text>
+<text x="1004" y="2831" fill="#455e65" font-size="21" font-weight="500">电动车、软件与充电网络</text>
+<circle cx="734" cy="2868" r="8" fill="#505899"/>
+<text x="755" y="2875" fill="#505899" font-size="18" font-weight="700">43</text>
+<text x="792" y="2876" fill="#102f39" font-size="23" font-weight="700">SpaceX</text>
+<text x="1004" y="2875" fill="#455e65" font-size="21" font-weight="500">商业发射与航天运输</text>
+<circle cx="734" cy="2911" r="8" fill="#505899"/>
+<text x="755" y="2918" fill="#505899" font-size="18" font-weight="700">48</text>
+<text x="792" y="2919" fill="#102f39" font-size="23" font-weight="700">雷士照明</text>
+<text x="1004" y="2918" fill="#455e65" font-size="21" font-weight="500">商业照明与工程经销网络</text>
+<circle cx="734" cy="2955" r="8" fill="#505899"/>
+<text x="755" y="2962" fill="#505899" font-size="18" font-weight="700">49</text>
+<text x="792" y="2963" fill="#102f39" font-size="23" font-weight="700">GoPro</text>
+<text x="1004" y="2962" fill="#455e65" font-size="21" font-weight="500">第一视角拍摄与安装配件</text>
+<circle cx="734" cy="2999" r="8" fill="#505899"/>
+<text x="755" y="3006" fill="#505899" font-size="18" font-weight="700">51</text>
+<text x="792" y="3007" fill="#102f39" font-size="23" font-weight="700">NVIDIA</text>
+<text x="1004" y="3006" fill="#455e65" font-size="21" font-weight="500">图形芯片与并行计算平台</text>
+<circle cx="734" cy="3042" r="8" fill="#505899"/>
+<text x="755" y="3049" fill="#505899" font-size="18" font-weight="700">55</text>
+<text x="792" y="3050" fill="#102f39" font-size="23" font-weight="700">AMD</text>
+<text x="1004" y="3049" fill="#455e65" font-size="21" font-weight="500">兼容处理器与计算加速器</text>
+<circle cx="734" cy="3086" r="8" fill="#505899"/>
+<text x="755" y="3093" fill="#505899" font-size="18" font-weight="700">56</text>
+<text x="792" y="3094" fill="#102f39" font-size="16" font-weight="700">标准石油 Standard Oil</text>
+<text x="1004" y="3093" fill="#455e65" font-size="19" font-weight="500">把易波动的原油变成稳定的煤油供应</text>
+<circle cx="734" cy="3130" r="8" fill="#505899"/>
+<text x="755" y="3137" fill="#505899" font-size="18" font-weight="700">58</text>
+<text x="792" y="3138" fill="#102f39" font-size="13" font-weight="700">通用电气 General Electric</text>
+<text x="1004" y="3137" fill="#455e65" font-size="20" font-weight="500">发电、用电设备与服务的工程体系</text>
+<circle cx="734" cy="3173" r="8" fill="#505899"/>
+<text x="755" y="3180" fill="#505899" font-size="18" font-weight="700">60</text>
+<text x="792" y="3181" fill="#102f39" font-size="13" font-weight="700">博尔顿与瓦特 Boulton &amp; Watt</text>
+<text x="1004" y="3180" fill="#455e65" font-size="20" font-weight="500">把节煤技术变成可交付的工厂动力</text>
+<circle cx="734" cy="3217" r="8" fill="#505899"/>
+<text x="755" y="3224" fill="#505899" font-size="18" font-weight="700">61</text>
+<text x="792" y="3225" fill="#102f39" font-size="23" font-weight="700">杜邦 DuPont</text>
+<text x="1004" y="3224" fill="#455e65" font-size="21" font-weight="500">化学研发、材料工程及客户应用</text>
+<circle cx="734" cy="3260" r="8" fill="#505899"/>
+<text x="755" y="3267" fill="#505899" font-size="18" font-weight="700">62</text>
+<text x="792" y="3268" fill="#102f39" font-size="23" font-weight="700">西门子 Siemens</text>
+<text x="1004" y="3267" fill="#455e65" font-size="21" font-weight="500">电气基础设施与工业数字化</text>
+<circle cx="734" cy="3304" r="8" fill="#505899"/>
+<text x="755" y="3311" fill="#505899" font-size="18" font-weight="700">64</text>
+<text x="792" y="3312" fill="#102f39" font-size="11" font-weight="700">卡内基钢铁 / 美国钢铁 U.S. Steel</text>
+<text x="1004" y="3311" fill="#455e65" font-size="18" font-weight="500">大宗材料、一体化制造与资本密集生产</text>
+<circle cx="734" cy="3348" r="8" fill="#505899"/>
+<text x="755" y="3355" fill="#505899" font-size="18" font-weight="700">68</text>
+<text x="792" y="3356" fill="#102f39" font-size="20" font-weight="700">克虏伯 / 蒂森克虏伯</text>
+<text x="1004" y="3355" fill="#455e65" font-size="8" font-weight="500">德国工业化时期的钢铁与重工业代表，1999年合并后的蒂森克虏伯不是原家族企业</text>
+<circle cx="734" cy="3391" r="8" fill="#505899"/>
+<text x="755" y="3398" fill="#505899" font-size="18" font-weight="700">69</text>
+<text x="792" y="3399" fill="#102f39" font-size="15" font-weight="700">西屋电气（历史与核电后继）</text>
+<text x="1004" y="3398" fill="#455e65" font-size="5" font-weight="500">交流电力商业化的代表；现代Westinghouse Electric Company以民用核电为主要业务，不等于所有旧家电资产</text>
+<circle cx="734" cy="3435" r="8" fill="#505899"/>
+<text x="755" y="3442" fill="#505899" font-size="18" font-weight="700">70</text>
+<text x="792" y="3443" fill="#102f39" font-size="23" font-weight="700">巴斯夫（BASF）</text>
+<text x="1004" y="3442" fill="#455e65" font-size="13" font-weight="500">大型综合化工企业，Verbund生产网络与多材料组合</text>
+<circle cx="734" cy="3479" r="8" fill="#505899"/>
+<text x="755" y="3486" fill="#505899" font-size="18" font-weight="700">71</text>
+<text x="792" y="3487" fill="#102f39" font-size="23" font-weight="700">壳牌（Shell）</text>
+<text x="1004" y="3486" fill="#455e65" font-size="8" font-weight="500">Royal Dutch与Shell历史联合形成的全球能源公司；现代Shell plc口径独立</text>
+<circle cx="734" cy="3522" r="8" fill="#505899"/>
+<text x="755" y="3529" fill="#505899" font-size="18" font-weight="700">75</text>
+<text x="792" y="3530" fill="#102f39" font-size="23" font-weight="700">塔塔集团（Tata）</text>
+<text x="1004" y="3529" fill="#455e65" font-size="8" font-weight="500">印度跨产业企业谱系，Tata Sons、Tata Steel、TCS及汽车相关公司须分别核算</text>
+<circle cx="734" cy="3566" r="8" fill="#505899"/>
+<text x="755" y="3573" fill="#505899" font-size="18" font-weight="700">76</text>
+<text x="792" y="3574" fill="#102f39" font-size="16" font-weight="700">三菱集团（Mitsubishi）</text>
+<text x="1004" y="3573" fill="#455e65" font-size="8" font-weight="500">日本明治工业化的代表谱系；现代三菱重工、三菱电机、三菱商事等是不同公司</text>
+<circle cx="734" cy="3609" r="8" fill="#505899"/>
+<text x="755" y="3616" fill="#505899" font-size="18" font-weight="700">79</text>
+<text x="792" y="3617" fill="#102f39" font-size="23" font-weight="700">拜耳（Bayer）</text>
+<text x="1004" y="3616" fill="#455e65" font-size="9" font-weight="500">德国生命科学和化工历史代表；现拜耳、历史化工资产与独立科思创不等同</text>
+<circle cx="734" cy="3653" r="8" fill="#505899"/>
+<text x="755" y="3660" fill="#505899" font-size="18" font-weight="700">80</text>
+<text x="792" y="3661" fill="#102f39" font-size="20" font-weight="700">阿克莱特纺纱工厂体系</text>
+<text x="1004" y="3660" fill="#455e65" font-size="6" font-weight="500">18世纪棉纺机械化与工厂组织代表；以1771年Cromford工厂为案例起点，并非仍在营业的现代集团</text>
+<circle cx="734" cy="3697" r="8" fill="#505899"/>
+<text x="755" y="3704" fill="#505899" font-size="18" font-weight="700">82</text>
+<text x="792" y="3705" fill="#102f39" font-size="16" font-weight="700">约翰迪尔（John Deere）</text>
+<text x="1004" y="3704" fill="#455e65" font-size="14" font-weight="500">农业机械、服务网络及精准农业技术的典型企业</text>
+<circle cx="734" cy="3740" r="8" fill="#505899"/>
+<text x="755" y="3747" fill="#505899" font-size="18" font-weight="700">83</text>
+<text x="792" y="3748" fill="#102f39" font-size="23" font-weight="700">英国石油（bp）</text>
+<text x="1004" y="3747" fill="#455e65" font-size="8" font-weight="500">全球综合能源企业；1909 Anglo-Persian Oil Company为法律谱系起点</text>
+<circle cx="734" cy="3784" r="8" fill="#505899"/>
+<text x="755" y="3791" fill="#505899" font-size="18" font-weight="700">85</text>
+<text x="792" y="3792" fill="#102f39" font-size="10" font-weight="700">罗尔斯·罗伊斯（Rolls-Royce工程集团）</text>
+<text x="1004" y="3791" fill="#455e65" font-size="7" font-weight="500">航空发动机及工业动力代表；1904汽车合作、1906公司起点；现代豪华汽车品牌是独立法律主体</text>
+<circle cx="734" cy="3828" r="8" fill="#505899"/>
+<text x="755" y="3835" fill="#505899" font-size="18" font-weight="700">88</text>
+<text x="792" y="3836" fill="#102f39" font-size="15" font-weight="700">3M（明尼苏达矿业制造公司）</text>
+<text x="1004" y="3835" fill="#455e65" font-size="7" font-weight="500">以材料技术、客户应用与跨实验室创新著称的综合制造企业，现代公司不含已独立健康业务</text>
+<circle cx="734" cy="3871" r="8" fill="#505899"/>
+<text x="755" y="3878" fill="#505899" font-size="18" font-weight="700">90</text>
+<text x="792" y="3879" fill="#102f39" font-size="18" font-weight="700">日立制作所（Hitachi）</text>
+<text x="1004" y="3878" fill="#455e65" font-size="7" font-weight="500">日本工业电气与现代数字基础设施代表；日立能源、日立轨道等子公司具有独立经营口径</text>
+<circle cx="734" cy="3915" r="8" fill="#505899"/>
+<text x="755" y="3922" fill="#505899" font-size="18" font-weight="700">91</text>
+<text x="792" y="3923" fill="#102f39" font-size="17" font-weight="700">松下控股（Panasonic）</text>
+<text x="1004" y="3922" fill="#455e65" font-size="8" font-weight="500">日本消费电子和现代工业解决方案代表；2022后控股架构下各经营公司有独立职责</text>
+<circle cx="734" cy="3958" r="8" fill="#505899"/>
+<text x="755" y="3965" fill="#505899" font-size="18" font-weight="700">92</text>
+<text x="792" y="3966" fill="#102f39" font-size="23" font-weight="700">阿斯麦（ASML）</text>
+<text x="1004" y="3965" fill="#455e65" font-size="12" font-weight="500">光刻设备与服务供应商，先进EUV商业供货的重要参与者</text>
+<circle cx="734" cy="4002" r="8" fill="#505899"/>
+<text x="755" y="4009" fill="#505899" font-size="18" font-weight="700">93</text>
+<text x="792" y="4010" fill="#102f39" font-size="23" font-weight="700">台积电（TSMC）</text>
+<text x="1004" y="4009" fill="#455e65" font-size="10" font-weight="500">专业晶圆代工模式的开创者；制造、工艺和封装服务而非客户芯片品牌</text>
+<circle cx="734" cy="4046" r="8" fill="#505899"/>
+<text x="755" y="4053" fill="#505899" font-size="18" font-weight="700">94</text>
+<text x="792" y="4054" fill="#102f39" font-size="11" font-weight="700">三星电子（Samsung Electronics）</text>
+<text x="1004" y="4053" fill="#455e65" font-size="6" font-weight="500">以1969年成立的Samsung Electronics为主体，不将1938年三星集团成立日或其他关联公司业绩混用</text>
+<circle cx="734" cy="4089" r="8" fill="#505899"/>
+<text x="755" y="4096" fill="#505899" font-size="18" font-weight="700">95</text>
+<text x="792" y="4097" fill="#102f39" font-size="12" font-weight="700">德州仪器（Texas Instruments）</text>
+<text x="1004" y="4096" fill="#455e65" font-size="7" font-weight="500">1930年Geophysical Service Inc为历史起点，1951年转为Texas Instruments</text>
+<circle cx="734" cy="4133" r="8" fill="#505899"/>
+<text x="755" y="4140" fill="#505899" font-size="18" font-weight="700">96</text>
+<text x="792" y="4141" fill="#102f39" font-size="9" font-weight="700">仙童半导体（Fairchild Semiconductor）</text>
+<text x="1004" y="4140" fill="#455e65" font-size="9" font-weight="500">1957年创办的原仙童半导体；2016年由onsemi收购，非现在独立上市集团</text>
+<circle cx="734" cy="4177" r="8" fill="#505899"/>
+<text x="755" y="4184" fill="#505899" font-size="18" font-weight="700">97</text>
+<text x="792" y="4185" fill="#102f39" font-size="15" font-weight="700">惠普（HP原公司及HP Inc.）</text>
+<text x="1004" y="4184" fill="#455e65" font-size="6" font-weight="500">1939年原Hewlett-Packard起点；2015年分拆后本章当前主体明确为HP Inc.，HPE与Keysight不混同</text>
+<circle cx="734" cy="4220" r="8" fill="#505899"/>
+<text x="755" y="4227" fill="#505899" font-size="18" font-weight="700">98</text>
+<text x="792" y="4228" fill="#102f39" font-size="23" font-weight="700">施乐（Xerox）</text>
+<text x="1004" y="4227" fill="#455e65" font-size="7" font-weight="500">1906 Haloid为历史前身，现为Xerox Holdings，PARC与Lexmark主体演变另列</text>
+<circle cx="734" cy="4264" r="8" fill="#505899"/>
+<text x="755" y="4271" fill="#505899" font-size="18" font-weight="700">99</text>
+<text x="792" y="4272" fill="#102f39" font-size="23" font-weight="700">佳能（Canon）</text>
+<text x="1004" y="4271" fill="#455e65" font-size="8" font-weight="500">1937年Precision Optical Industry公司正式成立；1933实验室为前史</text>
+<circle cx="734" cy="4307" r="8" fill="#505899"/>
+<text x="755" y="4314" fill="#505899" font-size="18" font-weight="700">100</text>
+<text x="792" y="4315" fill="#102f39" font-size="23" font-weight="700">东芝（Toshiba）</text>
+<text x="1004" y="4314" fill="#455e65" font-size="8" font-weight="500">1875田中制造所前身为历史起点，1939两企业合并形成东京芝浦电气；2023退市</text>
+<circle cx="734" cy="4351" r="8" fill="#505899"/>
+<text x="755" y="4358" fill="#505899" font-size="18" font-weight="700">101</text>
+<text x="792" y="4359" fill="#102f39" font-size="17" font-weight="700">博世（Robert Bosch）</text>
+<text x="1004" y="4358" fill="#455e65" font-size="12" font-weight="500">1886年精密机械及电气工程工场起点，现Bosch Group</text>
+<circle cx="734" cy="4395" r="8" fill="#505899"/>
+<text x="755" y="4402" fill="#505899" font-size="18" font-weight="700">103</text>
+<text x="792" y="4403" fill="#102f39" font-size="22" font-weight="700">高通（Qualcomm）</text>
+<text x="1004" y="4402" fill="#455e65" font-size="8" font-weight="500">1985年创办，Qualcomm Incorporated含QCT芯片和QTL技术授权等不同业务</text>
+<circle cx="734" cy="4438" r="8" fill="#505899"/>
+<text x="755" y="4445" fill="#505899" font-size="18" font-weight="700">104</text>
+<text x="792" y="4446" fill="#102f39" font-size="16" font-weight="700">大众集团（Volkswagen）</text>
+<text x="1004" y="4445" fill="#455e65" font-size="6" font-weight="500">1937公司起点；现Volkswagen AG，品牌Volkswagen乘用车不同于集团，保时捷AG与Porsche SE另读</text>
+<circle cx="734" cy="4482" r="8" fill="#505899"/>
+<text x="755" y="4489" fill="#505899" font-size="18" font-weight="700">107</text>
+<text x="792" y="4490" fill="#102f39" font-size="18" font-weight="700">本田技研工业（Honda）</text>
+<text x="1004" y="4489" fill="#455e65" font-size="10" font-weight="500">1948 Honda Motor创立；摩托、汽车及动力产品按不同业务核对</text>
+<circle cx="734" cy="4526" r="8" fill="#505899"/>
+<text x="755" y="4533" fill="#505899" font-size="18" font-weight="700">108</text>
+<text x="792" y="4534" fill="#102f39" font-size="14" font-weight="700">现代汽车（Hyundai Motor）</text>
+<text x="1004" y="4533" fill="#455e65" font-size="6" font-weight="500">1967 Hyundai Motor Company成立；Hyundai Motor Group成员及Kia、相关零件法人区别</text>
+<circle cx="734" cy="4569" r="8" fill="#505899"/>
+<text x="755" y="4576" fill="#505899" font-size="18" font-weight="700">109</text>
+<text x="792" y="4577" fill="#102f39" font-size="14" font-weight="700">LG电子（LG Electronics）</text>
+<text x="1004" y="4576" fill="#455e65" font-size="6" font-weight="500">1958 GoldStar前身；现LG Electronics不同于LG集团、LG Display面板和LG Energy Solution电池</text>
+<circle cx="734" cy="4613" r="8" fill="#505899"/>
+<text x="755" y="4620" fill="#505899" font-size="18" font-weight="700">110</text>
+<text x="792" y="4621" fill="#102f39" font-size="23" font-weight="700">诺基亚（Nokia）</text>
+<text x="1004" y="4620" fill="#455e65" font-size="6" font-weight="500">1865造纸厂前史；2014移动设备业务出售微软，现Nokia Corporation不是HMD或后来品牌授权手机厂</text>
+<circle cx="734" cy="4656" r="8" fill="#505899"/>
+<text x="755" y="4663" fill="#505899" font-size="18" font-weight="700">111</text>
+<text x="792" y="4664" fill="#102f39" font-size="20" font-weight="700">爱立信（Ericsson）</text>
+<text x="1004" y="4663" fill="#455e65" font-size="5" font-weight="500">1876 Lars Magnus Ericsson电报维修工场谱系；现Ericsson，历史Sony Ericsson手机业务不可与现集团混同</text>
+<circle cx="734" cy="4700" r="8" fill="#505899"/>
+<text x="755" y="4707" fill="#505899" font-size="18" font-weight="700">112</text>
+<text x="792" y="4708" fill="#102f39" font-size="9" font-weight="700">摩托罗拉历史谱系（Motorola Solutions）</text>
+<text x="1004" y="4707" fill="#455e65" font-size="5" font-weight="500">1928 Galvin前身；2011拆分Motorola Solutions与Motorola Mobility；2014 Mobility归Lenovo，现财务以MSI为主</text>
+<circle cx="734" cy="4744" r="8" fill="#505899"/>
+<text x="755" y="4751" fill="#505899" font-size="18" font-weight="700">113</text>
+<text x="792" y="4752" fill="#102f39" font-size="23" font-weight="700">华为（Huawei）</text>
+<text x="1004" y="4751" fill="#455e65" font-size="8" font-weight="500">1987深圳起步；现华为投资控股及业务子公司；未上市，员工持股不等于上市RSU</text>
+<circle cx="734" cy="4787" r="8" fill="#505899"/>
+<text x="755" y="4794" fill="#505899" font-size="18" font-weight="700">114</text>
+<text x="792" y="4795" fill="#102f39" font-size="21" font-weight="700">联想集团（Lenovo）</text>
+<text x="1004" y="4794" fill="#455e65" font-size="5" font-weight="500">1984 Legend前身；现Lenovo Group Limited，不等同控股股东联想控股；Motorola Mobility归Lenovo</text>
+<circle cx="734" cy="4831" r="8" fill="#505899"/>
+<text x="755" y="4838" fill="#505899" font-size="18" font-weight="700">122</text>
+<text x="792" y="4839" fill="#102f39" font-size="12" font-weight="700">戴尔科技（Dell Technologies）</text>
+<text x="1004" y="4838" fill="#455e65" font-size="7" font-weight="500">1984 PC’s Limited起点；2016 Dell Technologies与EMC合并后口径；FY为公司财政年</text>
+<circle cx="734" cy="4875" r="8" fill="#505899"/>
+<text x="755" y="4882" fill="#505899" font-size="18" font-weight="700">123</text>
+<text x="792" y="4883" fill="#102f39" font-size="12" font-weight="700">海尔智家（Haier Smart Home）</text>
+<text x="1004" y="4882" fill="#455e65" font-size="8" font-weight="500">1984海尔集团历史起点；财务为上市公司海尔智家，不把集团及全部关联公司相加</text>
+<circle cx="734" cy="4918" r="8" fill="#505899"/>
+<text x="755" y="4925" fill="#505899" font-size="18" font-weight="700">124</text>
+<text x="792" y="4926" fill="#102f39" font-size="23" font-weight="700">格力电器</text>
+<text x="1004" y="4925" fill="#455e65" font-size="11" font-weight="500">1991格力电器历史起点；财务为珠海格力电器股份有限公司</text>
+<circle cx="734" cy="4962" r="8" fill="#505899"/>
+<text x="755" y="4969" fill="#505899" font-size="18" font-weight="700">125</text>
+<text x="792" y="4970" fill="#102f39" font-size="23" font-weight="700">比亚迪（BYD）</text>
+<text x="1004" y="4969" fill="#455e65" font-size="8" font-weight="500">1995为公司历史业务起点，招聘资料列1994-11-18注册；财务为比亚迪股份</text>
+<circle cx="734" cy="5005" r="8" fill="#505899"/>
+<text x="755" y="5012" fill="#505899" font-size="18" font-weight="700">126</text>
+<text x="792" y="5013" fill="#102f39" font-size="23" font-weight="700">宁德时代（CATL）</text>
+<text x="1004" y="5012" fill="#455e65" font-size="8" font-weight="500">2011 CATL历史起点；ATL消费电池创业经历是技术渊源，不是同一上市公司</text>
+<circle cx="734" cy="5049" r="8" fill="#505899"/>
+<text x="755" y="5056" fill="#505899" font-size="18" font-weight="700">127</text>
+<text x="792" y="5057" fill="#102f39" font-size="23" font-weight="700">中芯国际（SMIC）</text>
+<text x="1004" y="5056" fill="#455e65" font-size="10" font-weight="500">2000创办；财务使用中芯国际披露美元季度口径；不推断未公开制程</text>
+<circle cx="734" cy="5093" r="8" fill="#505899"/>
+<text x="755" y="5100" fill="#505899" font-size="18" font-weight="700">135</text>
+<text x="792" y="5101" fill="#102f39" font-size="23" font-weight="700">中兴通讯</text>
+<text x="1004" y="5100" fill="#455e65" font-size="20" font-weight="500">运营商网络、政企及消费者设备商</text>
+<circle cx="734" cy="5136" r="8" fill="#505899"/>
+<text x="755" y="5143" fill="#505899" font-size="18" font-weight="700">136</text>
+<text x="792" y="5144" fill="#102f39" font-size="23" font-weight="700">台达电子</text>
+<text x="1004" y="5143" fill="#455e65" font-size="19" font-weight="500">电源管理、自动化和基础设施供应商</text>
+<circle cx="734" cy="5180" r="8" fill="#505899"/>
+<text x="755" y="5187" fill="#505899" font-size="18" font-weight="700">150</text>
+<text x="792" y="5188" fill="#102f39" font-size="7" font-weight="700">中国石油集团与中国石油股份（CNPC / PetroChina）</text>
+<text x="1004" y="5187" fill="#455e65" font-size="9" font-weight="500">国有能源集团；1998 CNPC组建，1999核心业务重组设立PetroChina</text>
+<circle cx="734" cy="5224" r="8" fill="#505899"/>
+<text x="755" y="5231" fill="#505899" font-size="18" font-weight="700">151</text>
+<text x="792" y="5232" fill="#102f39" font-size="23" font-weight="700">中国一汽（FAW）</text>
+<text x="1004" y="5231" fill="#455e65" font-size="14" font-weight="500">中央企业汽车集团，红旗、解放、奔腾及合资车型</text>
+<text x="48" y="5290" fill="#455e65" font-size="21" font-weight="400">每篇选取一个观察角度  /  同一家公司可能跨越多个市场</text>
 </svg>

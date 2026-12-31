@@ -1,8 +1,8 @@
-# 139 家公司：中美薪酬体系、工作强度与晋升横向研究
+# 151 家公司：中美薪酬体系、工作强度与晋升横向研究
 
 [全书目录](../README.md) · [文化与员工发展](../culture/README.md) · [公司图鉴](../companies/README.md) · [可下载/筛选原始数据 CSV](data.csv) · [67组中美同职级软件工程师对照](same-role-benchmark.md) · [工作强度与晋升实证](work-and-promotion.md) · [职业指标CSV](career-metrics.csv)
 
-**更新核对：2026-12-31（北京时间；旧档保留原核对日）。** 已建立139家公司的独立薪酬专题。共 554 条薪酬/奖励观测（含历史报价、同职级不同源快照、原始币种分表、前线个案；不是员工样本数）。112 家至少有一地可解释数值；美国 105 家、中国大陆 63 家、两地各有数据 56 家。两地都有数字不代表存在同岗数据。未核实有效薪资的易到、太子奶和本次若干历史企业保留专页和历史风险。全量来源、职位、地点、单位、奖金与股权的可核实分项见CSV和各章。
+**更新核对：2026-12-31（北京时间；旧档保留原核对日）。** 已建立151家公司的独立薪酬专题。共 580 条薪酬/奖励观测（含历史报价、同职级不同源快照、原始币种分表、前线个案；不是员工样本数）。119 家至少有一地可解释数值；美国 109 家、中国大陆 68 家、两地各有数据 58 家。两地都有数字不代表存在同岗数据。未核实有效薪资的易到、太子奶和本次若干历史企业保留专页和历史风险。全量来源、职位、地点、单位、奖金与股权的可核实分项见CSV和各章。
 
 **第二轮更新：** 新增54条独立薪酬观测，强化中国职级、基础工资/奖金/股权拆分与AI基础设施官方职位报价；形成42组同公司同职级的中美软件工程师对照、8组近似零售岗位对照与34条职业发展及工时/股权覆盖指标。 [独立对照](same-role-benchmark.md) · [工时与晋升专章](work-and-promotion.md)。
 
@@ -19,6 +19,8 @@
 **第六批历史扩展：** 新增51条薪酬观测与23条职业指标（合计89条）；SAP与戴尔同职级中美样本，新能源与家电招聘报价分别展示。
 
 **第七批历史扩展：** 新增43条薪酬观测与6条职业指标（合计95条）；字节、滴滴、Zoom同职级两地样本，其他企业保留单市场与未披露信息。
+
+**第八批历史扩展：** 新增26条薪酬观测与13条职业指标（合计108条）；新增UPS合同工资档位与岗位报价，不把异地、异岗或不同时期数据当同级对照。
 
 ## 统计口径（先选可比组，再比较数字）
 
@@ -181,7 +183,7 @@
 
 没有可靠的逐职级平均晋升时间、通过率或实际周均工时的公司，一律保留缺失；尤其不把年资或内部提拔比率加工成晋升年限。请使用各章的风险、工时来源、福利和SMART核验证据，不做无依据的强度评分或公司好坏排名。
 
-## 139 家企业逐项薪酬与成长研究
+## 151 家企业逐项薪酬与成长研究
 
 | 公司 | 美国薪酬观测 | 中国大陆薪酬观测 | 薪酬/福利/晋升详解 |
 | --- | ---: | ---: | --- |
@@ -324,6 +326,18 @@
 | [Visa](../cases/137-visa.md) | 4 | 0 | [薪酬专题](137-visa.md) · [文化](../culture/137-visa.md) |
 | [Mastercard](../cases/138-mastercard.md) | 4 | 0 | [薪酬专题](138-mastercard.md) · [文化](../culture/138-mastercard.md) |
 | [Adyen](../cases/139-adyen.md) | 2 | 0 | [薪酬专题](139-adyen.md) · [文化](../culture/139-adyen.md) |
+| [罗斯柴尔德（Rothschild & Co）](../cases/140-rothschild.md) | 3 | 0 | [薪酬专题](140-rothschild.md) · [文化](../culture/140-rothschild.md) |
+| [怡和洋行（Jardine Matheson）](../cases/141-jardine-matheson.md) | 0 | 0 | [薪酬专题](141-jardine-matheson.md) · [文化](../culture/141-jardine-matheson.md) |
+| [三井物产（Mitsui & Co.）](../cases/142-mitsui.md) | 0 | 0 | [薪酬专题](142-mitsui.md) · [文化](../culture/142-mitsui.md) |
+| [住友商事（Sumitomo Corporation）](../cases/143-sumitomo-corporation.md) | 0 | 0 | [薪酬专题](143-sumitomo-corporation.md) · [文化](../culture/143-sumitomo-corporation.md) |
+| [西尔斯（Sears, Roebuck & Co.）](../cases/144-sears.md) | 0 | 0 | [薪酬专题](144-sears.md) · [文化](../culture/144-sears.md) |
+| [F. W. Woolworth（伍尔沃斯）](../cases/145-woolworth.md) | 0 | 0 | [薪酬专题](145-woolworth.md) · [文化](../culture/145-woolworth.md) |
+| [DHL Group（敦豪）](../cases/146-dhl.md) | 2 | 1 | [薪酬专题](146-dhl.md) · [文化](../culture/146-dhl.md) |
+| [UPS（联合包裹）](../cases/147-ups.md) | 6 | 0 | [薪酬专题](147-ups.md) · [文化](../culture/147-ups.md) |
+| [FedEx（联邦快递）](../cases/148-fedex.md) | 3 | 2 | [薪酬专题](148-fedex.md) · [文化](../culture/148-fedex.md) |
+| [华润集团（China Resources）](../cases/149-china-resources.md) | 0 | 2 | [薪酬专题](149-china-resources.md) · [文化](../culture/149-china-resources.md) |
+| [中国石油集团与中国石油股份（CNPC / PetroChina）](../cases/150-cnpc.md) | 0 | 5 | [薪酬专题](150-cnpc.md) · [文化](../culture/150-cnpc.md) |
+| [中国一汽（FAW）](../cases/151-faw.md) | 0 | 2 | [薪酬专题](151-faw.md) · [文化](../culture/151-faw.md) |
 
 ## 数据维护
 
