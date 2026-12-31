@@ -2,19 +2,19 @@
 
 [回到新版50家](../../../README.md)
 
-不增加企业席位，通过四张知识地图理解企业、科学和普通人的关系。
+不增加企业席位，通过四个专题理解企业、科学和普通人的关系。V3.1 增加分支路线、产业关系、决策验证、真实世界指标。
 
 ## [技术进化图](technology.md)
 
 从青霉素到基因编辑、从晶体管到 AI。三条技术接力线：工业能源、生命健康、数字计算。
 
-[![技术进化图](tech-digital.svg)](technology.md)
+[![技术进化图](atlas-digital.svg)](technology.md)
 
 ## [产业链全景图](industry.md)
 
 一颗芯片、一种药、一顿早餐背后的企业网络。3条产业链，区分能力依赖和已确认合作。
 
-[![产业链全景图](chain-ai.svg)](industry.md)
+[![产业链全景图](atlas-ai-ecosystem.svg)](industry.md)
 
 ## [商业决策故事](decisions.md)
 
@@ -26,6 +26,17 @@
 
 从起床到睡觉，企业如何改变生活？。七类日常情境覆盖50家，连接社会价值与限制。
 
-[![历史影响力图](impact-map.svg)](impact.md)
+[![历史影响力图](atlas-impact.svg)](impact.md)
 
 所有图均为原创机制图，不代表直接供应合同、市场规模或独家发明。
+
+## V3.1 交互研究入口
+
+[网页图谱](https://zgpeace.github.io/business-empires/#atlas)：选择图解、筛选公开披露关系或能力依赖、按公司阅读50个决策实验、查看十个长案例与四项社会指标。
+
+- [生命科学：四条路线，而不是一条直线](atlas-life.svg)
+- [数字文明：从晶体管到 AI](atlas-digital.svg)
+- [AI 与手机：谁在为谁提供能力？](atlas-ai-ecosystem.svg)
+- [一款新药，为什么需要整个生态？](atlas-medical-ecosystem.svg)
+- [看不见的实体产业：出行、能源和早餐](atlas-physical-ecosystem.svg)
+- [历史影响力：全球真实指标](atlas-impact.svg)

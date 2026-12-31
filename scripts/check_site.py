@@ -125,3 +125,16 @@ for p in OUT.rglob("*.html"):
 for product in ("AWS S3", "AWS EC2", "AWS Lambda"):
     assert any(p["name"] == product for p in data["products"]), product
 print(f"PASS: {len(data['companies'])} companies, {len(data['products'])} product anchors, {len(data['galleries'])} visual links, 4 unchanged CSV datasets.")
+
+atlas=data["civilization"]["atlas"]
+assert len(atlas["decisionLab"])==50
+for g in atlas["figures"]:
+    check_path(g["src"])
+    check_path(g["path"].replace(".md",".html"))
+for r in atlas["decisionLab"]:
+    check_path(r["path"].replace(".md",".html"))
+    check_path("history/civilization/deep/decisions.html#lab-"+r["slug"])
+for r in atlas["cases"]:
+    check_path("history/civilization/deep/decisions.html#case-"+r["slug"])
+assert len(atlas["relations"])==19 and len(atlas["quiz"])==5
+print("PASS: atlas figure paths, data and 60 new article anchors")

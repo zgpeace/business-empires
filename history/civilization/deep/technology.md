@@ -4,6 +4,41 @@
 
 **先理解：** 技术不按一根绳子演化。下面三条时间轴是互相支持的路线，年份代表验证、获批、上市或组织化的节点，不是公司创立年份，也不代表谁独自发现科学原理。
 
+## 分支技术图谱：四条生命科学路线与四条数字路线
+
+**读图方法：** 每一横排是一种解决问题的能力。不是一条技术消灭前一条技术，也不是图中公司独自完成发明。虚线是功能依赖；箭头相邻不代表直接合同。
+
+![生命科学分支路线](atlas-life.svg)
+
+**为什么青霉素不能直接推出基因编辑？** 青霉素抑制细菌；疫苗训练人体免疫系统；测序读取遗传信息；靶向药阻断特定分子；基因编辑改变特定遗传序列。它们解决的是不同问题。癌症治疗也不是只有基因编辑：手术、放疗、化疗、靶向治疗、免疫治疗等方法各有适用条件。
+
+| 路线 | 发现与产业化之间的难题 | 什么会限制最终效果 |
+| --- | --- | --- |
+| 抗生素 | 提高发酵产量、纯度及稳定性 | 耐药性、正确用药、医疗可及性 |
+| 疫苗 | 把候选产品变为稳定制剂，并验证安全有效 | 接种覆盖、冷链、疫苗适用人群 |
+| 测序 | 把数百万片段的数据准确拼接和解释 | 质量控制、临床解释及隐私 |
+| 基因编辑 | 让修改发生在正确细胞并评估风险 | 适应证、长期随访、费用与可及性 |
+
+![数字文明分支路线](atlas-digital.svg)
+
+**为什么晶体管之后不是直接就有 AI？** 算法、数据、内存、并行计算、光通信和工程软件都不可缺。如果只提高计算速度却没有足够内存或网络，系统仍可能很慢。如果模型没有测试和人工验证，生成语言流畅也可能答错。
+
+### 中学生小实验：找瓶颈
+
+假想一张图片需要 8 MB，网络每秒只能传 2 MB，计算仅用 0.1 秒。在忽略其他开销时，最短总耗时约多少？**答案：** 8 ÷ 2 + 0.1 = 4.1 秒；此时改善网络，比把计算缩短一半更有效。现实还需考虑协议开销、排队、并行和压缩。
+
+### 查证原始资料
+
+- [史密森尼博物馆：1944 辉瑞工业发酵实物](https://www.americanhistory.si.edu/collections/object/nmah_1912347)
+- [NHGRI：人类基因组计划（1990–2003）](https://www.genome.gov/human-genome-project)
+- [FDA：2023年首个获批 CRISPR 编辑疗法](https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapies-to-treat-patients-sickle-cell-disease)
+- [CUDA 编程指南：2006 CUDA](https://docs.nvidia.com/cuda/cuda-programming-guide/01-introduction/introduction.html)
+- [AWS：早期 S3 与 EC2](https://aws.amazon.com/about-aws/our-origins/)
+- [Transformer 原论文（2017）](https://arxiv.org/abs/1706.03762)
+- [ASML：EUV 光刻技术发展](https://www.asml.com/en/en/products/euv-lithography-systems)
+- [台积电：纯晶圆代工历史](https://www.tsmc.com/english/aboutTSMC)
+- [Computer History Museum：半导体发展时间线](https://www.computerhistory.org/siliconengine/)
+
 ## 从青霉素到基因编辑
 
 ![从青霉素到基因编辑进化时间轴](tech-bio.svg)

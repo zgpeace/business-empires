@@ -6,6 +6,604 @@
 
 ![怎样判断一项决策](decision-framework.svg)
 
+## 十个商业决策深度案例
+
+以下背景与实际结果以公开资料为依据；备选路径、反事实与停止条件属编辑研究练习，不代表创始人私人想法或历史会议原话。SMART 是现代复盘工具，不暗示历史人物真的使用过这个框架。
+
+<a name="case-59-ford"></a>
+
+### 1913 福特｜把车移向工人，而不是工人追着车
+
+**背景与选择：** 汽车还是昂贵商品，装配过程漫长。福特可继续逐辆装配、开发更多车型，或把车移过固定工位并标准化工序。
+
+**实际路径：** 福特在 Highland Park 工厂引入移动装配线。从分工、零件标准化到移动底盘；工人只需反复完成有限步骤。
+
+**证据及量化：** 美国国会图书馆记载，装配一辆 Model T 的时间从约 12.5 小时缩到 93 分钟（约 8.1 倍速度，比较装配时间而非总制造时间）。
+
+**为什么可能失败：** 流水线使成本下降，但工作重复性与劳动安全、人员流失、车型变化等都需考虑；不能只看产量。 1927 年福特推出 Model A，面对雪佛兰等对手竞争，此后未再恢复 Model T 鼎盛期那样的新车市场支配地位（史密森尼博物馆，见正文补充出处）。 [补充来源：史密森尼 Model A 收藏与历史](https://www.si.edu/collections/snapshot/ford-model-automobile)
+
+[证据出处](https://guides.loc.gov/this-month-in-business-history/october/ford) · [公司完整故事](../../../cases/59-ford.md)
+
+<a name="case-pfizer"></a>
+
+### 1944 辉瑞｜把发霉的实验变成可量产的药
+
+**背景与选择：** 青霉素先由弗莱明发现，其后研究者证明治疗潜力。战争时期需求很大，小规模培养供应不足。辉瑞可以继续旧有产品、尝试浅盘生产，或投入新的深罐发酵。
+
+**实际路径：** 科学家和工程团队利用既有工业发酵经验，解决菌种、营养、搅拌和污染控制。1944 年 3 月建成商业化大型深罐发酵工厂。
+
+**证据及量化：** 史密森尼收藏馆记录这座工厂及 1944 年实物药品。工厂开业节点证实规模化；不虚构具体剂量或利润。
+
+**为什么可能失败：** 青霉素不是辉瑞独家发现，后续出现抗菌药耐药、质量控制和普惠问题。规模化不能替代正确使用。
+
+[证据出处](https://www.americanhistory.si.edu/collections/object/nmah_1912347) · [公司完整故事](../../../history/civilization/companies/pfizer.md)
+
+<a name="case-66-ibm"></a>
+
+### 1964 IBM｜为什么愿意押注兼容电脑
+
+**背景与选择：** 客户随着业务增长需要更强机器，却可能因为软硬件不兼容而重写旧程序。IBM 可以延续独立电脑产品线，或冒险建立统一架构。
+
+**实际路径：** IBM 选择 System/360，同一架构覆盖不同性能和价位机器，推动软件、外设与开发工具形成共同平台。
+
+**证据及量化：** IBM 历史页面称其是约 50 亿美元的重大投入。金额是历史企业表述，非当前币值；兼容是产品族目标，并非每一程序完全无需调整。
+
+**为什么可能失败：** 开发投入庞大、延期风险高，既要保障现有客户迁移也要建立新生态。如果市场不接受统一架构，投资可能沉没。
+
+[证据出处](https://www.ibm.com/history/system-360) · [公司完整故事](../../../cases/66-ibm.md)
+
+<a name="case-93-tsmc"></a>
+
+### 1987 台积电｜不做客户的竞争对手
+
+**背景与选择：** 制造芯片需要昂贵工厂，小型设计团队难自建；传统集成器件厂既设计又生产。张忠谋可选择自己的芯片品牌，也可专门替客户制造。
+
+**实际路径：** 台积电以纯晶圆代工模式把设计与制造分工，客户集中设计，工厂累积制程经验。客户增多可更好分摊先进工艺投入。
+
+**证据及量化：** 台积电官方称 2025 年面向 534 家客户，以 305 种工艺制造 12,682 款不同产品（不是晶圆数量）。
+
+**为什么可能失败：** 模型依赖资本、良率、客户信任和供电供水；订单周期、集中度及地缘风险会打破规模优势。
+
+[证据出处](https://www.tsmc.com/english/aboutTSMC) · [公司完整故事](../../../cases/93-tsmc.md)
+
+<a name="case-01-amazon"></a>
+
+### 2006 AWS｜把自用 IT 基础设施变成可租用的产品
+
+**背景与选择：** 亚马逊早期团队要花时间准备计算资源、配置存储。公司可把能力留给电商内部、卖软件，或将基础设施拆成标准化服务供外部开发者使用。
+
+**实际路径：** 2006 年先推出 S3 解决数据存储，数月后 EC2 提供远程计算；2014 年 Lambda 再让开发者按事件执行函数，减少直接管理服务器的工作。
+
+**证据及量化：** AWS 官方历史证实 S3 与 EC2 的 2006 年节点。衡量标准应是购买资源所需时间、可靠性和总成本，不是只有收入。
+
+**为什么可能失败：** 自建与云端要比较使用模式、数据治理、成本和迁移难度；公共云也会遇到故障、集中风险与监管要求。
+
+[证据出处](https://aws.amazon.com/about-aws/our-origins/) · [公司完整故事](../../../cases/01-amazon.md)
+
+<a name="case-51-nvidia"></a>
+
+### 2006 英伟达｜把为游戏设计的芯片变为通用算力
+
+**背景与选择：** GPU 原来擅长同时计算许多像素。科研人员也需要大量并行运算；英伟达可以专注游戏，或投入工具，让其他行业也能调用 GPU。
+
+**实际路径：** 2006 年推出 CUDA 平台，使程序可以独立于图形 API 使用并行计算能力；开发工具、库和工程实践不断积累，后来成为训练 AI 的重要基础。
+
+**证据及量化：** CUDA 官方文档将 2006 年列为推出年份。这里不把所有 AI 成功归因于 GPU：算法、数据、网络与竞争平台同样重要。
+
+**为什么可能失败：** 工具研发周期长；并行不适用所有任务，能耗、成本及软件生态的开放性都应验证。
+
+[证据出处](https://docs.nvidia.com/cuda/cuda-programming-guide/01-introduction/introduction.html) · [公司完整故事](../../../cases/51-nvidia.md)
+
+<a name="case-92-asml"></a>
+
+### 1990s–2010s ASML｜技术路线太难，还要做吗？
+
+**背景与选择：** 更精细的芯片需要更精细的图案，但极紫外光刻面临光源、反射镜、真空、掩模等系统难题。可继续改良既有技术，也可长周期投入 EUV。
+
+**实际路径：** ASML 与合作伙伴不断验证模块、推进工业化，并收购 Cymer 加强光源能力。商业成功不来自一台激光器，而是系统集成与晶圆厂共同验证。
+
+**证据及量化：** ASML 产品历史页披露，公司在 17 年间投入超过 60 亿欧元用于 EUV 研发，整个技术发展历程超过二十年。
+
+**为什么可能失败：** 若曝光速度、设备可用率或良率不达标，客户不能有效量产。先进设备的价格及制造约束也须纳入评估。
+
+[证据出处](https://www.asml.com/en/en/products/euv-lithography-systems) · [公司完整故事](../../../cases/92-asml.md)
+
+<a name="case-biontech"></a>
+
+### 2020 BioNTech 与辉瑞｜让技术平台跨到新疫苗
+
+**背景与选择：** BioNTech 长期研究 mRNA 技术。新冠疫情使预防传染病成为紧迫任务。可以继续原有研究重点，也可投入候选疫苗并寻找生产与临床合作伙伴。
+
+**实际路径：** 双方在 2020 年 3 月公开宣布共同开发候选疫苗；合作把序列研究、临床试验、生产和配送连接起来，并须接受监管审核。
+
+**证据及量化：** 协议日期与共同开发方向由辉瑞公告核实。候选产品并不因技术可快速设计而天然有效；临床研究是必要门槛。
+
+**为什么可能失败：** 新靶点、变异株、疫苗获益风险与可及性须持续评估。不把人类全部疫苗成果归于这两家公司。
+
+[证据出处](https://www.pfizer.com/news/press-release/press-release-detail/pfizer-and-biontech-co-develop-potential-covid-19-vaccine) · [公司完整故事](../../../history/civilization/companies/biontech.md)
+
+<a name="case-crispr"></a>
+
+### 2023 CRISPR Therapeutics｜不是一次编辑就能治疗所有疾病
+
+**背景与选择：** 基因编辑提供改变遗传信息的可能，但不同疾病机制、细胞类型和风险各异。创办团队面临先验证可测量特定疾病，还是同时追逐大量适应证的取舍。
+
+**实际路径：** 与 Vertex 合作开发 Casgevy。以特定疾病为目标经过临床与监管验证；美国 FDA 于 2023 年 12 月批准其用于符合条件的镰状细胞病患者。
+
+**证据及量化：** FDA 明确称 Casgevy 是美国首个使用这类基因编辑技术的获批治疗，最初批准适用于 12 岁及以上符合条件患者。此为历史批准节点，不是当前所有适应证。
+
+**为什么可能失败：** 治疗并非简单一次注射，需专业医疗团队；长期效果、安全、医疗资源和负担能力决定价值。不能把对特定疾病成功外推到所有病。
+
+[证据出处](https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapies-to-treat-patients-sickle-cell-disease) · [公司完整故事](../../../history/civilization/companies/crispr.md)
+
+<a name="case-56-standard-oil"></a>
+
+### 1911 标准石油｜规模优势为什么变成制度性失败
+
+**背景与选择：** 19世纪石油消费市场扩张，炼油质量、运输成本和稳定供应都是难题。洛克菲勒可以依靠技术效率与公开竞争扩大规模，也可以通过收购、渠道和控股整合取得更强控制力。备选路径为教学分析。
+
+**实际路径：** 标准石油逐渐将炼油、运输和销售集中，形成规模与议价优势。但当竞争机制被限制，公共利益与企业利益发生冲突。1911 年美国最高法院判定该企业组合不合理地限制石油贸易，原有集中体系被拆分。
+
+**证据及量化：** 美国官方《United States Reports》221 U.S. 1 载明1911年5月15日判决：组合构成不合理且过度限制贸易。这是可查证的制度性失败，而非简单的营收下滑。
+
+**为什么可能失败：** 降低成本可能为消费者带来好处，却不能用来免除公平竞争义务。评价商业文明必须衡量价格、质量、市场进入机会和监管边界。
+
+[证据出处](https://www.govinfo.gov/content/pkg/USREPORTS-221/pdf/USREPORTS-221-1.pdf) · [公司完整故事](../../../cases/56-standard-oil.md)
+
+## 50个决策实验：做一天经理
+
+下面的“指标”和“停止条件”是供学生模拟的可衡量验证方法，不是历史公司真正采用的 KPI；S＝清晰问题、M＝可量化指标、A＝有能力实施、R＝相关目标、T＝设定验证期限（课堂默认三个月，历史项目按真实周期另外分析）。先写出自己的选择，再和历史对照。
+
+<a name="lab-60-boulton-watt"></a>
+
+### 博尔顿与瓦特（1775）
+
+- **选择题：** 如果蒸汽机比旧机器省煤，但售价昂贵，怎样收费才能说服矿主？
+- **验证指标：** 每抽升同量水消耗的煤与全寿命成本。
+- **刹车条件：** 若实际省下的煤费抵不过安装维护，应重新设计或改合同。
+- [实际历史决策](#decision-60-boulton-watt) · [人物资料](https://collection.sciencemuseumgroup.org.uk/people/ap24713/boulton-matthew)
+
+<a name="lab-56-standard-oil"></a>
+
+### 标准石油（1870–1911）
+
+- **选择题：** 炼油成本低是否足以证明收购竞争对手有益？
+- **验证指标：** 单位炼油成本、零售价、市场集中与竞争者进入。
+- **刹车条件：** 若成本下降却依赖排他安排，不能仅凭低成本称成功。
+- [实际历史决策](#decision-56-standard-oil) · [人物资料](https://rockarch.org/resources/about-the-rockefellers/john-d-rockefeller-sr/)
+
+<a name="lab-58-general-electric"></a>
+
+### 通用电气 GE（1892）
+
+- **选择题：** 卖单台电机还是兼卖发电和配电系统？
+- **验证指标：** 系统可用率、每千瓦时成本、装机客户数量。
+- **刹车条件：** 若一体化增加故障或锁定成本，应考虑开放标准。
+- [实际历史决策](#decision-58-general-electric) · [人物资料](https://www.ge.com/history-ge)
+
+<a name="lab-69-westinghouse"></a>
+
+### 西屋电气 / 西屋技术传承（1886–1896）
+
+- **选择题：** 交流电传输和直流方案，怎样公平比较？
+- **验证指标：** 同距离、同功率下损耗及变压设备成本。
+- **刹车条件：** 若短距离或特殊应用下直流更合适，不能作全场景结论。
+- [实际历史决策](#decision-69-westinghouse) · [人物资料](https://westinghousenuclear.com/about/history)
+
+<a name="lab-126-catl"></a>
+
+### 宁德时代（2011–2023）
+
+- **选择题：** 为何电池企业先做车用电池而非整车品牌？
+- **验证指标：** 每千瓦时电池成本、循环性能、客户数。
+- **刹车条件：** 若扩产后质量事件增加或客户过度集中，放慢扩产。
+- [实际历史决策](#decision-126-catl) · [人物资料](https://www.catl.com/en/uploads/1/file/public/202505/20250512071033_9of2dqw816.pdf#page=174)
+
+<a name="lab-longi"></a>
+
+### 隆基绿能 LONGi（2000–2024）
+
+- **选择题：** 单晶硅更贵时，还要押注技术升级吗？
+- **验证指标：** 每瓦组件成本、效率、衰减与实际发电。
+- **刹车条件：** 若效率提高不能抵消成本或使用条件限制，重新比较方案。
+- [实际历史决策](#decision-longi) · [人物资料](https://www.longi.com/en/development/)
+
+<a name="lab-80-arkwright"></a>
+
+### 阿克莱特纺纱工厂（1771）
+
+- **选择题：** 机械纺纱比手工快，工厂怎样组织才能增产？
+- **验证指标：** 每工时合格纱线产量与工伤风险。
+- **刹车条件：** 若提高产量以不安全工时为代价，经营评价需扣除社会成本。
+- [实际历史决策](#decision-80-arkwright) · [人物资料](https://www.derwentvalleymills.org/discover/derwent-valley-mills-history/derwent-valley-mills-key-figures/key-figures-richard-arkwright-1732-92/)
+
+<a name="lab-64-us-steel"></a>
+
+### 卡内基钢铁／美国钢铁（1901）
+
+- **选择题：** 把矿、钢厂与铁路整合，真的比采购便宜吗？
+- **验证指标：** 每吨钢成本、产能利用率、运输时间。
+- **刹车条件：** 若需求下行时固定资产闲置导致成本上升，应保留外部采购弹性。
+- [实际历史决策](#decision-64-us-steel) · [人物资料](https://www.ussteel.com/about-us/history)
+
+<a name="lab-70-basf"></a>
+
+### 巴斯夫（1865–1913）
+
+- **选择题：** 化工厂为何让不同流程共用原料和副产品？
+- **验证指标：** 单位产品能源、材料利用率与污染排放。
+- **刹车条件：** 若单点故障扩大到整厂或污染增加，需重新设计系统。
+- [实际历史决策](#decision-70-basf) · [人物资料](https://www.basf.com/global/en/who-we-are/history/chronology/1865-1901/1865)
+
+<a name="lab-82-john-deere"></a>
+
+### 约翰迪尔（1837）
+
+- **选择题：** 农夫为什么愿意花钱买新式犁？
+- **验证指标：** 每亩工时、粘土耕作效率、维护成本。
+- **刹车条件：** 若不同土质没有收益，产品不宜用一套方案销售所有用户。
+- [实际历史决策](#decision-82-john-deere) · [人物资料](https://www.deere.com/en-us/our-company/explore-john-deere/history-heritage)
+
+<a name="lab-59-ford"></a>
+
+### 福特（1908–1913）
+
+- **选择题：** 追求单一型号还是满足更多消费者偏好？
+- **验证指标：** 每车装配工时、缺陷率、车型需求。
+- **刹车条件：** 若需求变化后高度固定的产线损害销量，需要柔性制造。
+- [实际历史决策](#decision-59-ford) · [人物资料](https://www.thehenryford.org/collections/explore/sets/detail/henry-fords-first-car)
+
+<a name="lab-carrier"></a>
+
+### 开利 Carrier（1902–1922）
+
+- **选择题：** 先解决印刷湿度，为什么能走到建筑空调？
+- **验证指标：** 温湿度控制稳定度、用电量、全周期费用。
+- **刹车条件：** 若设备仅降温却未解决湿度或能耗问题，价值不成立。
+- [实际历史决策](#decision-carrier) · [人物资料](https://www.carrier.com/carrieruniversity/en/us/about-carrier/willis-carrier/)
+
+<a name="lab-veolia"></a>
+
+### 威立雅 Veolia（1853–2022）
+
+- **选择题：** 水厂为何需要长期服务，而不只是卖一个净水装置？
+- **验证指标：** 水质达标率、漏损率、停供时间及价格。
+- **刹车条件：** 若水价上涨排除低收入家庭，必须重新评估合同及普惠目标。
+- [实际历史决策](#decision-veolia) · [人物资料](https://www.veolia.com/sites/g/files/dvc4206/files/imported-documents/2016/11/2015_Registration_Document_20160405_0.pdf#page=12)
+
+<a name="lab-62-siemens"></a>
+
+### 西门子（1847）
+
+- **选择题：** 为什么电气设备企业要进入工业控制软件？
+- **验证指标：** 故障停机时间、能耗、客户集成成本。
+- **刹车条件：** 若封闭系统导致升级困难或风险转移给客户，需验证开放兼容。
+- [实际历史决策](#decision-62-siemens) · [人物资料](https://www.siemens.com/en-us/company/history-heritage/personalities/)
+
+<a name="lab-84-maersk"></a>
+
+### 马士基（1904及以后）
+
+- **选择题：** 货物装箱标准化对船公司有什么用？
+- **验证指标：** 港口周转时间、每箱运输成本、准点率。
+- **刹车条件：** 若大船节约的成本被港口拥堵和空箱抵消，不能只比较单航段。
+- [实际历史决策](#decision-84-maersk) · [人物资料](https://www.maersk.com/about/our-history/explore-our-history)
+
+<a name="lab-73-boeing"></a>
+
+### 波音（1950年代）
+
+- **选择题：** 从军用航空经验跨到民航大客机，何时值得投入？
+- **验证指标：** 每座公里成本、安全与交付可靠性。
+- **刹车条件：** 若适航验证或质量体系无法满足要求，必须先停止交付并修正。
+- [实际历史决策](#decision-73-boeing) · [人物资料](https://www.boeing.com/content/dam/boeing/boeingdotcom/history-biography/pdf/william-e-boeing-biography.pdf)
+
+<a name="lab-195-hughes"></a>
+
+### 休斯飞机／休斯研究实验室（1960）
+
+- **选择题：** 激光刚做出来时用途不明，是否值得继续研究？
+- **验证指标：** 输出稳定性、效率、可控波长与可复现性。
+- **刹车条件：** 若实验效果无法重复，先解决基础可靠性而非作商业承诺。
+- [实际历史决策](#decision-195-hughes) · [人物资料](https://www.hrl.com/about/laser)
+
+<a name="lab-corning"></a>
+
+### 康宁 Corning（1970）
+
+- **选择题：** 昂贵的光纤怎样证明比铜线更有价值？
+- **验证指标：** 每公里衰减、带宽、维护和安装成本。
+- **刹车条件：** 若短距离场景铜线更便宜且够用，不必强行全部换光纤。
+- [实际历史决策](#decision-corning) · [人物资料](https://libguides.cmog.org/corning_incorporated/houghton)
+
+<a name="lab-trumpf"></a>
+
+### 通快 TRUMPF（1985以后）
+
+- **选择题：** 做机床还是做更难的激光源？
+- **验证指标：** 加工精度、产量、停机时间与合格率。
+- **刹车条件：** 若实验室功率无法在工厂长期稳定运行，不能贸然交付量产。
+- [实际历史决策](#decision-trumpf) · [人物资料](https://www.trumpf.com/en_US/company/history/1923-1933/)
+
+<a name="lab-92-asml"></a>
+
+### 阿斯麦 ASML（1984以后）
+
+- **选择题：** 光刻设备昂贵且研发漫长，何时应该坚持？
+- **验证指标：** 套刻精度、吞吐量、设备可用率和客户良率。
+- **刹车条件：** 若关键模块多年无法达成预设技术里程碑，应调整路线。
+- [实际历史决策](#decision-92-asml) · [人物资料](https://www.asml.com/en/company/stories/2024/asml-founding-story)
+
+<a name="lab-57-bell-system"></a>
+
+### 贝尔电话体系／贝尔实验室（1947）
+
+- **选择题：** 贝尔实验室为什么支持尚未立即赚钱的晶体管研究？
+- **验证指标：** 实验结果可重复、可靠度、体积和耗电改进。
+- **刹车条件：** 若实验仅孤立成功而稳定性不足，要保留其他研究路径。
+- [实际历史决策](#decision-57-bell-system) · [人物资料](https://about.att.com/innovation/intellectualproperty/ip_brands/ip_history.html)
+
+<a name="lab-95-texas-instruments"></a>
+
+### 德州仪器 TI（1958）
+
+- **选择题：** 把元件做成集成电路，怎样证明批量生产可行？
+- **验证指标：** 每片合格芯片成本、良率和功能密度。
+- **刹车条件：** 若集成成本高到客户不采用，需要改进工艺和功耗。
+- [实际历史决策](#decision-95-texas-instruments) · [人物资料](https://www.tshaonline.org/handbook/entries/texas-instruments)
+
+<a name="lab-96-fairchild"></a>
+
+### 仙童半导体（1957–1959）
+
+- **选择题：** 平面工艺是否比手工连接元件更适合量产？
+- **验证指标：** 晶圆良率、重复制造精度、缺陷密度。
+- **刹车条件：** 若实验室样品不能在多个批次重复，需要先解决工艺一致性。
+- [实际历史决策](#decision-96-fairchild) · [人物资料](https://computerhistory.org/stories/spinoff-fairchild/)
+
+<a name="lab-66-ibm"></a>
+
+### IBM（1964）
+
+- **选择题：** 让所有电脑共享一个架构，旧软件迁移值得吗？
+- **验证指标：** 兼容应用数、客户迁移成本及系统销售。
+- **刹车条件：** 若兼容承诺不达标、客户迁移困难，需要延长过渡。
+- [实际历史决策](#decision-66-ibm) · [人物资料](https://www.ibm.com/history/ctr-and-ibm)
+
+<a name="lab-08-intel"></a>
+
+### 英特尔（1971及1980年代）
+
+- **选择题：** 内存业务竞争激烈，要不要把资源转向处理器？
+- **验证指标：** 各业务毛利、客户需求、研发回报的趋势。
+- **刹车条件：** 若处理器需求没有增长且替代路线更好，转型也可能失败。
+- [实际历史决策](#decision-08-intel) · [人物资料](https://www.intel.com/content/www/us/en/history/virtual-vault/articles/intels-founding.html)
+
+<a name="lab-102-arm"></a>
+
+### Arm（1990）
+
+- **选择题：** 卖芯片还是卖芯片设计授权？
+- **验证指标：** 授权客户覆盖、许可与版税收入、每代能效。
+- **刹车条件：** 若合作伙伴不愿采用或授权限制生态，需调整模式。
+- [实际历史决策](#decision-102-arm) · [人物资料](https://newsroom.arm.com/blog/arm-official-history)
+
+<a name="lab-93-tsmc"></a>
+
+### 台积电 TSMC（1987）
+
+- **选择题：** 不设计自有芯片，只帮客户制造，怎么建立信任？
+- **验证指标：** 客户留存、交付良率、产能和技术节点。
+- **刹车条件：** 若与客户竞争或泄露设计，代工独立性的价值遭破坏。
+- [实际历史决策](#decision-93-tsmc) · [人物资料](https://computerhistory.org/profile/morris-chang-honorary-council/)
+
+<a name="lab-94-samsung"></a>
+
+### 三星电子（1980年代）
+
+- **选择题：** 内存价格大跌时为何仍有人投资新工艺？
+- **验证指标：** 每比特成本、良率、资本开支与现金流。
+- **刹车条件：** 若现金不足或工艺不能降成本，逆周期扩产风险过高。
+- [实际历史决策](#decision-94-samsung) · [人物资料](https://news.samsung.com/global/the-history-of-samsung-electronics-1-paving-a-new-path-19681970)
+
+<a name="lab-03-apple"></a>
+
+### 苹果（1977–2007）
+
+- **选择题：** 为什么把手机、软件与应用商店设计成整体？
+- **验证指标：** 活跃用户、应用可用性、留存及开发者成本。
+- **刹车条件：** 若整合造成不公平限制、维修困难或用户成本过高，要重新平衡。
+- [实际历史决策](#decision-03-apple) · [人物资料](https://news.stanford.edu/stories/2005/06/youve-got-find-love-jobs-says)
+
+<a name="lab-10-microsoft"></a>
+
+### 微软（1975–1980年代）
+
+- **选择题：** 卖软件许可还是做平台生态，谁会愿意加入？
+- **验证指标：** 可运行软件数、客户续用、系统兼容成本。
+- **刹车条件：** 若开发者收益下降或锁定风险升高，生态不一定健康。
+- [实际历史决策](#decision-10-microsoft) · [人物资料](https://news.microsoft.com/about/)
+
+<a name="lab-115-cisco"></a>
+
+### 思科（1984）
+
+- **选择题：** 局域网之间不能互通，是否该先做路由设备？
+- **验证指标：** 可互连协议数、吞吐、延迟与网络可用率。
+- **刹车条件：** 若互操作性差，速度再高也不能解决联网问题。
+- [实际历史决策](#decision-115-cisco) · [人物资料](https://heritage.cisco.com/1984_roots/)
+
+<a name="lab-113-huawei"></a>
+
+### 华为（1987以后）
+
+- **选择题：** 从销售交换机到持续投入研发通信标准，如何验证？
+- **验证指标：** 网络吞吐、覆盖、专利参与及客户维护成本。
+- **刹车条件：** 若专利无法转化为合规可用产品，不宜等同市场成功。
+- [实际历史决策](#decision-113-huawei) · [人物资料](https://www.huawei.com/en/executives/board-of-directors/ren-zhengfei)
+
+<a name="lab-02-google"></a>
+
+### 谷歌（1998–2017）
+
+- **选择题：** 搜索引擎为什么可免费，怎样不损害结果质量？
+- **验证指标：** 查询成功率、重复使用、广告相关性与负载。
+- **刹车条件：** 若广告挤占有用结果或误导用户，收入增加不代表更好。
+- [实际历史决策](#decision-02-google) · [人物资料](https://about.google/company-info/our-story/)
+
+<a name="lab-01-amazon"></a>
+
+### 亚马逊／AWS（1995–2006）
+
+- **选择题：** 电商自用的基础设施要不要对外出租？
+- **验证指标：** 单位资源成本、客户使用量、服务可用率。
+- **刹车条件：** 若出租挤压电商核心业务或客户不愿迁移，应缩小范围。
+- [实际历史决策](#decision-01-amazon) · [人物资料](https://www.aboutamazon.com/news/company-news/amazons-original-1997-letter-to-shareholders)
+
+<a name="lab-05-tencent"></a>
+
+### 腾讯（1999–2011）
+
+- **选择题：** 社交工具为什么扩展到游戏、内容和支付？
+- **验证指标：** 留存、付费转化、游戏收入与未成年人保护。
+- **刹车条件：** 若赚取收入的功能损害用户信任或安全，就需调整。
+- [实际历史决策](#decision-05-tencent) · [人物资料](https://www.tencent.com/en-us/articles/80153.html)
+
+<a name="lab-137-visa"></a>
+
+### Visa（1958及以后）
+
+- **选择题：** 纸质签单变成电子支付，网络如何吸引双方？
+- **验证指标：** 接受商户数、交易成功率、欺诈损失和费用。
+- **刹车条件：** 若商户成本或欺诈风险过高，网络规模不能独立证明好处。
+- [实际历史决策](#decision-137-visa) · [人物资料](https://www.deewhock.com/biography)
+
+<a name="lab-78-jpmorgan"></a>
+
+### 摩根大通（1799–2008）
+
+- **选择题：** 银行扩大业务时，怎样控制金融风险？
+- **验证指标：** 资本充足、流动性、不良率与客户服务效果。
+- **刹车条件：** 若扩张依赖过度杠杆或风险集中，应收缩敞口。
+- [实际历史决策](#decision-78-jpmorgan) · [人物资料](https://www.jpmorganchase.com/about/our-history)
+
+<a name="lab-51-nvidia"></a>
+
+### 英伟达 NVIDIA（1999–2006）
+
+- **选择题：** 为什么图形芯片企业花钱做编程平台？
+- **验证指标：** 可运行计算任务数、开发者采用、每任务成本。
+- **刹车条件：** 若通用 GPU 缺少适用算法或客户，生态投资需要重新验证。
+- [实际历史决策](#decision-51-nvidia) · [人物资料](https://www.nvidia.com/en-us/about-nvidia/corporate-timeline/)
+
+<a name="lab-52-openai"></a>
+
+### OpenAI（2015–2022）
+
+- **选择题：** 模型研究如何变成普通人用得起的产品？
+- **验证指标：** 用户完成任务成功率、错误率、单任务推理成本。
+- **刹车条件：** 若可靠性、安全或成本无法达标，不能只看用户增长。
+- [实际历史决策](#decision-52-openai) · [人物资料](https://openai.com/index/introducing-openai/)
+
+<a name="lab-43-spacex"></a>
+
+### SpaceX（2002–2015）
+
+- **选择题：** 传统一次性火箭与可复用路线，如何算账？
+- **验证指标：** 成功发射率、复飞次数、翻修成本、交付周期。
+- **刹车条件：** 若翻修成本或风险超过重造，重复使用本身不是经济胜利。
+- [实际历史决策](#decision-43-spacex) · [人物资料](https://www.nasa.gov/news-release/first-contracted-spacex-resupply-mission-launches-with-nasa-cargo-to-space-station/)
+
+<a name="lab-pfizer"></a>
+
+### 辉瑞 Pfizer（1919–1944）
+
+- **选择题：** 青霉素供不应求，为什么投资深罐发酵？
+- **验证指标：** 合格药品产量、每剂成本、污染率。
+- **刹车条件：** 若提高产量损害纯度或稳定性，不能规模化放行。
+- [实际历史决策](#decision-pfizer) · [人物资料](https://www.pfizer.com/about/history)
+
+<a name="lab-merck"></a>
+
+### 默沙东 Merck & Co.（2006–2014）
+
+- **选择题：** 新疫苗从预防特定感染出发，是否值得开展大规模研究？
+- **验证指标：** 疾病终点、有效性、安全性与接种覆盖。
+- **刹车条件：** 若临床获益或风险证据不足，不能把候选疫苗宣传为已证实。
+- [实际历史决策](#decision-merck) · [人物资料](https://www.merck.com/company-overview/history/)
+
+<a name="lab-roche"></a>
+
+### 罗氏 Roche（含Genentech）（1990–2009）
+
+- **选择题：** 把检测与生物药研发放在一个企业集团，有何意义？
+- **验证指标：** 符合条件患者识别率、临床获益及检测可及性。
+- **刹车条件：** 若标志物没有足够预测能力或检测过贵，需要调整策略。
+- [实际历史决策](#decision-roche) · [人物资料](https://www.roche.com/about/history)
+
+<a name="lab-novartis"></a>
+
+### 诺华 Novartis（1996–2017）
+
+- **选择题：** 发现某种癌细胞分子靶点后，怎样判断值不值得研发？
+- **验证指标：** 治疗响应、无进展生存期、严重不良反应。
+- **刹车条件：** 若肿瘤机制不能解释临床结果，不能只看实验室数据。
+- [实际历史决策](#decision-novartis) · [人物资料](https://www.novartis.com/uk-en/about/who-we-are/company-history)
+
+<a name="lab-lilly"></a>
+
+### 礼来 Eli Lilly（1923–1982）
+
+- **选择题：** 从动物来源胰岛素转向重组技术，为什么值得？
+- **验证指标：** 纯度、供应量、质量一致性与患者可负担性。
+- **刹车条件：** 若工艺改善没有稳定质量或可及性提升，应重新检视。
+- [实际历史决策](#decision-lilly) · [人物资料](https://investor.lilly.com/news-releases/news-release-details/lilly-celebrates-125-years)
+
+<a name="lab-illumina"></a>
+
+### 因美纳 Illumina（2007–2022）
+
+- **选择题：** 测序仪速度越来越快，怎样证明患者或科研机构获益？
+- **验证指标：** 每个合格基因组成本、覆盖度、准确率。
+- **刹车条件：** 若成本降低伴随错误增加或解释困难，不应以通量代替价值。
+- [实际历史决策](#decision-illumina) · [人物资料](https://www.ncbi.nlm.nih.gov/books/NBK11460/?report=reader)
+
+<a name="lab-crispr"></a>
+
+### CRISPR Therapeutics（2013–2023）
+
+- **选择题：** 基因编辑研究为何先攻克特定疾病而不是所有遗传病？
+- **验证指标：** 适应证的临床终点、安全性、长期跟踪与产能。
+- **刹车条件：** 若获益风险比未达到监管与临床要求，不能推广到其他疾病。
+- [实际历史决策](#decision-crispr) · [人物资料](https://www.xaptherapeutics.com/rodger-novak)
+
+<a name="lab-biontech"></a>
+
+### BioNTech（2008–2020）
+
+- **选择题：** 癌症 mRNA 研究路线能否快速改用于传染病疫苗？
+- **验证指标：** 从序列到候选产品的时间、临床证据及生产稳定性。
+- **刹车条件：** 若临床不能证实安全有效，技术平台的速度只是前期优势。
+- [实际历史决策](#decision-biontech) · [人物资料](https://www.biontech.com/int/en/home/about/history.html)
+
+<a name="lab-medtronic"></a>
+
+### 美敦力 Medtronic（1949–2016）
+
+- **选择题：** 起搏设备走向植入式和远程管理，需要优先验证什么？
+- **验证指标：** 故障率、感染风险、续航及患者生活质量。
+- **刹车条件：** 若设备可靠性与安全性不达标，任何便利性都不能替代它。
+- [实际历史决策](#decision-medtronic) · [人物资料](https://www.mnhs.org/mnopedia/search/index/group/medtronic)
+
+<a name="lab-thermofisher"></a>
+
+### 赛默飞 Thermo Fisher（2006–2021）
+
+- **选择题：** 科研设备企业并购后提供一站式产品，研究者真的更省事吗？
+- **验证指标：** 实验周转、结果重复性、耗材成本与替代选择。
+- **刹车条件：** 若供应锁定使科研重复性或成本变差，规模扩大不是充分优势。
+- [实际历史决策](#decision-thermofisher) · [人物资料](https://ir.thermofisher.com/investors/news-events/news/news-details/2006/Thermo-Electron-and-Fisher-Scientific-to-Combine-in-Industry-Transforming-Transaction-2006-5-8/default.aspx)
+
 ## 01 动力、电力与新能源
 
 <a name="decision-60-boulton-watt"></a>

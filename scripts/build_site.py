@@ -129,6 +129,8 @@ def build_data():
     for topic in civilization["deepTopics"]:
         for src in topic["figures"]:
             galleries.append(dict(title=topic["title"]+" · "+Path(src).stem,src=src,path=topic["path"].replace(".md",".html"),kind="商业文明深度专题",slug=""))
+    for g in civilization["atlas"]["figures"]:
+        galleries.append(dict(title=g["title"],src=g["src"],path=g["path"].replace(".md",".html"),kind="现代商业文明图谱",slug=""))
     datasets={key:dataset(p) for key,p in (
         ("industry","comparisons/data.csv"),("models","frameworks/data.csv"),
         ("pay","compensation/data.csv"),("career","compensation/career-metrics.csv"))}
@@ -215,7 +217,7 @@ def article(p,out,mdset,assetset):
     quick=""
     if re.fullmatch(r"\d{2,}-[\w-]+",slug) and p.parent.name in {"cases","products","culture","compensation"}:
         quick='<div class="quicklinks">'+''.join(f'<a{" aria-current=\"page\"" if p.parent.name==folder else ""} href="{base}{folder}/{slug}.html">{label}</a>' for folder,label in (("cases","企业故事"),("products","产品成长史"),("culture","员工文化"),("compensation","薪酬与晋升")))+f'<a href="{base}index.html#timeline/{slug}">时间轴</a></div>'
-    page=f'''<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{html.escape(title)} · 图解商业帝国</title><link rel="stylesheet" href="{base}assets/styles.css?v=civilization-deep-20261231"><script src="{base}assets/theme.js?v=civilization-deep-20261231"></script><script defer src="{base}assets/article.js?v=civilization-deep-20261231"></script></head><body>{nav(base)}<main class="article-shell"><div class="article-toolbar"><a href="{base}index.html#companies">← 返回企业图鉴</a><button id="mark-read" data-path="{html.escape(rel)}">标为已读</button><a href="{REPO}{rel}">原始 Markdown ↗</a></div>{quick}<div class="article-layout"><article class="prose">{body}</article>{toc_html}</div></main><footer class="footer">图解商业帝国 · 案例与公开证据 · <a href="{base}index.html">探索全书</a></footer><dialog id="image-dialog"><button aria-label="关闭放大图">关闭</button><img alt=""></dialog></body></html>'''
+    page=f'''<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{html.escape(title)} · 图解商业帝国</title><link rel="stylesheet" href="{base}assets/styles.css?v=civilization-atlas-20261231"><script src="{base}assets/theme.js?v=civilization-deep-20261231"></script><script defer src="{base}assets/article.js?v=civilization-deep-20261231"></script></head><body>{nav(base)}<main class="article-shell"><div class="article-toolbar"><a href="{base}index.html#companies">← 返回企业图鉴</a><button id="mark-read" data-path="{html.escape(rel)}">标为已读</button><a href="{REPO}{rel}">原始 Markdown ↗</a></div>{quick}<div class="article-layout"><article class="prose">{body}</article>{toc_html}</div></main><footer class="footer">图解商业帝国 · 案例与公开证据 · <a href="{base}index.html">探索全书</a></footer><dialog id="image-dialog"><button aria-label="关闭放大图">关闭</button><img alt=""></dialog></body></html>'''
     dest=out/Path(rel).with_suffix(".html")
     dest.parent.mkdir(parents=True,exist_ok=True);dest.write_text(page,encoding="utf-8")
     return rel

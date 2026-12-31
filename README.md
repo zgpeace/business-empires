@@ -25,6 +25,21 @@
 
 [全部图解专题](history/civilization/deep/README.md) · [17席最新文化与招聘证据](history/civilization/deep/employees.md)
 
+### 交互式现代商业文明图谱 · V3.1
+
+[打开交互图谱（可筛选企业、关系和练习）](https://zgpeace.github.io/business-empires/#atlas) · [图谱阅读指南](history/civilization/deep/README.md)
+
+| 看图 | 学到什么 |
+| --- | --- |
+| [生命科学分支图](history/civilization/deep/atlas-life.svg) | 抗感染、疫苗、测序、精准治疗与编辑各解决什么问题？ |
+| [晶体管到 AI 分支图](history/civilization/deep/atlas-digital.svg) | 计算、制造、网络、算法如何相互支持？ |
+| [AI 与手机产业生态](history/civilization/deep/atlas-ai-ecosystem.svg) · [医药生态](history/civilization/deep/atlas-medical-ecosystem.svg) · [实体产业生态](history/civilization/deep/atlas-physical-ecosystem.svg) | 公司分工、相互依赖，区分公开披露与示意关系。 |
+| [真实生活指标](history/civilization/deep/atlas-impact.svg) | 电力、饮水、互联网普及和免疫接种成果及缺口。 |
+
+![生命科学的四条技术路线](history/civilization/deep/atlas-life.svg)
+
+[十个长篇商业决策案例、50个 SMART 决策实验](history/civilization/deep/decisions.md) · [19条关系证据台账](history/civilization/deep/industry.md) · [影响力指标与小练习](history/civilization/deep/impact.md)。保留全部50席，不把技术发明归于单一企业，不凭示意推定供应合同。
+
 ## 选题覆盖审计：健康与其他基础能力
 
 **新版50席已正式启用。** 新增17席，覆盖抗生素、疫苗、癌症治疗、基因检测/编辑、医疗器械、科研工具、清洁水、冷链与新能源。原有完整案例保留在档案中。[选题审计与调整依据](history/civilization/coverage-audit.md) · [17个新增席位](history/civilization/new-companies.md) · [中美薪酬对照](history/civilization/new-compensation.md)。
@@ -1259,7 +1274,7 @@
 
 **代表产品与服务：** Herceptin、Ocrevus、Vabysmo、cobas诊断设备。
 
-**最近核实的经营节点：** 截至2026年9月九个月销售464.93亿瑞郎；药品362.12亿（77.9%），诊断102.81亿（22.1%）。 [来源](https://www.roche.com/investors/updates/inv-update-2026-10-22) · [经营资料](history/civilization/current-business.md#current-roche)
+**最近核实的经营节点：** 截至2026年9月十个月销售464.93亿瑞郎；药品362.12亿（77.9%），诊断102.81亿（22.1%）。 [来源](https://www.roche.com/investors/updates/inv-update-2026-10-22) · [经营资料](history/civilization/current-business.md#current-roche)
 
 [关键商业决策](history/civilization/deep/decisions.md#decision-roche) · [看企业图解](history/civilization/companies/roche.svg) · [完整故事](history/civilization/companies/roche.md) · [重量级产品](history/civilization/companies/roche-products.md) · [员工文化](history/civilization/companies/roche.md#culture) · [中美薪酬与晋升](history/civilization/companies/roche.md#pay)
 

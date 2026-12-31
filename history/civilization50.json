@@ -2937,5 +2937,1042 @@
       "decision": "history/civilization/deep/decisions.md#decision-thermofisher",
       "impact": "实验室可获得标准化工具、试剂和研究服务。"
     }
-  ]
+  ],
+  "atlas": {
+    "version": "3.1",
+    "figures": [
+      {
+        "id": "atlas-life",
+        "title": "生命科学：四条路线，而不是一条直线",
+        "desc": "防病、治病、读懂生命与改变细胞，各自发展又互相支持。",
+        "src": "history/civilization/deep/atlas-life.svg",
+        "path": "history/civilization/deep/technology.md"
+      },
+      {
+        "id": "atlas-digital",
+        "title": "数字文明：从晶体管到 AI",
+        "desc": "四种能力汇合：算得动、做得出、连得上、能学习。",
+        "src": "history/civilization/deep/atlas-digital.svg",
+        "path": "history/civilization/deep/technology.md"
+      },
+      {
+        "id": "atlas-ai-ecosystem",
+        "title": "AI 与手机：谁在为谁提供能力？",
+        "desc": "一条价值链中，设备、芯片、云与模型各有不同商业模式。",
+        "src": "history/civilization/deep/atlas-ai-ecosystem.svg",
+        "path": "history/civilization/deep/industry.md"
+      },
+      {
+        "id": "atlas-medical-ecosystem",
+        "title": "一款新药，为什么需要整个生态？",
+        "desc": "从实验到患者：科研工具、候选疗法、临床证据与分发缺一不可。",
+        "src": "history/civilization/deep/atlas-medical-ecosystem.svg",
+        "path": "history/civilization/deep/industry.md"
+      },
+      {
+        "id": "atlas-physical-ecosystem",
+        "title": "看不见的实体产业：出行、能源和早餐",
+        "desc": "真实生活离不开物质、动力、设备、物流和基础服务。",
+        "src": "history/civilization/deep/atlas-physical-ecosystem.svg",
+        "path": "history/civilization/deep/industry.md"
+      },
+      {
+        "id": "atlas-impact",
+        "title": "历史影响力：全球真实指标",
+        "desc": "电力、饮水、互联网和疫苗接种的成果与仍存在的缺口。",
+        "src": "history/civilization/deep/atlas-impact.svg",
+        "path": "history/civilization/deep/impact.md"
+      }
+    ],
+    "relations": [
+      {
+        "a": "trumpf",
+        "b": "92-asml",
+        "kind": "设备与光源",
+        "status": "已披露",
+        "year": "技术页面（2026查阅）",
+        "detail": "通快 EUV 驱动激光器与 ASML 光刻设备产业合作；并非所有激光用途均属该合作。",
+        "source": "https://www.trumpf.com/en_US/solutions/applications/euv-lithography/euv-drive-laser/"
+      },
+      {
+        "a": "93-tsmc",
+        "b": "51-nvidia",
+        "kind": "晶圆制造",
+        "status": "已披露",
+        "year": "2025",
+        "detail": "英伟达官方宣布与台积电等伙伴制造美国 AI 芯片及超算；不能由此推定全部 GPU 的供货。",
+        "source": "https://blogs.nvidia.com/blog/nvidia-manufacture-american-made-ai-supercomputers-us/"
+      },
+      {
+        "a": "93-tsmc",
+        "b": "03-apple",
+        "kind": "芯片制造",
+        "status": "已披露",
+        "year": "2025",
+        "detail": "苹果宣布美国硅供应链计划，列出台积电亚利桑那工厂；规划不等于实际出货。",
+        "source": "https://www.apple.com/newsroom/2025/08/apple-increases-us-commitment-to-600-billion-usd-announces-ambitious-program/"
+      },
+      {
+        "a": "102-arm",
+        "b": "94-samsung",
+        "kind": "研发合作",
+        "status": "已披露",
+        "year": "2024",
+        "detail": "三星研究院与 Arm 研究下一代通信软件。只证实所述合作，不代表三星所有芯片使用 Arm。",
+        "source": "https://news.samsung.com/global/samsung-collaborates-with-arm-to-drive-research-in-software-for-next-generation-communication-technologies"
+      },
+      {
+        "a": "51-nvidia",
+        "b": "01-amazon",
+        "kind": "云计算",
+        "status": "已披露",
+        "year": "产品页面（2026查阅）",
+        "detail": "AWS 提供采用英伟达 GPU 的 EC2 实例；同时也有其他类型计算实例。",
+        "source": "https://aws.amazon.com/nvidia/"
+      },
+      {
+        "a": "10-microsoft",
+        "b": "52-openai",
+        "kind": "云与模型合作",
+        "status": "已披露",
+        "year": "2026-04-27",
+        "detail": "微软与 OpenAI 公布合作新阶段；具体权利、期限及排他性应以该日期文件为准。",
+        "source": "https://blogs.microsoft.com/blog/2026/04/27/the-next-phase-of-the-microsoft-openai-partnership/"
+      },
+      {
+        "a": "01-amazon",
+        "b": "52-openai",
+        "kind": "算力合作",
+        "status": "已披露",
+        "year": "2025",
+        "detail": "双方宣布多年战略合作，使 OpenAI 可使用 AWS 基础设施；宣布不等于全部承诺已兑现。",
+        "source": "https://openai.com/index/aws-and-openai-partnership/"
+      },
+      {
+        "a": "126-catl",
+        "b": "59-ford",
+        "kind": "动力电池",
+        "status": "已披露",
+        "year": "2022",
+        "detail": "双方公告全球战略合作及磷酸铁锂电池安排；项目实施状态须另查。",
+        "source": "https://www.catl.com/en/news/968.html"
+      },
+      {
+        "a": "carrier",
+        "b": "84-maersk",
+        "kind": "冷藏运输",
+        "status": "已披露",
+        "year": "历史公告",
+        "detail": "马士基宣布投资开利自然制冷剂集装箱机组；非所有船队及航线都使用同一设备。",
+        "source": "https://www.carrier.com/carrier/en/worldwide/news/news-article/maersk-invests-in-carriers-natural-refrigerant-container-units.html"
+      },
+      {
+        "a": "illumina",
+        "b": "roche",
+        "kind": "肿瘤测序",
+        "status": "已披露",
+        "year": "2020-01-13",
+        "detail": "罗氏与 Illumina 公布合作扩大肿瘤临床基因检测可及性；不等于所有罗氏检测均由其提供。",
+        "source": "https://www.roche.com/media/releases/med-cor-2020-01-13"
+      },
+      {
+        "a": "thermofisher",
+        "b": "biontech",
+        "kind": "生产服务",
+        "status": "已披露",
+        "year": "2019",
+        "detail": "赛默飞公布为 BioNTech mRNA 候选疫苗生产提供支持，是该公告的范围。",
+        "source": "https://www.prnewswire.com/news-releases/thermo-fisher-scientific-to-support-mrna-based-vaccine-candidate-production-for-biontech-300801628.html"
+      },
+      {
+        "a": "137-visa",
+        "b": "78-jpmorgan",
+        "kind": "支付处理",
+        "status": "已披露",
+        "year": "合作页面（2026查阅）",
+        "detail": "摩根大通合作伙伴页面介绍 Visa 支付处理集成；支付网络并非唯一。",
+        "source": "https://partners.jpmorgan.com/visa.html"
+      },
+      {
+        "a": "biontech",
+        "b": "pfizer",
+        "kind": "疫苗共同研发",
+        "status": "已披露",
+        "year": "2020-03-17",
+        "detail": "双方宣布共同开发潜在新冠疫苗；不能把所有公共卫生成果归于它们。",
+        "source": "https://www.pfizer.com/news/press-release/press-release-detail/pfizer-and-biontech-co-develop-potential-covid-19-vaccine"
+      },
+      {
+        "a": "92-asml",
+        "b": "93-tsmc",
+        "kind": "设备→制造",
+        "status": "能力依赖",
+        "year": "产业示意",
+        "detail": "先进芯片需要光刻能力，设备型号与采购量依照晶圆厂披露；此处不据以确认订单。",
+        "source": "https://www.asml.com/en/en/products/euv-lithography-systems"
+      },
+      {
+        "a": "70-basf",
+        "b": "126-catl",
+        "kind": "化工→电池材料",
+        "status": "能力依赖",
+        "year": "产业示意",
+        "detail": "动力电池制造需要正负极、电解液等材料，不能从能力分工推定这两家公司交易。",
+        "source": "https://www.basf.com/global/en/investors/basf-at-a-glance/key-financial-data"
+      },
+      {
+        "a": "82-john-deere",
+        "b": "carrier",
+        "kind": "农业→保鲜",
+        "status": "能力依赖",
+        "year": "产业示意",
+        "detail": "农业生产与食物冷藏从功能上互补；未据此确认双方合作。",
+        "source": "https://www.sec.gov/Archives/edgar/data/1783180/000178318026000035/a99-q32026earningsexhibit.htm"
+      },
+      {
+        "a": "longi",
+        "b": "62-siemens",
+        "kind": "发电→控制",
+        "status": "能力依赖",
+        "year": "产业示意",
+        "detail": "光伏发电需要电力系统与控制能力；不表示这两家公司存在直接供应合同。",
+        "source": "https://static.longi.com/LON_Gi_Third_Quarter_Report_2026_7a5c048af1.pdf#page=2"
+      },
+      {
+        "a": "corning",
+        "b": "115-cisco",
+        "kind": "传输→路由",
+        "status": "能力依赖",
+        "year": "产业示意",
+        "detail": "光纤传输和网络路由承担不同层级的职责；不确认二者直接供货。",
+        "source": "https://investor.corning.com/news-and-events/news/news-details/2026/Corning-Delivers-Outstanding-Third-Quarter-Results1/default.aspx"
+      },
+      {
+        "a": "58-general-electric",
+        "b": "73-boeing",
+        "kind": "航空发动机",
+        "status": "已披露",
+        "year": "产品页面（2026查阅）",
+        "detail": "现 GE Aerospace 的 GE9X 为波音 777X 设计。历史 GE 与现主体须区分。",
+        "source": "https://www.geaerospace.com/commercial/aircraft-engines/ge9x"
+      }
+    ],
+    "decisionLab": [
+      {
+        "slug": "60-boulton-watt",
+        "name": "博尔顿与瓦特",
+        "group": "01 动力、电力与新能源",
+        "period": "1775",
+        "question": "如果蒸汽机比旧机器省煤，但售价昂贵，怎样收费才能说服矿主？",
+        "choice": "瓦特的冷凝改进与博尔顿的工厂、资本及售后结合，按节煤效果收费是早期商业化路径之一。",
+        "risk": "专利争议、煤炭污染和工人安全，不能只看节煤。",
+        "metric": "每抽升同量水消耗的煤与全寿命成本",
+        "stop": "若实际省下的煤费抵不过安装维护，应重新设计或改合同。",
+        "source": "https://collection.sciencemuseumgroup.org.uk/people/ap24713/boulton-matthew",
+        "path": "history/civilization/deep/decisions.md#decision-60-boulton-watt"
+      },
+      {
+        "slug": "56-standard-oil",
+        "name": "标准石油",
+        "group": "01 动力、电力与新能源",
+        "period": "1870–1911",
+        "question": "炼油成本低是否足以证明收购竞争对手有益？",
+        "choice": "洛克菲勒选择精炼和运输整合，降低成本并增强渠道控制。",
+        "risk": "市场集中与排他行为引发反垄断，1911年拆分。",
+        "metric": "单位炼油成本、零售价、市场集中与竞争者进入",
+        "stop": "若成本下降却依赖排他安排，不能仅凭低成本称成功。",
+        "source": "https://rockarch.org/resources/about-the-rockefellers/john-d-rockefeller-sr/",
+        "path": "history/civilization/deep/decisions.md#decision-56-standard-oil"
+      },
+      {
+        "slug": "58-general-electric",
+        "name": "通用电气 GE",
+        "group": "01 动力、电力与新能源",
+        "period": "1892",
+        "question": "卖单台电机还是兼卖发电和配电系统？",
+        "choice": "两家电气业务合并形成GE，发电、配电、设备协同。",
+        "risk": "庞大多元集团的管理复杂；现代GE已拆成独立主体。",
+        "metric": "系统可用率、每千瓦时成本、装机客户数量",
+        "stop": "若一体化增加故障或锁定成本，应考虑开放标准。",
+        "source": "https://www.ge.com/history-ge",
+        "path": "history/civilization/deep/decisions.md#decision-58-general-electric"
+      },
+      {
+        "slug": "69-westinghouse",
+        "name": "西屋电气 / 西屋技术传承",
+        "group": "01 动力、电力与新能源",
+        "period": "1886–1896",
+        "question": "交流电传输和直流方案，怎样公平比较？",
+        "choice": "西屋组织交流设备与工程，采用多方技术，推动输配电实践。",
+        "risk": "高压系统要有可靠绝缘、安全规范；交流与直流均有不同现代应用。",
+        "metric": "同距离、同功率下损耗及变压设备成本",
+        "stop": "若短距离或特殊应用下直流更合适，不能作全场景结论。",
+        "source": "https://westinghousenuclear.com/about/history",
+        "path": "history/civilization/deep/decisions.md#decision-69-westinghouse"
+      },
+      {
+        "slug": "126-catl",
+        "name": "宁德时代",
+        "group": "01 动力、电力与新能源",
+        "period": "2011–2023",
+        "question": "为何电池企业先做车用电池而非整车品牌？",
+        "choice": "曾毓群等把消费锂电制造经验延伸到汽车；2019年CTP、2022年麒麟电池、2023年神行展示系统结构与材料路线。",
+        "risk": "动力电池安全、热管理、寿命和回收需验证，发布续航不是所有车辆实测。",
+        "metric": "每千瓦时电池成本、循环性能、客户数",
+        "stop": "若扩产后质量事件增加或客户过度集中，放慢扩产。",
+        "source": "https://www.catl.com/en/uploads/1/file/public/202505/20250512071033_9of2dqw816.pdf#page=174",
+        "path": "history/civilization/deep/decisions.md#decision-126-catl"
+      },
+      {
+        "slug": "longi",
+        "name": "隆基绿能 LONGi",
+        "group": "01 动力、电力与新能源",
+        "period": "2000–2024",
+        "question": "单晶硅更贵时，还要押注技术升级吗？",
+        "choice": "逐步扩大单晶硅片，利用成本、良率和效率迭代扩展到电池和组件；2024发布Hi-MO X10。",
+        "risk": "技术领先不保证利润，2026第三季度公司仍亏损，竞争和产能周期重要。",
+        "metric": "每瓦组件成本、效率、衰减与实际发电",
+        "stop": "若效率提高不能抵消成本或使用条件限制，重新比较方案。",
+        "source": "https://www.longi.com/en/development/",
+        "path": "history/civilization/deep/decisions.md#decision-longi"
+      },
+      {
+        "slug": "80-arkwright",
+        "name": "阿克莱特纺纱工厂",
+        "group": "02 制造、材料与公共基础设施",
+        "period": "1771",
+        "question": "机械纺纱比手工快，工厂怎样组织才能增产？",
+        "choice": "克罗姆福德工厂将纺纱组织为连续、可重复的工厂生产。",
+        "risk": "专利与劳动条件争议，效率的社会代价不能忽略。",
+        "metric": "每工时合格纱线产量与工伤风险",
+        "stop": "若提高产量以不安全工时为代价，经营评价需扣除社会成本。",
+        "source": "https://www.derwentvalleymills.org/discover/derwent-valley-mills-history/derwent-valley-mills-key-figures/key-figures-richard-arkwright-1732-92/",
+        "path": "history/civilization/deep/decisions.md#decision-80-arkwright"
+      },
+      {
+        "slug": "64-us-steel",
+        "name": "卡内基钢铁／美国钢铁",
+        "group": "02 制造、材料与公共基础设施",
+        "period": "1901",
+        "question": "把矿、钢厂与铁路整合，真的比采购便宜吗？",
+        "choice": "摩根等组织收购、合并卡内基钢铁等公司，形成美国钢铁。",
+        "risk": "规模经济伴随周期、集中度与劳资冲突。",
+        "metric": "每吨钢成本、产能利用率、运输时间",
+        "stop": "若需求下行时固定资产闲置导致成本上升，应保留外部采购弹性。",
+        "source": "https://www.ussteel.com/about-us/history",
+        "path": "history/civilization/deep/decisions.md#decision-64-us-steel"
+      },
+      {
+        "slug": "70-basf",
+        "name": "巴斯夫",
+        "group": "02 制造、材料与公共基础设施",
+        "period": "1865–1913",
+        "question": "化工厂为何让不同流程共用原料和副产品？",
+        "choice": "恩格尔霍恩与化学家建立产业链；哈伯的实验室研究与博施团队工程化使1913年合成氨工厂投产。",
+        "risk": "高压设备、能源、污染治理与战争用途均需纳入评价。",
+        "metric": "单位产品能源、材料利用率与污染排放",
+        "stop": "若单点故障扩大到整厂或污染增加，需重新设计系统。",
+        "source": "https://www.basf.com/global/en/who-we-are/history/chronology/1865-1901/1865",
+        "path": "history/civilization/deep/decisions.md#decision-70-basf"
+      },
+      {
+        "slug": "82-john-deere",
+        "name": "约翰迪尔",
+        "group": "02 制造、材料与公共基础设施",
+        "period": "1837",
+        "question": "农夫为什么愿意花钱买新式犁？",
+        "choice": "迪尔针对当地土壤制作抛光钢犁，继而规模制造。",
+        "risk": "机器投入、维护和农户现金流限制可及性。",
+        "metric": "每亩工时、粘土耕作效率、维护成本",
+        "stop": "若不同土质没有收益，产品不宜用一套方案销售所有用户。",
+        "source": "https://www.deere.com/en-us/our-company/explore-john-deere/history-heritage",
+        "path": "history/civilization/deep/decisions.md#decision-82-john-deere"
+      },
+      {
+        "slug": "59-ford",
+        "name": "福特",
+        "group": "02 制造、材料与公共基础设施",
+        "period": "1908–1913",
+        "question": "追求单一型号还是满足更多消费者偏好？",
+        "choice": "Model T与移动装配线结合，分工和批量制造推动降本。",
+        "risk": "重复劳动、工人流失、车型选择受限；产量不是唯一指标。",
+        "metric": "每车装配工时、缺陷率、车型需求",
+        "stop": "若需求变化后高度固定的产线损害销量，需要柔性制造。",
+        "source": "https://www.thehenryford.org/collections/explore/sets/detail/henry-fords-first-car",
+        "path": "history/civilization/deep/decisions.md#decision-59-ford"
+      },
+      {
+        "slug": "carrier",
+        "name": "开利 Carrier",
+        "group": "02 制造、材料与公共基础设施",
+        "period": "1902–1922",
+        "question": "先解决印刷湿度，为什么能走到建筑空调？",
+        "choice": "Carrier在Buffalo Forge解决印刷厂湿度，1915与工程师组建公司，1922离心式冷水机扩大冷却应用。",
+        "risk": "能耗、制冷剂排放及维护成本不能忽视。",
+        "metric": "温湿度控制稳定度、用电量、全周期费用",
+        "stop": "若设备仅降温却未解决湿度或能耗问题，价值不成立。",
+        "source": "https://www.carrier.com/carrieruniversity/en/us/about-carrier/willis-carrier/",
+        "path": "history/civilization/deep/decisions.md#decision-carrier"
+      },
+      {
+        "slug": "veolia",
+        "name": "威立雅 Veolia",
+        "group": "02 制造、材料与公共基础设施",
+        "period": "1853–2022",
+        "question": "水厂为何需要长期服务，而不只是卖一个净水装置？",
+        "choice": "法国特许供水企业获里昂合同，随后扩展供水、废弃物和能源服务，2022结合Suez相关业务。",
+        "risk": "自然垄断下的价格、服务质量、污染和公共监督必须并重。",
+        "metric": "水质达标率、漏损率、停供时间及价格",
+        "stop": "若水价上涨排除低收入家庭，必须重新评估合同及普惠目标。",
+        "source": "https://www.veolia.com/sites/g/files/dvc4206/files/imported-documents/2016/11/2015_Registration_Document_20160405_0.pdf#page=12",
+        "path": "history/civilization/deep/decisions.md#decision-veolia"
+      },
+      {
+        "slug": "62-siemens",
+        "name": "西门子",
+        "group": "02 制造、材料与公共基础设施",
+        "period": "1847",
+        "question": "为什么电气设备企业要进入工业控制软件？",
+        "choice": "从电报制造扩展到发电、铁路信号和自动化。",
+        "risk": "工控系统要满足长期维护、可靠性与安全，不是只看功能数量。",
+        "metric": "故障停机时间、能耗、客户集成成本",
+        "stop": "若封闭系统导致升级困难或风险转移给客户，需验证开放兼容。",
+        "source": "https://www.siemens.com/en-us/company/history-heritage/personalities/",
+        "path": "history/civilization/deep/decisions.md#decision-62-siemens"
+      },
+      {
+        "slug": "84-maersk",
+        "name": "马士基",
+        "group": "02 制造、材料与公共基础设施",
+        "period": "1904及以后",
+        "question": "货物装箱标准化对船公司有什么用？",
+        "choice": "几代经营者参与标准化集装箱运输、港口与物流服务扩展。",
+        "risk": "全球贸易波动、航运排放、港口瓶颈限制效率。",
+        "metric": "港口周转时间、每箱运输成本、准点率",
+        "stop": "若大船节约的成本被港口拥堵和空箱抵消，不能只比较单航段。",
+        "source": "https://www.maersk.com/about/our-history/explore-our-history",
+        "path": "history/civilization/deep/decisions.md#decision-84-maersk"
+      },
+      {
+        "slug": "73-boeing",
+        "name": "波音",
+        "group": "02 制造、材料与公共基础设施",
+        "period": "1950年代",
+        "question": "从军用航空经验跨到民航大客机，何时值得投入？",
+        "choice": "707将喷气式飞行商业化，之后航空与供应商、维修体系共同扩大。",
+        "risk": "飞行安全、质量与监管高于速度和交付目标。",
+        "metric": "每座公里成本、安全与交付可靠性",
+        "stop": "若适航验证或质量体系无法满足要求，必须先停止交付并修正。",
+        "source": "https://www.boeing.com/content/dam/boeing/boeingdotcom/history-biography/pdf/william-e-boeing-biography.pdf",
+        "path": "history/civilization/deep/decisions.md#decision-73-boeing"
+      },
+      {
+        "slug": "195-hughes",
+        "name": "休斯飞机／休斯研究实验室",
+        "group": "03 激光、光纤与精密制造",
+        "period": "1960",
+        "question": "激光刚做出来时用途不明，是否值得继续研究？",
+        "choice": "梅曼使用红宝石实现可工作的激光器。",
+        "risk": "激光发明与后续产业化不是同一家企业独力完成。",
+        "metric": "输出稳定性、效率、可控波长与可复现性",
+        "stop": "若实验效果无法重复，先解决基础可靠性而非作商业承诺。",
+        "source": "https://www.hrl.com/about/laser",
+        "path": "history/civilization/deep/decisions.md#decision-195-hughes"
+      },
+      {
+        "slug": "corning",
+        "name": "康宁 Corning",
+        "group": "03 激光、光纤与精密制造",
+        "period": "1970",
+        "question": "昂贵的光纤怎样证明比铜线更有价值？",
+        "choice": "研究团队降低光纤损耗，支持通信光纤商品化。",
+        "risk": "光纤不是网络全体，仍需放大、收发设备、协议和运营。",
+        "metric": "每公里衰减、带宽、维护和安装成本",
+        "stop": "若短距离场景铜线更便宜且够用，不必强行全部换光纤。",
+        "source": "https://libguides.cmog.org/corning_incorporated/houghton",
+        "path": "history/civilization/deep/decisions.md#decision-corning"
+      },
+      {
+        "slug": "trumpf",
+        "name": "通快 TRUMPF",
+        "group": "03 激光、光纤与精密制造",
+        "period": "1985以后",
+        "question": "做机床还是做更难的激光源？",
+        "choice": "推出自研CO₂激光，并参与高功率激光及EUV光源产业链。",
+        "risk": "激光器参数不是整机良率，维修、光学与系统集成同样重要。",
+        "metric": "加工精度、产量、停机时间与合格率",
+        "stop": "若实验室功率无法在工厂长期稳定运行，不能贸然交付量产。",
+        "source": "https://www.trumpf.com/en_US/company/history/1923-1933/",
+        "path": "history/civilization/deep/decisions.md#decision-trumpf"
+      },
+      {
+        "slug": "92-asml",
+        "name": "阿斯麦 ASML",
+        "group": "03 激光、光纤与精密制造",
+        "period": "1984以后",
+        "question": "光刻设备昂贵且研发漫长，何时应该坚持？",
+        "choice": "和晶圆厂、光源、光学等合作，形成可用于先进工艺的光刻系统。",
+        "risk": "高成本、供应链集中、出口限制，设备也不是完整晶圆厂。",
+        "metric": "套刻精度、吞吐量、设备可用率和客户良率",
+        "stop": "若关键模块多年无法达成预设技术里程碑，应调整路线。",
+        "source": "https://www.asml.com/en/company/stories/2024/asml-founding-story",
+        "path": "history/civilization/deep/decisions.md#decision-92-asml"
+      },
+      {
+        "slug": "57-bell-system",
+        "name": "贝尔电话体系／贝尔实验室",
+        "group": "04 电脑与集成电路",
+        "period": "1947",
+        "question": "贝尔实验室为什么支持尚未立即赚钱的晶体管研究？",
+        "choice": "系统化研究环境让贝尔实验室团队验证晶体管，开启许多新技术路径。",
+        "risk": "基础研究回报周期长；组织边界与发明者必须区分。",
+        "metric": "实验结果可重复、可靠度、体积和耗电改进",
+        "stop": "若实验仅孤立成功而稳定性不足，要保留其他研究路径。",
+        "source": "https://about.att.com/innovation/intellectualproperty/ip_brands/ip_history.html",
+        "path": "history/civilization/deep/decisions.md#decision-57-bell-system"
+      },
+      {
+        "slug": "95-texas-instruments",
+        "name": "德州仪器 TI",
+        "group": "04 电脑与集成电路",
+        "period": "1958",
+        "question": "把元件做成集成电路，怎样证明批量生产可行？",
+        "choice": "基尔比展示集成电路，减少复杂连接；其他路线也同时发展。",
+        "risk": "原型不等于量产，可靠性和工艺是下一关。",
+        "metric": "每片合格芯片成本、良率和功能密度",
+        "stop": "若集成成本高到客户不采用，需要改进工艺和功耗。",
+        "source": "https://www.tshaonline.org/handbook/entries/texas-instruments",
+        "path": "history/civilization/deep/decisions.md#decision-95-texas-instruments"
+      },
+      {
+        "slug": "96-fairchild",
+        "name": "仙童半导体",
+        "group": "04 电脑与集成电路",
+        "period": "1957–1959",
+        "question": "平面工艺是否比手工连接元件更适合量产？",
+        "choice": "八位团队成员创业，平面工艺和单片电路思路让重复制造更可行。",
+        "risk": "技术人员流动、股权与知识扩散也改变竞争格局。",
+        "metric": "晶圆良率、重复制造精度、缺陷密度",
+        "stop": "若实验室样品不能在多个批次重复，需要先解决工艺一致性。",
+        "source": "https://computerhistory.org/stories/spinoff-fairchild/",
+        "path": "history/civilization/deep/decisions.md#decision-96-fairchild"
+      },
+      {
+        "slug": "66-ibm",
+        "name": "IBM",
+        "group": "04 电脑与集成电路",
+        "period": "1964",
+        "question": "让所有电脑共享一个架构，旧软件迁移值得吗？",
+        "choice": "System/360统一系列架构，减少企业更新电脑时重复改写程序。",
+        "risk": "统一平台研发投入巨大，标准也可能形成锁定。",
+        "metric": "兼容应用数、客户迁移成本及系统销售",
+        "stop": "若兼容承诺不达标、客户迁移困难，需要延长过渡。",
+        "source": "https://www.ibm.com/history/ctr-and-ibm",
+        "path": "history/civilization/deep/decisions.md#decision-66-ibm"
+      },
+      {
+        "slug": "08-intel",
+        "name": "英特尔",
+        "group": "04 电脑与集成电路",
+        "period": "1971及1980年代",
+        "question": "内存业务竞争激烈，要不要把资源转向处理器？",
+        "choice": "4004等处理器拓展计算用途，后退出部分记忆体市场，聚焦处理器。",
+        "risk": "架构和制造领先都可能失去，需要持续适应竞争。",
+        "metric": "各业务毛利、客户需求、研发回报的趋势",
+        "stop": "若处理器需求没有增长且替代路线更好，转型也可能失败。",
+        "source": "https://www.intel.com/content/www/us/en/history/virtual-vault/articles/intels-founding.html",
+        "path": "history/civilization/deep/decisions.md#decision-08-intel"
+      },
+      {
+        "slug": "102-arm",
+        "name": "Arm",
+        "group": "04 电脑与集成电路",
+        "period": "1990",
+        "question": "卖芯片还是卖芯片设计授权？",
+        "choice": "ARM通过授权及生态扩展，使不同设计者制造兼容芯片。",
+        "risk": "授权依赖客户和标准生态；低功耗不代表每个场景性能最佳。",
+        "metric": "授权客户覆盖、许可与版税收入、每代能效",
+        "stop": "若合作伙伴不愿采用或授权限制生态，需调整模式。",
+        "source": "https://newsroom.arm.com/blog/arm-official-history",
+        "path": "history/civilization/deep/decisions.md#decision-102-arm"
+      },
+      {
+        "slug": "93-tsmc",
+        "name": "台积电 TSMC",
+        "group": "04 电脑与集成电路",
+        "period": "1987",
+        "question": "不设计自有芯片，只帮客户制造，怎么建立信任？",
+        "choice": "张忠谋建立专注制造的商业模式，使设计公司可少承担建厂成本。",
+        "risk": "先进厂巨额资本、供电供水、地缘与良率风险。",
+        "metric": "客户留存、交付良率、产能和技术节点",
+        "stop": "若与客户竞争或泄露设计，代工独立性的价值遭破坏。",
+        "source": "https://computerhistory.org/profile/morris-chang-honorary-council/",
+        "path": "history/civilization/deep/decisions.md#decision-93-tsmc"
+      },
+      {
+        "slug": "94-samsung",
+        "name": "三星电子",
+        "group": "04 电脑与集成电路",
+        "period": "1980年代",
+        "question": "内存价格大跌时为何仍有人投资新工艺？",
+        "choice": "集团逐步进入半导体和显示制造，形成部件与终端多业务组合。",
+        "risk": "存储器价格强周期，成品部门和部件客户潜在冲突。",
+        "metric": "每比特成本、良率、资本开支与现金流",
+        "stop": "若现金不足或工艺不能降成本，逆周期扩产风险过高。",
+        "source": "https://news.samsung.com/global/the-history-of-samsung-electronics-1-paving-a-new-path-19681970",
+        "path": "history/civilization/deep/decisions.md#decision-94-samsung"
+      },
+      {
+        "slug": "03-apple",
+        "name": "苹果",
+        "group": "04 电脑与集成电路",
+        "period": "1977–2007",
+        "question": "为什么把手机、软件与应用商店设计成整体？",
+        "choice": "团队从Apple II发展到硬件、软件及服务的整合；iPhone把计算和通信带入口袋。",
+        "risk": "封闭生态可能提高转换成本，供应链与平台治理需透明。",
+        "metric": "活跃用户、应用可用性、留存及开发者成本",
+        "stop": "若整合造成不公平限制、维修困难或用户成本过高，要重新平衡。",
+        "source": "https://news.stanford.edu/stories/2005/06/youve-got-find-love-jobs-says",
+        "path": "history/civilization/deep/decisions.md#decision-03-apple"
+      },
+      {
+        "slug": "10-microsoft",
+        "name": "微软",
+        "group": "04 电脑与集成电路",
+        "period": "1975–1980年代",
+        "question": "卖软件许可还是做平台生态，谁会愿意加入？",
+        "choice": "从BASIC到MS-DOS、Windows发展软件和开发者生态。",
+        "risk": "平台权力、兼容、隐私、安全与竞争规则要共同约束。",
+        "metric": "可运行软件数、客户续用、系统兼容成本",
+        "stop": "若开发者收益下降或锁定风险升高，生态不一定健康。",
+        "source": "https://news.microsoft.com/about/",
+        "path": "history/civilization/deep/decisions.md#decision-10-microsoft"
+      },
+      {
+        "slug": "115-cisco",
+        "name": "思科",
+        "group": "05 互联网、通信与数字交易",
+        "period": "1984",
+        "question": "局域网之间不能互通，是否该先做路由设备？",
+        "choice": "从多协议网络设备切入企业互联和路由器市场。",
+        "risk": "标准开放与产品差异化要平衡；安全、拥塞、升级同样重要。",
+        "metric": "可互连协议数、吞吐、延迟与网络可用率",
+        "stop": "若互操作性差，速度再高也不能解决联网问题。",
+        "source": "https://heritage.cisco.com/1984_roots/",
+        "path": "history/civilization/deep/decisions.md#decision-115-cisco"
+      },
+      {
+        "slug": "113-huawei",
+        "name": "华为",
+        "group": "05 互联网、通信与数字交易",
+        "period": "1987以后",
+        "question": "从销售交换机到持续投入研发通信标准，如何验证？",
+        "choice": "逐步积累自有研发、工程和网络部署能力。",
+        "risk": "大规模研发与跨国供应链受竞争、政策、合规和技术限制。",
+        "metric": "网络吞吐、覆盖、专利参与及客户维护成本",
+        "stop": "若专利无法转化为合规可用产品，不宜等同市场成功。",
+        "source": "https://www.huawei.com/en/executives/board-of-directors/ren-zhengfei",
+        "path": "history/civilization/deep/decisions.md#decision-113-huawei"
+      },
+      {
+        "slug": "02-google",
+        "name": "谷歌",
+        "group": "05 互联网、通信与数字交易",
+        "period": "1998–2017",
+        "question": "搜索引擎为什么可免费，怎样不损害结果质量？",
+        "choice": "搜索服务规模化，再投入基础研究；2017 Transformer论文提供新模型架构。",
+        "risk": "广告模式、隐私、排序偏差及AI可靠性需要独立检验。",
+        "metric": "查询成功率、重复使用、广告相关性与负载",
+        "stop": "若广告挤占有用结果或误导用户，收入增加不代表更好。",
+        "source": "https://about.google/company-info/our-story/",
+        "path": "history/civilization/deep/decisions.md#decision-02-google"
+      },
+      {
+        "slug": "01-amazon",
+        "name": "亚马逊／AWS",
+        "group": "05 互联网、通信与数字交易",
+        "period": "1995–2006",
+        "question": "电商自用的基础设施要不要对外出租？",
+        "choice": "S3把存储商品化，EC2随后提供弹性计算；云成为独立经营业务。",
+        "risk": "停机、安全、供应商锁定和客户成本需量化。",
+        "metric": "单位资源成本、客户使用量、服务可用率",
+        "stop": "若出租挤压电商核心业务或客户不愿迁移，应缩小范围。",
+        "source": "https://www.aboutamazon.com/news/company-news/amazons-original-1997-letter-to-shareholders",
+        "path": "history/civilization/deep/decisions.md#decision-01-amazon"
+      },
+      {
+        "slug": "05-tencent",
+        "name": "腾讯",
+        "group": "05 互联网、通信与数字交易",
+        "period": "1999–2011",
+        "question": "社交工具为什么扩展到游戏、内容和支付？",
+        "choice": "QQ发展社交关系链，张小龙等团队推出微信并发展支付、小程序；游戏同样是重要收入来源。",
+        "risk": "内容治理、隐私、未成年人保护及平台竞争需要约束。",
+        "metric": "留存、付费转化、游戏收入与未成年人保护",
+        "stop": "若赚取收入的功能损害用户信任或安全，就需调整。",
+        "source": "https://www.tencent.com/en-us/articles/80153.html",
+        "path": "history/civilization/deep/decisions.md#decision-05-tencent"
+      },
+      {
+        "slug": "137-visa",
+        "name": "Visa",
+        "group": "05 互联网、通信与数字交易",
+        "period": "1958及以后",
+        "question": "纸质签单变成电子支付，网络如何吸引双方？",
+        "choice": "Visa网络标准化商户、发卡行、收单行间交易信息交换。",
+        "risk": "欺诈、争议、网络费用与可及性不能只看交易量。",
+        "metric": "接受商户数、交易成功率、欺诈损失和费用",
+        "stop": "若商户成本或欺诈风险过高，网络规模不能独立证明好处。",
+        "source": "https://www.deewhock.com/biography",
+        "path": "history/civilization/deep/decisions.md#decision-137-visa"
+      },
+      {
+        "slug": "78-jpmorgan",
+        "name": "摩根大通",
+        "group": "05 互联网、通信与数字交易",
+        "period": "1799–2008",
+        "question": "银行扩大业务时，怎样控制金融风险？",
+        "choice": "多个银行及金融公司合并形成集团，大型资本项目、贷款、结算与风险管理协同。",
+        "risk": "金融杠杆、利益冲突、流动性与集中度需受监管。",
+        "metric": "资本充足、流动性、不良率与客户服务效果",
+        "stop": "若扩张依赖过度杠杆或风险集中，应收缩敞口。",
+        "source": "https://www.jpmorganchase.com/about/our-history",
+        "path": "history/civilization/deep/decisions.md#decision-78-jpmorgan"
+      },
+      {
+        "slug": "51-nvidia",
+        "name": "英伟达 NVIDIA",
+        "group": "06 AI与前沿工程",
+        "period": "1999–2006",
+        "question": "为什么图形芯片企业花钱做编程平台？",
+        "choice": "2006 CUDA将GPU可编程能力拓展到科学和后续AI计算。",
+        "risk": "研发生态投入、能耗、硬件周期和客户集中影响回报。",
+        "metric": "可运行计算任务数、开发者采用、每任务成本",
+        "stop": "若通用 GPU 缺少适用算法或客户，生态投资需要重新验证。",
+        "source": "https://www.nvidia.com/en-us/about-nvidia/corporate-timeline/",
+        "path": "history/civilization/deep/decisions.md#decision-51-nvidia"
+      },
+      {
+        "slug": "52-openai",
+        "name": "OpenAI",
+        "group": "06 AI与前沿工程",
+        "period": "2015–2022",
+        "question": "模型研究如何变成普通人用得起的产品？",
+        "choice": "2022 ChatGPT把模型交互产品化，通过训练、反馈及部署迭代。",
+        "risk": "生成错误、安全、隐私、成本和组织治理必须持续验证。",
+        "metric": "用户完成任务成功率、错误率、单任务推理成本",
+        "stop": "若可靠性、安全或成本无法达标，不能只看用户增长。",
+        "source": "https://openai.com/index/introducing-openai/",
+        "path": "history/civilization/deep/decisions.md#decision-52-openai"
+      },
+      {
+        "slug": "43-spacex",
+        "name": "SpaceX",
+        "group": "06 AI与前沿工程",
+        "period": "2002–2015",
+        "question": "传统一次性火箭与可复用路线，如何算账？",
+        "choice": "经历早期发射失败后逐步成功入轨，2015一级回收验证关键路线。",
+        "risk": "安全、成本与复用次数需按实际任务核算，不能只看成功视频。",
+        "metric": "成功发射率、复飞次数、翻修成本、交付周期",
+        "stop": "若翻修成本或风险超过重造，重复使用本身不是经济胜利。",
+        "source": "https://www.nasa.gov/news-release/first-contracted-spacex-resupply-mission-launches-with-nasa-cargo-to-space-station/",
+        "path": "history/civilization/deep/decisions.md#decision-43-spacex"
+      },
+      {
+        "slug": "pfizer",
+        "name": "辉瑞 Pfizer",
+        "group": "07 生命健康与生物技术",
+        "period": "1919–1944",
+        "question": "青霉素供不应求，为什么投资深罐发酵？",
+        "choice": "从糖发酵积累到深罐工艺，1944实现规模化青霉素生产；发明和产业化由多方共享。",
+        "risk": "耐药、药品质量和可及性决定长期公共价值。",
+        "metric": "合格药品产量、每剂成本、污染率",
+        "stop": "若提高产量损害纯度或稳定性，不能规模化放行。",
+        "source": "https://www.pfizer.com/about/history",
+        "path": "history/civilization/deep/decisions.md#decision-pfizer"
+      },
+      {
+        "slug": "merck",
+        "name": "默沙东 Merck & Co.",
+        "group": "07 生命健康与生物技术",
+        "period": "2006–2014",
+        "question": "新疫苗从预防特定感染出发，是否值得开展大规模研究？",
+        "choice": "2006 Gardasil获批，2014 Keytruda获初期FDA批准；分别形成预防和治疗路线。",
+        "risk": "疫苗覆盖率、获批适应证、专利和支付不能混在一起。",
+        "metric": "疾病终点、有效性、安全性与接种覆盖",
+        "stop": "若临床获益或风险证据不足，不能把候选疫苗宣传为已证实。",
+        "source": "https://www.merck.com/company-overview/history/",
+        "path": "history/civilization/deep/decisions.md#decision-merck"
+      },
+      {
+        "slug": "roche",
+        "name": "罗氏 Roche（含Genentech）",
+        "group": "07 生命健康与生物技术",
+        "period": "1990–2009",
+        "question": "把检测与生物药研发放在一个企业集团，有何意义？",
+        "choice": "先投资Genentech，1998 Herceptin上市，1997并购Boehringer Mannheim，2009完全收购Genentech。",
+        "risk": "有靶点不代表必然有效，检测准确性、临床和支付是必要条件。",
+        "metric": "符合条件患者识别率、临床获益及检测可及性",
+        "stop": "若标志物没有足够预测能力或检测过贵，需要调整策略。",
+        "source": "https://www.roche.com/about/history",
+        "path": "history/civilization/deep/decisions.md#decision-roche"
+      },
+      {
+        "slug": "novartis",
+        "name": "诺华 Novartis",
+        "group": "07 生命健康与生物技术",
+        "period": "1996–2017",
+        "question": "发现某种癌细胞分子靶点后，怎样判断值不值得研发？",
+        "choice": "前身合并；2001 Gleevec获批、2017 Kymriah获批，展示小分子与细胞疗法两种路径。",
+        "risk": "研发失败和个性化制造复杂性，不能把同一技术推广到所有癌症。",
+        "metric": "治疗响应、无进展生存期、严重不良反应",
+        "stop": "若肿瘤机制不能解释临床结果，不能只看实验室数据。",
+        "source": "https://www.novartis.com/uk-en/about/who-we-are/company-history",
+        "path": "history/civilization/deep/decisions.md#decision-novartis"
+      },
+      {
+        "slug": "lilly",
+        "name": "礼来 Eli Lilly",
+        "group": "07 生命健康与生物技术",
+        "period": "1923–1982",
+        "question": "从动物来源胰岛素转向重组技术，为什么值得？",
+        "choice": "和多方合作，1923商品化胰岛素，1982重组人胰岛素Humulin，后探索代谢创新药。",
+        "risk": "药品可及和供应依赖成本、监管、支付、制造，而非仅技术。",
+        "metric": "纯度、供应量、质量一致性与患者可负担性",
+        "stop": "若工艺改善没有稳定质量或可及性提升，应重新检视。",
+        "source": "https://investor.lilly.com/news-releases/news-release-details/lilly-celebrates-125-years",
+        "path": "history/civilization/deep/decisions.md#decision-lilly"
+      },
+      {
+        "slug": "illumina",
+        "name": "因美纳 Illumina",
+        "group": "07 生命健康与生物技术",
+        "period": "2007–2022",
+        "question": "测序仪速度越来越快，怎样证明患者或科研机构获益？",
+        "choice": "2007 Genome Analyzer商业化，2010 HiSeq降本，2022发布NovaSeq X系列。",
+        "risk": "样本质量、变异解读、隐私与长读长竞争；测序不等于诊断。",
+        "metric": "每个合格基因组成本、覆盖度、准确率",
+        "stop": "若成本降低伴随错误增加或解释困难，不应以通量代替价值。",
+        "source": "https://www.ncbi.nlm.nih.gov/books/NBK11460/?report=reader",
+        "path": "history/civilization/deep/decisions.md#decision-illumina"
+      },
+      {
+        "slug": "crispr",
+        "name": "CRISPR Therapeutics",
+        "group": "07 生命健康与生物技术",
+        "period": "2013–2023",
+        "question": "基因编辑研究为何先攻克特定疾病而不是所有遗传病？",
+        "choice": "2013公司成立，2016上市；与Vertex合作的Casgevy于2023成为FDA首个CRISPR疗法。",
+        "risk": "编辑准确性、长期安全、交付与高昂制造成本；试验不是上市。",
+        "metric": "适应证的临床终点、安全性、长期跟踪与产能",
+        "stop": "若获益风险比未达到监管与临床要求，不能推广到其他疾病。",
+        "source": "https://www.xaptherapeutics.com/rodger-novak",
+        "path": "history/civilization/deep/decisions.md#decision-crispr"
+      },
+      {
+        "slug": "biontech",
+        "name": "BioNTech",
+        "group": "07 生命健康与生物技术",
+        "period": "2008–2020",
+        "question": "癌症 mRNA 研究路线能否快速改用于传染病疫苗？",
+        "choice": "2008医学科学家创办，2019上市；2020与辉瑞合作疫苗，验证平台能较快设计候选产品。",
+        "risk": "新适应证仍需重新试验；2026一项癌症试验终止说明成功不可复制假定。",
+        "metric": "从序列到候选产品的时间、临床证据及生产稳定性",
+        "stop": "若临床不能证实安全有效，技术平台的速度只是前期优势。",
+        "source": "https://www.biontech.com/int/en/home/about/history.html",
+        "path": "history/civilization/deep/decisions.md#decision-biontech"
+      },
+      {
+        "slug": "medtronic",
+        "name": "美敦力 Medtronic",
+        "group": "07 生命健康与生物技术",
+        "period": "1949–2016",
+        "question": "起搏设备走向植入式和远程管理，需要优先验证什么？",
+        "choice": "从维修生意开始，1957电池式起搏器，2016 Micra无导线起搏器获批。",
+        "risk": "临床安全、可靠寿命、设备适应证、外科培训都必须验证。",
+        "metric": "故障率、感染风险、续航及患者生活质量",
+        "stop": "若设备可靠性与安全性不达标，任何便利性都不能替代它。",
+        "source": "https://www.mnhs.org/mnopedia/search/index/group/medtronic",
+        "path": "history/civilization/deep/decisions.md#decision-medtronic"
+      },
+      {
+        "slug": "thermofisher",
+        "name": "赛默飞 Thermo Fisher",
+        "group": "07 生命健康与生物技术",
+        "period": "2006–2021",
+        "question": "科研设备企业并购后提供一站式产品，研究者真的更省事吗？",
+        "choice": "2006合并；2014并购Life Technologies、2021并购PPD，补充试剂、分析与临床服务。",
+        "risk": "供应商集中、质量验证、价格与服务效率不能靠并购本身保证。",
+        "metric": "实验周转、结果重复性、耗材成本与替代选择",
+        "stop": "若供应锁定使科研重复性或成本变差，规模扩大不是充分优势。",
+        "source": "https://ir.thermofisher.com/investors/news-events/news/news-details/2006/Thermo-Electron-and-Fisher-Scientific-to-Combine-in-Industry-Transforming-Transaction-2006-5-8/default.aspx",
+        "path": "history/civilization/deep/decisions.md#decision-thermofisher"
+      }
+    ],
+    "cases": [
+      {
+        "title": "1913 福特｜把车移向工人，而不是工人追着车",
+        "slug": "59-ford",
+        "background": "汽车还是昂贵商品，装配过程漫长。福特可继续逐辆装配、开发更多车型，或把车移过固定工位并标准化工序。",
+        "decision": "福特在 Highland Park 工厂引入移动装配线。从分工、零件标准化到移动底盘；工人只需反复完成有限步骤。",
+        "evidence": "美国国会图书馆记载，装配一辆 Model T 的时间从约 12.5 小时缩到 93 分钟（约 8.1 倍速度，比较装配时间而非总制造时间）。",
+        "limit": "流水线使成本下降，但工作重复性与劳动安全、人员流失、车型变化等都需考虑；不能只看产量。 1927 年福特推出 Model A，面对雪佛兰等对手竞争，此后未再恢复 Model T 鼎盛期那样的新车市场支配地位（史密森尼博物馆，见正文补充出处）。",
+        "source": "https://guides.loc.gov/this-month-in-business-history/october/ford"
+      },
+      {
+        "title": "1944 辉瑞｜把发霉的实验变成可量产的药",
+        "slug": "pfizer",
+        "background": "青霉素先由弗莱明发现，其后研究者证明治疗潜力。战争时期需求很大，小规模培养供应不足。辉瑞可以继续旧有产品、尝试浅盘生产，或投入新的深罐发酵。",
+        "decision": "科学家和工程团队利用既有工业发酵经验，解决菌种、营养、搅拌和污染控制。1944 年 3 月建成商业化大型深罐发酵工厂。",
+        "evidence": "史密森尼收藏馆记录这座工厂及 1944 年实物药品。工厂开业节点证实规模化；不虚构具体剂量或利润。",
+        "limit": "青霉素不是辉瑞独家发现，后续出现抗菌药耐药、质量控制和普惠问题。规模化不能替代正确使用。",
+        "source": "https://www.americanhistory.si.edu/collections/object/nmah_1912347"
+      },
+      {
+        "title": "1964 IBM｜为什么愿意押注兼容电脑",
+        "slug": "66-ibm",
+        "background": "客户随着业务增长需要更强机器，却可能因为软硬件不兼容而重写旧程序。IBM 可以延续独立电脑产品线，或冒险建立统一架构。",
+        "decision": "IBM 选择 System/360，同一架构覆盖不同性能和价位机器，推动软件、外设与开发工具形成共同平台。",
+        "evidence": "IBM 历史页面称其是约 50 亿美元的重大投入。金额是历史企业表述，非当前币值；兼容是产品族目标，并非每一程序完全无需调整。",
+        "limit": "开发投入庞大、延期风险高，既要保障现有客户迁移也要建立新生态。如果市场不接受统一架构，投资可能沉没。",
+        "source": "https://www.ibm.com/history/system-360"
+      },
+      {
+        "title": "1987 台积电｜不做客户的竞争对手",
+        "slug": "93-tsmc",
+        "background": "制造芯片需要昂贵工厂，小型设计团队难自建；传统集成器件厂既设计又生产。张忠谋可选择自己的芯片品牌，也可专门替客户制造。",
+        "decision": "台积电以纯晶圆代工模式把设计与制造分工，客户集中设计，工厂累积制程经验。客户增多可更好分摊先进工艺投入。",
+        "evidence": "台积电官方称 2025 年面向 534 家客户，以 305 种工艺制造 12,682 款不同产品（不是晶圆数量）。",
+        "limit": "模型依赖资本、良率、客户信任和供电供水；订单周期、集中度及地缘风险会打破规模优势。",
+        "source": "https://www.tsmc.com/english/aboutTSMC"
+      },
+      {
+        "title": "2006 AWS｜把自用 IT 基础设施变成可租用的产品",
+        "slug": "01-amazon",
+        "background": "亚马逊早期团队要花时间准备计算资源、配置存储。公司可把能力留给电商内部、卖软件，或将基础设施拆成标准化服务供外部开发者使用。",
+        "decision": "2006 年先推出 S3 解决数据存储，数月后 EC2 提供远程计算；2014 年 Lambda 再让开发者按事件执行函数，减少直接管理服务器的工作。",
+        "evidence": "AWS 官方历史证实 S3 与 EC2 的 2006 年节点。衡量标准应是购买资源所需时间、可靠性和总成本，不是只有收入。",
+        "limit": "自建与云端要比较使用模式、数据治理、成本和迁移难度；公共云也会遇到故障、集中风险与监管要求。",
+        "source": "https://aws.amazon.com/about-aws/our-origins/"
+      },
+      {
+        "title": "2006 英伟达｜把为游戏设计的芯片变为通用算力",
+        "slug": "51-nvidia",
+        "background": "GPU 原来擅长同时计算许多像素。科研人员也需要大量并行运算；英伟达可以专注游戏，或投入工具，让其他行业也能调用 GPU。",
+        "decision": "2006 年推出 CUDA 平台，使程序可以独立于图形 API 使用并行计算能力；开发工具、库和工程实践不断积累，后来成为训练 AI 的重要基础。",
+        "evidence": "CUDA 官方文档将 2006 年列为推出年份。这里不把所有 AI 成功归因于 GPU：算法、数据、网络与竞争平台同样重要。",
+        "limit": "工具研发周期长；并行不适用所有任务，能耗、成本及软件生态的开放性都应验证。",
+        "source": "https://docs.nvidia.com/cuda/cuda-programming-guide/01-introduction/introduction.html"
+      },
+      {
+        "title": "1990s–2010s ASML｜技术路线太难，还要做吗？",
+        "slug": "92-asml",
+        "background": "更精细的芯片需要更精细的图案，但极紫外光刻面临光源、反射镜、真空、掩模等系统难题。可继续改良既有技术，也可长周期投入 EUV。",
+        "decision": "ASML 与合作伙伴不断验证模块、推进工业化，并收购 Cymer 加强光源能力。商业成功不来自一台激光器，而是系统集成与晶圆厂共同验证。",
+        "evidence": "ASML 产品历史页披露，公司在 17 年间投入超过 60 亿欧元用于 EUV 研发，整个技术发展历程超过二十年。",
+        "limit": "若曝光速度、设备可用率或良率不达标，客户不能有效量产。先进设备的价格及制造约束也须纳入评估。",
+        "source": "https://www.asml.com/en/en/products/euv-lithography-systems"
+      },
+      {
+        "title": "2020 BioNTech 与辉瑞｜让技术平台跨到新疫苗",
+        "slug": "biontech",
+        "background": "BioNTech 长期研究 mRNA 技术。新冠疫情使预防传染病成为紧迫任务。可以继续原有研究重点，也可投入候选疫苗并寻找生产与临床合作伙伴。",
+        "decision": "双方在 2020 年 3 月公开宣布共同开发候选疫苗；合作把序列研究、临床试验、生产和配送连接起来，并须接受监管审核。",
+        "evidence": "协议日期与共同开发方向由辉瑞公告核实。候选产品并不因技术可快速设计而天然有效；临床研究是必要门槛。",
+        "limit": "新靶点、变异株、疫苗获益风险与可及性须持续评估。不把人类全部疫苗成果归于这两家公司。",
+        "source": "https://www.pfizer.com/news/press-release/press-release-detail/pfizer-and-biontech-co-develop-potential-covid-19-vaccine"
+      },
+      {
+        "title": "2023 CRISPR Therapeutics｜不是一次编辑就能治疗所有疾病",
+        "slug": "crispr",
+        "background": "基因编辑提供改变遗传信息的可能，但不同疾病机制、细胞类型和风险各异。创办团队面临先验证可测量特定疾病，还是同时追逐大量适应证的取舍。",
+        "decision": "与 Vertex 合作开发 Casgevy。以特定疾病为目标经过临床与监管验证；美国 FDA 于 2023 年 12 月批准其用于符合条件的镰状细胞病患者。",
+        "evidence": "FDA 明确称 Casgevy 是美国首个使用这类基因编辑技术的获批治疗，最初批准适用于 12 岁及以上符合条件患者。此为历史批准节点，不是当前所有适应证。",
+        "limit": "治疗并非简单一次注射，需专业医疗团队；长期效果、安全、医疗资源和负担能力决定价值。不能把对特定疾病成功外推到所有病。",
+        "source": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapies-to-treat-patients-sickle-cell-disease"
+      },
+      {
+        "title": "1911 标准石油｜规模优势为什么变成制度性失败",
+        "slug": "56-standard-oil",
+        "background": "19世纪石油消费市场扩张，炼油质量、运输成本和稳定供应都是难题。洛克菲勒可以依靠技术效率与公开竞争扩大规模，也可以通过收购、渠道和控股整合取得更强控制力。备选路径为教学分析。",
+        "decision": "标准石油逐渐将炼油、运输和销售集中，形成规模与议价优势。但当竞争机制被限制，公共利益与企业利益发生冲突。1911 年美国最高法院判定该企业组合不合理地限制石油贸易，原有集中体系被拆分。",
+        "evidence": "美国官方《United States Reports》221 U.S. 1 载明1911年5月15日判决：组合构成不合理且过度限制贸易。这是可查证的制度性失败，而非简单的营收下滑。",
+        "limit": "降低成本可能为消费者带来好处，却不能用来免除公平竞争义务。评价商业文明必须衡量价格、质量、市场进入机会和监管边界。",
+        "source": "https://www.govinfo.gov/content/pkg/USREPORTS-221/pdf/USREPORTS-221-1.pdf"
+      }
+    ],
+    "metrics": [
+      {
+        "id": "electric",
+        "label": "基础电力接入",
+        "period": "2023",
+        "value": "约 92%",
+        "pct": 92,
+        "context": "约 6.66 亿人仍无基本电力接入。",
+        "source": "https://www.un.org/sustainabledevelopment/blog/2025/06/tracking-sdg7-press-release-june2025/",
+        "org": "Tracking SDG 7 2025",
+        "change": "发电、输配电、能源设备与公共投资扩大电力服务。",
+        "limit": "基本接入不等于连续可靠、可负担的用电。"
+      },
+      {
+        "id": "water",
+        "label": "安全管理饮水",
+        "period": "2015 → 2024",
+        "value": "68% → 74%",
+        "pct": 74,
+        "prev": 68,
+        "context": "2024 年仍有约 21 亿人未达到安全管理饮水服务。",
+        "source": "https://data.unicef.org/resources/jmp-report-2025/",
+        "org": "WHO/UNICEF JMP 2025",
+        "change": "净水技术、管网、运维与公共卫生行动共同改善饮水。",
+        "limit": "安全管理指标比有水龙头严格；注意地区差异。"
+      },
+      {
+        "id": "internet",
+        "label": "互联网使用率",
+        "period": "2024 → 2025",
+        "value": "71% → 74%",
+        "pct": 74,
+        "prev": 71,
+        "context": "2025 年约 60 亿人在线；全球仍有约四分之一人口未使用互联网。",
+        "source": "https://www.itu.int/itu-d/reports/statistics/2025/10/15/ff25-internet-use/",
+        "org": "ITU Facts and Figures 2025",
+        "change": "端末设备、光纤、路由器、移动网络及软件普及使跨地沟通成为日常。",
+        "limit": "上网不等于连接快、会使用或能负担资费。"
+      },
+      {
+        "id": "vacc",
+        "label": "全球免疫接种",
+        "period": "1974–2024",
+        "value": "约 1.54 亿条生命",
+        "context": "WHO 主导研究估算50年中14种疾病相关接种带来的挽救生命数。",
+        "source": "https://www.who.int/news/item/24-04-2024-global-immunization-efforts-have-saved-at-least-154-million-lives-over-the-past-50-years",
+        "org": "WHO 2024",
+        "change": "疫苗科学、生产、配送、接种与公共卫生系统共同贡献。",
+        "limit": "是研究建模估计，不是某一家企业的成果或观测到的精确计数。"
+      }
+    ],
+    "quiz": [
+      {
+        "q": "青霉素、疫苗、测序和基因编辑是一条先后替代的路线吗？",
+        "a": "不是。抗生素干预细菌，疫苗预防相应疾病，测序读取 DNA，基因编辑改变特定遗传序列；它们互补且有不同风险。"
+      },
+      {
+        "q": "台积电制造芯片、英伟达设计 GPU，AWS 提供 GPU 云实例。谁承担晶圆厂良率风险？",
+        "a": "晶圆制造企业对量产良率承担直接责任，同时客户设计和供应商也会影响结果。GPU 云服务另有容量、可用率与成本风险。"
+      },
+      {
+        "q": "水覆盖率 68% 到 74%，提高多少？",
+        "a": "6 个百分点，相对增长约 8.8%。两种口径不能混用。"
+      },
+      {
+        "q": "一家新药公司宣布合作开发疫苗，能不能证明疫苗有效？",
+        "a": "不能。合作说明研发意图及分工；有效性、安全性和适用范围要根据临床证据与监管结果判断。"
+      },
+      {
+        "q": "一家公司收入增长，但产品缺陷和客户成本也上升，是否就能断言经营选择成功？",
+        "a": "不能。SMART 应同时检查目标效果、成本、可靠性、风险和长期影响。"
+      }
+    ]
+  }
 }

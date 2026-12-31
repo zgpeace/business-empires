@@ -38,6 +38,22 @@ try:
         expect(page.locator(".civil-card")).to_have_count(50)
         expect(page.locator(".lesson-card")).to_have_count(5)
         expect(page.locator(".deep-topic-card")).to_have_count(4)
+        page.goto(base+"#atlas")
+        expect(page.locator("#atlas-map-result img")).to_be_visible()
+        page.locator("#atlas-map").select_option("atlas-digital")
+        expect(page.locator("#atlas-map-result img")).to_have_attribute("src","history/civilization/deep/atlas-digital.svg")
+        page.locator("#atlas-evidence").select_option("已披露")
+        expect(page.locator("#atlas-rel-count")).to_contain_text("14 条")
+        page.locator("#atlas-evidence").select_option("能力依赖")
+        expect(page.locator("#atlas-rel-count")).to_contain_text("5 条")
+        page.locator("#decision-q").fill("辉瑞")
+        expect(page.locator("#decision-count")).to_contain_text("1 / 50")
+        page.locator("#decision-results details summary").click()
+        expect(page.locator("#decision-results details")).to_contain_text("停止条件")
+        expect(page.locator(".atlas-quiz")).to_have_count(5)
+        page.locator(".atlas-quiz summary").first.click()
+        expect(page.locator(".atlas-quiz").first).to_contain_text("互补")
+        page.goto(base)
         page.locator(".deep-topic-card a[href='history/civilization/deep/decisions.html']").first.click()
         expect(page.locator("a[name='decision-pfizer']")).to_be_attached()
         page.goto(base)
@@ -139,13 +155,13 @@ try:
         for route, selector in [("home",".hero"), ("companies","#company-q"),
                                 ("products/01-amazon","#product-q"), ("gallery","#gallery-q"),
                                 ("timeline","#timeline-company"), ("topics",".card"),
-                                ("data","#dataset"), ("practice","#practice-problem")]:
+                                ("data","#dataset"), ("practice","#practice-problem"), ("atlas","#atlas-map")]:
             mobile.goto(base + "#" + route)
             expect(mobile.locator(selector).first).to_be_visible()
             assert mobile.evaluate("document.documentElement.scrollWidth <= innerWidth + 1"), route
         assert not errors, errors
         browser.close()
-    print("PASS: desktop and mobile browser interactions, 8 mobile views, theme sharing and catalogue reset, local SMART export and persistence.")
+    print("PASS: desktop and mobile browser interactions, 9 mobile views, theme sharing and catalogue reset, local SMART export and persistence.")
 finally:
     server.shutdown()
     server.server_close()

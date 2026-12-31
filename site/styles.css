@@ -289,3 +289,19 @@ body:has(dialog[open]){overflow:hidden}
 .current-overview{display:grid;grid-template-columns:1fr minmax(180px,380px);gap:20px;align-items:center;margin-top:18px}
 .current-overview h3{margin:0}
 @media(max-width:760px){.current-overview{grid-template-columns:1fr}.current-business{padding:12px}}
+
+/* Civilization atlas: interactive source-backed diagrams, not an extra company list. */
+.atlas-nav{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 28px}
+.atlas-map{min-width:0;margin:12px 0 22px;overflow:hidden}
+.atlas-map .visual-open{display:block;width:100%;background:var(--paper);border-radius:12px;overflow:hidden}
+.atlas-map .visual-open img{width:100%;height:auto;max-height:none;object-fit:contain;display:block}
+.atlas-map h3{margin:0 0 6px}
+.atlas-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.atlas-list>.panel,.atlas-case,.atlas-metric{min-width:0;margin:0;overflow-wrap:anywhere}
+.atlas-relation p,.atlas-decision p,.atlas-case p,.atlas-metric p{margin:8px 0;line-height:1.65}
+.atlas-pair{font-size:17px;font-weight:650;margin-bottom:7px}
+.atlas-decision h3,.atlas-case h3{font-size:20px;margin:8px 0}
+.atlas-metric h3{font-size:30px;margin:8px 0;color:var(--link);font-variant-numeric:tabular-nums}
+.atlas-list details summary,.atlas-case summary{cursor:pointer;font-weight:600;color:var(--link);line-height:1.45}
+.atlas-subhead{margin-top:30px}
+@media(max-width:720px){.atlas-list{grid-template-columns:1fr}.atlas-map .visual-open{overflow-x:auto}.atlas-map .visual-open img{width:100%;min-width:0}.atlas-metric h3{font-size:26px}}

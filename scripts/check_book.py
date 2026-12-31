@@ -362,3 +362,23 @@ for c in selected:
     file,anchor=c["decision"].split("#")
     assert f'<a name="{anchor}"></a>' in (root / file).read_text()
 print("PASS: 4 deep atlases, 50 anchored decision cases and original graphics")
+
+# V3.1: quality gates for the evidence register and inquiry labs.
+atlas=curated["atlas"]
+slugs={c["slug"] for c in selected}
+assert len(atlas["figures"])==6
+assert len(atlas["decisionLab"])==50 and {r["slug"] for r in atlas["decisionLab"]}==slugs
+assert len({r["question"] for r in atlas["decisionLab"]})==50
+for r in atlas["decisionLab"]:
+    assert all(r[k] for k in ("question","metric","stop","source","path")) and r["source"].startswith("https://")
+    assert f'<a name="lab-{r["slug"]}"></a>' in (root/"history/civilization/deep/decisions.md").read_text()
+assert len(atlas["cases"])==10 and len(atlas["metrics"])==4
+for r in atlas["relations"]:
+    assert r["a"] in slugs and r["b"] in slugs and r["status"] in ("已披露","能力依赖") and r["source"].startswith("https://")
+assert len(atlas["relations"])==19 and sum(r["status"]=="已披露" for r in atlas["relations"])==14
+for g in atlas["figures"]:
+    x=ElementTree.parse(root/g["src"]).getroot()
+    assert x.get("viewBox") and x.find("s:title",ns) is not None and x.find("s:desc",ns) is not None
+    assert (root/g["path"]).is_file()
+assert len(atlas["quiz"])==5
+print("PASS: six new atlas diagrams, 19 scoped relationships, ten researched cases, 50 inquiry labs, four societal metrics")

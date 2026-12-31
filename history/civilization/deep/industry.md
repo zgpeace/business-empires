@@ -4,6 +4,50 @@
 
 **读图规则**：箭头的含义是下一层通常需要上一层能力（技术/产业角色）。只有明确有共同公告或合同的才作为实际合作例子；不同年代的代表企业可以放在同一能力层，不代表今天同时经营同一业务。
 
+## 三张产业生态关系图
+
+![AI 生态图](atlas-ai-ecosystem.svg)
+
+**谁赚哪一份钱？** 通快出售激光设备，ASML 出售光刻系统与服务，台积电按晶圆与制造服务计费，英伟达出售芯片与平台，云平台出售使用时间和服务，模型企业出售应用、API 或其他服务。它们并非等量分配收入；议价权来自稀缺性、良率、产品差异和竞争。
+
+![医药生态图](atlas-medical-ecosystem.svg)
+
+一款药就像接力赛：实验工具让研究可靠、候选分子须做临床试验、生产必须合格、监管审批后还要面对支付和配送。任一棒掉落，患者不一定拿到治疗。检测、疫苗与编辑技术属于不同产品线路，不是每种药都需要测序。
+
+![实体产业图](atlas-physical-ecosystem.svg)
+
+从早餐到日常出行，制冷、电池、发电设备等往往隐藏在服务背后。配套互补不代表上下游存在直接合同。
+
+## 关系核对台账
+
+实证和示意分开：**已披露**只指所列公告或产品资料支持的范围，**能力依赖**仅为教学角色；不宣称独家关系、当前订单或未公开交易。核查日期：2026-12-31。
+
+| 企业 | 关系 | 证据类型 | 公告或口径 | 具体事实与边界 | 一手出处 |
+| --- | --- | --- | --- | --- | --- | --- |
+| 通快 TRUMPF → 阿斯麦 ASML | 设备与光源 | 已披露 | 技术页面（2026查阅） | 通快 EUV 驱动激光器与 ASML 光刻设备产业合作；并非所有激光用途均属该合作。 | [出处](https://www.trumpf.com/en_US/solutions/applications/euv-lithography/euv-drive-laser/) |
+| 台积电 TSMC → 英伟达 NVIDIA | 晶圆制造 | 已披露 | 2025 | 英伟达官方宣布与台积电等伙伴制造美国 AI 芯片及超算；不能由此推定全部 GPU 的供货。 | [出处](https://blogs.nvidia.com/blog/nvidia-manufacture-american-made-ai-supercomputers-us/) |
+| 台积电 TSMC → 苹果 | 芯片制造 | 已披露 | 2025 | 苹果宣布美国硅供应链计划，列出台积电亚利桑那工厂；规划不等于实际出货。 | [出处](https://www.apple.com/newsroom/2025/08/apple-increases-us-commitment-to-600-billion-usd-announces-ambitious-program/) |
+| Arm → 三星电子 | 研发合作 | 已披露 | 2024 | 三星研究院与 Arm 研究下一代通信软件。只证实所述合作，不代表三星所有芯片使用 Arm。 | [出处](https://news.samsung.com/global/samsung-collaborates-with-arm-to-drive-research-in-software-for-next-generation-communication-technologies) |
+| 英伟达 NVIDIA → 亚马逊／AWS | 云计算 | 已披露 | 产品页面（2026查阅） | AWS 提供采用英伟达 GPU 的 EC2 实例；同时也有其他类型计算实例。 | [出处](https://aws.amazon.com/nvidia/) |
+| 微软 → OpenAI | 云与模型合作 | 已披露 | 2026-04-27 | 微软与 OpenAI 公布合作新阶段；具体权利、期限及排他性应以该日期文件为准。 | [出处](https://blogs.microsoft.com/blog/2026/04/27/the-next-phase-of-the-microsoft-openai-partnership/) |
+| 亚马逊／AWS → OpenAI | 算力合作 | 已披露 | 2025 | 双方宣布多年战略合作，使 OpenAI 可使用 AWS 基础设施；宣布不等于全部承诺已兑现。 | [出处](https://openai.com/index/aws-and-openai-partnership/) |
+| 宁德时代 → 福特 | 动力电池 | 已披露 | 2022 | 双方公告全球战略合作及磷酸铁锂电池安排；项目实施状态须另查。 | [出处](https://www.catl.com/en/news/968.html) |
+| 开利 Carrier → 马士基 | 冷藏运输 | 已披露 | 历史公告 | 马士基宣布投资开利自然制冷剂集装箱机组；非所有船队及航线都使用同一设备。 | [出处](https://www.carrier.com/carrier/en/worldwide/news/news-article/maersk-invests-in-carriers-natural-refrigerant-container-units.html) |
+| 因美纳 Illumina → 罗氏 Roche（含Genentech） | 肿瘤测序 | 已披露 | 2020-01-13 | 罗氏与 Illumina 公布合作扩大肿瘤临床基因检测可及性；不等于所有罗氏检测均由其提供。 | [出处](https://www.roche.com/media/releases/med-cor-2020-01-13) |
+| 赛默飞 Thermo Fisher → BioNTech | 生产服务 | 已披露 | 2019 | 赛默飞公布为 BioNTech mRNA 候选疫苗生产提供支持，是该公告的范围。 | [出处](https://www.prnewswire.com/news-releases/thermo-fisher-scientific-to-support-mrna-based-vaccine-candidate-production-for-biontech-300801628.html) |
+| Visa → 摩根大通 | 支付处理 | 已披露 | 合作页面（2026查阅） | 摩根大通合作伙伴页面介绍 Visa 支付处理集成；支付网络并非唯一。 | [出处](https://partners.jpmorgan.com/visa.html) |
+| BioNTech → 辉瑞 Pfizer | 疫苗共同研发 | 已披露 | 2020-03-17 | 双方宣布共同开发潜在新冠疫苗；不能把所有公共卫生成果归于它们。 | [出处](https://www.pfizer.com/news/press-release/press-release-detail/pfizer-and-biontech-co-develop-potential-covid-19-vaccine) |
+| 阿斯麦 ASML → 台积电 TSMC | 设备→制造 | 能力依赖 | 产业示意 | 先进芯片需要光刻能力，设备型号与采购量依照晶圆厂披露；此处不据以确认订单。 | [出处](https://www.asml.com/en/en/products/euv-lithography-systems) |
+| 巴斯夫 → 宁德时代 | 化工→电池材料 | 能力依赖 | 产业示意 | 动力电池制造需要正负极、电解液等材料，不能从能力分工推定这两家公司交易。 | [出处](https://www.basf.com/global/en/investors/basf-at-a-glance/key-financial-data) |
+| 约翰迪尔 → 开利 Carrier | 农业→保鲜 | 能力依赖 | 产业示意 | 农业生产与食物冷藏从功能上互补；未据此确认双方合作。 | [出处](https://www.sec.gov/Archives/edgar/data/1783180/000178318026000035/a99-q32026earningsexhibit.htm) |
+| 隆基绿能 LONGi → 西门子 | 发电→控制 | 能力依赖 | 产业示意 | 光伏发电需要电力系统与控制能力；不表示这两家公司存在直接供应合同。 | [出处](https://static.longi.com/LON_Gi_Third_Quarter_Report_2026_7a5c048af1.pdf#page=2) |
+| 康宁 Corning → 思科 | 传输→路由 | 能力依赖 | 产业示意 | 光纤传输和网络路由承担不同层级的职责；不确认二者直接供货。 | [出处](https://investor.corning.com/news-and-events/news/news-details/2026/Corning-Delivers-Outstanding-Third-Quarter-Results1/default.aspx) |
+| 通用电气 GE → 波音 | 航空发动机 | 已披露 | 产品页面（2026查阅） | 现 GE Aerospace 的 GE9X 为波音 777X 设计。历史 GE 与现主体须区分。 | [出处](https://www.geaerospace.com/commercial/aircraft-engines/ge9x) |
+
+### 动手练习：供应冲击
+
+假设光刻设备延迟交付，芯片设计团队能不能立刻靠软件解决？**答案：** 软件可以优化现有算力，无法立刻替代制造设备。晶圆厂可以调整产能、备选工艺或延迟计划，但需要时间与验证。技术瓶颈、商业合同、库存缓冲是三个不同问题。
+
 ## 从电网到AI回答
 
 ![从电网到AI回答产业链](chain-ai.svg)
