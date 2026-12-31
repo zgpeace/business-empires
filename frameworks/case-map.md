@@ -1,8 +1,8 @@
-# 223家公司 × 六种经营模型：读完一家公司之后读什么？
+# 235家公司 × 六种经营模型：读完一家公司之后读什么？
 
 [模型目录](README.md) · [公司案例](../README.md) · [生态位地图](../atlas/README.md)
 
-本索引给223家公司各选择两个具有教学价值的观察角度和一个具体检查问题。它不是客观企业分类、得分、排名、或公司声称的战略。部分问题针对历史失败、产品或一段业务，不是集团当前状态。沿链接回到原公司故事、产品、员工资料，再找能回答问题的证据。
+本索引给235家公司各选择两个具有教学价值的观察角度和一个具体检查问题。它不是客观企业分类、得分、排名、或公司声称的战略。部分问题针对历史失败、产品或一段业务，不是集团当前状态。沿链接回到原公司故事、产品、员工资料，再找能回答问题的证据。
 
 | 公司 | 首选模型 | 交叉模型 | 带着这个问题读 |
 | --- | --- | --- | --- |
@@ -229,3 +229,15 @@
 | [221 阿特拉斯·科普柯（Atlas Copco）](../cases/221-atlas-copco.md) | [护城河](03-moat.md) | [商业飞轮](01-flywheel.md) | 铁路设备厂为什么成为很多人看不见、却离不开的工厂空气与真空帝国？ |
 | [222 斯凯孚（SKF）](../cases/222-skf.md) | [护城河](03-moat.md) | [资本配置](05-capital.md) | 一台机器轴对不准，为什么创造出跨全球行业的摩擦技术公司？ |
 | [223 英格索兰（Ingersoll Rand Inc.）](../cases/223-ingersoll-rand.md) | [资本配置](05-capital.md) | [护城河](03-moat.md) | 一个老牌压缩机品牌怎样经历分拆与合并，成为现代流体技术企业？ |
+| [224 奥的斯（Otis）](../cases/224-otis.md) | [商业飞轮](01-flywheel.md) | [护城河](03-moat.md) | 一根悬吊绳如何变成城市的长期服务合同？ |
+| [225 通力（KONE）](../cases/225-kone.md) | [第二增长曲线](02-second-curve.md) | [护城河](03-moat.md) | 一家机械修理铺如何用建筑空间创新改变电梯行业？ |
+| [226 迅达（Schindler）](../cases/226-schindler.md) | [护城河](03-moat.md) | [组织能力](04-organization.md) | 如何不增加电梯，让一栋办公楼少一些排队？ |
+| [227 日立建机（Hitachi Construction Machinery）](../cases/227-hitachi-construction.md) | [第二增长曲线](02-second-curve.md) | [护城河](03-moat.md) | 日本河川工程经验如何变成全球挖掘机品牌？ |
+| [228 伊顿（Eaton）](../cases/228-eaton.md) | [第二增长曲线](02-second-curve.md) | [资本配置](05-capital.md) | 从车轴零件如何转向AI数据中心电力链？ |
+| [229 艾默生（Emerson Electric）](../cases/229-emerson.md) | [第二增长曲线](02-second-curve.md) | [护城河](03-moat.md) | 一家电机与风扇工厂如何成为流程工业的大脑？ |
+| [230 山特维克（Sandvik）](../cases/230-sandvik.md) | [第二增长曲线](02-second-curve.md) | [护城河](03-moat.md) | 钢铁发明怎样演化成矿山与精密加工的技术帝国？ |
+| [231 阿法拉伐（Alfa Laval）](../cases/231-alfa-laval.md) | [第二增长曲线](02-second-curve.md) | [护城河](03-moat.md) | 一台牛奶分离机怎样变成全世界工厂的节能设备？ |
+| [232 喜利得（Hilti）](../cases/232-hilti.md) | [商业飞轮](01-flywheel.md) | [第二增长曲线](02-second-curve.md) | 卖电钻为什么不如卖工地的生产效率？ |
+| [233 富世华集团（Husqvarna Group）](../cases/233-husqvarna.md) | [第二增长曲线](02-second-curve.md) | [衰败与恢复](06-decline.md) | 古老金属工厂如何一次次换赛道，最终发明机器人草坪服务？ |
+| [234 伟尔集团（Weir）](../cases/234-weir.md) | [商业飞轮](01-flywheel.md) | [护城河](03-moat.md) | 为何矿山的长期利润可能来自频繁更换的小部件？ |
+| [235 福斯（Flowserve）](../cases/235-flowserve.md) | [商业飞轮](01-flywheel.md) | [护城河](03-moat.md) | 为什么化工厂宁愿为泵的连续运行支付长期维护费？ |

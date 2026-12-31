@@ -4,15 +4,15 @@
 
 为什么麦当劳要向加盟商收租？Netflix 的在线播放片库只有一千部时，为什么敢把它推向用户？这本书从一个具体问题出发，沿着一笔交易、一件产品或一次决策，看清一家公司怎样做生意。**先看图，再读故事，最后查数据。**
 
-全书收录 **223 篇案例**，每篇都有原创图解与可核对的资料。原55章含61个视频与30张照片，十四批新增168章各含可核对的品牌与历史档案图。223 份公司档案包含品牌标志或明确注明的历史识别牌、主要业务、代表产品图、关键时间点与商业亮点。新增 **223 篇重量级产品成长史与 SMART 复盘，并拆成 1053 项独立产品和业务故事**（资料核对截至 2026-12-31；各篇保留具体核对时间）：逐项讲解选择背景、成长故事、关键数据、竞争差异，配有产品视觉和资料入口；从产品诞生讲到它最近可核实的进展。
+全书收录 **235 篇案例**，每篇都有原创图解与可核对的资料。原55章含61个视频与30张照片，十五批新增180章各含可核对的品牌与历史档案图。235 份公司档案包含品牌标志或明确注明的历史识别牌、主要业务、代表产品图、关键时间点与商业亮点。新增 **235 篇重量级产品成长史与 SMART 复盘，并拆成 1115 项独立产品和业务故事**（资料核对截至 2026-12-31；各篇保留具体核对时间）：逐项讲解选择背景、成长故事、关键数据、竞争差异，配有产品视觉和资料入口；从产品诞生讲到它最近可核实的进展。
 
-新增 **223 篇中美薪酬体系、福利、工作强度与晋升研究**：778 条带出处的薪酬或奖励观测，176 家有一地或两地数值、82 家覆盖中美两地（不必然是同岗），逐级拆分底薪、奖金、股权、总包与招聘报价，保留未披露的工时与平均晋升时间。
+新增 **235 篇中美薪酬体系、福利、工作强度与晋升研究**：841 条带出处的薪酬或奖励观测，188 家有一地或两地数值、90 家覆盖中美两地（不必然是同岗），逐级拆分底薪、奖金、股权、总包与招聘报价，保留未披露的工时与平均晋升时间。
 
-[薪酬总览与数据下载](compensation/README.md) · [CSV数据](compensation/data.csv) · [67组中美同职级工程师对照](compensation/same-role-benchmark.md) · [234条工时、晋升及合同工资阶梯指标](compensation/work-and-promotion.md)
+[薪酬总览与数据下载](compensation/README.md) · [CSV数据](compensation/data.csv) · [67组中美同职级工程师对照](compensation/same-role-benchmark.md) · [257条工时、晋升及合同工资阶梯指标](compensation/work-and-promotion.md)
 
-新增 **223 篇企业文化、商业地位与员工发展研究**：将公司为何用人与价值观、员工福利、职级、晋升条件、实际工作风险及劳资争议结合分析，区分公开事实与待核实信息。
+新增 **235 篇企业文化、商业地位与员工发展研究**：将公司为何用人与价值观、员工福利、职级、晋升条件、实际工作风险及劳资争议结合分析，区分公开事实与待核实信息。
 
-[223 家公司的员工文化与晋升研究](culture/README.md) · [223 家公司图鉴（Logo、产品、时间点）](companies/README.md) · [1053 项独立产品故事与最新进展](products/README.md) · [按生态位查找公司](atlas/README.md) · [全书大纲](outline.md) · [视频索引](videos.md) · [图片来源与许可](credits.md) · [怎样写好一家公司](#怎样写好一家公司) · [逐段审稿 Issues](reviews/README.md)
+[235 家公司的员工文化与晋升研究](culture/README.md) · [235 家公司图鉴（Logo、产品、时间点）](companies/README.md) · [1115 项独立产品故事与最新进展](products/README.md) · [按生态位查找公司](atlas/README.md) · [全书大纲](outline.md) · [视频索引](videos.md) · [图片来源与许可](credits.md) · [怎样写好一家公司](#怎样写好一家公司) · [逐段审稿 Issues](reviews/README.md)
 
 每篇开头都能跳到「拳头产品与竞争对手」。想看一家企业怎样从对手留下的空隙里长大，可以从[谷歌的 16 项产品与业务](cases/02-google.md#拳头产品与竞争对手)读起，再看[微软怎样借整机厂扩张](cases/10-microsoft.md#拳头产品与竞争对手)和[苹果怎样让开发者进场](cases/03-apple.md#拳头产品与竞争对手)。
 
@@ -26,19 +26,19 @@
 
 ![工业革命后产业接力](images/industrial-timeline.svg)
 
-**第一批历史扩展：** 12 家新增企业、40 项独立产品与业务故事；新增4张拆分谱系与历史劳动实证专题图。**第二批历史扩展：** 12家新增企业、37项独立产品故事，新增波音14条合同薪酬/奖金观测。**第三批历史扩展：** 12 家企业、40 项独立产品故事、19 条薪酬与6条职业指标观测；新增历史劳动条件与同招聘岗位地区报价专题图。**第四批历史扩展：** 12 家新增企业、40 项独立产品故事、30 条薪酬及12条职业指标观测；新增[半导体产业链](visuals/semiconductor-value-chain.svg)和[高通中美职级薪酬](visuals/qualcomm-us-cn-grade-pay.svg)专题图。**第五批历史扩展：** 12家汽车与通信企业、45项独立产品故事、63条薪酬及12条职业指标；新增[大众合同工资阶梯](visuals/volkswagen-uaw-wage-progression.svg)、[思科中美职级薪酬](visuals/cisco-us-cn-grade-pay.svg)和[移动通信产业链](visuals/mobile-communication-ecosystem.svg)专题图。**第六批历史扩展：** 12家企业软件与先进制造企业、52项独立产品故事、51条薪酬观测及23条职业指标；新增[企业软件生态图](visuals/enterprise-software-stack.svg)、[SAP中美职级薪酬](visuals/sap-us-cn-grade-pay.svg)、[中芯国际晶圆收入结构](visuals/smic-wafer-mix.svg)专题图。**第七批历史扩展：** 12家数字平台、金融科技与通信能源设备企业、53项独立产品故事、43条薪酬观测及6条职业指标；新增[支付分工图](visuals/payments-value-chain.svg)、[字节跳动中美职级薪酬](visuals/bytedance-us-cn-grade-pay.svg)、[Spotify订阅与月活](visuals/spotify-audience.svg)专题图。**第八批历史扩展：** 12家金融、综合商社、零售、物流及中国工业企业、51项独立产品故事、26条薪酬观测和13条职业指标；新增[物流枢纽辐射](visuals/logistics-hub-spoke.svg)、[UPS合同工资阶梯](visuals/ups-union-pay-progression.svg)、[两家零售帝国的演变](visuals/sears-woolworth-trajectories.svg)专题图。**第九批历史扩展：** 12家钢铁、重型机械、铁路、航运、汽车、电子与中国纺织企业、50项独立产品故事、16条薪酬观测和16条职业指标；新增[两类炼钢工艺路线](visuals/steelmaking-routes.svg)、[Stellantis美国合同薪档](visuals/stellantis-wage-progression.svg)、[NCR分拆谱系](visuals/ncr-split.svg)、[Nucor底薪与历史年收入](visuals/nucor-pay-mix.svg)专题图。**第十批历史扩展：** 12家电气、工业技术、造船、计算机、家电、商贸与中国轻重工业企业、54项独立产品故事、23条薪酬观测和21条职业指标；新增[能源与工业控制路径](visuals/industrial-power-automation.svg)、[UTC与GKN拆分谱系](visuals/utc-gkn-split.svg)、[煤铁产业链历史对照](visuals/kaiping-hanyeping-baosteel.svg)、[美的远航项目](visuals/midea-promotion-cohort.svg)专题图。**第十一批历史扩展：** 12家铝业、化工、轮胎、韩国企业、保险与工程机械，60项独立产品故事，深化美国运通原4项、补3张产品决策图、38条薪酬观测和24条职业指标；新增[铝业与ICI产权](visuals/alcoa-ici-boundaries.svg)、[轮胎产权变迁](visuals/tire-brand-ownership.svg)、[韩国集团谱系](visuals/sk-hanwha-portfolio.svg)、[AIG保险经营](visuals/aig-underwriting.svg)、[米其林管培](visuals/michelin-promotion-path.svg)、[美国运通闭环网络](visuals/amex-network-economics.svg)专题图。**第十二批历史扩展：** 12家工程机械、汽车供应链、航空通信、显示与消费化工集团，65项产品故事、37条薪酬观测及27条职业指标；新增六张[工程设备全周期](visuals/construction-equipment-life.svg)、[汽车供应链](visuals/denso-borgwarner-value-chain.svg)、[历史整车品牌产权](visuals/ih-amc-ownership.svg)、[休斯卫星谱系](visuals/hughes-satellite-ownership.svg)、[TCL与LG化学业务边界](visuals/display-battery-boundary.svg)、[徐工员工培养](visuals/xcmg-employee-development.svg)图解。**第十三批历史扩展：** 12家工业自动化、农业机械、暖通、汽车供应链公司，65项产品故事、43条薪酬观测、23条职业指标与六张[产业专题图](visuals/README.md#第十三批工业自动化与农业及汽车供应链)。**第十四批历史扩展：** 12家工程装备、机器人、流体与轴承公司，66项产品故事、41条薪酬观测、15条职业指标与六张[产业专题图](visuals/README.md#第十四批工程装备与工业底座)。所列公司是代表性研究与扩展清单，不是全球企业的穷尽统计。
+**第一批历史扩展：** 12 家新增企业、40 项独立产品与业务故事；新增4张拆分谱系与历史劳动实证专题图。**第二批历史扩展：** 12家新增企业、37项独立产品故事，新增波音14条合同薪酬/奖金观测。**第三批历史扩展：** 12 家企业、40 项独立产品故事、19 条薪酬与6条职业指标观测；新增历史劳动条件与同招聘岗位地区报价专题图。**第四批历史扩展：** 12 家新增企业、40 项独立产品故事、30 条薪酬及12条职业指标观测；新增[半导体产业链](visuals/semiconductor-value-chain.svg)和[高通中美职级薪酬](visuals/qualcomm-us-cn-grade-pay.svg)专题图。**第五批历史扩展：** 12家汽车与通信企业、45项独立产品故事、63条薪酬及12条职业指标；新增[大众合同工资阶梯](visuals/volkswagen-uaw-wage-progression.svg)、[思科中美职级薪酬](visuals/cisco-us-cn-grade-pay.svg)和[移动通信产业链](visuals/mobile-communication-ecosystem.svg)专题图。**第六批历史扩展：** 12家企业软件与先进制造企业、52项独立产品故事、51条薪酬观测及23条职业指标；新增[企业软件生态图](visuals/enterprise-software-stack.svg)、[SAP中美职级薪酬](visuals/sap-us-cn-grade-pay.svg)、[中芯国际晶圆收入结构](visuals/smic-wafer-mix.svg)专题图。**第七批历史扩展：** 12家数字平台、金融科技与通信能源设备企业、53项独立产品故事、43条薪酬观测及6条职业指标；新增[支付分工图](visuals/payments-value-chain.svg)、[字节跳动中美职级薪酬](visuals/bytedance-us-cn-grade-pay.svg)、[Spotify订阅与月活](visuals/spotify-audience.svg)专题图。**第八批历史扩展：** 12家金融、综合商社、零售、物流及中国工业企业、51项独立产品故事、26条薪酬观测和13条职业指标；新增[物流枢纽辐射](visuals/logistics-hub-spoke.svg)、[UPS合同工资阶梯](visuals/ups-union-pay-progression.svg)、[两家零售帝国的演变](visuals/sears-woolworth-trajectories.svg)专题图。**第九批历史扩展：** 12家钢铁、重型机械、铁路、航运、汽车、电子与中国纺织企业、50项独立产品故事、16条薪酬观测和16条职业指标；新增[两类炼钢工艺路线](visuals/steelmaking-routes.svg)、[Stellantis美国合同薪档](visuals/stellantis-wage-progression.svg)、[NCR分拆谱系](visuals/ncr-split.svg)、[Nucor底薪与历史年收入](visuals/nucor-pay-mix.svg)专题图。**第十批历史扩展：** 12家电气、工业技术、造船、计算机、家电、商贸与中国轻重工业企业、54项独立产品故事、23条薪酬观测和21条职业指标；新增[能源与工业控制路径](visuals/industrial-power-automation.svg)、[UTC与GKN拆分谱系](visuals/utc-gkn-split.svg)、[煤铁产业链历史对照](visuals/kaiping-hanyeping-baosteel.svg)、[美的远航项目](visuals/midea-promotion-cohort.svg)专题图。**第十一批历史扩展：** 12家铝业、化工、轮胎、韩国企业、保险与工程机械，60项独立产品故事，深化美国运通原4项、补3张产品决策图、38条薪酬观测和24条职业指标；新增[铝业与ICI产权](visuals/alcoa-ici-boundaries.svg)、[轮胎产权变迁](visuals/tire-brand-ownership.svg)、[韩国集团谱系](visuals/sk-hanwha-portfolio.svg)、[AIG保险经营](visuals/aig-underwriting.svg)、[米其林管培](visuals/michelin-promotion-path.svg)、[美国运通闭环网络](visuals/amex-network-economics.svg)专题图。**第十二批历史扩展：** 12家工程机械、汽车供应链、航空通信、显示与消费化工集团，65项产品故事、37条薪酬观测及27条职业指标；新增六张[工程设备全周期](visuals/construction-equipment-life.svg)、[汽车供应链](visuals/denso-borgwarner-value-chain.svg)、[历史整车品牌产权](visuals/ih-amc-ownership.svg)、[休斯卫星谱系](visuals/hughes-satellite-ownership.svg)、[TCL与LG化学业务边界](visuals/display-battery-boundary.svg)、[徐工员工培养](visuals/xcmg-employee-development.svg)图解。**第十三批历史扩展：** 12家工业自动化、农业机械、暖通、汽车供应链公司，65项产品故事、43条薪酬观测、23条职业指标与六张[产业专题图](visuals/README.md#第十三批工业自动化与农业及汽车供应链)。**第十四批历史扩展：** 12家工程装备、机器人、流体与轴承公司，66项产品故事、41条薪酬观测、15条职业指标与六张[产业专题图](visuals/README.md#第十四批工程装备与工业底座)。**第十五批历史扩展：** 12家电梯、工程装备、电力与流体控制公司，62项产品故事、63条薪酬观测、23条职业指标与六张[产业专题图](visuals/README.md#第十五批城市基础设施与工业技术)。所列公司是代表性研究与扩展清单，不是全球企业的穷尽统计。
 
 ## 先看图 · 一分钟理解一家企业
 
-[进入图解阅读室：223张企业机制图、10张数字推导图和4张AWS产品图](visuals/README.md)。每家公司先用一个具体问题和一张原创图展示最重要的交易关系、选择或风险，再讲人物与故事；公司档案、产品成长史、文化和薪酬研究保留在后面，以免打断主线。
+[进入图解阅读室：235张企业机制图、10张数字推导图和4张AWS产品图](visuals/README.md)。每家公司先用一个具体问题和一张原创图展示最重要的交易关系、选择或风险，再讲人物与故事；公司档案、产品成长史、文化和薪酬研究保留在后面，以免打断主线。
 
 ![麦当劳一份汉堡如何连接两本账](visuals/12-mcdonalds.svg)
 
-[汉堡背后的商业模式](cases/12-mcdonalds.md#图解开场) · [亚马逊商业飞轮](cases/01-amazon.md#图解开场) · [英伟达的三层能力](cases/51-nvidia.md#图解开场) · [全部223家图解](visuals/README.md)
+[汉堡背后的商业模式](cases/12-mcdonalds.md#图解开场) · [亚马逊商业飞轮](cases/01-amazon.md#图解开场) · [英伟达的三层能力](cases/51-nvidia.md#图解开场) · [全部235家图解](visuals/README.md)
 
 ## 产品图解 · 产品为什么会成为重量级业务
 
-[进入产品图解阅读室：806张产品决策与成长图＋10张专题图](product-visuals/README.md)。覆盖全部223家公司，具体解释每个产品在什么情境下诞生、取舍什么、经过哪些关键节点扩张，以及如何与替代方案比较。部分真实历史数字有新增官方证据；其余保留原有资料、数据口径与限制。
+[进入产品图解阅读室：868张产品决策与成长图＋10张专题图](product-visuals/README.md)。覆盖全部235家公司，具体解释每个产品在什么情境下诞生、取舍什么、经过哪些关键节点扩张，以及如何与替代方案比较。部分真实历史数字有新增官方证据；其余保留原有资料、数据口径与限制。
 
 ![Netflix 的即时观看目录与DVD目录对比](product-visuals/netflix-catalog.svg)
 
@@ -54,7 +54,7 @@
 
 ## 商业思维模型 · 把故事变成可复用的方法
 
-[六大商业模型阅读室：6篇专题、18张原创图解、58条带来源的公开观测](frameworks/README.md) · [223家公司对应表](frameworks/case-map.md) · [SMART决策工作表](frameworks/worksheet.md)。在增长、护城河、人才、资金与风险之间建立可查证的经营判断，不把模拟成本当成公司真实业绩。
+[六大商业模型阅读室：6篇专题、18张原创图解、58条带来源的公开观测](frameworks/README.md) · [235家公司对应表](frameworks/case-map.md) · [SMART决策工作表](frameworks/worksheet.md)。在增长、护城河、人才、资金与风险之间建立可查证的经营判断，不把模拟成本当成公司真实业绩。
 
 ![资本配置先保生存、再选增量项目](frameworks/figures/capital-waterfall.svg)
 
@@ -66,11 +66,11 @@
 - [EC2：把买机器改成开实例](products/01-amazon.md#p06)
 - [Lambda：把服务器再拆到一次函数执行](products/01-amazon.md#p08)
 - [亚马逊全部 28 项产品与业务（含 AWS 数据库、容器、芯片、AI）](products/01-amazon.md)
-- [查看 223 家公司的全部 1053 项产品故事](products/README.md)
+- [查看 235 家公司的全部 1115 项产品故事](products/README.md)
 
 ## 从员工视角读商业帝国
 
-- [223家公司薪酬与中美横向对照](compensation/README.md)：一线时薪、技术职级及奖金股票，另列福利、工时、晋升时间证据。
+- [235家公司薪酬与中美横向对照](compensation/README.md)：一线时薪、技术职级及奖金股票，另列福利、工时、晋升时间证据。
 
 - [星巴克：伙伴文化、Bean Stock、门店升职与美国/中国制度差异](culture/11-starbucks.md)
 - [沃尔玛](culture/32-walmart.md) 和 [Costco](culture/33-costco.md)：一线员工的工资、培养与晋升
@@ -78,7 +78,7 @@
 - [Netflix](culture/18-netflix.md) 和 [微软](culture/10-microsoft.md)：绩效、反馈与员工职业发展
 - [携程](culture/23-ctrip.md)：以随机试验检验混合办公和留任
 - [NVIDIA](culture/51-nvidia.md)、[OpenAI](culture/52-openai.md)、[Anthropic](culture/53-anthropic.md)：前沿技术岗位、人才成长与风险
-- [查看 223 家企业文化与晋升专题](culture/README.md)
+- [查看 235 家企业文化与晋升专题](culture/README.md)
 
 ## 专题 · 人工智能与算力
 
@@ -88,7 +88,7 @@
 
 ## 五十五家公司，八个观察角度
 
-[进入公司图鉴，快速对照 223 家公司的品牌、代表产品、创立时间和经营特点](companies/README.md)。
+[进入公司图鉴，快速对照 235 家公司的品牌、代表产品、创立时间和经营特点](companies/README.md)。
 
 ![商业全景图，按零售、数字入口、内容、消费、品牌、资金、交付和制造展示五十五家公司](atlas/map.svg)
 
@@ -423,6 +423,23 @@
 221. [阿特拉斯·科普柯（Atlas Copco）｜铁路设备厂为什么成为很多人看不见、却离不开的工厂空气与真空帝国？](cases/221-atlas-copco.md)
 222. [斯凯孚（SKF）｜一台机器轴对不准，为什么创造出跨全球行业的摩擦技术公司？](cases/222-skf.md)
 223. [英格索兰（Ingersoll Rand Inc.）｜一个老牌压缩机品牌怎样经历分拆与合并，成为现代流体技术企业？](cases/223-ingersoll-rand.md)
+
+### 工业革命以来的产业帝国（第十五批新增）
+
+[按历史时代阅读](history/README.md)
+
+224. [奥的斯（Otis）｜一根悬吊绳如何变成城市的长期服务合同？](cases/224-otis.md)
+225. [通力（KONE）｜一家机械修理铺如何用建筑空间创新改变电梯行业？](cases/225-kone.md)
+226. [迅达（Schindler）｜如何不增加电梯，让一栋办公楼少一些排队？](cases/226-schindler.md)
+227. [日立建机（Hitachi Construction Machinery）｜日本河川工程经验如何变成全球挖掘机品牌？](cases/227-hitachi-construction.md)
+228. [伊顿（Eaton）｜从车轴零件如何转向AI数据中心电力链？](cases/228-eaton.md)
+229. [艾默生（Emerson Electric）｜一家电机与风扇工厂如何成为流程工业的大脑？](cases/229-emerson.md)
+230. [山特维克（Sandvik）｜钢铁发明怎样演化成矿山与精密加工的技术帝国？](cases/230-sandvik.md)
+231. [阿法拉伐（Alfa Laval）｜一台牛奶分离机怎样变成全世界工厂的节能设备？](cases/231-alfa-laval.md)
+232. [喜利得（Hilti）｜卖电钻为什么不如卖工地的生产效率？](cases/232-hilti.md)
+233. [富世华集团（Husqvarna Group）｜古老金属工厂如何一次次换赛道，最终发明机器人草坪服务？](cases/233-husqvarna.md)
+234. [伟尔集团（Weir）｜为何矿山的长期利润可能来自频繁更换的小部件？](cases/234-weir.md)
+235. [福斯（Flowserve）｜为什么化工厂宁愿为泵的连续运行支付长期维护费？](cases/235-flowserve.md)
 
 ## 怎样写好一家公司
 

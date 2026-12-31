@@ -2,7 +2,7 @@
 
 [图解阅读室](visuals/README.md) · [重量级产品图解](product-visuals/README.md) · 每篇先读图解开场，再读案例故事；公司档案、产品成长史及员工专题后置保留。
 
-**从案例提炼方法：** [六种商业思维模型、223家公司对应表和SMART工作表](frameworks/README.md)，以真实案例检验适用条件及反例。
+**从案例提炼方法：** [六种商业思维模型、235家公司对应表和SMART工作表](frameworks/README.md)，以真实案例检验适用条件及反例。
 
 **跨企业对照：** [5篇专题、19张图解与真实数据](comparisons/README.md)，对比云计算、AI、芯片、零售及成败路径。
 
@@ -351,3 +351,20 @@
 | [阿特拉斯·科普柯（Atlas Copco）](cases/221-atlas-copco.md) | 铁路设备厂为什么成为很多人看不见、却离不开的工厂空气与真空帝国？ | 全球工业生产力技术集团；2018矿山和岩石开挖业务分拆为Epiroc |
 | [斯凯孚（SKF）](cases/222-skf.md) | 一台机器轴对不准，为什么创造出跨全球行业的摩擦技术公司？ | 全球工业轴承与旋转设备技术公司；2026-12-01完成汽车业务SKF Vertevo分拆上市 |
 | [英格索兰（Ingersoll Rand Inc.）](cases/223-ingersoll-rand.md) | 一个老牌压缩机品牌怎样经历分拆与合并，成为现代流体技术企业？ | 2020 Gardner Denver与旧Ingersoll-Rand工业业务合并；旧Ingersoll-Rand plc更名Trane Technologies |
+
+## 工业革命以来的产业帝国 · 第十五批
+
+| 案例 | 问题 | 核心能力 |
+| --- | --- | --- |
+| [奥的斯（Otis）](cases/224-otis.md) | 一根悬吊绳如何变成城市的长期服务合同？ | 全球电梯与服务厂商；2020从United Technologies分拆独立 |
+| [通力（KONE）](cases/225-kone.md) | 一家机械修理铺如何用建筑空间创新改变电梯行业？ | 独立上市电梯集团；家族长期控制，聚焦城市客流 |
+| [迅达（Schindler）](cases/226-schindler.md) | 如何不增加电梯，让一栋办公楼少一些排队？ | 全球电梯集团，具备新装、现代化和长期服务 |
+| [日立建机（Hitachi Construction Machinery）](cases/227-hitachi-construction.md) | 日本河川工程经验如何变成全球挖掘机品牌？ | 由日立集团业务成长后逐步改变股权关系；2027拟改名LANDCROS |
+| [伊顿（Eaton）](cases/228-eaton.md) | 从车轴零件如何转向AI数据中心电力链？ | 电力管理企业；电气、民用航空等多个业务组合，不能把拆分前后业务混用 |
+| [艾默生（Emerson Electric）](cases/229-emerson.md) | 一家电机与风扇工厂如何成为流程工业的大脑？ | 现代自动化技术与软件集团；已退出若干旧业务，2026全年披露为当前口径 |
+| [山特维克（Sandvik）](cases/230-sandvik.md) | 钢铁发明怎样演化成矿山与精密加工的技术帝国？ | 材料科学与应用工程集团，2022材料技术业务分拆为Alleima |
+| [阿法拉伐（Alfa Laval）](cases/231-alfa-laval.md) | 一台牛奶分离机怎样变成全世界工厂的节能设备？ | 热交换、分离与流体处理技术集团，跨能源、食品和海事 |
+| [喜利得（Hilti）](cases/232-hilti.md) | 卖电钻为什么不如卖工地的生产效率？ | 家族信托长期持有的专业建筑科技公司，直销与服务网络 |
+| [富世华集团（Husqvarna Group）](cases/233-husqvarna.md) | 古老金属工厂如何一次次换赛道，最终发明机器人草坪服务？ | 园林、森林与建筑工具集团；摩托车品牌不属于现Husqvarna Group |
+| [伟尔集团（Weir）](cases/234-weir.md) | 为何矿山的长期利润可能来自频繁更换的小部件？ | 专业矿山技术集团，从蒸汽船泵起步，退出若干非矿山业务 |
+| [福斯（Flowserve）](cases/235-flowserve.md) | 为什么化工厂宁愿为泵的连续运行支付长期维护费？ | 全球流体控制企业，现代公司源于Durco与BW/IP合并 |

@@ -331,3 +331,20 @@
 | [阿特拉斯·科普柯（Atlas Copco）](cases/221-atlas-copco.md) | [Atlas Copco XAS 66移动式压缩机实物](https://commons.wikimedia.org/wiki/File:Atlas_Copco_XAS_66.jpg) | 铁路设备厂为什么成为很多人看不见、却离不开的工厂空气与真空帝国？ |
 | [斯凯孚（SKF）](cases/222-skf.md) | [SKF球轴承实物；非所有轴承型号](https://commons.wikimedia.org/wiki/File:SKF_ball_bearing.png) | 一台机器轴对不准，为什么创造出跨全球行业的摩擦技术公司？ |
 | [英格索兰（Ingersoll Rand Inc.）](cases/223-ingersoll-rand.md) | [1910年历史空气压缩机剖面资料，非现代产品](https://commons.wikimedia.org/wiki/File:Ingersoll-Rand_Class_AA-2_air_compressor_cross_section_1910.png) | 一个老牌压缩机品牌怎样经历分拆与合并，成为现代流体技术企业？ |
+
+## 工业革命以来 · 第十五批档案影像（不是视频）
+
+| 案例 | 档案入口 | 阅读提示 |
+| --- | --- | --- |
+| [奥的斯（Otis）](cases/224-otis.md) | [奥的斯电梯实物（后期安装）](https://commons.wikimedia.org/wiki/File:Otis_Elevator.jpg) | 一根悬吊绳如何变成城市的长期服务合同？ |
+| [通力（KONE）](cases/225-kone.md) | [通力电梯实物](https://commons.wikimedia.org/wiki/File:KONE_ELEVATOR.jpg) | 一家机械修理铺如何用建筑空间创新改变电梯行业？ |
+| [迅达（Schindler）](cases/226-schindler.md) | [迅达瑞士测试塔与总部（产品测试设施）](https://commons.wikimedia.org/wiki/File:SchindlerTestTowerHeadOfficeEbikon.jpg) | 如何不增加电梯，让一栋办公楼少一些排队？ |
+| [日立建机（Hitachi Construction Machinery）](cases/227-hitachi-construction.md) | [日立ZAXIS 135 USL液压挖机实物](https://commons.wikimedia.org/wiki/File:Hitachi_ZAXIS_135_USL.jpg) | 日本河川工程经验如何变成全球挖掘机品牌？ |
+| [伊顿（Eaton）](cases/228-eaton.md) | [Eaton BladeUPS设备实物](https://commons.wikimedia.org/wiki/File:Bladeups1.jpg) | 从车轴零件如何转向AI数据中心电力链？ |
+| [艾默生（Emerson Electric）](cases/229-emerson.md) | [艾默生执行器实物](https://commons.wikimedia.org/wiki/File:Emerson_Actuator_%2801%29.JPG) | 一家电机与风扇工厂如何成为流程工业的大脑？ |
+| [山特维克（Sandvik）](cases/230-sandvik.md) | [山特维克DC125R钻机实物](https://commons.wikimedia.org/wiki/File:Sandvik_DC125R_drill_rig.jpg) | 钢铁发明怎样演化成矿山与精密加工的技术帝国？ |
+| [阿法拉伐（Alfa Laval）](cases/231-alfa-laval.md) | [阿法拉伐分离机历史实物](https://commons.wikimedia.org/wiki/File:Alfa_Laval_separator.JPG) | 一台牛奶分离机怎样变成全世界工厂的节能设备？ |
+| [喜利得（Hilti）](cases/232-hilti.md) | [喜利得TE电锤产品实物](https://commons.wikimedia.org/wiki/File:Hilti_TE.jpg) | 卖电钻为什么不如卖工地的生产效率？ |
+| [富世华集团（Husqvarna Group）](cases/233-husqvarna.md) | [Husqvarna 3120XP专业链锯实物](https://commons.wikimedia.org/wiki/File:Husqvarna_3120XP.jpg) | 古老金属工厂如何一次次换赛道，最终发明机器人草坪服务？ |
+| [伟尔集团（Weir）](cases/234-weir.md) | [ESCO挖掘耐磨齿部件现场实物](https://commons.wikimedia.org/wiki/File:ESCO_tooth_system_in_the_field.jpg) | 为何矿山的长期利润可能来自频繁更换的小部件？ |
+| [福斯（Flowserve）](cases/235-flowserve.md) | [工业泵叶轮实物（通用示意，未核品牌）](https://commons.wikimedia.org/wiki/File:Pump_Impellers-1.jpg) | 为什么化工厂宁愿为泵的连续运行支付长期维护费？ |

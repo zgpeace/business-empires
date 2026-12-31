@@ -2,7 +2,7 @@
 
 [薪酬总览](README.md) · [同岗对照](same-role-benchmark.md) · [结构化职业指标CSV](career-metrics.csv)
 
-截至2026-12-31：234 条职业发展、工作强度、股权覆盖及合同工资阶梯指标（含已有证据的结构化记录与本轮新证据）。实际首次晋升平均时间、晋升准备、内部录用比例、员工晋升率、职业发展人数、工时偏好和实际工时**不能混排**。
+截至2026-12-31：257 条职业发展、工作强度、股权覆盖及合同工资阶梯指标（含已有证据的结构化记录与本轮新证据）。实际首次晋升平均时间、晋升准备、内部录用比例、员工晋升率、职业发展人数、工时偏好和实际工时**不能混排**。
 
 ## 1. 晋升速度的真正证据
 
@@ -288,6 +288,18 @@ Comparably非概率抽样；不能把其总评价人数当成某一道工时问�
 | [阿特拉斯·科普柯（Atlas Copco）](221-atlas-copco.md) | 0 | 未核实逐级实际晋升耗时；具体指标见专章 |
 | [斯凯孚（SKF）](222-skf.md) | 0 | 未核实逐级实际晋升耗时；具体指标见专章 |
 | [英格索兰（Ingersoll Rand Inc.）](223-ingersoll-rand.md) | 1 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [奥的斯（Otis）](224-otis.md) | 2 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [通力（KONE）](225-kone.md) | 3 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [迅达（Schindler）](226-schindler.md) | 1 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [日立建机（Hitachi Construction Machinery）](227-hitachi-construction.md) | 2 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [伊顿（Eaton）](228-eaton.md) | 1 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [艾默生（Emerson Electric）](229-emerson.md) | 4 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [山特维克（Sandvik）](230-sandvik.md) | 2 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [阿法拉伐（Alfa Laval）](231-alfa-laval.md) | 1 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [喜利得（Hilti）](232-hilti.md) | 2 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [富世华集团（Husqvarna Group）](233-husqvarna.md) | 1 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [伟尔集团（Weir）](234-weir.md) | 2 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [福斯（Flowserve）](235-flowserve.md) | 2 | 未核实逐级实际晋升耗时；具体指标见专章 |
 
 ### 历史工业企业新增证据：工资档位不是晋升职位
 
@@ -557,3 +569,31 @@ Comparably非概率抽样；不能把其总评价人数当成某一道工时问�
 | [阿利斯-查默斯（Allis-Chalmers，历史）](217-allis-chalmers.md) | 1941 | 0.10 历史USD/小时 | 匹兹堡厂工会；未成为普遍直接加薪；调解后讨论是否调整工资及申诉 | [BLS公报714](https://fraser.stlouisfed.org/files/docs/publications/bls/bls_0714_1942.pdf#page=154) |
 | [比塞洛斯（Bucyrus International，历史）](218-bucyrus.md) | 1941-1942 | 21 % | 三工厂员工；博物馆档案所述男性员工流出比重相对全体员工，公司招聘并培养女性补充生产；非离职率或晋升 | [Bucyrus博物馆2024档案](https://beoldtimers.org/newsletters/2024/summer2024.pdf#page=8) |
 | [英格索兰（Ingersoll Rand Inc.）](223-ingersoll-rand.md) | 2027届校招 | 25 人 | 上海校招公告；招聘计划，而非实际录用、晋升 | [天津工业大学就业网](https://jobs.tiangong.edu.cn/correcruit/content/id/55926.html) |
+
+### 第十五批：员工发展与历史劳动指标（非实际晋升耗时）
+
+| 企业 | 时期 | 指标／数值 | 适用对象及局限 | 来源 |
+| --- | --- | --- | --- | --- |
+| [奥的斯（Otis）](224-otis.md) | 2025 | 约97 % | 适用员工；对价值观与政策完成年度确认，不是员工满意度或晋升率 | [Otis Connect & Thrive](https://www.otis.com/documents/d/otis-2/connect-and-thrive#page=31) |
+| [奥的斯（Otis）](224-otis.md) | 2025 | 30 天 | 具资格新入职员工；需要入职30天内完成规定在线课，非实际晋升时间 | [Otis Connect & Thrive](https://www.otis.com/documents/d/otis-2/connect-and-thrive#page=31) |
+| [通力（KONE）](225-kone.md) | 2025 | 99 % | KONE员工；至少一门课程，包含合规培训；不是晋升率 | [KONE 2025可持续报告](https://www.kone.com/en/Images/KONE%20Sustainability%20Supplement%202025_tcm17-142498.pdf#page=14) |
+| [通力（KONE）](225-kone.md) | 2025完成2024评审 | 97 % | Workday跟踪目标和绩效者；限定系统覆盖员工；非晋升通过率 | [KONE 2025可持续报告](https://www.kone.com/en/Images/KONE%20Sustainability%20Supplement%202025_tcm17-142498.pdf#page=14) |
+| [通力（KONE）](225-kone.md) | 2026-12招聘 | 50 人 | 苏州维保实习生招聘；计划人数非入职实际；另有50名技工岗位公告不合计 | [就业岗公告](https://www.qxwq.org.cn/index.php/work/position/show/23841) |
+| [迅达（Schindler）](226-schindler.md) | 2026-10-01起 | 3 月 | 新招技术员EISC培训适用；2026-10-01将此前三个月新招及之后入职人员自动纳入；是计划覆盖入职窗口而非培训时长 | [Schindler培训公告](https://www.schindler.com/en/media/news-press-releases/schindler-launches-existing-installation-skills-confirmation-elevator-program.html) |
+| [日立建机（Hitachi Construction Machinery）](227-hitachi-construction.md) | 2026-05招聘 | 约2200 人 | 合肥日立建机中方员工；雇主公告称2200余人，另20名日方人员；非晋升 | [日立建机中国高校招聘](https://career.smbu.edu.cn/detail/online?id=3510416) |
+| [日立建机（Hitachi Construction Machinery）](227-hitachi-construction.md) | FY2022–FY2025 | 11 份 | 美国HCM Americas；第三方转录DOL公开记录，非实际入职或签证获批人数 | [LCA汇总](https://elevatestaffing.ai/h1b-data/employer/hitachi-construction-machinery-americas-inc-bc1f9af307) |
+| [伊顿（Eaton）](228-eaton.md) | 2025 | 13140 小时 | 领导与关键文化推动者；总投入时数，不是每人培训或工作时长 | [Eaton可持续报告](https://www.eaton.com/us/en-us/company/sustainability/eaton-2025-sustainability-report.html) |
+| [艾默生（Emerson Electric）](229-emerson.md) | 2025 | 872000 个 | 集团LMS；模块完成数非独立人次 | [Emerson可持续报告](https://ir.emerson.com/_assets/_e20d523dc8947a7a10221992126bf113/emerson/db/1060/9800/document/Emerson%2B2025%2BSustainability%2BReport.pdf#page=67) |
+| [艾默生（Emerson Electric）](229-emerson.md) | 2025 | 64000 人 | 完成至少一门学习员工；公司报告定义；非晋升率 | [Emerson可持续报告](https://ir.emerson.com/_assets/_e20d523dc8947a7a10221992126bf113/emerson/db/1060/9800/document/Emerson%2B2025%2BSustainability%2BReport.pdf#page=67) |
+| [艾默生（Emerson Electric）](229-emerson.md) | 2025 | 78.9 % | Your Voice Counts调查；公司报告分数，非留任/满意度总体或晋升率 | [Emerson可持续报告](https://ir.emerson.com/_assets/_e20d523dc8947a7a10221992126bf113/emerson/db/1060/9800/document/Emerson%2B2025%2BSustainability%2BReport.pdf#page=59) |
+| [艾默生（Emerson Electric）](229-emerson.md) | 2025 | 94 % | 绩效管理系统员工；是目标录入，非目标实现或升职 | [Emerson可持续报告](https://ir.emerson.com/_assets/_e20d523dc8947a7a10221992126bf113/emerson/db/1060/9800/document/Emerson%2B2025%2BSustainability%2BReport.pdf#page=59) |
+| [山特维克（Sandvik）](230-sandvik.md) | 2024年报 | 15 月 | 毕业生计划；计划项目期限，不等于平均晋升时间 | [Sandvik 2024年报](https://www.annualreport.sandvik/en/2024/_assets/downloads/sus-sustainable-business-en-svk-ar24.pdf#page=8) |
+| [山特维克（Sandvik）](230-sandvik.md) | 2026-04招聘 | 4 人 | 滁州欧美克工艺工程师；招聘目标；非实际录取 | [高校就业网](https://career.csu.edu.cn/job/view/id/1187102) |
+| [阿法拉伐（Alfa Laval）](231-alfa-laval.md) | 2025 | 59 % | Alfa Laval集团员工；蓝领员工可参加但未完整合并统计，报告披露口径非晋升率 | [Alfa Laval年报](https://www.alfalaval.us/globalassets/documents/investors/english/annual-reports/2025/annual-and-sustainability-report-2025.pdf#page=49) |
+| [喜利得（Hilti）](232-hilti.md) | 2026-08-31 | 34195 人 | 集团；报告员工数量，不代表晋升人数 | [Hilti前八月销售公告](https://www.hilti.group/content/hilti/CP/XX/en/company/media-relations/media-releases/2026-1-8-sales.html) |
+| [喜利得（Hilti）](232-hilti.md) | 集团案例 | 3 年 | Schaan总部个案Michael；个人案例中的商业学徒项目期，不是平均晋升时间 | [Hilti官方职业故事](https://careers.hilti.group/en/life-at-hilti/culture/a-first-step-that-lasted-20-years-michael-s-apprenticeship-journey-at-hilti/) |
+| [富世华集团（Husqvarna Group）](233-husqvarna.md) | 2024 | 9200 人 | Curious by Nature学习平台；平台提供课程对象，不是已完成培训人数或晋升率 | [Husqvarna 2024年报](https://www.husqvarnagroup.com/sites/husqvarna/files/pr/202504073721-1.pdf#page=17) |
+| [伟尔集团（Weir）](234-weir.md) | 2025 | 87 % | 集团员工调查；参与调查并不等于满意或晋升比例 | [Weir 2025年报](https://docs.publicnow.com/viewDoc?filename=38101%5CEXT%5C63B3B93F0B470E1029DF67290F612189F32AF504_B3EBBC1CBB70312FD7E225E7F5ED2EED87778B7F.PDF#page=31) |
+| [伟尔集团（Weir）](234-weir.md) | 2025 | 15 % | 学习课程完成量；同比增加，而非个人学习时数或升职 | [Weir 2025年报转录](https://financialfilings.com/filings/weir-group-plc/annual-report-esef/2026/33013302/) |
+| [福斯（Flowserve）](235-flowserve.md) | 2025 | 280000+ 个 | 数字合规模块；不是员工人数，也不是培训时间或晋升 | [Flowserve 2025 Impact Report](https://flowserve.co/uploads/20260514/48062774cbaa6c1151317e5d7195b71f.pdf#page=33) |
+| [福斯（Flowserve）](235-flowserve.md) | 2025 | 3 次／每次1年 | 早期职业项目；项目轮换设计，非晋升平均 | [Flowserve 2025 Impact Report](https://flowserve.co/uploads/20260514/48062774cbaa6c1151317e5d7195b71f.pdf#page=33) |

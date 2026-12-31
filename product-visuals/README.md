@@ -1,12 +1,12 @@
 # 产品图解阅读室｜从普通人的问题看产品如何长大
 
-[首页](../README.md) · [全部1053项产品故事](../products/README.md) · [223家公司机制图](../visuals/README.md)
+[首页](../README.md) · [全部1115项产品故事](../products/README.md) · [235家公司机制图](../visuals/README.md)
 
-**从案例提炼方法：** [六种商业思维模型、223家公司对应表和SMART工作表](../frameworks/README.md)，以真实案例检验适用条件及反例。
+**从案例提炼方法：** [六种商业思维模型、235家公司对应表和SMART工作表](../frameworks/README.md)，以真实案例检验适用条件及反例。
 
 **跨企业对照：** [5篇专题、19张图解与真实数据](../comparisons/README.md)，对比云计算、AI、芯片、零售及成败路径。
 
-这一阶段为 **806 项代表产品、业务、失败项目和研究系统** 单独制作决策与演进图，覆盖全部 223 家公司。每张图先问一个具体问题，画出原先的解决方式和新的选择，再以三个关键节点展示扩张过程。原档案中的产品实物、服务或历史照片全部保留；这些新图是原创机制或数据示意，不是历史实物照片、真实界面截图或公司宣传画。
+这一阶段为 **868 项代表产品、业务、失败项目和研究系统** 单独制作决策与演进图，覆盖全部 235 家公司。每张图先问一个具体问题，画出原先的解决方式和新的选择，再以三个关键节点展示扩张过程。原档案中的产品实物、服务或历史照片全部保留；这些新图是原创机制或数据示意，不是历史实物照片、真实界面截图或公司宣传画。
 
 ## 读图示范
 
@@ -26,7 +26,7 @@
 
 [图解 RDS](01-amazon-p07.svg) · [图解 Bedrock](01-amazon-p13.svg) · [图解 CUDA](51-nvidia-p03.svg) · [图解 DGX](51-nvidia-p05.svg) · [图解 MCP](53-anthropic-p06.svg)
 
-## 按产品查找：806张产品决策与成长图
+## 按产品查找：868张产品决策与成长图
 
 | 公司 | 产品或业务 | 先问一个问题 | 读图 | 读完整故事 |
 | --- | --- | --- | --- | --- |
@@ -836,6 +836,68 @@
 | 英格索兰（Ingersoll Rand Inc.） | CENTAC离心压缩机 | 大型工业厂需要连续大流量压缩空气，不适合多台小机器简单堆叠。 | [图解](223-ingersoll-rand-p03.svg) | [故事](../products/223-ingersoll-rand.md#p03) |
 | 英格索兰（Ingersoll Rand Inc.） | 鼓风机、真空与Gardner Denver流体组合 | 污水处理、气力输送或工艺真空的压力和流量要求不同。 | [图解](223-ingersoll-rand-p04.svg) | [故事](../products/223-ingersoll-rand.md#p04) |
 | 英格索兰（Ingersoll Rand Inc.） | 精密泵与计量流体技术 | 化工、食品和实验设备需精确输送液体，错误流量影响质量。 | [图解](223-ingersoll-rand-p05.svg) | [故事](../products/223-ingersoll-rand.md#p05) |
+| 奥的斯（Otis） | 安全乘客电梯 | 1850年代货物提升装置在断绳时存在坠落风险，上层楼难以成为高价值商用空间。 | [图解](224-otis-p01.svg) | [故事](../products/224-otis.md#p01) |
+| 奥的斯（Otis） | 高速与双层电梯 | 高楼早高峰人流密集，增设井道会吞噬可出租楼面。 | [图解](224-otis-p02.svg) | [故事](../products/224-otis.md#p02) |
+| 奥的斯（Otis） | 自动扶梯 | 商场和车站的持续客流不适合全部使用停站式客梯。 | [图解](224-otis-p03.svg) | [故事](../products/224-otis.md#p03) |
+| 奥的斯（Otis） | Gen2紧凑型曳引电梯 | 住宅办公项目希望节省机房空间、提升乘坐体验，并降低安装运维复杂度。 | [图解](224-otis-p04.svg) | [故事](../products/224-otis.md#p04) |
+| 奥的斯（Otis） | Gen3联网电梯 | 建筑物业逐渐采用数字工单、呼梯和状态管理，而传统电梯系统数据分散。 | [图解](224-otis-p05.svg) | [故事](../products/224-otis.md#p05) |
+| 奥的斯（Otis） | 服务维保、数字监测及现代化改造 | 楼建成后设备每天运行，等待故障再修会带来停楼、风险和客户投诉。 | [图解](224-otis-p06.svg) | [故事](../products/224-otis.md#p06) |
+| 通力（KONE） | MonoSpace无机房电梯 | 传统电梯需在楼顶等位置设独立机房，住宅开发商承担额外空间和结构支出。 | [图解](225-kone-p01.svg) | [故事](../products/225-kone.md#p01) |
+| 通力（KONE） | UltraRope高层曳引 | 楼越高，悬挂系统自身重量和行程越是约束；增加电机并非总能解决。 | [图解](225-kone-p02.svg) | [故事](../products/225-kone.md#p02) |
+| 通力（KONE） | 扶梯与自动人行道 | 商场、地铁及机场人员沿走廊或楼层持续移动，短距离大量停站效率低。 | [图解](225-kone-p03.svg) | [故事](../products/225-kone.md#p03) |
+| 通力（KONE） | DX连接电梯与客流集成 | 写字楼访客预约、门禁、机器人配送和电梯往往彼此孤立。 | [图解](225-kone-p04.svg) | [故事](../products/225-kone.md#p04) |
+| 通力（KONE） | 24/7 Connect维保与改造 | 已建电梯故障导致停用，业主要求提前发现异常并降低应急修理。 | [图解](225-kone-p05.svg) | [故事](../products/225-kone.md#p05) |
+| 迅达（Schindler） | 乘客电梯产品平台 | 建筑商希望同一类住宅、酒店及办公项目能快速完成设计、采购和验收。 | [图解](226-schindler-p01.svg) | [故事](../products/226-schindler.md#p01) |
+| 迅达（Schindler） | 扶梯与自动人行道 | 公共交通和零售设施需要持续运送人员而非单批次停站。 | [图解](226-schindler-p02.svg) | [故事](../products/226-schindler.md#p02) |
+| 迅达（Schindler） | PORT目的楼层调度 | 上班高峰，乘客随机选梯导致每台停许多楼层，等候时间长。 | [图解](226-schindler-p03.svg) | [故事](../products/226-schindler.md#p03) |
+| 迅达（Schindler） | Schindler Ahead与现代化更新 | 已有电梯硬件寿命长，但控制系统、通信功能和部件会老化。 | [图解](226-schindler-p04.svg) | [故事](../products/226-schindler.md#p04) |
+| 迅达（Schindler） | RISE自动化安装辅助 | 电梯井内部分重复作业精度高、空间受限，人工操作面临质量与安全挑战。 | [图解](226-schindler-p05.svg) | [故事](../products/226-schindler.md#p05) |
+| 日立建机（Hitachi Construction Machinery） | U05／U06钢索式挖装机 | 战后日本河道与基础设施需要高强度机械化挖装。 | [图解](227-hitachi-construction-p01.svg) | [故事](../products/227-hitachi-construction.md#p01) |
+| 日立建机（Hitachi Construction Machinery） | UH液压挖机与ZAXIS平台 | 液压操作可承载不同挖装动作，施工方需精确操控和可靠的每方土成本。 | [图解](227-hitachi-construction-p02.svg) | [故事](../products/227-hitachi-construction.md#p02) |
+| 日立建机（Hitachi Construction Machinery） | EX大型矿山挖掘机 | 露天矿装载量大，大型运输车辆若装不满或等待会损失全矿吞吐量。 | [图解](227-hitachi-construction-p03.svg) | [故事](../products/227-hitachi-construction.md#p03) |
+| 日立建机（Hitachi Construction Machinery） | 矿用自卸车与电驱方案 | 矿区运矿的道路坡度、循环路线、燃料和轮胎成本决定总产量。 | [图解](227-hitachi-construction-p04.svg) | [故事](../products/227-hitachi-construction.md#p04) |
+| 日立建机（Hitachi Construction Machinery） | 零件与ConSite设备运维 | 承包商和矿场都害怕机器停工等待配件；仅靠频繁卖新机难建立客户信任。 | [图解](227-hitachi-construction-p05.svg) | [故事](../products/227-hitachi-construction.md#p05) |
+| 伊顿（Eaton） | 断路器、开关和配电设备 | 建筑、工厂及计算中心电路负载高，必须隔离故障并控制配送。 | [图解](228-eaton-p01.svg) | [故事](../products/228-eaton.md#p01) |
+| 伊顿（Eaton） | UPS与机房电能质量 | IT机房不可接受停电和供电扰动带来的服务中断。 | [图解](228-eaton-p02.svg) | [故事](../products/228-eaton.md#p02) |
+| 伊顿（Eaton） | 液冷与Boyd Thermal | 高密度GPU机柜不仅需要供电，还需把发热有效移出。 | [图解](228-eaton-p03.svg) | [故事](../products/228-eaton.md#p03) |
+| 伊顿（Eaton） | 车辆动力管理与商业车辆技术 | 商用车需要有效传递扭矩、可靠换挡及长途使用寿命。 | [图解](228-eaton-p04.svg) | [故事](../products/228-eaton.md#p04) |
+| 伊顿（Eaton） | 民用航空电气与流体组件 | 民航供应链要求组件轻量、稳定、可维护且通过全套适航验证。 | [图解](228-eaton-p05.svg) | [故事](../products/228-eaton.md#p05) |
+| 艾默生（Emerson Electric） | Fisher控制阀与执行机构 | 化工、水处理、电力等流程需要连续调整介质流量与压力，不可靠控制会影响品质和设备安全。 | [图解](229-emerson-p01.svg) | [故事](../products/229-emerson.md#p01) |
+| 艾默生（Emerson Electric） | Rosemount过程测量仪表 | 过程工厂如果不能及时感知压力、温度和流量，控制系统很容易误判。 | [图解](229-emerson-p02.svg) | [故事](../products/229-emerson.md#p02) |
+| 艾默生（Emerson Electric） | DeltaV过程控制平台 | 流程工程师需要把大量仪表与控制回路在同一环境协调，避免手工操作和孤岛系统。 | [图解](229-emerson-p03.svg) | [故事](../products/229-emerson.md#p03) |
+| 艾默生（Emerson Electric） | AspenTech工业优化软件 | 设备能稳定运行后，客户希望降低能源、提高产量并减少计划与工艺模型脱节。 | [图解](229-emerson-p04.svg) | [故事](../products/229-emerson.md#p04) |
+| 艾默生（Emerson Electric） | NI测试与测量平台 | 工业和电子研发需要可复现的测试，量产时需验证设备符合质量规格。 | [图解](229-emerson-p05.svg) | [故事](../products/229-emerson.md#p05) |
+| 山特维克（Sandvik） | 钻钢、钻头与硬质合金工具 | 岩石坚硬，普通钢钻头磨耗快；矿工和承包商损失停工换件时间。 | [图解](230-sandvik-p01.svg) | [故事](../products/230-sandvik.md#p01) |
+| 山特维克（Sandvik） | Coromant金属切削刀具 | 汽车、机械零件加工需稳定尺寸和较低机床时间，刀具磨损直接影响良品率。 | [图解](230-sandvik-p02.svg) | [故事](../products/230-sandvik.md#p02) |
+| 山特维克（Sandvik） | 矿用钻机与AutoMine自动化 | 地下和露天矿的设备操作空间受限，人员暴露、班次、调度影响效率。 | [图解](230-sandvik-p03.svg) | [故事](../products/230-sandvik.md#p03) |
+| 山特维克（Sandvik） | 岩石处理与破碎筛分 | 矿石或骨料必须经破碎分级，后续生产线依赖稳定粒径分布。 | [图解](230-sandvik-p04.svg) | [故事](../products/230-sandvik.md#p04) |
+| 山特维克（Sandvik） | CAD/CAM与制造软件 | 复杂零件数控加工需把设计、刀路、机床及测量连接，手工编程慢且误差难追溯。 | [图解](230-sandvik-p05.svg) | [故事](../products/230-sandvik.md#p05) |
+| 阿法拉伐（Alfa Laval） | 离心奶油分离与高速分离机 | 乳农需要尽快分离乳脂，沉降法慢且批次不稳定。 | [图解](231-alfa-laval-p01.svg) | [故事](../products/231-alfa-laval.md#p01) |
+| 阿法拉伐（Alfa Laval） | 板式换热器 | 工业生产与楼宇能源系统常需冷热流体交换，体积和温差损耗影响效率。 | [图解](231-alfa-laval-p02.svg) | [故事](../products/231-alfa-laval.md#p02) |
+| 阿法拉伐（Alfa Laval） | 卧螺离心机与固液分离 | 工业污泥、食品及矿业浆料有固态颗粒，沉降慢占空间且工序受限。 | [图解](231-alfa-laval-p03.svg) | [故事](../products/231-alfa-laval.md#p03) |
+| 阿法拉伐（Alfa Laval） | 卫生级阀泵与CIP清洗 | 乳制品、药品和饮料设备批次切换必须避免残留或污染，拆机清洗耗时。 | [图解](231-alfa-laval-p04.svg) | [故事](../products/231-alfa-laval.md#p04) |
+| 阿法拉伐（Alfa Laval） | 船舶分离、换热与PureBallast | 船舶运行需要燃油和其他介质净化、冷热管理，压载水还需符合适用环境要求。 | [图解](231-alfa-laval-p05.svg) | [故事](../products/231-alfa-laval.md#p05) |
+| 喜利得（Hilti） | DX专业直接固定工具 | 工地有大量需要重复固定的作业，钻孔和逐次安装可能费时。 | [图解](232-hilti-p01.svg) | [故事](../products/232-hilti.md#p01) |
+| 喜利得（Hilti） | TE电锤及专业钻孔 | 混凝土等基材钻孔劳动强，普通工具的可靠性和效率不满足专业建筑频繁作业。 | [图解](232-hilti-p02.svg) | [故事](../products/232-hilti.md#p02) |
+| 喜利得（Hilti） | 工程锚栓、结构固定及防火系统 | 建筑承重连接、机电固定及贯穿孔需要完整设计依据和合规文件，单个零件不够。 | [图解](232-hilti-p03.svg) | [故事](../products/232-hilti.md#p03) |
+| 喜利得（Hilti） | Fleet Management工具车队管理 | 承包商买大量工具后面临故障、遗失、闲置以及更换预算不确定。 | [图解](232-hilti-p04.svg) | [故事](../products/232-hilti.md#p04) |
+| 喜利得（Hilti） | Nuron统一电池电动工具平台 | 工地多种电动工具需要不同电池、充电器和备用件，切换占用现场资源。 | [图解](232-hilti-p05.svg) | [故事](../products/232-hilti.md#p05) |
+| 喜利得（Hilti） | ON!Track工具资产管理 | 多个工地之间调拨工具，账本库存常与实物位置不一致，丢失后还要重复购买。 | [图解](232-hilti-p06.svg) | [故事](../products/232-hilti.md#p06) |
+| 富世华集团（Husqvarna Group） | 历史民用缝纫机与消费制造 | 早期工场必须面对民用需求和制造技术变化，不能永远依赖原始产品。 | [图解](233-husqvarna-p01.svg) | [故事](../products/233-husqvarna.md#p01) |
+| 富世华集团（Husqvarna Group） | 专业链锯和X-Cut锯链 | 林业工人和维护人员需要可靠切割，工具重量、振动、耗材和维修影响工期及劳动。 | [图解](233-husqvarna-p02.svg) | [故事](../products/233-husqvarna.md#p02) |
+| 富世华集团（Husqvarna Group） | Automower机器人割草 | 住宅及商业草坪需要经常维护，人力投入随面积和季节增长。 | [图解](233-husqvarna-p03.svg) | [故事](../products/233-husqvarna.md#p03) |
+| 富世华集团（Husqvarna Group） | Gardena灌溉和智能园林 | 花园不同植物需不同浇水时间，手动管理耗时且易浪费水。 | [图解](233-husqvarna-p04.svg) | [故事](../products/233-husqvarna.md#p04) |
+| 富世华集团（Husqvarna Group） | 建筑切割、钻孔及地面处理设备 | 施工方在混凝土、石材等处理任务需稳定设备与磨料耗材，停机会延误项目。 | [图解](233-husqvarna-p05.svg) | [故事](../products/233-husqvarna.md#p05) |
+| 伟尔集团（Weir） | Warman耐磨矿浆泵 | 选矿浆料含磨蚀性固体，普通清水泵的寿命和可靠性难适应矿山。 | [图解](234-weir-p01.svg) | [故事](../products/234-weir.md#p01) |
+| 伟尔集团（Weir） | 旋流器与选矿分级 | 磨矿后固体粒度分布不均，不合适粒级影响后段回收和循环负荷。 | [图解](234-weir-p02.svg) | [故事](../products/234-weir.md#p02) |
+| 伟尔集团（Weir） | ESCO Ground Engaging Tools | 大型铲斗和挖装设备反复接触硬岩，部件磨损严重且停机换件有成本。 | [图解](234-weir-p03.svg) | [故事](../products/234-weir.md#p03) |
+| 伟尔集团（Weir） | 高压辊磨及矿石处理系统 | 矿石品位、能源和水资源约束促使客户寻找更有效的破碎和磨矿方案。 | [图解](234-weir-p04.svg) | [故事](../products/234-weir.md#p04) |
+| 伟尔集团（Weir） | Motion Metrics与矿山数字优化 | 矿山设备状态、磨损和装载数据若靠人工巡检或事后估算难及时发现问题。 | [图解](234-weir-p05.svg) | [故事](../products/234-weir.md#p05) |
+| 福斯（Flowserve） | Durco及工业离心泵 | 化工、电力及水工艺需要持续输送液体，选型不当可造成能耗或维护支出。 | [图解](235-flowserve-p01.svg) | [故事](../products/235-flowserve.md#p01) |
+| 福斯（Flowserve） | 正排量与真空液体处理 | 高粘度液体或某些工艺要求流量、压力与精确性，离心泵未必适用。 | [图解](235-flowserve-p02.svg) | [故事](../products/235-flowserve.md#p02) |
+| 福斯（Flowserve） | 阀门、执行器与流量控制 | 工业厂要安全隔离、切换或调节流体，阀门不适配会引起停产或质量问题。 | [图解](235-flowserve-p03.svg) | [故事](../products/235-flowserve.md#p03) |
+| 福斯（Flowserve） | 机械密封与密封辅助系统 | 泵轴等运动部件与流体界面需减少泄漏，密封失效会带来安全、产品和环境影响。 | [图解](235-flowserve-p04.svg) | [故事](../products/235-flowserve.md#p04) |
+| 福斯（Flowserve） | Quick Response Center及售后服务 | 大量已安装泵阀使用多年，停工时客户需要迅速获得可靠备件和技术支持。 | [图解](235-flowserve-p05.svg) | [故事](../products/235-flowserve.md#p05) |
 
 ## 算清楚一笔账：10张专题图
 

@@ -57,10 +57,10 @@ def build_data():
                                photo=asset(img_src(r[3])), photoSource=first_link(r[3])[1],
                                photoLabel=first_link(r[3])[0], highlight=clean(r[4]))
     for c in companies.values():
-        m = re.search(r"\b(17\d{2}|18\d{2}|19\d{2}|20\d{2})\b", c.get("founded", ""))
+        m = re.search(r"\b(16\d{2}|17\d{2}|18\d{2}|19\d{2}|20\d{2})\b", c.get("founded", ""))
         y = int(m.group()) if m else 0
         c["foundedYear"] = y
-        c["era"] = next((label for lo,hi,label in ((1750,1849,"1750–1849 蒸汽与机械化"),(1850,1913,"1850–1913 钢铁与电气"),(1914,1945,"1914–1945 规模制造"),(1946,1979,"1946–1979 战后工业与电子"),(1980,1999,"1980–1999 全球化与数字化"),(2000,9999,"2000–至今 平台与AI")) if lo <= y <= hi),"年代未核实")
+        c["era"] = next((label for lo,hi,label in ((1600,1749,"1750年前 历史源流"),(1750,1849,"1750–1849 蒸汽与机械化"),(1850,1913,"1850–1913 钢铁与电气"),(1914,1945,"1914–1945 规模制造"),(1946,1979,"1946–1979 战后工业与电子"),(1980,1999,"1980–1999 全球化与数字化"),(2000,9999,"2000–至今 平台与AI")) if lo <= y <= hi),"年代未核实")
     for r in rows("frameworks/case-map.md"):
         if len(r)<4 or not (slug:=slug_for(r[0])): continue
         companies[slug].update(models=[dict(label=first_link(x)[0], path="frameworks/"+first_link(x)[1].replace(".md",".html")) for x in r[1:3]], question=clean(r[3]))

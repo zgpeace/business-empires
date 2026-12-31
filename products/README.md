@@ -1,16 +1,16 @@
-# 重量级产品成长史 · 223 家公司 / 1053 项产品与业务
+# 重量级产品成长史 · 235 家公司 / 1115 项产品与业务
 
 [全书目录](../README.md) · [企业文化与员工发展](../culture/README.md) · [公司图鉴](../companies/README.md) · [生态位全景](../atlas/README.md)
 
-**从案例提炼方法：** [六种商业思维模型、223家公司对应表和SMART工作表](../frameworks/README.md)，以真实案例检验适用条件及反例。
+**从案例提炼方法：** [六种商业思维模型、235家公司对应表和SMART工作表](../frameworks/README.md)，以真实案例检验适用条件及反例。
 
 **跨企业对照：** [5篇专题、19张图解与真实数据](../comparisons/README.md)，对比云计算、AI、芯片、零售及成败路径。
 
 **资料核对截止：2026-12-31（北京时间）。** 原案例延续到最近有可靠公开证据的产品或经营节点；上市、预览、正式商用、交付、财务结果及未来计划分别标注。公司未公开的产品级营收、利润、市场份额不拿集团数据冒充。个别历史品牌无连续数据，明确记录可核实的最后节点与局限。
 
-[806项产品决策与成长图及10张专题图](../product-visuals/README.md)：覆盖223家公司，按真实需求、旧方案、新选择、扩张节点、数据与竞争边界阅读。原有335项及十四批新纳入718项产品（原美国运通四项亦深化）的史实、图片和资料保留。
+[868项产品决策与成长图及10张专题图](../product-visuals/README.md)：覆盖235家公司，按真实需求、旧方案、新选择、扩张节点、数据与竞争边界阅读。原有335项及十五批新纳入780项产品（原美国运通四项亦深化）的史实、图片和资料保留。
 
-**1053 项各自独立展开**：背景与选择、成长故事、关键数据、竞争对手与验证、产品或服务视觉资料及出处。原有公司时间线继续保留；历史档案照片和原创机制图并列，逐产品入口直接跳至对应章节。历史业务、研究成果、失败项目和不同渠道按实际口径标明。图片为有出处的外链，少数难以取得合适照片的案例采用原创机制示意图；外部页面和图库可能变更。
+**1115 项各自独立展开**：背景与选择、成长故事、关键数据、竞争对手与验证、产品或服务视觉资料及出处。原有公司时间线继续保留；历史档案照片和原创机制图并列，逐产品入口直接跳至对应章节。历史业务、研究成果、失败项目和不同渠道按实际口径标明。图片为有出处的外链，少数难以取得合适照片的案例采用原创机制示意图；外部页面和图库可能变更。
 
 每篇沿着真实需求、首版产品、产品化与扩张、规模证据和所遇限制展开；SMART（具体、可衡量、可实现、相关、有时限）是读者的复盘及试点验收框架，不是历史企业内部 KPI 的推定。
 
@@ -239,3 +239,15 @@
 | [阿特拉斯·科普柯（Atlas Copco）](../cases/221-atlas-copco.md#重量级产品成长史) | [6 项逐项详解](221-atlas-copco.md) | 铁路设备厂为什么成为很多人看不见、却离不开的工厂空气与真空帝国？ | 2026Q3收入479.20亿瑞典克朗（上年416.21亿，有机增长11%），营业利润99.50亿、利润率20.8%；订单523.38亿（有机增长25%）。均为集团口径。 | [核对资料](https://www.atlascopcogroup.com/en/media/press-releases/2026/2026-q3) |
 | [斯凯孚（SKF）](../cases/222-skf.md#重量级产品成长史) | [5 项逐项详解](222-skf.md) | 一台机器轴对不准，为什么创造出跨全球行业的摩擦技术公司？ | 2026Q3持续经营净销售174.67亿瑞典克朗（上年165.62亿），营业利润27.78亿，调整后28.45亿；汽车已列终止经营。12月1日完成Vertevo分拆上市。 | [核对资料](https://www.skf.com/financial-reports-service/download/2248/report/Q3_2026_Eng?failover=true#page=1) |
 | [英格索兰（Ingersoll Rand Inc.）](../cases/223-ingersoll-rand.md#重量级产品成长史) | [5 项逐项详解](223-ingersoll-rand.md) | 一个老牌压缩机品牌怎样经历分拆与合并，成为现代流体技术企业？ | 2026Q3集团营收20.65亿美元（+6%，有机+4%），调整EBITDA 5.84亿美元（+7%），利润率28.3%，自由现金流6.23亿美元（调整定义）。非单品销售。 | [核对资料](https://www.sec.gov/Archives/edgar/data/1699150/000162828026068260/ir2026q3ex991.htm) |
+| [奥的斯（Otis）](../cases/224-otis.md#重量级产品成长史) | [6 项逐项详解](224-otis.md) | 一根悬吊绳如何变成城市的长期服务合同？ | 2026Q3集团销售同比+6%，服务销售+8%，新设备+3%；服务经营利润率24.2%，环比提升1个百分点。服务与单一机型收入不同。 | [核对资料](https://www.otisinvestors.com/news/news-details/2026/OTIS-REPORTS-THIRD-QUARTER-2026-RESULTS/default.aspx) |
+| [通力（KONE）](../cases/225-kone.md#重量级产品成长史) | [5 项逐项详解](225-kone.md) | 一家机械修理铺如何用建筑空间创新改变电梯行业？ | 2026Q3销售29.06亿欧元（+5.2%），调整EBIT 3.69亿欧元、利润率12.7%；三季度订单22.929亿欧元，集团口径。 | [核对资料](https://www.kone.com/global/en/newsroom/releases/2026/interim-report-of-kone-corporation-for-januaryseptember-2026-2026-10-28.html) |
+| [迅达（Schindler）](../cases/226-schindler.md#重量级产品成长史) | [5 项逐项详解](226-schindler.md) | 如何不增加电梯，让一栋办公楼少一些排队？ | 2026前三季营收81.62亿瑞郎、订单87.35亿瑞郎，本地币分别增长2.6%和5.2%；EBIT 11.02亿瑞郎、利润率13.5%。 | [核对资料](https://group.schindler.com/en/media/press-releases/key-figures-september-2026.html) |
+| [日立建机（Hitachi Construction Machinery）](../cases/227-hitachi-construction.md#重量级产品成长史) | [5 项逐项详解](227-hitachi-construction.md) | 日本河川工程经验如何变成全球挖掘机品牌？ | 截至2026-09的FY2026上半财年收入达同期历史高位，公司称零件服务及汇率影响支持增长；2026-10-30宣布新品牌活动，计划2027-04改名（尚未生效）。 | [核对资料](https://www.hitachicm.com/global/en/news/press-releases/2026/26-10-30/) |
+| [伊顿（Eaton）](../cases/228-eaton.md#重量级产品成长史) | [5 项逐项详解](228-eaton.md) | 从车轴零件如何转向AI数据中心电力链？ | 2026Q3销售89亿美元、同比+28%（有机+19%、并购+8%、汇率+1%）；分部利润率25.3%。Boyd Thermal在2026完成收购，非全部销售增量。 | [核对资料](https://www.eaton.com/us/en-us/company/news-insights/news-releases/2026/eaton-reports-record-third-quarter-2026-results.html) |
+| [艾默生（Emerson Electric）](../cases/229-emerson.md#重量级产品成长史) | [5 项逐项详解](229-emerson.md) | 一家电机与风扇工厂如何成为流程工业的大脑？ | 截至2026-09-30的FY2026净销售189.82亿美元（+5%），Q4销售52.01亿美元（+7%）；11月4日披露。全年与集团单品、被出售旧业务不同。 | [核对资料](https://ir.emerson.com/news-events/press-releases/detail/649/emerson-reports-fourth-quarter-and-full-year-2026-results-provides-initial-2027-outlook) |
+| [山特维克（Sandvik）](../cases/230-sandvik.md#重量级产品成长史) | [5 项逐项详解](230-sandvik.md) | 钢铁发明怎样演化成矿山与精密加工的技术帝国？ | 2026Q3营收377.28亿瑞典克朗（上年292.18亿）；固定汇率增长26%、有机增长25%；调整EBITA率22.5%。Alleima数据不得并入。 | [核对资料](https://www.home.sandvik/en/news-and-media/news/2026/10/interim-report-third-quarter-2026/) |
+| [阿法拉伐（Alfa Laval）](../cases/231-alfa-laval.md#重量级产品成长史) | [5 项逐项详解](231-alfa-laval.md) | 一台牛奶分离机怎样变成全世界工厂的节能设备？ | 2026Q3净销售185.96亿瑞典克朗（报告+8%、有机+6%）；订单232.33亿（+36%、有机+33%）；调整EBITA率18.1%。 | [核对资料](https://www.alfalaval.com/media/news/investors/2026/alfa-laval-ab-publ-interim-report-1-july-30-september-2026/) |
+| [喜利得（Hilti）](../cases/232-hilti.md#重量级产品成长史) | [6 项逐项详解](232-hilti.md) | 卖电钻为什么不如卖工地的生产效率？ | 2026前8个月销售42.44亿瑞士法郎（+1.9%、当地币+5.9%）；净利润3.89亿瑞郎（+25.5%），8月底员工34,195人。 | [核对资料](https://www.hilti.group/content/hilti/CP/XX/en/company/media-relations/media-releases/2026-1-8-sales.html) |
+| [富世华集团（Husqvarna Group）](../cases/233-husqvarna.md#重量级产品成长史) | [5 项逐项详解](233-husqvarna.md) | 古老金属工厂如何一次次换赛道，最终发明机器人草坪服务？ | 2026Q3净销售90.12亿瑞典克朗（-2%，有机-5%）；经营亏损3.34亿克朗、利润率-3.7%，不把季节性集团亏损视为机器人产品独立亏损。 | [核对资料](https://www.husqvarnagroup.com/en/press/interim-report-january-september-2026-2490517) |
+| [伟尔集团（Weir）](../cases/234-weir.md#重量级产品成长史) | [5 项逐项详解](234-weir.md) | 为何矿山的长期利润可能来自频繁更换的小部件？ | 2026Q3集团订单+8%（含并购），售后订单+10%，原始设备订单+3%；2026-11-04披露交易更新，订单不等同营收。 | [核对资料](https://www.global.weir/newsroom/global-news/2026/weir-q3-2026-ims/) |
+| [福斯（Flowserve）](../cases/235-flowserve.md#重量级产品成长史) | [5 项逐项详解](235-flowserve.md) | 为什么化工厂宁愿为泵的连续运行支付长期维护费？ | 2026Q3总订单13.8亿美元（报告+14%、有机+8%），售后订单7.28亿、积压订单35亿、经营利润率12.5%（调整16.5%）。订单不是营收。 | [核对资料](https://ir.flowserve.com/news-events/news-details/2026/Flowserve-Corporation-Reports-Third-Quarter-2026-Results/default.aspx) |

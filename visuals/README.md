@@ -1,14 +1,14 @@
 # 图解阅读室：先看图，再读企业故事
 
-[全书目录](../README.md) · [公司图鉴](../companies/README.md) · [1053项产品故事](../products/README.md) · [全景路线图](../atlas/README.md)
+[全书目录](../README.md) · [公司图鉴](../companies/README.md) · [1115项产品故事](../products/README.md) · [全景路线图](../atlas/README.md)
 
-**从案例提炼方法：** [六种商业思维模型、223家公司对应表和SMART工作表](../frameworks/README.md)，以真实案例检验适用条件及反例。
+**从案例提炼方法：** [六种商业思维模型、235家公司对应表和SMART工作表](../frameworks/README.md)，以真实案例检验适用条件及反例。
 
 **跨企业对照：** [5篇专题、19张图解与真实数据](../comparisons/README.md)，对比云计算、AI、芯片、零售及成败路径。
 
 这里不是另一份企业数据清单。选择一张图，从一笔订单、一件产品或一个关键取舍看进一家企业。图中**机制示意**与**历史实测数据**、**算术假设**分开标注；箭头要结合标题理解，相关不是因果证明。完整来源和企业档案在原章。
 
-**继续深入产品：** [806张产品决策图与10张计算专题图](../product-visuals/README.md)，将企业级机制深入到逐个产品的取舍、成长、资金流与竞争。
+**继续深入产品：** [868张产品决策图与10张计算专题图](../product-visuals/README.md)，将企业级机制深入到逐个产品的取舍、成长、资金流与竞争。
 
 ## 先从三个生活场景开始
 
@@ -30,7 +30,7 @@
 
 [对象储存 S3](../products/01-amazon.md#p05) · [计算实例 EC2](../products/01-amazon.md#p06) · [事件函数 Lambda](../products/01-amazon.md#p08)
 
-## 223 家公司：按问题而不是术语阅读
+## 235 家公司：按问题而不是术语阅读
 
 | 公司 | 图解关键问题 | 图解 | 原章 |
 | --- | --- | --- | --- |
@@ -257,6 +257,18 @@
 | 阿特拉斯·科普柯（Atlas Copco） | 铁路设备厂为什么成为很多人看不见、却离不开的工厂空气与真空帝国？ | [成长路径](221-atlas-copco.svg) | [故事](../cases/221-atlas-copco.md#图解开场) |
 | 斯凯孚（SKF） | 一台机器轴对不准，为什么创造出跨全球行业的摩擦技术公司？ | [成长路径](222-skf.svg) | [故事](../cases/222-skf.md#图解开场) |
 | 英格索兰（Ingersoll Rand Inc.） | 一个老牌压缩机品牌怎样经历分拆与合并，成为现代流体技术企业？ | [成长路径](223-ingersoll-rand.svg) | [故事](../cases/223-ingersoll-rand.md#图解开场) |
+| 奥的斯（Otis） | 一根悬吊绳如何变成城市的长期服务合同？ | [成长路径](224-otis.svg) | [故事](../cases/224-otis.md#图解开场) |
+| 通力（KONE） | 一家机械修理铺如何用建筑空间创新改变电梯行业？ | [成长路径](225-kone.svg) | [故事](../cases/225-kone.md#图解开场) |
+| 迅达（Schindler） | 如何不增加电梯，让一栋办公楼少一些排队？ | [成长路径](226-schindler.svg) | [故事](../cases/226-schindler.md#图解开场) |
+| 日立建机（Hitachi Construction Machinery） | 日本河川工程经验如何变成全球挖掘机品牌？ | [成长路径](227-hitachi-construction.svg) | [故事](../cases/227-hitachi-construction.md#图解开场) |
+| 伊顿（Eaton） | 从车轴零件如何转向AI数据中心电力链？ | [成长路径](228-eaton.svg) | [故事](../cases/228-eaton.md#图解开场) |
+| 艾默生（Emerson Electric） | 一家电机与风扇工厂如何成为流程工业的大脑？ | [成长路径](229-emerson.svg) | [故事](../cases/229-emerson.md#图解开场) |
+| 山特维克（Sandvik） | 钢铁发明怎样演化成矿山与精密加工的技术帝国？ | [成长路径](230-sandvik.svg) | [故事](../cases/230-sandvik.md#图解开场) |
+| 阿法拉伐（Alfa Laval） | 一台牛奶分离机怎样变成全世界工厂的节能设备？ | [成长路径](231-alfa-laval.svg) | [故事](../cases/231-alfa-laval.md#图解开场) |
+| 喜利得（Hilti） | 卖电钻为什么不如卖工地的生产效率？ | [成长路径](232-hilti.svg) | [故事](../cases/232-hilti.md#图解开场) |
+| 富世华集团（Husqvarna Group） | 古老金属工厂如何一次次换赛道，最终发明机器人草坪服务？ | [成长路径](233-husqvarna.svg) | [故事](../cases/233-husqvarna.md#图解开场) |
+| 伟尔集团（Weir） | 为何矿山的长期利润可能来自频繁更换的小部件？ | [成长路径](234-weir.svg) | [故事](../cases/234-weir.md#图解开场) |
+| 福斯（Flowserve） | 为什么化工厂宁愿为泵的连续运行支付长期维护费？ | [成长路径](235-flowserve.svg) | [故事](../cases/235-flowserve.md#图解开场) |
 
 ## 算一算：十个最值得用数字画出来的问题
 
@@ -373,3 +385,12 @@
 - [Terex业务组合变化](terex-portfolio-restructuring.svg)
 - [压缩空气与运动底座](atlas-ingersoll-skf-flow-motion.svg)
 - [SKF分拆数据边界](skf-vertevo-boundary.svg)
+
+### 第十五批：城市基础设施与工业技术
+
+- [电梯服务商业飞轮](elevator-service-flywheel.svg)
+- [电梯目的楼层调度](elevator-destination-control.svg)
+- [Eaton从电网到芯片](eaton-grid-to-chip.svg)
+- [流程工业控制与流体闭环](process-automation-loop.svg)
+- [矿山设备与磨损经济](mining-wear-and-uptime.svg)
+- [专业工具与资产系统](hilti-husqvarna-tool-systems.svg)

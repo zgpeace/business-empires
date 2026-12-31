@@ -640,3 +640,46 @@
 - 阿特拉斯·科普柯（Atlas Copco） · 移动式压缩与现场动力：[Atlas Copco XAS 66移动式压缩机实物](https://commons.wikimedia.org/wiki/File:Atlas_Copco_XAS_66.jpg)（作者及许可见文件页）
 - 斯凯孚（SKF） · 滚子轴承与工业轴承组：[SKF球轴承实物；非所有轴承型号](https://commons.wikimedia.org/wiki/File:SKF_ball_bearing.png)（作者及许可见文件页）
 - 英格索兰（Ingersoll Rand Inc.） · 往复式空气压缩机：[1910年历史空气压缩机剖面资料，非现代产品](https://commons.wikimedia.org/wiki/File:Ingersoll-Rand_Class_AA-2_air_compressor_cross_section_1910.png)（作者及许可见文件页）
+
+## 第十五批工业革命档案与品牌图（远程引用）
+
+各图为 Wikimedia Commons 的源文件外链，作者、原始来源、版权与许可见文件页；商标归权利人，非合作或背书。历史图不是宣传图。若远程资源受限，可用资料页与本书原创图；不将档案照伪称当时广告。部分历史档案为后期设备或相关厂房，见图注。
+
+| 公司 | 标志出处 | 档案图片及许可 |
+| --- | --- | --- |
+| 奥的斯（Otis） | [品牌标志](https://commons.wikimedia.org/wiki/File:Otis_logo.SVG) | [奥的斯电梯实物（后期安装）](https://commons.wikimedia.org/wiki/File:Otis_Elevator.jpg) |
+| 通力（KONE） | [品牌标志](https://commons.wikimedia.org/wiki/File:KONE.svg) | [通力电梯实物](https://commons.wikimedia.org/wiki/File:KONE_ELEVATOR.jpg) |
+| 迅达（Schindler） | [品牌标志](https://commons.wikimedia.org/wiki/File:Schindler_Logo.jpg) | [迅达瑞士测试塔与总部（产品测试设施）](https://commons.wikimedia.org/wiki/File:SchindlerTestTowerHeadOfficeEbikon.jpg) |
+| 日立建机（Hitachi Construction Machinery） | [品牌标志](https://commons.wikimedia.org/wiki/File:Hitachi_Construction_Machinery_Australia_logo_20131127.jpg) | [日立ZAXIS 135 USL液压挖机实物](https://commons.wikimedia.org/wiki/File:Hitachi_ZAXIS_135_USL.jpg) |
+| 伊顿（Eaton） | [品牌标志](https://commons.wikimedia.org/wiki/File:Eaton%27s_logo.svg) | [Eaton BladeUPS设备实物](https://commons.wikimedia.org/wiki/File:Bladeups1.jpg) |
+| 艾默生（Emerson Electric） | [品牌标志](https://commons.wikimedia.org/wiki/File:Logo_Emerson.svg) | [艾默生执行器实物](https://commons.wikimedia.org/wiki/File:Emerson_Actuator_%2801%29.JPG) |
+| 山特维克（Sandvik） | [品牌标志](https://commons.wikimedia.org/wiki/File:Sandvik_Logo.svg) | [山特维克DC125R钻机实物](https://commons.wikimedia.org/wiki/File:Sandvik_DC125R_drill_rig.jpg) |
+| 阿法拉伐（Alfa Laval） | [品牌标志](https://commons.wikimedia.org/wiki/File:AlfaLaval-Logo.svg) | [阿法拉伐分离机历史实物](https://commons.wikimedia.org/wiki/File:Alfa_Laval_separator.JPG) |
+| 喜利得（Hilti） | [品牌标志](https://commons.wikimedia.org/wiki/File:Hilti_logo.svg) | [喜利得TE电锤产品实物](https://commons.wikimedia.org/wiki/File:Hilti_TE.jpg) |
+| 富世华集团（Husqvarna Group） | [品牌标志](https://commons.wikimedia.org/wiki/File:Husqvarna_Group_logo.jpg) | [Husqvarna 3120XP专业链锯实物](https://commons.wikimedia.org/wiki/File:Husqvarna_3120XP.jpg) |
+| 伟尔集团（Weir） | [品牌标志](https://commons.wikimedia.org/wiki/File:Weir-Logo.svg) | [ESCO挖掘耐磨齿部件现场实物](https://commons.wikimedia.org/wiki/File:ESCO_tooth_system_in_the_field.jpg) |
+| 福斯（Flowserve） | [品牌标志](https://commons.wikimedia.org/wiki/File:Flowserve.svg) | [工业泵叶轮实物（通用示意，未核品牌）](https://commons.wikimedia.org/wiki/File:Pump_Impellers-1.jpg) |
+
+### 第十五批逐产品实物与档案图片
+
+- 奥的斯（Otis） · 服务维保、数字监测及现代化改造：[奥的斯控制器实物（非远程服务界面）](https://commons.wikimedia.org/wiki/File:Otis_Controller.jpg)（作者和许可见文件页）
+- 通力（KONE） · MonoSpace无机房电梯：[通力EcoDisc曳引部件](https://commons.wikimedia.org/wiki/File:Kone_EcoDisc.jpg)（作者和许可见文件页）
+- 通力（KONE） · 扶梯与自动人行道：[通力扶梯实物](https://commons.wikimedia.org/wiki/File:KONE_escalator.jpg)（作者和许可见文件页）
+- 迅达（Schindler） · 乘客电梯产品平台：[迅达330A液压电梯实物（非3000）](https://commons.wikimedia.org/wiki/File:Schindler_330A_hydraulic_elevator_interior_with_cascading_doors.jpg)（作者和许可见文件页）
+- 迅达（Schindler） · 扶梯与自动人行道：[迅达扶梯实物](https://commons.wikimedia.org/wiki/File:SCHINDLER_ESCALATOR_%287%29.jpg)（作者和许可见文件页）
+- 日立建机（Hitachi Construction Machinery） · EX大型矿山挖掘机：[日立EX1200矿用挖机实物](https://commons.wikimedia.org/wiki/File:Hitachi_EX1200_Excavator_2021052204.jpg)（作者和许可见文件页）
+- 伊顿（Eaton） · 断路器、开关和配电设备：[Eaton PF6保护器件实物](https://commons.wikimedia.org/wiki/File:EATON_PF6-25-2-003.JPG)（作者和许可见文件页）
+- 山特维克（Sandvik） · Coromant金属切削刀具：[带可换刀片铣刀，通用原理实物非指定品牌](https://commons.wikimedia.org/wiki/File:MillingCuttersWithCuttingInserts.jpg)（作者和许可见文件页）
+- 富世华集团（Husqvarna Group） · Automower机器人割草：[富世华Automower机器人割草机](https://commons.wikimedia.org/wiki/File:Automower.jpg)（作者和许可见文件页）
+- 富世华集团（Husqvarna Group） · Gardena灌溉和智能园林：[Gardena灌溉控制器实物](https://commons.wikimedia.org/wiki/File:Gardena_irrigation_computer.jpg)（作者和许可见文件页）
+- 伟尔集团（Weir） · Warman耐磨矿浆泵：[重载矿浆泵实物（未确认品牌型号）](https://commons.wikimedia.org/wiki/File:Heavy_Duty_Slurry_Pump.jpg)（作者和许可见文件页）
+- 奥的斯（Otis） · 安全乘客电梯：[奥的斯电梯实物（后期安装）](https://commons.wikimedia.org/wiki/File:Otis_Elevator.jpg)（作者及许可见文件页）
+- 日立建机（Hitachi Construction Machinery） · UH液压挖机与ZAXIS平台：[日立ZAXIS 135 USL液压挖机实物](https://commons.wikimedia.org/wiki/File:Hitachi_ZAXIS_135_USL.jpg)（作者及许可见文件页）
+- 伊顿（Eaton） · UPS与机房电能质量：[Eaton BladeUPS设备实物](https://commons.wikimedia.org/wiki/File:Bladeups1.jpg)（作者及许可见文件页）
+- 艾默生（Emerson Electric） · Fisher控制阀与执行机构：[艾默生执行器实物](https://commons.wikimedia.org/wiki/File:Emerson_Actuator_%2801%29.JPG)（作者及许可见文件页）
+- 山特维克（Sandvik） · 矿用钻机与AutoMine自动化：[山特维克DC125R钻机实物](https://commons.wikimedia.org/wiki/File:Sandvik_DC125R_drill_rig.jpg)（作者及许可见文件页）
+- 阿法拉伐（Alfa Laval） · 离心奶油分离与高速分离机：[阿法拉伐分离机历史实物](https://commons.wikimedia.org/wiki/File:Alfa_Laval_separator.JPG)（作者及许可见文件页）
+- 喜利得（Hilti） · TE电锤及专业钻孔：[喜利得TE电锤产品实物](https://commons.wikimedia.org/wiki/File:Hilti_TE.jpg)（作者及许可见文件页）
+- 富世华集团（Husqvarna Group） · 专业链锯和X-Cut锯链：[Husqvarna 3120XP专业链锯实物](https://commons.wikimedia.org/wiki/File:Husqvarna_3120XP.jpg)（作者及许可见文件页）
+- 伟尔集团（Weir） · ESCO Ground Engaging Tools：[ESCO挖掘耐磨齿部件现场实物](https://commons.wikimedia.org/wiki/File:ESCO_tooth_system_in_the_field.jpg)（作者及许可见文件页）
+- 福斯（Flowserve） · Durco及工业离心泵：[工业泵叶轮实物（通用示意，未核品牌）](https://commons.wikimedia.org/wiki/File:Pump_Impellers-1.jpg)（作者及许可见文件页）
