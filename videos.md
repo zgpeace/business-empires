@@ -314,3 +314,20 @@
 | [SMC株式会社（SMC）](cases/209-smc.md) | [SMC总部建筑实景（不是设备或广告）](https://commons.wikimedia.org/wiki/File:SMC_headquaters.jpg) | 自动化生产线为何离不开看起来不起眼的气缸和阀？ |
 | [派克汉尼汾（Parker Hannifin）](cases/210-parker-hannifin.md) | [Parker展台设备及部件实物（以原档案为准）](https://commons.wikimedia.org/wiki/File:Parker_Hannifin_display_%2823861606383%29.jpg) | 小小管接头如何成长为跨工业和航空的运动与控制公司？ |
 | [罗克韦尔自动化（Rockwell Automation）](cases/211-rockwell-automation.md) | [Allen-Bradley PLC安装现场实物](https://commons.wikimedia.org/wiki/File:PLC_AB_InstaladoV1.JPG) | 为什么工厂的软件与控制柜比单台机器更像一个操作系统？ |
+
+## 工业革命以来 · 第十四批档案影像（不是视频）
+
+| 案例 | 档案入口 | 阅读提示 |
+| --- | --- | --- |
+| [利勃海尔（Liebherr）](cases/212-liebherr.md) | [利勃海尔塔式起重机实物（后期机型）](https://commons.wikimedia.org/wiki/File:Liebherr_tower_crane.JPG) | 一座战后工地，怎样催生横跨矿山、城市与厨房的企业？ |
+| [杰西博（JCB Excavators）](cases/213-jcb.md) | [JCB挖掘装载机实物](https://commons.wikimedia.org/wiki/File:Jcb.backhoe-loader.jpg) | 一辆用废旧材料造出的拖车，怎样让一台机器干两台的活？ |
+| [库卡（KUKA）](cases/214-kuka.md) | [库卡大型工业机器人实物](https://commons.wikimedia.org/wiki/File:KUKA_Gro%C3%9Frobotik.jpg) | 焊接生产线为什么逼出全电动工业机器人？ |
+| [费斯托（Festo）](cases/215-festo.md) | [Festo气动与电动自动化技术展品](https://commons.wikimedia.org/wiki/File:Festo_Pneumatic-and-electric-automation-technology.jpg) | 木工机械公司为什么最终卖给全世界工厂的不是锯子，而是运动控制？ |
+| [丹佛斯（Danfoss）](cases/216-danfoss.md) | [丹佛斯散热器恒温阀后期实物](https://commons.wikimedia.org/wiki/File:Danfoss_thermostatic_radiator_valve.jpg) | 农舍里的一只阀门，为什么成为全球节能系统的入口？ |
+| [阿利斯-查默斯（Allis-Chalmers，历史）](cases/217-allis-chalmers.md) | [Allis-Chalmers WD45历史拖拉机实物；Logo为历史机身标记](https://commons.wikimedia.org/wiki/File:Allis-Chalmers_WD45.jpg) | 昔日农业和重工业巨头，为何无法熬过农机低谷？ |
+| [比塞洛斯（Bucyrus International，历史）](cases/218-bucyrus.md) | [Bucyrus历史蒸汽铲实物](https://commons.wikimedia.org/wiki/File:Bucyrus_Steam_Shovel.jpg) | 巴拿马运河的机械铲如何成长为矿山装备帝国，最后又被CAT收购？ |
+| [特雷克斯（Terex）](cases/219-terex.md) | [Terex旗下Genie Z-80/60高空作业平台实物](https://commons.wikimedia.org/wiki/File:Genie_Z-80_60_boom13.jpg) | 矿卡出身的企业，为什么反复出售部门并买入不同装备？ |
+| [马尼托瓦克（Manitowoc）](cases/220-manitowoc.md) | [Manitowoc Model 999履带起重机实物](https://commons.wikimedia.org/wiki/File:Manitowoc_Model_999.jpg) | 修船厂为何最终专注起重机，并从新机销售转向售后服务？ |
+| [阿特拉斯·科普柯（Atlas Copco）](cases/221-atlas-copco.md) | [Atlas Copco XAS 66移动式压缩机实物](https://commons.wikimedia.org/wiki/File:Atlas_Copco_XAS_66.jpg) | 铁路设备厂为什么成为很多人看不见、却离不开的工厂空气与真空帝国？ |
+| [斯凯孚（SKF）](cases/222-skf.md) | [SKF球轴承实物；非所有轴承型号](https://commons.wikimedia.org/wiki/File:SKF_ball_bearing.png) | 一台机器轴对不准，为什么创造出跨全球行业的摩擦技术公司？ |
+| [英格索兰（Ingersoll Rand Inc.）](cases/223-ingersoll-rand.md) | [1910年历史空气压缩机剖面资料，非现代产品](https://commons.wikimedia.org/wiki/File:Ingersoll-Rand_Class_AA-2_air_compressor_cross_section_1910.png) | 一个老牌压缩机品牌怎样经历分拆与合并，成为现代流体技术企业？ |

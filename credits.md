@@ -587,3 +587,56 @@
 - 基恩士（KEYENCE） · VHX数字显微镜：[基恩士数字显微镜实物](https://commons.wikimedia.org/wiki/File:Keyence_Digitalmikroskop.jpg)（作者及许可见文件页）
 - 欧姆龙（OMRON） · 家用电子血压计：[欧姆龙M3血压计实物（较后期设备，非1973首款）](https://commons.wikimedia.org/wiki/File:Omrom_M3_20091103.jpg)（作者及许可见文件页）
 - 罗克韦尔自动化（Rockwell Automation） · ControlLogix与CompactLogix PLC：[Allen-Bradley PLC安装现场实物](https://commons.wikimedia.org/wiki/File:PLC_AB_InstaladoV1.JPG)（作者及许可见文件页）
+
+## 第十四批工业革命档案与品牌图（远程引用）
+
+各图为 Wikimedia Commons 的源文件外链，作者、原始来源、版权与许可见文件页；商标归权利人，非合作或背书。历史图不是宣传图。若远程资源受限，可用资料页与本书原创图；不将档案照伪称当时广告。部分历史档案为后期设备或相关厂房，见图注。
+
+| 公司 | 标志出处 | 档案图片及许可 |
+| --- | --- | --- |
+| 利勃海尔（Liebherr） | [品牌标志](https://commons.wikimedia.org/wiki/File:Liebherr_logo.svg) | [利勃海尔塔式起重机实物（后期机型）](https://commons.wikimedia.org/wiki/File:Liebherr_tower_crane.JPG) |
+| 杰西博（JCB Excavators） | [品牌标志](https://commons.wikimedia.org/wiki/File:JCB_%28J.C._Bamford_Excavators_Limited%29_logo.svg) | [JCB挖掘装载机实物](https://commons.wikimedia.org/wiki/File:Jcb.backhoe-loader.jpg) |
+| 库卡（KUKA） | [品牌标志](https://commons.wikimedia.org/wiki/File:KUKA-logo.svg) | [库卡大型工业机器人实物](https://commons.wikimedia.org/wiki/File:KUKA_Gro%C3%9Frobotik.jpg) |
+| 费斯托（Festo） | [品牌标志](https://commons.wikimedia.org/wiki/File:Festo_logo.svg) | [Festo气动与电动自动化技术展品](https://commons.wikimedia.org/wiki/File:Festo_Pneumatic-and-electric-automation-technology.jpg) |
+| 丹佛斯（Danfoss） | [品牌标志](https://commons.wikimedia.org/wiki/File:Danfoss-Logo.svg) | [丹佛斯散热器恒温阀后期实物](https://commons.wikimedia.org/wiki/File:Danfoss_thermostatic_radiator_valve.jpg) |
+| 阿利斯-查默斯（Allis-Chalmers，历史） | [品牌标志](https://commons.wikimedia.org/wiki/File:Allis-Chalmers_ED-40_Depthomatic_logo.JPG) | [Allis-Chalmers WD45历史拖拉机实物；Logo为历史机身标记](https://commons.wikimedia.org/wiki/File:Allis-Chalmers_WD45.jpg) |
+| 比塞洛斯（Bucyrus International，历史） | [原创文字识别牌名称资料](https://www.southmilwaukee.gov/379/Chapter-2-Bucyrus-History) | [Bucyrus历史蒸汽铲实物](https://commons.wikimedia.org/wiki/File:Bucyrus_Steam_Shovel.jpg) |
+| 特雷克斯（Terex） | [品牌标志](https://commons.wikimedia.org/wiki/File:Terex-company-logo.JPG) | [Terex旗下Genie Z-80/60高空作业平台实物](https://commons.wikimedia.org/wiki/File:Genie_Z-80_60_boom13.jpg) |
+| 马尼托瓦克（Manitowoc） | [品牌标志](https://commons.wikimedia.org/wiki/File:Logo_Manitowoc.svg) | [Manitowoc Model 999履带起重机实物](https://commons.wikimedia.org/wiki/File:Manitowoc_Model_999.jpg) |
+| 阿特拉斯·科普柯（Atlas Copco） | [品牌标志](https://commons.wikimedia.org/wiki/File:Atlas-Copco-Logo.svg) | [Atlas Copco XAS 66移动式压缩机实物](https://commons.wikimedia.org/wiki/File:Atlas_Copco_XAS_66.jpg) |
+| 斯凯孚（SKF） | [品牌标志](https://commons.wikimedia.org/wiki/File:SKF_logotype_blue_2025.svg) | [SKF球轴承实物；非所有轴承型号](https://commons.wikimedia.org/wiki/File:SKF_ball_bearing.png) |
+| 英格索兰（Ingersoll Rand Inc.） | [品牌标志](https://commons.wikimedia.org/wiki/File:Ingersoll_Rand_logo.svg) | [1910年历史空气压缩机剖面资料，非现代产品](https://commons.wikimedia.org/wiki/File:Ingersoll-Rand_Class_AA-2_air_compressor_cross_section_1910.png) |
+
+### 第十四批逐产品实物与档案图片
+
+- 利勃海尔（Liebherr） · LTM全地面移动起重机：[LTM 1500-8.1移动式起重机](https://commons.wikimedia.org/wiki/File:Liebherr_LTM_1500-8.1_Crane.jpg)（作者和许可见文件页）
+- 利勃海尔（Liebherr） · 液压挖掘机及铲运机械：[Liebherr 506轮式装载机实物，非挖掘机](https://commons.wikimedia.org/wiki/File:Radlader_Liebherr_506_mit_Standardschaufel_%28front%29.JPG)（作者和许可见文件页）
+- 利勃海尔（Liebherr） · 矿山大型挖机与运输卡车：[2004 Bauma T282B矿车展品](https://commons.wikimedia.org/wiki/File:Liebherr_Dumper_front_Bauma_2004.jpg)（作者和许可见文件页）
+- 杰西博（JCB Excavators） · Loadall伸缩臂叉装车：[JCB Loadall 5204伸缩臂叉装车](https://commons.wikimedia.org/wiki/File:JCB_Loadall_5204_1.jpg)（作者和许可见文件页）
+- 库卡（KUKA） · LBR iiwa与LBR iisy协作机器人：[KUKA LBR iiwa机械臂（非2026 iisy）](https://commons.wikimedia.org/wiki/File:KUKA_LBR_iiwa.jpg)（作者和许可见文件页）
+- 库卡（KUKA） · 汽车焊装与自动化整线：[KUKA摩擦焊设备实物，非特定汽车整线](https://commons.wikimedia.org/wiki/File:Some_of_KUKA_friction_welding_machines.png)（作者和许可见文件页）
+- 费斯托（Festo） · 气动气缸与执行机构：[Festo历史气动技术资料图](https://commons.wikimedia.org/wiki/File:Festo_History_Pneumatics.jpg)（作者和许可见文件页）
+- 费斯托（Festo） · 比例阀、方向阀与阀岛：[Festo气动元件在演示设备中的实际应用](https://commons.wikimedia.org/wiki/File:Festo_Pretzel-twisting-machine_Pneumatic-components.png)（作者和许可见文件页）
+- 费斯托（Festo） · 电动执行器与数字驱动：[Festo电动执行器实物](https://commons.wikimedia.org/wiki/File:Elektrozylinder_Festo.jpg)（作者和许可见文件页）
+- 丹佛斯（Danfoss） · 热力膨胀阀与制冷控制：[制冷用TE5阀实物（原文件图注）](https://commons.wikimedia.org/wiki/File:V%C3%A1lvula_TE5.jpg)（作者和许可见文件页）
+- 阿利斯-查默斯（Allis-Chalmers，历史） · 蒸汽机、发电机与电力设备：[Allis-Chalmers历史发电机展品](https://commons.wikimedia.org/wiki/File:Allis-Chalmers_electric_generator_DCAPC_August_2008_show.jpg)（作者和许可见文件页）
+- 阿利斯-查默斯（Allis-Chalmers，历史） · HD履带式拖拉机与施工装备：[历史Allis-Chalmers HD-5履带式拖拉机](https://commons.wikimedia.org/wiki/File:Allis-Chalmers_HD-5_crawler_tractor.jpg)（作者和许可见文件页）
+- 阿利斯-查默斯（Allis-Chalmers，历史） · Gleaner联合收割机：[1965 Gleaner E联合收割机](https://commons.wikimedia.org/wiki/File:1965_Gleaner_E_harvester.JPG)（作者和许可见文件页）
+- 比塞洛斯（Bucyrus International，历史） · 电动绳铲（Electric Rope Shovel）：[1929 Bucyrus Erie 200-B剥离铲档案](https://commons.wikimedia.org/wiki/File:1929_Bucyrus_Erie_200-B_Stripping_Shovel.jpg)（作者和许可见文件页）
+- 比塞洛斯（Bucyrus International，历史） · 大型拉铲（Dragline）：[Bucyrus-Erie拉铲实物](https://commons.wikimedia.org/wiki/File:Bucyrus_Erie_Dragline.jpg)（作者和许可见文件页）
+- 特雷克斯（Terex） · Euclid/Terex历史矿卡与重型运输：[历史Terex矿用运输车实物](https://commons.wikimedia.org/wiki/File:Terex_haul_truck.jpg)（作者和许可见文件页）
+- 马尼托瓦克（Manitowoc） · Potain塔式起重机：[Potain塔式起重机实物](https://commons.wikimedia.org/wiki/File:Potain_tower_crane.JPG)（作者和许可见文件页）
+- 马尼托瓦克（Manitowoc） · Grove移动及全地面起重机：[Grove GMK5250L全地面起重机实物](https://commons.wikimedia.org/wiki/File:Kriessern-Grove_GMK5250L_%28Manitowoc%29-02ASD.jpg)（作者和许可见文件页）
+- 阿特拉斯·科普柯（Atlas Copco） · 气动工具与早期矿山岩石设备：[Atlas Copco-Jarva历史硬岩掘进设备实物，非现Atlas Copco业务归属证明](https://commons.wikimedia.org/wiki/File:Atlas_Copco_Jarva_hard_rock_TBM.jpg)（作者和许可见文件页）
+- 斯凯孚（SKF） · 双列自调心球轴承：[Wingquist自调心轴承历史示意草图](https://commons.wikimedia.org/wiki/File:Sketch_self_aligning_bearing_Wingquist.png)（作者和许可见文件页）
+- 利勃海尔（Liebherr） · TK塔式起重机：[利勃海尔塔式起重机实物（后期机型）](https://commons.wikimedia.org/wiki/File:Liebherr_tower_crane.JPG)（作者及许可见文件页）
+- 杰西博（JCB Excavators） · Mk1 / 3C挖掘装载机：[JCB挖掘装载机实物](https://commons.wikimedia.org/wiki/File:Jcb.backhoe-loader.jpg)（作者及许可见文件页）
+- 库卡（KUKA） · FAMULUS与KR工业机器人：[库卡大型工业机器人实物](https://commons.wikimedia.org/wiki/File:KUKA_Gro%C3%9Frobotik.jpg)（作者及许可见文件页）
+- 丹佛斯（Danfoss） · 恒温散热器阀与楼宇热控：[丹佛斯散热器恒温阀后期实物](https://commons.wikimedia.org/wiki/File:Danfoss_thermostatic_radiator_valve.jpg)（作者及许可见文件页）
+- 阿利斯-查默斯（Allis-Chalmers，历史） · 10-18、WC与WD系列农用拖拉机：[Allis-Chalmers WD45历史拖拉机实物；Logo为历史机身标记](https://commons.wikimedia.org/wiki/File:Allis-Chalmers_WD45.jpg)（作者及许可见文件页）
+- 比塞洛斯（Bucyrus International，历史） · 蒸汽铲与运河工程：[Bucyrus历史蒸汽铲实物](https://commons.wikimedia.org/wiki/File:Bucyrus_Steam_Shovel.jpg)（作者及许可见文件页）
+- 特雷克斯（Terex） · Genie高空作业平台：[Terex旗下Genie Z-80/60高空作业平台实物](https://commons.wikimedia.org/wiki/File:Genie_Z-80_60_boom13.jpg)（作者及许可见文件页）
+- 马尼托瓦克（Manitowoc） · Manitowoc履带式起重机：[Manitowoc Model 999履带起重机实物](https://commons.wikimedia.org/wiki/File:Manitowoc_Model_999.jpg)（作者及许可见文件页）
+- 阿特拉斯·科普柯（Atlas Copco） · 移动式压缩与现场动力：[Atlas Copco XAS 66移动式压缩机实物](https://commons.wikimedia.org/wiki/File:Atlas_Copco_XAS_66.jpg)（作者及许可见文件页）
+- 斯凯孚（SKF） · 滚子轴承与工业轴承组：[SKF球轴承实物；非所有轴承型号](https://commons.wikimedia.org/wiki/File:SKF_ball_bearing.png)（作者及许可见文件页）
+- 英格索兰（Ingersoll Rand Inc.） · 往复式空气压缩机：[1910年历史空气压缩机剖面资料，非现代产品](https://commons.wikimedia.org/wiki/File:Ingersoll-Rand_Class_AA-2_air_compressor_cross_section_1910.png)（作者及许可见文件页）

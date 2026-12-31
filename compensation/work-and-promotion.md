@@ -2,7 +2,7 @@
 
 [薪酬总览](README.md) · [同岗对照](same-role-benchmark.md) · [结构化职业指标CSV](career-metrics.csv)
 
-截至2026-12-31：219 条职业发展、工作强度、股权覆盖及合同工资阶梯指标（含已有证据的结构化记录与本轮新证据）。实际首次晋升平均时间、晋升准备、内部录用比例、员工晋升率、职业发展人数、工时偏好和实际工时**不能混排**。
+截至2026-12-31：234 条职业发展、工作强度、股权覆盖及合同工资阶梯指标（含已有证据的结构化记录与本轮新证据）。实际首次晋升平均时间、晋升准备、内部录用比例、员工晋升率、职业发展人数、工时偏好和实际工时**不能混排**。
 
 ## 1. 晋升速度的真正证据
 
@@ -276,6 +276,18 @@ Comparably非概率抽样；不能把其总评价人数当成某一道工时问�
 | [SMC株式会社（SMC）](209-smc.md) | 1 | 未核实逐级实际晋升耗时；具体指标见专章 |
 | [派克汉尼汾（Parker Hannifin）](210-parker-hannifin.md) | 0 | 未核实逐级实际晋升耗时；具体指标见专章 |
 | [罗克韦尔自动化（Rockwell Automation）](211-rockwell-automation.md) | 1 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [利勃海尔（Liebherr）](212-liebherr.md) | 2 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [杰西博（JCB Excavators）](213-jcb.md) | 0 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [库卡（KUKA）](214-kuka.md) | 1 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [费斯托（Festo）](215-festo.md) | 5 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [丹佛斯（Danfoss）](216-danfoss.md) | 3 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [阿利斯-查默斯（Allis-Chalmers，历史）](217-allis-chalmers.md) | 2 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [比塞洛斯（Bucyrus International，历史）](218-bucyrus.md) | 1 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [特雷克斯（Terex）](219-terex.md) | 0 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [马尼托瓦克（Manitowoc）](220-manitowoc.md) | 0 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [阿特拉斯·科普柯（Atlas Copco）](221-atlas-copco.md) | 0 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [斯凯孚（SKF）](222-skf.md) | 0 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [英格索兰（Ingersoll Rand Inc.）](223-ingersoll-rand.md) | 1 | 未核实逐级实际晋升耗时；具体指标见专章 |
 
 ### 历史工业企业新增证据：工资档位不是晋升职位
 
@@ -525,3 +537,23 @@ Comparably非概率抽样；不能把其总评价人数当成某一道工时问�
 | [欧姆龙（OMRON）](208-omron.md) | 2026招聘 | 50 % | Omron Automation field application engineer；职位最高出差比例，不是所有员工实际时间。 | [Built In招聘](https://builtin.com/job/field-application-engineer/12706829) |
 | [SMC株式会社（SMC）](209-smc.md) | 2027校招 | 0 年 | SMC中国应届岗位；官方校招简章无需工作经验，不意味着晋升。 | [河北工业大学SMC公告](https://career.hebut.edu.cn/correcruit/content/id/80460.html) |
 | [罗克韦尔自动化（Rockwell Automation）](211-rockwell-automation.md) | FY2026 | 约1000000 小时 | 集团参与培训员工；年度学习量，非人均实际工时或升职。 | [Rockwell FY2026年报](https://www.rockwellautomation.com/content/dam/rockwell-automation/documents/pdf/company/about-us/ir/2026/rok-ar-2026-web-ready.pdf#page=22) |
+
+### 第十四批：员工发展与历史劳动指标（非实际晋升耗时）
+
+| 企业 | 时期 | 指标／数值 | 适用对象及局限 | 来源 |
+| --- | --- | --- | --- | --- |
+| [利勃海尔（Liebherr）](212-liebherr.md) | 2026招聘快照 | 5+ 年 | 港机服务工程师；入职经验门槛，不是晋升 | [Liebherr官方岗位](https://www.liebherr.com/en-us/j/careers/job-vacancies/80985-en-4294646) |
+| [利勃海尔（Liebherr）](212-liebherr.md) | 2025 | 55963 人 | 集团年末员工；含2708非保证工时员工；不是平均工时 | [Liebherr年报](https://www-assets.liebherr.com/media/bu-media/lhbu-corp/annual-report/annual-report-2025/pdf/gb_2025_en_final.pdf#page=29) |
+| [库卡（KUKA）](214-kuka.md) | 2025 | 14619 人 | KUKA集团；2025期末集团员工，非晋升数。 | [KUKA 2025可持续报告](https://www.kuka.com/-/media/kuka-corporate/documents/ir/reports-and-presentations/sustainability-reports/kuka-sustainability-report-2025.pdf?hash=47F32D758B02BDE19769860AF255932C&rev=-1#page=10) |
+| [费斯托（Festo）](215-festo.md) | 2026招聘快照 | 2–7 年 | 西雅图应用工程师；相关业务经验，非公司内晋升时间 | [Festo官方岗位](https://jobs.festo.com/job/Home-Office-Application-Engineer-Seattle%2C-WA-UT/1449966933/) |
+| [费斯托（Festo）](215-festo.md) | 2025 | 18041 人 | 2025 Learning Campus用户；公司披露学习参与，非晋升率或工时 | [Festo 2025可持续报告](https://www.festo.com/PDF_Flip/corp/Festo_Sustainability_Report_2025/en/36-37/) |
+| [费斯托（Festo）](215-festo.md) | 2025 | 5403 人 | 全球Expert Talks参加员工；公司披露学习参与，非晋升率或工时 | [Festo 2025可持续报告](https://www.festo.com/PDF_Flip/corp/Festo_Sustainability_Report_2025/en/36-37/) |
+| [费斯托（Festo）](215-festo.md) | 2025 | 2500+ 人 | Learning Week参与者；公司披露学习参与，非晋升率或工时 | [Festo 2025可持续报告](https://www.festo.com/PDF_Flip/corp/Festo_Sustainability_Report_2025/en/36-37/) |
+| [费斯托（Festo）](215-festo.md) | 2026计划 | 约1300 个岗位 | 德国业务调整方案；计划，不等于已裁撤人数；中国和美国不能套用。 | [Festo正式新闻公告](https://press.festo.com/en-gb/node/5205) |
+| [丹佛斯（Danfoss）](216-danfoss.md) | 2024 | 5小时45分钟 每员工 | 集团员工；2025年报的2024比较值；不是实际工作时间 | [Danfoss 2025年报](https://assets.danfoss.com/documents/latest/579092/AH553954278717en-000101.pdf#page=116) |
+| [丹佛斯（Danfoss）](216-danfoss.md) | 2024 | 95 % | 集团员工；2025年报的2024比较值，非晋升率 | [Danfoss 2025年报](https://assets.danfoss.com/documents/latest/579092/AH553954278717en-000101.pdf#page=116) |
+| [丹佛斯（Danfoss）](216-danfoss.md) | 2024 | 78 % | 集团员工；同上，非升职成功率 | [Danfoss 2025年报](https://assets.danfoss.com/documents/latest/579092/AH553954278717en-000101.pdf#page=116) |
+| [阿利斯-查默斯（Allis-Chalmers，历史）](217-allis-chalmers.md) | 1941 | 1252 人 | Pittsburgh厂调解案；调解记录，不是现今员工数 | [BLS公报714](https://fraser.stlouisfed.org/files/docs/publications/bls/bls_0714_1942.pdf#page=154) |
+| [阿利斯-查默斯（Allis-Chalmers，历史）](217-allis-chalmers.md) | 1941 | 0.10 历史USD/小时 | 匹兹堡厂工会；未成为普遍直接加薪；调解后讨论是否调整工资及申诉 | [BLS公报714](https://fraser.stlouisfed.org/files/docs/publications/bls/bls_0714_1942.pdf#page=154) |
+| [比塞洛斯（Bucyrus International，历史）](218-bucyrus.md) | 1941-1942 | 21 % | 三工厂员工；博物馆档案所述男性员工流出比重相对全体员工，公司招聘并培养女性补充生产；非离职率或晋升 | [Bucyrus博物馆2024档案](https://beoldtimers.org/newsletters/2024/summer2024.pdf#page=8) |
+| [英格索兰（Ingersoll Rand Inc.）](223-ingersoll-rand.md) | 2027届校招 | 25 人 | 上海校招公告；招聘计划，而非实际录用、晋升 | [天津工业大学就业网](https://jobs.tiangong.edu.cn/correcruit/content/id/55926.html) |

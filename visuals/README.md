@@ -1,14 +1,14 @@
 # 图解阅读室：先看图，再读企业故事
 
-[全书目录](../README.md) · [公司图鉴](../companies/README.md) · [987项产品故事](../products/README.md) · [全景路线图](../atlas/README.md)
+[全书目录](../README.md) · [公司图鉴](../companies/README.md) · [1053项产品故事](../products/README.md) · [全景路线图](../atlas/README.md)
 
-**从案例提炼方法：** [六种商业思维模型、211家公司对应表和SMART工作表](../frameworks/README.md)，以真实案例检验适用条件及反例。
+**从案例提炼方法：** [六种商业思维模型、223家公司对应表和SMART工作表](../frameworks/README.md)，以真实案例检验适用条件及反例。
 
 **跨企业对照：** [5篇专题、19张图解与真实数据](../comparisons/README.md)，对比云计算、AI、芯片、零售及成败路径。
 
 这里不是另一份企业数据清单。选择一张图，从一笔订单、一件产品或一个关键取舍看进一家企业。图中**机制示意**与**历史实测数据**、**算术假设**分开标注；箭头要结合标题理解，相关不是因果证明。完整来源和企业档案在原章。
 
-**继续深入产品：** [740张产品决策图与10张计算专题图](../product-visuals/README.md)，将企业级机制深入到逐个产品的取舍、成长、资金流与竞争。
+**继续深入产品：** [806张产品决策图与10张计算专题图](../product-visuals/README.md)，将企业级机制深入到逐个产品的取舍、成长、资金流与竞争。
 
 ## 先从三个生活场景开始
 
@@ -30,7 +30,7 @@
 
 [对象储存 S3](../products/01-amazon.md#p05) · [计算实例 EC2](../products/01-amazon.md#p06) · [事件函数 Lambda](../products/01-amazon.md#p08)
 
-## 211 家公司：按问题而不是术语阅读
+## 223 家公司：按问题而不是术语阅读
 
 | 公司 | 图解关键问题 | 图解 | 原章 |
 | --- | --- | --- | --- |
@@ -245,6 +245,18 @@
 | SMC株式会社（SMC） | 自动化生产线为何离不开看起来不起眼的气缸和阀？ | [成长路径](209-smc.svg) | [故事](../cases/209-smc.md#图解开场) |
 | 派克汉尼汾（Parker Hannifin） | 小小管接头如何成长为跨工业和航空的运动与控制公司？ | [成长路径](210-parker-hannifin.svg) | [故事](../cases/210-parker-hannifin.md#图解开场) |
 | 罗克韦尔自动化（Rockwell Automation） | 为什么工厂的软件与控制柜比单台机器更像一个操作系统？ | [成长路径](211-rockwell-automation.svg) | [故事](../cases/211-rockwell-automation.md#图解开场) |
+| 利勃海尔（Liebherr） | 一座战后工地，怎样催生横跨矿山、城市与厨房的企业？ | [成长路径](212-liebherr.svg) | [故事](../cases/212-liebherr.md#图解开场) |
+| 杰西博（JCB Excavators） | 一辆用废旧材料造出的拖车，怎样让一台机器干两台的活？ | [成长路径](213-jcb.svg) | [故事](../cases/213-jcb.md#图解开场) |
+| 库卡（KUKA） | 焊接生产线为什么逼出全电动工业机器人？ | [成长路径](214-kuka.svg) | [故事](../cases/214-kuka.md#图解开场) |
+| 费斯托（Festo） | 木工机械公司为什么最终卖给全世界工厂的不是锯子，而是运动控制？ | [成长路径](215-festo.svg) | [故事](../cases/215-festo.md#图解开场) |
+| 丹佛斯（Danfoss） | 农舍里的一只阀门，为什么成为全球节能系统的入口？ | [成长路径](216-danfoss.svg) | [故事](../cases/216-danfoss.md#图解开场) |
+| 阿利斯-查默斯（Allis-Chalmers，历史） | 昔日农业和重工业巨头，为何无法熬过农机低谷？ | [成长路径](217-allis-chalmers.svg) | [故事](../cases/217-allis-chalmers.md#图解开场) |
+| 比塞洛斯（Bucyrus International，历史） | 巴拿马运河的机械铲如何成长为矿山装备帝国，最后又被CAT收购？ | [成长路径](218-bucyrus.svg) | [故事](../cases/218-bucyrus.md#图解开场) |
+| 特雷克斯（Terex） | 矿卡出身的企业，为什么反复出售部门并买入不同装备？ | [成长路径](219-terex.svg) | [故事](../cases/219-terex.md#图解开场) |
+| 马尼托瓦克（Manitowoc） | 修船厂为何最终专注起重机，并从新机销售转向售后服务？ | [成长路径](220-manitowoc.svg) | [故事](../cases/220-manitowoc.md#图解开场) |
+| 阿特拉斯·科普柯（Atlas Copco） | 铁路设备厂为什么成为很多人看不见、却离不开的工厂空气与真空帝国？ | [成长路径](221-atlas-copco.svg) | [故事](../cases/221-atlas-copco.md#图解开场) |
+| 斯凯孚（SKF） | 一台机器轴对不准，为什么创造出跨全球行业的摩擦技术公司？ | [成长路径](222-skf.svg) | [故事](../cases/222-skf.md#图解开场) |
+| 英格索兰（Ingersoll Rand Inc.） | 一个老牌压缩机品牌怎样经历分拆与合并，成为现代流体技术企业？ | [成长路径](223-ingersoll-rand.svg) | [故事](../cases/223-ingersoll-rand.md#图解开场) |
 
 ## 算一算：十个最值得用数字画出来的问题
 
@@ -352,3 +364,12 @@
 - [麦格纳汽车价值链](magna-vehicle-value-chain.svg)
 - [川崎重工能力谱系](kawasaki-capability.svg)
 - [基恩士真实招聘与职业发展](keyence-pay-development.svg)
+
+### 第十四批：工程装备与工业底座
+
+- [吊装工地全生命周期](crane-worksite-lifecycle.svg)
+- [工厂自动化与控制](kuka-festo-danfoss-automation.svg)
+- [Allis与Bucyrus历史分岔](allis-bucyrus-history.svg)
+- [Terex业务组合变化](terex-portfolio-restructuring.svg)
+- [压缩空气与运动底座](atlas-ingersoll-skf-flow-motion.svg)
+- [SKF分拆数据边界](skf-vertevo-boundary.svg)

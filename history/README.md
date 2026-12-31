@@ -6,7 +6,7 @@
 
 ![从蒸汽动力到AI的六个历史阶段](../images/industrial-timeline.svg)
 
-本页按案例起点组织全部 **211** 家已写企业（十三批共156家新增、652个新增产品或业务故事），时间段用于导航，不代表每家公司只属于该时代。工业革命以来的企业没有统一、可穷尽的名单；下方另外列出拟建设主题。历史上存在特许经营、殖民剥削或垄断等情况，应结合制度、劳工、环境及竞争责任分析，而非只讲成功。
+本页按案例起点组织全部 **223** 家已写企业（十四批共168家新增、718个新增产品或业务故事），时间段用于导航，不代表每家公司只属于该时代。工业革命以来的企业没有统一、可穷尽的名单；下方另外列出拟建设主题。历史上存在特许经营、殖民剥削或垄断等情况，应结合制度、劳工、环境及竞争责任分析，而非只讲成功。
 
 ## 先读12家新增企业：从工业底座到计算与汽车
 
@@ -249,7 +249,26 @@
 | [基恩士（KEYENCE） · 1974](../cases/207-keyence.md) | 为什么不盖大量工厂，也能成为高利润工业巨头？ | [6项](../products/207-keyence.md) | 2026-03-21至09-20中间期：营收7353.99亿日元（上年5453亿，+34.9%），国内2265.39亿、海外5088.60亿，归母中期利润2986.75亿；地域数据非产品收入。 |
 | [凯斯纽荷兰工业（CNH Industrial） · 2013](../cases/206-cnh.md) | 数百年品牌并入同一集团后，如何从卖机械转向卖农场效率？ | [6项](../products/206-cnh.md) | 2026Q3集团营收44亿美元，同比基本持平；净利润3500万美元，调整净利润2.05亿美元（上年1.09亿）。前三季营收129.83亿美元。 |
 
-## 全部211家：按创立时代浏览
+## 第十四批12家：工程装备、机器人、流体与轴承
+
+[吊装工地](../visuals/crane-worksite-lifecycle.svg) · [工厂自动化](../visuals/kuka-festo-danfoss-automation.svg) · [历史分岔](../visuals/allis-bucyrus-history.svg) · [特雷克斯组合](../visuals/terex-portfolio-restructuring.svg) · [流体运动底座](../visuals/atlas-ingersoll-skf-flow-motion.svg) · [SKF分拆](../visuals/skf-vertevo-boundary.svg)
+
+| 企业与成立起点 | 商业问题 | 详细产品故事 | 最近核实节点 |
+| --- | --- | --- | --- |
+| [阿特拉斯·科普柯（Atlas Copco） · 1873](../cases/221-atlas-copco.md) | 铁路设备厂为什么成为很多人看不见、却离不开的工厂空气与真空帝国？ | [6项](../products/221-atlas-copco.md) | 2026Q3收入479.20亿瑞典克朗（上年416.21亿，有机增长11%），营业利润99.50亿、利润率20.8%；订单523.38亿（有机增长25%）。均为集团口径。 |
+| [比塞洛斯（Bucyrus International，历史） · 1880](../cases/218-bucyrus.md) | 巴拿马运河的机械铲如何成长为矿山装备帝国，最后又被CAT收购？ | [5项](../products/218-bucyrus.md) | 最后完整独立年度2010合并销售36.50563亿美元（2009年26.51769亿）；2011 CAT收购交易额约88亿美元（含净债务）。原主体无2026独立经营财报。 |
+| [库卡（KUKA） · 1898](../cases/214-kuka.md) | 焊接生产线为什么逼出全电动工业机器人？ | [6项](../products/214-kuka.md) | 2025年集团可持续报告公布营收39亿欧元（2024年37亿），14,619名员工（上年14,761）；2026-07发布LBR iisy与iiQKA.OS2新一代协作平台。美的业务分部不能直接当KUKA单品收入。 |
+| [阿利斯-查默斯（Allis-Chalmers，历史） · 1901](../cases/217-allis-chalmers.md) | 昔日农业和重工业巨头，为何无法熬过农机低谷？ | [6项](../products/217-allis-chalmers.md) | 1987-06当时报道历史主体申请Chapter 11；现代AGCO等继承农业资产，不是原集团统一财报。历史档案称1980销售规模约20亿美元，利润4760万美元（档案口径）。 |
+| [马尼托瓦克（Manitowoc） · 1902](../cases/220-manitowoc.md) | 修船厂为何最终专注起重机，并从新机销售转向售后服务？ | [5项](../products/220-manitowoc.md) | 2026Q3净销售6.138亿美元（+10.9%）、净利1100万美元（+120%）、调整EBITDA 4740万美元；非新机销售1.741亿美元（-1.9%）；期末积压订单11.109亿美元。 |
+| [斯凯孚（SKF） · 1907](../cases/222-skf.md) | 一台机器轴对不准，为什么创造出跨全球行业的摩擦技术公司？ | [5项](../products/222-skf.md) | 2026Q3持续经营净销售174.67亿瑞典克朗（上年165.62亿），营业利润27.78亿，调整后28.45亿；汽车已列终止经营。12月1日完成Vertevo分拆上市。 |
+| [费斯托（Festo） · 1925](../cases/215-festo.md) | 木工机械公司为什么最终卖给全世界工厂的不是锯子，而是运动控制？ | [5项](../products/215-festo.md) | 2026-04企业资料披露营业额33.3亿欧元、2万余员工、研发占比超过8%；2026-05-08公布转型计划，拟在德国减少1,300个岗位，计划不等于已裁减。 |
+| [丹佛斯（Danfoss） · 1933](../cases/216-danfoss.md) | 农舍里的一只阀门，为什么成为全球节能系统的入口？ | [5项](../products/216-danfoss.md) | 2026H1销售53亿欧元，有机增长15%；运营EBITA同比+44%，运营EBITA利润率15.3%（+3.5百分点）。运营指标非GAAP净利，也非单品。 |
+| [特雷克斯（Terex） · 1933](../cases/219-terex.md) | 矿卡出身的企业，为什么反复出售部门并买入不同装备？ | [6项](../products/219-terex.md) | 2026Q3合并销售22亿美元，报表增长58.4%、同口径备考增长11.6%；净利润1.14亿美元，调整后EBITDA 2.86亿、利润率13.0%。REV合并导致范围变化。 |
+| [杰西博（JCB Excavators） · 1945](../cases/213-jcb.md) | 一辆用废旧材料造出的拖车，怎样让一台机器干两台的活？ | [6项](../products/213-jcb.md) | 英国J.C. Bamford Excavators Limited 2025年法定单公司营业额17.078亿英镑（2024年19.914亿），2026备案，非全球集团。公司2026美国San Antonio项目网页描述建设/招聘计划，不能据此断言满产。 |
+| [利勃海尔（Liebherr） · 1949](../cases/212-liebherr.md) | 一座战后工地，怎样催生横跨矿山、城市与厨房的企业？ | [6项](../products/212-liebherr.md) | 2025集团营收147.72亿欧元，同比+1.0%；投资10.59亿欧元，2026-04-02公布。非季度数据或单品销售。 |
+| [英格索兰（Ingersoll Rand Inc.） · 2020](../cases/223-ingersoll-rand.md) | 一个老牌压缩机品牌怎样经历分拆与合并，成为现代流体技术企业？ | [5项](../products/223-ingersoll-rand.md) | 2026Q3集团营收20.65亿美元（+6%，有机+4%），调整EBITDA 5.84亿美元（+7%），利润率28.3%，自由现金流6.23亿美元（调整定义）。非单品销售。 |
+
+## 全部223家：按创立时代浏览
 
 ### 1750–1849 · 蒸汽、机械化与早期工业（20 家）
 
@@ -276,7 +295,7 @@
 - 1846 · [宾夕法尼亚铁路 Pennsylvania Railroad](../cases/63-pennsylvania-railroad.md) — 货运铁路、客运与车站工程
 - 1847 · [西门子 Siemens](../cases/62-siemens.md) — 电气工程、工业自动化与轨道交通
 
-### 1850–1913 · 钢铁、石油、电气与量产（51 家）
+### 1850–1913 · 钢铁、石油、电气与量产（57 家）
 
 关键产业：铁路、重工业、电力通信、城市与汽车。
 
@@ -292,11 +311,13 @@
 - 1870 · [标准石油 Standard Oil](../cases/56-standard-oil.md) — 炼油、运输和石油分销
 - 1871 · [摩根大通（J.P. Morgan / Chase）](../cases/78-jpmorgan.md) — 工业融资、银行与支付
 - 1872 · [招商局集团](../cases/77-china-merchants.md) — 航运、港口、物流与产业园
+- 1873 · [阿特拉斯·科普柯（Atlas Copco）](../cases/221-atlas-copco.md) — 压缩机、真空、工业装配工具、移动动力
 - 1875 · [东芝（Toshiba）](../cases/100-toshiba.md) — 电气、便携计算、存储与工业系统
 - 1876 · [爱立信（Ericsson）](../cases/111-ericsson.md) — 电信交换、移动网络、通信软件及服务
 - 1877 · [贝尔电话体系 Bell System / AT&T](../cases/57-bell-system.md) — 通信网络、交换设备与研发
 - 1878 · [开平矿务局与开滦谱系](../cases/172-kaiping-mining.md) — 煤炭、铁路运输、焦化与煤化工
 - 1879 · [F. W. Woolworth（伍尔沃斯）](../cases/145-woolworth.md) — 五分一角连锁零售
+- 1880 · [比塞洛斯（Bucyrus International，历史）](../cases/218-bucyrus.md) — 历史蒸汽铲、电铲、拉铲、矿山与地下设备
 - 1884 · [国民收银机公司（NCR）](../cases/162-ncr.md) — 收银机、交易计算、ATM及零售软件
 - 1886 · [博世（Robert Bosch）](../cases/101-bosch.md) — 汽车零部件、传感与工业技术
 - 1886 · [梅赛德斯-奔驰集团](../cases/105-mercedes-benz.md) — 豪华乘用车、轻型商用车与金融服务
@@ -314,11 +335,14 @@
 - 1895 · [大生纱厂与江苏大生集团](../cases/163-dasheng.md) — 棉纺、织造、产业配套与城市工业
 - 1896 · [川崎重工业（Kawasaki Heavy Industries）](../cases/204-kawasaki-heavy.md) — 船舶、铁路、工业机器人、液压及摩托车
 - 1897 · [陶氏化学（Dow）](../cases/177-dow.md) — 基础化学、塑料、聚氨酯、硅材料
+- 1898 · [库卡（KUKA）](../cases/214-kuka.md) — 工业机器人、协作机械臂、自动化系统、物流与工业软件
 - 1900 · [凡士通（Firestone）](../cases/179-firestone.md) — 历史汽车轮胎、农用胎、商用胎与维修
 - 1901 · [卡内基钢铁 / 美国钢铁 U.S. Steel](../cases/64-us-steel.md) — 钢铁制造、板材与一体化工厂
 - 1901 · [日本制铁（Nippon Steel）](../cases/154-nippon-steel.md) — 钢铁、材料、工程及系统解决方案
+- 1901 · [阿利斯-查默斯（Allis-Chalmers，历史）](../cases/217-allis-chalmers.md) — 历史蒸汽与矿山机械、拖拉机、联合收割机、电力设备
 - 1902 · [3M（明尼苏达矿业制造公司）](../cases/88-3m.md) — 工业材料、胶粘与办公用品
 - 1902 · [国际收割机公司（International Harvester）](../cases/191-international-harvester.md) — 历史收获机械、拖拉机、商用车与Scout
+- 1902 · [马尼托瓦克（Manitowoc）](../cases/220-manitowoc.md) — 履带起重机、Potain塔机、Grove移动起重机与售后服务
 - 1903 · [福特汽车 Ford](../cases/59-ford.md) — 汽车生产、皮卡与车队服务
 - 1903 · [罗克韦尔自动化（Rockwell Automation）](../cases/211-rockwell-automation.md) — 工业控制、PLC、变频、工业软件和移动机器人
 - 1904 · [马士基（A.P. Moller–Maersk）](../cases/84-maersk.md) — 集装箱航运、码头与供应链物流
@@ -326,13 +350,14 @@
 - 1906 · [罗尔斯·罗伊斯（Rolls-Royce工程集团）](../cases/85-rolls-royce.md) — 民用航空动力与长期服务
 - 1907 · [UPS（联合包裹）](../cases/147-ups.md) — 包裹快递与供应链物流
 - 1907 · [壳牌（Shell）](../cases/71-shell.md) — 石油、天然气与零售能源
+- 1907 · [斯凯孚（SKF）](../cases/222-skf.md) — 滚动轴承、密封、润滑、状态监测与历史汽车轴承
 - 1908 · [通用汽车 General Motors](../cases/65-general-motors.md) — 汽车多品牌、汽车金融及电动化
 - 1909 · [欧莱雅（L’Oréal）](../cases/89-loreal.md) — 美妆、专业美发及数字体验
 - 1909 · [英国石油（bp）](../cases/83-bp.md) — 石油、天然气与能源零售
 - 1910 · [日立制作所（Hitachi）](../cases/90-hitachi.md) — 电机、城市基础设施与数字工业
 - 1911 · [国际商业机器 IBM](../cases/66-ibm.md) — 数据处理、计算平台与混合云
 
-### 1914–1945 · 规模制造与组织革命（34 家）
+### 1914–1945 · 规模制造与组织革命（38 家）
 
 关键产业：企业管理、汽车、通信、材料与消费品牌。
 
@@ -351,6 +376,7 @@
 - 1924 · [大金工业（Daikin）](../cases/203-daikin.md) — 空调、热泵、制冷剂和商用暖通
 - 1925 · [克莱斯勒（Chrysler）](../cases/160-chrysler.md) — 汽车、家庭乘用车与品牌重组
 - 1925 · [卡特彼勒（Caterpillar）](../cases/188-caterpillar.md) — 工程机械、矿山设备、发动机与能源系统
+- 1925 · [费斯托（Festo）](../cases/215-festo.md) — 气动阀、气缸、阀岛、电动驱动、技术教育
 - 1926 · [帝国化学工业（ICI）](../cases/178-ici.md) — 历史大宗化工、丙烯酸材料、聚乙烯、纤维及涂料
 - 1928 · [博格华纳（BorgWarner）](../cases/193-borgwarner.md) — 增压、传动系统、电驱与功率电子
 - 1928 · [摩托罗拉历史谱系（Motorola Solutions）](../cases/112-motorola.md) — 历史移动终端、专业双向无线、公共安全通信
@@ -361,7 +387,9 @@
 - 1931 · [普利司通（Bridgestone）](../cases/181-bridgestone.md) — 乘用车胎、商用胎、矿山工程胎与服务
 - 1932 · [LEGO 乐高](../cases/09-lego.md) — 积木玩具与主题娱乐
 - 1932 · [休斯飞机公司（Hughes Aircraft）](../cases/195-hughes.md) — 历史航空工程、民用卫星通信与航天系统
+- 1933 · [丹佛斯（Danfoss）](../cases/216-danfoss.md) — 制冷与暖通阀控、VLT变频器、液压与电驱、电气化
 - 1933 · [欧姆龙（OMRON）](../cases/208-omron.md) — 工业自动化、继电器、医疗测量及社会系统
+- 1933 · [特雷克斯（Terex）](../cases/219-terex.md) — 历史工程机械、物料加工、高空作业、环境及特种车辆
 - 1935 · [富士通（Fujitsu）](../cases/169-fujitsu.md) — 通信、计算机、超级计算、企业及数字服务
 - 1937 · [丰田汽车 Toyota](../cases/67-toyota.md) — 汽车、生产系统与混合动力
 - 1937 · [佳能（Canon）](../cases/99-canon.md) — 照相机、办公影像与精密光学
@@ -370,8 +398,9 @@
 - 1939 · [惠普（HP原公司及HP Inc.）](../cases/97-hp.md) — 电子测量、个人电脑与打印
 - 1940 · [McDonald's 麦当劳](../cases/12-mcdonalds.md) — 快餐与加盟经营
 - 1943 · [徐工机械（XCMG）](../cases/190-xcmg.md) — 起重机械、挖掘铲运、混凝土、道路与矿山机械
+- 1945 · [杰西博（JCB Excavators）](../cases/213-jcb.md) — 挖掘装载机、伸缩臂叉装车、挖掘机、拖拉机和动力
 
-### 1946–1979 · 战后消费、电子与计算机（45 家）
+### 1946–1979 · 战后消费、电子与计算机（46 家）
 
 关键产业：供应链、家电、航空、电视、半导体与计算。
 
@@ -382,6 +411,7 @@
 - 1947 · [三洋电机（SANYO）](../cases/170-sanyo.md) — 家电、充电电池、太阳能；现属松下历史谱系
 - 1948 · [乐天集团（LOTTE，非Rakuten）](../cases/197-lotte.md) — 食品、零售、酒店、主题设施及石化
 - 1948 · [本田技研工业（Honda）](../cases/107-honda.md) — 发动机、摩托车、汽车与动力产品
+- 1949 · [利勃海尔（Liebherr）](../cases/212-liebherr.md) — 起重机、挖掘机、矿山装备、制冷、商业航空系统
 - 1949 · [电装（DENSO）](../cases/192-denso.md) — 汽车热管理、点火喷射、电驱电控、传感与自动识别
 - 1952 · [韩华集团（Hanwha）](../cases/182-hanwha.md) — 工业化学、保险、太阳能、船舶与产业投资
 - 1953 · [SK集团](../cases/183-sk-group.md) — 能源、通信、存储半导体与电池
@@ -461,7 +491,7 @@
 - 1999 · [Shanda 盛大网络](../cases/46-shanda.md) — 历史案例：互联网娱乐与游戏运营
 - 1999 · [赛富时（Salesforce）](../cases/119-salesforce.md) — 云CRM、应用平台、数据分析、协作与AI代理
 
-### 2000–至今 · 互联网、平台与人工智能（26 家）
+### 2000–至今 · 互联网、平台与人工智能（27 家）
 
 关键产业：云、移动生态、AI、能源转型。
 
@@ -490,6 +520,7 @@
 - 2013 · [凯斯纽荷兰工业（CNH Industrial）](../cases/206-cnh.md) — 农业装备、工程机械、精准农业与金融
 - 2015 · [OpenAI](../cases/52-openai.md) — 人工智能研究、模型及开发者产品
 - 2015 · [PDD / Pinduoduo 拼多多](../cases/28-pdd.md) — 电商平台与跨境零售
+- 2020 · [英格索兰（Ingersoll Rand Inc.）](../cases/223-ingersoll-rand.md) — 空气压缩、鼓风及真空、泵、液体管理与生命科学流体技术
 - 2021 · [Anthropic](../cases/53-anthropic.md) — 人工智能模型与开发工具
 
 ## 下一批建设队列（尚未完成独立案例，部分已有公司需深化）
@@ -500,8 +531,8 @@
 | --- | --- |
 | 1750–1849 | East India Company工业时代尾声（特许与殖民历史，须区别早期企业）、John Brown & Company、Robert Stephenson & Co. |
 | 1850–1913 | American Tobacco、British American Tobacco（仅历史与监管，不宣传烟草）、南满铁路（殖民历史须独立审慎处理） |
-| 1914–1945 | Allis-Chalmers、Bucyrus、ITT后续（已有）、Northrop Grumman（民用与企业史） |
-| 1946–1979 | Allis-Chalmers、Bucyrus、Liebherr、JCB、KUKA、Festo、Danfoss |
+| 1914–1945 | Otis、Schindler、Kone、ITT（公司史深化） |
+| 1946–1979 | Hilti、Husqvarna、Sandvik、Eaton、Emerson、Flowserve、Weir、Alfa Laval |
 | 1980–1999 | Alibaba（已写）、Amazon（已写） |
 | 2000–至今 | ARM与ASML后续产品扩展、Microsoft/Azure（已写，后续深化）、DeepMind（已写）、OpenAI（已写） |
 

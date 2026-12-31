@@ -1,12 +1,12 @@
 # 产品图解阅读室｜从普通人的问题看产品如何长大
 
-[首页](../README.md) · [全部987项产品故事](../products/README.md) · [211家公司机制图](../visuals/README.md)
+[首页](../README.md) · [全部1053项产品故事](../products/README.md) · [223家公司机制图](../visuals/README.md)
 
-**从案例提炼方法：** [六种商业思维模型、211家公司对应表和SMART工作表](../frameworks/README.md)，以真实案例检验适用条件及反例。
+**从案例提炼方法：** [六种商业思维模型、223家公司对应表和SMART工作表](../frameworks/README.md)，以真实案例检验适用条件及反例。
 
 **跨企业对照：** [5篇专题、19张图解与真实数据](../comparisons/README.md)，对比云计算、AI、芯片、零售及成败路径。
 
-这一阶段为 **740 项代表产品、业务、失败项目和研究系统** 单独制作决策与演进图，覆盖全部 211 家公司。每张图先问一个具体问题，画出原先的解决方式和新的选择，再以三个关键节点展示扩张过程。原档案中的产品实物、服务或历史照片全部保留；这些新图是原创机制或数据示意，不是历史实物照片、真实界面截图或公司宣传画。
+这一阶段为 **806 项代表产品、业务、失败项目和研究系统** 单独制作决策与演进图，覆盖全部 223 家公司。每张图先问一个具体问题，画出原先的解决方式和新的选择，再以三个关键节点展示扩张过程。原档案中的产品实物、服务或历史照片全部保留；这些新图是原创机制或数据示意，不是历史实物照片、真实界面截图或公司宣传画。
 
 ## 读图示范
 
@@ -26,7 +26,7 @@
 
 [图解 RDS](01-amazon-p07.svg) · [图解 Bedrock](01-amazon-p13.svg) · [图解 CUDA](51-nvidia-p03.svg) · [图解 DGX](51-nvidia-p05.svg) · [图解 MCP](53-anthropic-p06.svg)
 
-## 按产品查找：740张产品决策与成长图
+## 按产品查找：806张产品决策与成长图
 
 | 公司 | 产品或业务 | 先问一个问题 | 读图 | 读完整故事 |
 | --- | --- | --- | --- | --- |
@@ -770,6 +770,72 @@
 | 罗克韦尔自动化（Rockwell Automation） | FactoryTalk工业软件与HMI | 生产数据曾分散在各控制柜和纸质记录，班组看不到全厂状态。 | [图解](211-rockwell-automation-p03.svg) | [故事](../products/211-rockwell-automation.md#p03) |
 | 罗克韦尔自动化（Rockwell Automation） | Plex云制造执行系统（MES） | 生产订单、材料批次、质检和库存记录不一致会导致交付与追溯困难。 | [图解](211-rockwell-automation-p04.svg) | [故事](../products/211-rockwell-automation.md#p04) |
 | 罗克韦尔自动化（Rockwell Automation） | OTTO自主移动机器人 | 工厂内原料和成品反复搬运，固定输送线很难随布局变化。 | [图解](211-rockwell-automation-p05.svg) | [故事](../products/211-rockwell-automation.md#p05) |
+| 利勃海尔（Liebherr） | TK塔式起重机 | 战后建筑需要把砖和材料送至高处，但安装固定吊机费时费力。 | [图解](212-liebherr-p01.svg) | [故事](../products/212-liebherr.md#p01) |
+| 利勃海尔（Liebherr） | LTM全地面移动起重机 | 大型项目需要重型吊装，移动和重新组装的时间直接影响工期。 | [图解](212-liebherr-p02.svg) | [故事](../products/212-liebherr.md#p02) |
+| 利勃海尔（Liebherr） | 液压挖掘机及铲运机械 | 施工场地多种土方作业需要灵活挖、装、回转。 | [图解](212-liebherr-p03.svg) | [故事](../products/212-liebherr.md#p03) |
+| 利勃海尔（Liebherr） | 矿山大型挖机与运输卡车 | 大型矿山的吞吐量需要装运设备相匹配，任何单机停机影响整条生产线。 | [图解](212-liebherr-p04.svg) | [故事](../products/212-liebherr.md#p04) |
+| 利勃海尔（Liebherr） | 家用冰箱与商用制冷 | 战后家庭和商家需要保存食物，但冷藏设备普及度低。 | [图解](212-liebherr-p05.svg) | [故事](../products/212-liebherr.md#p05) |
+| 利勃海尔（Liebherr） | 民用航空与轨道交通系统 | 民用飞机和铁路车辆对轻量、可靠和认证有严格要求。 | [图解](212-liebherr-p06.svg) | [故事](../products/212-liebherr.md#p06) |
+| 杰西博（JCB Excavators） | 自卸农业拖车 | 农场搬运土料和农产品需要人手反复卸载。 | [图解](213-jcb-p01.svg) | [故事](../products/213-jcb.md#p01) |
+| 杰西博（JCB Excavators） | Mk1 / 3C挖掘装载机 | 小工地挖沟后还需装料，两台机器资本和转场成本高。 | [图解](213-jcb-p02.svg) | [故事](../products/213-jcb.md#p02) |
+| 杰西博（JCB Excavators） | Loadall伸缩臂叉装车 | 施工现场搬运托盘到不同高度及伸距，叉车在崎岖地面受限。 | [图解](213-jcb-p03.svg) | [故事](../products/213-jcb.md#p03) |
+| 杰西博（JCB Excavators） | 履带和轮式挖掘机 | 大面积挖掘不必携带挖装两用的多任务结构，需要专用效率。 | [图解](213-jcb-p04.svg) | [故事](../products/213-jcb.md#p04) |
+| 杰西博（JCB Excavators） | Fastrac农业拖拉机 | 大农场在公路和田间往返时，需要牵引和转场兼顾。 | [图解](213-jcb-p05.svg) | [故事](../products/213-jcb.md#p05) |
+| 杰西博（JCB Excavators） | Dieselmax动力与氢燃烧发动机探索 | 重型装备需高利用率和可维护动力，低排放选项受工况、基础设施约束。 | [图解](213-jcb-p06.svg) | [故事](../products/213-jcb.md#p06) |
+| 库卡（KUKA） | FAMULUS与KR工业机器人 | 早期汽车焊线上的液压机械手维护和漏油影响工作，客户需要可编程的稳定动作。 | [图解](214-kuka-p01.svg) | [故事](../products/214-kuka.md#p01) |
+| 库卡（KUKA） | KR TITAN与大型机器人 | 大型汽车结构件及工业部件需要重载且精确重复的搬运。 | [图解](214-kuka-p02.svg) | [故事](../products/214-kuka.md#p02) |
+| 库卡（KUKA） | LBR iiwa与LBR iisy协作机器人 | 多品种装配、实验操作需要机械臂感知接触变化并容易调整工序。 | [图解](214-kuka-p03.svg) | [故事](../products/214-kuka.md#p03) |
+| 库卡（KUKA） | 汽车焊装与自动化整线 | 整车厂不仅需要机器人，还要夹具、物流、质量与工位同步。 | [图解](214-kuka-p04.svg) | [故事](../products/214-kuka.md#p04) |
+| 库卡（KUKA） | Swisslog自动物流与仓库系统 | 电商或工厂库存周转上升，人工搬运及库位利用率成为瓶颈。 | [图解](214-kuka-p05.svg) | [故事](../products/214-kuka.md#p05) |
+| 库卡（KUKA） | iiQKA.OS2控制及工业软件 | 不同工位机器人控制与调试工具不统一，扩展成本高。 | [图解](214-kuka-p06.svg) | [故事](../products/214-kuka.md#p06) |
+| 费斯托（Festo） | 木工组合机械与品牌起点 | 木工作坊需要多种加工操作，小型企业购买多台专机成本大。 | [图解](215-festo-p01.svg) | [故事](../products/215-festo.md#p01) |
+| 费斯托（Festo） | 气动气缸与执行机构 | 自动化夹紧、移载需要频繁低成本动作，机电驱动并不总是最经济。 | [图解](215-festo-p02.svg) | [故事](../products/215-festo.md#p02) |
+| 费斯托（Festo） | 比例阀、方向阀与阀岛 | 多个气动元件排列后，复杂布管和布线增加调试错误。 | [图解](215-festo-p03.svg) | [故事](../products/215-festo.md#p03) |
+| 费斯托（Festo） | 电动执行器与数字驱动 | 多停点和精准定位无法总由普通气缸完成，电子制造需柔性动作。 | [图解](215-festo-p04.svg) | [故事](../products/215-festo.md#p04) |
+| 费斯托（Festo） | Festo Didactic技术教育 | 工厂买到自动化组件后仍需训练人员编程、安装、维护及安全操作。 | [图解](215-festo-p05.svg) | [故事](../products/215-festo.md#p05) |
+| 丹佛斯（Danfoss） | 热力膨胀阀与制冷控制 | 冷柜、冷库的不同时刻热负载变化，冷媒供给过多或过少都会影响设备。 | [图解](216-danfoss-p01.svg) | [故事](../products/216-danfoss.md#p01) |
+| 丹佛斯（Danfoss） | 恒温散热器阀与楼宇热控 | 一栋楼各房间温度需求不同，固定供热往往浪费。 | [图解](216-danfoss-p02.svg) | [故事](../products/216-danfoss.md#p02) |
+| 丹佛斯（Danfoss） | VLT与VACON变频驱动 | 风机、泵与输送机不需永久以额定转速运行，固定速度造成无效能耗。 | [图解](216-danfoss-p03.svg) | [故事](../products/216-danfoss.md#p03) |
+| 丹佛斯（Danfoss） | Power Solutions液压泵、马达及控制 | 施工、农业和工业设备需要大推力、平稳动作和多功能协同。 | [图解](216-danfoss-p04.svg) | [故事](../products/216-danfoss.md#p04) |
+| 丹佛斯（Danfoss） | 电气化驱动与PLUS+1机器控制 | 移动设备希望减少能源使用并记录作业，控制器需适应机械、电驱和液压协作。 | [图解](216-danfoss-p05.svg) | [故事](../products/216-danfoss.md#p05) |
+| 阿利斯-查默斯（Allis-Chalmers，历史） | 粉磨、破碎与重型矿山设备 | 小型工厂和矿山需要磨碎、筛分及动力设备，手作产能低。 | [图解](217-allis-chalmers-p01.svg) | [故事](../products/217-allis-chalmers.md#p01) |
+| 阿利斯-查默斯（Allis-Chalmers，历史） | 蒸汽机、发电机与电力设备 | 工业化工厂需要集中动力，电气化增加大功率发动及发电需求。 | [图解](217-allis-chalmers-p02.svg) | [故事](../products/217-allis-chalmers.md#p02) |
+| 阿利斯-查默斯（Allis-Chalmers，历史） | 10-18、WC与WD系列农用拖拉机 | 拖拉机取代畜力，但早期售价、适用性和经销维护不足。 | [图解](217-allis-chalmers-p03.svg) | [故事](../products/217-allis-chalmers.md#p03) |
+| 阿利斯-查默斯（Allis-Chalmers，历史） | HD履带式拖拉机与施工装备 | 土地松软或重载工程需要比轮胎更稳定的牵引。 | [图解](217-allis-chalmers-p04.svg) | [故事](../products/217-allis-chalmers.md#p04) |
+| 阿利斯-查默斯（Allis-Chalmers，历史） | Gleaner联合收割机 | 谷物收获窗口短，农民需要同时割取、脱粒与清选。 | [图解](217-allis-chalmers-p05.svg) | [故事](../products/217-allis-chalmers.md#p05) |
+| 阿利斯-查默斯（Allis-Chalmers，历史） | 农业业务处置与资本重组（失败案例） | 市场下行后大厂固定成本高、债务及维持工厂资金压力上升。 | [图解](217-allis-chalmers-p06.svg) | [故事](../products/217-allis-chalmers.md#p06) |
+| 比塞洛斯（Bucyrus International，历史） | 蒸汽铲与运河工程 | 大型开挖需要搬运大量土石，人工或小型设备难以满足工期。 | [图解](218-bucyrus-p01.svg) | [故事](../products/218-bucyrus.md#p01) |
+| 比塞洛斯（Bucyrus International，历史） | 电动绳铲（Electric Rope Shovel） | 露天矿要反复挖装硬质矿石，蒸汽动力及小设备处理能力有限。 | [图解](218-bucyrus-p02.svg) | [故事](../products/218-bucyrus.md#p02) |
+| 比塞洛斯（Bucyrus International，历史） | 大型拉铲（Dragline） | 矿层上方覆土需要远距离剥离和堆置，铲卡组合在部分地形成本较高。 | [图解](218-bucyrus-p03.svg) | [故事](../products/218-bucyrus.md#p03) |
+| 比塞洛斯（Bucyrus International，历史） | 矿山钻机与采掘设备 | 采矿准备需要按照工艺及地层进行钻孔和测量。 | [图解](218-bucyrus-p04.svg) | [故事](../products/218-bucyrus.md#p04) |
+| 比塞洛斯（Bucyrus International，历史） | 地下矿山设备与Terex矿业并购 | 露天矿采用超大型装备，而地下矿空间、连续运输及维护需求不同。 | [图解](218-bucyrus-p05.svg) | [故事](../products/218-bucyrus.md#p05) |
+| 特雷克斯（Terex） | Euclid/Terex历史矿卡与重型运输 | 矿区、道路施工需要大吨位运输车承担重复运输工序。 | [图解](219-terex-p01.svg) | [故事](../products/219-terex.md#p01) |
+| 特雷克斯（Terex） | Genie高空作业平台 | 建筑或维修人员需要安全抵达高处，脚手架反复搭建影响工时。 | [图解](219-terex-p02.svg) | [故事](../products/219-terex.md#p02) |
+| 特雷克斯（Terex） | Powerscreen与Finlay破碎筛分 | 采石和再生建筑材料粒度需分级，大量运输原料增加成本。 | [图解](219-terex-p03.svg) | [故事](../products/219-terex.md#p03) |
+| 特雷克斯（Terex） | Terex Utilities电力公用事业设备 | 公共电力网络需检修、建设和安装，车辆与升降工具要满足特定操作及安全要求。 | [图解](219-terex-p04.svg) | [故事](../products/219-terex.md#p04) |
+| 特雷克斯（Terex） | Environmental Solutions Group废物回收装备 | 城市收集、转运和回收量增长要求可靠的车辆及处理系统。 | [图解](219-terex-p05.svg) | [故事](../products/219-terex.md#p05) |
+| 特雷克斯（Terex） | REV特种车辆（民用消防、救护及休闲车） | 公共应急服务及休闲车辆需要特殊车体与用途配置，普通卡车无法满足。 | [图解](219-terex-p06.svg) | [故事](../products/219-terex.md#p06) |
+| 马尼托瓦克（Manitowoc） | Manitowoc履带式起重机 | 造船结构、能源设备和大型施工需要移动且可承载重物的吊装能力。 | [图解](220-manitowoc-p01.svg) | [故事](../products/220-manitowoc.md#p01) |
+| 马尼托瓦克（Manitowoc） | Potain塔式起重机 | 城市高层建筑需长期在狭小现场垂直搬运材料。 | [图解](220-manitowoc-p02.svg) | [故事](../products/220-manitowoc.md#p02) |
+| 马尼托瓦克（Manitowoc） | Grove移动及全地面起重机 | 重型设备维修、建筑和安装的吊装位置不固定。 | [图解](220-manitowoc-p03.svg) | [故事](../products/220-manitowoc.md#p03) |
+| 马尼托瓦克（Manitowoc） | National Crane卡车式起重设备 | 公用工程、材料交付等轻中型任务需要快速转场，不必每次调来大型吊机。 | [图解](220-manitowoc-p04.svg) | [故事](../products/220-manitowoc.md#p04) |
+| 马尼托瓦克（Manitowoc） | CRANES+50备件、翻新与服务 | 设备销售易受工地周期波动，但已装机队列仍需零件和检查。 | [图解](220-manitowoc-p05.svg) | [故事](../products/220-manitowoc.md#p05) |
+| 阿特拉斯·科普柯（Atlas Copco） | 气动工具与早期矿山岩石设备 | 铁路建设和矿山生产需要提高凿岩、钻孔及装配效率。 | [图解](221-atlas-copco-p01.svg) | [故事](../products/221-atlas-copco.md#p01) |
+| 阿特拉斯·科普柯（Atlas Copco） | 固定式螺杆及离心空气压缩机 | 工厂多个气动工作站需要持续压力及流量，气源耗能和故障影响整条产线。 | [图解](221-atlas-copco-p02.svg) | [故事](../products/221-atlas-copco.md#p02) |
+| 阿特拉斯·科普柯（Atlas Copco） | 无油空气与洁净气体处理 | 食品、医药或高品质制造需降低油污染风险，不仅需要足够压力。 | [图解](221-atlas-copco-p03.svg) | [故事](../products/221-atlas-copco.md#p03) |
+| 阿特拉斯·科普柯（Atlas Copco） | Edwards及Leybold真空系统 | 半导体及实验过程需要受控低压环境，气密及泵维护会限制产量。 | [图解](221-atlas-copco-p04.svg) | [故事](../products/221-atlas-copco.md#p04) |
+| 阿特拉斯·科普柯（Atlas Copco） | 工业拧紧和装配工具 | 汽车及电子装配的扭矩错误会造成返工或产品安全风险。 | [图解](221-atlas-copco-p05.svg) | [故事](../products/221-atlas-copco.md#p05) |
+| 阿特拉斯·科普柯（Atlas Copco） | 移动式压缩与现场动力 | 工地无稳定电力或固定压缩站，钻孔、施工和维护需临时气源。 | [图解](221-atlas-copco-p06.svg) | [故事](../products/221-atlas-copco.md#p06) |
+| 斯凯孚（SKF） | 双列自调心球轴承 | 地面沉降造成传动轴两端不同轴，普通轴承易增加载荷和摩擦。 | [图解](222-skf-p01.svg) | [故事](../products/222-skf.md#p01) |
+| 斯凯孚（SKF） | 滚子轴承与工业轴承组 | 重载齿轮箱、风机或铁路不同于轻载球轴承，接触应力和轴向力是问题。 | [图解](222-skf-p02.svg) | [故事](../products/222-skf.md#p02) |
+| 斯凯孚（SKF） | 密封与集中润滑系统 | 即使轴承很好，污染物和润滑不足也会导致磨损、故障及停机。 | [图解](222-skf-p03.svg) | [故事](../products/222-skf.md#p03) |
+| 斯凯孚（SKF） | 状态监测与旋转设备服务 | 轴承失效常发生在故障已影响产量后，计划检修需要早期信息。 | [图解](222-skf-p04.svg) | [故事](../products/222-skf.md#p04) |
+| 斯凯孚（SKF） | 汽车轮毂轴承与SKF Vertevo（产权边界） | 汽车轮毂需承受轮重、转向、振动并保持滚动可靠，主机厂要求按车型集成。 | [图解](222-skf-p05.svg) | [故事](../products/222-skf.md#p05) |
+| 英格索兰（Ingersoll Rand Inc.） | 往复式空气压缩机 | 车间维修、加工及小型气动工具需要经济的间歇气源。 | [图解](223-ingersoll-rand-p01.svg) | [故事](../products/223-ingersoll-rand.md#p01) |
+| 英格索兰（Ingersoll Rand Inc.） | 螺杆与无油空气压缩 | 连续生产线要稳定流量，某些洁净产品污染代价高。 | [图解](223-ingersoll-rand-p02.svg) | [故事](../products/223-ingersoll-rand.md#p02) |
+| 英格索兰（Ingersoll Rand Inc.） | CENTAC离心压缩机 | 大型工业厂需要连续大流量压缩空气，不适合多台小机器简单堆叠。 | [图解](223-ingersoll-rand-p03.svg) | [故事](../products/223-ingersoll-rand.md#p03) |
+| 英格索兰（Ingersoll Rand Inc.） | 鼓风机、真空与Gardner Denver流体组合 | 污水处理、气力输送或工艺真空的压力和流量要求不同。 | [图解](223-ingersoll-rand-p04.svg) | [故事](../products/223-ingersoll-rand.md#p04) |
+| 英格索兰（Ingersoll Rand Inc.） | 精密泵与计量流体技术 | 化工、食品和实验设备需精确输送液体，错误流量影响质量。 | [图解](223-ingersoll-rand-p05.svg) | [故事](../products/223-ingersoll-rand.md#p05) |
 
 ## 算清楚一笔账：10张专题图
 

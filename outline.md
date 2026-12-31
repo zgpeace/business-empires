@@ -2,7 +2,7 @@
 
 [图解阅读室](visuals/README.md) · [重量级产品图解](product-visuals/README.md) · 每篇先读图解开场，再读案例故事；公司档案、产品成长史及员工专题后置保留。
 
-**从案例提炼方法：** [六种商业思维模型、211家公司对应表和SMART工作表](frameworks/README.md)，以真实案例检验适用条件及反例。
+**从案例提炼方法：** [六种商业思维模型、223家公司对应表和SMART工作表](frameworks/README.md)，以真实案例检验适用条件及反例。
 
 **跨企业对照：** [5篇专题、19张图解与真实数据](comparisons/README.md)，对比云计算、AI、芯片、零售及成败路径。
 
@@ -334,3 +334,20 @@
 | [SMC株式会社（SMC）](cases/209-smc.md) | 自动化生产线为何离不开看起来不起眼的气缸和阀？ | 全球大型工业气动与自动化元件供应商 |
 | [派克汉尼汾（Parker Hannifin）](cases/210-parker-hannifin.md) | 小小管接头如何成长为跨工业和航空的运动与控制公司？ | 全球运动与控制技术供应商，产品横跨工业和航空系统 |
 | [罗克韦尔自动化（Rockwell Automation）](cases/211-rockwell-automation.md) | 为什么工厂的软件与控制柜比单台机器更像一个操作系统？ | 以Allen-Bradley和FactoryTalk为核心的工业自动化与数字制造企业；历史Rockwell集团经历拆分 |
+
+## 工业革命以来的产业帝国 · 第十四批
+
+| 案例 | 问题 | 核心能力 |
+| --- | --- | --- |
+| [利勃海尔（Liebherr）](cases/212-liebherr.md) | 一座战后工地，怎样催生横跨矿山、城市与厨房的企业？ | 家族控制的全球装备与技术集团，分权经营，多产品事业部 |
+| [杰西博（JCB Excavators）](cases/213-jcb.md) | 一辆用废旧材料造出的拖车，怎样让一台机器干两台的活？ | 英国独立家族控制工程装备企业；不是日本JCB信用卡公司 |
+| [库卡（KUKA）](cases/214-kuka.md) | 焊接生产线为什么逼出全电动工业机器人？ | 德国工业机器人、系统自动化企业，美的集团100%间接子公司；2022退市后仍有集团年报 |
+| [费斯托（Festo）](cases/215-festo.md) | 木工机械公司为什么最终卖给全世界工厂的不是锯子，而是运动控制？ | 德国家族控制工业自动化与技术教育企业 |
+| [丹佛斯（Danfoss）](cases/216-danfoss.md) | 农舍里的一只阀门，为什么成为全球节能系统的入口？ | 全球能效、流体动力及电气化技术供应商；家族基金会控制的工业企业 |
+| [阿利斯-查默斯（Allis-Chalmers，历史）](cases/217-allis-chalmers.md) | 昔日农业和重工业巨头，为何无法熬过农机低谷？ | 历史企业，1901合并；1985农机出售，1987申请Chapter 11，现非原大型工业集团 |
+| [比塞洛斯（Bucyrus International，历史）](cases/218-bucyrus.md) | 巴拿马运河的机械铲如何成长为矿山装备帝国，最后又被CAT收购？ | 1880前身、1927法人继承；2011被Caterpillar收购，现代CAT矿业不等于独立Bucyrus |
+| [特雷克斯（Terex）](cases/219-terex.md) | 矿卡出身的企业，为什么反复出售部门并买入不同装备？ | 从1933 Euclid前身到1986注册现代实体，2026与REV Group合并，专业装备集团 |
+| [马尼托瓦克（Manitowoc）](cases/220-manitowoc.md) | 修船厂为何最终专注起重机，并从新机销售转向售后服务？ | 全球专业起重设备制造及服务商；2008出售造船、2016餐饮设备分拆为独立企业 |
+| [阿特拉斯·科普柯（Atlas Copco）](cases/221-atlas-copco.md) | 铁路设备厂为什么成为很多人看不见、却离不开的工厂空气与真空帝国？ | 全球工业生产力技术集团；2018矿山和岩石开挖业务分拆为Epiroc |
+| [斯凯孚（SKF）](cases/222-skf.md) | 一台机器轴对不准，为什么创造出跨全球行业的摩擦技术公司？ | 全球工业轴承与旋转设备技术公司；2026-12-01完成汽车业务SKF Vertevo分拆上市 |
+| [英格索兰（Ingersoll Rand Inc.）](cases/223-ingersoll-rand.md) | 一个老牌压缩机品牌怎样经历分拆与合并，成为现代流体技术企业？ | 2020 Gardner Denver与旧Ingersoll-Rand工业业务合并；旧Ingersoll-Rand plc更名Trane Technologies |

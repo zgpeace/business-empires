@@ -1,16 +1,16 @@
-# 重量级产品成长史 · 211 家公司 / 987 项产品与业务
+# 重量级产品成长史 · 223 家公司 / 1053 项产品与业务
 
 [全书目录](../README.md) · [企业文化与员工发展](../culture/README.md) · [公司图鉴](../companies/README.md) · [生态位全景](../atlas/README.md)
 
-**从案例提炼方法：** [六种商业思维模型、211家公司对应表和SMART工作表](../frameworks/README.md)，以真实案例检验适用条件及反例。
+**从案例提炼方法：** [六种商业思维模型、223家公司对应表和SMART工作表](../frameworks/README.md)，以真实案例检验适用条件及反例。
 
 **跨企业对照：** [5篇专题、19张图解与真实数据](../comparisons/README.md)，对比云计算、AI、芯片、零售及成败路径。
 
 **资料核对截止：2026-12-31（北京时间）。** 原案例延续到最近有可靠公开证据的产品或经营节点；上市、预览、正式商用、交付、财务结果及未来计划分别标注。公司未公开的产品级营收、利润、市场份额不拿集团数据冒充。个别历史品牌无连续数据，明确记录可核实的最后节点与局限。
 
-[740项产品决策与成长图及10张专题图](../product-visuals/README.md)：覆盖211家公司，按真实需求、旧方案、新选择、扩张节点、数据与竞争边界阅读。原有335项及十三批新纳入652项产品（原美国运通四项亦深化）的史实、图片和资料保留。
+[806项产品决策与成长图及10张专题图](../product-visuals/README.md)：覆盖223家公司，按真实需求、旧方案、新选择、扩张节点、数据与竞争边界阅读。原有335项及十四批新纳入718项产品（原美国运通四项亦深化）的史实、图片和资料保留。
 
-**987 项各自独立展开**：背景与选择、成长故事、关键数据、竞争对手与验证、产品或服务视觉资料及出处。原有公司时间线继续保留；历史档案照片和原创机制图并列，逐产品入口直接跳至对应章节。历史业务、研究成果、失败项目和不同渠道按实际口径标明。图片为有出处的外链，少数难以取得合适照片的案例采用原创机制示意图；外部页面和图库可能变更。
+**1053 项各自独立展开**：背景与选择、成长故事、关键数据、竞争对手与验证、产品或服务视觉资料及出处。原有公司时间线继续保留；历史档案照片和原创机制图并列，逐产品入口直接跳至对应章节。历史业务、研究成果、失败项目和不同渠道按实际口径标明。图片为有出处的外链，少数难以取得合适照片的案例采用原创机制示意图；外部页面和图库可能变更。
 
 每篇沿着真实需求、首版产品、产品化与扩张、规模证据和所遇限制展开；SMART（具体、可衡量、可实现、相关、有时限）是读者的复盘及试点验收框架，不是历史企业内部 KPI 的推定。
 
@@ -227,3 +227,15 @@
 | [SMC株式会社（SMC）](../cases/209-smc.md#重量级产品成长史) | [5 项逐项详解](209-smc.md) | 自动化生产线为何离不开看起来不起眼的气缸和阀？ | FY2026上半年集团净销售5536.36亿日元（+38.3%），营业利润1579.45亿（+74.0%），净利润1289.79亿（+62.9%）；非气缸单品。 | [核对资料](https://fs2.magicalir.net/tdnet/2026/6273/20261112575633.pdf#page=1) |
 | [派克汉尼汾（Parker Hannifin）](../cases/210-parker-hannifin.md#重量级产品成长史) | [5 项逐项详解](210-parker-hannifin.md) | 小小管接头如何成长为跨工业和航空的运动与控制公司？ | FY2027Q1合并净销售59.92亿美元（上年50.84亿）；摊薄EPS 6.92美元（上年6.29）。分部销售60.19亿与合并净销售口径不同。 | [核对资料](https://investors.parker.com/news-events/press-releases/detail/515/parker-delivers-record-fiscal-2027-first-quarter-results) |
 | [罗克韦尔自动化（Rockwell Automation）](../cases/211-rockwell-automation.md#重量级产品成长史) | [5 项逐项详解](211-rockwell-automation.md) | 为什么工厂的软件与控制柜比单台机器更像一个操作系统？ | FY2026（截至2026-09）年度销售89.89亿美元（上年83.42亿），分部营业利润等管理口径与GAAP指标有别；Q4销售23.32亿美元。 | [核对资料](https://www.sec.gov/Archives/edgar/data/1024478/000102447826000045/fy2026ex99.htm) |
+| [利勃海尔（Liebherr）](../cases/212-liebherr.md#重量级产品成长史) | [6 项逐项详解](212-liebherr.md) | 一座战后工地，怎样催生横跨矿山、城市与厨房的企业？ | 2025集团营收147.72亿欧元，同比+1.0%；投资10.59亿欧元，2026-04-02公布。非季度数据或单品销售。 | [核对资料](https://www.liebherr.com/en-ca/n/liebherr-sees-stable-growth-in-the-2025-business-year-244544-3721326) |
+| [杰西博（JCB Excavators）](../cases/213-jcb.md#重量级产品成长史) | [6 项逐项详解](213-jcb.md) | 一辆用废旧材料造出的拖车，怎样让一台机器干两台的活？ | 英国J.C. Bamford Excavators Limited 2025年法定单公司营业额17.078亿英镑（2024年19.914亿），2026备案，非全球集团。公司2026美国San Antonio项目网页描述建设/招聘计划，不能据此断言满产。 | [核对资料](https://find-and-update.company-information.service.gov.uk/company/00561597/filing-history/MzU0ODMzNjA3MmFkaXF6a2N4/document#page=21) |
+| [库卡（KUKA）](../cases/214-kuka.md#重量级产品成长史) | [6 项逐项详解](214-kuka.md) | 焊接生产线为什么逼出全电动工业机器人？ | 2025年集团可持续报告公布营收39亿欧元（2024年37亿），14,619名员工（上年14,761）；2026-07发布LBR iisy与iiQKA.OS2新一代协作平台。美的业务分部不能直接当KUKA单品收入。 | [核对资料](https://www.kuka.com/-/media/kuka-corporate/documents/ir/reports-and-presentations/sustainability-reports/kuka-sustainability-report-2025.pdf?hash=47F32D758B02BDE19769860AF255932C&rev=-1#page=10) |
+| [费斯托（Festo）](../cases/215-festo.md#重量级产品成长史) | [5 项逐项详解](215-festo.md) | 木工机械公司为什么最终卖给全世界工厂的不是锯子，而是运动控制？ | 2026-04企业资料披露营业额33.3亿欧元、2万余员工、研发占比超过8%；2026-05-08公布转型计划，拟在德国减少1,300个岗位，计划不等于已裁减。 | [核对资料](https://press.festo.com/en-gb/node/5205) |
+| [丹佛斯（Danfoss）](../cases/216-danfoss.md#重量级产品成长史) | [5 项逐项详解](216-danfoss.md) | 农舍里的一只阀门，为什么成为全球节能系统的入口？ | 2026H1销售53亿欧元，有机增长15%；运营EBITA同比+44%，运营EBITA利润率15.3%（+3.5百分点）。运营指标非GAAP净利，也非单品。 | [核对资料](https://www.danfoss.com/en/about-danfoss/news/cf/our-h1-2026-results-are-out/) |
+| [阿利斯-查默斯（Allis-Chalmers，历史）](../cases/217-allis-chalmers.md#重量级产品成长史) | [6 项逐项详解](217-allis-chalmers.md) | 昔日农业和重工业巨头，为何无法熬过农机低谷？ | 1987-06当时报道历史主体申请Chapter 11；现代AGCO等继承农业资产，不是原集团统一财报。历史档案称1980销售规模约20亿美元，利润4760万美元（档案口径）。 | [核对资料](https://www.washingtonpost.com/archive/business/1987/06/30/ex-tractor-firm-seeks-chapter-11/cd95df05-9054-460b-897f-ccd073df4c4d/) |
+| [比塞洛斯（Bucyrus International，历史）](../cases/218-bucyrus.md#重量级产品成长史) | [5 项逐项详解](218-bucyrus.md) | 巴拿马运河的机械铲如何成长为矿山装备帝国，最后又被CAT收购？ | 最后完整独立年度2010合并销售36.50563亿美元（2009年26.51769亿）；2011 CAT收购交易额约88亿美元（含净债务）。原主体无2026独立经营财报。 | [核对资料](https://www.sec.gov/Archives/edgar/data/18230/000001823011000376/ex_99-1.htm) |
+| [特雷克斯（Terex）](../cases/219-terex.md#重量级产品成长史) | [6 项逐项详解](219-terex.md) | 矿卡出身的企业，为什么反复出售部门并买入不同装备？ | 2026Q3合并销售22亿美元，报表增长58.4%、同口径备考增长11.6%；净利润1.14亿美元，调整后EBITDA 2.86亿、利润率13.0%。REV合并导致范围变化。 | [核对资料](https://www.sec.gov/Archives/edgar/data/97216/000009721626000138/terexearningsreleaseexq3-26.htm) |
+| [马尼托瓦克（Manitowoc）](../cases/220-manitowoc.md#重量级产品成长史) | [5 项逐项详解](220-manitowoc.md) | 修船厂为何最终专注起重机，并从新机销售转向售后服务？ | 2026Q3净销售6.138亿美元（+10.9%）、净利1100万美元（+120%）、调整EBITDA 4740万美元；非新机销售1.741亿美元（-1.9%）；期末积压订单11.109亿美元。 | [核对资料](https://www.sec.gov/Archives/edgar/data/61986/000119312526445304/mtw-ex99_1.htm) |
+| [阿特拉斯·科普柯（Atlas Copco）](../cases/221-atlas-copco.md#重量级产品成长史) | [6 项逐项详解](221-atlas-copco.md) | 铁路设备厂为什么成为很多人看不见、却离不开的工厂空气与真空帝国？ | 2026Q3收入479.20亿瑞典克朗（上年416.21亿，有机增长11%），营业利润99.50亿、利润率20.8%；订单523.38亿（有机增长25%）。均为集团口径。 | [核对资料](https://www.atlascopcogroup.com/en/media/press-releases/2026/2026-q3) |
+| [斯凯孚（SKF）](../cases/222-skf.md#重量级产品成长史) | [5 项逐项详解](222-skf.md) | 一台机器轴对不准，为什么创造出跨全球行业的摩擦技术公司？ | 2026Q3持续经营净销售174.67亿瑞典克朗（上年165.62亿），营业利润27.78亿，调整后28.45亿；汽车已列终止经营。12月1日完成Vertevo分拆上市。 | [核对资料](https://www.skf.com/financial-reports-service/download/2248/report/Q3_2026_Eng?failover=true#page=1) |
+| [英格索兰（Ingersoll Rand Inc.）](../cases/223-ingersoll-rand.md#重量级产品成长史) | [5 项逐项详解](223-ingersoll-rand.md) | 一个老牌压缩机品牌怎样经历分拆与合并，成为现代流体技术企业？ | 2026Q3集团营收20.65亿美元（+6%，有机+4%），调整EBITDA 5.84亿美元（+7%），利润率28.3%，自由现金流6.23亿美元（调整定义）。非单品销售。 | [核对资料](https://www.sec.gov/Archives/edgar/data/1699150/000162828026068260/ir2026q3ex991.htm) |

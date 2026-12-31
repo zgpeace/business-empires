@@ -1,8 +1,8 @@
-# 211 家公司：中美薪酬体系、工作强度与晋升横向研究
+# 223 家公司：中美薪酬体系、工作强度与晋升横向研究
 
 [全书目录](../README.md) · [文化与员工发展](../culture/README.md) · [公司图鉴](../companies/README.md) · [可下载/筛选原始数据 CSV](data.csv) · [67组中美同职级软件工程师对照](same-role-benchmark.md) · [工作强度与晋升实证](work-and-promotion.md) · [职业指标CSV](career-metrics.csv)
 
-**更新核对：2026-12-31（北京时间；旧档保留原核对日）。** 已建立211家公司的独立薪酬专题。共 737 条薪酬/奖励观测（含历史报价、同职级不同源快照、原始币种分表、前线个案；不是员工样本数）。165 家至少有一地可解释数值；美国 147 家、中国大陆 96 家、两地各有数据 78 家。两地都有数字不代表存在同岗数据。未核实有效薪资的易到、太子奶和本次若干历史企业保留专页和历史风险。全量来源、职位、地点、单位、奖金与股权的可核实分项见CSV和各章。
+**更新核对：2026-12-31（北京时间；旧档保留原核对日）。** 已建立223家公司的独立薪酬专题。共 778 条薪酬/奖励观测（含历史报价、同职级不同源快照、原始币种分表、前线个案；不是员工样本数）。176 家至少有一地可解释数值；美国 158 家、中国大陆 100 家、两地各有数据 82 家。两地都有数字不代表存在同岗数据。未核实有效薪资的易到、太子奶和本次若干历史企业保留专页和历史风险。全量来源、职位、地点、单位、奖金与股权的可核实分项见CSV和各章。
 
 **第二轮更新：** 新增54条独立薪酬观测，强化中国职级、基础工资/奖金/股权拆分与AI基础设施官方职位报价；形成42组同公司同职级的中美软件工程师对照、8组近似零售岗位对照与34条职业发展及工时/股权覆盖指标。 [独立对照](same-role-benchmark.md) · [工时与晋升专章](work-and-promotion.md)。
 
@@ -31,6 +31,8 @@
 **第十二批历史扩展：** 新增37条薪酬/历史奖金观测和27条职业指标（合计196条），其中徐工披露2025实际内部晋升883人但没有逐级耗时；DENSO公开日本J/S等级与分层培训，小松三年度人均培训及成本、IH历史合同工资调整等。招聘薪资、实际工资、历史预测和在岗总包分列。未新增严格同岗中美匹配。
 
 **第十三批历史扩展：** 新增43条薪酬观测及23条职业指标（合计219条）：基恩士中国每半年晋升机会、美国销售目标奖金；安川中国半年轮岗；Magna LMS及川崎日本实际培训；罗克韦尔2026学习量。数据不等于晋升时间。未新增严格同岗中美匹配。
+
+**第十四批历史扩展：** 新增41条薪酬观测及15条职业指标（合计234条）：岗位招聘范围、个人薪资自报、费斯托2025学习参与、老工业劳资档案与中国校招公告。数据不等于晋升时间。未新增严格同岗中美匹配。
 
 ## 统计口径（先选可比组，再比较数字）
 
@@ -193,7 +195,7 @@
 
 没有可靠的逐职级平均晋升时间、通过率或实际周均工时的公司，一律保留缺失；尤其不把年资或内部提拔比率加工成晋升年限。请使用各章的风险、工时来源、福利和SMART核验证据，不做无依据的强度评分或公司好坏排名。
 
-## 211 家企业逐项薪酬与成长研究
+## 223 家企业逐项薪酬与成长研究
 
 | 公司 | 美国薪酬观测 | 中国大陆薪酬观测 | 薪酬/福利/晋升详解 |
 | --- | ---: | ---: | --- |
@@ -408,6 +410,18 @@
 | [SMC株式会社（SMC）](../cases/209-smc.md) | 1 | 2 | [薪酬专题](209-smc.md) · [文化](../culture/209-smc.md) |
 | [派克汉尼汾（Parker Hannifin）](../cases/210-parker-hannifin.md) | 3 | 1 | [薪酬专题](210-parker-hannifin.md) · [文化](../culture/210-parker-hannifin.md) |
 | [罗克韦尔自动化（Rockwell Automation）](../cases/211-rockwell-automation.md) | 2 | 1 | [薪酬专题](211-rockwell-automation.md) · [文化](../culture/211-rockwell-automation.md) |
+| [利勃海尔（Liebherr）](../cases/212-liebherr.md) | 2 | 2 | [薪酬专题](212-liebherr.md) · [文化](../culture/212-liebherr.md) |
+| [杰西博（JCB Excavators）](../cases/213-jcb.md) | 6 | 0 | [薪酬专题](213-jcb.md) · [文化](../culture/213-jcb.md) |
+| [库卡（KUKA）](../cases/214-kuka.md) | 5 | 1 | [薪酬专题](214-kuka.md) · [文化](../culture/214-kuka.md) |
+| [费斯托（Festo）](../cases/215-festo.md) | 1 | 1 | [薪酬专题](215-festo.md) · [文化](../culture/215-festo.md) |
+| [丹佛斯（Danfoss）](../cases/216-danfoss.md) | 2 | 3 | [薪酬专题](216-danfoss.md) · [文化](../culture/216-danfoss.md) |
+| [阿利斯-查默斯（Allis-Chalmers，历史）](../cases/217-allis-chalmers.md) | 1 | 0 | [薪酬专题](217-allis-chalmers.md) · [文化](../culture/217-allis-chalmers.md) |
+| [比塞洛斯（Bucyrus International，历史）](../cases/218-bucyrus.md) | 0 | 0 | [薪酬专题](218-bucyrus.md) · [文化](../culture/218-bucyrus.md) |
+| [特雷克斯（Terex）](../cases/219-terex.md) | 1 | 0 | [薪酬专题](219-terex.md) · [文化](../culture/219-terex.md) |
+| [马尼托瓦克（Manitowoc）](../cases/220-manitowoc.md) | 3 | 0 | [薪酬专题](220-manitowoc.md) · [文化](../culture/220-manitowoc.md) |
+| [阿特拉斯·科普柯（Atlas Copco）](../cases/221-atlas-copco.md) | 2 | 0 | [薪酬专题](221-atlas-copco.md) · [文化](../culture/221-atlas-copco.md) |
+| [斯凯孚（SKF）](../cases/222-skf.md) | 4 | 3 | [薪酬专题](222-skf.md) · [文化](../culture/222-skf.md) |
+| [英格索兰（Ingersoll Rand Inc.）](../cases/223-ingersoll-rand.md) | 3 | 1 | [薪酬专题](223-ingersoll-rand.md) · [文化](../culture/223-ingersoll-rand.md) |
 
 ## 数据维护
 
