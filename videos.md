@@ -195,3 +195,20 @@
 | [比亚迪（BYD）](cases/125-byd.md) | [2022 BYD Seal（海豹）车型实拍](https://commons.wikimedia.org/wiki/File:2022_BYD_Seal.jpg) | 为什么一家电池厂最终建成新能源汽车的垂直一体化系统？ |
 | [宁德时代（CATL）](cases/126-catl.md) | [CATL品牌302Ah LFP电芯实拍，非麒麟或神行电芯声明](https://commons.wikimedia.org/wiki/File:CATL_Lifepo4_302Ah.jpg) | 为什么一个零部件企业可以成为全球整车厂的关键技术伙伴？ |
 | [中芯国际（SMIC）](cases/127-smic.md) | [中芯国际深圳厂区实拍，非特定节点产线图](https://commons.wikimedia.org/wiki/File:SMIC%EF%BC%8CShenzhen_Factory.jpg) | 为什么芯片代工企业需要长期投资数十亿，并通过良率赚取信任？ |
+
+## 工业革命以来 · 第七批档案影像（不是视频）
+
+| 案例 | 档案入口 | 阅读提示 |
+| --- | --- | --- |
+| [字节跳动（ByteDance）](cases/128-bytedance.md) | [北京In·Do Mansion，字节早期总部档案照（2022）](https://commons.wikimedia.org/wiki/File:In%C2%B7Do_Mansion_%2820220411152216%29.jpg) | 为什么一家新闻推荐创业公司能成为全球内容和AI平台？ |
+| [滴滴出行（DiDi）](cases/129-didi.md) | [2024滴滴使用的比亚迪D1车型实拍，非自动驾驶车辆](https://commons.wikimedia.org/wiki/File:20240826_BYD_D1_of_Didi_at_Yanling_Railway_Station.jpg) | 为什么从手机叫出租车开始，滴滴能把城市运力变成线上平台？ |
+| [Zoom Communications](cases/130-zoom.md) | [Zoom圣何塞办公楼档案照片](https://commons.wikimedia.org/wiki/File:Zoomheadquarters.jpg) | 为什么把加入会议变得简单，就能从视频软件成长为企业通信平台？ |
+| [Stripe](cases/131-stripe.md) | [Stripe办公楼](https://commons.wikimedia.org/wiki/File:Stripe_Headquarters.jpg) | 为什么几行代码就能打开全球收款？ |
+| [Shopify](cases/132-shopify.md) | [Shopify多伦多办公室档案](https://commons.wikimedia.org/wiki/File:ShopifyTorontoOffice2.jpg) | 为什么卖滑雪板最终变成卖开店工具？ |
+| [Mercado Libre（美客多）](cases/133-mercado-libre.md) | [布宜诺斯艾利斯办公地点](https://commons.wikimedia.org/wiki/File:Siempre_terraza.jpg) | 为什么在拉美做电商必须自己解决支付和物流？ |
+| [Spotify](cases/134-spotify.md) | [斯德哥尔摩办公地点档案](https://commons.wikimedia.org/wiki/File:Spotify_HQ.jpg) | 为什么免费听歌也能成为订阅商业模式？ |
+| [中兴通讯](cases/135-zte.md) | [深圳中兴广场档案](https://commons.wikimedia.org/wiki/File:ZTE_Plaza_20110405.jpg) | 中国通信设备商如何从交换机走向算力？ |
+| [台达电子](cases/136-delta-electronics.md) | [台达总部档案](https://commons.wikimedia.org/wiki/File:Delta_Electronics_headquarters_20150116.jpg) | 一个电视零件供应商如何进入数据中心和电动车？ |
+| [Visa](cases/137-visa.md) | [Visa总部照片](https://commons.wikimedia.org/wiki/File:Visa_headquarters_-_August_2025_-_Sarah_Stierch.jpg) | 为什么不发信用卡的公司可以服务全球支付？ |
+| [Mastercard](cases/138-mastercard.md) | [纽约州Purchase总部旧航空图](https://commons.wikimedia.org/wiki/File:2000PurchaseSt-USGS.jpg) | 第二个大型卡网络如何通过联盟和技术成长？ |
+| [Adyen](cases/139-adyen.md) | [Adyen办公室档案](https://commons.wikimedia.org/wiki/File:2024_06_24_Adyen_Office_0206.jpg) | 为什么跨国商户需要一个统一支付系统？ |

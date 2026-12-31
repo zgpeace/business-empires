@@ -271,3 +271,32 @@
 - 格力电器 · 家用分体空调：[格力Ease Wind空调实拍（特定现代机型）](https://commons.wikimedia.org/wiki/File:Gree_Ease_Wind_air_conditioner.jpg)（作者及许可见文件页）
 - 比亚迪（BYD） · e平台3.0与海豹CTB：[2022 BYD Seal（海豹）车型实拍](https://commons.wikimedia.org/wiki/File:2022_BYD_Seal.jpg)（作者及许可见文件页）
 - 宁德时代（CATL） · 动力电芯与车规电池系统：[CATL品牌302Ah LFP电芯实拍，非麒麟或神行电芯声明](https://commons.wikimedia.org/wiki/File:CATL_Lifepo4_302Ah.jpg)（作者及许可见文件页）
+
+## 第七批工业革命档案与品牌图（远程引用）
+
+各图为 Wikimedia Commons 的源文件外链，作者、原始来源、版权与许可见文件页；商标归权利人，非合作或背书。历史图不是宣传图。若远程资源受限，可用资料页与本书原创图；不将档案照伪称当时广告。部分历史档案为后期设备或相关厂房，见图注。
+
+| 公司 | 标志出处 | 档案图片及许可 |
+| --- | --- | --- |
+| 字节跳动（ByteDance） | [品牌标志](https://commons.wikimedia.org/wiki/File:ByteDance_logo.png) | [北京In·Do Mansion，字节早期总部档案照（2022）](https://commons.wikimedia.org/wiki/File:In%C2%B7Do_Mansion_%2820220411152216%29.jpg) |
+| 滴滴出行（DiDi） | [品牌标志](https://commons.wikimedia.org/wiki/File:Didi_Chuxing.svg) | [2024滴滴使用的比亚迪D1车型实拍，非自动驾驶车辆](https://commons.wikimedia.org/wiki/File:20240826_BYD_D1_of_Didi_at_Yanling_Railway_Station.jpg) |
+| Zoom Communications | [品牌标志](https://commons.wikimedia.org/wiki/File:Zoom_Logo_2022.svg) | [Zoom圣何塞办公楼档案照片](https://commons.wikimedia.org/wiki/File:Zoomheadquarters.jpg) |
+| Stripe | [品牌标志](https://commons.wikimedia.org/wiki/File:Stripe_Logo%2C_revised_2016.svg) | [Stripe办公楼](https://commons.wikimedia.org/wiki/File:Stripe_Headquarters.jpg) |
+| Shopify | [品牌标志](https://commons.wikimedia.org/wiki/File:Shopify_logo.svg) | [Shopify多伦多办公室档案](https://commons.wikimedia.org/wiki/File:ShopifyTorontoOffice2.jpg) |
+| Mercado Libre（美客多） | [品牌标志](https://commons.wikimedia.org/wiki/File:MercadoLibre_logo.PNG) | [布宜诺斯艾利斯办公地点](https://commons.wikimedia.org/wiki/File:Siempre_terraza.jpg) |
+| Spotify | [品牌标志](https://commons.wikimedia.org/wiki/File:Spotify_2024_logo.svg) | [斯德哥尔摩办公地点档案](https://commons.wikimedia.org/wiki/File:Spotify_HQ.jpg) |
+| 中兴通讯 | [品牌标志](https://commons.wikimedia.org/wiki/File:ZTE-logo.svg) | [深圳中兴广场档案](https://commons.wikimedia.org/wiki/File:ZTE_Plaza_20110405.jpg) |
+| 台达电子 | [品牌标志](https://commons.wikimedia.org/wiki/File:DELTA_Electronics_Logo.png) | [台达总部档案](https://commons.wikimedia.org/wiki/File:Delta_Electronics_headquarters_20150116.jpg) |
+| Visa | [品牌标志](https://commons.wikimedia.org/wiki/File:Visa_Inc._logo_%282021%E2%80%93present%29.svg) | [Visa总部照片](https://commons.wikimedia.org/wiki/File:Visa_headquarters_-_August_2025_-_Sarah_Stierch.jpg) |
+| Mastercard | [品牌标志](https://commons.wikimedia.org/wiki/File:Mastercard_2019_logo.svg) | [纽约州Purchase总部旧航空图](https://commons.wikimedia.org/wiki/File:2000PurchaseSt-USGS.jpg) |
+| Adyen | [品牌标志](https://commons.wikimedia.org/wiki/File:Adyen_Logo_2025.svg) | [Adyen办公室档案](https://commons.wikimedia.org/wiki/File:2024_06_24_Adyen_Office_0206.jpg) |
+
+### 第七批逐产品实物与档案图片
+
+- 滴滴出行（DiDi） · 滴滴打车与网约车匹配：[2020年滴滴网约车消毒现场档案](https://commons.wikimedia.org/wiki/File:During_the_COVID-19%2C_DiDi_disinfected_the_ride-hailing_service%27s_cars.jpg)（作者和许可见文件页）
+- 中兴通讯 · 手机与5G FWA终端：[2019年中兴Axon 10 Pro 5G实物照（非FWA设备）](https://commons.wikimedia.org/wiki/File:5G_phone_-_ZTE_Axon_10_Pro_5G_%282%29.jpg)（作者和许可见文件页）
+- 台达电子 · 开关电源与电源模组：[台达ADP-36CH B电源档案照片（非1984首款）](https://commons.wikimedia.org/wiki/File:Delta_ADP-36CH_B_WP_20220620_18_01_04_Rich.jpg)（作者和许可见文件页）
+- Visa · BankAmericard与Visa卡网络：[BankAmericard历史商户受理招牌照片](https://commons.wikimedia.org/wiki/File:Bankamericardsign.JPG)（作者和许可见文件页）
+- Mastercard · Mastercard卡网络：[Master Charge与BankAmericard历史宣传招牌（2018拍摄）](https://commons.wikimedia.org/wiki/File:Mastercharge_and_Bankamericard.jpg)（作者和许可见文件页）
+- Mastercard · Maestro及Cirrus借记/ATM：[Maestro借记品牌官方标志的历史版本（非银行卡实拍）](https://commons.wikimedia.org/wiki/File:Maestro_logo.svg)（作者和许可见文件页）
+- 滴滴出行（DiDi） · 司机与能源汽车服务：[2024滴滴使用的比亚迪D1车型实拍，非自动驾驶车辆](https://commons.wikimedia.org/wiki/File:20240826_BYD_D1_of_Didi_at_Yanling_Railway_Station.jpg)（作者及许可见文件页）

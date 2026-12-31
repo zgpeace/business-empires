@@ -6,7 +6,7 @@
 
 ![从蒸汽动力到AI的六个历史阶段](../images/industrial-timeline.svg)
 
-本页按案例起点组织全部 **127** 家已写企业（六批共72家新增、254个新增产品或业务故事），时间段用于导航，不代表每家公司只属于该时代。工业革命以来的企业没有统一、可穷尽的名单；下方另外列出拟建设主题。历史上存在特许经营、殖民剥削或垄断等情况，应结合制度、劳工、环境及竞争责任分析，而非只讲成功。
+本页按案例起点组织全部 **139** 家已写企业（七批共84家新增、307个新增产品或业务故事），时间段用于导航，不代表每家公司只属于该时代。工业革命以来的企业没有统一、可穷尽的名单；下方另外列出拟建设主题。历史上存在特许经营、殖民剥削或垄断等情况，应结合制度、劳工、环境及竞争责任分析，而非只讲成功。
 
 ## 先读12家新增企业：从工业底座到计算与汽车
 
@@ -116,7 +116,26 @@
 | [ServiceNow · 2004](../cases/120-servicenow.md) | 为什么一个IT工单工具能成为全公司的流程枢纽？ | [4项](../products/120-servicenow.md) | 2026Q3收入41.06亿美元（+20.5%），订阅39.88亿（+21%），cRPO136.5亿。680家客户ACV超500万美元；均非单品收入 |
 | [宁德时代（CATL） · 2011](../cases/126-catl.md) | 为什么一个零部件企业可以成为全球整车厂的关键技术伙伴？ | [4项](../products/126-catl.md) | 2026Q3营业收入1652.21亿元，同比+58.58%；前三季度4421.37亿元，同比+56.19%。集团口径，不等于动力电芯单品 |
 
-## 全部127家：按创立时代浏览
+## 第七批12家：数字平台、支付网络与通信能源设备
+
+[全球支付分工图](../visuals/payments-value-chain.svg) · [字节跳动中美职级薪酬](../visuals/bytedance-us-cn-grade-pay.svg) · [Spotify订阅与月活](../visuals/spotify-audience.svg)
+
+| 企业与成立起点 | 商业问题 | 详细产品故事 | 最近核实节点 |
+| --- | --- | --- | --- |
+| [Visa · 1958](../cases/137-visa.md) | 为什么不发信用卡的公司可以服务全球支付？ | [4项](../products/137-visa.md) | FY2026净营收459亿美元（+15%），处理交易2813亿笔（+9%）；不是交易本金或银行利息。 |
+| [Mastercard · 1966](../cases/138-mastercard.md) | 第二个大型卡网络如何通过联盟和技术成长？ | [4项](../products/138-mastercard.md) | 2026Q3净营收98.07亿美元（+14%），净利润46亿美元；总交易金额及购买金额分别按当地币种增长7%和9%。 |
+| [台达电子 · 1971](../cases/136-delta-electronics.md) | 一个电视零件供应商如何进入数据中心和电动车？ | [4项](../products/136-delta-electronics.md) | 2026Q3合并营收1970.59亿新台币，税后净利234.95亿新台币；2026年11月营收719.59亿新台币（+42.4%）。 |
+| [中兴通讯 · 1985](../cases/135-zte.md) | 中国通信设备商如何从交换机走向算力？ | [5项](../products/135-zte.md) | 2026年前三季度营收1168.4亿元（+16.2%），归母净利润40.6亿元；公司披露算力收入占比38%。 |
+| [Mercado Libre（美客多） · 1999](../cases/133-mercado-libre.md) | 为什么在拉美做电商必须自己解决支付和物流？ | [4项](../products/133-mercado-libre.md) | 2026Q3营收及金融收入107.5亿美元（+45%）；GMV230亿美元、TPV1090亿美元、Pago月活9300万。 |
+| [Shopify · 2006](../cases/132-shopify.md) | 为什么卖滑雪板最终变成卖开店工具？ | [5项](../products/132-shopify.md) | 2026Q3 GMV1191.45亿美元（+29%）、营收37.42亿美元（+32%）；订阅8.36亿、商户解决方案29.06亿美元。 |
+| [Spotify · 2006](../cases/134-spotify.md) | 为什么免费听歌也能成为订阅商业模式？ | [4项](../products/134-spotify.md) | 2026Q3 月活7.88亿、Premium 3.06亿，营收49.69亿欧元（+16%），营业利润6.72亿欧元。 |
+| [Adyen · 2006](../cases/139-adyen.md) | 为什么跨国商户需要一个统一支付系统？ | [4项](../products/139-adyen.md) | 2026Q3净营收7.381亿欧元（+23%），处理量4511亿欧元（+30%）；两者不可混同。 |
+| [Stripe · 2010](../cases/131-stripe.md) | 为什么几行代码就能打开全球收款？ | [5项](../products/131-stripe.md) | 2025年处理支付额1.9万亿美元，同比增长34%；2026年员工等股东的股票收购计划估值1590亿美元，不是营收。 |
+| [Zoom Communications · 2011](../cases/130-zoom.md) | 为什么把加入会议变得简单，就能从视频软件成长为企业通信平台？ | [4项](../products/130-zoom.md) | FY2027 Q3营收12.906亿美元（+4.9%），企业客户过去12个月净美元扩展率100%，不是会议单品收入 |
+| [字节跳动（ByteDance） · 2012](../cases/128-bytedance.md) | 为什么一家新闻推荐创业公司能成为全球内容和AI平台？ | [6项](../products/128-bytedance.md) | 官方产品页称应用组合覆盖150多个市场、全球用户超20亿（组合口径，不是去重MAU）；WSJ 2026年报道上半年收入约1200亿美元、增长超30%（知情人士数据，未经公开审计） |
+| [滴滴出行（DiDi） · 2012](../cases/129-didi.md) | 为什么从手机叫出租车开始，滴滴能把城市运力变成线上平台？ | [4项](../products/129-didi.md) | 2026Q3收入657亿元（+12.2%），核心平台GTV1408亿元（+21.5%），订单52.26亿（+11.5%）；归母亏损约7.92亿元（非平台交易额） |
+
+## 全部139家：按创立时代浏览
 
 ### 1750–1849 · 蒸汽、机械化与早期工业（10 家）
 
@@ -191,7 +210,7 @@
 - 1939 · [惠普（HP原公司及HP Inc.）](../cases/97-hp.md) — 电子测量、个人电脑与打印
 - 1940 · [McDonald's 麦当劳](../cases/12-mcdonalds.md) — 快餐与加盟经营
 
-### 1946–1979 · 战后消费、电子与计算机（21 家）
+### 1946–1979 · 战后消费、电子与计算机（24 家）
 
 关键产业：供应链、家电、航空、电视、半导体与计算。
 
@@ -201,8 +220,10 @@
 - 1955 · [Berkshire Hathaway 伯克希尔·哈撒韦](../cases/39-berkshire.md) — 保险、铁路、能源及多元控股
 - 1957 · [仙童半导体（Fairchild Semiconductor）](../cases/96-fairchild.md) — 硅晶体管与平面集成电路
 - 1958 · [LG电子（LG Electronics）](../cases/109-lg-electronics.md) — 家电、显示终端、汽车电子与暖通
+- 1958 · [Visa](../cases/137-visa.md) — 全球卡支付网络
 - 1962 · [Walmart 沃尔玛](../cases/32-walmart.md) — 大众零售、会员仓储与电商
 - 1964 · [Nike 耐克](../cases/13-nike.md) — 运动鞋、服装与装备
+- 1966 · [Mastercard](../cases/138-mastercard.md) — 全球支付网络
 - 1967 · [Southwest Airlines 西南航空](../cases/27-southwest.md) — 民航客运
 - 1967 · [现代汽车（Hyundai Motor）](../cases/108-hyundai.md) — 汽车制造、整车平台和电气化
 - 1968 · [Intel 英特尔](../cases/08-intel.md) — 处理器、半导体与制造
@@ -211,13 +232,14 @@
 - 1970 · [空中客车（Airbus）](../cases/86-airbus.md) — 民用商用飞机
 - 1971 · [FedEx 联邦快递](../cases/24-fedex.md) — 快递、航空货运与物流
 - 1971 · [Starbucks 星巴克](../cases/11-starbucks.md) — 咖啡饮品、食品与门店零售
+- 1971 · [台达电子](../cases/136-delta-electronics.md) — 电源与能源管理
 - 1972 · [Atari 雅达利](../cases/36-atari.md) — 电子游戏与游戏硬件
 - 1972 · [思爱普（SAP）](../cases/117-sap.md) — ERP、企业数据管理、云应用与Business AI
 - 1975 · [Microsoft 微软](../cases/10-microsoft.md) — 软件、云计算与游戏
 - 1976 · [Apple 苹果](../cases/03-apple.md) — 消费电子、软件与服务
 - 1977 · [甲骨文（Oracle）](../cases/116-oracle.md) — 关系数据库、企业应用、云基础设施
 
-### 1980–1999 · 全球化与数字入口（30 家）
+### 1980–1999 · 全球化与数字入口（32 家）
 
 关键产业：PC、企业软件、互联网、移动通信。
 
@@ -230,6 +252,7 @@
 - 1984 · [海尔智家（Haier Smart Home）](../cases/123-haier.md) — 家电、高端品牌、全球本地化与智慧家庭
 - 1984 · [联想集团（Lenovo）](../cases/114-lenovo.md) — 个人计算、智能设备、企业基础设施及服务
 - 1984 · [阿斯麦（ASML）](../cases/92-asml.md) — 光刻设备与计算光刻
+- 1985 · [中兴通讯](../cases/135-zte.md) — 通信与算力设备
 - 1985 · [高通（Qualcomm）](../cases/103-qualcomm.md) — 移动通信标准、芯片与授权
 - 1986 · [Pixar 皮克斯](../cases/17-pixar.md) — 计算机动画与影视制作
 - 1987 · [华为（Huawei）](../cases/113-huawei.md) — 通信设备、智能终端、云、数字能源与计算
@@ -249,10 +272,11 @@
 - 1998 · [Tencent 腾讯](../cases/05-tencent.md) — 社交、游戏、支付与数字服务
 - 1999 · [Alibaba 阿里巴巴](../cases/07-alibaba.md) — 电商平台、云计算与物流协同
 - 1999 · [Ctrip / Trip.com Group 携程](../cases/23-ctrip.md) — 在线旅游与商旅服务
+- 1999 · [Mercado Libre（美客多）](../cases/133-mercado-libre.md) — 拉美电商与金融科技
 - 1999 · [Shanda 盛大网络](../cases/46-shanda.md) — 历史案例：互联网娱乐与游戏运营
 - 1999 · [赛富时（Salesforce）](../cases/119-salesforce.md) — 云CRM、应用平台、数据分析、协作与AI代理
 
-### 2000–至今 · 互联网、平台与人工智能（18 家）
+### 2000–至今 · 互联网、平台与人工智能（25 家）
 
 关键产业：云、移动生态、AI、能源转型。
 
@@ -264,13 +288,20 @@
 - 2004 · [Meta / Facebook](../cases/04-facebook.md) — 社交网络、数字广告与沉浸式技术
 - 2004 · [ServiceNow](../cases/120-servicenow.md) — IT服务管理、企业工作流与AI
 - 2005 · [Y Combinator（YC）](../cases/19-yc.md) — 创业孵化与早期投资
+- 2006 · [Adyen](../cases/139-adyen.md) — 统一支付收单基础设施
+- 2006 · [Shopify](../cases/132-shopify.md) — 电商基础设施
+- 2006 · [Spotify](../cases/134-spotify.md) — 数字音频
 - 2008 · [Airbnb](../cases/22-airbnb.md) — 短租住宿及体验服务
 - 2009 · [Uber](../cases/20-uber.md) — 网约车、外卖与配送平台
 - 2010 · [Google DeepMind](../cases/54-deepmind.md) — 人工智能研究与模型
 - 2010 · [Meituan 美团](../cases/44-meituan.md) — 本地生活服务及即时配送
+- 2010 · [Stripe](../cases/131-stripe.md) — 支付基础设施
 - 2010 · [易到用车](../cases/45-yidao.md) — 历史案例：网约车平台
 - 2011 · [Dollar Shave Club](../cases/35-dsc.md) — 剃须刀片订阅与个人护理
+- 2011 · [Zoom Communications](../cases/130-zoom.md) — 视频会议、电话、客服联络中心和AI协作
 - 2011 · [宁德时代（CATL）](../cases/126-catl.md) — 动力电池、电池系统、快充与储能
+- 2012 · [字节跳动（ByteDance）](../cases/128-bytedance.md) — 信息推荐、短视频、创作工具、企业AI
+- 2012 · [滴滴出行（DiDi）](../cases/129-didi.md) — 网约车、司机服务、国际出行和自动驾驶
 - 2015 · [OpenAI](../cases/52-openai.md) — 人工智能研究、模型及开发者产品
 - 2015 · [PDD / Pinduoduo 拼多多](../cases/28-pdd.md) — 电商平台与跨境零售
 - 2021 · [Anthropic](../cases/53-anthropic.md) — 人工智能模型与开发工具
@@ -285,8 +316,8 @@
 | 1850–1913 | Rothschild银行网络（起源较早，工业融资专题）、Coca-Cola（已写）、Sears、Woolworth、NCR、Mitsui、住友工业谱系、Nippon Steel前身、南满铁路（殖民历史须独立审慎处理）、开平矿务局、汉冶萍、张謇大生纱厂 |
 | 1914–1945 | RCA、Chrysler、Disney（已写）、China Resources华润 |
 | 1946–1979 | DHL、中国石油工业体系、中国一汽 |
-| 1980–1999 | 中兴、台达电子、Alibaba（已写）、Amazon（已写） |
-| 2000–至今 | 字节跳动、滴滴、Zoom、Stripe、Shopify、Mercado Libre、Spotify、ARM与ASML后续产品扩展、Microsoft/Azure（已写，后续深化）、DeepMind（已写）、OpenAI（已写） |
+| 1980–1999 | Alibaba（已写）、Amazon（已写） |
+| 2000–至今 | ARM与ASML后续产品扩展、Microsoft/Azure（已写，后续深化）、DeepMind（已写）、OpenAI（已写） |
 
 ## 收录与验收标准
 

@@ -1,12 +1,12 @@
 # 产品图解阅读室｜从普通人的问题看产品如何长大
 
-[首页](../README.md) · [全部589项产品故事](../products/README.md) · [127家公司机制图](../visuals/README.md)
+[首页](../README.md) · [全部642项产品故事](../products/README.md) · [139家公司机制图](../visuals/README.md)
 
-**从案例提炼方法：** [六种商业思维模型、127家公司对应表和SMART工作表](../frameworks/README.md)，以真实案例检验适用条件及反例。
+**从案例提炼方法：** [六种商业思维模型、139家公司对应表和SMART工作表](../frameworks/README.md)，以真实案例检验适用条件及反例。
 
 **跨企业对照：** [5篇专题、19张图解与真实数据](../comparisons/README.md)，对比云计算、AI、芯片、零售及成败路径。
 
-这一阶段为 **339 项代表产品、业务、失败项目和研究系统** 单独制作决策与演进图，覆盖全部 127 家公司。每张图先问一个具体问题，画出原先的解决方式和新的选择，再以三个关键节点展示扩张过程。原档案中的产品实物、服务或历史照片全部保留；这些新图是原创机制或数据示意，不是历史实物照片、真实界面截图或公司宣传画。
+这一阶段为 **392 项代表产品、业务、失败项目和研究系统** 单独制作决策与演进图，覆盖全部 139 家公司。每张图先问一个具体问题，画出原先的解决方式和新的选择，再以三个关键节点展示扩张过程。原档案中的产品实物、服务或历史照片全部保留；这些新图是原创机制或数据示意，不是历史实物照片、真实界面截图或公司宣传画。
 
 ## 读图示范
 
@@ -26,7 +26,7 @@
 
 [图解 RDS](01-amazon-p07.svg) · [图解 Bedrock](01-amazon-p13.svg) · [图解 CUDA](51-nvidia-p03.svg) · [图解 DGX](51-nvidia-p05.svg) · [图解 MCP](53-anthropic-p06.svg)
 
-## 按产品查找：339张产品决策与成长图
+## 按产品查找：392张产品决策与成长图
 
 | 公司 | 产品或业务 | 先问一个问题 | 读图 | 读完整故事 |
 | --- | --- | --- | --- | --- |
@@ -369,6 +369,59 @@
 | 中芯国际（SMIC） | 12英寸晶圆代工与产能 | 相同芯片面积下，较大晶圆能容纳更多裸片，但工厂更贵。 | [图解](127-smic-p02.svg) | [故事](../products/127-smic.md#p02) |
 | 中芯国际（SMIC） | 28nm平面工艺平台 | 客户需要较高集成度及成熟设计生态，在成本与性能间平衡。 | [图解](127-smic-p03.svg) | [故事](../products/127-smic.md#p03) |
 | 中芯国际（SMIC） | 14nm FinFET代工 | 平面晶体管进一步缩小后，栅控和漏电等难题提高。 | [图解](127-smic-p04.svg) | [故事](../products/127-smic.md#p04) |
+| 字节跳动（ByteDance） | 今日头条 | 手机用户面对大量新闻，不想每天先选门户栏目。 | [图解](128-bytedance-p01.svg) | [故事](../products/128-bytedance.md#p01) |
+| 字节跳动（ByteDance） | 抖音短视频与直播电商 | 普通用户用手机记录一分钟生活，却不知怎样剪辑、分发或找到观众。 | [图解](128-bytedance-p02.svg) | [故事](../products/128-bytedance.md#p02) |
+| 字节跳动（ByteDance） | TikTok全球短视频 | 全球年轻用户希望跨语言发现趣味视频，地域版权和文化差异却很大。 | [图解](128-bytedance-p03.svg) | [故事](../products/128-bytedance.md#p03) |
+| 字节跳动（ByteDance） | CapCut剪辑创作工具 | 短视频制作者不熟悉专业剪辑、字幕和导出。 | [图解](128-bytedance-p04.svg) | [故事](../products/128-bytedance.md#p04) |
+| 字节跳动（ByteDance） | 飞书／Lark协作平台 | 会议、文件、消息和任务各有软件，员工重复查找。 | [图解](128-bytedance-p05.svg) | [故事](../products/128-bytedance.md#p05) |
+| 字节跳动（ByteDance） | 火山引擎与豆包AI | 企业想用推荐和大模型能力，却不愿独自配置集群及工具。 | [图解](128-bytedance-p06.svg) | [故事](../products/128-bytedance.md#p06) |
+| 滴滴出行（DiDi） | 滴滴打车与网约车匹配 | 下雨时乘客不知道哪里有空车，空车司机也看不到订单。 | [图解](129-didi-p01.svg) | [故事](../products/129-didi.md#p01) |
+| 滴滴出行（DiDi） | 司机与能源汽车服务 | 司机接单前要找车、充电、保养，耗时降低营收。 | [图解](129-didi-p02.svg) | [故事](../products/129-didi.md#p02) |
+| 滴滴出行（DiDi） | 国际出行与外卖 | 一个拉美城市也有打车、支付和配送不匹配，但司机价格和交通法规与中国不同。 | [图解](129-didi-p03.svg) | [故事](../products/129-didi.md#p03) |
+| 滴滴出行（DiDi） | 自动驾驶与Robotaxi探索 | 司机匹配效率提高后，出行仍受人员供给、车辆维护和可靠性制约。 | [图解](129-didi-p04.svg) | [故事](../products/129-didi.md#p04) |
+| Zoom Communications | Zoom Meetings视频会议 | 客户通过不同设备开会，加入、卡顿、共享屏幕和音视频延迟影响交流。 | [图解](130-zoom-p01.svg) | [故事](../products/130-zoom.md#p01) |
+| Zoom Communications | Zoom Phone云电话 | 企业有多个PBX和电话线路，异地员工无法共享号码规则。 | [图解](130-zoom-p02.svg) | [故事](../products/130-zoom.md#p02) |
+| Zoom Communications | Zoom Contact Center联络中心 | 客服经常在通话、工单和客户历史间切换，转接需要重复说明。 | [图解](130-zoom-p03.svg) | [故事](../products/130-zoom.md#p03) |
+| Zoom Communications | AI Companion与工作平台 | 会议结束后没有人及时整理决议、分配任务，重复追问。 | [图解](130-zoom-p04.svg) | [故事](../products/130-zoom.md#p04) |
+| Stripe | Payments API与Checkout | 开发者为网站接入信用卡时需要协调银行、身份核验和支付页面。 | [图解](131-stripe-p01.svg) | [故事](../products/131-stripe.md#p01) |
+| Stripe | Stripe Connect | 平台撮合买家与多个商家，需要分账和卖家身份验证。 | [图解](131-stripe-p02.svg) | [故事](../products/131-stripe.md#p02) |
+| Stripe | Radar风险识别 | 欺诈和误拒绝会同时伤害商户。 | [图解](131-stripe-p03.svg) | [故事](../products/131-stripe.md#p03) |
+| Stripe | Billing订阅计费 | SaaS需要试用、升级降级、续费、催收和跨币种发票。 | [图解](131-stripe-p04.svg) | [故事](../products/131-stripe.md#p04) |
+| Stripe | Terminal线下终端 | 线上网站与线下门店分别收款，支付数据割裂。 | [图解](131-stripe-p05.svg) | [故事](../products/131-stripe.md#p05) |
+| Shopify | Online Store店铺SaaS | 小商家难以支付自建网站、库存和结账技术的成本。 | [图解](132-shopify-p01.svg) | [故事](../products/132-shopify.md#p01) |
+| Shopify | Shopify Payments | 商家要另签支付服务，结账和财务对账不连贯。 | [图解](132-shopify-p02.svg) | [故事](../products/132-shopify.md#p02) |
+| Shopify | Shopify POS | 线下零售与网店库存分开，容易出现超卖和重复录单。 | [图解](132-shopify-p03.svg) | [故事](../products/132-shopify.md#p03) |
+| Shopify | Shop Pay快捷结账 | 重复填写地址和付款信息可能导致消费者放弃购物。 | [图解](132-shopify-p04.svg) | [故事](../products/132-shopify.md#p04) |
+| Shopify | Sidekick商户AI助手 | 店主面临大量运营、商品及营销工作，不熟悉各种后台配置。 | [图解](132-shopify-p05.svg) | [故事](../products/132-shopify.md#p05) |
+| Mercado Libre（美客多） | Marketplace电商市场 | 买卖双方不熟悉，商品信息、信任和交付困难。 | [图解](133-mercado-libre-p01.svg) | [故事](../products/133-mercado-libre.md#p01) |
+| Mercado Libre（美客多） | Mercado Pago支付与钱包 | 现金和银行接口的差异使买家难付款、卖家难确认。 | [图解](133-mercado-libre-p02.svg) | [故事](../products/133-mercado-libre.md#p02) |
+| Mercado Libre（美客多） | Mercado Envios物流 | 买家担心邮寄慢、运费高，卖家不熟悉物流。 | [图解](133-mercado-libre-p03.svg) | [故事](../products/133-mercado-libre.md#p03) |
+| Mercado Libre（美客多） | Mercado Crédito信贷 | 小商家缺信用记录，扩库存时遭遇资金缺口。 | [图解](133-mercado-libre-p04.svg) | [故事](../products/133-mercado-libre.md#p04) |
+| Spotify | 免费流媒体与Premium | 购买专辑和盗版文件不方便，音乐版权方仍需收入。 | [图解](134-spotify-p01.svg) | [故事](../products/134-spotify.md#p01) |
+| Spotify | Discover Weekly与推荐 | 海量音乐目录导致选择困难，新艺人也难浮现。 | [图解](134-spotify-p02.svg) | [故事](../products/134-spotify.md#p02) |
+| Spotify | 播客与创作者平台 | 长音频内容分散，创作者制作和分发门槛高。 | [图解](134-spotify-p03.svg) | [故事](../products/134-spotify.md#p03) |
+| Spotify | Audiobooks有声书 | 长篇书籍消费场景与音乐不同，购买及发现分散。 | [图解](134-spotify-p04.svg) | [故事](../products/134-spotify.md#p04) |
+| 中兴通讯 | ZX60与程控交换机 | 早期电话交换设备价格、维护和适配制约本地覆盖。 | [图解](135-zte-p01.svg) | [故事](../products/135-zte.md#p01) |
+| 中兴通讯 | 4G/5G无线与核心网 | 移动数据增长，运营商要提高容量和覆盖。 | [图解](135-zte-p02.svg) | [故事](../products/135-zte.md#p02) |
+| 中兴通讯 | 光接入PON与FTTR | 家庭和企业的带宽需求上升，最后一公里网络升级。 | [图解](135-zte-p03.svg) | [故事](../products/135-zte.md#p03) |
+| 中兴通讯 | 服务器与算力基础设施 | 云与AI工作负载增长，需要计算、网络和存储协同。 | [图解](135-zte-p04.svg) | [故事](../products/135-zte.md#p04) |
+| 中兴通讯 | 手机与5G FWA终端 | 家庭固定网络部署慢或用户希望移动连接。 | [图解](135-zte-p05.svg) | [故事](../products/135-zte.md#p05) |
+| 台达电子 | 开关电源与电源模组 | 电子设备能耗和散热对稳定供电提出要求。 | [图解](136-delta-electronics-p01.svg) | [故事](../products/136-delta-electronics.md#p01) |
+| 台达电子 | 数据中心电源与散热 | 高密度算力设备需要稳定电力，热量成为限制。 | [图解](136-delta-electronics-p02.svg) | [故事](../products/136-delta-electronics.md#p02) |
+| 台达电子 | 工业自动化控制 | 工厂马达、机械和生产线需要调速、精度及节能。 | [图解](136-delta-electronics-p03.svg) | [故事](../products/136-delta-electronics.md#p03) |
+| 台达电子 | EV充电及能源基础设施 | 电动车推广需要安全、可靠、有效率的充电方式。 | [图解](136-delta-electronics-p04.svg) | [故事](../products/136-delta-electronics.md#p04) |
+| Visa | BankAmericard与Visa卡网络 | 消费者希望一张卡在多个商户付款，银行之间需要互联。 | [图解](137-visa-p01.svg) | [故事](../products/137-visa.md#p01) |
+| Visa | VisaNet处理网络 | 异地银行需要快速判断交易是否可接受并安排资金交换。 | [图解](137-visa-p02.svg) | [故事](../products/137-visa.md#p02) |
+| Visa | Visa Token Service | 线上和移动支付需要降低暴露主账号号码的风险。 | [图解](137-visa-p03.svg) | [故事](../products/137-visa.md#p03) |
+| Visa | Visa Direct资金转移 | 汇款、企业付款、平台提现对速度和覆盖有需求。 | [图解](137-visa-p04.svg) | [故事](../products/137-visa.md#p04) |
+| Mastercard | Mastercard卡网络 | 各银行各自发行卡片难以扩大跨境和跨行消费。 | [图解](138-mastercard-p01.svg) | [故事](../products/138-mastercard.md#p01) |
+| Mastercard | Maestro及Cirrus借记/ATM | 持卡人希望跨银行提款和直接扣账户余额。 | [图解](138-mastercard-p02.svg) | [故事](../products/138-mastercard.md#p02) |
+| Mastercard | Mastercard Digital Enablement Service | 手机和电商付款涉及敏感卡号和设备安全。 | [图解](138-mastercard-p03.svg) | [故事](../products/138-mastercard.md#p03) |
+| Mastercard | Mastercard Move全球资金流动 | 跨境汇款、企业付款等需要便捷到指定端点。 | [图解](138-mastercard-p04.svg) | [故事](../products/138-mastercard.md#p04) |
+| Adyen | 在线支付与收单 | 跨境商户面对多家网关、收单机构，授权路由与数据分散。 | [图解](139-adyen-p01.svg) | [故事](../products/139-adyen.md#p01) |
+| Adyen | Unified Commerce线下支付 | 连锁商户线上与门店数据在多个系统中，退款和库存体验割裂。 | [图解](139-adyen-p02.svg) | [故事](../products/139-adyen.md#p02) |
+| Adyen | Adyen for Platforms与Issuing | 平台要服务用户身份核验、分账及支费。 | [图解](139-adyen-p03.svg) | [故事](../products/139-adyen.md#p03) |
+| Adyen | 风险与Adyen Uplift | 欺诈规则过于保守会误拒正常交易，支付流程优化困难。 | [图解](139-adyen-p04.svg) | [故事](../products/139-adyen.md#p04) |
 
 ## 算清楚一笔账：10张专题图
 

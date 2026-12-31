@@ -1,8 +1,8 @@
-# 127 家公司：中美薪酬体系、工作强度与晋升横向研究
+# 139 家公司：中美薪酬体系、工作强度与晋升横向研究
 
-[全书目录](../README.md) · [文化与员工发展](../culture/README.md) · [公司图鉴](../companies/README.md) · [可下载/筛选原始数据 CSV](data.csv) · [58组中美同职级软件工程师对照](same-role-benchmark.md) · [工作强度与晋升实证](work-and-promotion.md) · [职业指标CSV](career-metrics.csv)
+[全书目录](../README.md) · [文化与员工发展](../culture/README.md) · [公司图鉴](../companies/README.md) · [可下载/筛选原始数据 CSV](data.csv) · [67组中美同职级软件工程师对照](same-role-benchmark.md) · [工作强度与晋升实证](work-and-promotion.md) · [职业指标CSV](career-metrics.csv)
 
-**更新核对：2026-12-31（北京时间；旧档保留原核对日）。** 已建立127家公司的独立薪酬专题。共 511 条薪酬/奖励观测（含历史报价、同职级不同源快照、原始币种分表、前线个案；不是员工样本数）。101 家至少有一地可解释数值；美国 95 家、中国大陆 59 家、两地各有数据 53 家。两地都有数字不代表存在同岗数据。未核实有效薪资的易到、太子奶和本次若干历史企业保留专页和历史风险。全量来源、职位、地点、单位、奖金与股权的可核实分项见CSV和各章。
+**更新核对：2026-12-31（北京时间；旧档保留原核对日）。** 已建立139家公司的独立薪酬专题。共 554 条薪酬/奖励观测（含历史报价、同职级不同源快照、原始币种分表、前线个案；不是员工样本数）。112 家至少有一地可解释数值；美国 105 家、中国大陆 63 家、两地各有数据 56 家。两地都有数字不代表存在同岗数据。未核实有效薪资的易到、太子奶和本次若干历史企业保留专页和历史风险。全量来源、职位、地点、单位、奖金与股权的可核实分项见CSV和各章。
 
 **第二轮更新：** 新增54条独立薪酬观测，强化中国职级、基础工资/奖金/股权拆分与AI基础设施官方职位报价；形成42组同公司同职级的中美软件工程师对照、8组近似零售岗位对照与34条职业发展及工时/股权覆盖指标。 [独立对照](same-role-benchmark.md) · [工时与晋升专章](work-and-promotion.md)。
 
@@ -17,6 +17,8 @@
 **第五批历史扩展：** 63条薪酬观测、12条职业指标（合计66条）；大众美国合同工资阶梯、思科中美同职级、爱立信与联想历史样本需按来源和日期区分。
 
 **第六批历史扩展：** 新增51条薪酬观测与23条职业指标（合计89条）；SAP与戴尔同职级中美样本，新能源与家电招聘报价分别展示。
+
+**第七批历史扩展：** 新增43条薪酬观测与6条职业指标（合计95条）；字节、滴滴、Zoom同职级两地样本，其他企业保留单市场与未披露信息。
 
 ## 统计口径（先选可比组，再比较数字）
 
@@ -179,7 +181,7 @@
 
 没有可靠的逐职级平均晋升时间、通过率或实际周均工时的公司，一律保留缺失；尤其不把年资或内部提拔比率加工成晋升年限。请使用各章的风险、工时来源、福利和SMART核验证据，不做无依据的强度评分或公司好坏排名。
 
-## 127 家企业逐项薪酬与成长研究
+## 139 家企业逐项薪酬与成长研究
 
 | 公司 | 美国薪酬观测 | 中国大陆薪酬观测 | 薪酬/福利/晋升详解 |
 | --- | ---: | ---: | --- |
@@ -310,6 +312,18 @@
 | [比亚迪（BYD）](../cases/125-byd.md) | 1 | 3 | [薪酬专题](125-byd.md) · [文化](../culture/125-byd.md) |
 | [宁德时代（CATL）](../cases/126-catl.md) | 2 | 5 | [薪酬专题](126-catl.md) · [文化](../culture/126-catl.md) |
 | [中芯国际（SMIC）](../cases/127-smic.md) | 0 | 2 | [薪酬专题](127-smic.md) · [文化](../culture/127-smic.md) |
+| [字节跳动（ByteDance）](../cases/128-bytedance.md) | 4 | 4 | [薪酬专题](128-bytedance.md) · [文化](../culture/128-bytedance.md) |
+| [滴滴出行（DiDi）](../cases/129-didi.md) | 2 | 2 | [薪酬专题](129-didi.md) · [文化](../culture/129-didi.md) |
+| [Zoom Communications](../cases/130-zoom.md) | 4 | 3 | [薪酬专题](130-zoom.md) · [文化](../culture/130-zoom.md) |
+| [Stripe](../cases/131-stripe.md) | 4 | 0 | [薪酬专题](131-stripe.md) · [文化](../culture/131-stripe.md) |
+| [Shopify](../cases/132-shopify.md) | 4 | 0 | [薪酬专题](132-shopify.md) · [文化](../culture/132-shopify.md) |
+| [Mercado Libre（美客多）](../cases/133-mercado-libre.md) | 0 | 0 | [薪酬专题](133-mercado-libre.md) · [文化](../culture/133-mercado-libre.md) |
+| [Spotify](../cases/134-spotify.md) | 4 | 0 | [薪酬专题](134-spotify.md) · [文化](../culture/134-spotify.md) |
+| [中兴通讯](../cases/135-zte.md) | 0 | 1 | [薪酬专题](135-zte.md) · [文化](../culture/135-zte.md) |
+| [台达电子](../cases/136-delta-electronics.md) | 1 | 0 | [薪酬专题](136-delta-electronics.md) · [文化](../culture/136-delta-electronics.md) |
+| [Visa](../cases/137-visa.md) | 4 | 0 | [薪酬专题](137-visa.md) · [文化](../culture/137-visa.md) |
+| [Mastercard](../cases/138-mastercard.md) | 4 | 0 | [薪酬专题](138-mastercard.md) · [文化](../culture/138-mastercard.md) |
+| [Adyen](../cases/139-adyen.md) | 2 | 0 | [薪酬专题](139-adyen.md) · [文化](../culture/139-adyen.md) |
 
 ## 数据维护
 

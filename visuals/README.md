@@ -1,14 +1,14 @@
 # 图解阅读室：先看图，再读企业故事
 
-[全书目录](../README.md) · [公司图鉴](../companies/README.md) · [589项产品故事](../products/README.md) · [全景路线图](../atlas/README.md)
+[全书目录](../README.md) · [公司图鉴](../companies/README.md) · [642项产品故事](../products/README.md) · [全景路线图](../atlas/README.md)
 
-**从案例提炼方法：** [六种商业思维模型、127家公司对应表和SMART工作表](../frameworks/README.md)，以真实案例检验适用条件及反例。
+**从案例提炼方法：** [六种商业思维模型、139家公司对应表和SMART工作表](../frameworks/README.md)，以真实案例检验适用条件及反例。
 
 **跨企业对照：** [5篇专题、19张图解与真实数据](../comparisons/README.md)，对比云计算、AI、芯片、零售及成败路径。
 
 这里不是另一份企业数据清单。选择一张图，从一笔订单、一件产品或一个关键取舍看进一家企业。图中**机制示意**与**历史实测数据**、**算术假设**分开标注；箭头要结合标题理解，相关不是因果证明。完整来源和企业档案在原章。
 
-**继续深入产品：** [339张产品决策图与10张计算专题图](../product-visuals/README.md)，将企业级机制深入到逐个产品的取舍、成长、资金流与竞争。
+**继续深入产品：** [392张产品决策图与10张计算专题图](../product-visuals/README.md)，将企业级机制深入到逐个产品的取舍、成长、资金流与竞争。
 
 ## 先从三个生活场景开始
 
@@ -30,7 +30,7 @@
 
 [对象储存 S3](../products/01-amazon.md#p05) · [计算实例 EC2](../products/01-amazon.md#p06) · [事件函数 Lambda](../products/01-amazon.md#p08)
 
-## 127 家公司：按问题而不是术语阅读
+## 139 家公司：按问题而不是术语阅读
 
 | 公司 | 图解关键问题 | 图解 | 原章 |
 | --- | --- | --- | --- |
@@ -161,6 +161,18 @@
 | 比亚迪（BYD） | 为什么一家电池厂最终建成新能源汽车的垂直一体化系统？ | [成长路径](125-byd.svg) | [故事](../cases/125-byd.md#图解开场) |
 | 宁德时代（CATL） | 为什么一个零部件企业可以成为全球整车厂的关键技术伙伴？ | [成长路径](126-catl.svg) | [故事](../cases/126-catl.md#图解开场) |
 | 中芯国际（SMIC） | 为什么芯片代工企业需要长期投资数十亿，并通过良率赚取信任？ | [成长路径](127-smic.svg) | [故事](../cases/127-smic.md#图解开场) |
+| 字节跳动（ByteDance） | 为什么一家新闻推荐创业公司能成为全球内容和AI平台？ | [成长路径](128-bytedance.svg) | [故事](../cases/128-bytedance.md#图解开场) |
+| 滴滴出行（DiDi） | 为什么从手机叫出租车开始，滴滴能把城市运力变成线上平台？ | [成长路径](129-didi.svg) | [故事](../cases/129-didi.md#图解开场) |
+| Zoom Communications | 为什么把加入会议变得简单，就能从视频软件成长为企业通信平台？ | [成长路径](130-zoom.svg) | [故事](../cases/130-zoom.md#图解开场) |
+| Stripe | 为什么几行代码就能打开全球收款？ | [成长路径](131-stripe.svg) | [故事](../cases/131-stripe.md#图解开场) |
+| Shopify | 为什么卖滑雪板最终变成卖开店工具？ | [成长路径](132-shopify.svg) | [故事](../cases/132-shopify.md#图解开场) |
+| Mercado Libre（美客多） | 为什么在拉美做电商必须自己解决支付和物流？ | [成长路径](133-mercado-libre.svg) | [故事](../cases/133-mercado-libre.md#图解开场) |
+| Spotify | 为什么免费听歌也能成为订阅商业模式？ | [成长路径](134-spotify.svg) | [故事](../cases/134-spotify.md#图解开场) |
+| 中兴通讯 | 中国通信设备商如何从交换机走向算力？ | [成长路径](135-zte.svg) | [故事](../cases/135-zte.md#图解开场) |
+| 台达电子 | 一个电视零件供应商如何进入数据中心和电动车？ | [成长路径](136-delta-electronics.svg) | [故事](../cases/136-delta-electronics.md#图解开场) |
+| Visa | 为什么不发信用卡的公司可以服务全球支付？ | [成长路径](137-visa.svg) | [故事](../cases/137-visa.md#图解开场) |
+| Mastercard | 第二个大型卡网络如何通过联盟和技术成长？ | [成长路径](138-mastercard.svg) | [故事](../cases/138-mastercard.md#图解开场) |
+| Adyen | 为什么跨国商户需要一个统一支付系统？ | [成长路径](139-adyen.svg) | [故事](../cases/139-adyen.md#图解开场) |
 
 ## 算一算：十个最值得用数字画出来的问题
 
@@ -225,3 +237,7 @@
 ### 第六批企业软件、薪酬及晶圆产业专题图
 
 [企业软件分工](enterprise-software-stack.svg) · [SAP中美同职级薪酬](sap-us-cn-grade-pay.svg) · [中芯国际晶圆收入结构](smic-wafer-mix.svg)
+
+### 第七批支付网络、薪酬及流媒体专题图
+
+[全球支付分工](payments-value-chain.svg) · [字节跳动中美同职级薪酬](bytedance-us-cn-grade-pay.svg) · [Spotify订阅与月活](spotify-audience.svg)

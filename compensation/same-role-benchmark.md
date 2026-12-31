@@ -2,7 +2,7 @@
 
 [薪酬研究总览](README.md) · [原始薪酬数据](data.csv) · [工时与晋升证据](work-and-promotion.md)
 
-**截至2026-12-31（北京时间；既有行保留原快照）：** 58 组软件工程师同公司、同职级标签的中美对照（19家公司）。这不是同一人的迁移报价；同级别在不同国家可能有不同职责与岗位空缺。Levels.fyi 自报样本的统计口径、更新日期、样本覆盖、股价均会变化。无真实可比职位不造数据；中国美元显示与人民币摘要来自网站，不自行换算。
+**截至2026-12-31（北京时间；既有行保留原快照）：** 67 组软件工程师同公司、同职级标签的中美对照（22家公司）。这不是同一人的迁移报价；同级别在不同国家可能有不同职责与岗位空缺。Levels.fyi 自报样本的统计口径、更新日期、样本覆盖、股价均会变化。无真实可比职位不造数据；中国美元显示与人民币摘要来自网站，不自行换算。
 
 ## 1. 软件工程师：年化总薪酬（TC）
 
@@ -58,12 +58,23 @@
 | [戴尔](122-dell.md) | L6 | 132,447（128,000 / 3,500 / 990） | 323,000（314,000 / 9,400 / 0） CNY | 323,000 | [美国](https://www.levels.fyi/companies/dell-technologies/salaries/software-engineer/locations/united-states) · [中国](https://www.levels.fyi/companies/dell-technologies/salaries/software-engineer/locations/china?country=49) |
 | [戴尔](122-dell.md) | L7 | 170,491（158,000 / 8,200 / 4,500） | 484,000（435,000 / 37,200 / 11,600） CNY | 484,000 | [美国](https://www.levels.fyi/companies/dell-technologies/salaries/software-engineer/locations/united-states) · [中国](https://www.levels.fyi/companies/dell-technologies/salaries/software-engineer/locations/china?country=49) |
 | [戴尔](122-dell.md) | L8 | 223,000（202,000 / 12,000 / 9,000） | 680,000（588,000 / 34,900 / 57,800） CNY | 680,000 | [美国](https://www.levels.fyi/companies/dell-technologies/salaries/software-engineer/locations/united-states) · [中国](https://www.levels.fyi/companies/dell-technologies/salaries/software-engineer/locations/china?country=49) |
+| [字节跳动](128-bytedance.md) | 1-2 | 217,111（162,000 / 23,600 / 31,100） | 417,636（375,000 / 34,100 / 8,400） CNY | 417,636 | [美国](https://www.levels.fyi/companies/bytedance/salaries/software-engineer/locations/united-states) · [中国](https://www.levels.fyi/companies/bytedance/salaries/software-engineer/locations/china) |
+| [字节跳动](128-bytedance.md) | 2-1 | 334,115（232,000 / 51,900 / 50,600） | 601,850（515,000 / 62,200 / 24,300） CNY | 601,850 | [美国](https://www.levels.fyi/companies/bytedance/salaries/software-engineer/locations/united-states) · [中国](https://www.levels.fyi/companies/bytedance/salaries/software-engineer/locations/china) |
+| [字节跳动](128-bytedance.md) | 2-2 | 434,269（291,000 / 52,300 / 90,700） | 971,771（768,000 / 52,500 / 151,000） CNY | 971,771 | [美国](https://www.levels.fyi/companies/bytedance/salaries/software-engineer/locations/united-states) · [中国](https://www.levels.fyi/companies/bytedance/salaries/software-engineer/locations/china) |
+| [字节跳动](128-bytedance.md) | 3-1 | 507,000（350,000 / 20,600 / 136,000） | 1,660,000（1,210,000 / 79,200 / 373,000） CNY | 1,660,000 | [美国](https://www.levels.fyi/companies/bytedance/salaries/software-engineer/locations/united-states) · [中国](https://www.levels.fyi/companies/bytedance/salaries/software-engineer/locations/china) |
+| [滴滴](129-didi.md) | D5 | 193,887（145,909 / 15,455 / 32,523） | 310,433（281,000 / 29,900 / 0） CNY | 310,433 | [美国](https://www.levels.fyi/companies/didi/salaries/software-engineer/levels/d5/locations/united-states) · [中国](https://www.levels.fyi/companies/didi/salaries/software-engineer/locations/china) |
+| [滴滴](129-didi.md) | D6 | 198,516（143,005 / 14,622 / 40,889） | 507,782（462,000 / 45,600 / 0） CNY | 507,782 | [美国](https://www.levels.fyi/companies/didi/salaries/software-engineer/levels/d6/locations/united-states) · [中国](https://www.levels.fyi/companies/didi/salaries/software-engineer/locations/china) |
+| [Zoom](130-zoom.md) | ZP1 | 148,352（114,000 / 6,200 / 28,500） | 51,100（29,400 / 2,700 / 19,000） USD | 344,931 | [美国](https://www.levels.fyi/companies/zoom/salaries/software-engineer/locations/united-states) · [中国](https://www.levels.fyi/companies/zoom/salaries/software-engineer/locations/china) · [人民币摘要](https://www.levels.fyi/companies/zoom/salaries/software-engineer/locations/china?country=49) |
+| [Zoom](130-zoom.md) | ZP2 | 195,900（150,000 / 6,900 / 39,300） | 76,600（43,700 / 4,700 / 28,200） USD | 516,802 | [美国](https://www.levels.fyi/companies/zoom/salaries/software-engineer/locations/united-states) · [中国](https://www.levels.fyi/companies/zoom/salaries/software-engineer/locations/china) · [人民币摘要](https://www.levels.fyi/companies/zoom/salaries/software-engineer/locations/china?country=49) |
+| [Zoom](130-zoom.md) | ZP3 | 258,806（186,000 / 16,200 / 56,400） | 106,000（62,900 / 5,800 / 37,700） USD | 718,149 | [美国](https://www.levels.fyi/companies/zoom/salaries/software-engineer/locations/united-states) · [中国](https://www.levels.fyi/companies/zoom/salaries/software-engineer/locations/china) · [人民币摘要](https://www.levels.fyi/companies/zoom/salaries/software-engineer/locations/china?country=49) |
 
 高通新增3组：美国2026-12-22、中国2026-11-17页面样本；分项四舍五入值不强求等于精确TC。见[双市场薪酬图](../visuals/qualcomm-us-cn-grade-pay.svg)。
 
 第五批新增6组：爱立信美国2026-12-09、中国2025-06-25；联想美国2026-08-11、中国2023-12-02；思科美国2026-12-22、中国2026-11-07。中国的早期样本仅供历史参照，不能作为2026同期比较。[思科图解](../visuals/cisco-us-cn-grade-pay.svg)。
 
 第六批新增7组：SAP美国2026-12-05、中国2026-09-18；戴尔美国2026-12-17、中国2026-11-16（本币舍入表格）。[SAP图解](../visuals/sap-us-cn-grade-pay.svg)。
+
+第七批新增9组：字节跳动（美国12-22、中国11-26）、滴滴（美国2026检索、中国06-05）、Zoom（美国10-21、中国07-06）。Zoom中国美元表与人民币摘要分别源于平台显示；不自行换算。[字节跳动图解](../visuals/bytedance-us-cn-grade-pay.svg)。
 
 ## 2. 首年总薪酬（TC）
 

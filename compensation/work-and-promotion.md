@@ -2,7 +2,7 @@
 
 [薪酬总览](README.md) · [同岗对照](same-role-benchmark.md) · [结构化职业指标CSV](career-metrics.csv)
 
-截至2026-12-31：89 条职业发展、工作强度、股权覆盖及合同工资阶梯指标（含已有证据的结构化记录与本轮新证据）。实际首次晋升平均时间、晋升准备、内部录用比例、员工晋升率、职业发展人数、工时偏好和实际工时**不能混排**。
+截至2026-12-31：95 条职业发展、工作强度、股权覆盖及合同工资阶梯指标（含已有证据的结构化记录与本轮新证据）。实际首次晋升平均时间、晋升准备、内部录用比例、员工晋升率、职业发展人数、工时偏好和实际工时**不能混排**。
 
 ## 1. 晋升速度的真正证据
 
@@ -192,6 +192,18 @@ Comparably非概率抽样；不能把其总评价人数当成某一道工时问�
 | [比亚迪（BYD）](125-byd.md) | 2 | 未核实逐级实际晋升耗时；具体指标见专章 |
 | [宁德时代（CATL）](126-catl.md) | 7 | 未核实逐级实际晋升耗时；具体指标见专章 |
 | [中芯国际（SMIC）](127-smic.md) | 2 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [字节跳动（ByteDance）](128-bytedance.md) | 0 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [滴滴出行（DiDi）](129-didi.md) | 0 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [Zoom Communications](130-zoom.md) | 1 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [Stripe](131-stripe.md) | 0 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [Shopify](132-shopify.md) | 0 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [Mercado Libre（美客多）](133-mercado-libre.md) | 0 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [Spotify](134-spotify.md) | 1 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [中兴通讯](135-zte.md) | 2 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [台达电子](136-delta-electronics.md) | 0 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [Visa](137-visa.md) | 2 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [Mastercard](138-mastercard.md) | 0 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [Adyen](139-adyen.md) | 0 | 未核实逐级实际晋升耗时；具体指标见专章 |
 
 ### 历史工业企业新增证据：工资档位不是晋升职位
 
@@ -276,3 +288,14 @@ Comparably非概率抽样；不能把其总评价人数当成某一道工时问�
 | [宁德时代（CATL）](126-catl.md) | 2027届 | 2 年 | 公开校招培养计划；培养期，不是实际晋升承诺。 | [高校宣讲招聘](https://scc.hnu.edu.cn/detail/job?career_id=719629&id=3232113) |
 | [中芯国际（SMIC）](127-smic.md) | 2025 | 44.5 小时 | 员工平均培训；不是工时。 | [中芯国际ESG报告](https://static.cninfo.com.cn/finalpage/2026-03-27/1225037068.PDF#page=75) |
 | [中芯国际（SMIC）](127-smic.md) | 2025 | 100 % | 培训覆盖率；不是晋升率。 | [中芯国际ESG报告](https://static.cninfo.com.cn/finalpage/2026-03-27/1225037068.PDF#page=75) |
+
+### 第七批：员工发展与福利资格指标（非实际晋升耗时）
+
+| 企业 | 时期 | 指标／数值 | 适用对象及局限 | 来源 |
+| --- | --- | --- | --- | --- |
+| [中兴通讯](135-zte.md) | 2025 | 100 % | 培训覆盖率；公司披露，非晋升率，非工时。 | [2025可持续报告](https://www.zte.com.cn/content/dam/zte-site/investorrelations/cn_announcement/2026030604.pdf#page=95) |
+| [中兴通讯](135-zte.md) | 2025 | 115.18 小时/人 | 研发岗位培训；不含工作时长，也非晋升时间。 | [2025可持续报告](https://www.zte.com.cn/content/dam/zte-site/investorrelations/cn_announcement/2026030604.pdf#page=95) |
+| [Spotify](134-spotify.md) | 2026核对 | 6 月 | 符合条件员工育儿假；资格及地区政策适用；不是平均晋升时间。 | [Spotify福利官网](https://www.lifeatspotify.com/the-way-we-play/benefits-and-perks) |
+| [Zoom Communications](130-zoom.md) | 2026核对 | 6 月 | 符合条件美国员工育儿假资格等待；政策条件，非晋升时间。 | [Zoom美国福利官网](https://www.careers.zoom.us/united-states-salary) |
+| [Visa](137-visa.md) | FY2025 | 8.4 小时 | 学习活动平均时长；非工作时长或实际晋升耗时。 | [Visa企业责任报告](https://corporate.visa.com/content/dam/VCOM/corporate/about-visa/documents/2025-visa-corporate-responsibility-and-sustainability-report.pdf#page=49) |
+| [Visa](137-visa.md) | FY2025 | 100 % | 符合条件员工绩效评级率；不等于晋升率。 | [Visa企业责任报告](https://corporate.visa.com/content/dam/VCOM/corporate/about-visa/documents/2025-visa-corporate-responsibility-and-sustainability-report.pdf#page=49) |
