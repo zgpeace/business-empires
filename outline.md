@@ -2,7 +2,7 @@
 
 [图解阅读室](visuals/README.md) · [重量级产品图解](product-visuals/README.md) · 每篇先读图解开场，再读案例故事；公司档案、产品成长史及员工专题后置保留。
 
-**从案例提炼方法：** [六种商业思维模型、187家公司对应表和SMART工作表](frameworks/README.md)，以真实案例检验适用条件及反例。
+**从案例提炼方法：** [六种商业思维模型、199家公司对应表和SMART工作表](frameworks/README.md)，以真实案例检验适用条件及反例。
 
 **跨企业对照：** [5篇专题、19张图解与真实数据](comparisons/README.md)，对比云计算、AI、芯片、零售及成败路径。
 
@@ -300,3 +300,20 @@
 | [美国国际集团（AIG）](cases/185-aig.md) | 为什么懂风险的全球保险集团自己也曾陷入风险？ | 全球商业财产与意外保险集团；寿险退休资产已重组为Corebridge等主体 |
 | [三一重工（SANY）](cases/186-sany.md) | 工程现场最难复制的是机器，还是机器背后的交付和服务？ | 三一重工上市公司工程机械业务；不同于整个三一集团、三一国际或三一重能 |
 | [米其林（Michelin）](cases/187-michelin.md) | 轮胎公司为什么认真做餐厅指南，后来又怎样用技术做成轮胎巨头？ | 全球轮胎及相关服务企业，1990取得BFGoodrich轮胎谱系 |
+
+## 工业革命以来的产业帝国 · 第十二批
+
+| 案例 | 问题 | 核心能力 |
+| --- | --- | --- |
+| [卡特彼勒（Caterpillar）](cases/188-caterpillar.md) | 一台会陷进泥里的机器如何变成全球工程基础设施？ | 全球工程、资源与能源运输装备制造与服务商 |
+| [小松制作所（Komatsu）](cases/189-komatsu.md) | 一家地方维修工厂如何挑战全球巨型装备企业？ | 日本全球工程与矿山装备制造商、数字施工服务商 |
+| [徐工机械（XCMG）](cases/190-xcmg.md) | 从修造工厂到大型工程成套装备，如何穿越国内建设周期？ | 中国工程机械代表性上市制造商，1943为前身起点；1989集团组建 |
+| [国际收割机公司（International Harvester）](cases/191-international-harvester.md) | 农业机械霸主为什么最后被拆成卡车、农机和汽车品牌？ | 历史工业集团；农机进入Case IH（CNH），商用车经Navistar成为TRATON旗下International；原集团不存在 |
+| [电装（DENSO）](cases/192-denso.md) | 丰田分出的零部件业务如何成长为独立的全球汽车技术供应商？ | 全球大型汽车系统供应商；丰田为关联股东和重要客户，并非只向丰田供货 |
+| [博格华纳（BorgWarner）](cases/193-borgwarner.md) | 汽车供应商怎样在燃油车仍赚钱时主动布局电动化？ | 汽车动力系统与电动化供应商；2023 PHINIA独立上市，不再属于现BorgWarner |
+| [美国汽车公司（American Motors / AMC）](cases/194-amc.md) | 一家无法在规模上挑战通用、福特、克莱斯勒的车企怎样找到自己的市场？ | 1954由Nash-Kelvinator与Hudson联合；1987被Chrysler收购；Jeep现为Stellantis品牌 |
+| [休斯飞机公司（Hughes Aircraft）](cases/195-hughes.md) | 从飞行工程到全球通信卫星，技术组织为何最终分成不同企业？ | 历史航空航天电子技术企业；1997有关业务进入Raytheon，2000空间通信业务进入Boeing；不同集团不可合算 |
+| [LG化学（LG Chem）](cases/196-lg-chem.md) | 从一罐面霜到现代电池及材料，化学企业怎样升级单位产品价值？ | 韩国材料集团；LG Energy Solution自2020分拆、后上市，仍纳入控制口径合并，勿重复计算 |
+| [乐天集团（LOTTE，非Rakuten）](cases/197-lotte.md) | 一块口香糖为什么能成长成零售、地产和化工集团？ | 日韩均有业务的企业集团，多法律主体；1948日本起点、1967韩国食品公司，不能与日本电商Rakuten混淆 |
+| [TCL产业与TCL科技](cases/198-tcl.md) | 电视公司为什么会选择投入巨资制造屏幕？ | TCL产业与TCL科技是不同经营主体；电视品牌、TCL电子与华星光电面板层级不可混算 |
+| [缅甸石油公司（Burmah Oil / Burmah Castrol，历史）](cases/199-burmah-oil.md) | 殖民时期油田企业如何通过股权与消费品牌扩张，又为何在危机中丧失核心资产？ | 历史英国油企；2000被BP收购。Castrol于2026-11-02完成65%股权出售给Stonepeak，BP保留35% |

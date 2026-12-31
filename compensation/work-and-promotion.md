@@ -2,7 +2,7 @@
 
 [薪酬总览](README.md) · [同岗对照](same-role-benchmark.md) · [结构化职业指标CSV](career-metrics.csv)
 
-截至2026-12-31：169 条职业发展、工作强度、股权覆盖及合同工资阶梯指标（含已有证据的结构化记录与本轮新证据）。实际首次晋升平均时间、晋升准备、内部录用比例、员工晋升率、职业发展人数、工时偏好和实际工时**不能混排**。
+截至2026-12-31：196 条职业发展、工作强度、股权覆盖及合同工资阶梯指标（含已有证据的结构化记录与本轮新证据）。实际首次晋升平均时间、晋升准备、内部录用比例、员工晋升率、职业发展人数、工时偏好和实际工时**不能混排**。
 
 ## 1. 晋升速度的真正证据
 
@@ -252,6 +252,18 @@ Comparably非概率抽样；不能把其总评价人数当成某一道工时问�
 | [美国国际集团（AIG）](185-aig.md) | 1 | 未核实逐级实际晋升耗时；具体指标见专章 |
 | [三一重工（SANY）](186-sany.md) | 8 | 未核实逐级实际晋升耗时；具体指标见专章 |
 | [米其林（Michelin）](187-michelin.md) | 4 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [卡特彼勒（Caterpillar）](188-caterpillar.md) | 1 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [小松制作所（Komatsu）](189-komatsu.md) | 8 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [徐工机械（XCMG）](190-xcmg.md) | 9 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [国际收割机公司（International Harvester）](191-international-harvester.md) | 1 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [电装（DENSO）](192-denso.md) | 7 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [博格华纳（BorgWarner）](193-borgwarner.md) | 0 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [美国汽车公司（American Motors / AMC）](194-amc.md) | 0 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [休斯飞机公司（Hughes Aircraft）](195-hughes.md) | 0 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [LG化学（LG Chem）](196-lg-chem.md) | 0 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [乐天集团（LOTTE，非Rakuten）](197-lotte.md) | 0 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [TCL产业与TCL科技](198-tcl.md) | 1 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [缅甸石油公司（Burmah Oil / Burmah Castrol，历史）](199-burmah-oil.md) | 0 | 未核实逐级实际晋升耗时；具体指标见专章 |
 
 ### 历史工业企业新增证据：工资档位不是晋升职位
 
@@ -441,3 +453,35 @@ Comparably非概率抽样；不能把其总评价人数当成某一道工时问�
 | [米其林（Michelin）](187-michelin.md) | 2027届校招 | 0–2 年 | 工业管培生第一阶段；项目规划；技术和工厂学习，非实际晋升时间。 | [国家大学生就业服务平台](https://www.ncss.cn/student/jobs/NtzWRZFJ5sVf4WuonXsomH/detail.html) |
 | [米其林（Michelin）](187-michelin.md) | 2027届校招 | 2–4 年 | 工业管培生第二阶段；跨职能轮岗和项目，非实际晋升时间。 | [国家大学生就业服务平台](https://www.ncss.cn/student/jobs/NtzWRZFJ5sVf4WuonXsomH/detail.html) |
 | [米其林（Michelin）](187-michelin.md) | 2027届校招 | 4–6 年 | 工业管培生第三阶段；计划承担更重要职责，非保证。 | [国家大学生就业服务平台](https://www.ncss.cn/student/jobs/NtzWRZFJ5sVf4WuonXsomH/detail.html) |
+
+### 第十二批：员工发展与历史劳动指标（非实际晋升耗时）
+
+| 企业 | 时期 | 指标／数值 | 适用对象及局限 | 来源 |
+| --- | --- | --- | --- | --- |
+| [卡特彼勒（Caterpillar）](188-caterpillar.md) | 2026-12-07招聘 | 5 天/周 | 美国Mossville Manufacturing Engineer；指定办公到岗条件，不代表工时、所有员工或在岗实际。 | [CAT官网招聘](https://careers.caterpillar.com/zh/%E8%81%8C%E4%BD%8D/r0000406594/manufacturing-engineer/) |
+| [小松制作所（Komatsu）](189-komatsu.md) | 2026招聘 | 1–3 年 | Manufacturing Engineer；招聘经验要求，不是从初级到制造工程师的平均年限。 | [Komatsu官网招聘](https://komatsu.jobs/job/Manufacturing-Engineer/36515-en_US/) |
+| [小松制作所（Komatsu）](189-komatsu.md) | FY2023 | 49 小时/FTE | 集团合并员工培训；人均培训非工作强度、晋升耗时。 | [Komatsu社会责任数据](https://komatsu.disclosure.site/en/themes/89) |
+| [小松制作所（Komatsu）](189-komatsu.md) | FY2023 | 108000 JPY/FTE | 集团合并员工培训投入；投入非员工到账薪酬。 | [Komatsu社会责任数据](https://komatsu.disclosure.site/en/themes/89) |
+| [小松制作所（Komatsu）](189-komatsu.md) | FY2024 | 56 小时/FTE | 集团合并员工培训；人均培训非工作强度、晋升耗时。 | [Komatsu社会责任数据](https://komatsu.disclosure.site/en/themes/89) |
+| [小松制作所（Komatsu）](189-komatsu.md) | FY2024 | 122000 JPY/FTE | 集团合并员工培训投入；投入非员工到账薪酬。 | [Komatsu社会责任数据](https://komatsu.disclosure.site/en/themes/89) |
+| [小松制作所（Komatsu）](189-komatsu.md) | FY2025 | 46 小时/FTE | 集团合并员工培训；人均培训非工作强度、晋升耗时。 | [Komatsu社会责任数据](https://komatsu.disclosure.site/en/themes/89) |
+| [小松制作所（Komatsu）](189-komatsu.md) | FY2025 | 145000 JPY/FTE | 集团合并员工培训投入；投入非员工到账薪酬。 | [Komatsu社会责任数据](https://komatsu.disclosure.site/en/themes/89) |
+| [小松制作所（Komatsu）](189-komatsu.md) | FY2025 | 49 小时/FTE | 非合并公司培训；与集团合并范围不同。 | [Komatsu社会责任数据](https://komatsu.disclosure.site/en/themes/89) |
+| [徐工机械（XCMG）](190-xcmg.md) | 2025 | 883 人 | 徐工机械内部晋升；实际年度人数；未披露分职级、分母与平均耗时。 | [徐工机械2025 ESG报告](https://file.finance.sina.com.cn/211.154.219.97%3A9494/MRGG/CNSESZ_STOCK/2026/2026-4/2026-04-29/12261769.PDF#page=143) |
+| [徐工机械（XCMG）](190-xcmg.md) | 2025 | 3.5 % | 徐工机械员工流失率；报告口径，不是晋升通过率。 | [徐工机械2025 ESG报告](https://file.finance.sina.com.cn/211.154.219.97%3A9494/MRGG/CNSESZ_STOCK/2026/2026-4/2026-04-29/12261769.PDF#page=143) |
+| [徐工机械（XCMG）](190-xcmg.md) | 2025 | 94.85 小时/人 | 全体员工平均培训；非工作小时。 | [徐工机械2025 ESG报告](https://file.finance.sina.com.cn/211.154.219.97%3A9494/MRGG/CNSESZ_STOCK/2026/2026-4/2026-04-29/12261769.PDF#page=143) |
+| [徐工机械（XCMG）](190-xcmg.md) | 2025 | 47.45 小时/人 | 高级管理培训；非工作小时。 | [徐工机械2025 ESG报告](https://file.finance.sina.com.cn/211.154.219.97%3A9494/MRGG/CNSESZ_STOCK/2026/2026-4/2026-04-29/12261769.PDF#page=143) |
+| [徐工机械（XCMG）](190-xcmg.md) | 2025 | 139.52 小时/人 | 中层管理培训；非工作小时。 | [徐工机械2025 ESG报告](https://file.finance.sina.com.cn/211.154.219.97%3A9494/MRGG/CNSESZ_STOCK/2026/2026-4/2026-04-29/12261769.PDF#page=143) |
+| [徐工机械（XCMG）](190-xcmg.md) | 2025 | 85.86 小时/人 | 一线及其他员工；非工作小时。 | [徐工机械2025 ESG报告](https://file.finance.sina.com.cn/211.154.219.97%3A9494/MRGG/CNSESZ_STOCK/2026/2026-4/2026-04-29/12261769.PDF#page=143) |
+| [徐工机械（XCMG）](190-xcmg.md) | 2025 | 21545 场 | 员工培训；场次非个人数。 | [徐工机械2025 ESG报告](https://file.finance.sina.com.cn/211.154.219.97%3A9494/MRGG/CNSESZ_STOCK/2026/2026-4/2026-04-29/12261769.PDF#page=143) |
+| [徐工机械（XCMG）](190-xcmg.md) | 2025 | 755064 人次 | 员工培训；人次非独立人数。 | [徐工机械2025 ESG报告](https://file.finance.sina.com.cn/211.154.219.97%3A9494/MRGG/CNSESZ_STOCK/2026/2026-4/2026-04-29/12261769.PDF#page=143) |
+| [徐工机械（XCMG）](190-xcmg.md) | 2025 | 14320 小时 | 安全事件损失工时；全报告范围的损失工时，不表示个人每周工时。 | [徐工机械2025 ESG报告](https://file.finance.sina.com.cn/211.154.219.97%3A9494/MRGG/CNSESZ_STOCK/2026/2026-4/2026-04-29/12261769.PDF#page=143) |
+| [国际收割机公司（International Harvester）](191-international-harvester.md) | 1966-10-03 | 0.07美元/小时或2.8%取高，另+0.02 历史合同工资调整 | BLS覆盖的IH工厂；实际合同调整额非基础工资或职务晋升。 | [BLS Wage Chronology 1887](https://fraser.stlouisfed.org/files/docs/publications/bls/bls_1887_1976.pdf#page=22) |
+| [电装（DENSO）](192-denso.md) | FY2024 | 15.9 小时/人 | DENSO披露培训范围；非每周工作时长或晋升速度。 | [DENSO社会绩效数据](https://www.denso.com/global/en/sustainability/society/social-data/) |
+| [电装（DENSO）](192-denso.md) | FY2025 | 16.4 小时/人 | DENSO披露培训范围；非每周工作时长或晋升速度。 | [DENSO社会绩效数据](https://www.denso.com/global/en/sustainability/society/social-data/) |
+| [电装（DENSO）](192-denso.md) | FY2026 | 15.4 小时/人 | DENSO披露培训范围；非每周工作时长或晋升速度。 | [DENSO社会绩效数据](https://www.denso.com/global/en/sustainability/society/social-data/) |
+| [电装（DENSO）](192-denso.md) | FY2026 | 8 小时 | 中层员工安全培训；培训项目519名参加者；非晋升耗时。 | [DENSO官方分层安全培训](https://www.denso.com/global/en/sustainability/society/social-data/) |
+| [电装（DENSO）](192-denso.md) | FY2026 | 14 小时 | 新任高管安全和自我护理；培训项目432名参加者；非晋升耗时。 | [DENSO官方分层安全培训](https://www.denso.com/global/en/sustainability/society/social-data/) |
+| [电装（DENSO）](192-denso.md) | FY2026 | 10 小时 | 新任安全经理；培训项目26名参加者；非晋升耗时。 | [DENSO官方分层安全培训](https://www.denso.com/global/en/sustainability/society/social-data/) |
+| [电装（DENSO）](192-denso.md) | 2026招聘 | 4 % | Process Engineer 1 401(k)；匹配条件、缴费及归属依计划，不是固定加薪。 | [DENSO官方招聘](https://hcwt.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/24671) |
+| [TCL产业与TCL科技](198-tcl.md) | 2027届 | 100 人 | TCL华星技术类校园岗位；招聘计划，非录用、晋升或人数实际结果。 | [湖南大学就业网](https://hnu.bysjy.com.cn/detail/job?career_id=714316&id=2585545) |

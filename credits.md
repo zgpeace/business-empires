@@ -481,3 +481,65 @@
 ### 美国运通补充真实产品照片
 
 - [约2012年购入的四张50美元旅行支票实物（Wikimedia Commons，作者与许可见文件页）](https://commons.wikimedia.org/wiki/File:Four_Travelers_Cheques_of_50_USD_each%2C_issued_by_American_Express%2C_bought_ca._2012%2C_have_long_been_spent.jpg)
+
+## 第十二批工业革命档案与品牌图（远程引用）
+
+各图为 Wikimedia Commons 的源文件外链，作者、原始来源、版权与许可见文件页；商标归权利人，非合作或背书。历史图不是宣传图。若远程资源受限，可用资料页与本书原创图；不将档案照伪称当时广告。部分历史档案为后期设备或相关厂房，见图注。
+
+| 公司 | 标志出处 | 档案图片及许可 |
+| --- | --- | --- |
+| 卡特彼勒（Caterpillar） | [品牌标志](https://commons.wikimedia.org/wiki/File:Caterpillar_logo.svg) | [Caterpillar D9履带推土机实物（后期型号）](https://commons.wikimedia.org/wiki/File:Caterpillar_D9.JPG) |
+| 小松制作所（Komatsu） | [品牌标志](https://commons.wikimedia.org/wiki/File:Komatsu_company_logos.svg) | [小松PC200-10挖掘机实物](https://commons.wikimedia.org/wiki/File:KOMATSU_EXCAVATOR_PC200-10.jpg) |
+| 徐工机械（XCMG） | [品牌标志](https://commons.wikimedia.org/wiki/File:XCMG_logo.svg) | [2019年基辅徐工XCA 60 E汽车起重机实物](https://commons.wikimedia.org/wiki/File:XCMG_XCA_60_E_truck_crane%2C_Kyiv%2C_2019_01.jpg) |
+| 国际收割机公司（International Harvester） | [品牌标志](https://commons.wikimedia.org/wiki/File:International_Harvester_logo.png) | [McCormick International Farmall拖拉机实物](https://commons.wikimedia.org/wiki/File:McCormick_International_Farmall_tractor.jpg) |
+| 电装（DENSO） | [品牌标志](https://commons.wikimedia.org/wiki/File:Denso_logo.svg) | [电装刈谷总部2013年实景](https://commons.wikimedia.org/wiki/File:DENSO_Kariya_Headquarter_Building_2013-08A.JPG) |
+| 博格华纳（BorgWarner） | [品牌标志](https://commons.wikimedia.org/wiki/File:BorgWarner_Logo_Dark_Blue_%281%29.svg) | [2018匈牙利Oroszlány的BorgWarner工厂实景](https://commons.wikimedia.org/wiki/File:BorgWarner_Hungary_Kft.%2C_Mindszenti_utca%2C_2018_Oroszl%C3%A1ny.jpg) |
+| 美国汽车公司（American Motors / AMC） | [品牌标志](https://commons.wikimedia.org/wiki/File:American_Motors_logo_horizontal.svg) | [1957 Rambler Custom Cross-Country旅行车实物](https://commons.wikimedia.org/wiki/File:1957_Rambler_Custom_Cross-Country_wagon_AnnMD-l.jpg) |
+| 休斯飞机公司（Hughes Aircraft） | [品牌标志](https://commons.wikimedia.org/wiki/File:Hughes_Aircraft_Company_Logo.png) | [Hughes H-1 Racer民用历史飞机实物](https://commons.wikimedia.org/wiki/File:Hughes_H-1_Racer_R258Y.jpg) |
+| LG化学（LG Chem） | [品牌标志](https://commons.wikimedia.org/wiki/File:LG_Chem_logo_%28english%29.svg) | [1963–1978 Lucky Chem历史品牌档案（标志资料，不是产品实拍）](https://commons.wikimedia.org/wiki/File:Lucky_Chem_Logo_1963-1978.jpg) |
+| 乐天集团（LOTTE，非Rakuten） | [品牌标志](https://commons.wikimedia.org/wiki/File:Lotte_Logo_%282017%29.svg) | [韩国乐天百货本店实景](https://commons.wikimedia.org/wiki/File:Lotte_Department_Main_Store.JPG) |
+| TCL产业与TCL科技 | [品牌标志](https://commons.wikimedia.org/wiki/File:Logo_of_the_TCL_Corporation.svg) | [2023年TCL电视陈列实物（非首发广告）](https://commons.wikimedia.org/wiki/File:TCL_TVs_%282023-06-22%29.jpg) |
+| 缅甸石油公司（Burmah Oil / Burmah Castrol，历史） | [品牌标志](https://commons.wikimedia.org/wiki/File:Burmah_oil_brand_logo.svg) | [缅甸仁安羌油井历史档案（地域图，不表示所有井均归Burmah）](https://commons.wikimedia.org/wiki/File:Yenangyaung_oil_wells.jpg) |
+
+### 第十二批逐产品实物与档案图片
+
+- 卡特彼勒（Caterpillar） · 液压挖掘机与装载机：[CAT 320C液压挖掘机实物](https://commons.wikimedia.org/wiki/File:Caterpillar_320C_Excavator.jpg)（作者和许可见文件页）
+- 卡特彼勒（Caterpillar） · 超大型矿山运输卡车：[CAT 797矿山运输车实物](https://commons.wikimedia.org/wiki/File:Caterpillar_797_Mining_Truck_%2814745198060%29.jpg)（作者和许可见文件页）
+- 小松制作所（Komatsu） · FrontRunner矿车自动运输：[小松930E系列矿车实物（照片不证明安装AHS）](https://commons.wikimedia.org/wiki/File:KOMATSU_930E-2.JPG)（作者和许可见文件页）
+- 徐工机械（XCMG） · 液压挖掘机与铲运机械：[徐工XE60DA挖掘机实物](https://commons.wikimedia.org/wiki/File:XCMG_XE60DA_Excavator_20220228.jpg)（作者和许可见文件页）
+- 国际收割机公司（International Harvester） · Axial-Flow轴流联合收割机：[International 1460联合收割机实物](https://commons.wikimedia.org/wiki/File:IHC_International_1460_combine_harvester.jpg)（作者和许可见文件页）
+- 国际收割机公司（International Harvester） · International商用卡车：[International Harvester历史卡车实物](https://commons.wikimedia.org/wiki/File:International_Harvester_truck.jpg)（作者和许可见文件页）
+- 国际收割机公司（International Harvester） · Scout多用途越野车：[International Harvester Scout历史实物](https://commons.wikimedia.org/wiki/File:International_Harvester_Scout.jpg)（作者和许可见文件页）
+- 电装（DENSO） · QR码：从工厂识别到公共技术：[一个QR码编码实物示例（非1994首个样本）](https://commons.wikimedia.org/wiki/File:QR_Droid_2663.png)（作者和许可见文件页）
+- 博格华纳（BorgWarner） · 涡轮增压器：[涡轮增压器结构示例（非特定BorgWarner型号）](https://commons.wikimedia.org/wiki/File:Turbo.png)（作者和许可见文件页）
+- 博格华纳（BorgWarner） · 湿式双离合传动系统：[大众DSG变速箱实物，展示系统应用而非特定供应商部件](https://commons.wikimedia.org/wiki/File:VW_DSG_transmission_DTMB.jpg)（作者和许可见文件页）
+- 美国汽车公司（American Motors / AMC） · Gremlin小型车：[1971年Gremlin车型实物细节](https://commons.wikimedia.org/wiki/File:1971_AMI_Rambler_Gremlin_AnnMD_fendL.jpg)（作者和许可见文件页）
+- 美国汽车公司（American Motors / AMC） · Pacer大玻璃紧凑车：[AMC Pacer实物](https://commons.wikimedia.org/wiki/File:AMC_Pacer_%286659105841%29.jpg)（作者和许可见文件页）
+- 美国汽车公司（American Motors / AMC） · AMC Eagle四驱家用车：[1982年AMC Eagle实物](https://commons.wikimedia.org/wiki/File:1982_AMC_Eagle.jpg)（作者和许可见文件页）
+- 美国汽车公司（American Motors / AMC） · Jeep Cherokee XJ与SUV：[Jeep Cherokee XJ后期实物（非1984首发车）](https://commons.wikimedia.org/wiki/File:Jeep-Cherokee-XJ.jpg)（作者和许可见文件页）
+- 休斯飞机公司（Hughes Aircraft） · Syncom同步轨道通信卫星：[NASA Syncom历史通信卫星档案](https://commons.wikimedia.org/wiki/File:Syncom%2C_the_First_Geosynchronous_Satellite_-_GPN-2002-000123.jpg)（作者和许可见文件页）
+- 休斯飞机公司（Hughes Aircraft） · Surveyor月球软着陆探测：[NASA Surveyor任务模型，非月球实物照片](https://commons.wikimedia.org/wiki/File:Surveyor-Model_2_%28NASA%29.jpg)（作者和许可见文件页）
+- LG化学（LG Chem） · 锂离子电池与LG Energy Solution：[LG Energy Solution分拆后视觉身份（非电池实拍）](https://commons.wikimedia.org/wiki/File:LG_Energy_Solution_logo_EN.svg)（作者和许可见文件页）
+- 乐天集团（LOTTE，非Rakuten） · Lotte酒店与度假设施：[Lotte Hotel World营业设施实景](https://commons.wikimedia.org/wiki/File:Lotte_Hotel_World.jpg)（作者和许可见文件页）
+- 乐天集团（LOTTE，非Rakuten） · Lotte World与综合体验地产：[首尔Lotte World设施实景](https://commons.wikimedia.org/wiki/File:Lotte_World_in_Seoul.jpg)（作者和许可见文件页）
+- TCL产业与TCL科技 · Alcatel移动终端（历史合作）：[TCL后期翻盖手机实物（非2004 Alcatel产品）](https://commons.wikimedia.org/wiki/File:TCL_Flip_phone_with_Android_Open_Source_Project_11.jpg)（作者和许可见文件页）
+- 缅甸石油公司（Burmah Oil / Burmah Castrol，历史） · Castrol汽车与工业润滑油：[Castrol后期品牌标志（非1966产品包装）](https://commons.wikimedia.org/wiki/File:Castrol_logo_2023.svg)（作者和许可见文件页）
+- 缅甸石油公司（Burmah Oil / Burmah Castrol，历史） · 危机、资本处置与Burmah Castrol重组（业务失败）：[英国Stanlow历史Burmah-Castrol相关炼制设施，非1886缅甸油井](https://commons.wikimedia.org/wiki/File:Burmah-Castrol_Refinery%2C_Stanlow_-_geograph.org.uk_-_489394.jpg)（作者和许可见文件页）
+- 卡特彼勒（Caterpillar） · 履带拖拉机与D系列推土机：[Caterpillar D9履带推土机实物（后期型号）](https://commons.wikimedia.org/wiki/File:Caterpillar_D9.JPG)（作者及许可见文件页）
+- 小松制作所（Komatsu） · 液压挖掘机PC系列：[小松PC200-10挖掘机实物](https://commons.wikimedia.org/wiki/File:KOMATSU_EXCAVATOR_PC200-10.jpg)（作者及许可见文件页）
+- 徐工机械（XCMG） · QY汽车起重机与全地面起重机：[2019年基辅徐工XCA 60 E汽车起重机实物](https://commons.wikimedia.org/wiki/File:XCMG_XCA_60_E_truck_crane%2C_Kyiv%2C_2019_01.jpg)（作者及许可见文件页）
+- 国际收割机公司（International Harvester） · Farmall通用行作拖拉机：[McCormick International Farmall拖拉机实物](https://commons.wikimedia.org/wiki/File:McCormick_International_Farmall_tractor.jpg)（作者及许可见文件页）
+- 美国汽车公司（American Motors / AMC） · Rambler紧凑车：[1957 Rambler Custom Cross-Country旅行车实物](https://commons.wikimedia.org/wiki/File:1957_Rambler_Custom_Cross-Country_wagon_AnnMD-l.jpg)（作者及许可见文件页）
+- 休斯飞机公司（Hughes Aircraft） · H-1民用飞行试验：[Hughes H-1 Racer民用历史飞机实物](https://commons.wikimedia.org/wiki/File:Hughes_H-1_Racer_R258Y.jpg)（作者及许可见文件页）
+- LG化学（LG Chem） · Lucky Cream与消费化学品（历史）：[1963–1978 Lucky Chem历史品牌档案（标志资料，不是产品实拍）](https://commons.wikimedia.org/wiki/File:Lucky_Chem_Logo_1963-1978.jpg)（作者及许可见文件页）
+- 乐天集团（LOTTE，非Rakuten） · 百货、超市与购物中心：[韩国乐天百货本店实景](https://commons.wikimedia.org/wiki/File:Lotte_Department_Main_Store.JPG)（作者及许可见文件页）
+- TCL产业与TCL科技 · TCL电视全球化：[2023年TCL电视陈列实物（非首发广告）](https://commons.wikimedia.org/wiki/File:TCL_TVs_%282023-06-22%29.jpg)（作者及许可见文件页）
+- 缅甸石油公司（Burmah Oil / Burmah Castrol，历史） · 仁安羌石油开采与油田经营：[缅甸仁安羌油井历史档案（地域图，不表示所有井均归Burmah）](https://commons.wikimedia.org/wiki/File:Yenangyaung_oil_wells.jpg)（作者及许可见文件页）
+
+### 官方产品图片资料入口（LG化学）
+
+- [2026 LG Chem官方资料：ABS颗粒、应用图片](https://www.lgchem.com/upload/file/introduce/2026_Introduction_of_LGChem_EN%5B2%5D.pdf#page=27)
+- [2026 LG Chem官方资料：电池材料实物图片](https://www.lgchem.com/upload/file/introduce/2026_Introduction_of_LGChem_EN%5B2%5D.pdf#page=33)
+- [2020 LG Chem官方资料：正极粉末及分拆前电芯图片](https://www.lgchem.com/upload/file/introduce/2020_IntroductionofLGChem_ENG%5B11%5D.pdf#page=35)
+
+官方PDF仅提供原始页面入口，未将品牌标志误称实物图片。

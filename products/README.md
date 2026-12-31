@@ -1,16 +1,16 @@
-# 重量级产品成长史 · 187 家公司 / 857 项产品与业务
+# 重量级产品成长史 · 199 家公司 / 922 项产品与业务
 
 [全书目录](../README.md) · [企业文化与员工发展](../culture/README.md) · [公司图鉴](../companies/README.md) · [生态位全景](../atlas/README.md)
 
-**从案例提炼方法：** [六种商业思维模型、187家公司对应表和SMART工作表](../frameworks/README.md)，以真实案例检验适用条件及反例。
+**从案例提炼方法：** [六种商业思维模型、199家公司对应表和SMART工作表](../frameworks/README.md)，以真实案例检验适用条件及反例。
 
 **跨企业对照：** [5篇专题、19张图解与真实数据](../comparisons/README.md)，对比云计算、AI、芯片、零售及成败路径。
 
-**资料核对截止：2026-12-30（北京时间）。** 原案例延续到最近有可靠公开证据的产品或经营节点；上市、预览、正式商用、交付、财务结果及未来计划分别标注。公司未公开的产品级营收、利润、市场份额不拿集团数据冒充。个别历史品牌无连续数据，明确记录可核实的最后节点与局限。
+**资料核对截止：2026-12-31（北京时间）。** 原案例延续到最近有可靠公开证据的产品或经营节点；上市、预览、正式商用、交付、财务结果及未来计划分别标注。公司未公开的产品级营收、利润、市场份额不拿集团数据冒充。个别历史品牌无连续数据，明确记录可核实的最后节点与局限。
 
-[610项产品决策与成长图及10张专题图](../product-visuals/README.md)：覆盖187家公司，按真实需求、旧方案、新选择、扩张节点、数据与竞争边界阅读。原有335项及十一批新纳入522项产品（原美国运通四项亦深化）的史实、图片和资料保留。
+[675项产品决策与成长图及10张专题图](../product-visuals/README.md)：覆盖199家公司，按真实需求、旧方案、新选择、扩张节点、数据与竞争边界阅读。原有335项及十二批新纳入587项产品（原美国运通四项亦深化）的史实、图片和资料保留。
 
-**857 项各自独立展开**：背景与选择、成长故事、关键数据、竞争对手与验证、产品或服务视觉资料及出处。原有公司时间线继续保留；历史档案照片和原创机制图并列，逐产品入口直接跳至对应章节。历史业务、研究成果、失败项目和不同渠道按实际口径标明。图片为有出处的外链，少数难以取得合适照片的案例采用原创机制示意图；外部页面和图库可能变更。
+**922 项各自独立展开**：背景与选择、成长故事、关键数据、竞争对手与验证、产品或服务视觉资料及出处。原有公司时间线继续保留；历史档案照片和原创机制图并列，逐产品入口直接跳至对应章节。历史业务、研究成果、失败项目和不同渠道按实际口径标明。图片为有出处的外链，少数难以取得合适照片的案例采用原创机制示意图；外部页面和图库可能变更。
 
 每篇沿着真实需求、首版产品、产品化与扩张、规模证据和所遇限制展开；SMART（具体、可衡量、可实现、相关、有时限）是读者的复盘及试点验收框架，不是历史企业内部 KPI 的推定。
 
@@ -203,3 +203,15 @@
 | [美国国际集团（AIG）](../cases/185-aig.md#重量级产品成长史) | [5 项逐项详解](185-aig.md) | 为什么懂风险的全球保险集团自己也曾陷入风险？ | 2026Q3一般保险净签单保费约67亿美元（+7%），承保收入5.64亿美元，综合成本率91.3%，净利润8.44亿美元（不同指标口径）。 | [核对资料](https://www.sec.gov/Archives/edgar/data/5272/000000527226000101/q32026earningsrelease.htm) |
 | [三一重工（SANY）](../cases/186-sany.md#重量级产品成长史) | [5 项逐项详解](186-sany.md) | 工程现场最难复制的是机器，还是机器背后的交付和服务？ | 2026前三季度营收781.09737亿元（+18.81%），归母净利80.04428亿元（+12.22%），同比为报告调整后口径；第三季度营收248.04亿元。 | [核对资料](https://static.cninfo.com.cn/finalpage/2026-10-30/1225639954.PDF#page=1) |
 | [米其林（Michelin）](../cases/187-michelin.md#重量级产品成长史) | [6 项逐项详解](187-michelin.md) | 轮胎公司为什么认真做餐厅指南，后来又怎样用技术做成轮胎巨头？ | 2026年前三季度销售额约192亿欧元，轮胎销量-0.8%；Q3恒定汇率销售+2.2%。历史品牌收入已整合。 | [核对资料](https://www.michelin.com/en/publications/group/financial-information-at-september-30-2026) |
+| [卡特彼勒（Caterpillar）](../cases/188-caterpillar.md#重量级产品成长史) | [5 项逐项详解](188-caterpillar.md) | 一台会陷进泥里的机器如何变成全球工程基础设施？ | 2026Q3销售及收入207亿美元，同比+17%；营业利润率20.4%（上年17.3%），经营现金流44亿美元；不是推土机单品数据。 | [核对资料](https://www.caterpillar.com/en/news/corporate-press-releases/h/3q26-results-caterpillar-inc.html) |
+| [小松制作所（Komatsu）](../cases/189-komatsu.md#重量级产品成长史) | [5 项逐项详解](189-komatsu.md) | 一家地方维修工厂如何挑战全球巨型装备企业？ | FY2026上半年（2026年4–9月）收入2.1586万亿日元，同比+14.1%；营业利润率13.3%（-1.3百分点），净利润1919亿日元。 | [核对资料](https://www.komatsu.jp/en/-/media/home/ir/library/results/2026/en_fy262qpresentation.pdf#page=9) |
+| [徐工机械（XCMG）](../cases/190-xcmg.md#重量级产品成长史) | [5 项逐项详解](190-xcmg.md) | 从修造工厂到大型工程成套装备，如何穿越国内建设周期？ | 2026前三季上市公司收入868.88亿元（同比+11.17%），扣非归母净利润53.20亿元（-11.37%），经营现金流43.58亿元（-23.42%）。 | [核对资料](https://static.cninfo.com.cn/finalpage/2026-10-30/1225640520.PDF#page=2) |
+| [国际收割机公司（International Harvester）](../cases/191-international-harvester.md#重量级产品成长史) | [5 项逐项详解](191-international-harvester.md) | 农业机械霸主为什么最后被拆成卡车、农机和汽车品牌？ | 截至2026，原IH不单独披露现代合并业绩。Case IH与International商用车是不同企业；大众集团Scout Motors品牌复兴也不等于原IH复业。 | [核对资料](https://traton.com/en/company/brands-and-services/international.html) |
+| [电装（DENSO）](../cases/192-denso.md#重量级产品成长史) | [6 项逐项详解](192-denso.md) | 丰田分出的零部件业务如何成长为独立的全球汽车技术供应商？ | FY2027上半年（截至2026-09-30）销售3.8435万亿日元（+7.0%）；归母利润1198亿日元（-8.8%）。 | [核对资料](https://www.denso.com/global/en/newsroom/news/2026/20261029-g01/) |
+| [博格华纳（BorgWarner）](../cases/193-borgwarner.md#重量级产品成长史) | [6 项逐项详解](193-borgwarner.md) | 汽车供应商怎样在燃油车仍赚钱时主动布局电动化？ | 2026Q3净销售34.87亿美元（-2.9%，有机-3.1%）；调整后营业利润率10.9%（+0.2百分点）。 | [核对资料](https://www.borgwarner.com/docs/default-source/press-release-downloads/q3-2026-earnings.pdf#page=2) |
+| [美国汽车公司（American Motors / AMC）](../cases/194-amc.md#重量级产品成长史) | [5 项逐项详解](194-amc.md) | 一家无法在规模上挑战通用、福特、克莱斯勒的车企怎样找到自己的市场？ | 截至2026 AMC已无独立报告集团；1987 Chrysler并购，Jeep现属于Stellantis，不把继承品牌当原公司现代营收。 | [核对资料](https://www.media.stellantis.com/em-en/jeep/press/jeep-history) |
+| [休斯飞机公司（Hughes Aircraft）](../cases/195-hughes.md#重量级产品成长史) | [5 项逐项详解](195-hughes.md) | 从飞行工程到全球通信卫星，技术组织为何最终分成不同企业？ | 2000 Boeing完成收购Hughes Space and Communications；2001部门庆祝第200颗商业通信卫星发射。2026原Hughes Aircraft不独立经营，不混计Boeing与RTX。 | [核对资料](https://boeing.mediaroom.com/2000-10-06-Boeing-Concludes-Acquisition-of-Hughes-Space-and-Communications-Businesses) |
+| [LG化学（LG Chem）](../cases/196-lg-chem.md#重量级产品成长史) | [6 项逐项详解](196-lg-chem.md) | 从一罐面霜到现代电池及材料，化学企业怎样升级单位产品价值？ | LG Chem 2026Q3合并收入15.4960万亿韩元，营业利润5612亿韩元；其中包括受控制子公司合并范围，不能再加LGES总收入。 | [核对资料](https://www.lgchem.com/upload/file/audit-report/LG_Chem_FY2026_3Q_K-IFRS_Eng_Consolidated_Audit_report.pdf#page=7) |
+| [乐天集团（LOTTE，非Rakuten）](../cases/197-lotte.md#重量级产品成长史) | [6 项逐项详解](197-lotte.md) | 一块口香糖为什么能成长成零售、地产和化工集团？ | 韩国Lotte Shopping 2026Q3收入约3.65万亿韩元（+7.1%），营业利润1756亿韩元（+34.5%），净利润1424亿韩元；非全集团合计。 | [核对资料](https://en.yna.co.kr/view/AEN20261106001851320?section=k-biz%2Fcorporate) |
+| [TCL产业与TCL科技](../cases/198-tcl.md#重量级产品成长史) | [6 项逐项详解](198-tcl.md) | 电视公司为什么会选择投入巨资制造屏幕？ | TCL科技2026年前三季收入1387.00亿元（+2.03%）、扣非归母净利41.52亿元（+70.96%）；TCL电子同期电视业务收入520.3亿港元（+16.7%），两者口径不同。 | [核对资料](https://disc.static.szse.cn/download/disc/disk03/finalpage/2026-10-31/d677c25d-c029-4bb1-9469-d21d304c5d31.PDF#page=5) |
+| [缅甸石油公司（Burmah Oil / Burmah Castrol，历史）](../cases/199-burmah-oil.md#重量级产品成长史) | [5 项逐项详解](199-burmah-oil.md) | 殖民时期油田企业如何通过股权与消费品牌扩张，又为何在危机中丧失核心资产？ | 2026-11-02 Stonepeak完成从BP购买Castrol 65%股权，BP保留35%；原Burmah Oil并不存在为独立上市报告公司，交易非原企业当期收入。 | [核对资料](https://www.castrol.com/en_us/united-states/home/about-castrol/newsroom/stonepeak-acquisition.html) |

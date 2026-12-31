@@ -6,7 +6,7 @@
 
 ![从蒸汽动力到AI的六个历史阶段](../images/industrial-timeline.svg)
 
-本页按案例起点组织全部 **187** 家已写企业（十一批共132家新增、522个新增产品或业务故事），时间段用于导航，不代表每家公司只属于该时代。工业革命以来的企业没有统一、可穷尽的名单；下方另外列出拟建设主题。历史上存在特许经营、殖民剥削或垄断等情况，应结合制度、劳工、环境及竞争责任分析，而非只讲成功。
+本页按案例起点组织全部 **199** 家已写企业（十二批共144家新增、587个新增产品或业务故事），时间段用于导航，不代表每家公司只属于该时代。工业革命以来的企业没有统一、可穷尽的名单；下方另外列出拟建设主题。历史上存在特许经营、殖民剥削或垄断等情况，应结合制度、劳工、环境及竞争责任分析，而非只讲成功。
 
 ## 先读12家新增企业：从工业底座到计算与汽车
 
@@ -211,7 +211,26 @@
 | [现代摩比斯（Hyundai Mobis） · 1977](../cases/184-hyundai-mobis.md) | 车厂为什么把大量看不见的部件交给模块化供应商？ | [5项](../products/184-hyundai-mobis.md) | 2026Q3销售15.72万亿韩元、营业利润9141亿韩元（同比+17.2%），模块/核心件收入约12.3万亿韩元（+5.1%）；不是整车集团收入。 |
 | [三一重工（SANY） · 1994](../cases/186-sany.md) | 工程现场最难复制的是机器，还是机器背后的交付和服务？ | [5项](../products/186-sany.md) | 2026前三季度营收781.09737亿元（+18.81%），归母净利80.04428亿元（+12.22%），同比为报告调整后口径；第三季度营收248.04亿元。 |
 
-## 全部187家：按创立时代浏览
+## 第十二批12家：工程机械、汽车产业链、卫星、显示与化工
+
+[工程设备全周期](../visuals/construction-equipment-life.svg) · [汽车供应链](../visuals/denso-borgwarner-value-chain.svg) · [历史整车品牌产权](../visuals/ih-amc-ownership.svg) · [休斯卫星谱系](../visuals/hughes-satellite-ownership.svg) · [TCL与LG化学业务边界](../visuals/display-battery-boundary.svg) · [徐工员工培养](../visuals/xcmg-employee-development.svg)
+
+| 企业与成立起点 | 商业问题 | 详细产品故事 | 最近核实节点 |
+| --- | --- | --- | --- |
+| [缅甸石油公司（Burmah Oil / Burmah Castrol，历史） · 1886](../cases/199-burmah-oil.md) | 殖民时期油田企业如何通过股权与消费品牌扩张，又为何在危机中丧失核心资产？ | [5项](../products/199-burmah-oil.md) | 2026-11-02 Stonepeak完成从BP购买Castrol 65%股权，BP保留35%；原Burmah Oil并不存在为独立上市报告公司，交易非原企业当期收入。 |
+| [国际收割机公司（International Harvester） · 1902](../cases/191-international-harvester.md) | 农业机械霸主为什么最后被拆成卡车、农机和汽车品牌？ | [5项](../products/191-international-harvester.md) | 截至2026，原IH不单独披露现代合并业绩。Case IH与International商用车是不同企业；大众集团Scout Motors品牌复兴也不等于原IH复业。 |
+| [小松制作所（Komatsu） · 1921](../cases/189-komatsu.md) | 一家地方维修工厂如何挑战全球巨型装备企业？ | [5项](../products/189-komatsu.md) | FY2026上半年（2026年4–9月）收入2.1586万亿日元，同比+14.1%；营业利润率13.3%（-1.3百分点），净利润1919亿日元。 |
+| [卡特彼勒（Caterpillar） · 1925](../cases/188-caterpillar.md) | 一台会陷进泥里的机器如何变成全球工程基础设施？ | [5项](../products/188-caterpillar.md) | 2026Q3销售及收入207亿美元，同比+17%；营业利润率20.4%（上年17.3%），经营现金流44亿美元；不是推土机单品数据。 |
+| [博格华纳（BorgWarner） · 1928](../cases/193-borgwarner.md) | 汽车供应商怎样在燃油车仍赚钱时主动布局电动化？ | [6项](../products/193-borgwarner.md) | 2026Q3净销售34.87亿美元（-2.9%，有机-3.1%）；调整后营业利润率10.9%（+0.2百分点）。 |
+| [休斯飞机公司（Hughes Aircraft） · 1932](../cases/195-hughes.md) | 从飞行工程到全球通信卫星，技术组织为何最终分成不同企业？ | [5项](../products/195-hughes.md) | 2000 Boeing完成收购Hughes Space and Communications；2001部门庆祝第200颗商业通信卫星发射。2026原Hughes Aircraft不独立经营，不混计Boeing与RTX。 |
+| [徐工机械（XCMG） · 1943](../cases/190-xcmg.md) | 从修造工厂到大型工程成套装备，如何穿越国内建设周期？ | [5项](../products/190-xcmg.md) | 2026前三季上市公司收入868.88亿元（同比+11.17%），扣非归母净利润53.20亿元（-11.37%），经营现金流43.58亿元（-23.42%）。 |
+| [LG化学（LG Chem） · 1947](../cases/196-lg-chem.md) | 从一罐面霜到现代电池及材料，化学企业怎样升级单位产品价值？ | [6项](../products/196-lg-chem.md) | LG Chem 2026Q3合并收入15.4960万亿韩元，营业利润5612亿韩元；其中包括受控制子公司合并范围，不能再加LGES总收入。 |
+| [乐天集团（LOTTE，非Rakuten） · 1948](../cases/197-lotte.md) | 一块口香糖为什么能成长成零售、地产和化工集团？ | [6项](../products/197-lotte.md) | 韩国Lotte Shopping 2026Q3收入约3.65万亿韩元（+7.1%），营业利润1756亿韩元（+34.5%），净利润1424亿韩元；非全集团合计。 |
+| [电装（DENSO） · 1949](../cases/192-denso.md) | 丰田分出的零部件业务如何成长为独立的全球汽车技术供应商？ | [6项](../products/192-denso.md) | FY2027上半年（截至2026-09-30）销售3.8435万亿日元（+7.0%）；归母利润1198亿日元（-8.8%）。 |
+| [美国汽车公司（American Motors / AMC） · 1954](../cases/194-amc.md) | 一家无法在规模上挑战通用、福特、克莱斯勒的车企怎样找到自己的市场？ | [5项](../products/194-amc.md) | 截至2026 AMC已无独立报告集团；1987 Chrysler并购，Jeep现属于Stellantis，不把继承品牌当原公司现代营收。 |
+| [TCL产业与TCL科技 · 1981](../cases/198-tcl.md) | 电视公司为什么会选择投入巨资制造屏幕？ | [6项](../products/198-tcl.md) | TCL科技2026年前三季收入1387.00亿元（+2.03%）、扣非归母净利41.52亿元（+70.96%）；TCL电子同期电视业务收入520.3亿港元（+16.7%），两者口径不同。 |
+
+## 全部199家：按创立时代浏览
 
 ### 1750–1849 · 蒸汽、机械化与早期工业（20 家）
 
@@ -238,7 +257,7 @@
 - 1846 · [宾夕法尼亚铁路 Pennsylvania Railroad](../cases/63-pennsylvania-railroad.md) — 货运铁路、客运与车站工程
 - 1847 · [西门子 Siemens](../cases/62-siemens.md) — 电气工程、工业自动化与轨道交通
 
-### 1850–1913 · 钢铁、石油、电气与量产（46 家）
+### 1850–1913 · 钢铁、石油、电气与量产（48 家）
 
 关键产业：铁路、重工业、电力通信、城市与汽车。
 
@@ -262,6 +281,7 @@
 - 1884 · [国民收银机公司（NCR）](../cases/162-ncr.md) — 收银机、交易计算、ATM及零售软件
 - 1886 · [博世（Robert Bosch）](../cases/101-bosch.md) — 汽车零部件、传感与工业技术
 - 1886 · [梅赛德斯-奔驰集团](../cases/105-mercedes-benz.md) — 豪华乘用车、轻型商用车与金融服务
+- 1886 · [缅甸石油公司（Burmah Oil / Burmah Castrol，历史）](../cases/199-burmah-oil.md) — 历史石油开采、炼制与销售、能源投资及润滑油
 - 1886 · [西尔斯（Sears, Roebuck & Co.）](../cases/144-sears.md) — 目录零售与百货
 - 1886 · [西屋电气（历史与核电后继）](../cases/69-westinghouse.md) — 交流电气与民用核能
 - 1888 · [伊士曼柯达（Kodak）](../cases/72-kodak.md) — 影像、胶片与印刷
@@ -277,6 +297,7 @@
 - 1901 · [卡内基钢铁 / 美国钢铁 U.S. Steel](../cases/64-us-steel.md) — 钢铁制造、板材与一体化工厂
 - 1901 · [日本制铁（Nippon Steel）](../cases/154-nippon-steel.md) — 钢铁、材料、工程及系统解决方案
 - 1902 · [3M（明尼苏达矿业制造公司）](../cases/88-3m.md) — 工业材料、胶粘与办公用品
+- 1902 · [国际收割机公司（International Harvester）](../cases/191-international-harvester.md) — 历史收获机械、拖拉机、商用车与Scout
 - 1903 · [福特汽车 Ford](../cases/59-ford.md) — 汽车生产、皮卡与车队服务
 - 1904 · [马士基（A.P. Moller–Maersk）](../cases/84-maersk.md) — 集装箱航运、码头与供应链物流
 - 1906 · [施乐（Xerox）](../cases/98-xerox.md) — 办公复印、数字交互与文档服务
@@ -289,7 +310,7 @@
 - 1910 · [日立制作所（Hitachi）](../cases/90-hitachi.md) — 电机、城市基础设施与数字工业
 - 1911 · [国际商业机器 IBM](../cases/66-ibm.md) — 数据处理、计算平台与混合云
 
-### 1914–1945 · 规模制造与组织革命（25 家）
+### 1914–1945 · 规模制造与组织革命（30 家）
 
 关键产业：企业管理、汽车、通信、材料与消费品牌。
 
@@ -301,9 +322,12 @@
 - 1919 · [美国无线电公司（RCA）](../cases/161-rca.md) — 无线电、广播、电视及信息电子
 - 1920 · [ITT（International Telephone & Telegraph）](../cases/167-itt.md) — 历史通信和多元化集团；现代工业泵、摩擦材料、连接器
 - 1921 · [Gucci 古驰](../cases/31-gucci.md) — 高端皮具、鞋履与时装
+- 1921 · [小松制作所（Komatsu）](../cases/189-komatsu.md) — 工程矿山装备、工业机械与数字施工
 - 1923 · [The Walt Disney Company 迪士尼](../cases/16-disney.md) — 影视内容、乐园与授权
 - 1925 · [克莱斯勒（Chrysler）](../cases/160-chrysler.md) — 汽车、家庭乘用车与品牌重组
+- 1925 · [卡特彼勒（Caterpillar）](../cases/188-caterpillar.md) — 工程机械、矿山设备、发动机与能源系统
 - 1926 · [帝国化学工业（ICI）](../cases/178-ici.md) — 历史大宗化工、丙烯酸材料、聚乙烯、纤维及涂料
+- 1928 · [博格华纳（BorgWarner）](../cases/193-borgwarner.md) — 增压、传动系统、电驱与功率电子
 - 1928 · [摩托罗拉历史谱系（Motorola Solutions）](../cases/112-motorola.md) — 历史移动终端、专业双向无线、公共安全通信
 - 1929 · [联合技术公司（UTC／RTX谱系）](../cases/166-united-technologies.md) — 民航发动机、电梯、暖通、航空系统
 - 1930 · [德州仪器（Texas Instruments）](../cases/95-texas-instruments.md) — 模拟芯片、嵌入式处理与计算器
@@ -311,6 +335,7 @@
 - 1931 · [Porsche 保时捷](../cases/26-porsche.md) — 跑车、高端 SUV 与电动车
 - 1931 · [普利司通（Bridgestone）](../cases/181-bridgestone.md) — 乘用车胎、商用胎、矿山工程胎与服务
 - 1932 · [LEGO 乐高](../cases/09-lego.md) — 积木玩具与主题娱乐
+- 1932 · [休斯飞机公司（Hughes Aircraft）](../cases/195-hughes.md) — 历史航空工程、民用卫星通信与航天系统
 - 1935 · [富士通（Fujitsu）](../cases/169-fujitsu.md) — 通信、计算机、超级计算、企业及数字服务
 - 1937 · [丰田汽车 Toyota](../cases/67-toyota.md) — 汽车、生产系统与混合动力
 - 1937 · [佳能（Canon）](../cases/99-canon.md) — 照相机、办公影像与精密光学
@@ -318,19 +343,24 @@
 - 1938 · [华润集团（China Resources）](../cases/149-china-resources.md) — 综合控股与消费、能源、城市服务
 - 1939 · [惠普（HP原公司及HP Inc.）](../cases/97-hp.md) — 电子测量、个人电脑与打印
 - 1940 · [McDonald's 麦当劳](../cases/12-mcdonalds.md) — 快餐与加盟经营
+- 1943 · [徐工机械（XCMG）](../cases/190-xcmg.md) — 起重机械、挖掘铲运、混凝土、道路与矿山机械
 
-### 1946–1979 · 战后消费、电子与计算机（37 家）
+### 1946–1979 · 战后消费、电子与计算机（41 家）
 
 关键产业：供应链、家电、航空、电视、半导体与计算。
 
 - 1946 · [Dior 迪奥](../cases/30-dior.md) — 高级时装、美妆与皮具
 - 1946 · [Sony 索尼](../cases/38-sony.md) — 电子产品、游戏与娱乐
+- 1947 · [LG化学（LG Chem）](../cases/196-lg-chem.md) — 石化、工程塑料、先进材料、生命科学与控股电池业务
 - 1947 · [三井物产（Mitsui & Co.）](../cases/142-mitsui.md) — 综合商社与产业投资
 - 1947 · [三洋电机（SANYO）](../cases/170-sanyo.md) — 家电、充电电池、太阳能；现属松下历史谱系
+- 1948 · [乐天集团（LOTTE，非Rakuten）](../cases/197-lotte.md) — 食品、零售、酒店、主题设施及石化
 - 1948 · [本田技研工业（Honda）](../cases/107-honda.md) — 发动机、摩托车、汽车与动力产品
+- 1949 · [电装（DENSO）](../cases/192-denso.md) — 汽车热管理、点火喷射、电驱电控、传感与自动识别
 - 1952 · [韩华集团（Hanwha）](../cases/182-hanwha.md) — 工业化学、保险、太阳能、船舶与产业投资
 - 1953 · [SK集团](../cases/183-sk-group.md) — 能源、通信、存储半导体与电池
 - 1953 · [中国一汽（FAW）](../cases/151-faw.md) — 汽车制造与自主及合资品牌
+- 1954 · [美国汽车公司（American Motors / AMC）](../cases/194-amc.md) — 历史紧凑型汽车、个人多用途车、Jeep与四驱
 - 1955 · [Berkshire Hathaway 伯克希尔·哈撒韦](../cases/39-berkshire.md) — 保险、铁路、能源及多元控股
 - 1957 · [仙童半导体（Fairchild Semiconductor）](../cases/96-fairchild.md) — 硅晶体管与平面集成电路
 - 1958 · [LG电子（LG Electronics）](../cases/109-lg-electronics.md) — 家电、显示终端、汽车电子与暖通
@@ -361,11 +391,12 @@
 - 1977 · [甲骨文（Oracle）](../cases/116-oracle.md) — 关系数据库、企业应用、云基础设施
 - 1978 · [宝钢（宝钢股份／中国宝武谱系）](../cases/174-baosteel.md) — 板材、汽车钢、硅钢、低碳钢铁
 
-### 1980–1999 · 全球化与数字入口（34 家）
+### 1980–1999 · 全球化与数字入口（35 家）
 
 关键产业：PC、企业软件、互联网、移动通信。
 
 - 1980 · [MUJI 无印良品](../cases/14-muji.md) — 生活用品、服装与食品
+- 1981 · [TCL产业与TCL科技](../cases/198-tcl.md) — 电视终端、显示面板、通信终端及相关材料业务
 - 1982 · [奥多比（Adobe）](../cases/118-adobe.md) — 创意软件、数字文档、数字体验和生成式AI
 - 1983 · [Costco 好市多](../cases/33-costco.md) — 会员制仓储零售
 - 1984 · [健力宝](../cases/25-jianlibao.md) — 运动饮料与饮品
@@ -436,10 +467,10 @@
 
 | 重点年代 | 待研究的企业或产业谱系（含部分既有公司扩展主题） |
 | --- | --- |
-| 1750–1849 | East India Company工业时代尾声（特许与殖民历史，须区别早期企业）、英国Burmah Oil、John Brown & Company、Robert Stephenson & Co. |
-| 1850–1913 | Burmah Oil、P&O后续（已有）、American Tobacco、British American Tobacco（仅历史与监管，不宣传烟草）、南满铁路（殖民历史须独立审慎处理） |
-| 1914–1945 | American Motors、Hughes、International Harvester、Caterpillar、BorgWarner |
-| 1946–1979 | LG Chem、Lotte、Denso、Komatsu、徐工集团、TCL |
+| 1750–1849 | East India Company工业时代尾声（特许与殖民历史，须区别早期企业）、John Brown & Company、Robert Stephenson & Co. |
+| 1850–1913 | American Tobacco、British American Tobacco（仅历史与监管，不宣传烟草）、南满铁路（殖民历史须独立审慎处理） |
+| 1914–1945 | Allis-Chalmers、Bucyrus、ITT后续（已有）、Northrop Grumman（民用与企业史） |
+| 1946–1979 | Kawasaki Heavy Industries、Daikin、Yaskawa、Fanuc、Kubota、CNH、Magna |
 | 1980–1999 | Alibaba（已写）、Amazon（已写） |
 | 2000–至今 | ARM与ASML后续产品扩展、Microsoft/Azure（已写，后续深化）、DeepMind（已写）、OpenAI（已写） |
 

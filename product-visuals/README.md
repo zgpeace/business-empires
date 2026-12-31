@@ -1,12 +1,12 @@
 # 产品图解阅读室｜从普通人的问题看产品如何长大
 
-[首页](../README.md) · [全部857项产品故事](../products/README.md) · [187家公司机制图](../visuals/README.md)
+[首页](../README.md) · [全部922项产品故事](../products/README.md) · [199家公司机制图](../visuals/README.md)
 
-**从案例提炼方法：** [六种商业思维模型、187家公司对应表和SMART工作表](../frameworks/README.md)，以真实案例检验适用条件及反例。
+**从案例提炼方法：** [六种商业思维模型、199家公司对应表和SMART工作表](../frameworks/README.md)，以真实案例检验适用条件及反例。
 
 **跨企业对照：** [5篇专题、19张图解与真实数据](../comparisons/README.md)，对比云计算、AI、芯片、零售及成败路径。
 
-这一阶段为 **610 项代表产品、业务、失败项目和研究系统** 单独制作决策与演进图，覆盖全部 187 家公司。每张图先问一个具体问题，画出原先的解决方式和新的选择，再以三个关键节点展示扩张过程。原档案中的产品实物、服务或历史照片全部保留；这些新图是原创机制或数据示意，不是历史实物照片、真实界面截图或公司宣传画。
+这一阶段为 **675 项代表产品、业务、失败项目和研究系统** 单独制作决策与演进图，覆盖全部 199 家公司。每张图先问一个具体问题，画出原先的解决方式和新的选择，再以三个关键节点展示扩张过程。原档案中的产品实物、服务或历史照片全部保留；这些新图是原创机制或数据示意，不是历史实物照片、真实界面截图或公司宣传画。
 
 ## 读图示范
 
@@ -26,7 +26,7 @@
 
 [图解 RDS](01-amazon-p07.svg) · [图解 Bedrock](01-amazon-p13.svg) · [图解 CUDA](51-nvidia-p03.svg) · [图解 DGX](51-nvidia-p05.svg) · [图解 MCP](53-anthropic-p06.svg)
 
-## 按产品查找：610张产品决策与成长图
+## 按产品查找：675张产品决策与成长图
 
 | 公司 | 产品或业务 | 先问一个问题 | 读图 | 读完整故事 |
 | --- | --- | --- | --- | --- |
@@ -640,6 +640,71 @@
 | 美国运通 | 旅行支票 | 一位旅客要携带异地资金，但怕现金遗失。 | [图解](40-amex-p01.svg) | [故事](../products/40-amex.md#p01) |
 | 美国运通 | 签账卡 | 旅客消费后不愿随身带钱，商户希望得到付款保证。 | [图解](40-amex-p02.svg) | [故事](../products/40-amex.md#p02) |
 | 美国运通 | Membership Rewards | 持卡用户常用多个支付工具，权益必须真正可以使用。 | [图解](40-amex-p04.svg) | [故事](../products/40-amex.md#p04) |
+| 卡特彼勒（Caterpillar） | 履带拖拉机与D系列推土机 | 松软土地上车轮很容易陷下去，设备不能完成工期。 | [图解](188-caterpillar-p01.svg) | [故事](../products/188-caterpillar.md#p01) |
+| 卡特彼勒（Caterpillar） | 柴油发动机与工业动力 | 土方机长期重负荷，燃料成本和机械寿命决定客户实际利润。 | [图解](188-caterpillar-p02.svg) | [故事](../products/188-caterpillar.md#p02) |
+| 卡特彼勒（Caterpillar） | 液压挖掘机与装载机 | 挖、铲、装多工种要精准控制而不是只靠牵引。 | [图解](188-caterpillar-p03.svg) | [故事](../products/188-caterpillar.md#p03) |
+| 卡特彼勒（Caterpillar） | 超大型矿山运输卡车 | 露天矿产量增加后，小车频繁往返造成拥堵与高单位运输成本。 | [图解](188-caterpillar-p04.svg) | [故事](../products/188-caterpillar.md#p04) |
+| 卡特彼勒（Caterpillar） | MineStar数字矿山及无人运输 | 矿车多、驾驶条件严苛，调度失衡会浪费大量有效工时。 | [图解](188-caterpillar-p05.svg) | [故事](../products/188-caterpillar.md#p05) |
+| 小松制作所（Komatsu） | 拖拉机与推土机 | 道路、工厂和农田要平整，人工和小型轮式设备效率不足。 | [图解](189-komatsu-p01.svg) | [故事](../products/189-komatsu.md#p01) |
+| 小松制作所（Komatsu） | 液压挖掘机PC系列 | 施工者需要既能精细挖沟也能高效装载的设备。 | [图解](189-komatsu-p02.svg) | [故事](../products/189-komatsu.md#p02) |
+| 小松制作所（Komatsu） | FrontRunner矿车自动运输 | 矿卡司机换班、道路条件和调度是矿区产能瓶颈。 | [图解](189-komatsu-p03.svg) | [故事](../products/189-komatsu.md#p03) |
+| 小松制作所（Komatsu） | KOMTRAX远程设备管理 | 客户难以知道分散工地设备的位置、工作小时和维护需求。 | [图解](189-komatsu-p04.svg) | [故事](../products/189-komatsu.md#p04) |
+| 小松制作所（Komatsu） | Smart Construction数字施工 | 工地往往靠纸质测量、人工放样和竣工后复核，返工耗费时间。 | [图解](189-komatsu-p05.svg) | [故事](../products/189-komatsu.md#p05) |
+| 徐工机械（XCMG） | QY汽车起重机与全地面起重机 | 工厂设备安装和施工吊装过去依赖固定吊车，转换地点困难。 | [图解](190-xcmg-p01.svg) | [故事](../products/190-xcmg.md#p01) |
+| 徐工机械（XCMG） | 液压挖掘机与铲运机械 | 单个工地同时需要挖沟、装料和搬运，设备停机耽误下游班组。 | [图解](190-xcmg-p02.svg) | [故事](../products/190-xcmg.md#p02) |
+| 徐工机械（XCMG） | 压路机、摊铺机与道路机械 | 公路施工必须将松散材料均匀铺设并压实，且须符合路面验收。 | [图解](190-xcmg-p03.svg) | [故事](../products/190-xcmg.md#p03) |
+| 徐工机械（XCMG） | 混凝土泵送与Schwing | 高层与大型工地需持续输送混凝土，人工搬运不适用。 | [图解](190-xcmg-p04.svg) | [故事](../products/190-xcmg.md#p04) |
+| 徐工机械（XCMG） | 矿山成套与大型装备 | 矿山机械高利用率要求耐久、维修和跨设备协调，同时投入巨大。 | [图解](190-xcmg-p05.svg) | [故事](../products/190-xcmg.md#p05) |
+| 国际收割机公司（International Harvester） | McCormick收割机与捆扎机 | 收割窗口很短，人手不足意味着成熟作物损失。 | [图解](191-international-harvester-p01.svg) | [故事](../products/191-international-harvester.md#p01) |
+| 国际收割机公司（International Harvester） | Farmall通用行作拖拉机 | 农户原本需要不同机械以完成耕、播、除草和运输。 | [图解](191-international-harvester-p02.svg) | [故事](../products/191-international-harvester.md#p02) |
+| 国际收割机公司（International Harvester） | Axial-Flow轴流联合收割机 | 切割、脱粒和清选过程复杂，在高负荷和不同作物下容易损伤或丢失。 | [图解](191-international-harvester-p03.svg) | [故事](../products/191-international-harvester.md#p03) |
+| 国际收割机公司（International Harvester） | International商用卡车 | 城市和农场越来越依赖公路运输，既有农具品牌客户需要运输能力。 | [图解](191-international-harvester-p04.svg) | [故事](../products/191-international-harvester.md#p04) |
+| 国际收割机公司（International Harvester） | Scout多用途越野车 | 农场、城市和户外用户希望一辆车既能载人又能穿越非铺装道路。 | [图解](191-international-harvester-p05.svg) | [故事](../products/191-international-harvester.md#p05) |
+| 电装（DENSO） | 火花塞与点火系统 | 车辆不同温度、气候和负荷下都需要稳定点火，失火浪费燃料且影响驾驶。 | [图解](192-denso-p01.svg) | [故事](../products/192-denso.md#p01) |
+| 电装（DENSO） | 电子燃油喷射与发动机控制 | 油耗和尾气法规持续趋严，机械供油较难精确适应运行条件。 | [图解](192-denso-p02.svg) | [故事](../products/192-denso.md#p02) |
+| 电装（DENSO） | 汽车空调与热管理 | 天气炎热时乘客需要冷却；电动车又要控制电池和驱动温度。 | [图解](192-denso-p03.svg) | [故事](../products/192-denso.md#p03) |
+| 电装（DENSO） | 混动车逆变器与电驱控制 | 发动机与电机协作需要高效功率变换，车规安全和散热约束严。 | [图解](192-denso-p04.svg) | [故事](../products/192-denso.md#p04) |
+| 电装（DENSO） | ADAS传感与控制 | 驾驶需要感知距离、道路以及车辆运动状态，人眼在部分环境能力受限。 | [图解](192-denso-p05.svg) | [故事](../products/192-denso.md#p05) |
+| 电装（DENSO） | QR码：从工厂识别到公共技术 | 生产线追溯需要装入更多信息，但一维条码空间小、方向受限制。 | [图解](192-denso-p06.svg) | [故事](../products/192-denso.md#p06) |
+| 博格华纳（BorgWarner） | 自动变速与传动组件 | 驾驶者需要动力随车速平滑变化，传统手动操作和齿轮匹配影响体验。 | [图解](193-borgwarner-p01.svg) | [故事](../products/193-borgwarner.md#p01) |
+| 博格华纳（BorgWarner） | 涡轮增压器 | 小排量与高动力、燃油法规目标同时出现，纯增大发动机体积存在取舍。 | [图解](193-borgwarner-p02.svg) | [故事](../products/193-borgwarner.md#p02) |
+| 博格华纳（BorgWarner） | 湿式双离合传动系统 | 用户希望自动挡便利，同时保留高效的机械动力传递。 | [图解](193-borgwarner-p03.svg) | [故事](../products/193-borgwarner.md#p03) |
+| 博格华纳（BorgWarner） | 四驱耦合与驱动系统 | 路面附着变化时，车辆需按需分配驱动力，同时避免持续四驱造成效率损失。 | [图解](193-borgwarner-p04.svg) | [故事](../products/193-borgwarner.md#p04) |
+| 博格华纳（BorgWarner） | 电驱逆变器与集成eDrive | 纯电与混动车把机械动力转为电机和电子控制，传统变速和增压收入面临转型。 | [图解](193-borgwarner-p05.svg) | [故事](../products/193-borgwarner.md#p05) |
+| 博格华纳（BorgWarner） | 燃油系统与PHINIA后继（历史） | 市场由内燃机向混动和纯电转型，但既有车队仍需要喷油维修与零件。 | [图解](193-borgwarner-p06.svg) | [故事](../products/193-borgwarner.md#p06) |
+| 美国汽车公司（American Motors / AMC） | Rambler紧凑车 | 1950年代美国家庭买车需求增长，但大型车的价格和油耗并非适合每个人。 | [图解](194-amc-p01.svg) | [故事](../products/194-amc.md#p01) |
+| 美国汽车公司（American Motors / AMC） | Gremlin小型车 | 消费者需求转向更小、更节省空间的车型，进口小车也在争市场。 | [图解](194-amc-p02.svg) | [故事](../products/194-amc.md#p02) |
+| 美国汽车公司（American Motors / AMC） | Pacer大玻璃紧凑车 | 小车通常牺牲乘坐空间、采光和视野，但用户又不愿买大型车。 | [图解](194-amc-p03.svg) | [故事](../products/194-amc.md#p03) |
+| 美国汽车公司（American Motors / AMC） | AMC Eagle四驱家用车 | 家庭车辆在雨雪和非铺装路面的牵引力不足，传统越野车又较难日常代步。 | [图解](194-amc-p04.svg) | [故事](../products/194-amc.md#p04) |
+| 美国汽车公司（American Motors / AMC） | Jeep Cherokee XJ与SUV | 传统四驱车辆偏重、操作和日常通勤不够方便，家庭也需要一定的空间与户外能力。 | [图解](194-amc-p05.svg) | [故事](../products/194-amc.md#p05) |
+| 休斯飞机公司（Hughes Aircraft） | H-1民用飞行试验 | 在航空早期，试验飞机受制于阻力、重量、结构与可靠性。 | [图解](195-hughes-p01.svg) | [故事](../products/195-hughes.md#p01) |
+| 休斯飞机公司（Hughes Aircraft） | Syncom同步轨道通信卫星 | 跨洋通信依靠昂贵长距离线路或有限的卫星可见时间。 | [图解](195-hughes-p02.svg) | [故事](../products/195-hughes.md#p02) |
+| 休斯飞机公司（Hughes Aircraft） | Surveyor月球软着陆探测 | 在人员登月前，需要理解月面特性并验证设备能在遥远环境工作。 | [图解](195-hughes-p03.svg) | [故事](../products/195-hughes.md#p03) |
+| 休斯飞机公司（Hughes Aircraft） | HS系列商业通信卫星 | 通信运营商希望为电视、远距话音和数据提供可长期运营的卫星容量。 | [图解](195-hughes-p04.svg) | [故事](../products/195-hughes.md#p04) |
+| 休斯飞机公司（Hughes Aircraft） | DirecTV卫星电视相关谱系 | 有线网络未覆盖的家庭想接收丰富的电视频道，传统地面广播供给有限。 | [图解](195-hughes-p05.svg) | [故事](../products/195-hughes.md#p05) |
+| LG化学（LG Chem） | Lucky Cream与消费化学品（历史） | 大量家庭希望本地生产的化妆品和消费化学品，进口供给与包装有限。 | [图解](196-lg-chem-p01.svg) | [故事](../products/196-lg-chem.md#p01) |
+| LG化学（LG Chem） | PVC与基础石化 | 住房、电线、管道、建筑和塑料制品需求要求大批量、规格稳定的材料。 | [图解](196-lg-chem-p02.svg) | [故事](../products/196-lg-chem.md#p02) |
+| LG化学（LG Chem） | ABS工程塑料 | 家电和汽车外壳要有一定强度、表面品质和加工效率，普通材料未必适用。 | [图解](196-lg-chem-p03.svg) | [故事](../products/196-lg-chem.md#p03) |
+| LG化学（LG Chem） | 锂离子电池与LG Energy Solution | 手机、移动电子与新能源汽车需要可充电、高能量和可靠产品。 | [图解](196-lg-chem-p04.svg) | [故事](../products/196-lg-chem.md#p04) |
+| LG化学（LG Chem） | 电池正极材料 | 不同电池能量、成本与寿命受正极材料配方、一致性及原料供应影响。 | [图解](196-lg-chem-p05.svg) | [故事](../products/196-lg-chem.md#p05) |
+| LG化学（LG Chem） | 生命科学与AVEO（业务战略） | 化工企业研究能力可部分迁移，但药品研发具有独立临床、监管与商业风险。 | [图解](196-lg-chem-p06.svg) | [故事](../products/196-lg-chem.md#p06) |
+| 乐天集团（LOTTE，非Rakuten） | 口香糖及糖果（Lotte Wellfood等） | 战后消费品需求增长，小包装糖果单价可负担且便于频繁购买。 | [图解](197-lotte-p01.svg) | [故事](../products/197-lotte.md#p01) |
+| 乐天集团（LOTTE，非Rakuten） | 百货、超市与购物中心 | 消费升级时客户需要更多品牌、舒适环境与一站式采购；商户需要客流。 | [图解](197-lotte-p02.svg) | [故事](../products/197-lotte.md#p02) |
+| 乐天集团（LOTTE，非Rakuten） | Lotte酒店与度假设施 | 游客和商务客户需要可预订、稳定质量的住宿服务，旅行目的地需要接待供给。 | [图解](197-lotte-p03.svg) | [故事](../products/197-lotte.md#p03) |
+| 乐天集团（LOTTE，非Rakuten） | Lotteria快餐连锁 | 工作日及购物场景要求用餐方便、出餐可预测且价格明确。 | [图解](197-lotte-p04.svg) | [故事](../products/197-lotte.md#p04) |
+| 乐天集团（LOTTE，非Rakuten） | Lotte Chemical石化与塑料 | 韩国制造扩张需要塑料、包装和化工原料，国内稳定产能有战略价值。 | [图解](197-lotte-p05.svg) | [故事](../products/197-lotte.md#p05) |
+| 乐天集团（LOTTE，非Rakuten） | Lotte World与综合体验地产 | 购物中心面对电商和同质竞争，顾客想把家庭娱乐、旅游和消费放到同一地点。 | [图解](197-lotte-p06.svg) | [故事](../products/197-lotte.md#p06) |
+| TCL产业与TCL科技 | 磁带、电话与早期消费电子（历史） | 改革开放初期家用电子产品供给和本地制造能力尚需扩展。 | [图解](198-tcl-p01.svg) | [故事](../products/198-tcl.md#p01) |
+| TCL产业与TCL科技 | TCL电视全球化 | 家电市场竞争激烈，海外市场需要本地品牌、渠道与售后，不只是低价代工。 | [图解](198-tcl-p02.svg) | [故事](../products/198-tcl.md#p02) |
+| TCL产业与TCL科技 | Alcatel移动终端（历史合作） | 2G及后来3G手机市场扩大，海外品牌和供应链能力竞争。 | [图解](198-tcl-p03.svg) | [故事](../products/198-tcl.md#p03) |
+| TCL产业与TCL科技 | TCL华星LCD面板 | 电视制造受面板供应、价格与技术变化制约，大尺寸面板又需巨额产线投入。 | [图解](198-tcl-p04.svg) | [故事](../products/198-tcl.md#p04) |
+| TCL产业与TCL科技 | Mini LED高端电视 | 传统液晶背光在亮暗对比及局部控制上受限，而OLED在部分尺寸及使用场景成本不同。 | [图解](198-tcl-p05.svg) | [故事](../products/198-tcl.md#p05) |
+| TCL产业与TCL科技 | 新型显示与先进材料路线（在研/发展） | 不同尺寸和场景要求更轻薄、更高对比、更高制造效率，现有LCD并非适合全部。 | [图解](198-tcl-p06.svg) | [故事](../products/198-tcl.md#p06) |
+| 缅甸石油公司（Burmah Oil / Burmah Castrol，历史） | 仁安羌石油开采与油田经营 | 南亚照明及工业用油需求增长，当地已有传统采油，而规模工业化受资本、特许及殖民政策影响。 | [图解](199-burmah-oil-p01.svg) | [故事](../products/199-burmah-oil.md#p01) |
+| 缅甸石油公司（Burmah Oil / Burmah Castrol，历史） | 炼油与南亚灯油销售 | 工业与家庭需要可运输、规格稳定的灯油等石油产品，原油本身难以直接使用。 | [图解](199-burmah-oil-p02.svg) | [故事](../products/199-burmah-oil.md#p02) |
+| 缅甸石油公司（Burmah Oil / Burmah Castrol，历史） | Anglo-Persian石油股权投资 | 大油田开发耗资巨大，石油企业需要通过资本与合作获得其他资源区域的收益。 | [图解](199-burmah-oil-p03.svg) | [故事](../products/199-burmah-oil.md#p03) |
+| 缅甸石油公司（Burmah Oil / Burmah Castrol，历史） | Castrol汽车与工业润滑油 | 汽车维护不仅需要燃油，还需在摩擦、热和负荷环境下保护机械。 | [图解](199-burmah-oil-p04.svg) | [故事](../products/199-burmah-oil.md#p04) |
+| 缅甸石油公司（Burmah Oil / Burmah Castrol，历史） | 危机、资本处置与Burmah Castrol重组（业务失败） | 拥有长期油业和股票资产的公司也可能遇到立即到期的债务，现金不足不能等资产自然升值。 | [图解](199-burmah-oil-p05.svg) | [故事](../products/199-burmah-oil.md#p05) |
 
 ## 算清楚一笔账：10张专题图
 

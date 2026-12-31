@@ -280,3 +280,20 @@
 | [美国国际集团（AIG）](cases/185-aig.md) | [纽约American International Building历史建筑外观](https://commons.wikimedia.org/wiki/File:American_International_Building.jpg) | 为什么懂风险的全球保险集团自己也曾陷入风险？ |
 | [三一重工（SANY）](cases/186-sany.md) | [三一混凝土泵车设备实物](https://commons.wikimedia.org/wiki/File:Sany_concrete_pump_trucks1.jpg) | 工程现场最难复制的是机器，还是机器背后的交付和服务？ |
 | [米其林（Michelin）](cases/187-michelin.md) | [MICHELIN X Tweel SSL免充气轮胎实物（非1946子午线首发）](https://commons.wikimedia.org/wiki/File:MICHELIN_X_Tweel_SSL.JPG) | 轮胎公司为什么认真做餐厅指南，后来又怎样用技术做成轮胎巨头？ |
+
+## 工业革命以来 · 第十二批档案影像（不是视频）
+
+| 案例 | 档案入口 | 阅读提示 |
+| --- | --- | --- |
+| [卡特彼勒（Caterpillar）](cases/188-caterpillar.md) | [Caterpillar D9履带推土机实物（后期型号）](https://commons.wikimedia.org/wiki/File:Caterpillar_D9.JPG) | 一台会陷进泥里的机器如何变成全球工程基础设施？ |
+| [小松制作所（Komatsu）](cases/189-komatsu.md) | [小松PC200-10挖掘机实物](https://commons.wikimedia.org/wiki/File:KOMATSU_EXCAVATOR_PC200-10.jpg) | 一家地方维修工厂如何挑战全球巨型装备企业？ |
+| [徐工机械（XCMG）](cases/190-xcmg.md) | [2019年基辅徐工XCA 60 E汽车起重机实物](https://commons.wikimedia.org/wiki/File:XCMG_XCA_60_E_truck_crane%2C_Kyiv%2C_2019_01.jpg) | 从修造工厂到大型工程成套装备，如何穿越国内建设周期？ |
+| [国际收割机公司（International Harvester）](cases/191-international-harvester.md) | [McCormick International Farmall拖拉机实物](https://commons.wikimedia.org/wiki/File:McCormick_International_Farmall_tractor.jpg) | 农业机械霸主为什么最后被拆成卡车、农机和汽车品牌？ |
+| [电装（DENSO）](cases/192-denso.md) | [电装刈谷总部2013年实景](https://commons.wikimedia.org/wiki/File:DENSO_Kariya_Headquarter_Building_2013-08A.JPG) | 丰田分出的零部件业务如何成长为独立的全球汽车技术供应商？ |
+| [博格华纳（BorgWarner）](cases/193-borgwarner.md) | [2018匈牙利Oroszlány的BorgWarner工厂实景](https://commons.wikimedia.org/wiki/File:BorgWarner_Hungary_Kft.%2C_Mindszenti_utca%2C_2018_Oroszl%C3%A1ny.jpg) | 汽车供应商怎样在燃油车仍赚钱时主动布局电动化？ |
+| [美国汽车公司（American Motors / AMC）](cases/194-amc.md) | [1957 Rambler Custom Cross-Country旅行车实物](https://commons.wikimedia.org/wiki/File:1957_Rambler_Custom_Cross-Country_wagon_AnnMD-l.jpg) | 一家无法在规模上挑战通用、福特、克莱斯勒的车企怎样找到自己的市场？ |
+| [休斯飞机公司（Hughes Aircraft）](cases/195-hughes.md) | [Hughes H-1 Racer民用历史飞机实物](https://commons.wikimedia.org/wiki/File:Hughes_H-1_Racer_R258Y.jpg) | 从飞行工程到全球通信卫星，技术组织为何最终分成不同企业？ |
+| [LG化学（LG Chem）](cases/196-lg-chem.md) | [1963–1978 Lucky Chem历史品牌档案（标志资料，不是产品实拍）](https://commons.wikimedia.org/wiki/File:Lucky_Chem_Logo_1963-1978.jpg) | 从一罐面霜到现代电池及材料，化学企业怎样升级单位产品价值？ |
+| [乐天集团（LOTTE，非Rakuten）](cases/197-lotte.md) | [韩国乐天百货本店实景](https://commons.wikimedia.org/wiki/File:Lotte_Department_Main_Store.JPG) | 一块口香糖为什么能成长成零售、地产和化工集团？ |
+| [TCL产业与TCL科技](cases/198-tcl.md) | [2023年TCL电视陈列实物（非首发广告）](https://commons.wikimedia.org/wiki/File:TCL_TVs_%282023-06-22%29.jpg) | 电视公司为什么会选择投入巨资制造屏幕？ |
+| [缅甸石油公司（Burmah Oil / Burmah Castrol，历史）](cases/199-burmah-oil.md) | [缅甸仁安羌油井历史档案（地域图，不表示所有井均归Burmah）](https://commons.wikimedia.org/wiki/File:Yenangyaung_oil_wells.jpg) | 殖民时期油田企业如何通过股权与消费品牌扩张，又为何在危机中丧失核心资产？ |

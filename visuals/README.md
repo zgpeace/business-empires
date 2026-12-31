@@ -1,14 +1,14 @@
 # 图解阅读室：先看图，再读企业故事
 
-[全书目录](../README.md) · [公司图鉴](../companies/README.md) · [857项产品故事](../products/README.md) · [全景路线图](../atlas/README.md)
+[全书目录](../README.md) · [公司图鉴](../companies/README.md) · [922项产品故事](../products/README.md) · [全景路线图](../atlas/README.md)
 
-**从案例提炼方法：** [六种商业思维模型、187家公司对应表和SMART工作表](../frameworks/README.md)，以真实案例检验适用条件及反例。
+**从案例提炼方法：** [六种商业思维模型、199家公司对应表和SMART工作表](../frameworks/README.md)，以真实案例检验适用条件及反例。
 
 **跨企业对照：** [5篇专题、19张图解与真实数据](../comparisons/README.md)，对比云计算、AI、芯片、零售及成败路径。
 
 这里不是另一份企业数据清单。选择一张图，从一笔订单、一件产品或一个关键取舍看进一家企业。图中**机制示意**与**历史实测数据**、**算术假设**分开标注；箭头要结合标题理解，相关不是因果证明。完整来源和企业档案在原章。
 
-**继续深入产品：** [610张产品决策图与10张计算专题图](../product-visuals/README.md)，将企业级机制深入到逐个产品的取舍、成长、资金流与竞争。
+**继续深入产品：** [675张产品决策图与10张计算专题图](../product-visuals/README.md)，将企业级机制深入到逐个产品的取舍、成长、资金流与竞争。
 
 ## 先从三个生活场景开始
 
@@ -30,7 +30,7 @@
 
 [对象储存 S3](../products/01-amazon.md#p05) · [计算实例 EC2](../products/01-amazon.md#p06) · [事件函数 Lambda](../products/01-amazon.md#p08)
 
-## 187 家公司：按问题而不是术语阅读
+## 199 家公司：按问题而不是术语阅读
 
 | 公司 | 图解关键问题 | 图解 | 原章 |
 | --- | --- | --- | --- |
@@ -221,6 +221,18 @@
 | 美国国际集团（AIG） | 为什么懂风险的全球保险集团自己也曾陷入风险？ | [成长路径](185-aig.svg) | [故事](../cases/185-aig.md#图解开场) |
 | 三一重工（SANY） | 工程现场最难复制的是机器，还是机器背后的交付和服务？ | [成长路径](186-sany.svg) | [故事](../cases/186-sany.md#图解开场) |
 | 米其林（Michelin） | 轮胎公司为什么认真做餐厅指南，后来又怎样用技术做成轮胎巨头？ | [成长路径](187-michelin.svg) | [故事](../cases/187-michelin.md#图解开场) |
+| 卡特彼勒（Caterpillar） | 一台会陷进泥里的机器如何变成全球工程基础设施？ | [成长路径](188-caterpillar.svg) | [故事](../cases/188-caterpillar.md#图解开场) |
+| 小松制作所（Komatsu） | 一家地方维修工厂如何挑战全球巨型装备企业？ | [成长路径](189-komatsu.svg) | [故事](../cases/189-komatsu.md#图解开场) |
+| 徐工机械（XCMG） | 从修造工厂到大型工程成套装备，如何穿越国内建设周期？ | [成长路径](190-xcmg.svg) | [故事](../cases/190-xcmg.md#图解开场) |
+| 国际收割机公司（International Harvester） | 农业机械霸主为什么最后被拆成卡车、农机和汽车品牌？ | [成长路径](191-international-harvester.svg) | [故事](../cases/191-international-harvester.md#图解开场) |
+| 电装（DENSO） | 丰田分出的零部件业务如何成长为独立的全球汽车技术供应商？ | [成长路径](192-denso.svg) | [故事](../cases/192-denso.md#图解开场) |
+| 博格华纳（BorgWarner） | 汽车供应商怎样在燃油车仍赚钱时主动布局电动化？ | [成长路径](193-borgwarner.svg) | [故事](../cases/193-borgwarner.md#图解开场) |
+| 美国汽车公司（American Motors / AMC） | 一家无法在规模上挑战通用、福特、克莱斯勒的车企怎样找到自己的市场？ | [成长路径](194-amc.svg) | [故事](../cases/194-amc.md#图解开场) |
+| 休斯飞机公司（Hughes Aircraft） | 从飞行工程到全球通信卫星，技术组织为何最终分成不同企业？ | [成长路径](195-hughes.svg) | [故事](../cases/195-hughes.md#图解开场) |
+| LG化学（LG Chem） | 从一罐面霜到现代电池及材料，化学企业怎样升级单位产品价值？ | [成长路径](196-lg-chem.svg) | [故事](../cases/196-lg-chem.md#图解开场) |
+| 乐天集团（LOTTE，非Rakuten） | 一块口香糖为什么能成长成零售、地产和化工集团？ | [成长路径](197-lotte.svg) | [故事](../cases/197-lotte.md#图解开场) |
+| TCL产业与TCL科技 | 电视公司为什么会选择投入巨资制造屏幕？ | [成长路径](198-tcl.svg) | [故事](../cases/198-tcl.md#图解开场) |
+| 缅甸石油公司（Burmah Oil / Burmah Castrol，历史） | 殖民时期油田企业如何通过股权与消费品牌扩张，又为何在危机中丧失核心资产？ | [成长路径](199-burmah-oil.svg) | [故事](../cases/199-burmah-oil.md#图解开场) |
 
 ## 算一算：十个最值得用数字画出来的问题
 
@@ -310,3 +322,12 @@
 - [AIG保险承保经营](aig-underwriting.svg)
 - [米其林4–6年管培目标](michelin-promotion-path.svg)
 - [美国运通闭环网络](amex-network-economics.svg)
+
+### 第十二批：工程机械、产业链、产权与真实员工数据
+
+- [工程机械设备全生命周期](construction-equipment-life.svg)
+- [DENSO与BorgWarner动力系统](denso-borgwarner-value-chain.svg)
+- [国际收割机与AMC品牌产权](ih-amc-ownership.svg)
+- [休斯卫星与产权分支](hughes-satellite-ownership.svg)
+- [TCL及LG化学产业链法人边界](display-battery-boundary.svg)
+- [徐工真实内部晋升与培养](xcmg-employee-development.svg)
