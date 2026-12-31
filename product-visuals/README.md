@@ -1,12 +1,12 @@
 # 产品图解阅读室｜从普通人的问题看产品如何长大
 
-[首页](../README.md) · [全部412项产品故事](../products/README.md) · [79家公司机制图](../visuals/README.md)
+[首页](../README.md) · [全部452项产品故事](../products/README.md) · [91家公司机制图](../visuals/README.md)
 
-**从案例提炼方法：** [六种商业思维模型、79家公司对应表和SMART工作表](../frameworks/README.md)，以真实案例检验适用条件及反例。
+**从案例提炼方法：** [六种商业思维模型、91家公司对应表和SMART工作表](../frameworks/README.md)，以真实案例检验适用条件及反例。
 
 **跨企业对照：** [5篇专题、19张图解与真实数据](../comparisons/README.md)，对比云计算、AI、芯片、零售及成败路径。
 
-这一阶段为 **162 项代表产品、业务、失败项目和研究系统** 单独制作决策与演进图，覆盖全部 79 家公司。每张图先问一个具体问题，画出原先的解决方式和新的选择，再以三个关键节点展示扩张过程。原档案中的产品实物、服务或历史照片全部保留；这些新图是原创机制或数据示意，不是历史实物照片、真实界面截图或公司宣传画。
+这一阶段为 **202 项代表产品、业务、失败项目和研究系统** 单独制作决策与演进图，覆盖全部 91 家公司。每张图先问一个具体问题，画出原先的解决方式和新的选择，再以三个关键节点展示扩张过程。原档案中的产品实物、服务或历史照片全部保留；这些新图是原创机制或数据示意，不是历史实物照片、真实界面截图或公司宣传画。
 
 ## 读图示范
 
@@ -26,7 +26,7 @@
 
 [图解 RDS](01-amazon-p07.svg) · [图解 Bedrock](01-amazon-p13.svg) · [图解 CUDA](51-nvidia-p03.svg) · [图解 DGX](51-nvidia-p05.svg) · [图解 MCP](53-anthropic-p06.svg)
 
-## 按产品查找：162张产品决策与成长图
+## 按产品查找：202张产品决策与成长图
 
 | 公司 | 产品或业务 | 先问一个问题 | 读图 | 读完整故事 |
 | --- | --- | --- | --- | --- |
@@ -192,6 +192,46 @@
 | 拜耳（Bayer） | 合成染料与化学品 | 纺织厂需要更多、更稳定的染料选择。 | [图解](79-bayer-p01.svg) | [故事](../products/79-bayer.md#p01) |
 | 拜耳（Bayer） | Aspirin历史品牌与制药能力 | 制药企业需要可标准化的产品、稳定质量并提供清晰风险信息。 | [图解](79-bayer-p02.svg) | [故事](../products/79-bayer.md#p02) |
 | 拜耳（Bayer） | Crop Science农业科学与Monsanto并购 | 农户希望用可预测投入应对自然条件和市场波动。 | [图解](79-bayer-p03.svg) | [故事](../products/79-bayer.md#p03) |
+| 阿克莱特纺纱工厂体系 | 水力纺纱机（Water Frame） | 织工的订单不断增加，但分散家庭生产的棉纱供给跟不上。 | [图解](80-arkwright-p01.svg) | [故事](../products/80-arkwright.md#p01) |
+| 阿克莱特纺纱工厂体系 | 成套备纺与连续工序 | 只增加最后一道设备，前面的原料准备反而会堵住生产。 | [图解](80-arkwright-p02.svg) | [故事](../products/80-arkwright.md#p02) |
+| 阿克莱特纺纱工厂体系 | Cromford工厂与工人社区组织 | 扩大纺纱订单后，作坊老板找不到足够场地、人手和稳定动力。 | [图解](80-arkwright-p03.svg) | [故事](../products/80-arkwright.md#p03) |
+| 韦奇伍德陶瓷（Wedgwood） | Queen’s Ware日用精陶 | 家庭希望餐具漂亮、质量一致，价格却不能像独件艺术品一样难承担。 | [图解](81-wedgwood-p01.svg) | [故事](../products/81-wedgwood.md#p01) |
+| 韦奇伍德陶瓷（Wedgwood） | Jasperware碧玉陶（材料与装饰） | 顾客希望摆放能被认出的艺术器物，而不是所有瓷器都长得一样。 | [图解](81-wedgwood-p02.svg) | [故事](../products/81-wedgwood.md#p02) |
+| 韦奇伍德陶瓷（Wedgwood） | Portland Vase复刻与精品传播 | 富裕顾客与收藏者想看到现代陶瓷能否重现古代工艺的美感。 | [图解](81-wedgwood-p03.svg) | [故事](../products/81-wedgwood.md#p03) |
+| 约翰迪尔（John Deere） | 自清洁钢犁 | 农户犁地时，每隔一小段距离就要停下来刮去黏土。 | [图解](82-john-deere-p01.svg) | [故事](../products/82-john-deere.md#p01) |
+| 约翰迪尔（John Deere） | 拖拉机（Waterloo Boy与Model D） | 农忙窗口很短，畜力和旧设备不能及时完成足够多工作。 | [图解](82-john-deere-p02.svg) | [故事](../products/82-john-deere.md#p02) |
+| 约翰迪尔（John Deere） | AutoTrac精准农业与自动引导 | 同一片土地反复走过，会浪费种子、肥料和燃料。 | [图解](82-john-deere-p03.svg) | [故事](../products/82-john-deere.md#p03) |
+| 英国石油（bp） | 上游石油天然气资源业务 | 城市与工厂能源需求增加，客户需要可持续供给而不是偶发发现。 | [图解](83-bp-p01.svg) | [故事](../products/83-bp.md#p01) |
+| 英国石油（bp） | 炼油、燃料与零售网络 | 司机需要沿途方便取得合规燃料，工业客户也需要稳定规格。 | [图解](83-bp-p02.svg) | [故事](../products/83-bp.md#p02) |
+| 英国石油（bp） | bp pulse等低碳与补能业务 | 电动车用户需要能找到、能使用、可支付的充电设施。 | [图解](83-bp-p03.svg) | [故事](../products/83-bp.md#p03) |
+| 马士基（A.P. Moller–Maersk） | 集装箱班轮运输 | 货主从工厂到港口、船舶再到异国卡车，货物每次拆装都耗时间。 | [图解](84-maersk-p01.svg) | [故事](../products/84-maersk.md#p01) |
+| 马士基（A.P. Moller–Maersk） | 大型航线并购与码头协同（APM Terminals） | 同一条航线服务散在多个船队，港口还可能缺少可调配泊位。 | [图解](84-maersk-p02.svg) | [故事](../products/84-maersk.md#p02) |
+| 马士基（A.P. Moller–Maersk） | 端到端供应链物流服务 | 货主不想自己协调几家运输公司、仓库和海关交接。 | [图解](84-maersk-p03.svg) | [故事](../products/84-maersk.md#p03) |
+| 罗尔斯·罗伊斯（Rolls-Royce工程集团） | RB211民用宽体飞机发动机 | 民航公司要新一代远程机队，飞机制造商需要可靠而省维护的配套动力。 | [图解](85-rolls-royce-p01.svg) | [故事](../products/85-rolls-royce.md#p01) |
+| 罗尔斯·罗伊斯（Rolls-Royce工程集团） | Trent系列民用航空发动机 | 航空公司需要长期能运行的宽体机动力，不同飞机市场有不同适配要求。 | [图解](85-rolls-royce-p02.svg) | [故事](../products/85-rolls-royce.md#p02) |
+| 罗尔斯·罗伊斯（Rolls-Royce工程集团） | TotalCare长期发动机服务 | 航空公司买到飞机后，更怕突然的维修费用与停航时间超出预算。 | [图解](85-rolls-royce-p03.svg) | [故事](../products/85-rolls-royce.md#p03) |
+| 空中客车（Airbus） | A300双通道客机 | 欧洲航司希望获得适合高客流中程航线的机队选择，而不依赖唯一供应方。 | [图解](86-airbus-p01.svg) | [故事](../products/86-airbus.md#p01) |
+| 空中客车（Airbus） | A320 Family单通道客机 | 航空公司以较频繁班次服务中短程航线，不同航线又需要不同座位规模。 | [图解](86-airbus-p02.svg) | [故事](../products/86-airbus.md#p02) |
+| 空中客车（Airbus） | A380超大型宽体客机 | 主要枢纽机场时刻有限、客流集中，航司想每班承载更多乘客。 | [图解](86-airbus-p03.svg) | [故事](../products/86-airbus.md#p03) |
+| 空中客车（Airbus） | A350远程宽体客机 | 航空公司希望用适量运力开更多远程路线，同时管控油耗与维护。 | [图解](86-airbus-p04.svg) | [故事](../products/86-airbus.md#p04) |
+| 联合利华（Unilever） | Sunlight品牌肥皂 | 家庭每周都需要洗衣清洁，希望购买可靠一致、易于使用的产品。 | [图解](87-unilever-p01.svg) | [故事](../products/87-unilever.md#p01) |
+| 联合利华（Unilever） | Dove Beauty Bar与个人护理 | 消费者希望清洁感和使用舒适度兼顾，不愿仅为品牌名付费。 | [图解](87-unilever-p02.svg) | [故事](../products/87-unilever.md#p02) |
+| 联合利华（Unilever） | 食品品牌与人造奶油谱系 | 家庭希望食品有一致质量、稳定供应与可承担价格。 | [图解](87-unilever-p03.svg) | [故事](../products/87-unilever.md#p03) |
+| 联合利华（Unilever） | Magnum等冰淇淋及2025分拆（历史业务） | 顾客想在不同地点买到方便享用的冷冻甜点。 | [图解](87-unilever-p04.svg) | [故事](../products/87-unilever.md#p04) |
+| 3M（明尼苏达矿业制造公司） | 工业砂纸与防水磨料 | 汽车等制造客户需要平整表面，却担心打磨过程耗材与返工。 | [图解](88-3m-p01.svg) | [故事](../products/88-3m.md#p01) |
+| 3M（明尼苏达矿业制造公司） | Scotch遮蔽胶带和透明胶带 | 车身喷漆工人希望不同颜色边界清晰，去掉覆盖物又不破坏表面。 | [图解](88-3m-p02.svg) | [故事](../products/88-3m.md#p02) |
+| 3M（明尼苏达矿业制造公司） | Post-it便签纸 | 读书人想标记页码，办公室想随时移动提示，却不想破坏纸张。 | [图解](88-3m-p03.svg) | [故事](../products/88-3m.md#p03) |
+| 欧莱雅（L’Oréal） | 专业染发与护理产品 | 美发师想在不同客户上获得较有把握的呈色与护理体验。 | [图解](89-loreal-p01.svg) | [故事](../products/89-loreal.md#p01) |
+| 欧莱雅（L’Oréal） | 高端Lancôme品牌 | 消费者希望得到更有辨识度的护肤和彩妆体验，对品牌与服务的支付意愿不同。 | [图解](89-loreal-p02.svg) | [故事](../products/89-loreal.md#p02) |
+| 欧莱雅（L’Oréal） | 大众彩妆与Colour Riche等产品 | 顾客想在可负担价位尝试不同色彩和妆容，不愿每次承担高档价格。 | [图解](89-loreal-p03.svg) | [故事](../products/89-loreal.md#p03) |
+| 欧莱雅（L’Oréal） | ModiFace虚拟试妆与数字服务 | 线上挑选颜色时，顾客不确定真实使用效果。 | [图解](89-loreal-p04.svg) | [故事](../products/89-loreal.md#p04) |
+| 日立制作所（Hitachi） | 感应电机、泵与工业电气 | 工厂有机器需要可靠动力，设备坏了还要当地维修。 | [图解](90-hitachi-p01.svg) | [故事](../products/90-hitachi.md#p01) |
+| 日立制作所（Hitachi） | 轨道交通与大型电气装备 | 城市需要可靠、准时的公共交通，运营方必须控制全寿命费用。 | [图解](90-hitachi-p02.svg) | [故事](../products/90-hitachi.md#p02) |
+| 日立制作所（Hitachi） | Lumada数字工业平台与日立能源（互补但独立） | 工业客户的设备数据很多，却难转成能减少停机的实际决策。 | [图解](90-hitachi-p03.svg) | [故事](../products/90-hitachi.md#p03) |
+| 松下控股（Panasonic） | 改良接线插头与家庭电器 | 电灯逐渐走入家庭，普通用户需要可靠易用的配套器件。 | [图解](91-panasonic-p01.svg) | [故事](../products/91-panasonic.md#p01) |
+| 松下控股（Panasonic） | National自行车灯和便携电器 | 骑车或移动时需要不依赖家庭电源的可靠照明。 | [图解](91-panasonic-p02.svg) | [故事](../products/91-panasonic.md#p02) |
+| 松下控股（Panasonic） | 收音机、电视与家电系列 | 普通家庭希望能娱乐、取得信息，并减少日常家务时间。 | [图解](91-panasonic-p03.svg) | [故事](../products/91-panasonic.md#p03) |
+| 松下控股（Panasonic） | Panasonic Energy动力电池业务 | 新能源汽车厂希望获得长期、符合安全要求的电池供货。 | [图解](91-panasonic-p04.svg) | [故事](../products/91-panasonic.md#p04) |
 
 ## 算清楚一笔账：10张专题图
 

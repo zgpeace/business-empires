@@ -127,3 +127,20 @@
 | [招商局集团](cases/77-china-merchants.md) | [上海外滩轮船招商局大楼照片](https://commons.wikimedia.org/wiki/File:20210-Shanghai%2C_China_Merchants_Steam_Navigation_Company.jpg) | 如何从一家轮船公司发展为连接产业和金融的网络？ |
 | [摩根大通（J.P. Morgan / Chase）](cases/78-jpmorgan.md) | [1914年华尔街23号摩根建筑档案](https://commons.wikimedia.org/wiki/File:23_Wall_Street_%281914%29.jpg) | 银行怎样通过组织资金参与工业帝国建设？ |
 | [拜耳（Bayer）](cases/79-bayer.md) | [1899年Bayer Aspirin历史瓶（拜耳档案）](https://commons.wikimedia.org/wiki/File:Aspirin-Fl%C3%A4schchen.jpg) | 从染料到医药和农业，科研怎样变成产品组合？ |
+
+## 工业革命以来 · 第三批档案影像（不是视频）
+
+| 案例 | 档案入口 | 阅读提示 |
+| --- | --- | --- |
+| [阿克莱特纺纱工厂体系](cases/80-arkwright.md) | [德比郡1771年Cromford首座工厂现存建筑（原五层剩三层）](https://commons.wikimedia.org/wiki/File:Cromford_1771_mill.jpg) | 工厂是怎样取代家庭作坊的？ |
+| [韦奇伍德陶瓷（Wedgwood）](cases/81-wedgwood.md) | [克利夫兰艺术博物馆藏Josiah Wedgwood版Portland Vase](https://commons.wikimedia.org/wiki/File:Clevelandart_1918.823.jpg) | 为什么一件普通餐具能变成身份与艺术的商品？ |
+| [约翰迪尔（John Deere）](cases/82-john-deere.md) | [Henry Ford博物馆约1845年早期约翰迪尔钢犁](https://commons.wikimedia.org/wiki/File:Early_John_Deere_plow.jpg) | 为什么农具厂后来会成为数字化农业平台？ |
+| [英国石油（bp）](cases/83-bp.md) | [1940年瑞典斯德哥尔摩bp加油站档案](https://commons.wikimedia.org/wiki/File:BP_petrol_station_1940_Sweden_001.jpg) | 怎样把一次资源发现变成长期能源供应体系？ |
+| [马士基（A.P. Moller–Maersk）](cases/84-maersk.md) | [Emma Mærsk集装箱船影像（2006）](https://commons.wikimedia.org/wiki/File:Emma_maersk_hg.JPG) | 为什么标准箱子能改变世界贸易？ |
+| [罗尔斯·罗伊斯（Rolls-Royce工程集团）](cases/85-rolls-royce.md) | [2009巴黎航展展示的Rolls-Royce Trent 900民用发动机](https://commons.wikimedia.org/wiki/File:RR_Trent_900.JPG) | 为什么航空发动机厂愿意按飞行小时收费？ |
+| [空中客车（Airbus）](cases/86-airbus.md) | [1980年6月法航Airbus A300B2客机实拍](https://commons.wikimedia.org/wiki/File:Airbus_A300B2-1C%2C_Air_France_AN1058172.jpg) | 如何用跨国合作打破美国民航制造商的优势？ |
+| [联合利华（Unilever）](cases/87-unilever.md) | [Sunlight经典肥皂历史广告](https://commons.wikimedia.org/wiki/File:Sunlight_Soap_advertisement.jpg) | 从一块肥皂到全球快消品牌，复购如何形成？ |
+| [3M（明尼苏达矿业制造公司）](cases/88-3m.md) | [Post-it便利贴产品实物](https://commons.wikimedia.org/wiki/File:Post_it_notes.jpg) | 为什么一次失败采矿会变成跨品类创新公司？ |
+| [欧莱雅（L’Oréal）](cases/89-loreal.md) | [L’Oréal Colour Riche口红实物](https://commons.wikimedia.org/wiki/File:L%27Oreal_Colour_Riche_Lipsticks.jpg) | 为什么同样是美妆产品，需要多个价位和品牌？ |
+| [日立制作所（Hitachi）](cases/90-hitachi.md) | [日立HS-266-A铁路电机实物（制造年不明，2008拍摄）](https://commons.wikimedia.org/wiki/File:Electric_motor%2C_Hitachi_HS-266-A.jpg) | 为什么制造业公司后来会把工业设备和数据连接起来？ |
+| [松下控股（Panasonic）](cases/91-panasonic.md) | [约1960–1961年National Panasonic便携晶体管收音机历史产品](https://commons.wikimedia.org/wiki/File:Vintage_National_Panasonic_Transistor_Radio_%28Chassis_View%29%2C_Model_AB-210U%2C_AM-SW_Bands%2C_9_Transistors%2C_Matsushita_Electric_Industrial_Company%2C_Made_In_Japan%2C_Circa_1960_-_1961_%2849429775468%29.jpg) | 从一个插头到一座新能源汽车电池工厂，能力如何迁移？ |

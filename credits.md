@@ -155,3 +155,32 @@
 | 招商局集团 | [品牌标志](https://commons.wikimedia.org/wiki/File:House_Flag_of_the_China_Merchants_Group_%281872_-_1873%29.svg) | [上海外滩轮船招商局大楼照片](https://commons.wikimedia.org/wiki/File:20210-Shanghai%2C_China_Merchants_Steam_Navigation_Company.jpg) |
 | 摩根大通（J.P. Morgan / Chase） | [品牌标志](https://commons.wikimedia.org/wiki/File:Logo_of_JPMorganChase_2024.svg) | [1914年华尔街23号摩根建筑档案](https://commons.wikimedia.org/wiki/File:23_Wall_Street_%281914%29.jpg) |
 | 拜耳（Bayer） | [品牌标志](https://commons.wikimedia.org/wiki/File:Bayer_Logo.svg) | [1899年Bayer Aspirin历史瓶（拜耳档案）](https://commons.wikimedia.org/wiki/File:Aspirin-Fl%C3%A4schchen.jpg) |
+
+## 第三批工业革命档案与品牌图（远程引用）
+
+各图为 Wikimedia Commons 的源文件外链，作者、原始来源、版权与许可见文件页；商标归权利人，非合作或背书。历史图不是宣传图。若远程资源受限，可用资料页与本书原创图；不将档案照伪称当时广告。阿克莱特使用明确标注的原创名称识别牌；韦奇伍德为历史陶瓷标记，迪尔与空客为历史品牌标志。
+
+| 公司 | 标志出处 | 档案图片及许可 |
+| --- | --- | --- |
+| 阿克莱特纺纱工厂体系 | [原创文字识别牌名称资料](https://www.derwentvalleymills.org/discover/derwent-valley-mills-history/derwent-valley-mills-key-sites/cromford-mill-complex/) | [德比郡1771年Cromford首座工厂现存建筑（原五层剩三层）](https://commons.wikimedia.org/wiki/File:Cromford_1771_mill.jpg) |
+| 韦奇伍德陶瓷（Wedgwood） | [品牌标志](https://commons.wikimedia.org/wiki/File:Wedgwood_marking.JPG) | [克利夫兰艺术博物馆藏Josiah Wedgwood版Portland Vase](https://commons.wikimedia.org/wiki/File:Clevelandart_1918.823.jpg) |
+| 约翰迪尔（John Deere） | [品牌标志](https://commons.wikimedia.org/wiki/File:John_Deere_logo_1876-1912.jpg) | [Henry Ford博物馆约1845年早期约翰迪尔钢犁](https://commons.wikimedia.org/wiki/File:Early_John_Deere_plow.jpg) |
+| 英国石油（bp） | [品牌标志](https://commons.wikimedia.org/wiki/File:Bp-logo.svg) | [1940年瑞典斯德哥尔摩bp加油站档案](https://commons.wikimedia.org/wiki/File:BP_petrol_station_1940_Sweden_001.jpg) |
+| 马士基（A.P. Moller–Maersk） | [品牌标志](https://commons.wikimedia.org/wiki/File:Maersk_Group_Logo.svg) | [Emma Mærsk集装箱船影像（2006）](https://commons.wikimedia.org/wiki/File:Emma_maersk_hg.JPG) |
+| 罗尔斯·罗伊斯（Rolls-Royce工程集团） | [品牌标志](https://commons.wikimedia.org/wiki/File:Rolls-royce.svg) | [2009巴黎航展展示的Rolls-Royce Trent 900民用发动机](https://commons.wikimedia.org/wiki/File:RR_Trent_900.JPG) |
+| 空中客车（Airbus） | [品牌标志](https://commons.wikimedia.org/wiki/File:Airbus_2010%E2%80%932017_logo.svg) | [1980年6月法航Airbus A300B2客机实拍](https://commons.wikimedia.org/wiki/File:Airbus_A300B2-1C%2C_Air_France_AN1058172.jpg) |
+| 联合利华（Unilever） | [品牌标志](https://commons.wikimedia.org/wiki/File:Unilever_text_logo.svg) | [Sunlight经典肥皂历史广告](https://commons.wikimedia.org/wiki/File:Sunlight_Soap_advertisement.jpg) |
+| 3M（明尼苏达矿业制造公司） | [品牌标志](https://commons.wikimedia.org/wiki/File:3M_wordmark.svg) | [Post-it便利贴产品实物](https://commons.wikimedia.org/wiki/File:Post_it_notes.jpg) |
+| 欧莱雅（L’Oréal） | [品牌标志](https://commons.wikimedia.org/wiki/File:L%27Or%C3%A9al_logo.svg) | [L’Oréal Colour Riche口红实物](https://commons.wikimedia.org/wiki/File:L%27Oreal_Colour_Riche_Lipsticks.jpg) |
+| 日立制作所（Hitachi） | [品牌标志](https://commons.wikimedia.org/wiki/File:Hitachi.svg) | [日立HS-266-A铁路电机实物（制造年不明，2008拍摄）](https://commons.wikimedia.org/wiki/File:Electric_motor%2C_Hitachi_HS-266-A.jpg) |
+| 松下控股（Panasonic） | [品牌标志](https://commons.wikimedia.org/wiki/File:Panasonic_logo.svg) | [约1960–1961年National Panasonic便携晶体管收音机历史产品](https://commons.wikimedia.org/wiki/File:Vintage_National_Panasonic_Transistor_Radio_%28Chassis_View%29%2C_Model_AB-210U%2C_AM-SW_Bands%2C_9_Transistors%2C_Matsushita_Electric_Industrial_Company%2C_Made_In_Japan%2C_Circa_1960_-_1961_%2849429775468%29.jpg) |
+
+### 第三批逐产品实物与档案图片
+
+- 阿克莱特纺纱工厂体系 · 水力纺纱机（Water Frame）：[馆藏阿克莱特水力纺纱机](https://commons.wikimedia.org/wiki/File:Arkwright-water-frame.jpg)（作者和许可见文件页）
+- 约翰迪尔（John Deere） · 拖拉机（Waterloo Boy与Model D）：[Waterloo Boy历史拖拉机](https://commons.wikimedia.org/wiki/File:John_Deere_Waterloo_Boy.jpg)（作者和许可见文件页）
+- 马士基（A.P. Moller–Maersk） · 大型航线并购与码头协同（APM Terminals）：[鹿特丹APM码头马士基冷藏集装箱作业影像](https://commons.wikimedia.org/wiki/File:Maersk_reefer_container_on_a_straddle_carrier_in_APM_Terminals%2C_Rotterdam._%288020736977%29.jpg)（作者和许可见文件页）
+- 罗尔斯·罗伊斯（Rolls-Royce工程集团） · RB211民用宽体飞机发动机：[Speyer技术博物馆民用RB211发动机展品](https://commons.wikimedia.org/wiki/File:Rolls-Royce_RB.211-524B_jet_engine_on_display_at_the_Technik-Museum_Speyer%2C_Baden-W%C3%BCrttemberg%2C_Deutschland_%2853378864284%29.jpg)（作者和许可见文件页）
+- 空中客车（Airbus） · A320 Family单通道客机：[1988年展示的A320原型机档案](https://commons.wikimedia.org/wiki/File:F-WWAI_A320-131_Airbus_Industrie%28prototype%29_FAB_SEP88_%2813753510323%29.jpg)（作者和许可见文件页）
+- 空中客车（Airbus） · A380超大型宽体客机：[Emirates A380客机照片](https://commons.wikimedia.org/wiki/File:Airbus_A380_Eirates.jpg)（作者和许可见文件页）
+- 3M（明尼苏达矿业制造公司） · Scotch遮蔽胶带和透明胶带：[Scotch零售胶带实物](https://commons.wikimedia.org/wiki/File:Scotch_tape.jpg)（作者和许可见文件页）

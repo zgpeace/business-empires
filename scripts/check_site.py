@@ -38,7 +38,7 @@ def check_path(url):
 for name in ["index.html", ".nojekyll", "assets/app.js", "assets/article.js", "assets/styles.css", "assets/theme.js"]:
     check_path(name)
 
-assert len(data["companies"]) >= 79 and len(data["products"]) >= 412
+assert len(data["companies"]) >= 91 and len(data["products"]) >= 452
 check_path("history/README.html")
 check_path("images/industrial-timeline.svg")
 assert all(c.get("era") and c.get("foundedYear") for c in data["companies"])

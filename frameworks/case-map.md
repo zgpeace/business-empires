@@ -1,8 +1,8 @@
-# 79家公司 × 六种经营模型：读完一家公司之后读什么？
+# 91家公司 × 六种经营模型：读完一家公司之后读什么？
 
 [模型目录](README.md) · [公司案例](../README.md) · [生态位地图](../atlas/README.md)
 
-本索引给79家公司各选择两个具有教学价值的观察角度和一个具体检查问题。它不是客观企业分类、得分、排名、或公司声称的战略。部分问题针对历史失败、产品或一段业务，不是集团当前状态。沿链接回到原公司故事、产品、员工资料，再找能回答问题的证据。
+本索引给91家公司各选择两个具有教学价值的观察角度和一个具体检查问题。它不是客观企业分类、得分、排名、或公司声称的战略。部分问题针对历史失败、产品或一段业务，不是集团当前状态。沿链接回到原公司故事、产品、员工资料，再找能回答问题的证据。
 
 | 公司 | 首选模型 | 交叉模型 | 带着这个问题读 |
 | --- | --- | --- | --- |
@@ -85,3 +85,15 @@
 | [77 招商局集团](../cases/77-china-merchants.md) | [组织能力](04-organization.md) | [商业飞轮](01-flywheel.md) | 如何从一家轮船公司发展为连接产业和金融的网络？ |
 | [78 摩根大通（J.P. Morgan / Chase）](../cases/78-jpmorgan.md) | [资本配置](05-capital.md) | [护城河](03-moat.md) | 银行怎样通过组织资金参与工业帝国建设？ |
 | [79 拜耳（Bayer）](../cases/79-bayer.md) | [第二增长曲线](02-second-curve.md) | [资本配置](05-capital.md) | 从染料到医药和农业，科研怎样变成产品组合？ |
+| [80 阿克莱特纺纱工厂体系](../cases/80-arkwright.md) | [组织能力](04-organization.md) | [护城河](03-moat.md) | 工厂是怎样取代家庭作坊的？ |
+| [81 韦奇伍德陶瓷（Wedgwood）](../cases/81-wedgwood.md) | [护城河](03-moat.md) | [第二增长曲线](02-second-curve.md) | 为什么一件普通餐具能变成身份与艺术的商品？ |
+| [82 约翰迪尔（John Deere）](../cases/82-john-deere.md) | [护城河](03-moat.md) | [第二增长曲线](02-second-curve.md) | 为什么农具厂后来会成为数字化农业平台？ |
+| [83 英国石油（bp）](../cases/83-bp.md) | [资本配置](05-capital.md) | [衰败与恢复](06-decline.md) | 怎样把一次资源发现变成长期能源供应体系？ |
+| [84 马士基（A.P. Moller–Maersk）](../cases/84-maersk.md) | [商业飞轮](01-flywheel.md) | [组织能力](04-organization.md) | 为什么标准箱子能改变世界贸易？ |
+| [85 罗尔斯·罗伊斯（Rolls-Royce工程集团）](../cases/85-rolls-royce.md) | [护城河](03-moat.md) | [衰败与恢复](06-decline.md) | 为什么航空发动机厂愿意按飞行小时收费？ |
+| [86 空中客车（Airbus）](../cases/86-airbus.md) | [组织能力](04-organization.md) | [衰败与恢复](06-decline.md) | 如何用跨国合作打破美国民航制造商的优势？ |
+| [87 联合利华（Unilever）](../cases/87-unilever.md) | [商业飞轮](01-flywheel.md) | [资本配置](05-capital.md) | 从一块肥皂到全球快消品牌，复购如何形成？ |
+| [88 3M（明尼苏达矿业制造公司）](../cases/88-3m.md) | [第二增长曲线](02-second-curve.md) | [组织能力](04-organization.md) | 为什么一次失败采矿会变成跨品类创新公司？ |
+| [89 欧莱雅（L’Oréal）](../cases/89-loreal.md) | [护城河](03-moat.md) | [商业飞轮](01-flywheel.md) | 为什么同样是美妆产品，需要多个价位和品牌？ |
+| [90 日立制作所（Hitachi）](../cases/90-hitachi.md) | [第二增长曲线](02-second-curve.md) | [护城河](03-moat.md) | 为什么制造业公司后来会把工业设备和数据连接起来？ |
+| [91 松下控股（Panasonic）](../cases/91-panasonic.md) | [组织能力](04-organization.md) | [第二增长曲线](02-second-curve.md) | 从一个插头到一座新能源汽车电池工厂，能力如何迁移？ |

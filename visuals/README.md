@@ -1,14 +1,14 @@
 # 图解阅读室：先看图，再读企业故事
 
-[全书目录](../README.md) · [公司图鉴](../companies/README.md) · [412项产品故事](../products/README.md) · [全景路线图](../atlas/README.md)
+[全书目录](../README.md) · [公司图鉴](../companies/README.md) · [452项产品故事](../products/README.md) · [全景路线图](../atlas/README.md)
 
-**从案例提炼方法：** [六种商业思维模型、79家公司对应表和SMART工作表](../frameworks/README.md)，以真实案例检验适用条件及反例。
+**从案例提炼方法：** [六种商业思维模型、91家公司对应表和SMART工作表](../frameworks/README.md)，以真实案例检验适用条件及反例。
 
 **跨企业对照：** [5篇专题、19张图解与真实数据](../comparisons/README.md)，对比云计算、AI、芯片、零售及成败路径。
 
 这里不是另一份企业数据清单。选择一张图，从一笔订单、一件产品或一个关键取舍看进一家企业。图中**机制示意**与**历史实测数据**、**算术假设**分开标注；箭头要结合标题理解，相关不是因果证明。完整来源和企业档案在原章。
 
-**继续深入产品：** [162张产品决策图与10张计算专题图](../product-visuals/README.md)，将企业级机制深入到逐个产品的取舍、成长、资金流与竞争。
+**继续深入产品：** [202张产品决策图与10张计算专题图](../product-visuals/README.md)，将企业级机制深入到逐个产品的取舍、成长、资金流与竞争。
 
 ## 先从三个生活场景开始
 
@@ -30,7 +30,7 @@
 
 [对象储存 S3](../products/01-amazon.md#p05) · [计算实例 EC2](../products/01-amazon.md#p06) · [事件函数 Lambda](../products/01-amazon.md#p08)
 
-## 79 家公司：按问题而不是术语阅读
+## 91 家公司：按问题而不是术语阅读
 
 | 公司 | 图解关键问题 | 图解 | 原章 |
 | --- | --- | --- | --- |
@@ -113,6 +113,18 @@
 | 招商局集团 | 如何从一家轮船公司发展为连接产业和金融的网络？ | [成长路径](77-china-merchants.svg) | [故事](../cases/77-china-merchants.md#图解开场) |
 | 摩根大通（J.P. Morgan / Chase） | 银行怎样通过组织资金参与工业帝国建设？ | [成长路径](78-jpmorgan.svg) | [故事](../cases/78-jpmorgan.md#图解开场) |
 | 拜耳（Bayer） | 从染料到医药和农业，科研怎样变成产品组合？ | [成长路径](79-bayer.svg) | [故事](../cases/79-bayer.md#图解开场) |
+| 阿克莱特纺纱工厂体系 | 工厂是怎样取代家庭作坊的？ | [成长路径](80-arkwright.svg) | [故事](../cases/80-arkwright.md#图解开场) |
+| 韦奇伍德陶瓷（Wedgwood） | 为什么一件普通餐具能变成身份与艺术的商品？ | [成长路径](81-wedgwood.svg) | [故事](../cases/81-wedgwood.md#图解开场) |
+| 约翰迪尔（John Deere） | 为什么农具厂后来会成为数字化农业平台？ | [成长路径](82-john-deere.svg) | [故事](../cases/82-john-deere.md#图解开场) |
+| 英国石油（bp） | 怎样把一次资源发现变成长期能源供应体系？ | [成长路径](83-bp.svg) | [故事](../cases/83-bp.md#图解开场) |
+| 马士基（A.P. Moller–Maersk） | 为什么标准箱子能改变世界贸易？ | [成长路径](84-maersk.svg) | [故事](../cases/84-maersk.md#图解开场) |
+| 罗尔斯·罗伊斯（Rolls-Royce工程集团） | 为什么航空发动机厂愿意按飞行小时收费？ | [成长路径](85-rolls-royce.svg) | [故事](../cases/85-rolls-royce.md#图解开场) |
+| 空中客车（Airbus） | 如何用跨国合作打破美国民航制造商的优势？ | [成长路径](86-airbus.svg) | [故事](../cases/86-airbus.md#图解开场) |
+| 联合利华（Unilever） | 从一块肥皂到全球快消品牌，复购如何形成？ | [成长路径](87-unilever.svg) | [故事](../cases/87-unilever.md#图解开场) |
+| 3M（明尼苏达矿业制造公司） | 为什么一次失败采矿会变成跨品类创新公司？ | [成长路径](88-3m.svg) | [故事](../cases/88-3m.md#图解开场) |
+| 欧莱雅（L’Oréal） | 为什么同样是美妆产品，需要多个价位和品牌？ | [成长路径](89-loreal.svg) | [故事](../cases/89-loreal.md#图解开场) |
+| 日立制作所（Hitachi） | 为什么制造业公司后来会把工业设备和数据连接起来？ | [成长路径](90-hitachi.svg) | [故事](../cases/90-hitachi.md#图解开场) |
+| 松下控股（Panasonic） | 从一个插头到一座新能源汽车电池工厂，能力如何迁移？ | [成长路径](91-panasonic.svg) | [故事](../cases/91-panasonic.md#图解开场) |
 
 ## 算一算：十个最值得用数字画出来的问题
 
@@ -157,3 +169,9 @@
 ### 合同薪资专题图
 
 [波音IAM 751合同小时工资区间](boeing-iam-wage-ranges.svg) · [来源与解读](../compensation/73-boeing.md)。
+
+### 第三批劳动与薪酬专题图
+
+[Cromford历史劳动排班](arkwright-schedule.svg) · [证据](../compensation/80-arkwright.md)
+
+[Rolls-Royce同职位地区报价](rolls-royce-location-pay.svg) · [证据](../compensation/85-rolls-royce.md)

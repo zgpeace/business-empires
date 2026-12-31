@@ -6,7 +6,7 @@
 
 ![从蒸汽动力到AI的六个历史阶段](../images/industrial-timeline.svg)
 
-本页按案例起点组织全部 **79** 家已写企业（两批共24家新增、77个新增产品或业务故事），时间段用于导航，不代表每家公司只属于该时代。工业革命以来的企业没有统一、可穷尽的名单；下方另外列出拟建设主题。历史上存在特许经营、殖民剥削或垄断等情况，应结合制度、劳工、环境及竞争责任分析，而非只讲成功。
+本页按案例起点组织全部 **91** 家已写企业（三批共36家新增、117个新增产品或业务故事），时间段用于导航，不代表每家公司只属于该时代。工业革命以来的企业没有统一、可穷尽的名单；下方另外列出拟建设主题。历史上存在特许经营、殖民剥削或垄断等情况，应结合制度、劳工、环境及竞争责任分析，而非只讲成功。
 
 ## 先读12家新增企业：从工业底座到计算与汽车
 
@@ -42,21 +42,41 @@
 | [壳牌（Shell） · 1907](../cases/71-shell.md) | 为何运输油品的小公司会变成全球能源网络？ | [3项](../products/71-shell.md) | 2026Q3综合天然气调整后收益约30亿美元（分部口径） |
 | [波音（Boeing） · 1916](../cases/73-boeing.md) | 航空企业怎样把昂贵原型变成全球航空公司的标准机队？ | [4项](../products/73-boeing.md) | 2026Q3商业飞机分部收入107亿美元、经营利润率-6.5% |
 
-## 全部79家：按创立时代浏览
+## 第三批12家：纺织、陶瓷、农业、能源、航空与全球消费
 
-### 1760–1849 · 蒸汽、机械化与早期工业（7 家）
+| 企业与成立起点 | 商业问题 | 详细产品故事 | 最近核实节点 |
+| --- | --- | --- | --- |
+| [韦奇伍德陶瓷（Wedgwood） · 1759](../cases/81-wedgwood.md) | 为什么一件普通餐具能变成身份与艺术的商品？ | [3项](../products/81-wedgwood.md) | 2026年前三季Fiskars Vita分部营收4.127亿欧元（含多个品牌，非Wedgwood销售额） |
+| [阿克莱特纺纱工厂体系 · 1771](../cases/80-arkwright.md) | 工厂是怎样取代家庭作坊的？ | [3项](../products/80-arkwright.md) | 2026年Cromford Mills公布遗产修复与培训设施构想，尚属规划；无原企业当代财报 |
+| [约翰迪尔（John Deere） · 1837](../cases/82-john-deere.md) | 为什么农具厂后来会成为数字化农业平台？ | [3项](../products/82-john-deere.md) | 2026-11-25 FY26总销售及收入477.04亿美元、同比+4%；Q4收入121.15亿美元 |
+| [3M（明尼苏达矿业制造公司） · 1902](../cases/88-3m.md) | 为什么一次失败采矿会变成跨品类创新公司？ | [3项](../products/88-3m.md) | 2026Q3 GAAP销售66亿美元、经营利润率23.7%，为现3M集团统计 |
+| [马士基（A.P. Moller–Maersk） · 1904](../cases/84-maersk.md) | 为什么标准箱子能改变世界贸易？ | [3项](../products/84-maersk.md) | 2026Q3集团EBITDA 47亿美元、EBIT 33亿美元；物流与服务收入同比+13%、EBIT率5.8% |
+| [罗尔斯·罗伊斯（Rolls-Royce工程集团） · 1906](../cases/85-rolls-royce.md) | 为什么航空发动机厂愿意按飞行小时收费？ | [3项](../products/85-rolls-royce.md) | 2026-12-11全年指引：基础经营利润47–49亿英镑，自由现金流38–40亿英镑，非实际结果 |
+| [英国石油（bp） · 1909](../cases/83-bp.md) | 怎样把一次资源发现变成长期能源供应体系？ | [3项](../products/83-bp.md) | 2026Q3基础重置成本利润84.58亿美元、经营现金流148.29亿美元；12月15日战略更新 |
+| [欧莱雅（L’Oréal） · 1909](../cases/89-loreal.md) | 为什么同样是美妆产品，需要多个价位和品牌？ | [4项](../products/89-loreal.md) | 2026-10-22披露前九个月销售353.3亿欧元，同比报告增长7.7%、同口径增长6.9% |
+| [日立制作所（Hitachi） · 1910](../cases/90-hitachi.md) | 为什么制造业公司后来会把工业设备和数据连接起来？ | [3项](../products/90-hitachi.md) | 截至2026-09-30六个月，归母净利4166.21亿日元；上年同期4728.62亿日元 |
+| [松下控股（Panasonic） · 1918](../cases/91-panasonic.md) | 从一个插头到一座新能源汽车电池工厂，能力如何迁移？ | [4项](../products/91-panasonic.md) | 截至2026-09-30六个月净销售4.09252万亿日元，对比3.820476万亿，集团合并口径 |
+| [联合利华（Unilever） · 1930](../cases/87-unilever.md) | 从一块肥皂到全球快消品牌，复购如何形成？ | [4项](../products/87-unilever.md) | 2026Q3营业额133亿欧元、基础销售增长5.2%（量+2.9%、价格+2.3%）；冰淇淋已分离 |
+| [空中客车（Airbus） · 1970](../cases/86-airbus.md) | 如何用跨国合作打破美国民航制造商的优势？ | [4项](../products/86-airbus.md) | 2026年前九个月交付547架商用飞机、84个客户；净订单1105架，9月底积压订单9310架（订单≠交付） |
+
+## 全部91家：按创立时代浏览
+
+### 1750–1849 · 蒸汽、机械化与早期工业（10 家）
 
 关键产业：纺织、机械动力、运河、早期铁路。
 
+- 1759 · [韦奇伍德陶瓷（Wedgwood）](../cases/81-wedgwood.md) — 陶瓷工艺与消费品牌
+- 1771 · [阿克莱特纺纱工厂体系](../cases/80-arkwright.md) — 机械纺纱、工厂与早期工业组织
 - 1775 · [博尔顿与瓦特 Boulton & Watt](../cases/60-boulton-watt.md) — 蒸汽动力与工业设备
 - 1802 · [杜邦 DuPont](../cases/61-dupont.md) — 化学工业、聚合物与先进材料
 - 1811 · [克虏伯 / 蒂森克虏伯](../cases/68-krupp.md) — 钢铁与工业工程
 - 1837 · [Hermès 爱马仕](../cases/15-hermes.md) — 高端皮具、时装及配饰
 - 1837 · [Procter & Gamble 宝洁](../cases/34-pg.md) — 家用清洁、个人护理与消费品
+- 1837 · [约翰迪尔（John Deere）](../cases/82-john-deere.md) — 农业机械与精准农业
 - 1846 · [宾夕法尼亚铁路 Pennsylvania Railroad](../cases/63-pennsylvania-railroad.md) — 货运铁路、客运与车站工程
 - 1847 · [西门子 Siemens](../cases/62-siemens.md) — 电气工程、工业自动化与轨道交通
 
-### 1850–1913 · 钢铁、石油、电气与量产（21 家）
+### 1850–1913 · 钢铁、石油、电气与量产（27 家）
 
 关键产业：铁路、重工业、电力通信、城市与汽车。
 
@@ -77,24 +97,32 @@
 - 1892 · [Coca-Cola 可口可乐](../cases/41-coke.md) — 非酒精饮料与品牌授权
 - 1892 · [通用电气 General Electric](../cases/58-general-electric.md) — 电气、能源、航空、医疗
 - 1901 · [卡内基钢铁 / 美国钢铁 U.S. Steel](../cases/64-us-steel.md) — 钢铁制造、板材与一体化工厂
+- 1902 · [3M（明尼苏达矿业制造公司）](../cases/88-3m.md) — 工业材料、胶粘与办公用品
 - 1903 · [福特汽车 Ford](../cases/59-ford.md) — 汽车生产、皮卡与车队服务
+- 1904 · [马士基（A.P. Moller–Maersk）](../cases/84-maersk.md) — 集装箱航运、码头与供应链物流
+- 1906 · [罗尔斯·罗伊斯（Rolls-Royce工程集团）](../cases/85-rolls-royce.md) — 民用航空动力与长期服务
 - 1907 · [壳牌（Shell）](../cases/71-shell.md) — 石油、天然气与零售能源
 - 1908 · [通用汽车 General Motors](../cases/65-general-motors.md) — 汽车多品牌、汽车金融及电动化
+- 1909 · [欧莱雅（L’Oréal）](../cases/89-loreal.md) — 美妆、专业美发及数字体验
+- 1909 · [英国石油（bp）](../cases/83-bp.md) — 石油、天然气与能源零售
+- 1910 · [日立制作所（Hitachi）](../cases/90-hitachi.md) — 电机、城市基础设施与数字工业
 - 1911 · [国际商业机器 IBM](../cases/66-ibm.md) — 数据处理、计算平台与混合云
 
-### 1914–1945 · 规模制造与组织革命（7 家）
+### 1914–1945 · 规模制造与组织革命（9 家）
 
 关键产业：企业管理、汽车、通信、材料与消费品牌。
 
 - 1916 · [波音（Boeing）](../cases/73-boeing.md) — 民用商用飞机
+- 1918 · [松下控股（Panasonic）](../cases/91-panasonic.md) — 家电、电子制造与电池
 - 1921 · [Gucci 古驰](../cases/31-gucci.md) — 高端皮具、鞋履与时装
 - 1923 · [The Walt Disney Company 迪士尼](../cases/16-disney.md) — 影视内容、乐园与授权
+- 1930 · [联合利华（Unilever）](../cases/87-unilever.md) — 日化、个人护理与食品品牌
 - 1931 · [Porsche 保时捷](../cases/26-porsche.md) — 跑车、高端 SUV 与电动车
 - 1932 · [LEGO 乐高](../cases/09-lego.md) — 积木玩具与主题娱乐
 - 1937 · [丰田汽车 Toyota](../cases/67-toyota.md) — 汽车、生产系统与混合动力
 - 1940 · [McDonald's 麦当劳](../cases/12-mcdonalds.md) — 快餐与加盟经营
 
-### 1946–1979 · 战后消费、电子与计算机（13 家）
+### 1946–1979 · 战后消费、电子与计算机（14 家）
 
 关键产业：供应链、家电、航空、电视、半导体与计算。
 
@@ -106,6 +134,7 @@
 - 1967 · [Southwest Airlines 西南航空](../cases/27-southwest.md) — 民航客运
 - 1968 · [Intel 英特尔](../cases/08-intel.md) — 处理器、半导体与制造
 - 1969 · [AMD 超威半导体](../cases/55-amd.md) — CPU、GPU 与计算平台
+- 1970 · [空中客车（Airbus）](../cases/86-airbus.md) — 民用商用飞机
 - 1971 · [FedEx 联邦快递](../cases/24-fedex.md) — 快递、航空货运与物流
 - 1971 · [Starbucks 星巴克](../cases/11-starbucks.md) — 咖啡饮品、食品与门店零售
 - 1972 · [Atari 雅达利](../cases/36-atari.md) — 电子游戏与游戏硬件
@@ -159,10 +188,10 @@
 
 | 重点年代 | 待研究的企业或产业谱系（含部分既有公司扩展主题） |
 | --- | --- |
-| 1760–1849 | Arkwright机械纺纱体系、Wedgwood陶瓷、Cockerill、Vickers前身、Jardine Matheson、P&O、Cunard、B&O Railroad、John Deere、Procter & Gamble（已写） |
-| 1850–1913 | BP前身、Rothschild银行网络（起源较早，工业融资专题）、Coca-Cola（已写）、Sears、Woolworth、NCR、Mitsui、住友工业谱系、Hitachi、Nippon Steel前身、南满铁路（殖民历史须独立审慎处理）、开平矿务局、汉冶萍、张謇大生纱厂 |
-| 1914–1945 | RCA、Rolls-Royce（1906创办，航空扩张主要在此阶段）、Chrysler、Volkswagen、BMW、Panasonic、Toshiba谱系、Canon、Unilever、3M（1902成立，工业创新）、Disney（已写）、Mercedes-Benz谱系、China Resources华润 |
-| 1946–1979 | Samsung（三星1938起步，电子扩张）、Honda、Hyundai、LG、Airbus、Nokia（1865起步，电信转型）、Ericsson（1876起步，电信扩张）、Motorola、Xerox、HP（1939起步）、Texas Instruments、Fairchild Semiconductor、Maersk（1904起步，集装箱化）、DHL、中国石油工业体系、中国一汽、海尔前史 |
+| 1750–1849 | Cockerill、Vickers前身、Jardine Matheson、P&O、Cunard、B&O Railroad、Procter & Gamble（已写） |
+| 1850–1913 | Rothschild银行网络（起源较早，工业融资专题）、Coca-Cola（已写）、Sears、Woolworth、NCR、Mitsui、住友工业谱系、Nippon Steel前身、南满铁路（殖民历史须独立审慎处理）、开平矿务局、汉冶萍、张謇大生纱厂 |
+| 1914–1945 | RCA、Chrysler、Volkswagen、BMW、Toshiba谱系、Canon、Disney（已写）、Mercedes-Benz谱系、China Resources华润 |
+| 1946–1979 | Samsung（三星1938起步，电子扩张）、Honda、Hyundai、LG、Nokia（1865起步，电信转型）、Ericsson（1876起步，电信扩张）、Motorola、Xerox、HP（1939起步）、Texas Instruments、Fairchild Semiconductor、DHL、中国石油工业体系、中国一汽、海尔前史 |
 | 1980–1999 | TSMC、ASML、Cisco、Oracle（1977起步）、SAP（1972起步）、Dell、Qualcomm、Adobe、ARM、Samsung Electronics、联想、华为、中兴、海尔、格力、比亚迪、台达电子、中芯国际前史、Alibaba（已写）、Amazon（已写） |
 | 2000–至今 | 中芯国际、宁德时代（CATL）、字节跳动、滴滴、Zoom、Salesforce（1999创办，SaaS扩张）、ServiceNow、Palantir、Stripe、Shopify、Mercado Libre、Spotify、ARM与ASML后续产品扩展、Microsoft/Azure（已写，后续深化）、DeepMind（已写）、OpenAI（已写） |
 

@@ -1,16 +1,16 @@
-# 重量级产品成长史 · 79 家公司 / 412 项产品与业务
+# 重量级产品成长史 · 91 家公司 / 452 项产品与业务
 
 [全书目录](../README.md) · [企业文化与员工发展](../culture/README.md) · [公司图鉴](../companies/README.md) · [生态位全景](../atlas/README.md)
 
-**从案例提炼方法：** [六种商业思维模型、79家公司对应表和SMART工作表](../frameworks/README.md)，以真实案例检验适用条件及反例。
+**从案例提炼方法：** [六种商业思维模型、91家公司对应表和SMART工作表](../frameworks/README.md)，以真实案例检验适用条件及反例。
 
 **跨企业对照：** [5篇专题、19张图解与真实数据](../comparisons/README.md)，对比云计算、AI、芯片、零售及成败路径。
 
 **资料核对截止：2026-12-30（北京时间）。** 原案例延续到最近有可靠公开证据的产品或经营节点；上市、预览、正式商用、交付、财务结果及未来计划分别标注。公司未公开的产品级营收、利润、市场份额不拿集团数据冒充。个别历史品牌无连续数据，明确记录可核实的最后节点与局限。
 
-[162项产品决策与成长图及10张专题图](../product-visuals/README.md)：覆盖79家公司，按真实需求、旧方案、新选择、扩张节点、数据与竞争边界阅读。原有335项及两批新纳入77项产品的史实、图片和资料保留。
+[202项产品决策与成长图及10张专题图](../product-visuals/README.md)：覆盖91家公司，按真实需求、旧方案、新选择、扩张节点、数据与竞争边界阅读。原有335项及三批新纳入117项产品的史实、图片和资料保留。
 
-**412 项各自独立展开**：背景与选择、成长故事、关键数据、竞争对手与验证、产品或服务视觉资料及出处。原有公司时间线继续保留；历史档案照片和原创机制图并列，逐产品入口直接跳至对应章节。历史业务、研究成果、失败项目和不同渠道按实际口径标明。图片为有出处的外链，少数难以取得合适照片的案例采用原创机制示意图；外部页面和图库可能变更。
+**452 项各自独立展开**：背景与选择、成长故事、关键数据、竞争对手与验证、产品或服务视觉资料及出处。原有公司时间线继续保留；历史档案照片和原创机制图并列，逐产品入口直接跳至对应章节。历史业务、研究成果、失败项目和不同渠道按实际口径标明。图片为有出处的外链，少数难以取得合适照片的案例采用原创机制示意图；外部页面和图库可能变更。
 
 每篇沿着真实需求、首版产品、产品化与扩张、规模证据和所遇限制展开；SMART（具体、可衡量、可实现、相关、有时限）是读者的复盘及试点验收框架，不是历史企业内部 KPI 的推定。
 
@@ -95,3 +95,15 @@
 | [招商局集团](../cases/77-china-merchants.md#重量级产品成长史) | [3 项逐项详解](77-china-merchants.md) | 如何从一家轮船公司发展为连接产业和金融的网络？ | 招商港口集团股份有限公司2026Q3扣非归母净利11.92亿元（A股上市公司当季） | [核对资料](https://www.cmport.com.hk/UpFiles/bpic/2026-10/20261029052303640.pdf) |
 | [摩根大通（J.P. Morgan / Chase）](../cases/78-jpmorgan.md#重量级产品成长史) | [3 项逐项详解](78-jpmorgan.md) | 银行怎样通过组织资金参与工业帝国建设？ | 2026Q3总净营收501.72亿美元（未经审计合并口径） | [核对资料](https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/quarterly-earnings/2026/3rd-quarter/corp-q3-2026.pdf) |
 | [拜耳（Bayer）](../cases/79-bayer.md#重量级产品成长史) | [3 项逐项详解](79-bayer.md) | 从染料到医药和农业，科研怎样变成产品组合？ | 2026Q3集团销售100.53亿欧元；上年同期96.60亿欧元（报告增长4.1%） | [核对资料](https://reports.bayer.com/quarterly-statement-q3-2026/en/earnings-performance.html) |
+| [阿克莱特纺纱工厂体系](../cases/80-arkwright.md#重量级产品成长史) | [3 项逐项详解](80-arkwright.md) | 工厂是怎样取代家庭作坊的？ | 2026年Cromford Mills公布遗产修复与培训设施构想，尚属规划；无原企业当代财报 | [核对资料](https://www.cromfordmills.org.uk/news/have-your-say/) |
+| [韦奇伍德陶瓷（Wedgwood）](../cases/81-wedgwood.md#重量级产品成长史) | [3 项逐项详解](81-wedgwood.md) | 为什么一件普通餐具能变成身份与艺术的商品？ | 2026年前三季Fiskars Vita分部营收4.127亿欧元（含多个品牌，非Wedgwood销售额） | [核对资料](https://fiskarsgroup.com/wp-content/uploads/2026/10/FiskarsGroup_Q3-2026_en.pdf) |
+| [约翰迪尔（John Deere）](../cases/82-john-deere.md#重量级产品成长史) | [3 项逐项详解](82-john-deere.md) | 为什么农具厂后来会成为数字化农业平台？ | 2026-11-25 FY26总销售及收入477.04亿美元、同比+4%；Q4收入121.15亿美元 | [核对资料](https://www.deere.com/en-us/john-deere-news/fy26-fourth-quarter-earnings) |
+| [英国石油（bp）](../cases/83-bp.md#重量级产品成长史) | [3 项逐项详解](83-bp.md) | 怎样把一次资源发现变成长期能源供应体系？ | 2026Q3基础重置成本利润84.58亿美元、经营现金流148.29亿美元；12月15日战略更新 | [核对资料](https://www.bp.com/en-US/press-and-publications/press-releases/third-quarter-2026-results) |
+| [马士基（A.P. Moller–Maersk）](../cases/84-maersk.md#重量级产品成长史) | [3 项逐项详解](84-maersk.md) | 为什么标准箱子能改变世界贸易？ | 2026Q3集团EBITDA 47亿美元、EBIT 33亿美元；物流与服务收入同比+13%、EBIT率5.8% | [核对资料](https://www.maersk.com/news/articles/2026/11/05/maersk-higher-earnings-raises-full-year-guidance) |
+| [罗尔斯·罗伊斯（Rolls-Royce工程集团）](../cases/85-rolls-royce.md#重量级产品成长史) | [3 项逐项详解](85-rolls-royce.md) | 为什么航空发动机厂愿意按飞行小时收费？ | 2026-12-11全年指引：基础经营利润47–49亿英镑，自由现金流38–40亿英镑，非实际结果 | [核对资料](https://www.rolls-royce.com/media/press-releases/2026/12-11-2026-rr-holdings-plc-trading-update.aspx) |
+| [空中客车（Airbus）](../cases/86-airbus.md#重量级产品成长史) | [4 项逐项详解](86-airbus.md) | 如何用跨国合作打破美国民航制造商的优势？ | 2026年前九个月交付547架商用飞机、84个客户；净订单1105架，9月底积压订单9310架（订单≠交付） | [核对资料](https://mediaassets.airbus.com/pm_38_946_946371-m2y4s6v7cr.pdf) |
+| [联合利华（Unilever）](../cases/87-unilever.md#重量级产品成长史) | [4 项逐项详解](87-unilever.md) | 从一块肥皂到全球快消品牌，复购如何形成？ | 2026Q3营业额133亿欧元、基础销售增长5.2%（量+2.9%、价格+2.3%）；冰淇淋已分离 | [核对资料](https://www.unilever.com/investors/results-events/results-events-webcasts/latest-results/) |
+| [3M（明尼苏达矿业制造公司）](../cases/88-3m.md#重量级产品成长史) | [3 项逐项详解](88-3m.md) | 为什么一次失败采矿会变成跨品类创新公司？ | 2026Q3 GAAP销售66亿美元、经营利润率23.7%，为现3M集团统计 | [核对资料](https://investors.3m.com/news-events/press-releases/detail/1946/3m-reports-third-quarter-2026-results-raises-full-year-eps) |
+| [欧莱雅（L’Oréal）](../cases/89-loreal.md#重量级产品成长史) | [4 项逐项详解](89-loreal.md) | 为什么同样是美妆产品，需要多个价位和品牌？ | 2026-10-22披露前九个月销售353.3亿欧元，同比报告增长7.7%、同口径增长6.9% | [核对资料](https://www.loreal-finance.com/eng/press-release/sales-30-september-2026) |
+| [日立制作所（Hitachi）](../cases/90-hitachi.md#重量级产品成长史) | [3 项逐项详解](90-hitachi.md) | 为什么制造业公司后来会把工业设备和数据连接起来？ | 截至2026-09-30六个月，归母净利4166.21亿日元；上年同期4728.62亿日元 | [核对资料](https://www.hitachi.com/content/dam/hitachi/global/en/ir/media/library/stock/hit_sr_fy2026_1_en.pdf) |
+| [松下控股（Panasonic）](../cases/91-panasonic.md#重量级产品成长史) | [4 项逐项详解](91-panasonic.md) | 从一个插头到一座新能源汽车电池工厂，能力如何迁移？ | 截至2026-09-30六个月净销售4.09252万亿日元，对比3.820476万亿，集团合并口径 | [核对资料](https://holdings.panasonic/content/dam/holdings/global/en/corporate/investors/pdf/securities-report/Semi-annualReport2027.pdf) |
