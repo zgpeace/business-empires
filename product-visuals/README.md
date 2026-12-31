@@ -1,12 +1,12 @@
 # 产品图解阅读室｜从普通人的问题看产品如何长大
 
-[首页](../README.md) · [全部743项产品故事](../products/README.md) · [163家公司机制图](../visuals/README.md)
+[首页](../README.md) · [全部797项产品故事](../products/README.md) · [175家公司机制图](../visuals/README.md)
 
-**从案例提炼方法：** [六种商业思维模型、163家公司对应表和SMART工作表](../frameworks/README.md)，以真实案例检验适用条件及反例。
+**从案例提炼方法：** [六种商业思维模型、175家公司对应表和SMART工作表](../frameworks/README.md)，以真实案例检验适用条件及反例。
 
 **跨企业对照：** [5篇专题、19张图解与真实数据](../comparisons/README.md)，对比云计算、AI、芯片、零售及成败路径。
 
-这一阶段为 **493 项代表产品、业务、失败项目和研究系统** 单独制作决策与演进图，覆盖全部 163 家公司。每张图先问一个具体问题，画出原先的解决方式和新的选择，再以三个关键节点展示扩张过程。原档案中的产品实物、服务或历史照片全部保留；这些新图是原创机制或数据示意，不是历史实物照片、真实界面截图或公司宣传画。
+这一阶段为 **547 项代表产品、业务、失败项目和研究系统** 单独制作决策与演进图，覆盖全部 175 家公司。每张图先问一个具体问题，画出原先的解决方式和新的选择，再以三个关键节点展示扩张过程。原档案中的产品实物、服务或历史照片全部保留；这些新图是原创机制或数据示意，不是历史实物照片、真实界面截图或公司宣传画。
 
 ## 读图示范
 
@@ -26,7 +26,7 @@
 
 [图解 RDS](01-amazon-p07.svg) · [图解 Bedrock](01-amazon-p13.svg) · [图解 CUDA](51-nvidia-p03.svg) · [图解 DGX](51-nvidia-p05.svg) · [图解 MCP](53-anthropic-p06.svg)
 
-## 按产品查找：493张产品决策与成长图
+## 按产品查找：547张产品决策与成长图
 
 | 公司 | 产品或业务 | 先问一个问题 | 读图 | 读完整故事 |
 | --- | --- | --- | --- | --- |
@@ -523,6 +523,60 @@
 | 大生纱厂与江苏大生集团 | 原棉收购与成包物流 | 原棉供应受季节、质量和运输影响，纱厂停机损失高。 | [图解](163-dasheng-p02.svg) | [故事](../products/163-dasheng.md#p02) |
 | 大生纱厂与江苏大生集团 | 织造与现代纺织产品 | 纱线下游需布料、家纺及服装材料，多组分材料带来新的客户需求。 | [图解](163-dasheng-p03.svg) | [故事](../products/163-dasheng.md#p03) |
 | 大生纱厂与江苏大生集团 | 技术教育、智能纺纱与工业遗产 | 持续生产需要技术人才，传统车间亦面临劳动与质量、能源成本，老厂区保留历史价值。 | [图解](163-dasheng-p04.svg) | [故事](../products/163-dasheng.md#p04) |
+| 施耐德电气（Schneider Electric） | 低压配电与断路器 | 工厂、市政和建筑用电增长，每条回路需要保护与隔离。 | [图解](164-schneider-electric-p01.svg) | [故事](../products/164-schneider-electric.md#p01) |
+| 施耐德电气（Schneider Electric） | Modicon PLC与工业自动化 | 传统继电器控制柜改线慢，产线频繁换配方，故障定位成本高。 | [图解](164-schneider-electric-p02.svg) | [故事](../products/164-schneider-electric.md#p02) |
+| 施耐德电气（Schneider Electric） | APC UPS与数据中心 | 服务器不允许随市电短暂波动停机，供电与冷却均构成容量约束。 | [图解](164-schneider-electric-p03.svg) | [故事](../products/164-schneider-electric.md#p03) |
+| 施耐德电气（Schneider Electric） | EcoStruxure与AVEVA工业软件 | 配电、机器、厂务、生产数据分别在多个系统里，难以发现浪费与异常。 | [图解](164-schneider-electric-p04.svg) | [故事](../products/164-schneider-electric.md#p04) |
+| GKN（Guest, Keen and Nettlefolds） | 铁钢与紧固件 | 工业革命后的铁路与工厂增加铁件、螺钉和钢材需求。 | [图解](165-gkn-p01.svg) | [故事](../products/165-gkn.md#p01) |
+| GKN（Guest, Keen and Nettlefolds） | 等速万向节与汽车传动系统 | 转向轮既需要随角度变化旋转，又要传递发动机或电机扭矩。 | [图解](165-gkn-p02.svg) | [故事](../products/165-gkn.md#p02) |
+| GKN（Guest, Keen and Nettlefolds） | 粉末冶金与Hoeganaes材料 | 复杂金属零件若完全切削会有材料浪费与工序约束。 | [图解](165-gkn-p03.svg) | [故事](../products/165-gkn.md#p03) |
+| GKN（Guest, Keen and Nettlefolds） | 航空结构与复合材料 | 客机厂家希望降低机翼、机身重量，同时守住结构安全和交付节奏。 | [图解](165-gkn-p04.svg) | [故事](../products/165-gkn.md#p04) |
+| 联合技术公司（UTC／RTX谱系） | Pratt & Whitney民航发动机 | 航司在燃油费用、噪音、维护与载运之间寻找经济性。 | [图解](166-united-technologies-p01.svg) | [故事](../products/166-united-technologies.md#p01) |
+| 联合技术公司（UTC／RTX谱系） | Otis电梯与维保 | 楼宇升高后，垂直交通可靠性决定通行体验与使用。 | [图解](166-united-technologies-p02.svg) | [故事](../products/166-united-technologies.md#p02) |
+| 联合技术公司（UTC／RTX谱系） | Carrier暖通空调与冷链 | 建筑舒适度、工厂冷却和运输保鲜分别需要热管理。 | [图解](166-united-technologies-p03.svg) | [故事](../products/166-united-technologies.md#p03) |
+| 联合技术公司（UTC／RTX谱系） | Collins航空系统与客舱 | 每架客机需要不同供应商提供航电、座舱、客舱及通信等一致性部件。 | [图解](166-united-technologies-p04.svg) | [故事](../products/166-united-technologies.md#p04) |
+| ITT（International Telephone & Telegraph） | 国际通信与电话设备 | 跨境电话网络尚不普及，各地规范与设备互通需要资本和运营能力。 | [图解](167-itt-p01.svg) | [故事](../products/167-itt.md#p01) |
+| ITT（International Telephone & Telegraph） | 酒店、保险与多元化组合（历史） | 成熟通信现金流及资本市场追求新增长，集团可用并购获取陌生行业。 | [图解](167-itt-p02.svg) | [故事](../products/167-itt.md#p02) |
+| ITT（International Telephone & Telegraph） | Goulds泵与流程技术 | 化工、水务、食品和工业系统需要可预测的流体输送及维护。 | [图解](167-itt-p03.svg) | [故事](../products/167-itt.md#p03) |
+| ITT（International Telephone & Telegraph） | 摩擦材料与KONI减振 | 汽车制动和悬挂需要大量一致的耐久部件，客户要求配方与不同车型匹配。 | [图解](167-itt-p04.svg) | [故事](../products/167-itt.md#p04) |
+| ITT（International Telephone & Telegraph） | Cannon工业连接器 | 航空与工业机电设备需要可靠且可维护的电气接口；连接失败会造成系统停机。 | [图解](167-itt-p05.svg) | [故事](../products/167-itt.md#p05) |
+| 现代重工（HD Hyundai Heavy Industries） | VLCC超大型油轮 | 石油远洋贸易需要每吨海运成本更低的船舶，韩国尚无成熟大船厂。 | [图解](168-hd-hyundai-heavy-industries-p01.svg) | [故事](../products/168-hd-hyundai-heavy-industries.md#p01) |
+| 现代重工（HD Hyundai Heavy Industries） | LNG运输船 | 天然气液化后需要专用低温货舱，长距离运输和蒸发管理更复杂。 | [图解](168-hd-hyundai-heavy-industries-p02.svg) | [故事](../products/168-hd-hyundai-heavy-industries.md#p02) |
+| 现代重工（HD Hyundai Heavy Industries） | 集装箱船与大型商船 | 贸易集装箱化提升港口装卸、航线网络与船舶容量要求。 | [图解](168-hd-hyundai-heavy-industries-p03.svg) | [故事](../products/168-hd-hyundai-heavy-industries.md#p03) |
+| 现代重工（HD Hyundai Heavy Industries） | 船用发动机与HiMSEN系列 | 海运设备动力与燃料开销直接影响船东经营，推进系统成为船厂交付关键接口。 | [图解](168-hd-hyundai-heavy-industries-p04.svg) | [故事](../products/168-hd-hyundai-heavy-industries.md#p04) |
+| 现代重工（HD Hyundai Heavy Industries） | 海洋工程与海上能源设施 | 海洋项目需要在码头外建造和安装固定、浮式设备；施工窗口和资本支出大。 | [图解](168-hd-hyundai-heavy-industries-p05.svg) | [故事](../products/168-hd-hyundai-heavy-industries.md#p05) |
+| 富士通（Fujitsu） | 电话交换与通信设备 | 城市与机构需要大量电话线路和自动交换，人工接线难扩展。 | [图解](169-fujitsu-p01.svg) | [故事](../products/169-fujitsu.md#p01) |
+| 富士通（Fujitsu） | FACOM计算机与主机 | 科学计算及大型机构账务需可重复准确运算，人工与机械方法局限明显。 | [图解](169-fujitsu-p02.svg) | [故事](../products/169-fujitsu.md#p02) |
+| 富士通（Fujitsu） | Fugaku超级计算与HPC | 研究机构需要大规模并行算力支持模拟及数据分析。 | [图解](169-fujitsu-p03.svg) | [故事](../products/169-fujitsu.md#p03) |
+| 富士通（Fujitsu） | 系统集成与Uvance | 企业旧软件、数据与流程需持续改造，买服务器不自动改善业务。 | [图解](169-fujitsu-p04.svg) | [故事](../products/169-fujitsu.md#p04) |
+| 三洋电机（SANYO） | 自行车灯与便携收音机 | 战后家庭与通勤者需要可负担、适合无稳定电源环境的灯和信息接收。 | [图解](170-sanyo-p01.svg) | [故事](../products/170-sanyo.md#p01) |
+| 三洋电机（SANYO） | 洗衣机及家电 | 手工洗衣耗费时间，家庭用电与自来水普及释放需求。 | [图解](170-sanyo-p02.svg) | [故事](../products/170-sanyo.md#p02) |
+| 三洋电机（SANYO） | eneloop低自放电镍氢电池 | 普通充电电池放置一段时间后电量下降，消费者觉得随手买一次性电池更方便。 | [图解](170-sanyo-p03.svg) | [故事](../products/170-sanyo.md#p03) |
+| 三洋电机（SANYO） | HIT异质结太阳能电池 | 太阳能转换效率与温度特性影响每平方米发电量、设备面积和系统回收期。 | [图解](170-sanyo-p04.svg) | [故事](../products/170-sanyo.md#p04) |
+| 三洋电机（SANYO） | 锂离子及充电电池 | 便携电子产品需要更高能量密度，电池耐久、质量和安全决定客户采购。 | [图解](170-sanyo-p05.svg) | [故事](../products/170-sanyo.md#p05) |
+| 太古集团（Swire） | 中国航业与班轮运输 | 港口贸易需要有规律的货运、客运和中转能力，而不只是一次航行。 | [图解](171-swire-p01.svg) | [故事](../products/171-swire.md#p01) |
+| 太古集团（Swire） | 太古炼糖厂（历史） | 亚洲蔗糖贸易与精炼糖消费需要港口加工设施，原料和市场分布不同。 | [图解](171-swire-p02.svg) | [故事](../products/171-swire.md#p02) |
+| 太古集团（Swire） | 太古船坞（历史） | 航运网络需要可靠的船舶修理，长期依赖海外维修会延长停航。 | [图解](171-swire-p03.svg) | [故事](../products/171-swire.md#p03) |
+| 太古集团（Swire） | 太古地产与城市综合体 | 城市扩张改变旧工业土地的价值，居民与企业需要办公、住宅及商业服务。 | [图解](171-swire-p04.svg) | [故事](../products/171-swire.md#p04) |
+| 太古集团（Swire） | 国泰航空与航空服务 | 香港区域货客运输增长，航空需要国际网络、机队与服务协调。 | [图解](171-swire-p05.svg) | [故事](../products/171-swire.md#p05) |
+| 太古集团（Swire） | 太古可口可乐装瓶及分销 | 饮料品牌需要本地生产、店铺供货、冷藏与路线配送。 | [图解](171-swire-p06.svg) | [故事](../products/171-swire.md#p06) |
+| 开平矿务局与开滦谱系 | 机械化煤矿 | 轮船、铁路、冶金需要稳定燃料，但小矿与浅井产能有限。 | [图解](172-kaiping-mining-p01.svg) | [故事](../products/172-kaiping-mining.md#p01) |
+| 开平矿务局与开滦谱系 | 唐胥铁路与煤炭物流 | 产煤地与用煤地之间运输成本高，低速运煤制约矿井利用率。 | [图解](172-kaiping-mining-p02.svg) | [故事](../products/172-kaiping-mining.md#p02) |
+| 开平矿务局与开滦谱系 | 炼焦煤、焦炭及煤化工（现代） | 钢厂需要符合指标的焦炭，煤炭加工有副产物和价值提升机会。 | [图解](172-kaiping-mining-p03.svg) | [故事](../products/172-kaiping-mining.md#p03) |
+| 汉冶萍煤铁公司 | 汉阳铁厂钢轨与钢铁 | 卢汉铁路等建设需要钢轨，进口材料昂贵且供应依赖外国。 | [图解](173-hanyeping-p01.svg) | [故事](../products/173-hanyeping.md#p01) |
+| 汉冶萍煤铁公司 | 大冶铁矿 | 大型铁厂依赖适宜的铁矿石，采购与运输容易卡住产量。 | [图解](173-hanyeping-p02.svg) | [故事](../products/173-hanyeping.md#p02) |
+| 汉冶萍煤铁公司 | 萍乡煤矿与焦炭 | 炼铁不仅要矿，还需适合焦化的煤与可靠供应，单厂无法解决燃料问题。 | [图解](173-hanyeping-p03.svg) | [故事](../products/173-hanyeping.md#p03) |
+| 汉冶萍煤铁公司 | 跨省煤铁联合与设备迁建（历史业务） | 煤、矿、钢厂分别位于不同区域，单靠自产不能解决跨省运输与资金。 | [图解](173-hanyeping-p04.svg) | [故事](../products/173-hanyeping.md#p04) |
+| 宝钢（宝钢股份／中国宝武谱系） | 一贯制钢铁与热轧钢卷 | 机械、建筑与制造需要大量质量稳定的板材，中国工业化需要现代连续产线。 | [图解](174-baosteel-p01.svg) | [故事](../products/174-baosteel.md#p01) |
+| 宝钢（宝钢股份／中国宝武谱系） | 汽车冷轧与涂镀钢板 | 汽车厂冲压车身要求钢材强度、成形和表面质量一致，进口替代有机会。 | [图解](174-baosteel-p02.svg) | [故事](../products/174-baosteel.md#p02) |
+| 宝钢（宝钢股份／中国宝武谱系） | 电工钢／硅钢 | 变压器、电机、新能源汽车需要控制铁芯损耗，普通钢不能满足效率要求。 | [图解](174-baosteel-p03.svg) | [故事](../products/174-baosteel.md#p03) |
+| 宝钢（宝钢股份／中国宝武谱系） | 低碳钢铁与氢基直接还原路线 | 传统钢铁生产能耗与碳排较高，客户要求低碳材料但建设成本难预测。 | [图解](174-baosteel-p04.svg) | [故事](../products/174-baosteel.md#p04) |
+| 美的集团（Midea） | 风扇、空调与智能家居 | 家庭需要可负担的通风与制冷，早期技术、渠道和品牌进入门槛增高。 | [图解](175-midea-p01.svg) | [故事](../products/175-midea.md#p01) |
+| 美的集团（Midea） | 洗衣机与小天鹅洗护 | 家庭消费升级要求洗护质量、容量、水电效率及服务。 | [图解](175-midea-p02.svg) | [故事](../products/175-midea.md#p02) |
+| 美的集团（Midea） | 压缩机、电机与工业技术 | 空调整机依赖压缩机、电机及控制核心零组件，供应和效率容易成为瓶颈。 | [图解](175-midea-p03.svg) | [故事](../products/175-midea.md#p03) |
+| 美的集团（Midea） | 多联机、楼宇控制与数据中心冷却 | 大型公共建筑和数据中心负荷集中，设备与能耗需要整体管理。 | [图解](175-midea-p04.svg) | [故事](../products/175-midea.md#p04) |
+| 美的集团（Midea） | KUKA工业机器人与自动化 | 工厂需精准、可重复动作，例如搬运、装配与不同负载零件的柔性生产。 | [图解](175-midea-p05.svg) | [故事](../products/175-midea.md#p05) |
+| 美的集团（Midea） | 安得智联与物流协同 | 大型家电零件与整机的库存和跨仓配送复杂，旺季订单容易造成库存错配。 | [图解](175-midea-p06.svg) | [故事](../products/175-midea.md#p06) |
 
 ## 算清楚一笔账：10张专题图
 

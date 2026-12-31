@@ -1,8 +1,8 @@
-# 163 家公司：中美薪酬体系、工作强度与晋升横向研究
+# 175 家公司：中美薪酬体系、工作强度与晋升横向研究
 
 [全书目录](../README.md) · [文化与员工发展](../culture/README.md) · [公司图鉴](../companies/README.md) · [可下载/筛选原始数据 CSV](data.csv) · [67组中美同职级软件工程师对照](same-role-benchmark.md) · [工作强度与晋升实证](work-and-promotion.md) · [职业指标CSV](career-metrics.csv)
 
-**更新核对：2026-12-31（北京时间；旧档保留原核对日）。** 已建立163家公司的独立薪酬专题。共 596 条薪酬/奖励观测（含历史报价、同职级不同源快照、原始币种分表、前线个案；不是员工样本数）。123 家至少有一地可解释数值；美国 112 家、中国大陆 69 家、两地各有数据 58 家。两地都有数字不代表存在同岗数据。未核实有效薪资的易到、太子奶和本次若干历史企业保留专页和历史风险。全量来源、职位、地点、单位、奖金与股权的可核实分项见CSV和各章。
+**更新核对：2026-12-31（北京时间；旧档保留原核对日）。** 已建立175家公司的独立薪酬专题。共 619 条薪酬/奖励观测（含历史报价、同职级不同源快照、原始币种分表、前线个案；不是员工样本数）。132 家至少有一地可解释数值；美国 117 家、中国大陆 75 家、两地各有数据 60 家。两地都有数字不代表存在同岗数据。未核实有效薪资的易到、太子奶和本次若干历史企业保留专页和历史风险。全量来源、职位、地点、单位、奖金与股权的可核实分项见CSV和各章。
 
 **第二轮更新：** 新增54条独立薪酬观测，强化中国职级、基础工资/奖金/股权拆分与AI基础设施官方职位报价；形成42组同公司同职级的中美软件工程师对照、8组近似零售岗位对照与34条职业发展及工时/股权覆盖指标。 [独立对照](same-role-benchmark.md) · [工时与晋升专章](work-and-promotion.md)。
 
@@ -23,6 +23,8 @@
 **第八批历史扩展：** 新增26条薪酬观测与13条职业指标（合计108条）；新增UPS合同工资档位与岗位报价，不把异地、异岗或不同时期数据当同级对照。
 
 **第九批历史扩展：** 新增16条薪酬观测与16条职业指标（合计124条）；Nucor底薪、生产奖金与实际历史岗位收入分离，Stellantis合同历史工资阶梯及NCR两家公司招聘分表；没有同岗匹配，不加入中美同职级工程师对照。
+
+**第十批历史扩展：** 新增23条薪酬观测与21条职业指标（合计145条）；施耐德报价分中美、GKN航空与粉末冶金按雇主区分、开滦与宝钢按集团及子公司区分；美的远航项目学员30%晋升是特定队列，不是公司晋升率。没有同岗匹配，不加入中美同职级工程师对照。
 
 ## 统计口径（先选可比组，再比较数字）
 
@@ -185,7 +187,7 @@
 
 没有可靠的逐职级平均晋升时间、通过率或实际周均工时的公司，一律保留缺失；尤其不把年资或内部提拔比率加工成晋升年限。请使用各章的风险、工时来源、福利和SMART核验证据，不做无依据的强度评分或公司好坏排名。
 
-## 163 家企业逐项薪酬与成长研究
+## 175 家企业逐项薪酬与成长研究
 
 | 公司 | 美国薪酬观测 | 中国大陆薪酬观测 | 薪酬/福利/晋升详解 |
 | --- | ---: | ---: | --- |
@@ -352,6 +354,18 @@
 | [美国无线电公司（RCA）](../cases/161-rca.md) | 0 | 0 | [薪酬专题](161-rca.md) · [文化](../culture/161-rca.md) |
 | [国民收银机公司（NCR）](../cases/162-ncr.md) | 3 | 0 | [薪酬专题](162-ncr.md) · [文化](../culture/162-ncr.md) |
 | [大生纱厂与江苏大生集团](../cases/163-dasheng.md) | 0 | 1 | [薪酬专题](163-dasheng.md) · [文化](../culture/163-dasheng.md) |
+| [施耐德电气（Schneider Electric）](../cases/164-schneider-electric.md) | 3 | 3 | [薪酬专题](164-schneider-electric.md) · [文化](../culture/164-schneider-electric.md) |
+| [GKN（Guest, Keen and Nettlefolds）](../cases/165-gkn.md) | 2 | 4 | [薪酬专题](165-gkn.md) · [文化](../culture/165-gkn.md) |
+| [联合技术公司（UTC／RTX谱系）](../cases/166-united-technologies.md) | 1 | 0 | [薪酬专题](166-united-technologies.md) · [文化](../culture/166-united-technologies.md) |
+| [ITT（International Telephone & Telegraph）](../cases/167-itt.md) | 1 | 0 | [薪酬专题](167-itt.md) · [文化](../culture/167-itt.md) |
+| [现代重工（HD Hyundai Heavy Industries）](../cases/168-hd-hyundai-heavy-industries.md) | 0 | 0 | [薪酬专题](168-hd-hyundai-heavy-industries.md) · [文化](../culture/168-hd-hyundai-heavy-industries.md) |
+| [富士通（Fujitsu）](../cases/169-fujitsu.md) | 1 | 0 | [薪酬专题](169-fujitsu.md) · [文化](../culture/169-fujitsu.md) |
+| [三洋电机（SANYO）](../cases/170-sanyo.md) | 0 | 0 | [薪酬专题](170-sanyo.md) · [文化](../culture/170-sanyo.md) |
+| [太古集团（Swire）](../cases/171-swire.md) | 0 | 2 | [薪酬专题](171-swire.md) · [文化](../culture/171-swire.md) |
+| [开平矿务局与开滦谱系](../cases/172-kaiping-mining.md) | 0 | 2 | [薪酬专题](172-kaiping-mining.md) · [文化](../culture/172-kaiping-mining.md) |
+| [汉冶萍煤铁公司](../cases/173-hanyeping.md) | 0 | 0 | [薪酬专题](173-hanyeping.md) · [文化](../culture/173-hanyeping.md) |
+| [宝钢（宝钢股份／中国宝武谱系）](../cases/174-baosteel.md) | 0 | 3 | [薪酬专题](174-baosteel.md) · [文化](../culture/174-baosteel.md) |
+| [美的集团（Midea）](../cases/175-midea.md) | 0 | 1 | [薪酬专题](175-midea.md) · [文化](../culture/175-midea.md) |
 
 ## 数据维护
 

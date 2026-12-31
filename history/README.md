@@ -6,7 +6,7 @@
 
 ![从蒸汽动力到AI的六个历史阶段](../images/industrial-timeline.svg)
 
-本页按案例起点组织全部 **163** 家已写企业（九批共108家新增、408个新增产品或业务故事），时间段用于导航，不代表每家公司只属于该时代。工业革命以来的企业没有统一、可穷尽的名单；下方另外列出拟建设主题。历史上存在特许经营、殖民剥削或垄断等情况，应结合制度、劳工、环境及竞争责任分析，而非只讲成功。
+本页按案例起点组织全部 **175** 家已写企业（十批共120家新增、462个新增产品或业务故事），时间段用于导航，不代表每家公司只属于该时代。工业革命以来的企业没有统一、可穷尽的名单；下方另外列出拟建设主题。历史上存在特许经营、殖民剥削或垄断等情况，应结合制度、劳工、环境及竞争责任分析，而非只讲成功。
 
 ## 先读12家新增企业：从工业底座到计算与汽车
 
@@ -173,22 +173,44 @@
 | [浦项制铁（POSCO） · 1968](../cases/155-posco.md) | 缺资金、人才与技术时，韩国如何建成大型制铁体系？ | [4项](../products/155-posco.md) | 截至2026-09-30九个月POSCO Holdings合并对外收入约56.276万亿韩元（财报按百万韩元列示56,276,270）；含钢铁、基础设施、电池材料等，非POSCO独立钢铁收入。 |
 | [纽柯钢铁（Nucor） · 1969](../cases/156-nucor.md) | 一家小钢厂怎样用废钢电炉和员工激励挑战大型钢铁厂？ | [4项](../products/156-nucor.md) | 2026Q3净销售112.49亿美元、归属股东净利13.2亿美元；钢厂、钢制品和原料分部对外销售分别69.80、35.09、7.60亿美元。 |
 
-## 全部163家：按创立时代浏览
+## 第十批12家：电气、机械、造船、计算机、家电与煤钢
 
-### 1750–1849 · 蒸汽、机械化与早期工业（17 家）
+[能源与工业控制路径](../visuals/industrial-power-automation.svg) · [UTC与GKN拆分谱系](../visuals/utc-gkn-split.svg) · [煤铁产业链历史对照](../visuals/kaiping-hanyeping-baosteel.svg) · [美的远航项目](../visuals/midea-promotion-cohort.svg)
+
+| 企业与成立起点 | 商业问题 | 详细产品故事 | 最近核实节点 |
+| --- | --- | --- | --- |
+| [GKN（Guest, Keen and Nettlefolds） · 1759](../cases/165-gkn.md) | 一家1759年的铁厂如何成为汽车与飞机供应商，又为何分成两条公司谱系？ | [4项](../products/165-gkn.md) | Melrose 2026H1航空业务收入同比+10%、调整经营利润+16%、调整经营利润率18.5%；汽车已非Melrose同主体，Dauch于2026-02完成Dowlais收购。 |
+| [太古集团（Swire） · 1816](../cases/171-swire.md) | 一家商贸公司如何把码头、糖厂、飞机与商业地产连起来？ | [6项](../products/171-swire.md) | 2026H1上市太古股份经常性基本溢利69.62亿港元、基本溢利78.43亿港元；并非私人太古集团所有业务合计。 |
+| [施耐德电气（Schneider Electric） · 1836](../cases/164-schneider-electric.md) | 从炼钢工厂转向电气和软件，为什么工厂能源最后成为数字业务？ | [4项](../products/164-schneider-electric.md) | 2026Q3收入约115亿欧元、有机增长17%；能源管理有机增长19%。拟收购PTC尚待交割，预计2027Q3完成，不计为已拥有。 |
+| [开平矿务局与开滦谱系 · 1878](../cases/172-kaiping-mining.md) | 为什么挖煤必须先解决铁路与港口，矿山股权又怎样影响近代工业？ | [3项](../products/172-kaiping-mining.md) | 上市开滦股份2026H1营收94.618953亿元（同比+7.25%）、利润总额亏损1.787269亿元；前三季度二手转述营收150.26亿、归母净利2051.16万。非开滦集团全部业务。 |
+| [汉冶萍煤铁公司 · 1890](../cases/173-hanyeping.md) | 钢铁厂为什么要同时控制矿山和煤矿，却没能稳住企业的资金与控制权？ | [4项](../products/173-hanyeping.md) | 历史企业已不再按原法人披露营收。中国机械工程数字博物馆记载1922年前中国铁路钢轨逾三分之一来自汉冶萍（历史口径，非当前份额）；1948相关产业重组。 |
+| [ITT（International Telephone & Telegraph） · 1920](../cases/167-itt.md) | 从国际电话到酒店保险，再缩回工业零件，为什么企业会先扩后拆？ | [5项](../products/167-itt.md) | 2026Q3营收约14亿美元，同比+44%，其中SPX FLOW贡献35个百分点，有机增长8%；报告EPS 1.38美元、调整EPS 2.26美元。 |
+| [联合技术公司（UTC／RTX谱系） · 1929](../cases/166-united-technologies.md) | 为什么发动机、电梯和空调曾在同一家企业，后来又拆开？ | [4项](../products/166-united-technologies.md) | 2026Q3 RTX销售250亿美元（同比+11%，有机+12%）；在手订单3400亿美元，商业1760亿。订单余额非收入；Otis和Carrier财务分别披露。 |
+| [富士通（Fujitsu） · 1935](../cases/169-fujitsu.md) | 从电话交换机到超级计算机，再到企业服务，技术公司怎样换商业模式？ | [4项](../products/169-fujitsu.md) | 2026财年H1（4–9月）合并营收1.626358万亿日元、营业利润1076.02亿；服务解决方案营收1.1294万亿日元，Uvance 3934亿日元，+26.5%（管理口径）。 |
+| [三洋电机（SANYO） · 1947](../cases/170-sanyo.md) | 为什么靠自行车灯起家的家电公司最终最有价值的是电池技术？ | [5项](../products/170-sanyo.md) | 历史主体不再作为独立上市集团报告。2026核对Panasonic Energy产品范围含一次及二次电池、电池组件；不把整个松下能源销售额归于三洋。 |
+| [美的集团（Midea） · 1968](../cases/175-midea.md) | 从小作坊做风扇到空调、压缩机与机器人，哪些能力能复用？ | [6项](../products/175-midea.md) | 2025年营业收入4564.52亿元（+12.11%）；2026前三季度合并营业总收入3690.87亿元（2025同期3647.16亿元，营业总收入非纯营业收入）。各业务营收不可混作单品。 |
+| [现代重工（HD Hyundai Heavy Industries） · 1972](../cases/168-hd-hyundai-heavy-industries.md) | 造船厂还没有建完，为什么就能接下超级油轮订单？ | [5项](../products/168-hd-hyundai-heavy-industries.md) | 2026Q3营业利润8992亿韩元，同比+61.3%；净利润3543亿韩元，同比-17.8%。比较同期需注意Mipo并购口径。 |
+| [宝钢（宝钢股份／中国宝武谱系） · 1978](../cases/174-baosteel.md) | 中国为何选择在沿海建立大型现代钢厂，又怎样从吨数转向汽车与电机材料？ | [4项](../products/174-baosteel.md) | 上市宝钢股份2026前三季度营收2456.48亿元（+5.68%），归母净利67.39亿元（-15.33%）；Q3营收849.16亿，归母净利21.67亿。不等于宝武集团全部。 |
+
+## 全部175家：按创立时代浏览
+
+### 1750–1849 · 蒸汽、机械化与早期工业（20 家）
 
 关键产业：纺织、机械动力、运河、早期铁路。
 
+- 1759 · [GKN（Guest, Keen and Nettlefolds）](../cases/165-gkn.md) — 钢铁、紧固件、汽车传动、粉末冶金、航空结构
 - 1759 · [韦奇伍德陶瓷（Wedgwood）](../cases/81-wedgwood.md) — 陶瓷工艺与消费品牌
 - 1769 · [罗斯柴尔德（Rothschild & Co）](../cases/140-rothschild.md) — 跨境金融与投资银行
 - 1771 · [阿克莱特纺纱工厂体系](../cases/80-arkwright.md) — 机械纺纱、工厂与早期工业组织
 - 1775 · [博尔顿与瓦特 Boulton & Watt](../cases/60-boulton-watt.md) — 蒸汽动力与工业设备
 - 1802 · [杜邦 DuPont](../cases/61-dupont.md) — 化学工业、聚合物与先进材料
 - 1811 · [克虏伯 / 蒂森克虏伯](../cases/68-krupp.md) — 钢铁与工业工程
+- 1816 · [太古集团（Swire）](../cases/171-swire.md) — 航运、贸易、地产、航空、饮料
 - 1817 · [科克里尔（John Cockerill）](../cases/152-cockerill.md) — 重工业机械、工程设备、能源
 - 1827 · [巴尔的摩与俄亥俄铁路（B&O）](../cases/157-bo-railroad.md) — 铁路客货运输与干线网络
 - 1828 · [维克斯（Vickers）](../cases/153-vickers.md) — 钢铁、船舶、机械与航空
 - 1832 · [怡和洋行（Jardine Matheson）](../cases/141-jardine-matheson.md) — 亚太贸易与投资控股
+- 1836 · [施耐德电气（Schneider Electric）](../cases/164-schneider-electric.md) — 电气分配、工业自动化、数据中心、产业软件
 - 1837 · [Hermès 爱马仕](../cases/15-hermes.md) — 高端皮具、时装及配饰
 - 1837 · [Procter & Gamble 宝洁](../cases/34-pg.md) — 家用清洁、个人护理与消费品
 - 1837 · [半岛东方航运（P&O）](../cases/158-po-shipping.md) — 邮运、远洋航运、渡轮与资产分拆
@@ -197,7 +219,7 @@
 - 1846 · [宾夕法尼亚铁路 Pennsylvania Railroad](../cases/63-pennsylvania-railroad.md) — 货运铁路、客运与车站工程
 - 1847 · [西门子 Siemens](../cases/62-siemens.md) — 电气工程、工业自动化与轨道交通
 
-### 1850–1913 · 钢铁、石油、电气与量产（39 家）
+### 1850–1913 · 钢铁、石油、电气与量产（41 家）
 
 关键产业：铁路、重工业、电力通信、城市与汽车。
 
@@ -215,6 +237,7 @@
 - 1875 · [东芝（Toshiba）](../cases/100-toshiba.md) — 电气、便携计算、存储与工业系统
 - 1876 · [爱立信（Ericsson）](../cases/111-ericsson.md) — 电信交换、移动网络、通信软件及服务
 - 1877 · [贝尔电话体系 Bell System / AT&T](../cases/57-bell-system.md) — 通信网络、交换设备与研发
+- 1878 · [开平矿务局与开滦谱系](../cases/172-kaiping-mining.md) — 煤炭、铁路运输、焦化与煤化工
 - 1879 · [F. W. Woolworth（伍尔沃斯）](../cases/145-woolworth.md) — 五分一角连锁零售
 - 1884 · [国民收银机公司（NCR）](../cases/162-ncr.md) — 收银机、交易计算、ATM及零售软件
 - 1886 · [博世（Robert Bosch）](../cases/101-bosch.md) — 汽车零部件、传感与工业技术
@@ -223,6 +246,7 @@
 - 1886 · [西屋电气（历史与核电后继）](../cases/69-westinghouse.md) — 交流电气与民用核能
 - 1888 · [伊士曼柯达（Kodak）](../cases/72-kodak.md) — 影像、胶片与印刷
 - 1889 · [Nintendo 任天堂](../cases/37-nintendo.md) — 游戏主机、游戏软件与 IP
+- 1890 · [汉冶萍煤铁公司](../cases/173-hanyeping.md) — 铁矿、焦煤、钢轨、一贯钢铁
 - 1892 · [Coca-Cola 可口可乐](../cases/41-coke.md) — 非酒精饮料与品牌授权
 - 1892 · [通用电气 General Electric](../cases/58-general-electric.md) — 电气、能源、航空、医疗
 - 1895 · [大生纱厂与江苏大生集团](../cases/163-dasheng.md) — 棉纺、织造、产业配套与城市工业
@@ -241,7 +265,7 @@
 - 1910 · [日立制作所（Hitachi）](../cases/90-hitachi.md) — 电机、城市基础设施与数字工业
 - 1911 · [国际商业机器 IBM](../cases/66-ibm.md) — 数据处理、计算平台与混合云
 
-### 1914–1945 · 规模制造与组织革命（19 家）
+### 1914–1945 · 规模制造与组织革命（22 家）
 
 关键产业：企业管理、汽车、通信、材料与消费品牌。
 
@@ -250,14 +274,17 @@
 - 1918 · [松下控股（Panasonic）](../cases/91-panasonic.md) — 家电、电子制造与电池
 - 1919 · [住友商事（Sumitomo Corporation）](../cases/143-sumitomo-corporation.md) — 综合商社与产业投资
 - 1919 · [美国无线电公司（RCA）](../cases/161-rca.md) — 无线电、广播、电视及信息电子
+- 1920 · [ITT（International Telephone & Telegraph）](../cases/167-itt.md) — 历史通信和多元化集团；现代工业泵、摩擦材料、连接器
 - 1921 · [Gucci 古驰](../cases/31-gucci.md) — 高端皮具、鞋履与时装
 - 1923 · [The Walt Disney Company 迪士尼](../cases/16-disney.md) — 影视内容、乐园与授权
 - 1925 · [克莱斯勒（Chrysler）](../cases/160-chrysler.md) — 汽车、家庭乘用车与品牌重组
 - 1928 · [摩托罗拉历史谱系（Motorola Solutions）](../cases/112-motorola.md) — 历史移动终端、专业双向无线、公共安全通信
+- 1929 · [联合技术公司（UTC／RTX谱系）](../cases/166-united-technologies.md) — 民航发动机、电梯、暖通、航空系统
 - 1930 · [德州仪器（Texas Instruments）](../cases/95-texas-instruments.md) — 模拟芯片、嵌入式处理与计算器
 - 1930 · [联合利华（Unilever）](../cases/87-unilever.md) — 日化、个人护理与食品品牌
 - 1931 · [Porsche 保时捷](../cases/26-porsche.md) — 跑车、高端 SUV 与电动车
 - 1932 · [LEGO 乐高](../cases/09-lego.md) — 积木玩具与主题娱乐
+- 1935 · [富士通（Fujitsu）](../cases/169-fujitsu.md) — 通信、计算机、超级计算、企业及数字服务
 - 1937 · [丰田汽车 Toyota](../cases/67-toyota.md) — 汽车、生产系统与混合动力
 - 1937 · [佳能（Canon）](../cases/99-canon.md) — 照相机、办公影像与精密光学
 - 1937 · [大众集团（Volkswagen）](../cases/104-volkswagen.md) — 多品牌汽车、整车制造与平台
@@ -265,13 +292,14 @@
 - 1939 · [惠普（HP原公司及HP Inc.）](../cases/97-hp.md) — 电子测量、个人电脑与打印
 - 1940 · [McDonald's 麦当劳](../cases/12-mcdonalds.md) — 快餐与加盟经营
 
-### 1946–1979 · 战后消费、电子与计算机（30 家）
+### 1946–1979 · 战后消费、电子与计算机（34 家）
 
 关键产业：供应链、家电、航空、电视、半导体与计算。
 
 - 1946 · [Dior 迪奥](../cases/30-dior.md) — 高级时装、美妆与皮具
 - 1946 · [Sony 索尼](../cases/38-sony.md) — 电子产品、游戏与娱乐
 - 1947 · [三井物产（Mitsui & Co.）](../cases/142-mitsui.md) — 综合商社与产业投资
+- 1947 · [三洋电机（SANYO）](../cases/170-sanyo.md) — 家电、充电电池、太阳能；现属松下历史谱系
 - 1948 · [本田技研工业（Honda）](../cases/107-honda.md) — 发动机、摩托车、汽车与动力产品
 - 1953 · [中国一汽（FAW）](../cases/151-faw.md) — 汽车制造与自主及合资品牌
 - 1955 · [Berkshire Hathaway 伯克希尔·哈撒韦](../cases/39-berkshire.md) — 保险、铁路、能源及多元控股
@@ -285,6 +313,7 @@
 - 1967 · [现代汽车（Hyundai Motor）](../cases/108-hyundai.md) — 汽车制造、整车平台和电气化
 - 1968 · [Intel 英特尔](../cases/08-intel.md) — 处理器、半导体与制造
 - 1968 · [浦项制铁（POSCO）](../cases/155-posco.md) — 钢铁、基础设施与电池材料产业链
+- 1968 · [美的集团（Midea）](../cases/175-midea.md) — 智能家居、工业技术、楼宇科技、机器人与物流
 - 1969 · [AMD 超威半导体](../cases/55-amd.md) — CPU、GPU 与计算平台
 - 1969 · [DHL Group（敦豪）](../cases/146-dhl.md) — 国际快递与合同物流
 - 1969 · [三星电子（Samsung Electronics）](../cases/94-samsung.md) — 消费电子、存储与晶圆代工
@@ -296,9 +325,11 @@
 - 1971 · [台达电子](../cases/136-delta-electronics.md) — 电源与能源管理
 - 1972 · [Atari 雅达利](../cases/36-atari.md) — 电子游戏与游戏硬件
 - 1972 · [思爱普（SAP）](../cases/117-sap.md) — ERP、企业数据管理、云应用与Business AI
+- 1972 · [现代重工（HD Hyundai Heavy Industries）](../cases/168-hd-hyundai-heavy-industries.md) — 商业造船、船舶动力、海洋工程
 - 1975 · [Microsoft 微软](../cases/10-microsoft.md) — 软件、云计算与游戏
 - 1976 · [Apple 苹果](../cases/03-apple.md) — 消费电子、软件与服务
 - 1977 · [甲骨文（Oracle）](../cases/116-oracle.md) — 关系数据库、企业应用、云基础设施
+- 1978 · [宝钢（宝钢股份／中国宝武谱系）](../cases/174-baosteel.md) — 板材、汽车钢、硅钢、低碳钢铁
 
 ### 1980–1999 · 全球化与数字入口（33 家）
 
@@ -374,10 +405,10 @@
 
 | 重点年代 | 待研究的企业或产业谱系（含部分既有公司扩展主题） |
 | --- | --- |
-| 1750–1849 | East India Company工业时代尾声（特许与殖民历史，须区别早期企业）、Schneider、GKN、Krupp后续专题（已有） |
-| 1850–1913 | 开平矿务局、汉冶萍、太古、巴斯夫后续（已有）、南满铁路（殖民历史须独立审慎处理） |
-| 1914–1945 | United Technologies、ITT、Raytheon工业谱系（不展开武器技术）、美的 |
-| 1946–1979 | 现代重工、韩国韩华、宝钢、富士通、三洋 |
+| 1750–1849 | East India Company工业时代尾声（特许与殖民历史，须区别早期企业）、英国Burmah Oil、英国ICI前身 |
+| 1850–1913 | 英国ICI前身、Firestone、B.F. Goodrich、南满铁路（殖民历史须独立审慎处理） |
+| 1914–1945 | ICI、Sears后续（已有）、Dow Chemical、Alcoa、AIG、American Express |
+| 1946–1979 | 韩国韩华、SK集团、现代摩比斯、普利司通、三一重工 |
 | 1980–1999 | Alibaba（已写）、Amazon（已写） |
 | 2000–至今 | ARM与ASML后续产品扩展、Microsoft/Azure（已写，后续深化）、DeepMind（已写）、OpenAI（已写） |
 

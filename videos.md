@@ -246,3 +246,20 @@
 | [美国无线电公司（RCA）](cases/161-rca.md) | [RCA Radiola 25收音机实物](https://commons.wikimedia.org/wiki/File:RCA_Radiola_25.jpg) | 卖收音机的公司为什么还要建设广播网络？ |
 | [国民收银机公司（NCR）](cases/162-ncr.md) | [NCR机械收银机实物；Logo为拆分前版本](https://commons.wikimedia.org/wiki/File:Cash_register_NCR.png) | 机械收银机如何一步步演化为自助交易基础设施？ |
 | [大生纱厂与江苏大生集团](cases/163-dasheng.md) | [1915年大生纱厂外观档案；非现代宣传图](https://commons.wikimedia.org/wiki/File:Facade_of_Dasheng_Cotton_Mill_in_1915.jpg) | 一位清末状元为什么办纱厂，又如何将纺织变成地方产业网络？ |
+
+## 工业革命以来 · 第十批档案影像（不是视频）
+
+| 案例 | 档案入口 | 阅读提示 |
+| --- | --- | --- |
+| [施耐德电气（Schneider Electric）](cases/164-schneider-electric.md) | [APC展台实拍，展示施耐德设备（2019）](https://commons.wikimedia.org/wiki/File:APC_by_Schneider_Electric_booth_20190127a.jpg) | 从炼钢工厂转向电气和软件，为什么工厂能源最后成为数字业务？ |
+| [GKN（Guest, Keen and Nettlefolds）](cases/165-gkn.md) | [英国GKN航空工厂实景（2023档案）](https://commons.wikimedia.org/wiki/File:GKN_Aerospace_-_geograph.org.uk_-_7447123.jpg) | 一家1759年的铁厂如何成为汽车与飞机供应商，又为何分成两条公司谱系？ |
+| [联合技术公司（UTC／RTX谱系）](cases/166-united-technologies.md) | [PW1000G民航发动机展品（2023）](https://commons.wikimedia.org/wiki/File:PW1000G_%28GearedTurbofan%29_MTU-Museum_20231112_04w.jpg) | 为什么发动机、电梯和空调曾在同一家企业，后来又拆开？ |
+| [ITT（International Telephone & Telegraph）](cases/167-itt.md) | [ITT Kellogg公共电话实物（历史通信业务）](https://commons.wikimedia.org/wiki/File:ITT_Kellogg_Pay_phone-03.jpg) | 从国际电话到酒店保险，再缩回工业零件，为什么企业会先扩后拆？ |
+| [现代重工（HD Hyundai Heavy Industries）](cases/168-hd-hyundai-heavy-industries.md) | [2023年蔚山船厂实景](https://commons.wikimedia.org/wiki/File:Hyundai_Heavy_Industries_Ulsan_Shipyard_from_Jujeon_Beacon_Mound_-_2023-07-24.jpg) | 造船厂还没有建完，为什么就能接下超级油轮订单？ |
+| [富士通（Fujitsu）](cases/169-fujitsu.md) | [FACOM 222计算机（后续FACOM机型，非1954 FACOM 100）](https://commons.wikimedia.org/wiki/File:FACOM_222_at_Fujitsu_Computer_Center.jpg) | 从电话交换机到超级计算机，再到企业服务，技术公司怎样换商业模式？ |
+| [三洋电机（SANYO）](cases/170-sanyo.md) | [三洋eneloop AA与AAA电池历史品牌实物](https://commons.wikimedia.org/wiki/File:Sanyo_eneloop_HR-3UTG_and_HR-4UTG.jpg) | 为什么靠自行车灯起家的家电公司最终最有价值的是电池技术？ |
+| [太古集团（Swire）](cases/171-swire.md) | [太古可口可乐沙田厂实例](https://commons.wikimedia.org/wiki/File:Swire_Coca-Cola_Factory_in_Shatin.jpg) | 一家商贸公司如何把码头、糖厂、飞机与商业地产连起来？ |
+| [开平矿务局与开滦谱系](cases/172-kaiping-mining.md) | [唐山开平煤矿历史照片](https://commons.wikimedia.org/wiki/File:Tangshan_Mine%2C_Kaiping.jpg) | 为什么挖煤必须先解决铁路与港口，矿山股权又怎样影响近代工业？ |
+| [汉冶萍煤铁公司](cases/173-hanyeping.md) | [汉阳铁厂历史影像（《亚东印画辑》）](https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_05_072_%22%E6%BC%A2%E9%99%BD%E9%90%B5%E5%BB%A0%EF%BC%88%E6%B9%96%E5%8C%97%E7%9C%81%EF%BC%89%22.jpg) | 钢铁厂为什么要同时控制矿山和煤矿，却没能稳住企业的资金与控制权？ |
+| [宝钢（宝钢股份／中国宝武谱系）](cases/174-baosteel.md) | [宝钢集团相关实景档案（非2026产线状态）](https://commons.wikimedia.org/wiki/File:Baosteel_Group_%28424284468%29.jpg) | 中国为何选择在沿海建立大型现代钢厂，又怎样从吨数转向汽车与电机材料？ |
+| [美的集团（Midea）](cases/175-midea.md) | [美的MDV-X商用多联机实物](https://commons.wikimedia.org/wiki/File:Midea_MDV-X.jpg) | 从小作坊做风扇到空调、压缩机与机器人，哪些能力能复用？ |

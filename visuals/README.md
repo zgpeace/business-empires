@@ -1,14 +1,14 @@
 # 图解阅读室：先看图，再读企业故事
 
-[全书目录](../README.md) · [公司图鉴](../companies/README.md) · [743项产品故事](../products/README.md) · [全景路线图](../atlas/README.md)
+[全书目录](../README.md) · [公司图鉴](../companies/README.md) · [797项产品故事](../products/README.md) · [全景路线图](../atlas/README.md)
 
-**从案例提炼方法：** [六种商业思维模型、163家公司对应表和SMART工作表](../frameworks/README.md)，以真实案例检验适用条件及反例。
+**从案例提炼方法：** [六种商业思维模型、175家公司对应表和SMART工作表](../frameworks/README.md)，以真实案例检验适用条件及反例。
 
 **跨企业对照：** [5篇专题、19张图解与真实数据](../comparisons/README.md)，对比云计算、AI、芯片、零售及成败路径。
 
 这里不是另一份企业数据清单。选择一张图，从一笔订单、一件产品或一个关键取舍看进一家企业。图中**机制示意**与**历史实测数据**、**算术假设**分开标注；箭头要结合标题理解，相关不是因果证明。完整来源和企业档案在原章。
 
-**继续深入产品：** [493张产品决策图与10张计算专题图](../product-visuals/README.md)，将企业级机制深入到逐个产品的取舍、成长、资金流与竞争。
+**继续深入产品：** [547张产品决策图与10张计算专题图](../product-visuals/README.md)，将企业级机制深入到逐个产品的取舍、成长、资金流与竞争。
 
 ## 先从三个生活场景开始
 
@@ -30,7 +30,7 @@
 
 [对象储存 S3](../products/01-amazon.md#p05) · [计算实例 EC2](../products/01-amazon.md#p06) · [事件函数 Lambda](../products/01-amazon.md#p08)
 
-## 163 家公司：按问题而不是术语阅读
+## 175 家公司：按问题而不是术语阅读
 
 | 公司 | 图解关键问题 | 图解 | 原章 |
 | --- | --- | --- | --- |
@@ -197,6 +197,18 @@
 | 美国无线电公司（RCA） | 卖收音机的公司为什么还要建设广播网络？ | [成长路径](161-rca.svg) | [故事](../cases/161-rca.md#图解开场) |
 | 国民收银机公司（NCR） | 机械收银机如何一步步演化为自助交易基础设施？ | [成长路径](162-ncr.svg) | [故事](../cases/162-ncr.md#图解开场) |
 | 大生纱厂与江苏大生集团 | 一位清末状元为什么办纱厂，又如何将纺织变成地方产业网络？ | [成长路径](163-dasheng.svg) | [故事](../cases/163-dasheng.md#图解开场) |
+| 施耐德电气（Schneider Electric） | 从炼钢工厂转向电气和软件，为什么工厂能源最后成为数字业务？ | [成长路径](164-schneider-electric.svg) | [故事](../cases/164-schneider-electric.md#图解开场) |
+| GKN（Guest, Keen and Nettlefolds） | 一家1759年的铁厂如何成为汽车与飞机供应商，又为何分成两条公司谱系？ | [成长路径](165-gkn.svg) | [故事](../cases/165-gkn.md#图解开场) |
+| 联合技术公司（UTC／RTX谱系） | 为什么发动机、电梯和空调曾在同一家企业，后来又拆开？ | [成长路径](166-united-technologies.svg) | [故事](../cases/166-united-technologies.md#图解开场) |
+| ITT（International Telephone & Telegraph） | 从国际电话到酒店保险，再缩回工业零件，为什么企业会先扩后拆？ | [成长路径](167-itt.svg) | [故事](../cases/167-itt.md#图解开场) |
+| 现代重工（HD Hyundai Heavy Industries） | 造船厂还没有建完，为什么就能接下超级油轮订单？ | [成长路径](168-hd-hyundai-heavy-industries.svg) | [故事](../cases/168-hd-hyundai-heavy-industries.md#图解开场) |
+| 富士通（Fujitsu） | 从电话交换机到超级计算机，再到企业服务，技术公司怎样换商业模式？ | [成长路径](169-fujitsu.svg) | [故事](../cases/169-fujitsu.md#图解开场) |
+| 三洋电机（SANYO） | 为什么靠自行车灯起家的家电公司最终最有价值的是电池技术？ | [成长路径](170-sanyo.svg) | [故事](../cases/170-sanyo.md#图解开场) |
+| 太古集团（Swire） | 一家商贸公司如何把码头、糖厂、飞机与商业地产连起来？ | [成长路径](171-swire.svg) | [故事](../cases/171-swire.md#图解开场) |
+| 开平矿务局与开滦谱系 | 为什么挖煤必须先解决铁路与港口，矿山股权又怎样影响近代工业？ | [成长路径](172-kaiping-mining.svg) | [故事](../cases/172-kaiping-mining.md#图解开场) |
+| 汉冶萍煤铁公司 | 钢铁厂为什么要同时控制矿山和煤矿，却没能稳住企业的资金与控制权？ | [成长路径](173-hanyeping.svg) | [故事](../cases/173-hanyeping.md#图解开场) |
+| 宝钢（宝钢股份／中国宝武谱系） | 中国为何选择在沿海建立大型现代钢厂，又怎样从吨数转向汽车与电机材料？ | [成长路径](174-baosteel.svg) | [故事](../cases/174-baosteel.md#图解开场) |
+| 美的集团（Midea） | 从小作坊做风扇到空调、压缩机与机器人，哪些能力能复用？ | [成长路径](175-midea.svg) | [故事](../cases/175-midea.md#图解开场) |
 
 ## 算一算：十个最值得用数字画出来的问题
 
@@ -273,3 +285,7 @@
 ### 第九批：钢铁工艺、合同工资与交易基础设施
 
 [两类炼钢工艺路线](steelmaking-routes.svg) · [Stellantis美国合同薪档](stellantis-wage-progression.svg) · [NCR分拆谱系](ncr-split.svg) · [Nucor底薪和实际年收入](nucor-pay-mix.svg)
+
+### 第十批：能源与控制、产权、煤铁产业链及职业发展
+
+[能源与工业控制路径](industrial-power-automation.svg) · [UTC与GKN拆分谱系](utc-gkn-split.svg) · [煤铁产业链历史对照](kaiping-hanyeping-baosteel.svg) · [美的远航项目](midea-promotion-cohort.svg)

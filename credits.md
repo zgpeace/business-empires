@@ -384,3 +384,54 @@
 - 美国无线电公司（RCA） · 无线电通信与Radiola家用收音机：[RCA Radiola 25收音机实物](https://commons.wikimedia.org/wiki/File:RCA_Radiola_25.jpg)（作者及许可见文件页）
 - 国民收银机公司（NCR） · 机械收银机：[NCR机械收银机实物；Logo为拆分前版本](https://commons.wikimedia.org/wiki/File:Cash_register_NCR.png)（作者及许可见文件页）
 - 大生纱厂与江苏大生集团 · 机器棉纺与2.04万枚纱锭：[1915年大生纱厂外观档案；非现代宣传图](https://commons.wikimedia.org/wiki/File:Facade_of_Dasheng_Cotton_Mill_in_1915.jpg)（作者及许可见文件页）
+
+## 第十批工业革命档案与品牌图（远程引用）
+
+各图为 Wikimedia Commons 的源文件外链，作者、原始来源、版权与许可见文件页；商标归权利人，非合作或背书。历史图不是宣传图。若远程资源受限，可用资料页与本书原创图；不将档案照伪称当时广告。部分历史档案为后期设备或相关厂房，见图注。
+
+| 公司 | 标志出处 | 档案图片及许可 |
+| --- | --- | --- |
+| 施耐德电气（Schneider Electric） | [品牌标志](https://commons.wikimedia.org/wiki/File:Schneider-Electric-Logo.jpg) | [APC展台实拍，展示施耐德设备（2019）](https://commons.wikimedia.org/wiki/File:APC_by_Schneider_Electric_booth_20190127a.jpg) |
+| GKN（Guest, Keen and Nettlefolds） | [品牌标志](https://commons.wikimedia.org/wiki/File:GKN_aerospace.png) | [英国GKN航空工厂实景（2023档案）](https://commons.wikimedia.org/wiki/File:GKN_Aerospace_-_geograph.org.uk_-_7447123.jpg) |
+| 联合技术公司（UTC／RTX谱系） | [品牌标志](https://commons.wikimedia.org/wiki/File:United_technologies_logo.svg) | [PW1000G民航发动机展品（2023）](https://commons.wikimedia.org/wiki/File:PW1000G_%28GearedTurbofan%29_MTU-Museum_20231112_04w.jpg) |
+| ITT（International Telephone & Telegraph） | [品牌标志](https://commons.wikimedia.org/wiki/File:ITT_logo.svg) | [ITT Kellogg公共电话实物（历史通信业务）](https://commons.wikimedia.org/wiki/File:ITT_Kellogg_Pay_phone-03.jpg) |
+| 现代重工（HD Hyundai Heavy Industries） | [品牌标志](https://commons.wikimedia.org/wiki/File:HD_Hyundai_heavy_Industries_logo.svg) | [2023年蔚山船厂实景](https://commons.wikimedia.org/wiki/File:Hyundai_Heavy_Industries_Ulsan_Shipyard_from_Jujeon_Beacon_Mound_-_2023-07-24.jpg) |
+| 富士通（Fujitsu） | [品牌标志](https://commons.wikimedia.org/wiki/File:FUJITSU_Logo.png) | [FACOM 222计算机（后续FACOM机型，非1954 FACOM 100）](https://commons.wikimedia.org/wiki/File:FACOM_222_at_Fujitsu_Computer_Center.jpg) |
+| 三洋电机（SANYO） | [品牌标志](https://commons.wikimedia.org/wiki/File:SANYO_Electric_Old_logo_1976.png) | [三洋eneloop AA与AAA电池历史品牌实物](https://commons.wikimedia.org/wiki/File:Sanyo_eneloop_HR-3UTG_and_HR-4UTG.jpg) |
+| 太古集团（Swire） | [品牌标志](https://commons.wikimedia.org/wiki/File:Swire_logo.svg) | [太古可口可乐沙田厂实例](https://commons.wikimedia.org/wiki/File:Swire_Coca-Cola_Factory_in_Shatin.jpg) |
+| 开平矿务局与开滦谱系 | [原创文字识别牌名称资料](https://legacy-lib.must.edu.mo/tks/2020/08/1558/) | [唐山开平煤矿历史照片](https://commons.wikimedia.org/wiki/File:Tangshan_Mine%2C_Kaiping.jpg) |
+| 汉冶萍煤铁公司 | [原创文字识别牌名称资料](https://museum.cmes.org/machinery/mechanism/detail/ea01fa2d11f1426586c9aab437f7b717) | [汉阳铁厂历史影像（《亚东印画辑》）](https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_05_072_%22%E6%BC%A2%E9%99%BD%E9%90%B5%E5%BB%A0%EF%BC%88%E6%B9%96%E5%8C%97%E7%9C%81%EF%BC%89%22.jpg) |
+| 宝钢（宝钢股份／中国宝武谱系） | [品牌标志](https://commons.wikimedia.org/wiki/File:Baosteel_logo.gif) | [宝钢集团相关实景档案（非2026产线状态）](https://commons.wikimedia.org/wiki/File:Baosteel_Group_%28424284468%29.jpg) |
+| 美的集团（Midea） | [品牌标志](https://commons.wikimedia.org/wiki/File:Midea.svg) | [美的MDV-X商用多联机实物](https://commons.wikimedia.org/wiki/File:Midea_MDV-X.jpg) |
+
+### 第十批逐产品实物与档案图片
+
+- 施耐德电气（Schneider Electric） · 低压配电与断路器：[Acti9系列断路器实物（较后时期机型）](https://commons.wikimedia.org/wiki/File:Schneider_Electric_circuit_breakers_Acti9_series_01.jpg)（作者和许可见文件页）
+- 施耐德电气（Schneider Electric） · Modicon PLC与工业自动化：[PLC硬件实物，解说原理（非确认Modicon型号）](https://commons.wikimedia.org/wiki/File:PLC_Hardware.JPG)（作者和许可见文件页）
+- GKN（Guest, Keen and Nettlefolds） · 等速万向节与汽车传动系统：[等速万向节结构示意（非GKN品牌实物）](https://commons.wikimedia.org/wiki/File:CV-Joint-WithTransparency.gif)（作者和许可见文件页）
+- 联合技术公司（UTC／RTX谱系） · Otis电梯与维保：[Otis电梯实例（现代实物）](https://commons.wikimedia.org/wiki/File:Otis_Elevator.jpg)（作者和许可见文件页）
+- 联合技术公司（UTC／RTX谱系） · Carrier暖通空调与冷链：[Carrier空调设备安装实例（现代独立品牌）](https://commons.wikimedia.org/wiki/File:Carrier_air_conditioner_unit_installed_in_Dallas_TX.jpg)（作者和许可见文件页）
+- ITT（International Telephone & Telegraph） · Goulds泵与流程技术：[约1910年Goulds双作用活塞泵博物馆实物（历史泵，非现代型号）](https://commons.wikimedia.org/wiki/File:Pyramid_Double-Acting_Piston_Pump%2C_Goulds_Manufacturing%2C_Seneca_Falls%2C_NY%2C_c._1910_-_National_Road_Museum_-_DSC02768.JPG)（作者和许可见文件页）
+- ITT（International Telephone & Telegraph） · Cannon工业连接器：[CIR连接器结构实物，类别示例，非特定Cannon型号](https://commons.wikimedia.org/wiki/File:CIR_Connector.jpg)（作者和许可见文件页）
+- 富士通（Fujitsu） · Fugaku超级计算与HPC：[2020 Fugaku超级计算机机柜实拍](https://commons.wikimedia.org/wiki/File:Fugaku_20200809_1.jpg)（作者和许可见文件页）
+- 三洋电机（SANYO） · 自行车灯与便携收音机：[三洋收音设备后期实物（非1952机型）](https://commons.wikimedia.org/wiki/File:Radio_Sanyo_M_W170L.JPG)（作者和许可见文件页）
+- 三洋电机（SANYO） · 洗衣机及家电：[三洋DIQUA洗衣机实物（后期机型）](https://commons.wikimedia.org/wiki/File:SANYO_DIQUA_WASHING_MACHINE_DB8057ES.jpg)（作者和许可见文件页）
+- 三洋电机（SANYO） · HIT异质结太阳能电池：[三洋Solar Ark太阳能设施历史实景（非等同HIT全部组件）](https://commons.wikimedia.org/wiki/File:Sanyo_Solar_Ark.jpg)（作者和许可见文件页）
+- 太古集团（Swire） · 中国航业与班轮运输：[China Navigation Company历史船Changsha档案](https://commons.wikimedia.org/wiki/File:StateLibQld_1_129352_Changsha_%28ship%29.jpg)（作者和许可见文件页）
+- 太古集团（Swire） · 太古船坞（历史）：[太古船坞历史影像档案](https://commons.wikimedia.org/wiki/File:Taikoo_Dockyard_%26_Engineering%2C_Co.%2C_Hong_Kong%2C_B.C.C.jpg)（作者和许可见文件页）
+- 太古集团（Swire） · 国泰航空与航空服务：[国泰航空飞机及HAECO关联场景，非历史早期机型](https://commons.wikimedia.org/wiki/File:B-HYG_of_Cathay_Pacific_%40_Xiamen_HAECO.jpg)（作者和许可见文件页）
+- 开平矿务局与开滦谱系 · 唐胥铁路与煤炭物流：[唐胥铁路1880年代铁轨实物档案](https://commons.wikimedia.org/wiki/File:%E5%94%90%E8%83%A5%E9%93%81%E8%B7%AF1880%E5%B9%B4%E4%BB%A3%E9%93%81%E8%BD%A8.jpg)（作者和许可见文件页）
+- 美的集团（Midea） · 风扇、空调与智能家居：[美的空调室外机实物](https://commons.wikimedia.org/wiki/File:Condizionatore_Midea_-_Motore_esterno.jpg)（作者和许可见文件页）
+- 美的集团（Midea） · KUKA工业机器人与自动化：[KUKA KR10 SCARA工业机器人实物](https://commons.wikimedia.org/wiki/File:KUKA_Industrial_Robot_KR10_SCARA.jpg)（作者和许可见文件页）
+- 施耐德电气（Schneider Electric） · APC UPS与数据中心：[APC展台实拍，展示施耐德设备（2019）](https://commons.wikimedia.org/wiki/File:APC_by_Schneider_Electric_booth_20190127a.jpg)（作者及许可见文件页）
+- GKN（Guest, Keen and Nettlefolds） · 航空结构与复合材料：[英国GKN航空工厂实景（2023档案）](https://commons.wikimedia.org/wiki/File:GKN_Aerospace_-_geograph.org.uk_-_7447123.jpg)（作者及许可见文件页）
+- 联合技术公司（UTC／RTX谱系） · Pratt & Whitney民航发动机：[PW1000G民航发动机展品（2023）](https://commons.wikimedia.org/wiki/File:PW1000G_%28GearedTurbofan%29_MTU-Museum_20231112_04w.jpg)（作者及许可见文件页）
+- ITT（International Telephone & Telegraph） · 国际通信与电话设备：[ITT Kellogg公共电话实物（历史通信业务）](https://commons.wikimedia.org/wiki/File:ITT_Kellogg_Pay_phone-03.jpg)（作者及许可见文件页）
+- 现代重工（HD Hyundai Heavy Industries） · VLCC超大型油轮：[2023年蔚山船厂实景](https://commons.wikimedia.org/wiki/File:Hyundai_Heavy_Industries_Ulsan_Shipyard_from_Jujeon_Beacon_Mound_-_2023-07-24.jpg)（作者及许可见文件页）
+- 富士通（Fujitsu） · FACOM计算机与主机：[FACOM 222计算机（后续FACOM机型，非1954 FACOM 100）](https://commons.wikimedia.org/wiki/File:FACOM_222_at_Fujitsu_Computer_Center.jpg)（作者及许可见文件页）
+- 三洋电机（SANYO） · eneloop低自放电镍氢电池：[三洋eneloop AA与AAA电池历史品牌实物](https://commons.wikimedia.org/wiki/File:Sanyo_eneloop_HR-3UTG_and_HR-4UTG.jpg)（作者及许可见文件页）
+- 太古集团（Swire） · 太古可口可乐装瓶及分销：[太古可口可乐沙田厂实例](https://commons.wikimedia.org/wiki/File:Swire_Coca-Cola_Factory_in_Shatin.jpg)（作者及许可见文件页）
+- 开平矿务局与开滦谱系 · 机械化煤矿：[唐山开平煤矿历史照片](https://commons.wikimedia.org/wiki/File:Tangshan_Mine%2C_Kaiping.jpg)（作者及许可见文件页）
+- 汉冶萍煤铁公司 · 汉阳铁厂钢轨与钢铁：[汉阳铁厂历史影像（《亚东印画辑》）](https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_05_072_%22%E6%BC%A2%E9%99%BD%E9%90%B5%E5%BB%A0%EF%BC%88%E6%B9%96%E5%8C%97%E7%9C%81%EF%BC%89%22.jpg)（作者及许可见文件页）
+- 宝钢（宝钢股份／中国宝武谱系） · 一贯制钢铁与热轧钢卷：[宝钢集团相关实景档案（非2026产线状态）](https://commons.wikimedia.org/wiki/File:Baosteel_Group_%28424284468%29.jpg)（作者及许可见文件页）
+- 美的集团（Midea） · 多联机、楼宇控制与数据中心冷却：[美的MDV-X商用多联机实物](https://commons.wikimedia.org/wiki/File:Midea_MDV-X.jpg)（作者及许可见文件页）

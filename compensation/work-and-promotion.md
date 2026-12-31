@@ -2,7 +2,7 @@
 
 [薪酬总览](README.md) · [同岗对照](same-role-benchmark.md) · [结构化职业指标CSV](career-metrics.csv)
 
-截至2026-12-31：124 条职业发展、工作强度、股权覆盖及合同工资阶梯指标（含已有证据的结构化记录与本轮新证据）。实际首次晋升平均时间、晋升准备、内部录用比例、员工晋升率、职业发展人数、工时偏好和实际工时**不能混排**。
+截至2026-12-31：145 条职业发展、工作强度、股权覆盖及合同工资阶梯指标（含已有证据的结构化记录与本轮新证据）。实际首次晋升平均时间、晋升准备、内部录用比例、员工晋升率、职业发展人数、工时偏好和实际工时**不能混排**。
 
 ## 1. 晋升速度的真正证据
 
@@ -228,6 +228,18 @@ Comparably非概率抽样；不能把其总评价人数当成某一道工时问�
 | [美国无线电公司（RCA）](161-rca.md) | 0 | 未核实逐级实际晋升耗时；具体指标见专章 |
 | [国民收银机公司（NCR）](162-ncr.md) | 0 | 未核实逐级实际晋升耗时；具体指标见专章 |
 | [大生纱厂与江苏大生集团](163-dasheng.md) | 0 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [施耐德电气（Schneider Electric）](164-schneider-electric.md) | 2 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [GKN（Guest, Keen and Nettlefolds）](165-gkn.md) | 2 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [联合技术公司（UTC／RTX谱系）](166-united-technologies.md) | 0 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [ITT（International Telephone & Telegraph）](167-itt.md) | 0 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [现代重工（HD Hyundai Heavy Industries）](168-hd-hyundai-heavy-industries.md) | 1 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [富士通（Fujitsu）](169-fujitsu.md) | 0 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [三洋电机（SANYO）](170-sanyo.md) | 0 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [太古集团（Swire）](171-swire.md) | 6 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [开平矿务局与开滦谱系](172-kaiping-mining.md) | 2 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [汉冶萍煤铁公司](173-hanyeping.md) | 2 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [宝钢（宝钢股份／中国宝武谱系）](174-baosteel.md) | 2 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [美的集团（Midea）](175-midea.md) | 4 | 未核实逐级实际晋升耗时；具体指标见专章 |
 
 ### 历史工业企业新增证据：工资档位不是晋升职位
 
@@ -362,3 +374,29 @@ Comparably非概率抽样；不能把其总评价人数当成某一道工时问�
 | [冠达邮轮（Cunard）](159-cunard.md) | 2026核对 | 6或12 月 | Cunard未通过申请者；招聘条件视反馈和岗位，不是晋升或合同期。 | [Cunard招聘FAQ](https://www.cunardcareers.co.uk/how-to-apply/) |
 | [克莱斯勒（Chrysler）](160-chrysler.md) | 2023–2028 | 36 月 | Stellantis美国符合条件全职生产小时工；达到顶薪资格，非职位晋升；合同前为8年。 | [Stellantis 2025年报](https://www.stellantis.com/content/dam/stellantis-corporate/investors/financial-reports/Stellantis-NV-20251231-Annual-Report.pdf#page=442) |
 | [克莱斯勒（Chrysler）](160-chrysler.md) | 2023–2028 | 90 天 | Stellantis适用人员连续服务后的补充失业福利；资格而非晋升或实际领取率。 | [Stellantis 2025年报](https://www.stellantis.com/content/dam/stellantis-corporate/investors/financial-reports/Stellantis-NV-20251231-Annual-Report.pdf#page=442) |
+
+### 第十批：员工发展与历史劳动指标（非实际晋升耗时）
+
+| 企业 | 时期 | 指标／数值 | 适用对象及局限 | 来源 |
+| --- | --- | --- | --- | --- |
+| [施耐德电气（Schneider Electric）](164-schneider-electric.md) | 2025 | 23 小时/人 | 施耐德员工学习；包含合规、文化与技能培训，非实际工时或晋升速度。 | [施耐德2025可持续报告](https://download.se.com/files?p_Doc_Ref=2025_Sustainability_Report&p_enDocType=Institutional+Document#page=148) |
+| [施耐德电气（Schneider Electric）](164-schneider-electric.md) | 2026招聘 | 6 月 | 学院宣讲生产实习；岗位限定条件，不是晋升周期。 | [学院宣讲通知](https://hj.hwec.edu.cn/info/1012/14098.htm) |
+| [GKN（Guest, Keen and Nettlefolds）](165-gkn.md) | 2025 | 294 人 | Melrose报告学徒；2024为272；非汽车分拆业务且非实际晋升率。 | [Melrose 2025可持续报告](https://www.gknaerospace.com/media/emhl4fk5/melrose_sr25.pdf#page=48) |
+| [GKN（Guest, Keen and Nettlefolds）](165-gkn.md) | 2025 | 7983 人 | Melrose报告适用集体协议员工；涉及多国及部分美国厂；非覆盖率百分比。 | [Melrose 2025可持续报告](https://www.gknaerospace.com/media/emhl4fk5/melrose_sr25.pdf#page=48) |
+| [太古集团（Swire）](171-swire.md) | 2026核对 | 10000 HKD/月 | 太古香港实习；非中国大陆工资或正式集团雇员薪酬。 | [太古官方FAQ](https://careers.swire.com/zh-hk/faq) |
+| [太古集团（Swire）](171-swire.md) | 2025 | 47 小时/人 | 上市太古股份报告合计；报告对应统计范围，国泰组该行空白；非私人太古全员或工作总时数。 | [太古股份2025可持续报告](https://www.swirepacific.com/storage/fm/2025SustainabilityReport/report-en.pdf#page=114) |
+| [太古集团（Swire）](171-swire.md) | 2025 | 18.1 小时/人 | Strategic Leader 合计；按报告职类，不是晋升耗时。 | [太古股份2025可持续报告](https://www.swirepacific.com/storage/fm/2025SustainabilityReport/report-en.pdf#page=114) |
+| [太古集团（Swire）](171-swire.md) | 2025 | 48.4 小时/人 | Operational Leader 合计；按报告职类，不等于战略领导者从业年限。 | [太古股份2025可持续报告](https://www.swirepacific.com/storage/fm/2025SustainabilityReport/report-en.pdf#page=114) |
+| [太古集团（Swire）](171-swire.md) | 2025 | 38.7 小时/人 | Team Leader 合计；按职类，不代表工作时长。 | [太古股份2025可持续报告](https://www.swirepacific.com/storage/fm/2025SustainabilityReport/report-en.pdf#page=114) |
+| [太古集团（Swire）](171-swire.md) | 2025招聘 | 2白+2夜+2休 天 | 合肥太古可口可乐生产技术员；轮班安排，未核实班内小时，不推算平均工时。 | [徽商职业学院招聘公告](https://jy.hsxy.edu.cn/info/1068/2501.htm) |
+| [开平矿务局与开滦谱系](172-kaiping-mining.md) | 2026毕业生简章 | 3 条 | 现代开滦集团招聘；三条职业并重发展通道，不是三级职级。 | [贵州大学招聘简章](https://mnc.gzu.edu.cn/2025/0922/c19310a258351/page.htm) |
+| [开平矿务局与开滦谱系](172-kaiping-mining.md) | 1922 | 4 个星期日/月 | 开滦罢工诉求；要求而非实际执行；非现代标准。 | [开滦煤矿工人大罢工史料](https://cpc.people.com.cn/GB/33837/2533721.html) |
+| [汉冶萍煤铁公司](173-hanyeping.md) | 1922诉求／1923纪念册 | 8 小时/班 | 安源洗煤台工人诉求；三班八小时属历史诉求，不是已执行实际工作时间。 | [安源路矿工人俱乐部罢工周年纪念册转载](https://www.marxists.org/chinese/pdf/history_of_international/china/g1.pdf#page=44) |
+| [汉冶萍煤铁公司](173-hanyeping.md) | 1922诉求／1923纪念册 | 0.1 历史元/日 | 铁路矿工日薪四角以下者增加一角诉求；历史币制、非实际工资或今币值。 | [安源路矿工人俱乐部罢工周年纪念册转载](https://www.marxists.org/chinese/pdf/history_of_international/china/g1.pdf#page=44) |
+| [宝钢（宝钢股份／中国宝武谱系）](174-baosteel.md) | 2025 | 46135 人 | 宝钢股份在职员工；母子公司统计范围，非宝武集团全部。 | [宝钢股份2025年报](https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12277876&stockid=600019) |
+| [宝钢（宝钢股份／中国宝武谱系）](174-baosteel.md) | 2025 | 27571 人 | 宝钢股份生产人员；按年报专业构成，不代表生产工时。 | [宝钢股份2025年报](https://money.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12277876&stockid=600019) |
+| [美的集团（Midea）](175-midea.md) | 2025 | 2229104 小时 | 美的线上线下培训累计时长；非人均，不等于工作时长。 | [美的2025 ESG报告](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0424/2026042400797_c.pdf#page=33) |
+| [美的集团（Midea）](175-midea.md) | 2025 | 1 年 | 远航领导力项目；选择性管理培训项目，非一般员工晋升周期。 | [美的2025 ESG报告](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0424/2026042400797_c.pdf#page=33) |
+| [美的集团（Midea）](175-midea.md) | 2025 | 30 % | 远航项目学员完成后能力提升晋升比例；公司自报特定项目学员；非全员年度晋升率或平均晋升耗时。 | [美的2025 ESG报告](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0424/2026042400797_c.pdf#page=33) |
+| [美的集团（Midea）](175-midea.md) | 2025制度 | 6 月 | 美的绩效评价（6月、12月）；评价周期不等于升职周期。 | [美的2025 ESG报告](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0424/2026042400797_c.pdf#page=33) |
+| [现代重工（HD Hyundai Heavy Industries）](168-hd-hyundai-heavy-industries.md) | 2025 | 约94700000 KRW/年 | 韩国2025事业报告二手计算；年薪总额除以期末人数的二手计算，并非实际在职全员均值或中美工资，不替代原始DART。 | [企业研究所转述及计算](https://biz.smithlab.co.kr/company/hd-hyundai-heavy/) |
