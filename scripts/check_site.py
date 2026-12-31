@@ -51,6 +51,10 @@ for c in selection:
     if c["products"]: check_path(c["products"].replace(".md",".html"))
 for g in data["civilization"]["groups"]: check_path(g["figure"])
 check_path(data["civilization"]["overview"])
+assert len(data["civilization"]["lessons"])==5
+for lesson in data["civilization"]["lessons"]:
+    check_path(lesson["path"].replace(".md",".html"))
+    check_path(lesson["diagram"])
 check_path("images/industrial-timeline.svg")
 assert all(c.get("era") and c.get("foundedYear") for c in data["companies"])
 for company in ("56-standard-oil","57-bell-system","58-general-electric","59-ford"):

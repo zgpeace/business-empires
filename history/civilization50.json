@@ -787,5 +787,47 @@
       "title": "2022 ChatGPT 发布",
       "url": "https://openai.com/index/chatgpt/"
     }
+  ],
+  "lessons": [
+    {
+      "id": "computer",
+      "name": "电脑",
+      "question": "为什么同一台电脑既能算题，又能画画？",
+      "short": "看懂程序、内存、CPU 和输出。",
+      "path": "history/civilization/lesson-computer.md",
+      "diagram": "history/civilization/lesson-computer.svg"
+    },
+    {
+      "id": "internet",
+      "name": "互联网",
+      "question": "为什么发一张照片不需要租一条专属电话线？",
+      "short": "数据包、路由、光纤和开放协议。",
+      "path": "history/civilization/lesson-internet.md",
+      "diagram": "history/civilization/lesson-internet.svg"
+    },
+    {
+      "id": "laser",
+      "name": "激光",
+      "question": "一束光为什么既能传消息，又能加工金属？",
+      "short": "光源、光纤、探测器，以及精密制造。",
+      "path": "history/civilization/lesson-laser.md",
+      "diagram": "history/civilization/lesson-laser.svg"
+    },
+    {
+      "id": "chip",
+      "name": "集成电路",
+      "question": "为什么一颗小芯片能代替很多电子零件？",
+      "short": "从晶体管、光刻到叠层、良率与封装。",
+      "path": "history/civilization/lesson-chip.md",
+      "diagram": "history/civilization/lesson-chip.svg"
+    },
+    {
+      "id": "ai",
+      "name": "人工智能",
+      "question": "为什么 AI 能回答没见过的问题，却也会犯错？",
+      "short": "训练、参数、推理、工具与验收。",
+      "path": "history/civilization/lesson-ai.md",
+      "diagram": "history/civilization/lesson-ai.svg"
+    }
   ]
 }

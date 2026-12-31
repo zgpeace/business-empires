@@ -256,3 +256,14 @@ body:has(dialog[open]){overflow:hidden}
   .civil-map .visual-open,.civil-hero .hero-figure .visual-open{min-width:760px}
   .civil-hero .hero-figure{max-width:100%}
 }
+
+.lesson-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.lesson-card{display:flex;flex-direction:column;min-width:0}
+.lesson-card .card-pad{padding:14px 16px 18px;flex:1}
+.lesson-card h3{font-size:21px;margin:0 0 8px}
+.lesson-card .visual-open{border-bottom:1px solid var(--line);padding:4px}
+.lesson-card .lesson-question{font-size:15px;font-weight:650;line-height:1.45;margin:8px 0}
+.lesson-card .small{margin:8px 0}
+@media(max-width:1100px){.lesson-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:760px){.lesson-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.lesson-card .card-pad{padding:12px}.lesson-card h3{font-size:18px}.lesson-card .lesson-question{font-size:14px}}
+@media(max-width:380px){.lesson-grid{grid-template-columns:1fr}}

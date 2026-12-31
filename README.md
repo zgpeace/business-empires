@@ -22,6 +22,22 @@
 
 **技术之间不是严格的单线因果。** 晶体管发展早于激光；互联网依赖计算机和网络协议，后来大规模采用光通信；EUV 光刻又借助激光制造先进芯片；AI 借助软件、芯片、数据和网络。互联网与万维网也不是同一回事：互联网是传数据的网络，Web 是其中的一类信息服务。
 
+## 五项核心技术 · 中学生第一课
+
+想知道这些公司为什么改变世界？先完成五个小问题。每课包含一张专门机制图、生活中的例子、企业之间的分工、一道可自己计算的练习和参考答案，不要求编程或物理基础。
+
+| 第一课 | 要解决的问题 | 动手理解 |
+| --- | --- | --- |
+| [电脑](history/civilization/lesson-computer.md) | 为什么同一台电脑既能算题，又能画画？ | [看图](history/civilization/lesson-computer.svg) · 看懂程序、内存、CPU 和输出。 |
+| [互联网](history/civilization/lesson-internet.md) | 为什么发一张照片不需要租一条专属电话线？ | [看图](history/civilization/lesson-internet.svg) · 数据包、路由、光纤和开放协议。 |
+| [激光](history/civilization/lesson-laser.md) | 一束光为什么既能传消息，又能加工金属？ | [看图](history/civilization/lesson-laser.svg) · 光源、光纤、探测器，以及精密制造。 |
+| [集成电路](history/civilization/lesson-chip.md) | 为什么一颗小芯片能代替很多电子零件？ | [看图](history/civilization/lesson-chip.svg) · 从晶体管、光刻到叠层、良率与封装。 |
+| [人工智能](history/civilization/lesson-ai.md) | 为什么 AI 能回答没见过的问题，却也会犯错？ | [看图](history/civilization/lesson-ai.svg) · 训练、参数、推理、工具与验收。 |
+
+![从训练到推理、验证的简单例子](history/civilization/lesson-ai.svg)
+
+图中每小时 2 页是假设数据，用来解释 AI 从样本学习的基本概念，不是模型真实表现。
+
 ## 01 机器、能源与规模生产
 
 把体力放大，让一件商品能被千万人买到。

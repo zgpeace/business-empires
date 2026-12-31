@@ -297,3 +297,12 @@ for g in curated["groups"]:
 ElementTree.parse(root / curated["overview"])
 assert "ARCHIVE.md" in home and home.count("**未来可能影响什么：**") == 50
 print("PASS: exactly 50 curated civilization stories, all with past, present, future and diagrams")
+
+lessons=curated["lessons"]
+assert len(lessons)==5 and {l["id"] for l in lessons}=={"computer","internet","laser","chip","ai"}
+for lesson in lessons:
+    md=(root/lesson["path"]).read_text()
+    assert f"]({lesson['path']})" in home and f"]({lesson['diagram']})" in home
+    assert "小实验" in md and "参考答案" in md and "查证与继续阅读" in md
+    ElementTree.parse(root/lesson["diagram"])
+print("PASS: five visual beginner lessons linked with explanations, exercises and answers")
