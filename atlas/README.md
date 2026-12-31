@@ -1,8 +1,8 @@
 # 商业全景图
 
-[进入图解阅读室：115张关键商业机制图和专题数字图](../visuals/README.md) · 每幅路线图讲历史演进，新的图解开场讲关键机制，二者互补。
+[进入图解阅读室：127张关键商业机制图和专题数字图](../visuals/README.md) · 每幅路线图讲历史演进，新的图解开场讲关键机制，二者互补。
 
-[全书目录](../README.md) · [产品成长史和最新时间点（115 家）](../products/README.md) · [图片说明](../credits.md)
+[全书目录](../README.md) · [产品成长史和最新时间点（127 家）](../products/README.md) · [图片说明](../credits.md)
 
 按顾客遇到的问题找公司。每家只选一个主要观察角度，兼营多种业务的公司还可以沿下面的路线交叉阅读。图中既有成长也有失利，所列位置对应文中讨论的时期。每张路线图增加最近有证据的节点（资料核对截至 2026-12-31，旧章保留原日期）；更完整的时间线、来源及口径见各篇公司的档案与成长史。
 
@@ -107,6 +107,12 @@ flowchart TD
 | [66 国际商业机器 IBM](../cases/66-ibm.md) | 数据处理技术、系统兼容和企业服务 | 为什么IBM愿意赌上公司，把互不兼容的机器变成一个平台？ |
 | [102 Arm（安谋架构授权）](../cases/102-arm.md) | 1990 Advanced RISC Machines合资创立，Acorn ARM设计为前史；Arm Holdings与Arm China法律实体区分 | 不直接制造芯片，为什么能收取许多芯片设计的授权费用？ |
 | [115 思科（Cisco）](../cases/115-cisco.md) | 1984 Cisco Systems成立；网络硬件、软件、安全、Splunk等现行集团业务区分 | 为什么把电脑连接起来的路由器，可以成为持续收费的企业软件平台？ |
+| [116 甲骨文（Oracle）](../cases/116-oracle.md) | 1977 Software Development Laboratories起点；现Oracle Corporation；并购Sun、PeopleSoft等业务应以当前分部为准 | 为什么卖数据库的公司，后来会建设全球云数据中心？ |
+| [117 思爱普（SAP）](../cases/117-sap.md) | 1972五名前IBM员工创立；现SAP SE | 为什么财务、库存和生产计划最终需要同一本业务账？ |
+| [118 奥多比（Adobe）](../cases/118-adobe.md) | 1982 Adobe Systems创立；现Adobe Inc. | 为什么一家公司从打印语言起家，能把设计师工作流变为订阅业务？ |
+| [119 赛富时（Salesforce）](../cases/119-salesforce.md) | 1999 Salesforce创立；Slack、Tableau、Informatica属于其并购扩展谱系 | 为什么销售团队用来记客户的软件，可以扩展成企业的工作平台？ |
+| [120 ServiceNow](../cases/120-servicenow.md) | 2004 Fred Luddy创立；当前独立上市公司 | 为什么一个IT工单工具能成为全公司的流程枢纽？ |
+| [121 帕兰泰尔（Palantir）](../cases/121-palantir.md) | 2003创办；Gotham、Foundry、Apollo、AIP为同集团平台，Ontology为平台能力 | 为什么它将数据模型、决策流程与AI动作连在一起，而不只卖分析仪表板？ |
 
 ## 内容与游戏 · 谁让观众一次次回来？
 
@@ -233,6 +239,12 @@ flowchart TD
 | [112 摩托罗拉历史谱系（Motorola Solutions）](../cases/112-motorola.md) | 1928 Galvin前身；2011拆分Motorola Solutions与Motorola Mobility；2014 Mobility归Lenovo，现财务以MSI为主 | 为什么发明商用手持手机的企业最终分成了两个不同的公司？ |
 | [113 华为（Huawei）](../cases/113-huawei.md) | 1987深圳起步；现华为投资控股及业务子公司；未上市，员工持股不等于上市RSU | 从交换机起家，为什么华为不断在通信与计算的边界寻找新产品？ |
 | [114 联想集团（Lenovo）](../cases/114-lenovo.md) | 1984 Legend前身；现Lenovo Group Limited，不等同控股股东联想控股；Motorola Mobility归Lenovo | 为什么联想要从本土PC品牌出发，买下一家全球PC公司的业务？ |
+| [122 戴尔科技（Dell Technologies）](../cases/122-dell.md) | 1984 PC’s Limited起点；2016 Dell Technologies与EMC合并后口径；FY为公司财政年 | 为什么直销电脑商能变成AI时代机房的系统供应商？ |
+| [123 海尔智家（Haier Smart Home）](../cases/123-haier.md) | 1984海尔集团历史起点；财务为上市公司海尔智家，不把集团及全部关联公司相加 | 为什么从一台冰箱的质量革命走向多品牌全球智家？ |
+| [124 格力电器](../cases/124-gree.md) | 1991格力电器历史起点；财务为珠海格力电器股份有限公司 | 为什么一家空调企业愿意把核心零部件与制造技术掌握在自己手里？ |
+| [125 比亚迪（BYD）](../cases/125-byd.md) | 1995为公司历史业务起点，招聘资料列1994-11-18注册；财务为比亚迪股份 | 为什么一家电池厂最终建成新能源汽车的垂直一体化系统？ |
+| [126 宁德时代（CATL）](../cases/126-catl.md) | 2011 CATL历史起点；ATL消费电池创业经历是技术渊源，不是同一上市公司 | 为什么一个零部件企业可以成为全球整车厂的关键技术伙伴？ |
+| [127 中芯国际（SMIC）](../cases/127-smic.md) | 2000创办；财务使用中芯国际披露美元季度口径；不推断未公开制程 | 为什么芯片代工企业需要长期投资数十亿，并通过良率赚取信任？ |
 
 ## 如何读路线图
 

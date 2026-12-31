@@ -2,7 +2,7 @@
 
 [薪酬总览](README.md) · [同岗对照](same-role-benchmark.md) · [结构化职业指标CSV](career-metrics.csv)
 
-截至2026-12-31：66 条职业发展、工作强度、股权覆盖及合同工资阶梯指标（含已有证据的结构化记录与本轮新证据）。实际首次晋升平均时间、晋升准备、内部录用比例、员工晋升率、职业发展人数、工时偏好和实际工时**不能混排**。
+截至2026-12-31：89 条职业发展、工作强度、股权覆盖及合同工资阶梯指标（含已有证据的结构化记录与本轮新证据）。实际首次晋升平均时间、晋升准备、内部录用比例、员工晋升率、职业发展人数、工时偏好和实际工时**不能混排**。
 
 ## 1. 晋升速度的真正证据
 
@@ -180,6 +180,18 @@ Comparably非概率抽样；不能把其总评价人数当成某一道工时问�
 | [华为（Huawei）](113-huawei.md) | 1 | 未核实逐级实际晋升耗时；具体指标见专章 |
 | [联想集团（Lenovo）](114-lenovo.md) | 1 | 未核实逐级实际晋升耗时；具体指标见专章 |
 | [思科（Cisco）](115-cisco.md) | 1 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [甲骨文（Oracle）](116-oracle.md) | 2 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [思爱普（SAP）](117-sap.md) | 1 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [奥多比（Adobe）](118-adobe.md) | 0 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [赛富时（Salesforce）](119-salesforce.md) | 4 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [ServiceNow](120-servicenow.md) | 1 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [帕兰泰尔（Palantir）](121-palantir.md) | 0 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [戴尔科技（Dell Technologies）](122-dell.md) | 0 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [海尔智家（Haier Smart Home）](123-haier.md) | 2 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [格力电器](124-gree.md) | 2 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [比亚迪（BYD）](125-byd.md) | 2 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [宁德时代（CATL）](126-catl.md) | 7 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [中芯国际（SMIC）](127-smic.md) | 2 | 未核实逐级实际晋升耗时；具体指标见专章 |
 
 ### 历史工业企业新增证据：工资档位不是晋升职位
 
@@ -236,3 +248,31 @@ Comparably非概率抽样；不能把其总评价人数当成某一道工时问�
 | [华为（Huawei）](113-huawei.md) | 2025 | 48.7 小时 | 员工人均培训时数；非实际负荷或平均晋升时间。 | [华为可持续发展报告](https://www-file.huawei.com/dam/asset/view/20260610231900170008222956897108.pdf#page=12) |
 | [联想集团（Lenovo）](114-lenovo.md) | FY2025/26 | 571872 小时 | Grow@Lenovo累计学习时数；项目总小时，不是人均实际工时或晋升。 | [Lenovo可持续发展报告](https://investor.lenovo.com/en/sustainability/reports/FY2026-lenovo-sustainability-report.pdf#page=89) |
 | [思科（Cisco）](115-cisco.md) | FY2025 | 89 % | 自愿参与学习或发展项目的员工；非升职率。 | [Cisco Purpose Report](https://www.cisco.com/c/dam/m/en_us/about/purpose/reporting-hub/_pdf/purpose-report-2025.pdf#page=25) |
+
+### 第六批：员工发展与培养、培训及调查指标（非实际晋升耗时）
+
+| 企业 | 时期 | 指标／数值 | 适用对象及局限 | 来源 |
+| --- | --- | --- | --- | --- |
+| [甲骨文（Oracle）](116-oracle.md) | FY2026 | 20 % | 非入门开放职位由内部员工填补；不是全体员工晋升比例。 | [Oracle 10-K](https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm) |
+| [甲骨文（Oracle）](116-oracle.md) | FY2026 | 4200000 小时以上 | 员工培训时数总量；不是人均工作时数。 | [Oracle 10-K](https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/orcl-20260531.htm) |
+| [思爱普（SAP）](117-sap.md) | 2025 | 28 小时 | 平均培训时数；不等于工时或晋升耗时。 | [SAP Integrated Report](https://www.sap.com/docs/download/investors/2025/sap-2025-integrated-report.pdf#page=176) |
+| [赛富时（Salesforce）](119-salesforce.md) | FY2026 | 38 % | 开放岗位由内部人员填补；企业报告指标，不是实际晋升率。 | [Salesforce Stakeholder Impact Report](https://www.salesforce.com/en-us/wp-content/uploads/sites/4/documents/white-papers/salesforce-fy26-stakeholder-impact-report.pdf?bc=OTH#page=49) |
+| [赛富时（Salesforce）](119-salesforce.md) | FY2026 | 97 % | 绩效评估覆盖率；企业报告指标，不是实际晋升率。 | [Salesforce Stakeholder Impact Report](https://www.salesforce.com/en-us/wp-content/uploads/sites/4/documents/white-papers/salesforce-fy26-stakeholder-impact-report.pdf?bc=OTH#page=49) |
+| [赛富时（Salesforce）](119-salesforce.md) | FY2026 | 81 % | 员工敬业度；企业报告指标，不是实际晋升率。 | [Salesforce Stakeholder Impact Report](https://www.salesforce.com/en-us/wp-content/uploads/sites/4/documents/white-papers/salesforce-fy26-stakeholder-impact-report.pdf?bc=OTH#page=49) |
+| [赛富时（Salesforce）](119-salesforce.md) | FY2026 | 7 天 | 符合条件员工志愿服务假额度；是福利政策额度而非实际休假时长。 | [Salesforce Stakeholder Impact Report](https://www.salesforce.com/en-us/wp-content/uploads/sites/4/documents/white-papers/salesforce-fy26-stakeholder-impact-report.pdf?bc=OTH#page=23) |
+| [ServiceNow](120-servicenow.md) | 2026 proxy | 90 % | 员工调查愿推荐公司；公司披露调查，不代表全体员工体验。 | [ServiceNow Proxy](https://www.sec.gov/Archives/edgar/data/1373715/000137371526000039/now2026proxycourtesycopy.pdf#page=48) |
+| [海尔智家（Haier Smart Home）](123-haier.md) | 2024 | 68.55 小时 | 海尔智家员工平均培训；不是工时。 | [海尔智家2024报告](https://static.cninfo.com.cn/finalpage/2025-03-28/1222926255.PDF#page=11) |
+| [海尔智家（Haier Smart Home）](123-haier.md) | 2024 | 100 % | 培训覆盖率；非晋升率。 | [海尔智家2024报告](https://static.cninfo.com.cn/finalpage/2025-03-28/1222926255.PDF#page=11) |
+| [格力电器](124-gree.md) | 2025 | 71966 人 | 员工人数；管理层人数结构并非晋升概率。 | [格力电器ESG报告](https://static.cninfo.com.cn/finalpage/2026-04-29/1225250422.PDF#page=80) |
+| [格力电器](124-gree.md) | 2025 | 135667 小时 | 职业健康安全培训总时数；总时数不是人均实际工时。 | [格力电器ESG报告](https://static.cninfo.com.cn/finalpage/2026-04-29/1225250422.PDF#page=80) |
+| [比亚迪（BYD）](125-byd.md) | 2025 | 46684076 小时 | 培训总时数；不是人均工时或晋升。 | [比亚迪可持续发展报告](https://pdf.dfcfw.com/pdf/H2_AN202603271820812442_1.pdf#page=101) |
+| [比亚迪（BYD）](125-byd.md) | 2025 | 869622 人 | 受训人数；披露培训人数，不等于晋升人数。 | [比亚迪可持续发展报告](https://pdf.dfcfw.com/pdf/H2_AN202603271820812442_1.pdf#page=101) |
+| [宁德时代（CATL）](126-catl.md) | 2025 | 99.32 % | 绩效考核覆盖率；不等于晋升率。 | [宁德时代ESG报告](https://disc.static.szse.cn/disc/disk03/finalpage/2026-03-10/2c00d5b2-222d-4664-80e9-3954403cf65c.PDF#page=162) |
+| [宁德时代（CATL）](126-catl.md) | 2025 | 99.24 % | 培训覆盖率；不等于晋升率。 | [宁德时代ESG报告](https://disc.static.szse.cn/disc/disk03/finalpage/2026-03-10/2c00d5b2-222d-4664-80e9-3954403cf65c.PDF#page=162) |
+| [宁德时代（CATL）](126-catl.md) | 2025 | 52.99 小时 | 基层员工平均培训；不是实际工时或平均晋升时间。 | [宁德时代ESG报告](https://disc.static.szse.cn/disc/disk03/finalpage/2026-03-10/2c00d5b2-222d-4664-80e9-3954403cf65c.PDF#page=162) |
+| [宁德时代（CATL）](126-catl.md) | 2025 | 72.12 小时 | 基层管理平均培训；不是实际工时或平均晋升时间。 | [宁德时代ESG报告](https://disc.static.szse.cn/disc/disk03/finalpage/2026-03-10/2c00d5b2-222d-4664-80e9-3954403cf65c.PDF#page=162) |
+| [宁德时代（CATL）](126-catl.md) | 2025 | 52.54 小时 | 中层管理平均培训；不是实际工时或平均晋升时间。 | [宁德时代ESG报告](https://disc.static.szse.cn/disc/disk03/finalpage/2026-03-10/2c00d5b2-222d-4664-80e9-3954403cf65c.PDF#page=162) |
+| [宁德时代（CATL）](126-catl.md) | 2025 | 23.93 小时 | 高层管理平均培训；不是实际工时或平均晋升时间。 | [宁德时代ESG报告](https://disc.static.szse.cn/disc/disk03/finalpage/2026-03-10/2c00d5b2-222d-4664-80e9-3954403cf65c.PDF#page=162) |
+| [宁德时代（CATL）](126-catl.md) | 2027届 | 2 年 | 公开校招培养计划；培养期，不是实际晋升承诺。 | [高校宣讲招聘](https://scc.hnu.edu.cn/detail/job?career_id=719629&id=3232113) |
+| [中芯国际（SMIC）](127-smic.md) | 2025 | 44.5 小时 | 员工平均培训；不是工时。 | [中芯国际ESG报告](https://static.cninfo.com.cn/finalpage/2026-03-27/1225037068.PDF#page=75) |
+| [中芯国际（SMIC）](127-smic.md) | 2025 | 100 % | 培训覆盖率；不是晋升率。 | [中芯国际ESG报告](https://static.cninfo.com.cn/finalpage/2026-03-27/1225037068.PDF#page=75) |

@@ -2,7 +2,7 @@
 
 [图解阅读室](visuals/README.md) · [重量级产品图解](product-visuals/README.md) · 每篇先读图解开场，再读案例故事；公司档案、产品成长史及员工专题后置保留。
 
-**从案例提炼方法：** [六种商业思维模型、115家公司对应表和SMART工作表](frameworks/README.md)，以真实案例检验适用条件及反例。
+**从案例提炼方法：** [六种商业思维模型、127家公司对应表和SMART工作表](frameworks/README.md)，以真实案例检验适用条件及反例。
 
 **跨企业对照：** [5篇专题、19张图解与真实数据](comparisons/README.md)，对比云计算、AI、芯片、零售及成败路径。
 
@@ -198,3 +198,20 @@
 | [华为（Huawei）](cases/113-huawei.md) | 从交换机起家，为什么华为不断在通信与计算的边界寻找新产品？ | 1987深圳起步；现华为投资控股及业务子公司；未上市，员工持股不等于上市RSU |
 | [联想集团（Lenovo）](cases/114-lenovo.md) | 为什么联想要从本土PC品牌出发，买下一家全球PC公司的业务？ | 1984 Legend前身；现Lenovo Group Limited，不等同控股股东联想控股；Motorola Mobility归Lenovo |
 | [思科（Cisco）](cases/115-cisco.md) | 为什么把电脑连接起来的路由器，可以成为持续收费的企业软件平台？ | 1984 Cisco Systems成立；网络硬件、软件、安全、Splunk等现行集团业务区分 |
+
+## 工业革命以来的产业帝国 · 第六批
+
+| 案例 | 问题 | 核心能力 |
+| --- | --- | --- |
+| [甲骨文（Oracle）](cases/116-oracle.md) | 为什么卖数据库的公司，后来会建设全球云数据中心？ | 1977 Software Development Laboratories起点；现Oracle Corporation；并购Sun、PeopleSoft等业务应以当前分部为准 |
+| [思爱普（SAP）](cases/117-sap.md) | 为什么财务、库存和生产计划最终需要同一本业务账？ | 1972五名前IBM员工创立；现SAP SE |
+| [奥多比（Adobe）](cases/118-adobe.md) | 为什么一家公司从打印语言起家，能把设计师工作流变为订阅业务？ | 1982 Adobe Systems创立；现Adobe Inc. |
+| [赛富时（Salesforce）](cases/119-salesforce.md) | 为什么销售团队用来记客户的软件，可以扩展成企业的工作平台？ | 1999 Salesforce创立；Slack、Tableau、Informatica属于其并购扩展谱系 |
+| [ServiceNow](cases/120-servicenow.md) | 为什么一个IT工单工具能成为全公司的流程枢纽？ | 2004 Fred Luddy创立；当前独立上市公司 |
+| [帕兰泰尔（Palantir）](cases/121-palantir.md) | 为什么它将数据模型、决策流程与AI动作连在一起，而不只卖分析仪表板？ | 2003创办；Gotham、Foundry、Apollo、AIP为同集团平台，Ontology为平台能力 |
+| [戴尔科技（Dell Technologies）](cases/122-dell.md) | 为什么直销电脑商能变成AI时代机房的系统供应商？ | 1984 PC’s Limited起点；2016 Dell Technologies与EMC合并后口径；FY为公司财政年 |
+| [海尔智家（Haier Smart Home）](cases/123-haier.md) | 为什么从一台冰箱的质量革命走向多品牌全球智家？ | 1984海尔集团历史起点；财务为上市公司海尔智家，不把集团及全部关联公司相加 |
+| [格力电器](cases/124-gree.md) | 为什么一家空调企业愿意把核心零部件与制造技术掌握在自己手里？ | 1991格力电器历史起点；财务为珠海格力电器股份有限公司 |
+| [比亚迪（BYD）](cases/125-byd.md) | 为什么一家电池厂最终建成新能源汽车的垂直一体化系统？ | 1995为公司历史业务起点，招聘资料列1994-11-18注册；财务为比亚迪股份 |
+| [宁德时代（CATL）](cases/126-catl.md) | 为什么一个零部件企业可以成为全球整车厂的关键技术伙伴？ | 2011 CATL历史起点；ATL消费电池创业经历是技术渊源，不是同一上市公司 |
+| [中芯国际（SMIC）](cases/127-smic.md) | 为什么芯片代工企业需要长期投资数十亿，并通过良率赚取信任？ | 2000创办；财务使用中芯国际披露美元季度口径；不推断未公开制程 |

@@ -243,3 +243,31 @@
 - 诺基亚（Nokia） · Lumia与Windows Phone生态选择：[Nokia Lumia 800 Windows Phone历史手机](https://commons.wikimedia.org/wiki/File:Nokia_Lumia_800_front.jpg)（作者和许可见文件页）
 - 摩托罗拉历史谱系（Motorola Solutions） · RAZR V3薄型手机与平台转型：[Motorola Razr V3翻盖功能机实拍](https://commons.wikimedia.org/wiki/File:Motorola_Razr_V3.jpg)（作者和许可见文件页）
 - 联想集团（Lenovo） · Yoga翻转笔记本与二合一：[Lenovo IdeaPad Yoga 13二合一电脑实拍](https://commons.wikimedia.org/wiki/File:Lenovo_IdeaPad_Yoga_13_%281%29.jpg)（作者和许可见文件页）
+
+## 第六批工业革命档案与品牌图（远程引用）
+
+各图为 Wikimedia Commons 的源文件外链，作者、原始来源、版权与许可见文件页；商标归权利人，非合作或背书。历史图不是宣传图。若远程资源受限，可用资料页与本书原创图；不将档案照伪称当时广告。部分历史档案为后期设备或相关厂房，见图注。
+
+| 公司 | 标志出处 | 档案图片及许可 |
+| --- | --- | --- |
+| 甲骨文（Oracle） | [品牌标志](https://commons.wikimedia.org/wiki/File:Oracle_Corporation_logo.svg) | [Oracle历史Redwood Shores园区实拍（非当前总部声明）](https://commons.wikimedia.org/wiki/File:Oracle_Headquarters_Redwood_Shores.jpg) |
+| 思爱普（SAP） | [品牌标志](https://commons.wikimedia.org/wiki/File:SAP_2011_logo.svg) | [SAP德国Walldorf历史总部档案实拍](https://commons.wikimedia.org/wiki/File:SAP_AG_Headquarter_1200.jpg) |
+| 奥多比（Adobe） | [品牌标志](https://commons.wikimedia.org/wiki/File:Adobe_Corporate_logo.svg) | [Adobe美国圣何塞总部档案照片](https://commons.wikimedia.org/wiki/File:Adobe_World_Headquarters.jpg) |
+| 赛富时（Salesforce） | [品牌标志](https://commons.wikimedia.org/wiki/File:Salesforce.com_logo.svg) | [旧金山Salesforce Tower街景实拍](https://commons.wikimedia.org/wiki/File:Salesforce_Tower_Street_Level.png) |
+| ServiceNow | [品牌标志](https://commons.wikimedia.org/wiki/File:ServiceNow_logo.svg) | [ServiceNow办公园区实拍](https://commons.wikimedia.org/wiki/File:ServiceNowGlobalHQ.jpg) |
+| 帕兰泰尔（Palantir） | [品牌标志](https://commons.wikimedia.org/wiki/File:Palantir_Technologies_logo.svg) | [2022 NHS Confederation会议Palantir展位实拍](https://commons.wikimedia.org/wiki/File:Palantir_2022.jpg) |
+| 戴尔科技（Dell Technologies） | [品牌标志](https://commons.wikimedia.org/wiki/File:Dell_Technologies_Logo.png) | [Dell服务器机架实拍，非具体AI服务器型号](https://commons.wikimedia.org/wiki/File:Servidor_Dell.jpg) |
+| 海尔智家（Haier Smart Home） | [品牌标志](https://commons.wikimedia.org/wiki/File:Haier_logo.svg) | [海尔HR-123AE冰箱实拍，非1980年代初款](https://commons.wikimedia.org/wiki/File:Haier_HR-123AE_20190221.jpg) |
+| 格力电器 | [品牌标志](https://commons.wikimedia.org/wiki/File:Gree_electric_appliances_logo.svg) | [格力Ease Wind空调实拍（特定现代机型）](https://commons.wikimedia.org/wiki/File:Gree_Ease_Wind_air_conditioner.jpg) |
+| 比亚迪（BYD） | [品牌标志](https://commons.wikimedia.org/wiki/File:BYD_Company%2C_Ltd._-_Logo.svg) | [2022 BYD Seal（海豹）车型实拍](https://commons.wikimedia.org/wiki/File:2022_BYD_Seal.jpg) |
+| 宁德时代（CATL） | [品牌标志](https://commons.wikimedia.org/wiki/File:Contemporary_Amperex_Technology_2020_logo.svg) | [CATL品牌302Ah LFP电芯实拍，非麒麟或神行电芯声明](https://commons.wikimedia.org/wiki/File:CATL_Lifepo4_302Ah.jpg) |
+| 中芯国际（SMIC） | [品牌标志](https://commons.wikimedia.org/wiki/File:SMIC_logo.svg) | [中芯国际深圳厂区实拍，非特定节点产线图](https://commons.wikimedia.org/wiki/File:SMIC%EF%BC%8CShenzhen_Factory.jpg) |
+
+### 第六批逐产品实物与档案图片
+
+
+- 戴尔科技（Dell Technologies） · PowerEdge企业服务器：[Dell服务器机架实拍，非具体AI服务器型号](https://commons.wikimedia.org/wiki/File:Servidor_Dell.jpg)（作者及许可见文件页）
+- 海尔智家（Haier Smart Home） · 冰箱与质量体系：[海尔HR-123AE冰箱实拍，非1980年代初款](https://commons.wikimedia.org/wiki/File:Haier_HR-123AE_20190221.jpg)（作者及许可见文件页）
+- 格力电器 · 家用分体空调：[格力Ease Wind空调实拍（特定现代机型）](https://commons.wikimedia.org/wiki/File:Gree_Ease_Wind_air_conditioner.jpg)（作者及许可见文件页）
+- 比亚迪（BYD） · e平台3.0与海豹CTB：[2022 BYD Seal（海豹）车型实拍](https://commons.wikimedia.org/wiki/File:2022_BYD_Seal.jpg)（作者及许可见文件页）
+- 宁德时代（CATL） · 动力电芯与车规电池系统：[CATL品牌302Ah LFP电芯实拍，非麒麟或神行电芯声明](https://commons.wikimedia.org/wiki/File:CATL_Lifepo4_302Ah.jpg)（作者及许可见文件页）

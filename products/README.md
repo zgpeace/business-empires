@@ -1,16 +1,16 @@
-# 重量级产品成长史 · 115 家公司 / 537 项产品与业务
+# 重量级产品成长史 · 127 家公司 / 589 项产品与业务
 
 [全书目录](../README.md) · [企业文化与员工发展](../culture/README.md) · [公司图鉴](../companies/README.md) · [生态位全景](../atlas/README.md)
 
-**从案例提炼方法：** [六种商业思维模型、115家公司对应表和SMART工作表](../frameworks/README.md)，以真实案例检验适用条件及反例。
+**从案例提炼方法：** [六种商业思维模型、127家公司对应表和SMART工作表](../frameworks/README.md)，以真实案例检验适用条件及反例。
 
 **跨企业对照：** [5篇专题、19张图解与真实数据](../comparisons/README.md)，对比云计算、AI、芯片、零售及成败路径。
 
 **资料核对截止：2026-12-30（北京时间）。** 原案例延续到最近有可靠公开证据的产品或经营节点；上市、预览、正式商用、交付、财务结果及未来计划分别标注。公司未公开的产品级营收、利润、市场份额不拿集团数据冒充。个别历史品牌无连续数据，明确记录可核实的最后节点与局限。
 
-[287项产品决策与成长图及10张专题图](../product-visuals/README.md)：覆盖115家公司，按真实需求、旧方案、新选择、扩张节点、数据与竞争边界阅读。原有335项及五批新纳入202项产品的史实、图片和资料保留。
+[339项产品决策与成长图及10张专题图](../product-visuals/README.md)：覆盖127家公司，按真实需求、旧方案、新选择、扩张节点、数据与竞争边界阅读。原有335项及六批新纳入254项产品的史实、图片和资料保留。
 
-**537 项各自独立展开**：背景与选择、成长故事、关键数据、竞争对手与验证、产品或服务视觉资料及出处。原有公司时间线继续保留；历史档案照片和原创机制图并列，逐产品入口直接跳至对应章节。历史业务、研究成果、失败项目和不同渠道按实际口径标明。图片为有出处的外链，少数难以取得合适照片的案例采用原创机制示意图；外部页面和图库可能变更。
+**589 项各自独立展开**：背景与选择、成长故事、关键数据、竞争对手与验证、产品或服务视觉资料及出处。原有公司时间线继续保留；历史档案照片和原创机制图并列，逐产品入口直接跳至对应章节。历史业务、研究成果、失败项目和不同渠道按实际口径标明。图片为有出处的外链，少数难以取得合适照片的案例采用原创机制示意图；外部页面和图库可能变更。
 
 每篇沿着真实需求、首版产品、产品化与扩张、规模证据和所遇限制展开；SMART（具体、可衡量、可实现、相关、有时限）是读者的复盘及试点验收框架，不是历史企业内部 KPI 的推定。
 
@@ -131,3 +131,15 @@
 | [华为（Huawei）](../cases/113-huawei.md#重量级产品成长史) | [4 项逐项详解](113-huawei.md) | 从交换机起家，为什么华为不断在通信与计算的边界寻找新产品？ | 财新2026-09-01据公开融资资料报道2026上半年收入4678亿元，同比增长9.6%；利润下降。2025公司披露营收8809亿元、研发1923亿元占21.8% | [核对资料](https://www.caixinglobal.com/2026-09-01/huawei-profit-plunges-as-rd-spending-hits-record-high-102480691.html) |
 | [联想集团（Lenovo）](../cases/114-lenovo.md#重量级产品成长史) | [4 项逐项详解](114-lenovo.md) | 为什么联想要从本土PC品牌出发，买下一家全球PC公司的业务？ | FY2026/27 Q2集团营收302亿美元，同比+48%；IDG营收174亿美元，ISG营收113亿美元；独立分部口径不互相代替 | [核对资料](https://news.lenovo.com/pressroom/press-releases/q2-fy-2026-27/) |
 | [思科（Cisco）](../cases/115-cisco.md#重量级产品成长史) | [4 项逐项详解](115-cisco.md) | 为什么把电脑连接起来的路由器，可以成为持续收费的企业软件平台？ | 2026-11-12 FY2027 Q1收入185亿美元，同比增长24%；GAAP每股收益1.14美元；AI基础设施预测为前瞻非已实现 | [核对资料](https://investor.cisco.com/news/news-details/2026/CISCO-REPORTS-FIRST-QUARTER-EARNINGS/default.aspx) |
+| [甲骨文（Oracle）](../cases/116-oracle.md#重量级产品成长史) | [4 项逐项详解](116-oracle.md) | 为什么卖数据库的公司，后来会建设全球云数据中心？ | FY2027 Q2营收221亿美元，同比+38%；云收入143亿，其中IaaS100亿、SaaS43亿；RPO 6380亿美元是待履约金额，非营收 | [核对资料](https://www.oracle.com/news/announcement/q2fy27-earnings-release-2026-12-14/) |
+| [思爱普（SAP）](../cases/117-sap.md#重量级产品成长史) | [4 项逐项详解](117-sap.md) | 为什么财务、库存和生产计划最终需要同一本业务账？ | 2026Q3总营收102.70亿欧元（+13%）；云收入66.68亿欧元，其中Cloud ERP Suite 59.24亿，按公告口径 | [核对资料](https://www.sap.com/docs/download/investors/2026/sap-2026-q3-presentation.pdf#page=11) |
+| [奥多比（Adobe）](../cases/118-adobe.md#重量级产品成长史) | [5 项逐项详解](118-adobe.md) | 为什么一家公司从打印语言起家，能把设计师工作流变为订阅业务？ | FY2026营收266.4亿美元（+12%），GAAP净利润72.9亿美元；Total Customer Group订阅收入257.7亿，非单品销售 | [核对资料](https://www.sec.gov/Archives/edgar/data/796343/000079634326000177/adbeex991q426.htm) |
+| [赛富时（Salesforce）](../cases/119-salesforce.md#重量级产品成长史) | [5 项逐项详解](119-salesforce.md) | 为什么销售团队用来记客户的软件，可以扩展成企业的工作平台？ | FY2027 Q3营收116亿美元（+13%），其中订阅与支持111亿美元，含Informatica贡献；GAAP营业利润率22.8% | [核对资料](https://investor.salesforce.com/news/news-details/2026/Salesforce-Delivers-Record-Third-Quarter-Fiscal-2027-Results/default.aspx) |
+| [ServiceNow](../cases/120-servicenow.md#重量级产品成长史) | [4 项逐项详解](120-servicenow.md) | 为什么一个IT工单工具能成为全公司的流程枢纽？ | 2026Q3收入41.06亿美元（+20.5%），订阅39.88亿（+21%），cRPO136.5亿。680家客户ACV超500万美元；均非单品收入 | [核对资料](https://investor.servicenow.com/news/news-details/2026/ServiceNow-Reports-Third-Quarter-2026-Financial-Results/default.aspx) |
+| [帕兰泰尔（Palantir）](../cases/121-palantir.md#重量级产品成长史) | [5 项逐项详解](121-palantir.md) | 为什么它将数据模型、决策流程与AI动作连在一起，而不只卖分析仪表板？ | 2026Q3营收23.134亿美元（+96%），美国商业收入9.84亿美元（+148%），不是Ontology/AIP单独收入 | [核对资料](https://www.palantir.com/q3-2026-letter/en/) |
+| [戴尔科技（Dell Technologies）](../cases/122-dell.md#重量级产品成长史) | [4 项逐项详解](122-dell.md) | 为什么直销电脑商能变成AI时代机房的系统供应商？ | FY27Q3集团收入549亿美元（+103%），AI服务器积压订单1323亿美元；积压不等于已交付收入 | [核对资料](https://investors.delltechnologies.com/news-events/press-releases/detail/1665/dell-technologies-delivers-third-quarter-fiscal-2027-financial-results) |
+| [海尔智家（Haier Smart Home）](../cases/123-haier.md#重量级产品成长史) | [4 项逐项详解](123-haier.md) | 为什么从一台冰箱的质量革命走向多品牌全球智家？ | 2026年前三季度海尔智家营业收入2218.19亿元，同比-5.23%；归母净利润149.99亿元，同比-13.67% | [核对资料](https://smart-home.haier.com/media/jlifm5ik/600690_20261030_u42k.pdf#page=3) |
+| [格力电器](../cases/124-gree.md#重量级产品成长史) | [4 项逐项详解](124-gree.md) | 为什么一家空调企业愿意把核心零部件与制造技术掌握在自己手里？ | 2026年前三季度营业收入1260.75亿元（-8.10%）；归母净利润172.74亿元（-19.51%）。营业总收入1265.44亿元，口径不同 | [核对资料](https://paper.cnstock.com/html/2026-10/27/content_2281849.htm) |
+| [比亚迪（BYD）](../cases/125-byd.md#重量级产品成长史) | [5 项逐项详解](125-byd.md) | 为什么一家电池厂最终建成新能源汽车的垂直一体化系统？ | 2026Q3营收2214.88亿元（+13.59%）、净利润100.20亿元（+28.08%）；前三季度营收5663.04亿元（+0.01%）、归母净利润223.45亿元（-4.24%） | [核对资料](https://static.cninfo.com.cn/finalpage/2026-10-30/1225641442.PDF#page=2) |
+| [宁德时代（CATL）](../cases/126-catl.md#重量级产品成长史) | [4 项逐项详解](126-catl.md) | 为什么一个零部件企业可以成为全球整车厂的关键技术伙伴？ | 2026Q3营业收入1652.21亿元，同比+58.58%；前三季度4421.37亿元，同比+56.19%。集团口径，不等于动力电芯单品 | [核对资料](https://vip.stock.finance.sina.com.cn/corp/view/vCB_AllBulletinDetail.php?id=12651094&stockid=300750) |
+| [中芯国际（SMIC）](../cases/127-smic.md#重量级产品成长史) | [4 项逐项详解](127-smic.md) | 为什么芯片代工企业需要长期投资数十亿，并通过良率赚取信任？ | 2026Q3收入31.90亿美元，环比+6.1%；产能利用率97.3%，按8英寸等效出货303.37万片，12英寸收入占78.9% | [核对资料](https://www.hkexnews.hk/listedco/listconews/sehk/2026/1112/2026111200706_c.pdf#page=6) |

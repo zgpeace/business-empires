@@ -178,3 +178,20 @@
 | [华为（Huawei）](cases/113-huawei.md) | [Huawei Ascend Mate7智能手机历史实拍](https://commons.wikimedia.org/wiki/File:Huawei_Ascend_Mate_7_%2815247094082%29.jpg) | 从交换机起家，为什么华为不断在通信与计算的边界寻找新产品？ |
 | [联想集团（Lenovo）](cases/114-lenovo.md) | [IBM与联想过渡时期ThinkPad T60实拍（非首代）](https://commons.wikimedia.org/wiki/File:IBM_Lenovo_ThinkPad_T60.jpg) | 为什么联想要从本土PC品牌出发，买下一家全球PC公司的业务？ |
 | [思科（Cisco）](cases/115-cisco.md) | [Cisco Catalyst 4506-E企业网络交换设备（后期产品）](https://commons.wikimedia.org/wiki/File:Cisco_Catalyst_4506-E_Switch_003.jpg) | 为什么把电脑连接起来的路由器，可以成为持续收费的企业软件平台？ |
+
+## 工业革命以来 · 第六批档案影像（不是视频）
+
+| 案例 | 档案入口 | 阅读提示 |
+| --- | --- | --- |
+| [甲骨文（Oracle）](cases/116-oracle.md) | [Oracle历史Redwood Shores园区实拍（非当前总部声明）](https://commons.wikimedia.org/wiki/File:Oracle_Headquarters_Redwood_Shores.jpg) | 为什么卖数据库的公司，后来会建设全球云数据中心？ |
+| [思爱普（SAP）](cases/117-sap.md) | [SAP德国Walldorf历史总部档案实拍](https://commons.wikimedia.org/wiki/File:SAP_AG_Headquarter_1200.jpg) | 为什么财务、库存和生产计划最终需要同一本业务账？ |
+| [奥多比（Adobe）](cases/118-adobe.md) | [Adobe美国圣何塞总部档案照片](https://commons.wikimedia.org/wiki/File:Adobe_World_Headquarters.jpg) | 为什么一家公司从打印语言起家，能把设计师工作流变为订阅业务？ |
+| [赛富时（Salesforce）](cases/119-salesforce.md) | [旧金山Salesforce Tower街景实拍](https://commons.wikimedia.org/wiki/File:Salesforce_Tower_Street_Level.png) | 为什么销售团队用来记客户的软件，可以扩展成企业的工作平台？ |
+| [ServiceNow](cases/120-servicenow.md) | [ServiceNow办公园区实拍](https://commons.wikimedia.org/wiki/File:ServiceNowGlobalHQ.jpg) | 为什么一个IT工单工具能成为全公司的流程枢纽？ |
+| [帕兰泰尔（Palantir）](cases/121-palantir.md) | [2022 NHS Confederation会议Palantir展位实拍](https://commons.wikimedia.org/wiki/File:Palantir_2022.jpg) | 为什么它将数据模型、决策流程与AI动作连在一起，而不只卖分析仪表板？ |
+| [戴尔科技（Dell Technologies）](cases/122-dell.md) | [Dell服务器机架实拍，非具体AI服务器型号](https://commons.wikimedia.org/wiki/File:Servidor_Dell.jpg) | 为什么直销电脑商能变成AI时代机房的系统供应商？ |
+| [海尔智家（Haier Smart Home）](cases/123-haier.md) | [海尔HR-123AE冰箱实拍，非1980年代初款](https://commons.wikimedia.org/wiki/File:Haier_HR-123AE_20190221.jpg) | 为什么从一台冰箱的质量革命走向多品牌全球智家？ |
+| [格力电器](cases/124-gree.md) | [格力Ease Wind空调实拍（特定现代机型）](https://commons.wikimedia.org/wiki/File:Gree_Ease_Wind_air_conditioner.jpg) | 为什么一家空调企业愿意把核心零部件与制造技术掌握在自己手里？ |
+| [比亚迪（BYD）](cases/125-byd.md) | [2022 BYD Seal（海豹）车型实拍](https://commons.wikimedia.org/wiki/File:2022_BYD_Seal.jpg) | 为什么一家电池厂最终建成新能源汽车的垂直一体化系统？ |
+| [宁德时代（CATL）](cases/126-catl.md) | [CATL品牌302Ah LFP电芯实拍，非麒麟或神行电芯声明](https://commons.wikimedia.org/wiki/File:CATL_Lifepo4_302Ah.jpg) | 为什么一个零部件企业可以成为全球整车厂的关键技术伙伴？ |
+| [中芯国际（SMIC）](cases/127-smic.md) | [中芯国际深圳厂区实拍，非特定节点产线图](https://commons.wikimedia.org/wiki/File:SMIC%EF%BC%8CShenzhen_Factory.jpg) | 为什么芯片代工企业需要长期投资数十亿，并通过良率赚取信任？ |

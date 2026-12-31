@@ -1,12 +1,12 @@
 # 产品图解阅读室｜从普通人的问题看产品如何长大
 
-[首页](../README.md) · [全部537项产品故事](../products/README.md) · [115家公司机制图](../visuals/README.md)
+[首页](../README.md) · [全部589项产品故事](../products/README.md) · [127家公司机制图](../visuals/README.md)
 
-**从案例提炼方法：** [六种商业思维模型、115家公司对应表和SMART工作表](../frameworks/README.md)，以真实案例检验适用条件及反例。
+**从案例提炼方法：** [六种商业思维模型、127家公司对应表和SMART工作表](../frameworks/README.md)，以真实案例检验适用条件及反例。
 
 **跨企业对照：** [5篇专题、19张图解与真实数据](../comparisons/README.md)，对比云计算、AI、芯片、零售及成败路径。
 
-这一阶段为 **287 项代表产品、业务、失败项目和研究系统** 单独制作决策与演进图，覆盖全部 115 家公司。每张图先问一个具体问题，画出原先的解决方式和新的选择，再以三个关键节点展示扩张过程。原档案中的产品实物、服务或历史照片全部保留；这些新图是原创机制或数据示意，不是历史实物照片、真实界面截图或公司宣传画。
+这一阶段为 **339 项代表产品、业务、失败项目和研究系统** 单独制作决策与演进图，覆盖全部 127 家公司。每张图先问一个具体问题，画出原先的解决方式和新的选择，再以三个关键节点展示扩张过程。原档案中的产品实物、服务或历史照片全部保留；这些新图是原创机制或数据示意，不是历史实物照片、真实界面截图或公司宣传画。
 
 ## 读图示范
 
@@ -26,7 +26,7 @@
 
 [图解 RDS](01-amazon-p07.svg) · [图解 Bedrock](01-amazon-p13.svg) · [图解 CUDA](51-nvidia-p03.svg) · [图解 DGX](51-nvidia-p05.svg) · [图解 MCP](53-anthropic-p06.svg)
 
-## 按产品查找：287张产品决策与成长图
+## 按产品查找：339张产品决策与成长图
 
 | 公司 | 产品或业务 | 先问一个问题 | 读图 | 读完整故事 |
 | --- | --- | --- | --- | --- |
@@ -317,6 +317,58 @@
 | 思科（Cisco） | Catalyst企业交换机与校园网络 | 办公楼大量设备在局域网互联，需要稳定、高速、可管理的接入和安全隔离。 | [图解](115-cisco-p02.svg) | [故事](../products/115-cisco.md#p02) |
 | 思科（Cisco） | Webex在线协作服务 | 跨区域团队既需要网络连接，也需要会议和交互应用；用户不想每次为视频会单独维护基础软件。 | [图解](115-cisco-p03.svg) | [故事](../products/115-cisco.md#p03) |
 | 思科（Cisco） | Splunk可观测性与安全运营 | 企业网络、应用和云产生日志、指标与安全事件，排查需关联大量数据。 | [图解](115-cisco-p04.svg) | [故事](../products/115-cisco.md#p04) |
+| 甲骨文（Oracle） | Oracle Database关系数据库 | 会计想查某客户三月转账，却得在文件里逐行翻。 | [图解](116-oracle-p01.svg) | [故事](../products/116-oracle.md#p01) |
+| 甲骨文（Oracle） | E-Business Suite与Fusion Cloud ERP | 财务、采购、销售各用不同表，月末要人工对账。 | [图解](116-oracle-p02.svg) | [故事](../products/116-oracle.md#p02) |
+| 甲骨文（Oracle） | Exadata数据库一体机 | 查询遇到海量表，普通服务器把太多无关数据拉回计算层。 | [图解](116-oracle-p03.svg) | [故事](../products/116-oracle.md#p03) |
+| 甲骨文（Oracle） | Oracle Cloud Infrastructure（OCI） | 企业不愿维护机房，但数据库和AI负载需要隔离、网络和算力。 | [图解](116-oracle-p04.svg) | [故事](../products/116-oracle.md#p04) |
+| 思爱普（SAP） | R/2大型机企业应用 | 大型制造商希望在同一主机里同时看到财务和库存。 | [图解](117-sap-p01.svg) | [故事](../products/117-sap.md#p01) |
+| 思爱普（SAP） | R/3企业资源计划 | 公司出现更多部门和跨区域电脑，却不能一直共用同一大型机终端。 | [图解](117-sap-p02.svg) | [故事](../products/117-sap.md#p02) |
+| 思爱普（SAP） | HANA与S/4HANA | 销售经理希望看到当天库存与利润，传统报表要等定时抽取。 | [图解](117-sap-p03.svg) | [故事](../products/117-sap.md#p03) |
+| 思爱普（SAP） | Joule与Business AI | 采购主管面对缺料、订单和库存，想迅速找到可追溯的原因。 | [图解](117-sap-p04.svg) | [故事](../products/117-sap.md#p04) |
+| 奥多比（Adobe） | PostScript与Illustrator桌面出版 | 出版社排版后送打印，设备不同导致图文位置或字体变化。 | [图解](118-adobe-p01.svg) | [故事](../products/118-adobe.md#p01) |
+| 奥多比（Adobe） | Photoshop数字图像编辑 | 摄影师想改掉一处瑕疵又不破坏原片。 | [图解](118-adobe-p02.svg) | [故事](../products/118-adobe.md#p02) |
+| 奥多比（Adobe） | Acrobat与PDF | 合同在另一台电脑打开时字体跑掉，页码和签章位置发生变化。 | [图解](118-adobe-p03.svg) | [故事](../products/118-adobe.md#p03) |
+| 奥多比（Adobe） | Creative Cloud订阅 | 设计公司每次大版本升级要预算和手工安装，Adobe收入也随升级周期波动。 | [图解](118-adobe-p04.svg) | [故事](../products/118-adobe.md#p04) |
+| 奥多比（Adobe） | Firefly生成式创意AI | 插画师想快速尝试多个方案，又希望易修改且素材权利可管理。 | [图解](118-adobe-p05.svg) | [故事](../products/118-adobe.md#p05) |
+| 赛富时（Salesforce） | Sales Cloud云CRM | 销售经理想在家里看整个团队的商机进度。 | [图解](119-salesforce-p01.svg) | [故事](../products/119-salesforce.md#p01) |
+| 赛富时（Salesforce） | AppExchange与应用平台 | 同一CRM在医疗、金融、制造场景需要不同字段和流程。 | [图解](119-salesforce-p02.svg) | [故事](../products/119-salesforce.md#p02) |
+| 赛富时（Salesforce） | Tableau数据分析 | 客户数据量大了，业务人员还要排队等IT生成仪表板。 | [图解](119-salesforce-p03.svg) | [故事](../products/119-salesforce.md#p03) |
+| 赛富时（Salesforce） | Slack企业协作 | 订单发生变更时，销售、客服和研发需要迅速同步，不想开多场会议。 | [图解](119-salesforce-p04.svg) | [故事](../products/119-salesforce.md#p04) |
+| 赛富时（Salesforce） | Agentforce AI代理 | 客服每天处理重复问题，但模型没有订单状态及退款权限。 | [图解](119-salesforce-p05.svg) | [故事](../products/119-salesforce.md#p05) |
+| ServiceNow | ITSM工单服务管理 | 员工的账号锁了，邮件报修迟迟无人认领。 | [图解](120-servicenow-p01.svg) | [故事](../products/120-servicenow.md#p01) |
+| ServiceNow | ITOM与CMDB | 一个数据库故障引发数十条报警，却不知影响哪些业务。 | [图解](120-servicenow-p02.svg) | [故事](../products/120-servicenow.md#p02) |
+| ServiceNow | HR Service Delivery与ESM | 新员工入职涉及账号、门禁、薪酬和培训，多次重复填表。 | [图解](120-servicenow-p03.svg) | [故事](../products/120-servicenow.md#p03) |
+| ServiceNow | Now Assist与AI代理 | 客服和SRE要读大量历史记录才能判断下一步。 | [图解](120-servicenow-p04.svg) | [故事](../products/120-servicenow.md#p04) |
+| 帕兰泰尔（Palantir） | Gotham数据融合 | 多个系统记录相同的人或组织却用不同ID。 | [图解](121-palantir-p01.svg) | [故事](../products/121-palantir.md#p01) |
+| 帕兰泰尔（Palantir） | Foundry企业数据平台 | 制造商库存、工单和采购系统各有定义，计划每周要人工拼表。 | [图解](121-palantir-p02.svg) | [故事](../products/121-palantir.md#p02) |
+| 帕兰泰尔（Palantir） | Ontology业务对象与动作模型 | 数据库有orders表；业务人问某订单是否能取消、由谁审批。 | [图解](121-palantir-p03.svg) | [故事](../products/121-palantir.md#p03) |
+| 帕兰泰尔（Palantir） | Apollo持续部署 | 同一软件需要运行在不同云和受限网络，手动升级很难一致。 | [图解](121-palantir-p04.svg) | [故事](../products/121-palantir.md#p04) |
+| 帕兰泰尔（Palantir） | AIP人工智能平台 | LLM会说订单已取消，但业务系统未必发生真实变化。 | [图解](121-palantir-p05.svg) | [故事](../products/121-palantir.md#p05) |
+| 戴尔科技（Dell Technologies） | Turbo PC与按需直销电脑 | 学生想买更大内存，不愿为现成库存妥协。 | [图解](122-dell-p01.svg) | [故事](../products/122-dell.md#p01) |
+| 戴尔科技（Dell Technologies） | PowerEdge企业服务器 | 公司需要稳定的服务器，而非拼装消费电脑。 | [图解](122-dell-p02.svg) | [故事](../products/122-dell.md#p02) |
+| 戴尔科技（Dell Technologies） | EMC企业存储与PowerStore | 企业数据库停机贵，存储需要快照、复制、高可用。 | [图解](122-dell-p03.svg) | [故事](../products/122-dell.md#p03) |
+| 戴尔科技（Dell Technologies） | AI服务器与整机架集群 | 企业买到GPU仍须解决供电、网络、散热和模型部署。 | [图解](122-dell-p04.svg) | [故事](../products/122-dell.md#p04) |
+| 海尔智家（Haier Smart Home） | 冰箱与质量体系 | 冰箱看似可用，却存在质量缺陷，品牌尚未建立。 | [图解](123-haier-p01.svg) | [故事](../products/123-haier.md#p01) |
+| 海尔智家（Haier Smart Home） | 卡萨帝高端家电 | 普通家庭与高端厨房对设计、分区保鲜和空间要求不同。 | [图解](123-haier-p02.svg) | [故事](../products/123-haier.md#p02) |
+| 海尔智家（Haier Smart Home） | GE Appliances与美国本地化 | 国内出口产品不一定适应美国住宅、零售商和售后体系。 | [图解](123-haier-p03.svg) | [故事](../products/123-haier.md#p03) |
+| 海尔智家（Haier Smart Home） | 三翼鸟智慧家庭 | 消费者买一组设备，却希望厨房、洗护、空调联动且装修不冲突。 | [图解](123-haier-p04.svg) | [故事](../products/123-haier.md#p04) |
+| 格力电器 | 家用分体空调 | 家庭需要舒适温度和可靠安装，不只是一台机器。 | [图解](124-gree-p01.svg) | [故事](../products/124-gree.md#p01) |
+| 格力电器 | 凌达压缩机与变频技术 | 同一房间温度变化，定速压缩机会频繁启停。 | [图解](124-gree-p02.svg) | [故事](../products/124-gree.md#p02) |
+| 格力电器 | GMV多联机与中央暖通 | 一栋办公楼的房间需求不同，逐间装机不利于运维。 | [图解](124-gree-p03.svg) | [故事](../products/124-gree.md#p03) |
+| 格力电器 | 智能装备与制造自动化 | 空调产线需要高精度装配、重复稳定和快速换型。 | [图解](124-gree-p04.svg) | [故事](../products/124-gree.md#p04) |
+| 比亚迪（BYD） | 消费类可充电电池 | 手机等便携设备销量上升，供应商需要可靠电池和成本。 | [图解](125-byd-p01.svg) | [故事](../products/125-byd.md#p01) |
+| 比亚迪（BYD） | F3DM早期插混汽车 | 城市日常通勤想用电，又担心长途补能。 | [图解](125-byd-p02.svg) | [故事](../products/125-byd.md#p02) |
+| 比亚迪（BYD） | 刀片电池 | 动力电池需要在空间、热安全、寿命和成本之间平衡。 | [图解](125-byd-p03.svg) | [故事](../products/125-byd.md#p03) |
+| 比亚迪（BYD） | DM-i超级混动 | 用户不常充电仍希望降低油耗，不愿为电量紧张改变所有习惯。 | [图解](125-byd-p04.svg) | [故事](../products/125-byd.md#p04) |
+| 比亚迪（BYD） | e平台3.0与海豹CTB | 电动车需要同时优化乘坐空间、结构、安全和效率。 | [图解](125-byd-p05.svg) | [故事](../products/125-byd.md#p05) |
+| 宁德时代（CATL） | 动力电芯与车规电池系统 | 车厂需要的不只是大量电芯，还有一致的性能和事故风险管理。 | [图解](126-catl-p01.svg) | [故事](../products/126-catl.md#p01) |
+| 宁德时代（CATL） | CTP 3.0 麒麟电池 | 传统模组和结构占用电池包内部体积。 | [图解](126-catl-p02.svg) | [故事](../products/126-catl.md#p02) |
+| 宁德时代（CATL） | 神行超充电池 | 司机不愿为每次长途充电等待很久。 | [图解](126-catl-p03.svg) | [故事](../products/126-catl.md#p03) |
+| 宁德时代（CATL） | 天恒（TENER）储能系统 | 电网需要在可再生能源出力波动时移峰填谷。 | [图解](126-catl-p04.svg) | [故事](../products/126-catl.md#p04) |
+| 中芯国际（SMIC） | 8英寸成熟制程代工 | 电源管理、模拟或专用芯片不必采用最尖端数字逻辑制程。 | [图解](127-smic-p01.svg) | [故事](../products/127-smic.md#p01) |
+| 中芯国际（SMIC） | 12英寸晶圆代工与产能 | 相同芯片面积下，较大晶圆能容纳更多裸片，但工厂更贵。 | [图解](127-smic-p02.svg) | [故事](../products/127-smic.md#p02) |
+| 中芯国际（SMIC） | 28nm平面工艺平台 | 客户需要较高集成度及成熟设计生态，在成本与性能间平衡。 | [图解](127-smic-p03.svg) | [故事](../products/127-smic.md#p03) |
+| 中芯国际（SMIC） | 14nm FinFET代工 | 平面晶体管进一步缩小后，栅控和漏电等难题提高。 | [图解](127-smic-p04.svg) | [故事](../products/127-smic.md#p04) |
 
 ## 算清楚一笔账：10张专题图
 

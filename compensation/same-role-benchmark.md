@@ -2,7 +2,7 @@
 
 [薪酬研究总览](README.md) · [原始薪酬数据](data.csv) · [工时与晋升证据](work-and-promotion.md)
 
-**截至2026-12-31（北京时间；既有行保留原快照）：** 51 组软件工程师同公司、同职级标签的中美对照（17家公司）。这不是同一人的迁移报价；同级别在不同国家可能有不同职责与岗位空缺。Levels.fyi 自报样本的统计口径、更新日期、样本覆盖、股价均会变化。无真实可比职位不造数据；中国美元显示与人民币摘要来自网站，不自行换算。
+**截至2026-12-31（北京时间；既有行保留原快照）：** 58 组软件工程师同公司、同职级标签的中美对照（19家公司）。这不是同一人的迁移报价；同级别在不同国家可能有不同职责与岗位空缺。Levels.fyi 自报样本的统计口径、更新日期、样本覆盖、股价均会变化。无真实可比职位不造数据；中国美元显示与人民币摘要来自网站，不自行换算。
 
 ## 1. 软件工程师：年化总薪酬（TC）
 
@@ -51,10 +51,19 @@
 | [联想](114-lenovo.md) | L7 | 117,067（105,000 / 11,300 / 1,200） | 377,065（342,000 / 30,700 / 3,800） CNY | 377,065 | [美国](https://www.levels.fyi/companies/lenovo/salaries/software-engineer/locations/united-states) · [中国](https://www.levels.fyi/en-gb/companies/lenovo/salaries/software-engineer/locations/china) |
 | [思科](115-cisco.md) | Grade 8 | 182,543（160,000 / 7,000 / 16,000） | 347,801（324,000 / 3,100 / 21,100） CNY | 347,801 | [美国](https://www.levels.fyi/companies/cisco/salaries/software-engineer/locations/united-states) · [中国](https://www.levels.fyi/companies/cisco/salaries/software-engineer/locations/china) |
 | [思科](115-cisco.md) | Grade 10 | 238,102（186,000 / 13,800 / 38,200） | 516,031（395,000 / 50,600 / 70,800） CNY | 516,031 | [美国](https://www.levels.fyi/companies/cisco/salaries/software-engineer/locations/united-states) · [中国](https://www.levels.fyi/companies/cisco/salaries/software-engineer/locations/china) |
+| [SAP](117-sap.md) | T1 | 123,682（119,000 / 955 / 3,600） | 224,991（218,000 / 3,300 / 3,900） CNY | 224,991 | [美国](https://www.levels.fyi/companies/sap/salaries/software-engineer/locations/united-states) · [中国](https://www.levels.fyi/companies/sap/salaries/software-engineer/locations/china) |
+| [SAP](117-sap.md) | T2 | 149,787（133,000 / 8,900 / 8,200） | 293,328（270,000 / 11,400 / 11,900） CNY | 293,328 | [美国](https://www.levels.fyi/companies/sap/salaries/software-engineer/locations/united-states) · [中国](https://www.levels.fyi/companies/sap/salaries/software-engineer/locations/china) |
+| [SAP](117-sap.md) | T3 | 236,994（178,000 / 18,300 / 40,400） | 463,253（417,000 / 17,600 / 28,200） CNY | 463,253 | [美国](https://www.levels.fyi/companies/sap/salaries/software-engineer/locations/united-states) · [中国](https://www.levels.fyi/companies/sap/salaries/software-engineer/locations/china) |
+| [戴尔](122-dell.md) | L5 | 115,617（110,000 / 2,900 / 2,500） | 280,000（280,000 / 0 / 0） CNY | 280,000 | [美国](https://www.levels.fyi/companies/dell-technologies/salaries/software-engineer/locations/united-states) · [中国](https://www.levels.fyi/companies/dell-technologies/salaries/software-engineer/locations/china?country=49) |
+| [戴尔](122-dell.md) | L6 | 132,447（128,000 / 3,500 / 990） | 323,000（314,000 / 9,400 / 0） CNY | 323,000 | [美国](https://www.levels.fyi/companies/dell-technologies/salaries/software-engineer/locations/united-states) · [中国](https://www.levels.fyi/companies/dell-technologies/salaries/software-engineer/locations/china?country=49) |
+| [戴尔](122-dell.md) | L7 | 170,491（158,000 / 8,200 / 4,500） | 484,000（435,000 / 37,200 / 11,600） CNY | 484,000 | [美国](https://www.levels.fyi/companies/dell-technologies/salaries/software-engineer/locations/united-states) · [中国](https://www.levels.fyi/companies/dell-technologies/salaries/software-engineer/locations/china?country=49) |
+| [戴尔](122-dell.md) | L8 | 223,000（202,000 / 12,000 / 9,000） | 680,000（588,000 / 34,900 / 57,800） CNY | 680,000 | [美国](https://www.levels.fyi/companies/dell-technologies/salaries/software-engineer/locations/united-states) · [中国](https://www.levels.fyi/companies/dell-technologies/salaries/software-engineer/locations/china?country=49) |
 
 高通新增3组：美国2026-12-22、中国2026-11-17页面样本；分项四舍五入值不强求等于精确TC。见[双市场薪酬图](../visuals/qualcomm-us-cn-grade-pay.svg)。
 
 第五批新增6组：爱立信美国2026-12-09、中国2025-06-25；联想美国2026-08-11、中国2023-12-02；思科美国2026-12-22、中国2026-11-07。中国的早期样本仅供历史参照，不能作为2026同期比较。[思科图解](../visuals/cisco-us-cn-grade-pay.svg)。
+
+第六批新增7组：SAP美国2026-12-05、中国2026-09-18；戴尔美国2026-12-17、中国2026-11-16（本币舍入表格）。[SAP图解](../visuals/sap-us-cn-grade-pay.svg)。
 
 ## 2. 首年总薪酬（TC）
 
