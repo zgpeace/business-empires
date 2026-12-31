@@ -2,7 +2,7 @@
 
 [薪酬研究总览](README.md) · [原始薪酬数据](data.csv) · [工时与晋升证据](work-and-promotion.md)
 
-**截至2026-12-31（北京时间；既有行保留原快照）：** 45 组软件工程师同公司、同职级标签的中美对照（14家公司）。这不是同一人的迁移报价；同级别在不同国家可能有不同职责与岗位空缺。Levels.fyi 自报样本的统计口径、更新日期、样本覆盖、股价均会变化。无真实可比职位不造数据；中国美元显示与人民币摘要来自网站，不自行换算。
+**截至2026-12-31（北京时间；既有行保留原快照）：** 51 组软件工程师同公司、同职级标签的中美对照（17家公司）。这不是同一人的迁移报价；同级别在不同国家可能有不同职责与岗位空缺。Levels.fyi 自报样本的统计口径、更新日期、样本覆盖、股价均会变化。无真实可比职位不造数据；中国美元显示与人民币摘要来自网站，不自行换算。
 
 ## 1. 软件工程师：年化总薪酬（TC）
 
@@ -45,8 +45,16 @@
 | [高通](103-qualcomm.md) | Engineer | 164,005（128,000 / 6,500 / 29,100） | 351,601（291,000 / 19,200 / 41,600） CNY | 351,601 | [美国](https://www.levels.fyi/companies/qualcomm/salaries/software-engineer) · [中国](https://www.levels.fyi/companies/qualcomm/salaries/software-engineer/locations/china) |
 | [高通](103-qualcomm.md) | Senior Engineer | 199,538（150,000 / 12,100 / 37,600） | 489,672（401,000 / 18,900 / 69,600） CNY | 489,672 | [美国](https://www.levels.fyi/companies/qualcomm/salaries/software-engineer) · [中国](https://www.levels.fyi/companies/qualcomm/salaries/software-engineer/locations/china) |
 | [高通](103-qualcomm.md) | Staff Engineer | 267,947（177,000 / 18,000 / 72,700） | 612,056（456,000 / 17,600 / 139,000） CNY | 612,056 | [美国](https://www.levels.fyi/companies/qualcomm/salaries/software-engineer) · [中国](https://www.levels.fyi/companies/qualcomm/salaries/software-engineer/locations/china) |
+| [爱立信](111-ericsson.md) | JS4 | 111,586（105,000 / 4,700 / 1,900） | 193,671（194,000 / 0 / 0） CNY | 193,671 | [美国](https://www.levels.fyi/companies/ericsson/salaries/software-engineer/locations/united-states?country=254) · [中国](https://www.levels.fyi/en-gb/companies/ericsson/salaries/software-engineer/locations/china) |
+| [爱立信](111-ericsson.md) | JS5 | 129,231（118,000 / 5,400 / 6,200） | 241,259（210,000 / 30,900 / 621） CNY | 241,259 | [美国](https://www.levels.fyi/companies/ericsson/salaries/software-engineer/locations/united-states?country=254) · [中国](https://www.levels.fyi/en-gb/companies/ericsson/salaries/software-engineer/locations/china) |
+| [爱立信](111-ericsson.md) | JS6 | 150,630（140,000 / 8,000 / 2,500） | 351,891（322,000 / 26,100 / 3,800） CNY | 351,891 | [美国](https://www.levels.fyi/companies/ericsson/salaries/software-engineer/locations/united-states?country=254) · [中国](https://www.levels.fyi/en-gb/companies/ericsson/salaries/software-engineer/locations/china) |
+| [联想](114-lenovo.md) | L7 | 117,067（105,000 / 11,300 / 1,200） | 377,065（342,000 / 30,700 / 3,800） CNY | 377,065 | [美国](https://www.levels.fyi/companies/lenovo/salaries/software-engineer/locations/united-states) · [中国](https://www.levels.fyi/en-gb/companies/lenovo/salaries/software-engineer/locations/china) |
+| [思科](115-cisco.md) | Grade 8 | 182,543（160,000 / 7,000 / 16,000） | 347,801（324,000 / 3,100 / 21,100） CNY | 347,801 | [美国](https://www.levels.fyi/companies/cisco/salaries/software-engineer/locations/united-states) · [中国](https://www.levels.fyi/companies/cisco/salaries/software-engineer/locations/china) |
+| [思科](115-cisco.md) | Grade 10 | 238,102（186,000 / 13,800 / 38,200） | 516,031（395,000 / 50,600 / 70,800） CNY | 516,031 | [美国](https://www.levels.fyi/companies/cisco/salaries/software-engineer/locations/united-states) · [中国](https://www.levels.fyi/companies/cisco/salaries/software-engineer/locations/china) |
 
 高通新增3组：美国2026-12-22、中国2026-11-17页面样本；分项四舍五入值不强求等于精确TC。见[双市场薪酬图](../visuals/qualcomm-us-cn-grade-pay.svg)。
+
+第五批新增6组：爱立信美国2026-12-09、中国2025-06-25；联想美国2026-08-11、中国2023-12-02；思科美国2026-12-22、中国2026-11-07。中国的早期样本仅供历史参照，不能作为2026同期比较。[思科图解](../visuals/cisco-us-cn-grade-pay.svg)。
 
 ## 2. 首年总薪酬（TC）
 

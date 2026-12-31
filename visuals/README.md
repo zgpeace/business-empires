@@ -1,14 +1,14 @@
 # 图解阅读室：先看图，再读企业故事
 
-[全书目录](../README.md) · [公司图鉴](../companies/README.md) · [492项产品故事](../products/README.md) · [全景路线图](../atlas/README.md)
+[全书目录](../README.md) · [公司图鉴](../companies/README.md) · [537项产品故事](../products/README.md) · [全景路线图](../atlas/README.md)
 
-**从案例提炼方法：** [六种商业思维模型、103家公司对应表和SMART工作表](../frameworks/README.md)，以真实案例检验适用条件及反例。
+**从案例提炼方法：** [六种商业思维模型、115家公司对应表和SMART工作表](../frameworks/README.md)，以真实案例检验适用条件及反例。
 
 **跨企业对照：** [5篇专题、19张图解与真实数据](../comparisons/README.md)，对比云计算、AI、芯片、零售及成败路径。
 
 这里不是另一份企业数据清单。选择一张图，从一笔订单、一件产品或一个关键取舍看进一家企业。图中**机制示意**与**历史实测数据**、**算术假设**分开标注；箭头要结合标题理解，相关不是因果证明。完整来源和企业档案在原章。
 
-**继续深入产品：** [242张产品决策图与10张计算专题图](../product-visuals/README.md)，将企业级机制深入到逐个产品的取舍、成长、资金流与竞争。
+**继续深入产品：** [287张产品决策图与10张计算专题图](../product-visuals/README.md)，将企业级机制深入到逐个产品的取舍、成长、资金流与竞争。
 
 ## 先从三个生活场景开始
 
@@ -30,7 +30,7 @@
 
 [对象储存 S3](../products/01-amazon.md#p05) · [计算实例 EC2](../products/01-amazon.md#p06) · [事件函数 Lambda](../products/01-amazon.md#p08)
 
-## 103 家公司：按问题而不是术语阅读
+## 115 家公司：按问题而不是术语阅读
 
 | 公司 | 图解关键问题 | 图解 | 原章 |
 | --- | --- | --- | --- |
@@ -137,6 +137,18 @@
 | 博世（Robert Bosch） | 为什么一家没有自有整车品牌的零部件公司能深度参与汽车产业？ | [成长路径](101-bosch.svg) | [故事](../cases/101-bosch.md#图解开场) |
 | Arm（安谋架构授权） | 不直接制造芯片，为什么能收取许多芯片设计的授权费用？ | [成长路径](102-arm.svg) | [故事](../cases/102-arm.md#图解开场) |
 | 高通（Qualcomm） | 为什么一家公司能向手机产业同时销售芯片和授予技术许可？ | [成长路径](103-qualcomm.svg) | [故事](../cases/103-qualcomm.md#图解开场) |
+| 大众集团（Volkswagen） | 为什么同一辆底盘上的零件，能帮助一家汽车公司卖出不同品牌的车？ | [成长路径](104-volkswagen.svg) | [故事](../cases/104-volkswagen.md#图解开场) |
+| 梅赛德斯-奔驰集团 | 为什么奔驰能把安全、舒适和品牌信任变成长期溢价？ | [成长路径](105-mercedes-benz.svg) | [故事](../cases/105-mercedes-benz.md#图解开场) |
+| 宝马集团（BMW） | 一家航空发动机企业如何将驾驶体验变成全球品牌？ | [成长路径](106-bmw.svg) | [故事](../cases/106-bmw.md#图解开场) |
+| 本田技研工业（Honda） | 一辆小摩托为什么能成为进入世界市场的敲门砖？ | [成长路径](107-honda.svg) | [故事](../cases/107-honda.md#图解开场) |
+| 现代汽车（Hyundai Motor） | 从依赖外部技术的组装工厂，到自主汽车与电动平台，中间经历了哪些选择？ | [成长路径](108-hyundai.svg) | [故事](../cases/108-hyundai.md#图解开场) |
+| LG电子（LG Electronics） | 为什么一家电视厂会买操作系统，又为什么它退出手机？ | [成长路径](109-lg-electronics.svg) | [故事](../cases/109-lg-electronics.md#图解开场) |
+| 诺基亚（Nokia） | 一家曾经统治手机市场的公司，为什么现在主要为网络运营商服务？ | [成长路径](110-nokia.svg) | [故事](../cases/110-nokia.md#图解开场) |
+| 爱立信（Ericsson） | 为什么爱立信从电话机转身成了通信网络的基础设施企业？ | [成长路径](111-ericsson.svg) | [故事](../cases/111-ericsson.md#图解开场) |
+| 摩托罗拉历史谱系（Motorola Solutions） | 为什么发明商用手持手机的企业最终分成了两个不同的公司？ | [成长路径](112-motorola.svg) | [故事](../cases/112-motorola.md#图解开场) |
+| 华为（Huawei） | 从交换机起家，为什么华为不断在通信与计算的边界寻找新产品？ | [成长路径](113-huawei.svg) | [故事](../cases/113-huawei.md#图解开场) |
+| 联想集团（Lenovo） | 为什么联想要从本土PC品牌出发，买下一家全球PC公司的业务？ | [成长路径](114-lenovo.svg) | [故事](../cases/114-lenovo.md#图解开场) |
+| 思科（Cisco） | 为什么把电脑连接起来的路由器，可以成为持续收费的企业软件平台？ | [成长路径](115-cisco.svg) | [故事](../cases/115-cisco.md#图解开场) |
 
 ## 算一算：十个最值得用数字画出来的问题
 
@@ -193,3 +205,7 @@
 [半导体产业分工](semiconductor-value-chain.svg) · [历史目录](../history/README.md)
 
 [高通中美软件工程师薪酬分项](qualcomm-us-cn-grade-pay.svg) · [证据](../compensation/103-qualcomm.md)
+
+### 第五批产业链与薪酬专题图
+
+[移动通信产业链](mobile-communication-ecosystem.svg) · [大众合同工资阶梯](volkswagen-uaw-wage-progression.svg) · [思科中美同职级薪酬](cisco-us-cn-grade-pay.svg)

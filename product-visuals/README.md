@@ -1,12 +1,12 @@
 # 产品图解阅读室｜从普通人的问题看产品如何长大
 
-[首页](../README.md) · [全部492项产品故事](../products/README.md) · [103家公司机制图](../visuals/README.md)
+[首页](../README.md) · [全部537项产品故事](../products/README.md) · [115家公司机制图](../visuals/README.md)
 
-**从案例提炼方法：** [六种商业思维模型、103家公司对应表和SMART工作表](../frameworks/README.md)，以真实案例检验适用条件及反例。
+**从案例提炼方法：** [六种商业思维模型、115家公司对应表和SMART工作表](../frameworks/README.md)，以真实案例检验适用条件及反例。
 
 **跨企业对照：** [5篇专题、19张图解与真实数据](../comparisons/README.md)，对比云计算、AI、芯片、零售及成败路径。
 
-这一阶段为 **242 项代表产品、业务、失败项目和研究系统** 单独制作决策与演进图，覆盖全部 103 家公司。每张图先问一个具体问题，画出原先的解决方式和新的选择，再以三个关键节点展示扩张过程。原档案中的产品实物、服务或历史照片全部保留；这些新图是原创机制或数据示意，不是历史实物照片、真实界面截图或公司宣传画。
+这一阶段为 **287 项代表产品、业务、失败项目和研究系统** 单独制作决策与演进图，覆盖全部 115 家公司。每张图先问一个具体问题，画出原先的解决方式和新的选择，再以三个关键节点展示扩张过程。原档案中的产品实物、服务或历史照片全部保留；这些新图是原创机制或数据示意，不是历史实物照片、真实界面截图或公司宣传画。
 
 ## 读图示范
 
@@ -26,7 +26,7 @@
 
 [图解 RDS](01-amazon-p07.svg) · [图解 Bedrock](01-amazon-p13.svg) · [图解 CUDA](51-nvidia-p03.svg) · [图解 DGX](51-nvidia-p05.svg) · [图解 MCP](53-anthropic-p06.svg)
 
-## 按产品查找：242张产品决策与成长图
+## 按产品查找：287张产品决策与成长图
 
 | 公司 | 产品或业务 | 先问一个问题 | 读图 | 读完整故事 |
 | --- | --- | --- | --- | --- |
@@ -272,6 +272,51 @@
 | 高通（Qualcomm） | CDMA通信技术与标准相关许可 | 手机用户共享有限无线频谱，运营商需要提高容量和通话质量。 | [图解](103-qualcomm-p01.svg) | [故事](../products/103-qualcomm.md#p01) |
 | 高通（Qualcomm） | Snapdragon骁龙移动计算平台 | 手机厂希望迅速上市，却要自己整合CPU、无线、显示和电池控制。 | [图解](103-qualcomm-p02.svg) | [故事](../products/103-qualcomm.md#p02) |
 | 高通（Qualcomm） | 5G调制解调器与RF前端 | 手机接入新频段时，不仅要解码信号，还要处理射频和天线系统。 | [图解](103-qualcomm-p03.svg) | [故事](../products/103-qualcomm.md#p03) |
+| 大众集团（Volkswagen） | Type 1甲壳虫 | 战后普通家庭要能负担、好维护的汽车，却缺乏购买大型豪车的预算。 | [图解](104-volkswagen-p01.svg) | [故事](../products/104-volkswagen.md#p01) |
+| 大众集团（Volkswagen） | Golf紧凑型车系列 | 车主需要更灵活的空间、日常燃耗和停车便利，甲壳虫的旧架构不再覆盖全部需求。 | [图解](104-volkswagen-p02.svg) | [故事](../products/104-volkswagen.md#p02) |
+| 大众集团（Volkswagen） | MQB模块化横置平台 | 多品牌要推出多款车，若每一款都独立设计接口和产线，就会重复开发。 | [图解](104-volkswagen-p03.svg) | [故事](../products/104-volkswagen.md#p03) |
+| 大众集团（Volkswagen） | MEB电动车与ID.家族 | 传统燃油车空间受发动机和传动系统约束，电车需要电池、电驱、充电和软件整合。 | [图解](104-volkswagen-p04.svg) | [故事](../products/104-volkswagen.md#p04) |
+| 梅赛德斯-奔驰集团 | Benz Patent-Motorwagen专利汽车 | 马车依赖动物与固定补给，发明者试图用小型动力装置带动车轮。 | [图解](105-mercedes-benz-p01.svg) | [故事](../products/105-mercedes-benz.md#p01) |
+| 梅赛德斯-奔驰集团 | S-Class旗舰与安全技术 | 购买豪华汽车的用户既要求舒适，更需要稳定操控和对意外风险的信任。 | [图解](105-mercedes-benz-p02.svg) | [故事](../products/105-mercedes-benz.md#p02) |
+| 梅赛德斯-奔驰集团 | Sprinter轻型商用车 | 物流公司、维修工和专业运营商需要高效率运输，不是追求轿车的外观或操控。 | [图解](105-mercedes-benz-p03.svg) | [故事](../products/105-mercedes-benz.md#p03) |
+| 梅赛德斯-奔驰集团 | EQS纯电豪华平台 | 传统豪华车的动力声浪、机械结构优势被安静电驱和数字座舱改变，用户仍需要长途可信赖的体验。 | [图解](105-mercedes-benz-p04.svg) | [故事](../products/105-mercedes-benz.md#p04) |
+| 宝马集团（BMW） | Neue Klasse 1500运动轿车 | 战后宝马面临高价车型销量有限、低价车利润不足的问题，家庭又希望一辆车兼顾实用和驾驶乐趣。 | [图解](106-bmw-p01.svg) | [故事](../products/106-bmw.md#p01) |
+| 宝马集团（BMW） | BMW 3系全球车型家族 | 既想维持运动型轿车特色，又要让多个国家客户找到适合预算、用途和售后的车型。 | [图解](106-bmw-p02.svg) | [故事](../products/106-bmw.md#p02) |
+| 宝马集团（BMW） | BMW i3及新世代电动架构 | 城市短途客户需要轻巧、低使用能耗和易停车，而电池重量与成本是新难题。 | [图解](106-bmw-p03.svg) | [故事](../products/106-bmw.md#p03) |
+| 本田技研工业（Honda） | Super Cub小排量摩托 | 通勤、送货和家庭短途移动需要便宜耐用、操作轻松的机动工具。 | [图解](107-honda-p01.svg) | [故事](../products/107-honda.md#p01) |
+| 本田技研工业（Honda） | Civic与CVCC发动机 | 1970年代油价和尾气法规同时抬高燃油车成本；旧式发动机难兼顾小型车空间和排放。 | [图解](107-honda-p02.svg) | [故事](../products/107-honda.md#p02) |
+| 本田技研工业（Honda） | Accord中型乘用车 | 用户在小型车之后需要能兼顾乘坐空间和日常效率的中型车。 | [图解](107-honda-p03.svg) | [故事](../products/107-honda.md#p03) |
+| 本田技研工业（Honda） | Insight与e:HEV混动 | 城市走走停停时燃油发动机常处于低效率工况，纯电补能又可能受限。 | [图解](107-honda-p04.svg) | [故事](../products/107-honda.md#p04) |
+| 现代汽车（Hyundai Motor） | Pony乘用车 | 韩国汽车客户需要经济、可维护的小型车，本地产业的技术与零部件积累尚浅。 | [图解](108-hyundai-p01.svg) | [故事](../products/108-hyundai.md#p01) |
+| 现代汽车（Hyundai Motor） | Sonata中型轿车系列 | 消费者从小型车升级到家庭乘用车，需要空间、舒适和长期使用成本兼顾。 | [图解](108-hyundai-p02.svg) | [故事](../products/108-hyundai.md#p02) |
+| 现代汽车（Hyundai Motor） | E-GMP与IONIQ 5电动车 | 电动车客户需要较快补能、长轴距空间和可靠电驱，而传统油车平台不一定适配。 | [图解](108-hyundai-p03.svg) | [故事](../products/108-hyundai.md#p03) |
+| LG电子（LG Electronics） | GoldStar家电与直驱洗衣机 | 收音机、冰箱、电视进入家庭后，维修及时和电机耐用决定长期口碑。 | [图解](109-lg-electronics-p01.svg) | [故事](../products/109-lg-electronics.md#p01) |
+| LG电子（LG Electronics） | OLED高端电视 | 高端消费者重视黑位、对比度和画面，LCD背光机制存在特定体验取舍。 | [图解](109-lg-electronics-p02.svg) | [故事](../products/109-lg-electronics.md#p02) |
+| LG电子（LG Electronics） | webOS智能电视平台 | 电视能显示画面，却难让用户简单找到流媒体与应用；传统遥控器操作繁复。 | [图解](109-lg-electronics-p03.svg) | [故事](../products/109-lg-electronics.md#p03) |
+| LG电子（LG Electronics） | 智能手机退出与车辆解决方案 | 手机市场需要大规模芯片、软件生态、营销和更新投入；车辆客户又需要联网与屏幕等长期集成。 | [图解](109-lg-electronics-p04.svg) | [故事](../products/109-lg-electronics.md#p04) |
+| 诺基亚（Nokia） | GSM网络与数字移动通信 | 模拟移动通信的容量、漫游和互操作受到约束，运营商需要跨设备与国家连接。 | [图解](110-nokia-p01.svg) | [故事](../products/110-nokia.md#p01) |
+| 诺基亚（Nokia） | 3310功能机与大众市场 | 用户主要打电话、发短信，要求耐用、续航、价格和容易操作。 | [图解](110-nokia-p02.svg) | [故事](../products/110-nokia.md#p02) |
+| 诺基亚（Nokia） | Lumia与Windows Phone生态选择 | iPhone及Android改变手机价值创造，硬件差异不足以吸引应用和开发者。 | [图解](110-nokia-p03.svg) | [故事](../products/110-nokia.md#p03) |
+| 诺基亚（Nokia） | 运营商网络与Infinera光网络 | 视频、云和数据中心增加带宽需求，设备升级要提高容量又降低单位比特成本。 | [图解](110-nokia-p04.svg) | [故事](../products/110-nokia.md#p04) |
+| 爱立信（Ericsson） | AXE数字交换系统 | 电话用户增长后，机械交换复杂、维修成本高，运营商需要能扩容和演进的系统。 | [图解](111-ericsson-p01.svg) | [故事](../products/111-ericsson.md#p01) |
+| 爱立信（Ericsson） | NMT、GSM与移动基站 | 出门后还想随时通话，不同地区网络和终端必须兼容。 | [图解](111-ericsson-p02.svg) | [故事](../products/111-ericsson.md#p02) |
+| 爱立信（Ericsson） | 4G LTE、5G RAN与网络演进 | 手机数据从短信进入视频、工业连接与云服务，网络容量、延迟和单位流量能耗成为关键。 | [图解](111-ericsson-p03.svg) | [故事](../products/111-ericsson.md#p03) |
+| 摩托罗拉历史谱系（Motorola Solutions） | 车载收音机与专业双向无线 | 车辆和现场工作的用户希望在移动中接收信息，并与团队实时沟通。 | [图解](112-motorola-p01.svg) | [故事](../products/112-motorola.md#p01) |
+| 摩托罗拉历史谱系（Motorola Solutions） | DynaTAC 8000X商用手持手机 | 车载及固定电话不能提供个人可携带的通信能力，基站和频谱资源需要共同匹配。 | [图解](112-motorola-p02.svg) | [故事](../products/112-motorola.md#p02) |
+| 摩托罗拉历史谱系（Motorola Solutions） | RAZR V3薄型手机与平台转型 | 功能机时代消费者在通信之外关注外形与便携，手机较厚且差异化有限。 | [图解](112-motorola-p03.svg) | [故事](../products/112-motorola.md#p03) |
+| 摩托罗拉历史谱系（Motorola Solutions） | Motorola Solutions专业通信与指挥服务 | 公共服务部门、工业团队需要高可用的实时沟通、视频与调度流程，普通消费手机未必满足。 | [图解](112-motorola-p04.svg) | [故事](../products/112-motorola.md#p04) |
+| 华为（Huawei） | C&C08数字程控交换机 | 快速增长的城市与农村电话用户需要扩大交换容量，本地采购、技术维护和跨地区连接存在困难。 | [图解](113-huawei-p01.svg) | [故事](../products/113-huawei.md#p01) |
+| 华为（Huawei） | 4G LTE与5G网络系统 | 移动流量从通话变成视频和云端应用，用户对速度、可靠与单位流量成本提出新需求。 | [图解](113-huawei-p02.svg) | [故事](../products/113-huawei.md#p02) |
+| 华为（Huawei） | Mate系列与HarmonyOS生态 | 高端手机不只比硬件，需要摄影、续航、软件和跨设备体验，供应链与平台依赖也会影响延续。 | [图解](113-huawei-p03.svg) | [故事](../products/113-huawei.md#p03) |
+| 华为（Huawei） | 昇腾计算与云基础设施 | AI和企业数字化需要高算力设备、编译器、框架、存储、网络与运行服务共同工作。 | [图解](113-huawei-p04.svg) | [故事](../products/113-huawei.md#p04) |
+| 联想集团（Lenovo） | 自有品牌PC与国内渠道 | 早期中国个人电脑需要本地化、可购买价格、应用支持与售后服务。 | [图解](114-lenovo-p01.svg) | [故事](../products/114-lenovo.md#p01) |
+| 联想集团（Lenovo） | ThinkPad与IBM PC业务收购 | 跨国企业采购笔记本重视安全、可靠、熟悉键盘和维修体系；本地品牌全球渠道不足。 | [图解](114-lenovo-p02.svg) | [故事](../products/114-lenovo.md#p02) |
+| 联想集团（Lenovo） | Yoga翻转笔记本与二合一 | 用户想把文档、演示、阅读和触控放在一台便携电脑，传统铰链只能打开有限角度。 | [图解](114-lenovo-p03.svg) | [故事](../products/114-lenovo.md#p03) |
+| 联想集团（Lenovo） | ThinkSystem、x86服务器与混合AI | 企业不能只采购PC，仍需稳定数据中心计算、存储、运维及AI推理硬件。 | [图解](114-lenovo-p04.svg) | [故事](../products/114-lenovo.md#p04) |
+| 思科（Cisco） | AGS多协议路由器与IP网络 | 大学和企业不同计算机网络使用异构协议或物理网络，不能可靠互联。 | [图解](115-cisco-p01.svg) | [故事](../products/115-cisco.md#p01) |
+| 思科（Cisco） | Catalyst企业交换机与校园网络 | 办公楼大量设备在局域网互联，需要稳定、高速、可管理的接入和安全隔离。 | [图解](115-cisco-p02.svg) | [故事](../products/115-cisco.md#p02) |
+| 思科（Cisco） | Webex在线协作服务 | 跨区域团队既需要网络连接，也需要会议和交互应用；用户不想每次为视频会单独维护基础软件。 | [图解](115-cisco-p03.svg) | [故事](../products/115-cisco.md#p03) |
+| 思科（Cisco） | Splunk可观测性与安全运营 | 企业网络、应用和云产生日志、指标与安全事件，排查需关联大量数据。 | [图解](115-cisco-p04.svg) | [故事](../products/115-cisco.md#p04) |
 
 ## 算清楚一笔账：10张专题图
 

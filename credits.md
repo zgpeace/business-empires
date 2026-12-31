@@ -213,3 +213,33 @@
 - 施乐（Xerox） · Xerox Alto与PARC个人计算实验：[馆藏Xerox Alto个人工作站](https://commons.wikimedia.org/wiki/File:Xerox_Alto_computer.jpg)（作者和许可见文件页）
 - 佳能（Canon） · NP-1100与办公数字多功能设备：[佳能后期imageRUNNER Advance C7570i多功能复印设备](https://commons.wikimedia.org/wiki/File:Canon_ImageRUNNER_Advance_C7570i_photocopier.jpg)（作者和许可见文件页）
 - 博世（Robert Bosch） · ABS电子防抱死制动系统：[计算机历史博物馆藏Bosch ABS-2控制器](https://commons.wikimedia.org/wiki/File:Bosch_ABS-2_anti-lock_brake_controller_at_CHM.jpg)（作者和许可见文件页）
+
+## 第五批工业革命档案与品牌图（远程引用）
+
+各图为 Wikimedia Commons 的源文件外链，作者、原始来源、版权与许可见文件页；商标归权利人，非合作或背书。历史图不是宣传图。若远程资源受限，可用资料页与本书原创图；不将档案照伪称当时广告。部分历史档案为后期设备或相关厂房，见图注。
+
+| 公司 | 标志出处 | 档案图片及许可 |
+| --- | --- | --- |
+| 大众集团（Volkswagen） | [品牌标志](https://commons.wikimedia.org/wiki/File:Volkswagen.jpg) | [大众第一代Golf的历史车型实拍](https://commons.wikimedia.org/wiki/File:Volkswagen_Golf_Mk1.jpg) |
+| 梅赛德斯-奔驰集团 | [品牌标志](https://commons.wikimedia.org/wiki/File:Mercedes_Benz_Logo_11.jpg) | [Benz Patent-Motorwagen复原车实拍（非1886原件）](https://commons.wikimedia.org/wiki/File:Benz_Patent-Motorwagen.jpg) |
+| 宝马集团（BMW） | [品牌标志](https://commons.wikimedia.org/wiki/File:BMW.svg) | [BMW 1500 Neue Klasse历史车照](https://commons.wikimedia.org/wiki/File:Bmw1500-neueklasse-vorne.jpg) |
+| 本田技研工业（Honda） | [品牌标志](https://commons.wikimedia.org/wiki/File:Honda_Logo.svg) | [Honda Super Cub C100历史摩托实拍](https://commons.wikimedia.org/wiki/File:Honda_SuperCub_C100.jpg) |
+| 现代汽车（Hyundai Motor） | [品牌标志](https://commons.wikimedia.org/wiki/File:Hyundai_logo.svg) | [第一代Hyundai Pony正面实拍](https://commons.wikimedia.org/wiki/File:1976-1982_Hyundai_Pony_front.jpg) |
+| LG电子（LG Electronics） | [品牌标志](https://commons.wikimedia.org/wiki/File:LGE_Logo_2015.svg) | [LG早期4K曲面OLED电视实拍，非当期新款](https://commons.wikimedia.org/wiki/File:LG_4K_Curved_OLED_TV_%2815021278560%29.jpg) |
+| 诺基亚（Nokia） | [品牌标志](https://commons.wikimedia.org/wiki/File:Nokia_2023.svg) | [经典Nokia 3310 GSM功能手机（历史品牌，非当期诺基亚产品）](https://commons.wikimedia.org/wiki/File:Nokia_3310.jpg) |
+| 爱立信（Ericsson） | [品牌标志](https://commons.wikimedia.org/wiki/File:Ericsson_logo.svg) | [Ericsson AXE电话交换设备档案实拍](https://commons.wikimedia.org/wiki/File:Ericsson_AXE_Phone_Exchange.jpg) |
+| 摩托罗拉历史谱系（Motorola Solutions） | [品牌标志](https://commons.wikimedia.org/wiki/File:Motorola_Logo.png) | [Motorola DynaTAC 8000X历史手持电话](https://commons.wikimedia.org/wiki/File:Motorola_DynaTAC_8000X.png) |
+| 华为（Huawei） | [品牌标志](https://commons.wikimedia.org/wiki/File:Huawei_wordmark.svg) | [Huawei Ascend Mate7智能手机历史实拍](https://commons.wikimedia.org/wiki/File:Huawei_Ascend_Mate_7_%2815247094082%29.jpg) |
+| 联想集团（Lenovo） | [品牌标志](https://commons.wikimedia.org/wiki/File:Lenovo_%282015%29.svg) | [IBM与联想过渡时期ThinkPad T60实拍（非首代）](https://commons.wikimedia.org/wiki/File:IBM_Lenovo_ThinkPad_T60.jpg) |
+| 思科（Cisco） | [品牌标志](https://commons.wikimedia.org/wiki/File:Cisco_logo.svg) | [Cisco Catalyst 4506-E企业网络交换设备（后期产品）](https://commons.wikimedia.org/wiki/File:Cisco_Catalyst_4506-E_Switch_003.jpg) |
+
+### 第五批逐产品实物与档案图片
+
+- 大众集团（Volkswagen） · Type 1甲壳虫：[1960年款Volkswagen Beetle历史车照](https://commons.wikimedia.org/wiki/File:1960_Volkswagen_Beetle.JPG)（作者和许可见文件页）
+- 梅赛德斯-奔驰集团 · S-Class旗舰与安全技术：[1978款奔驰450SEL W116历史车型](https://commons.wikimedia.org/wiki/File:1978_Mercedes-Benz_450SEL_%28W116%29_6.9-Litre_Sedan.jpg)（作者和许可见文件页）
+- 宝马集团（BMW） · BMW i3及新世代电动架构：[BMW i3量产电动车实拍](https://commons.wikimedia.org/wiki/File:BMW_i3_Electric_Car.jpg)（作者和许可见文件页）
+- 本田技研工业（Honda） · Civic与CVCC发动机：[第一代Honda Civic车照，未据此判定发动机版本](https://commons.wikimedia.org/wiki/File:Honda_Civic_1._Generation.jpg)（作者和许可见文件页）
+- 现代汽车（Hyundai Motor） · E-GMP与IONIQ 5电动车：[Hyundai IONIQ 5量产车型实拍](https://commons.wikimedia.org/wiki/File:Hyundai_Ioniq_5_%28front%29.jpg)（作者和许可见文件页）
+- 诺基亚（Nokia） · Lumia与Windows Phone生态选择：[Nokia Lumia 800 Windows Phone历史手机](https://commons.wikimedia.org/wiki/File:Nokia_Lumia_800_front.jpg)（作者和许可见文件页）
+- 摩托罗拉历史谱系（Motorola Solutions） · RAZR V3薄型手机与平台转型：[Motorola Razr V3翻盖功能机实拍](https://commons.wikimedia.org/wiki/File:Motorola_Razr_V3.jpg)（作者和许可见文件页）
+- 联想集团（Lenovo） · Yoga翻转笔记本与二合一：[Lenovo IdeaPad Yoga 13二合一电脑实拍](https://commons.wikimedia.org/wiki/File:Lenovo_IdeaPad_Yoga_13_%281%29.jpg)（作者和许可见文件页）

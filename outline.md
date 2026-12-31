@@ -2,7 +2,7 @@
 
 [图解阅读室](visuals/README.md) · [重量级产品图解](product-visuals/README.md) · 每篇先读图解开场，再读案例故事；公司档案、产品成长史及员工专题后置保留。
 
-**从案例提炼方法：** [六种商业思维模型、103家公司对应表和SMART工作表](frameworks/README.md)，以真实案例检验适用条件及反例。
+**从案例提炼方法：** [六种商业思维模型、115家公司对应表和SMART工作表](frameworks/README.md)，以真实案例检验适用条件及反例。
 
 **跨企业对照：** [5篇专题、19张图解与真实数据](comparisons/README.md)，对比云计算、AI、芯片、零售及成败路径。
 
@@ -181,3 +181,20 @@
 | [博世（Robert Bosch）](cases/101-bosch.md) | 为什么一家没有自有整车品牌的零部件公司能深度参与汽车产业？ | 1886年精密机械及电气工程工场起点，现Bosch Group |
 | [Arm（安谋架构授权）](cases/102-arm.md) | 不直接制造芯片，为什么能收取许多芯片设计的授权费用？ | 1990 Advanced RISC Machines合资创立，Acorn ARM设计为前史；Arm Holdings与Arm China法律实体区分 |
 | [高通（Qualcomm）](cases/103-qualcomm.md) | 为什么一家公司能向手机产业同时销售芯片和授予技术许可？ | 1985年创办，Qualcomm Incorporated含QCT芯片和QTL技术授权等不同业务 |
+
+## 工业革命以来的产业帝国 · 第五批
+
+| 案例 | 问题 | 核心能力 |
+| --- | --- | --- |
+| [大众集团（Volkswagen）](cases/104-volkswagen.md) | 为什么同一辆底盘上的零件，能帮助一家汽车公司卖出不同品牌的车？ | 1937公司起点；现Volkswagen AG，品牌Volkswagen乘用车不同于集团，保时捷AG与Porsche SE另读 |
+| [梅赛德斯-奔驰集团](cases/105-mercedes-benz.md) | 为什么奔驰能把安全、舒适和品牌信任变成长期溢价？ | 1886专利汽车为技术前史；1926 Daimler-Benz合并；2021 Daimler Truck分拆，现集团不是重卡公司 |
+| [宝马集团（BMW）](cases/106-bmw.md) | 一家航空发动机企业如何将驾驶体验变成全球品牌？ | 1916 BFW为官方成立日；现BMW Group含MINI、BMW Motorrad及Rolls-Royce Motor Cars，非航空发动机公司Rolls-Royce plc |
+| [本田技研工业（Honda）](cases/107-honda.md) | 一辆小摩托为什么能成为进入世界市场的敲门砖？ | 1948 Honda Motor创立；摩托、汽车及动力产品按不同业务核对 |
+| [现代汽车（Hyundai Motor）](cases/108-hyundai.md) | 从依赖外部技术的组装工厂，到自主汽车与电动平台，中间经历了哪些选择？ | 1967 Hyundai Motor Company成立；Hyundai Motor Group成员及Kia、相关零件法人区别 |
+| [LG电子（LG Electronics）](cases/109-lg-electronics.md) | 为什么一家电视厂会买操作系统，又为什么它退出手机？ | 1958 GoldStar前身；现LG Electronics不同于LG集团、LG Display面板和LG Energy Solution电池 |
+| [诺基亚（Nokia）](cases/110-nokia.md) | 一家曾经统治手机市场的公司，为什么现在主要为网络运营商服务？ | 1865造纸厂前史；2014移动设备业务出售微软，现Nokia Corporation不是HMD或后来品牌授权手机厂 |
+| [爱立信（Ericsson）](cases/111-ericsson.md) | 为什么爱立信从电话机转身成了通信网络的基础设施企业？ | 1876 Lars Magnus Ericsson电报维修工场谱系；现Ericsson，历史Sony Ericsson手机业务不可与现集团混同 |
+| [摩托罗拉历史谱系（Motorola Solutions）](cases/112-motorola.md) | 为什么发明商用手持手机的企业最终分成了两个不同的公司？ | 1928 Galvin前身；2011拆分Motorola Solutions与Motorola Mobility；2014 Mobility归Lenovo，现财务以MSI为主 |
+| [华为（Huawei）](cases/113-huawei.md) | 从交换机起家，为什么华为不断在通信与计算的边界寻找新产品？ | 1987深圳起步；现华为投资控股及业务子公司；未上市，员工持股不等于上市RSU |
+| [联想集团（Lenovo）](cases/114-lenovo.md) | 为什么联想要从本土PC品牌出发，买下一家全球PC公司的业务？ | 1984 Legend前身；现Lenovo Group Limited，不等同控股股东联想控股；Motorola Mobility归Lenovo |
+| [思科（Cisco）](cases/115-cisco.md) | 为什么把电脑连接起来的路由器，可以成为持续收费的企业软件平台？ | 1984 Cisco Systems成立；网络硬件、软件、安全、Splunk等现行集团业务区分 |

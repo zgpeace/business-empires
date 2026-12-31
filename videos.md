@@ -161,3 +161,20 @@
 | [博世（Robert Bosch）](cases/101-bosch.md) | [Mack E7柴油机上的Bosch单体泵喷射系统](https://commons.wikimedia.org/wiki/File:Bosch_unit_pump.JPG) | 为什么一家没有自有整车品牌的零部件公司能深度参与汽车产业？ |
 | [Arm（安谋架构授权）](cases/102-arm.md) | [Acorn Risc PC的ARM710 CPU卡（早期Arm生态，非首代ARM1）](https://commons.wikimedia.org/wiki/File:Acorn-Risc-PC-ARM710-CPU.jpg) | 不直接制造芯片，为什么能收取许多芯片设计的授权费用？ |
 | [高通（Qualcomm）](cases/103-qualcomm.md) | [Qualcomm Snapdragon 450芯片实拍（非首代）](https://commons.wikimedia.org/wiki/File:Qualcomm_snapdragon_450_chipset.jpg) | 为什么一家公司能向手机产业同时销售芯片和授予技术许可？ |
+
+## 工业革命以来 · 第五批档案影像（不是视频）
+
+| 案例 | 档案入口 | 阅读提示 |
+| --- | --- | --- |
+| [大众集团（Volkswagen）](cases/104-volkswagen.md) | [大众第一代Golf的历史车型实拍](https://commons.wikimedia.org/wiki/File:Volkswagen_Golf_Mk1.jpg) | 为什么同一辆底盘上的零件，能帮助一家汽车公司卖出不同品牌的车？ |
+| [梅赛德斯-奔驰集团](cases/105-mercedes-benz.md) | [Benz Patent-Motorwagen复原车实拍（非1886原件）](https://commons.wikimedia.org/wiki/File:Benz_Patent-Motorwagen.jpg) | 为什么奔驰能把安全、舒适和品牌信任变成长期溢价？ |
+| [宝马集团（BMW）](cases/106-bmw.md) | [BMW 1500 Neue Klasse历史车照](https://commons.wikimedia.org/wiki/File:Bmw1500-neueklasse-vorne.jpg) | 一家航空发动机企业如何将驾驶体验变成全球品牌？ |
+| [本田技研工业（Honda）](cases/107-honda.md) | [Honda Super Cub C100历史摩托实拍](https://commons.wikimedia.org/wiki/File:Honda_SuperCub_C100.jpg) | 一辆小摩托为什么能成为进入世界市场的敲门砖？ |
+| [现代汽车（Hyundai Motor）](cases/108-hyundai.md) | [第一代Hyundai Pony正面实拍](https://commons.wikimedia.org/wiki/File:1976-1982_Hyundai_Pony_front.jpg) | 从依赖外部技术的组装工厂，到自主汽车与电动平台，中间经历了哪些选择？ |
+| [LG电子（LG Electronics）](cases/109-lg-electronics.md) | [LG早期4K曲面OLED电视实拍，非当期新款](https://commons.wikimedia.org/wiki/File:LG_4K_Curved_OLED_TV_%2815021278560%29.jpg) | 为什么一家电视厂会买操作系统，又为什么它退出手机？ |
+| [诺基亚（Nokia）](cases/110-nokia.md) | [经典Nokia 3310 GSM功能手机（历史品牌，非当期诺基亚产品）](https://commons.wikimedia.org/wiki/File:Nokia_3310.jpg) | 一家曾经统治手机市场的公司，为什么现在主要为网络运营商服务？ |
+| [爱立信（Ericsson）](cases/111-ericsson.md) | [Ericsson AXE电话交换设备档案实拍](https://commons.wikimedia.org/wiki/File:Ericsson_AXE_Phone_Exchange.jpg) | 为什么爱立信从电话机转身成了通信网络的基础设施企业？ |
+| [摩托罗拉历史谱系（Motorola Solutions）](cases/112-motorola.md) | [Motorola DynaTAC 8000X历史手持电话](https://commons.wikimedia.org/wiki/File:Motorola_DynaTAC_8000X.png) | 为什么发明商用手持手机的企业最终分成了两个不同的公司？ |
+| [华为（Huawei）](cases/113-huawei.md) | [Huawei Ascend Mate7智能手机历史实拍](https://commons.wikimedia.org/wiki/File:Huawei_Ascend_Mate_7_%2815247094082%29.jpg) | 从交换机起家，为什么华为不断在通信与计算的边界寻找新产品？ |
+| [联想集团（Lenovo）](cases/114-lenovo.md) | [IBM与联想过渡时期ThinkPad T60实拍（非首代）](https://commons.wikimedia.org/wiki/File:IBM_Lenovo_ThinkPad_T60.jpg) | 为什么联想要从本土PC品牌出发，买下一家全球PC公司的业务？ |
+| [思科（Cisco）](cases/115-cisco.md) | [Cisco Catalyst 4506-E企业网络交换设备（后期产品）](https://commons.wikimedia.org/wiki/File:Cisco_Catalyst_4506-E_Switch_003.jpg) | 为什么把电脑连接起来的路由器，可以成为持续收费的企业软件平台？ |

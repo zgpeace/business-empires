@@ -1,8 +1,8 @@
 # 商业全景图
 
-[进入图解阅读室：103张关键商业机制图和专题数字图](../visuals/README.md) · 每幅路线图讲历史演进，新的图解开场讲关键机制，二者互补。
+[进入图解阅读室：115张关键商业机制图和专题数字图](../visuals/README.md) · 每幅路线图讲历史演进，新的图解开场讲关键机制，二者互补。
 
-[全书目录](../README.md) · [产品成长史和最新时间点（103 家）](../products/README.md) · [图片说明](../credits.md)
+[全书目录](../README.md) · [产品成长史和最新时间点（115 家）](../products/README.md) · [图片说明](../credits.md)
 
 按顾客遇到的问题找公司。每家只选一个主要观察角度，兼营多种业务的公司还可以沿下面的路线交叉阅读。图中既有成长也有失利，所列位置对应文中讨论的时期。每张路线图增加最近有证据的节点（资料核对截至 2026-12-31，旧章保留原日期）；更完整的时间线、来源及口径见各篇公司的档案与成长史。
 
@@ -106,6 +106,7 @@ flowchart TD
 | [57 贝尔电话体系 Bell System / AT&T](../cases/57-bell-system.md) | 双边通话网络、长途连接与统一技术体系 | 为什么电话不是卖出一部就结束？ |
 | [66 国际商业机器 IBM](../cases/66-ibm.md) | 数据处理技术、系统兼容和企业服务 | 为什么IBM愿意赌上公司，把互不兼容的机器变成一个平台？ |
 | [102 Arm（安谋架构授权）](../cases/102-arm.md) | 1990 Advanced RISC Machines合资创立，Acorn ARM设计为前史；Arm Holdings与Arm China法律实体区分 | 不直接制造芯片，为什么能收取许多芯片设计的授权费用？ |
+| [115 思科（Cisco）](../cases/115-cisco.md) | 1984 Cisco Systems成立；网络硬件、软件、安全、Splunk等现行集团业务区分 | 为什么把电脑连接起来的路由器，可以成为持续收费的企业软件平台？ |
 
 ## 内容与游戏 · 谁让观众一次次回来？
 
@@ -148,6 +149,8 @@ flowchart TD
 | [72 伊士曼柯达（Kodak）](../cases/72-kodak.md) | 大众摄影史的重要先驱，重组后的公司侧重印刷与材料等业务 | 为什么发明数字相机的公司仍会错过数码革命？ |
 | [81 韦奇伍德陶瓷（Wedgwood）](../cases/81-wedgwood.md) | 英国工业化前夜创立的陶瓷品牌；现代Wedgwood为Fiskars Group旗下品牌，非创办人企业原样延续 | 为什么一件普通餐具能变成身份与艺术的商品？ |
 | [89 欧莱雅（L’Oréal）](../cases/89-loreal.md) | 多价位消费与高端美妆、专业渠道并行的集团 | 为什么同样是美妆产品，需要多个价位和品牌？ |
+| [105 梅赛德斯-奔驰集团](../cases/105-mercedes-benz.md) | 1886专利汽车为技术前史；1926 Daimler-Benz合并；2021 Daimler Truck分拆，现集团不是重卡公司 | 为什么奔驰能把安全、舒适和品牌信任变成长期溢价？ |
+| [106 宝马集团（BMW）](../cases/106-bmw.md) | 1916 BFW为官方成立日；现BMW Group含MINI、BMW Motorrad及Rolls-Royce Motor Cars，非航空发动机公司Rolls-Royce plc | 一家航空发动机企业如何将驾驶体验变成全球品牌？ |
 
 ## 资金与信任 · 谁把资金送到需要它的地方？
 
@@ -221,6 +224,15 @@ flowchart TD
 | [100 东芝（Toshiba）](../cases/100-toshiba.md) | 1875田中制造所前身为历史起点，1939两企业合并形成东京芝浦电气；2023退市 | 为什么一家公司创造了笔记本和闪存的先驱产品，后来却不得不重组？ |
 | [101 博世（Robert Bosch）](../cases/101-bosch.md) | 1886年精密机械及电气工程工场起点，现Bosch Group | 为什么一家没有自有整车品牌的零部件公司能深度参与汽车产业？ |
 | [103 高通（Qualcomm）](../cases/103-qualcomm.md) | 1985年创办，Qualcomm Incorporated含QCT芯片和QTL技术授权等不同业务 | 为什么一家公司能向手机产业同时销售芯片和授予技术许可？ |
+| [104 大众集团（Volkswagen）](../cases/104-volkswagen.md) | 1937公司起点；现Volkswagen AG，品牌Volkswagen乘用车不同于集团，保时捷AG与Porsche SE另读 | 为什么同一辆底盘上的零件，能帮助一家汽车公司卖出不同品牌的车？ |
+| [107 本田技研工业（Honda）](../cases/107-honda.md) | 1948 Honda Motor创立；摩托、汽车及动力产品按不同业务核对 | 一辆小摩托为什么能成为进入世界市场的敲门砖？ |
+| [108 现代汽车（Hyundai Motor）](../cases/108-hyundai.md) | 1967 Hyundai Motor Company成立；Hyundai Motor Group成员及Kia、相关零件法人区别 | 从依赖外部技术的组装工厂，到自主汽车与电动平台，中间经历了哪些选择？ |
+| [109 LG电子（LG Electronics）](../cases/109-lg-electronics.md) | 1958 GoldStar前身；现LG Electronics不同于LG集团、LG Display面板和LG Energy Solution电池 | 为什么一家电视厂会买操作系统，又为什么它退出手机？ |
+| [110 诺基亚（Nokia）](../cases/110-nokia.md) | 1865造纸厂前史；2014移动设备业务出售微软，现Nokia Corporation不是HMD或后来品牌授权手机厂 | 一家曾经统治手机市场的公司，为什么现在主要为网络运营商服务？ |
+| [111 爱立信（Ericsson）](../cases/111-ericsson.md) | 1876 Lars Magnus Ericsson电报维修工场谱系；现Ericsson，历史Sony Ericsson手机业务不可与现集团混同 | 为什么爱立信从电话机转身成了通信网络的基础设施企业？ |
+| [112 摩托罗拉历史谱系（Motorola Solutions）](../cases/112-motorola.md) | 1928 Galvin前身；2011拆分Motorola Solutions与Motorola Mobility；2014 Mobility归Lenovo，现财务以MSI为主 | 为什么发明商用手持手机的企业最终分成了两个不同的公司？ |
+| [113 华为（Huawei）](../cases/113-huawei.md) | 1987深圳起步；现华为投资控股及业务子公司；未上市，员工持股不等于上市RSU | 从交换机起家，为什么华为不断在通信与计算的边界寻找新产品？ |
+| [114 联想集团（Lenovo）](../cases/114-lenovo.md) | 1984 Legend前身；现Lenovo Group Limited，不等同控股股东联想控股；Motorola Mobility归Lenovo | 为什么联想要从本土PC品牌出发，买下一家全球PC公司的业务？ |
 
 ## 如何读路线图
 

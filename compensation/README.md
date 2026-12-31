@@ -1,8 +1,8 @@
-# 103 家公司：中美薪酬体系、工作强度与晋升横向研究
+# 115 家公司：中美薪酬体系、工作强度与晋升横向研究
 
-[全书目录](../README.md) · [文化与员工发展](../culture/README.md) · [公司图鉴](../companies/README.md) · [可下载/筛选原始数据 CSV](data.csv) · [45组中美同职级软件工程师对照](same-role-benchmark.md) · [工作强度与晋升实证](work-and-promotion.md) · [职业指标CSV](career-metrics.csv)
+[全书目录](../README.md) · [文化与员工发展](../culture/README.md) · [公司图鉴](../companies/README.md) · [可下载/筛选原始数据 CSV](data.csv) · [51组中美同职级软件工程师对照](same-role-benchmark.md) · [工作强度与晋升实证](work-and-promotion.md) · [职业指标CSV](career-metrics.csv)
 
-**更新核对：2026-12-31（北京时间；旧档保留原核对日）。** 已建立103家公司的独立薪酬专题。共 397 条薪酬/奖励观测（含历史报价、同职级不同源快照、原始币种分表、前线个案；不是员工样本数）。77 家至少有一地数值；美国 74 家、中国大陆 44 家、两地各有数据 41 家。两地都有数字不代表存在同岗数据。未核实有效薪资的易到、太子奶和本次若干历史企业保留专页和历史风险。全量来源、职位、地点、单位、奖金与股权的可核实分项见CSV和各章。
+**更新核对：2026-12-31（北京时间；旧档保留原核对日）。** 已建立115家公司的独立薪酬专题。共 460 条薪酬/奖励观测（含历史报价、同职级不同源快照、原始币种分表、前线个案；不是员工样本数）。89 家至少有一地可解释数值；美国 85 家、中国大陆 52 家、两地各有数据 48 家。两地都有数字不代表存在同岗数据。未核实有效薪资的易到、太子奶和本次若干历史企业保留专页和历史风险。全量来源、职位、地点、单位、奖金与股权的可核实分项见CSV和各章。
 
 **第二轮更新：** 新增54条独立薪酬观测，强化中国职级、基础工资/奖金/股权拆分与AI基础设施官方职位报价；形成42组同公司同职级的中美软件工程师对照、8组近似零售岗位对照与34条职业发展及工时/股权覆盖指标。 [独立对照](same-role-benchmark.md) · [工时与晋升专章](work-and-promotion.md)。
 
@@ -13,6 +13,8 @@
 **第三批历史扩展：** 19条工资观测（雇主报价、平台汇总/估计及中国岗位转载分别标注）；6条职业或历史劳动条件指标，累计42条。报价不是实际收入，内部岗位资格不是实际晋升。
 
 **第四批历史扩展：** 30条薪酬观测、12条职业指标（合计54条）；高通同职级补充美国及中国三个等级的年化总包及分项，招聘报价与平台样本分别标注。
+
+**第五批历史扩展：** 63条薪酬观测、12条职业指标（合计66条）；大众美国合同工资阶梯、思科中美同职级、爱立信与联想历史样本需按来源和日期区分。
 
 ## 统计口径（先选可比组，再比较数字）
 
@@ -175,7 +177,7 @@
 
 没有可靠的逐职级平均晋升时间、通过率或实际周均工时的公司，一律保留缺失；尤其不把年资或内部提拔比率加工成晋升年限。请使用各章的风险、工时来源、福利和SMART核验证据，不做无依据的强度评分或公司好坏排名。
 
-## 103 家企业逐项薪酬与成长研究
+## 115 家企业逐项薪酬与成长研究
 
 | 公司 | 美国薪酬观测 | 中国大陆薪酬观测 | 薪酬/福利/晋升详解 |
 | --- | ---: | ---: | --- |
@@ -282,6 +284,18 @@
 | [博世（Robert Bosch）](../cases/101-bosch.md) | 1 | 0 | [薪酬专题](101-bosch.md) · [文化](../culture/101-bosch.md) |
 | [Arm（安谋架构授权）](../cases/102-arm.md) | 4 | 0 | [薪酬专题](102-arm.md) · [文化](../culture/102-arm.md) |
 | [高通（Qualcomm）](../cases/103-qualcomm.md) | 4 | 3 | [薪酬专题](103-qualcomm.md) · [文化](../culture/103-qualcomm.md) |
+| [大众集团（Volkswagen）](../cases/104-volkswagen.md) | 18 | 1 | [薪酬专题](104-volkswagen.md) · [文化](../culture/104-volkswagen.md) |
+| [梅赛德斯-奔驰集团](../cases/105-mercedes-benz.md) | 1 | 2 | [薪酬专题](105-mercedes-benz.md) · [文化](../culture/105-mercedes-benz.md) |
+| [宝马集团（BMW）](../cases/106-bmw.md) | 3 | 1 | [薪酬专题](106-bmw.md) · [文化](../culture/106-bmw.md) |
+| [本田技研工业（Honda）](../cases/107-honda.md) | 1 | 1 | [薪酬专题](107-honda.md) · [文化](../culture/107-honda.md) |
+| [现代汽车（Hyundai Motor）](../cases/108-hyundai.md) | 2 | 2 | [薪酬专题](108-hyundai.md) · [文化](../culture/108-hyundai.md) |
+| [LG电子（LG Electronics）](../cases/109-lg-electronics.md) | 1 | 0 | [薪酬专题](109-lg-electronics.md) · [文化](../culture/109-lg-electronics.md) |
+| [诺基亚（Nokia）](../cases/110-nokia.md) | 4 | 0 | [薪酬专题](110-nokia.md) · [文化](../culture/110-nokia.md) |
+| [爱立信（Ericsson）](../cases/111-ericsson.md) | 4 | 3 | [薪酬专题](111-ericsson.md) · [文化](../culture/111-ericsson.md) |
+| [摩托罗拉历史谱系（Motorola Solutions）](../cases/112-motorola.md) | 4 | 0 | [薪酬专题](112-motorola.md) · [文化](../culture/112-motorola.md) |
+| [华为（Huawei）](../cases/113-huawei.md) | 0 | 4 | [薪酬专题](113-huawei.md) · [文化](../culture/113-huawei.md) |
+| [联想集团（Lenovo）](../cases/114-lenovo.md) | 4 | 1 | [薪酬专题](114-lenovo.md) · [文化](../culture/114-lenovo.md) |
+| [思科（Cisco）](../cases/115-cisco.md) | 4 | 2 | [薪酬专题](115-cisco.md) · [文化](../culture/115-cisco.md) |
 
 ## 数据维护
 

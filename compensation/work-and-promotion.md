@@ -2,7 +2,7 @@
 
 [薪酬总览](README.md) · [同岗对照](same-role-benchmark.md) · [结构化职业指标CSV](career-metrics.csv)
 
-截至2026-12-31：54 条职业发展、工作强度、股权覆盖及合同工资阶梯指标（含已有证据的结构化记录与本轮新证据）。实际首次晋升平均时间、晋升准备、内部录用比例、员工晋升率、职业发展人数、工时偏好和实际工时**不能混排**。
+截至2026-12-31：66 条职业发展、工作强度、股权覆盖及合同工资阶梯指标（含已有证据的结构化记录与本轮新证据）。实际首次晋升平均时间、晋升准备、内部录用比例、员工晋升率、职业发展人数、工时偏好和实际工时**不能混排**。
 
 ## 1. 晋升速度的真正证据
 
@@ -168,6 +168,18 @@ Comparably非概率抽样；不能把其总评价人数当成某一道工时问�
 | [博世（Robert Bosch）](101-bosch.md) | 1 | 未核实逐级实际晋升耗时；具体指标见专章 |
 | [Arm（安谋架构授权）](102-arm.md) | 1 | 未核实逐级实际晋升耗时；具体指标见专章 |
 | [高通（Qualcomm）](103-qualcomm.md) | 1 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [大众集团（Volkswagen）](104-volkswagen.md) | 1 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [梅赛德斯-奔驰集团](105-mercedes-benz.md) | 1 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [宝马集团（BMW）](106-bmw.md) | 1 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [本田技研工业（Honda）](107-honda.md) | 1 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [现代汽车（Hyundai Motor）](108-hyundai.md) | 0 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [LG电子（LG Electronics）](109-lg-electronics.md) | 1 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [诺基亚（Nokia）](110-nokia.md) | 2 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [爱立信（Ericsson）](111-ericsson.md) | 2 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [摩托罗拉历史谱系（Motorola Solutions）](112-motorola.md) | 0 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [华为（Huawei）](113-huawei.md) | 1 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [联想集团（Lenovo）](114-lenovo.md) | 1 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [思科（Cisco）](115-cisco.md) | 1 | 未核实逐级实际晋升耗时；具体指标见专章 |
 
 ### 历史工业企业新增证据：工资档位不是晋升职位
 
@@ -207,3 +219,20 @@ Comparably非概率抽样；不能把其总评价人数当成某一道工时问�
 | [博世（Robert Bosch）](101-bosch.md) | 2025 | 16 小时/员工/年 | Bosch员工（associates）；报告所称培训措施，非实际平均工作时数 | [A·雇主披露](https://assets.bosch.com/media/global/sustainability/reporting_and_data/2025/bosch-sustainability-report-2025.pdf#page=59) |
 | [Arm（安谋架构授权）](102-arm.md) | 2026-12-31官网核对 | 4 年任职 | 官网福利所述带薪sabbatical；四年后四周带薪休假资格，按所在地政策；非实际晋升周期 | [A·雇主福利](https://careers.arm.com/benefits) |
 | [高通（Qualcomm）](103-qualcomm.md) | 2025 | >110000 小时（合计） | Qualcomm工程师关键技术培训；工程师关键技术培训总时数，无分母不推算人均；非实际工作或晋升时间 | [A·雇主披露](https://www.qualcomm.com/content/dam/qcomm-martech/dm-assets/documents/qualcomm-2025-corporate-responsibility-report.pdf#page=24) |
+
+### 第五批：历史劳动条件、任职及内部岗位资格（非实际晋升耗时）
+
+| 企业 | 时期 | 指标／数值 | 适用对象及局限 | 来源 |
+| --- | --- | --- | --- | --- |
+| [大众集团（Volkswagen）](104-volkswagen.md) | 2026合同 | 48 月 | 适用生产及技术工种工资阶梯；合同标示的资历工资档；非管理晋升，也不是实际平均耗时。 | [UAW-VW合同工资表](https://uaw.org/wp-content/uploads/2026/02/2026-UAW-VW-Complete-White-Book-1AFINAL.pdf#page=208) |
+| [梅赛德斯-奔驰集团](105-mercedes-benz.md) | 2025 | 13.4 % | 员工流失率；按年度平均活跃员工群体口径；不是辞退率或晋升率。 | [可持续指标表](https://group.mercedes-benz.com/dokumente/investoren/berichte/geschaeftsberichte/mercedes-benz/mercedes-benz-ir-sustainability-targets-and-metrics-summary.pdf#page=34) |
+| [宝马集团（BMW）](106-bmw.md) | 2025 | 17.7 小时 | 每员工平均培训时数；培训不等于实际工作时长或晋升时间。 | [BMW集团年度报告](https://www.bmwgroup.com/en/report/2025/downloads/BMW-Group-Report-2025-en.pdf?page=298#page=175) |
+| [本田技研工业（Honda）](107-honda.md) | 2026-12-31核对 | 40 小时 | 该招聘岗位开始时PTO；只适用该招聘公告，不是集团通则。 | [Honda Careers](https://careers.honda.com/us/en/job/AHMAHMUS1910EXTERNALENUS/Anna-Engine-Plant-Production-Associate) |
+| [LG电子（LG Electronics）](109-lg-electronics.md) | 2025 | 2916616 小时 | 全职正式员工培训总时数；总量不是每人平均、实际工时或晋升耗时。 | [LG Electronics Sustainability Report](https://www.lg.com/content/dam/lge/global/sustainability/pdf/2025-2026_LGE_Sustainability_Report_EN.pdf#page=127) |
+| [诺基亚（Nokia）](110-nokia.md) | 2025 | 20 小时 | 员工平均培训；非实际工作时长。 | [Nokia可持续报告](https://www.nokia.com/system/files/2026-03/nokia-2025-sustainability-report.pdf#page=71) |
+| [诺基亚（Nokia）](110-nokia.md) | 2025 | 99 % | 绩效评估覆盖率；非晋升比例。 | [Nokia可持续报告](https://www.nokia.com/system/files/2026-03/nokia-2025-sustainability-report.pdf#page=71) |
+| [爱立信（Ericsson）](111-ericsson.md) | 2025 | 25.5 小时 | 员工平均培训；非实际工作时长。 | [Ericsson年度报告](https://www.ericsson.com/4968b5/assets/local/about-ericsson/corporate-governance/documents/shareholder-meetings/2026/exhibit-5---annual-report.pdf#page=127) |
+| [爱立信（Ericsson）](111-ericsson.md) | 2025 | 93 % | 绩效评估覆盖率；非实际晋升率。 | [Ericsson年度报告](https://www.ericsson.com/4968b5/assets/local/about-ericsson/corporate-governance/documents/shareholder-meetings/2026/exhibit-5---annual-report.pdf#page=127) |
+| [华为（Huawei）](113-huawei.md) | 2025 | 48.7 小时 | 员工人均培训时数；非实际负荷或平均晋升时间。 | [华为可持续发展报告](https://www-file.huawei.com/dam/asset/view/20260610231900170008222956897108.pdf#page=12) |
+| [联想集团（Lenovo）](114-lenovo.md) | FY2025/26 | 571872 小时 | Grow@Lenovo累计学习时数；项目总小时，不是人均实际工时或晋升。 | [Lenovo可持续发展报告](https://investor.lenovo.com/en/sustainability/reports/FY2026-lenovo-sustainability-report.pdf#page=89) |
+| [思科（Cisco）](115-cisco.md) | FY2025 | 89 % | 自愿参与学习或发展项目的员工；非升职率。 | [Cisco Purpose Report](https://www.cisco.com/c/dam/m/en_us/about/purpose/reporting-hub/_pdf/purpose-report-2025.pdf#page=25) |

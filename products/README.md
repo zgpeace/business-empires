@@ -1,16 +1,16 @@
-# 重量级产品成长史 · 103 家公司 / 492 项产品与业务
+# 重量级产品成长史 · 115 家公司 / 537 项产品与业务
 
 [全书目录](../README.md) · [企业文化与员工发展](../culture/README.md) · [公司图鉴](../companies/README.md) · [生态位全景](../atlas/README.md)
 
-**从案例提炼方法：** [六种商业思维模型、103家公司对应表和SMART工作表](../frameworks/README.md)，以真实案例检验适用条件及反例。
+**从案例提炼方法：** [六种商业思维模型、115家公司对应表和SMART工作表](../frameworks/README.md)，以真实案例检验适用条件及反例。
 
 **跨企业对照：** [5篇专题、19张图解与真实数据](../comparisons/README.md)，对比云计算、AI、芯片、零售及成败路径。
 
 **资料核对截止：2026-12-30（北京时间）。** 原案例延续到最近有可靠公开证据的产品或经营节点；上市、预览、正式商用、交付、财务结果及未来计划分别标注。公司未公开的产品级营收、利润、市场份额不拿集团数据冒充。个别历史品牌无连续数据，明确记录可核实的最后节点与局限。
 
-[242项产品决策与成长图及10张专题图](../product-visuals/README.md)：覆盖103家公司，按真实需求、旧方案、新选择、扩张节点、数据与竞争边界阅读。原有335项及四批新纳入157项产品的史实、图片和资料保留。
+[287项产品决策与成长图及10张专题图](../product-visuals/README.md)：覆盖115家公司，按真实需求、旧方案、新选择、扩张节点、数据与竞争边界阅读。原有335项及五批新纳入202项产品的史实、图片和资料保留。
 
-**492 项各自独立展开**：背景与选择、成长故事、关键数据、竞争对手与验证、产品或服务视觉资料及出处。原有公司时间线继续保留；历史档案照片和原创机制图并列，逐产品入口直接跳至对应章节。历史业务、研究成果、失败项目和不同渠道按实际口径标明。图片为有出处的外链，少数难以取得合适照片的案例采用原创机制示意图；外部页面和图库可能变更。
+**537 项各自独立展开**：背景与选择、成长故事、关键数据、竞争对手与验证、产品或服务视觉资料及出处。原有公司时间线继续保留；历史档案照片和原创机制图并列，逐产品入口直接跳至对应章节。历史业务、研究成果、失败项目和不同渠道按实际口径标明。图片为有出处的外链，少数难以取得合适照片的案例采用原创机制示意图；外部页面和图库可能变更。
 
 每篇沿着真实需求、首版产品、产品化与扩张、规模证据和所遇限制展开；SMART（具体、可衡量、可实现、相关、有时限）是读者的复盘及试点验收框架，不是历史企业内部 KPI 的推定。
 
@@ -119,3 +119,15 @@
 | [博世（Robert Bosch）](../cases/101-bosch.md#重量级产品成长史) | [3 项逐项详解](101-bosch.md) | 为什么一家没有自有整车品牌的零部件公司能深度参与汽车产业？ | 2025年集团销售910亿欧元、经营EBIT18亿欧元；2026核对公司事实与数字页面（完整2026年度未披露） | [核对资料](https://www.bosch.com/company/facts-and-figures/) |
 | [Arm（安谋架构授权）](../cases/102-arm.md#重量级产品成长史) | [3 项逐项详解](102-arm.md) | 不直接制造芯片，为什么能收取许多芯片设计的授权费用？ | 2026-11-04 FY2027 Q2营收14.4亿美元，同比增长27%；非GAAP每股收益0.52美元 | [核对资料](https://www.sec.gov/Archives/edgar/data/1973239/000197323926000141/exhibit992fye27q230-sepx26.htm) |
 | [高通（Qualcomm）](../cases/103-qualcomm.md#重量级产品成长史) | [3 项逐项详解](103-qualcomm.md) | 为什么一家公司能向手机产业同时销售芯片和授予技术许可？ | 截至2026-09-27的FY2026 10-K：合并营收431.20亿美元（FY2025 442.84亿美元） | [核对资料](https://s204.q4cdn.com/645488518/files/content_files/QCOM-09-27-26-10-K_Final-v2-IR.pdf#page=57) |
+| [大众集团（Volkswagen）](../cases/104-volkswagen.md#重量级产品成长史) | [4 项逐项详解](104-volkswagen.md) | 为什么同一辆底盘上的零件，能帮助一家汽车公司卖出不同品牌的车？ | 2026年末更新全年预期：调整后销售回报率约3.5%、营收约3100亿欧元（均为预测而非已实现业绩） | [核对资料](https://www.volkswagen-group.com/en/ad-hoc/volkswagen-ag-updates-its-forecast-for-the-2026-financial-year-20907) |
+| [梅赛德斯-奔驰集团](../cases/105-mercedes-benz.md#重量级产品成长史) | [4 项逐项详解](105-mercedes-benz.md) | 为什么奔驰能把安全、舒适和品牌信任变成长期溢价？ | 2026-10-28披露Q3收入307亿欧元、集团EBIT17.7亿欧元、净利润15.2亿欧元；调整后EBIT同比下降15% | [核对资料](https://group.mercedes-benz.com/q3-2026/en/) |
+| [宝马集团（BMW）](../cases/106-bmw.md#重量级产品成长史) | [3 项逐项详解](106-bmw.md) | 一家航空发动机企业如何将驾驶体验变成全球品牌？ | 2026Q3集团税前利润20.83亿欧元、全电车交付占比20.0%；前三季度集团EBIT52.24亿欧元 | [核对资料](https://www.bmwgroup.com/content/dam/grpw/websites/bmwgroup_com/ir/downloads/en/2026/q3/BMW_Q3-2026-EN.pdf#page=4) |
+| [本田技研工业（Honda）](../cases/107-honda.md#重量级产品成长史) | [4 项逐项详解](107-honda.md) | 一辆小摩托为什么能成为进入世界市场的敲门砖？ | 截至2026-09-30六个月营业利润6487亿日元，同比+48.1%；EV相关损失4848亿日元（纳入营业利润） | [核对资料](https://global.honda/en/investors/news/news20261110/main/0/link/FYE202703_2Q_financial_presentation_script_e.pdf#page=2) |
+| [现代汽车（Hyundai Motor）](../cases/108-hyundai.md#重量级产品成长史) | [3 项逐项详解](108-hyundai.md) | 从依赖外部技术的组装工厂，到自主汽车与电动平台，中间经历了哪些选择？ | 2026Q3 Hyundai Motor Company销售收入45.110247万亿韩元、净利润1.931746万亿韩元；车辆销售920710辆，注意非集团所有品牌合计 | [核对资料](https://org1.hyundai.com/worldwide/en/newsroom/detail/0000001298?category=corporate&topic=cp-corporate-information) |
+| [LG电子（LG Electronics）](../cases/109-lg-electronics.md#重量级产品成长史) | [4 项逐项详解](109-lg-electronics.md) | 为什么一家电视厂会买操作系统，又为什么它退出手机？ | 2026Q3合并营业收入23.82万亿韩元、营业利润7819亿韩元（正式季度公告，不采用预估公告数） | [核对资料](https://www.lgcorp.com/media/release/30726) |
+| [诺基亚（Nokia）](../cases/110-nokia.md#重量级产品成长史) | [4 项逐项详解](110-nokia.md) | 一家曾经统治手机市场的公司，为什么现在主要为网络运营商服务？ | 2026Q3 reported net sales 51.54亿欧元，上年同期47.00亿欧元；网络基础设施与Mobile Infrastructure分部应分别读报表 | [核对资料](https://www.nokia.com/newsroom/nokia-corporation-interim-report-for-q3-2026/) |
+| [爱立信（Ericsson）](../cases/111-ericsson.md#重量级产品成长史) | [3 项逐项详解](111-ericsson.md) | 为什么爱立信从电话机转身成了通信网络的基础设施企业？ | 2026-10-15 披露Q3 reported sales 595亿瑞典克朗（去年562亿），调整后毛利率47.7% | [核对资料](https://www.ericsson.com/en/press-releases/2026/10/ericsson-reports-third-quarter-results-2026) |
+| [摩托罗拉历史谱系（Motorola Solutions）](../cases/112-motorola.md#重量级产品成长史) | [4 项逐项详解](112-motorola.md) | 为什么发明商用手持手机的企业最终分成了两个不同的公司？ | 2026Q3 Motorola Solutions sales约34亿美元，同比+12%；GAAP营业利润率23.0%；Motorola Mobility归Lenovo，不能与其合并 | [核对资料](https://www.motorolasolutions.com/newsroom/press-releases/motorola-solutions-reports-third-quarter-2026-financial-results.html) |
+| [华为（Huawei）](../cases/113-huawei.md#重量级产品成长史) | [4 项逐项详解](113-huawei.md) | 从交换机起家，为什么华为不断在通信与计算的边界寻找新产品？ | 财新2026-09-01据公开融资资料报道2026上半年收入4678亿元，同比增长9.6%；利润下降。2025公司披露营收8809亿元、研发1923亿元占21.8% | [核对资料](https://www.caixinglobal.com/2026-09-01/huawei-profit-plunges-as-rd-spending-hits-record-high-102480691.html) |
+| [联想集团（Lenovo）](../cases/114-lenovo.md#重量级产品成长史) | [4 项逐项详解](114-lenovo.md) | 为什么联想要从本土PC品牌出发，买下一家全球PC公司的业务？ | FY2026/27 Q2集团营收302亿美元，同比+48%；IDG营收174亿美元，ISG营收113亿美元；独立分部口径不互相代替 | [核对资料](https://news.lenovo.com/pressroom/press-releases/q2-fy-2026-27/) |
+| [思科（Cisco）](../cases/115-cisco.md#重量级产品成长史) | [4 项逐项详解](115-cisco.md) | 为什么把电脑连接起来的路由器，可以成为持续收费的企业软件平台？ | 2026-11-12 FY2027 Q1收入185亿美元，同比增长24%；GAAP每股收益1.14美元；AI基础设施预测为前瞻非已实现 | [核对资料](https://investor.cisco.com/news/news-details/2026/CISCO-REPORTS-FIRST-QUARTER-EARNINGS/default.aspx) |
