@@ -56,6 +56,27 @@ try:
         expect(page.locator(".journey-result strong")).to_contain_text("16 → 20")
         page.goto(base+"history/civilization/deep/journey-cards.html#journey-pfizer")
         expect(page.locator("a[name='journey-pfizer']")).to_be_attached()
+        page.goto(base+"#decisions")
+        expect(page.locator("#strategy-count")).to_contain_text("50 / 50")
+        expect(page.locator(".strategy-type")).to_have_count(5)
+        page.locator("#strategy-edition").select_option("new")
+        expect(page.locator("#strategy-count")).to_contain_text("29 / 50")
+        page.locator("#strategy-clear").click()
+        page.locator(".strategy-type[data-strategy-type='proof']").click()
+        expect(page.locator("#strategy-count")).to_contain_text("13 / 50")
+        page.locator("#strategy-clear").click()
+        page.locator("#strategy-q").fill("微信")
+        expect(page.locator("#strategy-cards")).to_contain_text("腾讯")
+        page.goto(base+"#decisions/05-tencent")
+        expect(page.locator("#strategy-count")).to_contain_text("1 / 50")
+        expect(page.locator(".strategy-card details")).to_have_attribute("open","")
+        expect(page.locator(".strategy-card")).to_contain_text("2416亿元")
+        page.goto(base+"#decisions/66-ibm")
+        expect(page.locator(".strategy-card a",has_text="另一历史节点")).to_have_count(1)
+        page.goto(base+"history/civilization/deep/strategy-atlas.html#index-05-tencent")
+        expect(page.locator("a[name='index-05-tencent']")).to_be_attached()
+        page.goto(base+"history/civilization/deep/strategy-stories.html#strategy-05-tencent")
+        expect(page.locator("a[name='strategy-05-tencent']")).to_be_attached()
         page.goto(base+"#atlas")
         expect(page.locator("#atlas-map-result img")).to_be_visible()
         page.locator("#atlas-map").select_option("atlas-digital")
@@ -173,13 +194,14 @@ try:
         for route, selector in [("home",".hero"), ("companies","#company-q"),
                                 ("products/01-amazon","#product-q"), ("gallery","#gallery-q"),
                                 ("timeline","#timeline-company"), ("topics",".card"),
-                                ("data","#dataset"), ("practice","#practice-problem"), ("atlas","#atlas-map"), ("journey",".journey-era")]:
+                                ("data","#dataset"), ("practice","#practice-problem"), ("atlas","#atlas-map"), ("journey",".journey-era"), ("decisions",".strategy-type")]:
             mobile.goto(base + "#" + route)
             expect(mobile.locator(selector).first).to_be_visible()
             assert mobile.evaluate("document.documentElement.scrollWidth <= innerWidth + 1"), route
         assert not errors, errors
         browser.close()
-    print("PASS: desktop and mobile browser interactions, 10 mobile views, theme sharing and catalogue reset, local SMART export and persistence.")
+    print("PASS: desktop and mobile browser interactions, 11 mobile views, theme sharing and catalogue reset, local SMART export and persistence.")
 finally:
     server.shutdown()
     server.server_close()
+

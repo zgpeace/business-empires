@@ -1,5 +1,7 @@
 # 图解现代商业文明史 · 五个历史章节
 
+**V3.3 延伸：** [50席长案例图谱](strategy-atlas.md) · [29个新增长案例](strategy-stories.md) · [互动版](https://zgpeace.github.io/business-empires/#decisions)。原50席不变，51篇历史决策长案例覆盖50家。
+
 [返回四大专题](README.md) · [交互历史旅程](https://zgpeace.github.io/business-empires/#journey) · [50张文明因果卡](journey-cards.md) · [12个商业决策深化故事](journey-decisions.md) · [两张系统机制图与瓶颈实验](journey-mechanisms.md) · [历史社会影响证据](journey-impact.md)
 
 从一座18世纪的纺纱工厂走到今天的人工智能和基因编辑。**这不是五场相互替代的革命，而是五个互相叠加的历史阅读章节。** 所有50席恰好出现一次，按选定事件的教学锚点年份排序；同一企业可能有多个时代的重要贡献，主锚点不是成立年份、不是第一次发明、也不是唯一影响年份。图中不同颜色是原七个研究领域。同年事件不作进一步排名，相邻节点是时间顺序，不表示合同、专利或单向因果。
@@ -108,3 +110,4 @@
 4. **规模是否总是好事？** 阅读[标准石油的制度性失败](decisions.md#case-56-standard-oil)、[英特尔DRAM与GE分拆的长故事](journey-decisions.md)。
 
 每条卡片中的产业上下游为能力示意，若需真实公司合作关系请翻阅[已披露关系台账](industry.md)。
+

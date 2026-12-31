@@ -325,3 +325,19 @@ body:has(dialog[open]){overflow:hidden}
 .journey-result strong{display:block;font-size:32px;color:var(--link);font-variant-numeric:tabular-nums;margin:4px 0}
 .journey-result p{margin:4px 0;font-size:14px}
 @media(max-width:800px){.journey-eras{grid-template-columns:repeat(2,minmax(0,1fr))}.journey-era{padding:12px}.journey-era:last-child{grid-column:1/-1}}
+
+
+/* V3.3 Research decisions: one consistent reading flow with real historical evidence. */
+.strategy-types{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-bottom:20px}
+.strategy-type{text-align:left;display:flex;flex-direction:column;gap:7px;align-items:flex-start;color:var(--ink);cursor:pointer;font:inherit;padding:17px;min-width:0}
+.strategy-type strong{font-size:1.05rem}.strategy-type span{font-size:1.3rem;font-weight:650}.strategy-type small{font-size:.85rem;line-height:1.4;color:var(--muted)}
+.strategy-type[aria-pressed="true"]{border-color:#0071e3;box-shadow:inset 0 0 0 1px #0071e3}
+.strategy-figures .panel:first-child{grid-column:1/-1}
+.strategy-card{display:block;min-width:0;overflow-wrap:anywhere;align-self:start}.strategy-card h3{margin:.4em 0 .85em}.strategy-card .small{line-height:1.55}
+.strategy-step{border-left:3px solid #0071e3;padding:4px 0 4px 14px;margin:15px 0}.strategy-step p,.strategy-alternative p,.strategy-brake p{margin:5px 0 0;line-height:1.65}
+.strategy-alternative,.strategy-brake{border:1px solid var(--line);border-radius:12px;padding:12px;margin:14px 0;background:var(--soft)}
+.strategy-brake{border-left:3px solid #b9533f}
+.strategy-card details{margin:14px 0}.strategy-card summary{font-weight:600;cursor:pointer;padding:9px 0}
+@media(min-width:761px) and (max-width:1100px){.navwrap nav{overflow-x:auto;justify-content:flex-start;scrollbar-width:thin}}
+@media(max-width:900px){.strategy-types{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:560px){.strategy-types{grid-template-columns:repeat(2,minmax(0,1fr))}.strategy-figures .panel:first-child{grid-column:auto}.strategy-type{padding:12px}}

@@ -150,3 +150,15 @@ for c in journey["cards"]:
 for c in journey["cases"]:
     check_path("history/civilization/deep/journey-decisions.html#story-"+c["slug"])
 print("PASS: history journey assets and 62 unique study anchors")
+
+
+strategy=data["civilization"]["strategy"]
+assert len(strategy["cases"])==50 and len(strategy["figures"])==3
+for r in strategy["cases"]:
+    check_path("history/civilization/deep/strategy-atlas.html#index-"+r["slug"])
+    check_path(r["path"].replace(".md",".html"))
+    for more in r["relatedStories"]:check_path(more["path"].replace(".md",".html"))
+for g in strategy["figures"]:
+    check_path(g["src"])
+    assert any(x["src"]==g["src"] for x in data["galleries"])
+print("PASS: 50 main and 51 total long-decision article anchors and 3 new gallery figures")

@@ -1,5 +1,7 @@
 # 商业文明图解地图 · 深度阅读
 
+**V3.3 延伸：** [50席长案例图谱](strategy-atlas.md) · [29个新增长案例](strategy-stories.md) · [互动版](https://zgpeace.github.io/business-empires/#decisions)。原50席不变，51篇历史决策长案例覆盖50家。
+
 [回到新版50家](../../../README.md)
 
 不增加企业席位，通过四个专题理解企业、科学和普通人的关系。V3.1 增加分支路线、产业关系、决策验证、真实世界指标。
@@ -45,3 +47,4 @@
 ## V3.2：从图谱到完整历史旅程
 
 [五个历史阶段](journey.md) · [50张因果卡](journey-cards.md) · [12个新增案例](journey-decisions.md) · [两张系统图与三个实验](journey-mechanisms.md) · [六项事实指标](journey-impact.md)。[打开可筛选的历史旅程](https://zgpeace.github.io/business-empires/#journey)。
+

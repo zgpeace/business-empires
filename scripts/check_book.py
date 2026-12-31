@@ -411,3 +411,26 @@ assert len(journey["relations"])==8
 for r in journey["relations"]:
     assert r["a"] in slugs and r["b"] in slugs and r["source"].startswith("https://")
 assert home.count("[文明因果卡](history/civilization/deep/journey-cards.md#journey-")==50
+
+
+# V3.3: terminal coverage is one main long case per curated company, 51 total with IBM's second case.
+strategy=json.loads((root/"history/civilization/deep/strategy-atlas.json").read_text())
+assert len(strategy["cases"])==50 and {r["slug"] for r in strategy["cases"]}==slugs
+assert sum(r["edition"]=="V3.3 新篇" for r in strategy["cases"])==29
+assert sum(len(r["relatedStories"]) for r in strategy["cases"])==1
+assert len(strategy["patterns"])==5 and sum(p["count"] for p in strategy["patterns"])==50
+assert all(p["count"]==sum(r["pattern"]==p["id"] for r in strategy["cases"]) for p in strategy["patterns"])
+for r in strategy["cases"]:
+    assert all(r[k] for k in ("title","person","problem","alternative","choice","evidence","impact","test","peer","sources"))
+    assert r["peer"]!=r["slug"] and r["peer"] in slugs and all(x.startswith("https://") for x in r["sources"])
+    for link in [r["path"],*[m["path"] for m in r["relatedStories"]]]:
+        path,anchor=link.split("#",1)
+        assert (root/path).is_file() and f'<a name="{anchor}"></a>' in (root/path).read_text()
+    assert f'<a name="index-{r["slug"]}"></a>' in (root/"history/civilization/deep/strategy-atlas.md").read_text()
+assert len(strategy["figures"])==3
+for g in strategy["figures"]:
+    node=ElementTree.parse(root/g["src"]).getroot()
+    assert node.get("viewBox") and node.find("s:title",ns) is not None and node.find("s:desc",ns) is not None
+    assert (root/g["path"]).is_file()
+assert home.count("[长篇决策](history/civilization/deep/strategy-atlas.md#index-")==50
+print("PASS: all 50 curated companies have 51 independent long decision cases, 29 new, five decision types, 3 diagrams")
