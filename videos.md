@@ -229,3 +229,20 @@
 | [华润集团（China Resources）](cases/149-china-resources.md) | [香港华润大厦；标志见公司官网及各上市披露（文字识别牌非官方Logo）](https://commons.wikimedia.org/wiki/File:Rlp_china_resources_building.JPG) | 从进出口贸易公司如何逐步转向大众消费与城乡基础设施？ |
 | [中国石油集团与中国石油股份（CNPC / PetroChina）](cases/150-cnpc.md) | [常州中国石油加油站；集团Logo见官方披露，此处名称识别牌非官方Logo](https://commons.wikimedia.org/wiki/File:PetroChina_station_%28Longhutang%2C_Xinbei%2C_Changzhou%29.jpg) | 从油田勘探到加油站的产业链为什么必须长期投资？ |
 | [中国一汽（FAW）](cases/151-faw.md) | [2019展出的1956解放CA10车型；一汽官方标志见集团官网，文字识别牌非官方Logo](https://commons.wikimedia.org/wiki/File:Jiefang_CA10_at_PRC70_Exhibition_%2820191203152134%29.jpg) | 从第一辆国产卡车到自主和合资并行的汽车集团，关键选择是什么？ |
+
+## 工业革命以来 · 第九批档案影像（不是视频）
+
+| 案例 | 档案入口 | 阅读提示 |
+| --- | --- | --- |
+| [科克里尔（John Cockerill）](cases/152-cockerill.md) | [1846年科克里尔工厂工业档案图](https://commons.wikimedia.org/wiki/File:Exploitation_des_Etablissements_de_John_Cockerill_1846.jpg) | 一座机械工厂为什么既能炼钢，又能制造炼钢的机器？ |
+| [维克斯（Vickers）](cases/153-vickers.md) | [Vickers-Armstrong Viscount客机历史照片（非首飞推定）](https://commons.wikimedia.org/wiki/File:Vickers-Armstrong_%22Viscount%22_Aircraft.jpg) | 英国的钢铁制造商如何跨入民用航空，又为何被拆成不同企业？ |
+| [日本制铁（Nippon Steel）](cases/154-nippon-steel.md) | [Nippon Steel厂区航空档案（后期设施）](https://commons.wikimedia.org/wiki/File:Nippon_Steel_aerial.jpg) | 资源有限的岛国如何成为高端钢材制造大国？ |
+| [浦项制铁（POSCO）](cases/155-posco.md) | [POSCO浦项厂区照片（现代设施）](https://commons.wikimedia.org/wiki/File:%ED%8F%AC%EC%8A%A4%EC%BD%94_%ED%8F%AC%ED%95%AD.jpg) | 缺资金、人才与技术时，韩国如何建成大型制铁体系？ |
+| [纽柯钢铁（Nucor）](cases/156-nucor.md) | [西雅图Nucor Steel标识及工厂入口（后期厂区）](https://commons.wikimedia.org/wiki/File:Nucor_Steel_Seattle_sign.jpg) | 一家小钢厂怎样用废钢电炉和员工激励挑战大型钢铁厂？ |
+| [巴尔的摩与俄亥俄铁路（B&O）](cases/157-bo-railroad.md) | [2012博物馆Tom Thumb复制品（非1830原件）](https://commons.wikimedia.org/wiki/File:Tom_Thumb_replica_locomotive_at_the_B%26O_Railway_Museum_-_November_2012.jpg) | 港口城市如何用铁路穿过山脉，获得腹地市场？ |
+| [半岛东方航运（P&O）](cases/158-po-shipping.md) | [P&O渡轮照片；Logo为现代渡轮业务版本](https://commons.wikimedia.org/wiki/File:P%26O.jpg) | 跨洲邮运如何变成航运帝国，后来为何分成完全不同的业务？ |
+| [冠达邮轮（Cunard）](cases/159-cunard.md) | [Queen Mary 2实船照片](https://commons.wikimedia.org/wiki/File:Queen_Mary_2_Cruise_Ship.JPG) | 航空让远洋客运衰退之后，如何把航行本身变成产品？ |
+| [克莱斯勒（Chrysler）](cases/160-chrysler.md) | [1934 Chrysler Airflow实车档案；品牌标志为2026版本](https://commons.wikimedia.org/wiki/File:1934_Chrysler_Airflow.jpg) | 一家汽车厂为何曾靠技术和家庭需求崛起，后来反复重组？ |
+| [美国无线电公司（RCA）](cases/161-rca.md) | [RCA Radiola 25收音机实物](https://commons.wikimedia.org/wiki/File:RCA_Radiola_25.jpg) | 卖收音机的公司为什么还要建设广播网络？ |
+| [国民收银机公司（NCR）](cases/162-ncr.md) | [NCR机械收银机实物；Logo为拆分前版本](https://commons.wikimedia.org/wiki/File:Cash_register_NCR.png) | 机械收银机如何一步步演化为自助交易基础设施？ |
+| [大生纱厂与江苏大生集团](cases/163-dasheng.md) | [1915年大生纱厂外观档案；非现代宣传图](https://commons.wikimedia.org/wiki/File:Facade_of_Dasheng_Cotton_Mill_in_1915.jpg) | 一位清末状元为什么办纱厂，又如何将纺织变成地方产业网络？ |

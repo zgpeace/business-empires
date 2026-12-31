@@ -2,7 +2,7 @@
 
 [薪酬总览](README.md) · [同岗对照](same-role-benchmark.md) · [结构化职业指标CSV](career-metrics.csv)
 
-截至2026-12-31：108 条职业发展、工作强度、股权覆盖及合同工资阶梯指标（含已有证据的结构化记录与本轮新证据）。实际首次晋升平均时间、晋升准备、内部录用比例、员工晋升率、职业发展人数、工时偏好和实际工时**不能混排**。
+截至2026-12-31：124 条职业发展、工作强度、股权覆盖及合同工资阶梯指标（含已有证据的结构化记录与本轮新证据）。实际首次晋升平均时间、晋升准备、内部录用比例、员工晋升率、职业发展人数、工时偏好和实际工时**不能混排**。
 
 ## 1. 晋升速度的真正证据
 
@@ -216,6 +216,18 @@ Comparably非概率抽样；不能把其总评价人数当成某一道工时问�
 | [华润集团（China Resources）](149-china-resources.md) | 1 | 未核实逐级实际晋升耗时；具体指标见专章 |
 | [中国石油集团与中国石油股份（CNPC / PetroChina）](150-cnpc.md) | 0 | 未核实逐级实际晋升耗时；具体指标见专章 |
 | [中国一汽（FAW）](151-faw.md) | 0 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [科克里尔（John Cockerill）](152-cockerill.md) | 2 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [维克斯（Vickers）](153-vickers.md) | 0 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [日本制铁（Nippon Steel）](154-nippon-steel.md) | 2 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [浦项制铁（POSCO）](155-posco.md) | 5 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [纽柯钢铁（Nucor）](156-nucor.md) | 1 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [巴尔的摩与俄亥俄铁路（B&O）](157-bo-railroad.md) | 1 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [半岛东方航运（P&O）](158-po-shipping.md) | 2 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [冠达邮轮（Cunard）](159-cunard.md) | 1 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [克莱斯勒（Chrysler）](160-chrysler.md) | 2 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [美国无线电公司（RCA）](161-rca.md) | 0 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [国民收银机公司（NCR）](162-ncr.md) | 0 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [大生纱厂与江苏大生集团](163-dasheng.md) | 0 | 未核实逐级实际晋升耗时；具体指标见专章 |
 
 ### 历史工业企业新增证据：工资档位不是晋升职位
 
@@ -329,3 +341,24 @@ Comparably非概率抽样；不能把其总评价人数当成某一道工时问�
 | [FedEx（联邦快递）](148-fedex.md) | 2020历史招聘 | 8 小时/日 | 广州客服招聘岗位计划排班；非实际平均工时。 | [高校历史招聘](https://cddc.nfu.edu.cn/index.php/web/index/job-detail?id=38133) |
 | [华润集团（China Resources）](149-china-resources.md) | 2024历史招聘 | 3 年 | 华润万家管理培训生目标轮岗期；储备店总/职能管理培养目标，不是已发生晋升。 | [高校历史招聘](https://gdc.stu.edu.cn/Job/7740) |
 | [罗斯柴尔德（Rothschild & Co）](140-rothschild.md) | 2025 | 1 次/年 | 符合条件员工正式绩效评审；全年反馈+年度正式评审，非晋升频率。 | [2025可持续报告](https://www.rothschildandco.com/siteassets/publications/rothschildandco/group/2025/en_randco_sustainability_report_2025.pdf#page=11) |
+
+### 第九批：员工发展与历史劳动指标（非实际晋升耗时）
+
+| 企业 | 时期 | 指标／数值 | 适用对象及局限 | 来源 |
+| --- | --- | --- | --- | --- |
+| [科克里尔（John Cockerill）](152-cockerill.md) | 2026招聘 | 0–25 %年度毛薪 | 比利时Seraing Systems & DevOps Engineer岗位；招聘所列浮动薪酬范围，不是已支付奖金；中国及美国不适用。 | [John Cockerill比利时招聘](https://careers.johncockerill.com/job/Seraing-Systems-%26-DevOps-Engineer/1464683533/) |
+| [科克里尔（John Cockerill）](152-cockerill.md) | 2026招聘 | 1–2 天/周 | 同一Seraing DevOps岗位培训后；非实际每周远程天数或所有员工。 | [John Cockerill比利时招聘](https://careers.johncockerill.com/job/Seraing-Systems-%26-DevOps-Engineer/1464683533/) |
+| [日本制铁（Nippon Steel）](154-nippon-steel.md) | 2026-03-31 | 19.5 年 | 日本本社员工（证券报告）；平均在职年资非晋升时间。 | [日本制铁证券报告](https://www.nipponsteel.com/en/ir/library/pdf/securitiesreport_2025.pdf#page=135) |
+| [日本制铁（Nippon Steel）](154-nippon-steel.md) | 2026-03-31 | 9086300 JPY/年 | 日本本社平均年薪含奖金及额外工资；非美国中国；非同职级或含股票TC。 | [日本制铁证券报告](https://www.nipponsteel.com/en/ir/library/pdf/securitiesreport_2025.pdf#page=135) |
+| [浦项制铁（POSCO）](155-posco.md) | 2025 | 109 小时/人 | POSCO钢铁公司ESG统计员工；非集团统一工时；培训不等于晋升。 | [POSCO ESG Factbook](https://sustainability.posco.com/S91/S91F10/eng/cmspage.do?cmspreview=T&mmcd=2682093510005397) |
+| [浦项制铁（POSCO）](155-posco.md) | 2025 | 159 小时/人 | POSCO报告Managers；岗位类别累计平均训练时数，不代表晋升速度。 | [POSCO ESG Factbook](https://sustainability.posco.com/S91/S91F10/eng/cmspage.do?cmspreview=T&mmcd=2682093510005397) |
+| [浦项制铁（POSCO）](155-posco.md) | 2025 | 94 小时/人 | POSCO报告General staff；不表示实际工作时长。 | [POSCO ESG Factbook](https://sustainability.posco.com/S91/S91F10/eng/cmspage.do?cmspreview=T&mmcd=2682093510005397) |
+| [浦项制铁（POSCO）](155-posco.md) | 2025 | 100 % | POSCO报告员工；对应报告统计范围，不能推及所有海外子公司。 | [POSCO ESG Factbook](https://sustainability.posco.com/S91/S91F10/eng/cmspage.do?cmspreview=T&mmcd=2682093510005397) |
+| [浦项制铁（POSCO）](155-posco.md) | 2025 | 0.80 人/百万小时 | POSCO报告员工失时工伤频率；安全指标非工作强度评分，不与供应商工伤混算。 | [POSCO ESG Factbook](https://sustainability.posco.com/S91/S91F10/eng/cmspage.do?cmspreview=T&mmcd=2682093510005397) |
+| [纽柯钢铁（Nucor）](156-nucor.md) | 2026招聘 | 20.17 % | Tacoma NRF Production Supervisor招聘公告所列利润分享；未释明计算基数，不代入个人固定奖金。 | [Nucor招聘](https://jobs.nucor.com/job/Tacoma-Production-Supervisor-NRF-Tacoma-WA-98446/1457412800/) |
+| [巴尔的摩与俄亥俄铁路（B&O）](157-bo-railroad.md) | 1877 | 10 % | B&O历史工资削减决议；工资变动比例，非年收入；涉及当时规定条件。 | [1877原始通告（内布拉斯加大学铁路档案）](https://railroads.unl.edu/documents/view_document_id%3Drail.str.0002.html) |
+| [半岛东方航运（P&O）](158-po-shipping.md) | 2022-03 | 约800 人 | P&O Ferries英国船员；一次解雇事件，不包含所有P&O同名品牌；非员工流失率。 | [英国议会运输委员会](https://publications.parliament.uk/pa/cm5803/cmselect/cmtrans/160/report.html) |
+| [半岛东方航运（P&O）](158-po-shipping.md) | 2022 | 13 周 | P&O Ferries称最高代通知薪酬；公司声称，非个人实际支付或普通福利。 | [英国议会研究简报](https://commonslibrary.parliament.uk/research-briefings/cbp-9529/) |
+| [冠达邮轮（Cunard）](159-cunard.md) | 2026核对 | 6或12 月 | Cunard未通过申请者；招聘条件视反馈和岗位，不是晋升或合同期。 | [Cunard招聘FAQ](https://www.cunardcareers.co.uk/how-to-apply/) |
+| [克莱斯勒（Chrysler）](160-chrysler.md) | 2023–2028 | 36 月 | Stellantis美国符合条件全职生产小时工；达到顶薪资格，非职位晋升；合同前为8年。 | [Stellantis 2025年报](https://www.stellantis.com/content/dam/stellantis-corporate/investors/financial-reports/Stellantis-NV-20251231-Annual-Report.pdf#page=442) |
+| [克莱斯勒（Chrysler）](160-chrysler.md) | 2023–2028 | 90 天 | Stellantis适用人员连续服务后的补充失业福利；资格而非晋升或实际领取率。 | [Stellantis 2025年报](https://www.stellantis.com/content/dam/stellantis-corporate/investors/financial-reports/Stellantis-NV-20251231-Annual-Report.pdf#page=442) |

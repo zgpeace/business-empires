@@ -342,3 +342,45 @@
 - FedEx（联邦快递） · Federal Express隔夜配送：[2022年FedEx Express MD-11货机档案；Logo为1994–2021版本](https://commons.wikimedia.org/wiki/File:McDonnell_Douglas_MD-11%28F%29_%E2%80%98N591FE%E2%80%99_FedEx_Express_%2852048798204%29.jpg)（作者及许可见文件页）
 - 中国石油集团与中国石油股份（CNPC / PetroChina） · 成品油销售与加油站网络：[常州中国石油加油站；集团Logo见官方披露，此处名称识别牌非官方Logo](https://commons.wikimedia.org/wiki/File:PetroChina_station_%28Longhutang%2C_Xinbei%2C_Changzhou%29.jpg)（作者及许可见文件页）
 - 中国一汽（FAW） · 解放CA10及商用车：[2019展出的1956解放CA10车型；一汽官方标志见集团官网，文字识别牌非官方Logo](https://commons.wikimedia.org/wiki/File:Jiefang_CA10_at_PRC70_Exhibition_%2820191203152134%29.jpg)（作者及许可见文件页）
+
+## 第九批工业革命档案与品牌图（远程引用）
+
+各图为 Wikimedia Commons 的源文件外链，作者、原始来源、版权与许可见文件页；商标归权利人，非合作或背书。历史图不是宣传图。若远程资源受限，可用资料页与本书原创图；不将档案照伪称当时广告。部分历史档案为后期设备或相关厂房，见图注。
+
+| 公司 | 标志出处 | 档案图片及许可 |
+| --- | --- | --- |
+| 科克里尔（John Cockerill） | [品牌标志](https://commons.wikimedia.org/wiki/File:John_Cockerill_logo.svg) | [1846年科克里尔工厂工业档案图](https://commons.wikimedia.org/wiki/File:Exploitation_des_Etablissements_de_John_Cockerill_1846.jpg) |
+| 维克斯（Vickers） | [品牌标志](https://commons.wikimedia.org/wiki/File:Vickers_limited_logo.png) | [Vickers-Armstrong Viscount客机历史照片（非首飞推定）](https://commons.wikimedia.org/wiki/File:Vickers-Armstrong_%22Viscount%22_Aircraft.jpg) |
+| 日本制铁（Nippon Steel） | [品牌标志](https://commons.wikimedia.org/wiki/File:Nippon_Steel_-_Logo.svg) | [Nippon Steel厂区航空档案（后期设施）](https://commons.wikimedia.org/wiki/File:Nippon_Steel_aerial.jpg) |
+| 浦项制铁（POSCO） | [品牌标志](https://commons.wikimedia.org/wiki/File:POSCO_logo.svg) | [POSCO浦项厂区照片（现代设施）](https://commons.wikimedia.org/wiki/File:%ED%8F%AC%EC%8A%A4%EC%BD%94_%ED%8F%AC%ED%95%AD.jpg) |
+| 纽柯钢铁（Nucor） | [品牌标志](https://commons.wikimedia.org/wiki/File:Nucor_logo.svg) | [西雅图Nucor Steel标识及工厂入口（后期厂区）](https://commons.wikimedia.org/wiki/File:Nucor_Steel_Seattle_sign.jpg) |
+| 巴尔的摩与俄亥俄铁路（B&O） | [品牌标志](https://commons.wikimedia.org/wiki/File:Baltimore_and_Ohio_Railroad.svg) | [2012博物馆Tom Thumb复制品（非1830原件）](https://commons.wikimedia.org/wiki/File:Tom_Thumb_replica_locomotive_at_the_B%26O_Railway_Museum_-_November_2012.jpg) |
+| 半岛东方航运（P&O） | [品牌标志](https://commons.wikimedia.org/wiki/File:P%26O_Ferries_Logo.png) | [P&O渡轮照片；Logo为现代渡轮业务版本](https://commons.wikimedia.org/wiki/File:P%26O.jpg) |
+| 冠达邮轮（Cunard） | [品牌标志](https://commons.wikimedia.org/wiki/File:Cunard_logo_in_red_Microgramma_typeface.png) | [Queen Mary 2实船照片](https://commons.wikimedia.org/wiki/File:Queen_Mary_2_Cruise_Ship.JPG) |
+| 克莱斯勒（Chrysler） | [品牌标志](https://commons.wikimedia.org/wiki/File:Chrysler_brand_logo_2026.svg) | [1934 Chrysler Airflow实车档案；品牌标志为2026版本](https://commons.wikimedia.org/wiki/File:1934_Chrysler_Airflow.jpg) |
+| 美国无线电公司（RCA） | [品牌标志](https://commons.wikimedia.org/wiki/File:RCA_Electronics_%28logo%29.png) | [RCA Radiola 25收音机实物](https://commons.wikimedia.org/wiki/File:RCA_Radiola_25.jpg) |
+| 国民收银机公司（NCR） | [品牌标志](https://commons.wikimedia.org/wiki/File:NCR_Logo.svg) | [NCR机械收银机实物；Logo为拆分前版本](https://commons.wikimedia.org/wiki/File:Cash_register_NCR.png) |
+| 大生纱厂与江苏大生集团 | [原创文字识别牌名称资料](https://dajs.gov.cn/art/2021/10/8/art_123_9651.html) | [1915年大生纱厂外观档案；非现代宣传图](https://commons.wikimedia.org/wiki/File:Facade_of_Dasheng_Cotton_Mill_in_1915.jpg) |
+
+### 第九批逐产品实物与档案图片
+
+- 维克斯（Vickers） · VC10喷气远程客机：[BOAC Vickers VC10在Heathrow实物档案](https://commons.wikimedia.org/wiki/File:BOAC_Vickers_VC10_at_LHR.jpg)（作者和许可见文件页）
+- 巴尔的摩与俄亥俄铁路（B&O） · 华盛顿线与Capitol Limited客运：[1937年Capitol Limited柴油机车与Tom Thumb复制品合照](https://commons.wikimedia.org/wiki/File:Capitol_Limited_EMD_EA_and_Tom_Thumb_1937.jpg)（作者和许可见文件页）
+- 冠达邮轮（Cunard） · Queen Mary与QE2跨洋客运：[Queen Mary历史船舶后期照片，并非首航现场](https://commons.wikimedia.org/wiki/File:Queen_Mary_002.jpg)（作者和许可见文件页）
+- 克莱斯勒（Chrysler） · Pacifica插电混动及现代家庭车：[2020 Pacifica e-hybrid实车，非2025百年版](https://commons.wikimedia.org/wiki/File:2020_Chrysler_Pacifica_e-hybrid.jpg)（作者和许可见文件页）
+- 美国无线电公司（RCA） · 电视与CT-100彩色电视：[1954 RCA CT-100维修指南封面原档案](https://commons.wikimedia.org/wiki/File:ServiceGuide-RCA-CT-100-1954.png)（作者和许可见文件页）
+- 国民收银机公司（NCR） · NCR 770 ATM与自助银行：[NCR自动柜员机现代实物，非1971 NCR 770](https://commons.wikimedia.org/wiki/File:NCR_ATM.JPG)（作者和许可见文件页）
+- 大生纱厂与江苏大生集团 · 原棉收购与成包物流：[2026-02-20大生纱厂及钟楼现存厂区](https://commons.wikimedia.org/wiki/File:Dasheng_Cotton_Mill_in_Nantong%2C_Jiangsu%2C_China_20260220-2.jpg)（作者和许可见文件页）
+- 大生纱厂与江苏大生集团 · 技术教育、智能纺纱与工业遗产：[2026大生纱厂钟楼照片](https://commons.wikimedia.org/wiki/File:Dasheng_Cotton_Mill_in_Nantong%2C_Jiangsu%2C_China_20260220-1.jpg)（作者和许可见文件页）
+- 科克里尔（John Cockerill） · 蒸汽机与纺织机械：[1846年科克里尔工厂工业档案图](https://commons.wikimedia.org/wiki/File:Exploitation_des_Etablissements_de_John_Cockerill_1846.jpg)（作者及许可见文件页）
+- 维克斯（Vickers） · Viscount涡桨民航客机：[Vickers-Armstrong Viscount客机历史照片（非首飞推定）](https://commons.wikimedia.org/wiki/File:Vickers-Armstrong_%22Viscount%22_Aircraft.jpg)（作者及许可见文件页）
+- 日本制铁（Nippon Steel） · 一贯制钢铁与热轧板：[Nippon Steel厂区航空档案（后期设施）](https://commons.wikimedia.org/wiki/File:Nippon_Steel_aerial.jpg)（作者及许可见文件页）
+- 浦项制铁（POSCO） · 浦项一贯制钢厂及热轧：[POSCO浦项厂区照片（现代设施）](https://commons.wikimedia.org/wiki/File:%ED%8F%AC%EC%8A%A4%EC%BD%94_%ED%8F%AC%ED%95%AD.jpg)（作者及许可见文件页）
+- 纽柯钢铁（Nucor） · 废钢电炉小型钢厂：[西雅图Nucor Steel标识及工厂入口（后期厂区）](https://commons.wikimedia.org/wiki/File:Nucor_Steel_Seattle_sign.jpg)（作者及许可见文件页）
+- 巴尔的摩与俄亥俄铁路（B&O） · 1830首段公共铁路运输：[2012博物馆Tom Thumb复制品（非1830原件）](https://commons.wikimedia.org/wiki/File:Tom_Thumb_replica_locomotive_at_the_B%26O_Railway_Museum_-_November_2012.jpg)（作者及许可见文件页）
+- 半岛东方航运（P&O） · P&O Ferries滚装渡轮：[P&O渡轮照片；Logo为现代渡轮业务版本](https://commons.wikimedia.org/wiki/File:P%26O.jpg)（作者及许可见文件页）
+- 冠达邮轮（Cunard） · Queen Mary 2海洋客轮：[Queen Mary 2实船照片](https://commons.wikimedia.org/wiki/File:Queen_Mary_2_Cruise_Ship.JPG)（作者及许可见文件页）
+- 克莱斯勒（Chrysler） · 1934 Airflow流线型汽车：[1934 Chrysler Airflow实车档案；品牌标志为2026版本](https://commons.wikimedia.org/wiki/File:1934_Chrysler_Airflow.jpg)（作者及许可见文件页）
+- 美国无线电公司（RCA） · 无线电通信与Radiola家用收音机：[RCA Radiola 25收音机实物](https://commons.wikimedia.org/wiki/File:RCA_Radiola_25.jpg)（作者及许可见文件页）
+- 国民收银机公司（NCR） · 机械收银机：[NCR机械收银机实物；Logo为拆分前版本](https://commons.wikimedia.org/wiki/File:Cash_register_NCR.png)（作者及许可见文件页）
+- 大生纱厂与江苏大生集团 · 机器棉纺与2.04万枚纱锭：[1915年大生纱厂外观档案；非现代宣传图](https://commons.wikimedia.org/wiki/File:Facade_of_Dasheng_Cotton_Mill_in_1915.jpg)（作者及许可见文件页）

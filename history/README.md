@@ -6,7 +6,7 @@
 
 ![从蒸汽动力到AI的六个历史阶段](../images/industrial-timeline.svg)
 
-本页按案例起点组织全部 **151** 家已写企业（八批共96家新增、358个新增产品或业务故事），时间段用于导航，不代表每家公司只属于该时代。工业革命以来的企业没有统一、可穷尽的名单；下方另外列出拟建设主题。历史上存在特许经营、殖民剥削或垄断等情况，应结合制度、劳工、环境及竞争责任分析，而非只讲成功。
+本页按案例起点组织全部 **163** 家已写企业（九批共108家新增、408个新增产品或业务故事），时间段用于导航，不代表每家公司只属于该时代。工业革命以来的企业没有统一、可穷尽的名单；下方另外列出拟建设主题。历史上存在特许经营、殖民剥削或垄断等情况，应结合制度、劳工、环境及竞争责任分析，而非只讲成功。
 
 ## 先读12家新增企业：从工业底座到计算与汽车
 
@@ -154,9 +154,28 @@
 | [FedEx（联邦快递） · 1971](../cases/148-fedex.md) | 为什么一家航空快递的核心产品是“明天送到”？ | [4项](../products/148-fedex.md) | 2026自然年Q3继续经营收入229亿美元（2025同期204亿），报告营业利润10.7亿美元，调整12.0亿美元；Freight已于6月1日独立。 |
 | [中国石油集团与中国石油股份（CNPC / PetroChina） · 1998](../cases/150-cnpc.md) | 从油田勘探到加油站的产业链为什么必须长期投资？ | [4项](../products/150-cnpc.md) | PetroChina上市公司2026前三季营收2.321万亿元（+7.0%），归母净利1557.76亿元（+21.9%）；Q3营收7935.73亿元，不是CNPC集团合并数字。 |
 
-## 全部151家：按创立时代浏览
+## 第九批12家：钢铁、机械、铁路航运、汽车、电子与纺织
 
-### 1750–1849 · 蒸汽、机械化与早期工业（12 家）
+[两类炼钢工艺路线](../visuals/steelmaking-routes.svg) · [Stellantis美国合同薪档](../visuals/stellantis-wage-progression.svg) · [NCR分拆谱系](../visuals/ncr-split.svg)
+
+| 企业与成立起点 | 商业问题 | 详细产品故事 | 最近核实节点 |
+| --- | --- | --- | --- |
+| [科克里尔（John Cockerill） · 1817](../cases/152-cockerill.md) | 一座机械工厂为什么既能炼钢，又能制造炼钢的机器？ | [4项](../products/152-cockerill.md) | 2026发布2025经营：订单20亿欧元、营业额约16亿欧元、EBITDA 4900万欧元；订单不等于营收，氢能业务2025仍未盈利。 |
+| [巴尔的摩与俄亥俄铁路（B&O） · 1827](../cases/157-bo-railroad.md) | 港口城市如何用铁路穿过山脉，获得腹地市场？ | [4项](../products/157-bo-railroad.md) | 历史铁路系统一度约6300路线英里；1987 B&O在C&O及CSX整合中结束独立法人。2026核对历史学会及公园管理局史料，不将CSX现代运量归B&O。 |
+| [维克斯（Vickers） · 1828](../cases/153-vickers.md) | 英国的钢铁制造商如何跨入民用航空，又为何被拆成不同企业？ | [4项](../products/153-vickers.md) | 历史企业现已拆分；1960航空业务组建BAC。2026核对科学博物馆及BAE遗产资料，不将现代继承企业收入归给旧Vickers。 |
+| [半岛东方航运（P&O） · 1837](../cases/158-po-shipping.md) | 跨洲邮运如何变成航运帝国，后来为何分成完全不同的业务？ | [4项](../products/158-po-shipping.md) | 2026-12报道Companies House账目：P&O Ferries Division Holdings 2025营收8.67亿英镑、税前亏损1.222亿英镑；含物流业务，非Carnival邮轮或DP World全集团。 |
+| [冠达邮轮（Cunard） · 1840](../cases/159-cunard.md) | 航空让远洋客运衰退之后，如何把航行本身变成产品？ | [4项](../products/159-cunard.md) | 截至核对时官网船队4艘；Carnival 2026财年收入277亿美元、净利30亿美元（邮轮母集团所有品牌合并，非Cunard单独收入）。 |
+| [国民收银机公司（NCR） · 1884](../cases/162-ncr.md) | 机械收银机如何一步步演化为自助交易基础设施？ | [5项](../products/162-ncr.md) | 2026Q3 NCR Voyix营收5.39亿美元、继续经营净利归属0.14亿美元；Atleos收入约11亿美元（同比-2%，71%经常性），不可相加为仍存历史NCR集团；Brink's拟收购未完成。 |
+| [大生纱厂与江苏大生集团 · 1895](../cases/163-dasheng.md) | 一位清末状元为什么办纱厂，又如何将纺织变成地方产业网络？ | [4项](../products/163-dasheng.md) | 2026-03集团官网招聘：全资、控股、参股公司20个，职工总数约7000人、资产总额约40亿元；资产非营收。2026-08江苏国资委核对原址工业遗产。 |
+| [日本制铁（Nippon Steel） · 1901](../cases/154-nippon-steel.md) | 资源有限的岛国如何成为高端钢材制造大国？ | [4项](../products/154-nippon-steel.md) | 2026-04至09合并营收5.844153万亿日元，上年同期4.635647万亿；包括并购影响，不等于钢材售价增长。 |
+| [美国无线电公司（RCA） · 1919](../cases/161-rca.md) | 卖收音机的公司为什么还要建设广播网络？ | [5项](../products/161-rca.md) | 1986 GE并购RCA、1987消费电子业务出售给Thomson；现RCA品牌和原公司不同，2026核查品牌及地方历史百科。 |
+| [克莱斯勒（Chrysler） · 1925](../cases/160-chrysler.md) | 一家汽车厂为何曾靠技术和家庭需求崛起，后来反复重组？ | [4项](../products/160-chrysler.md) | Stellantis 2026Q3净营收376.11亿欧元（+1%）、净亏损4.53亿欧元、合计出货130.8万辆，集团多品牌合并，不代表Chrysler品牌单独数据。 |
+| [浦项制铁（POSCO） · 1968](../cases/155-posco.md) | 缺资金、人才与技术时，韩国如何建成大型制铁体系？ | [4项](../products/155-posco.md) | 截至2026-09-30九个月POSCO Holdings合并对外收入约56.276万亿韩元（财报按百万韩元列示56,276,270）；含钢铁、基础设施、电池材料等，非POSCO独立钢铁收入。 |
+| [纽柯钢铁（Nucor） · 1969](../cases/156-nucor.md) | 一家小钢厂怎样用废钢电炉和员工激励挑战大型钢铁厂？ | [4项](../products/156-nucor.md) | 2026Q3净销售112.49亿美元、归属股东净利13.2亿美元；钢厂、钢制品和原料分部对外销售分别69.80、35.09、7.60亿美元。 |
+
+## 全部163家：按创立时代浏览
+
+### 1750–1849 · 蒸汽、机械化与早期工业（17 家）
 
 关键产业：纺织、机械动力、运河、早期铁路。
 
@@ -166,14 +185,19 @@
 - 1775 · [博尔顿与瓦特 Boulton & Watt](../cases/60-boulton-watt.md) — 蒸汽动力与工业设备
 - 1802 · [杜邦 DuPont](../cases/61-dupont.md) — 化学工业、聚合物与先进材料
 - 1811 · [克虏伯 / 蒂森克虏伯](../cases/68-krupp.md) — 钢铁与工业工程
+- 1817 · [科克里尔（John Cockerill）](../cases/152-cockerill.md) — 重工业机械、工程设备、能源
+- 1827 · [巴尔的摩与俄亥俄铁路（B&O）](../cases/157-bo-railroad.md) — 铁路客货运输与干线网络
+- 1828 · [维克斯（Vickers）](../cases/153-vickers.md) — 钢铁、船舶、机械与航空
 - 1832 · [怡和洋行（Jardine Matheson）](../cases/141-jardine-matheson.md) — 亚太贸易与投资控股
 - 1837 · [Hermès 爱马仕](../cases/15-hermes.md) — 高端皮具、时装及配饰
 - 1837 · [Procter & Gamble 宝洁](../cases/34-pg.md) — 家用清洁、个人护理与消费品
+- 1837 · [半岛东方航运（P&O）](../cases/158-po-shipping.md) — 邮运、远洋航运、渡轮与资产分拆
 - 1837 · [约翰迪尔（John Deere）](../cases/82-john-deere.md) — 农业机械与精准农业
+- 1840 · [冠达邮轮（Cunard）](../cases/159-cunard.md) — 远洋定期航运与高端邮轮
 - 1846 · [宾夕法尼亚铁路 Pennsylvania Railroad](../cases/63-pennsylvania-railroad.md) — 货运铁路、客运与车站工程
 - 1847 · [西门子 Siemens](../cases/62-siemens.md) — 电气工程、工业自动化与轨道交通
 
-### 1850–1913 · 钢铁、石油、电气与量产（36 家）
+### 1850–1913 · 钢铁、石油、电气与量产（39 家）
 
 关键产业：铁路、重工业、电力通信、城市与汽车。
 
@@ -192,6 +216,7 @@
 - 1876 · [爱立信（Ericsson）](../cases/111-ericsson.md) — 电信交换、移动网络、通信软件及服务
 - 1877 · [贝尔电话体系 Bell System / AT&T](../cases/57-bell-system.md) — 通信网络、交换设备与研发
 - 1879 · [F. W. Woolworth（伍尔沃斯）](../cases/145-woolworth.md) — 五分一角连锁零售
+- 1884 · [国民收银机公司（NCR）](../cases/162-ncr.md) — 收银机、交易计算、ATM及零售软件
 - 1886 · [博世（Robert Bosch）](../cases/101-bosch.md) — 汽车零部件、传感与工业技术
 - 1886 · [梅赛德斯-奔驰集团](../cases/105-mercedes-benz.md) — 豪华乘用车、轻型商用车与金融服务
 - 1886 · [西尔斯（Sears, Roebuck & Co.）](../cases/144-sears.md) — 目录零售与百货
@@ -200,7 +225,9 @@
 - 1889 · [Nintendo 任天堂](../cases/37-nintendo.md) — 游戏主机、游戏软件与 IP
 - 1892 · [Coca-Cola 可口可乐](../cases/41-coke.md) — 非酒精饮料与品牌授权
 - 1892 · [通用电气 General Electric](../cases/58-general-electric.md) — 电气、能源、航空、医疗
+- 1895 · [大生纱厂与江苏大生集团](../cases/163-dasheng.md) — 棉纺、织造、产业配套与城市工业
 - 1901 · [卡内基钢铁 / 美国钢铁 U.S. Steel](../cases/64-us-steel.md) — 钢铁制造、板材与一体化工厂
+- 1901 · [日本制铁（Nippon Steel）](../cases/154-nippon-steel.md) — 钢铁、材料、工程及系统解决方案
 - 1902 · [3M（明尼苏达矿业制造公司）](../cases/88-3m.md) — 工业材料、胶粘与办公用品
 - 1903 · [福特汽车 Ford](../cases/59-ford.md) — 汽车生产、皮卡与车队服务
 - 1904 · [马士基（A.P. Moller–Maersk）](../cases/84-maersk.md) — 集装箱航运、码头与供应链物流
@@ -214,7 +241,7 @@
 - 1910 · [日立制作所（Hitachi）](../cases/90-hitachi.md) — 电机、城市基础设施与数字工业
 - 1911 · [国际商业机器 IBM](../cases/66-ibm.md) — 数据处理、计算平台与混合云
 
-### 1914–1945 · 规模制造与组织革命（17 家）
+### 1914–1945 · 规模制造与组织革命（19 家）
 
 关键产业：企业管理、汽车、通信、材料与消费品牌。
 
@@ -222,8 +249,10 @@
 - 1916 · [波音（Boeing）](../cases/73-boeing.md) — 民用商用飞机
 - 1918 · [松下控股（Panasonic）](../cases/91-panasonic.md) — 家电、电子制造与电池
 - 1919 · [住友商事（Sumitomo Corporation）](../cases/143-sumitomo-corporation.md) — 综合商社与产业投资
+- 1919 · [美国无线电公司（RCA）](../cases/161-rca.md) — 无线电、广播、电视及信息电子
 - 1921 · [Gucci 古驰](../cases/31-gucci.md) — 高端皮具、鞋履与时装
 - 1923 · [The Walt Disney Company 迪士尼](../cases/16-disney.md) — 影视内容、乐园与授权
+- 1925 · [克莱斯勒（Chrysler）](../cases/160-chrysler.md) — 汽车、家庭乘用车与品牌重组
 - 1928 · [摩托罗拉历史谱系（Motorola Solutions）](../cases/112-motorola.md) — 历史移动终端、专业双向无线、公共安全通信
 - 1930 · [德州仪器（Texas Instruments）](../cases/95-texas-instruments.md) — 模拟芯片、嵌入式处理与计算器
 - 1930 · [联合利华（Unilever）](../cases/87-unilever.md) — 日化、个人护理与食品品牌
@@ -236,7 +265,7 @@
 - 1939 · [惠普（HP原公司及HP Inc.）](../cases/97-hp.md) — 电子测量、个人电脑与打印
 - 1940 · [McDonald's 麦当劳](../cases/12-mcdonalds.md) — 快餐与加盟经营
 
-### 1946–1979 · 战后消费、电子与计算机（28 家）
+### 1946–1979 · 战后消费、电子与计算机（30 家）
 
 关键产业：供应链、家电、航空、电视、半导体与计算。
 
@@ -255,9 +284,11 @@
 - 1967 · [Southwest Airlines 西南航空](../cases/27-southwest.md) — 民航客运
 - 1967 · [现代汽车（Hyundai Motor）](../cases/108-hyundai.md) — 汽车制造、整车平台和电气化
 - 1968 · [Intel 英特尔](../cases/08-intel.md) — 处理器、半导体与制造
+- 1968 · [浦项制铁（POSCO）](../cases/155-posco.md) — 钢铁、基础设施与电池材料产业链
 - 1969 · [AMD 超威半导体](../cases/55-amd.md) — CPU、GPU 与计算平台
 - 1969 · [DHL Group（敦豪）](../cases/146-dhl.md) — 国际快递与合同物流
 - 1969 · [三星电子（Samsung Electronics）](../cases/94-samsung.md) — 消费电子、存储与晶圆代工
+- 1969 · [纽柯钢铁（Nucor）](../cases/156-nucor.md) — 电炉炼钢、钢材与原料回收
 - 1970 · [空中客车（Airbus）](../cases/86-airbus.md) — 民用商用飞机
 - 1971 · [FedEx 联邦快递](../cases/24-fedex.md) — 快递、航空货运与物流
 - 1971 · [FedEx（联邦快递）](../cases/148-fedex.md) — 快递及一体化物流
@@ -343,10 +374,10 @@
 
 | 重点年代 | 待研究的企业或产业谱系（含部分既有公司扩展主题） |
 | --- | --- |
-| 1750–1849 | Cockerill、Vickers前身、P&O、Cunard、B&O Railroad、Procter & Gamble（已写） |
-| 1850–1913 | Coca-Cola（已写）、NCR、Nippon Steel前身、南满铁路（殖民历史须独立审慎处理）、开平矿务局、汉冶萍、张謇大生纱厂 |
-| 1914–1945 | RCA、Chrysler、Disney（已写） |
-| 1946–1979 | POSCO、Nucor、现代日本钢铁工业 |
+| 1750–1849 | East India Company工业时代尾声（特许与殖民历史，须区别早期企业）、Schneider、GKN、Krupp后续专题（已有） |
+| 1850–1913 | 开平矿务局、汉冶萍、太古、巴斯夫后续（已有）、南满铁路（殖民历史须独立审慎处理） |
+| 1914–1945 | United Technologies、ITT、Raytheon工业谱系（不展开武器技术）、美的 |
+| 1946–1979 | 现代重工、韩国韩华、宝钢、富士通、三洋 |
 | 1980–1999 | Alibaba（已写）、Amazon（已写） |
 | 2000–至今 | ARM与ASML后续产品扩展、Microsoft/Azure（已写，后续深化）、DeepMind（已写）、OpenAI（已写） |
 

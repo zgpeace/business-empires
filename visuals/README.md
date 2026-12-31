@@ -1,14 +1,14 @@
 # 图解阅读室：先看图，再读企业故事
 
-[全书目录](../README.md) · [公司图鉴](../companies/README.md) · [693项产品故事](../products/README.md) · [全景路线图](../atlas/README.md)
+[全书目录](../README.md) · [公司图鉴](../companies/README.md) · [743项产品故事](../products/README.md) · [全景路线图](../atlas/README.md)
 
-**从案例提炼方法：** [六种商业思维模型、151家公司对应表和SMART工作表](../frameworks/README.md)，以真实案例检验适用条件及反例。
+**从案例提炼方法：** [六种商业思维模型、163家公司对应表和SMART工作表](../frameworks/README.md)，以真实案例检验适用条件及反例。
 
 **跨企业对照：** [5篇专题、19张图解与真实数据](../comparisons/README.md)，对比云计算、AI、芯片、零售及成败路径。
 
 这里不是另一份企业数据清单。选择一张图，从一笔订单、一件产品或一个关键取舍看进一家企业。图中**机制示意**与**历史实测数据**、**算术假设**分开标注；箭头要结合标题理解，相关不是因果证明。完整来源和企业档案在原章。
 
-**继续深入产品：** [443张产品决策图与10张计算专题图](../product-visuals/README.md)，将企业级机制深入到逐个产品的取舍、成长、资金流与竞争。
+**继续深入产品：** [493张产品决策图与10张计算专题图](../product-visuals/README.md)，将企业级机制深入到逐个产品的取舍、成长、资金流与竞争。
 
 ## 先从三个生活场景开始
 
@@ -30,7 +30,7 @@
 
 [对象储存 S3](../products/01-amazon.md#p05) · [计算实例 EC2](../products/01-amazon.md#p06) · [事件函数 Lambda](../products/01-amazon.md#p08)
 
-## 151 家公司：按问题而不是术语阅读
+## 163 家公司：按问题而不是术语阅读
 
 | 公司 | 图解关键问题 | 图解 | 原章 |
 | --- | --- | --- | --- |
@@ -185,6 +185,18 @@
 | 华润集团（China Resources） | 从进出口贸易公司如何逐步转向大众消费与城乡基础设施？ | [成长路径](149-china-resources.svg) | [故事](../cases/149-china-resources.md#图解开场) |
 | 中国石油集团与中国石油股份（CNPC / PetroChina） | 从油田勘探到加油站的产业链为什么必须长期投资？ | [成长路径](150-cnpc.svg) | [故事](../cases/150-cnpc.md#图解开场) |
 | 中国一汽（FAW） | 从第一辆国产卡车到自主和合资并行的汽车集团，关键选择是什么？ | [成长路径](151-faw.svg) | [故事](../cases/151-faw.md#图解开场) |
+| 科克里尔（John Cockerill） | 一座机械工厂为什么既能炼钢，又能制造炼钢的机器？ | [成长路径](152-cockerill.svg) | [故事](../cases/152-cockerill.md#图解开场) |
+| 维克斯（Vickers） | 英国的钢铁制造商如何跨入民用航空，又为何被拆成不同企业？ | [成长路径](153-vickers.svg) | [故事](../cases/153-vickers.md#图解开场) |
+| 日本制铁（Nippon Steel） | 资源有限的岛国如何成为高端钢材制造大国？ | [成长路径](154-nippon-steel.svg) | [故事](../cases/154-nippon-steel.md#图解开场) |
+| 浦项制铁（POSCO） | 缺资金、人才与技术时，韩国如何建成大型制铁体系？ | [成长路径](155-posco.svg) | [故事](../cases/155-posco.md#图解开场) |
+| 纽柯钢铁（Nucor） | 一家小钢厂怎样用废钢电炉和员工激励挑战大型钢铁厂？ | [成长路径](156-nucor.svg) | [故事](../cases/156-nucor.md#图解开场) |
+| 巴尔的摩与俄亥俄铁路（B&O） | 港口城市如何用铁路穿过山脉，获得腹地市场？ | [成长路径](157-bo-railroad.svg) | [故事](../cases/157-bo-railroad.md#图解开场) |
+| 半岛东方航运（P&O） | 跨洲邮运如何变成航运帝国，后来为何分成完全不同的业务？ | [成长路径](158-po-shipping.svg) | [故事](../cases/158-po-shipping.md#图解开场) |
+| 冠达邮轮（Cunard） | 航空让远洋客运衰退之后，如何把航行本身变成产品？ | [成长路径](159-cunard.svg) | [故事](../cases/159-cunard.md#图解开场) |
+| 克莱斯勒（Chrysler） | 一家汽车厂为何曾靠技术和家庭需求崛起，后来反复重组？ | [成长路径](160-chrysler.svg) | [故事](../cases/160-chrysler.md#图解开场) |
+| 美国无线电公司（RCA） | 卖收音机的公司为什么还要建设广播网络？ | [成长路径](161-rca.svg) | [故事](../cases/161-rca.md#图解开场) |
+| 国民收银机公司（NCR） | 机械收银机如何一步步演化为自助交易基础设施？ | [成长路径](162-ncr.svg) | [故事](../cases/162-ncr.md#图解开场) |
+| 大生纱厂与江苏大生集团 | 一位清末状元为什么办纱厂，又如何将纺织变成地方产业网络？ | [成长路径](163-dasheng.svg) | [故事](../cases/163-dasheng.md#图解开场) |
 
 ## 算一算：十个最值得用数字画出来的问题
 
@@ -257,3 +269,7 @@
 ### 第八批：物流网络、合同工资与零售帝国转型
 
 [物流枢纽辐射](logistics-hub-spoke.svg) · [UPS合同工资阶梯](ups-union-pay-progression.svg) · [Sears与Woolworth不同路径](sears-woolworth-trajectories.svg)
+
+### 第九批：钢铁工艺、合同工资与交易基础设施
+
+[两类炼钢工艺路线](steelmaking-routes.svg) · [Stellantis美国合同薪档](stellantis-wage-progression.svg) · [NCR分拆谱系](ncr-split.svg) · [Nucor底薪和实际年收入](nucor-pay-mix.svg)
