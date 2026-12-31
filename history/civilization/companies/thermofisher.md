@@ -78,3 +78,17 @@ DNA研究需获得足够可测样本与可重复检测 → 通过设备、试剂
 **核查招聘与员工资料：** [美国/公司资料 1](https://jobs.thermofisher.com/global/en/job/R-01377812/Scientist-Chemistry) · [美国/公司资料 2](https://jobs.thermofisher.com/global/en/job/R-01378223) · [中国招聘/员工资料](https://clxy.ecjtu.edu.cn/info/1052/13899.htm)。
 
 [17个新增席位中美薪酬横向阅读](../new-compensation.md)
+
+## 进阶阅读：关键决策与员工制度（2026-12-31）
+
+**背景、选择与代价：** 科研设备、耗材和临床服务各卖各的，还是组合成平台？ 2006合并；2014并购Life Technologies、2021并购PPD，补充试剂、分析与临床服务。 供应商集中、质量验证、价格与服务效率不能靠并购本身保证。
+
+[50家决策故事](../deep/decisions.md#decision-thermofisher)
+
+**公司制度：** 4i文化强调诚信、创新、强度与参与；PPI持续改善和员工发展。强度是公司价值表述，不代表全员实际超时。
+
+**美国招聘补充：** Virginia Senior Scientist-Data Reviewer $70,000–72,010/年；公告披露可能有浮动奖金、至少120小时PTO、10天带薪节假日、3周亲子/8周照护假，符合资格可折扣购买公司股票。
+
+**中国招聘补充：** 此前高校汇总薪酬本科¥10–18千/月、硕士¥15–30千/月；非总部工资表。广州黄埔区政府也刊登2026招聘，可按现场岗位再次核查。
+
+[证据1](https://www.ppd.com/who-we-are/values/) · [证据2](https://jobs.thermofisher.com/global/en/job/R-01378223) · [证据3](https://www.hp.gov.cn/gzjg/qt/ldjyfwzx/zdqyzplm/content/post_10791252.html) · [17席薪酬证据对照](../deep/employees.md)。上述为公开政策/招聘样本，不代表平均晋升时间或员工普遍体验。

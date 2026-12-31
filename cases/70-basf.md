@@ -110,3 +110,17 @@
 - [合成靛蓝与工业染料证据](https://www.basf.com/global/en/who-we-are/history/chronology/1865-1901/1897)
 - [农业氮肥基础原料（工业氨）证据](https://www.basf.com/global/en/who-we-are/history/chronology/1902-1924/1913)
 - [Verbund一体化生产网络证据](https://www.basf.com/global/en/media/news-releases/2026/10/p-26-180)
+
+## 进阶阅读：关键决策与员工制度（2026-12-31）
+
+**背景、选择与代价：** 直接卖煤焦油，还是把副产物转成染料，再做化工一体化？ 恩格尔霍恩与化学家建立产业链；哈伯的实验室研究与博施团队工程化使1913年合成氨工厂投产。 高压设备、能源、污染治理与战争用途均需纳入评价。
+
+[50家决策故事](../history/civilization/deep/decisions.md#decision-70-basf)
+
+**公司制度：** 2026 Factbook披露2025全球统一岗位分级（按职责要求）与固定、可变薪酬及福利；增强绩效制度与业务单元成绩挂钩。2025集团培训职业人员2,663人，全球流失率7.5%（含主动离职等多个类别）。
+
+**美国招聘补充：** 具体职级和薪资样本见原薪酬档案；全球岗位分级不表示中美年薪等额。
+
+**中国招聘补充：** 中国岗位薪酬需看本地雇主、地区和职位，不以集团全球平均数替代。
+
+[证据1](https://www.basf.com/dam/jcr%3Acd6a53ae-cf3d-4bd4-aeb2-219449ee6f48/basf/www/global/documents/en/investor-relations/calendar-and-publications/Factbook/BASF-Factbook_2026.pdf#page=29) · [17席薪酬证据对照](../history/civilization/deep/employees.md)。上述为公开政策/招聘样本，不代表平均晋升时间或员工普遍体验。

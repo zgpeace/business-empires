@@ -78,3 +78,22 @@
 **核查招聘与员工资料：** [美国/公司资料 1](https://www.pfizer.com/about/careers/job/4967542) · [美国/公司资料 2](https://pfizer.wd1.myworkdayjobs.com/ko-KR/PfizerCareers/job/United-States---New-York---Pearl-River/Scientist_4960320-1) · [中国招聘/员工资料](https://cbs.cau.edu.cn/module/download/downfile.jsp?classid=0&filename=c6fcbf11cd89493d83a85fa5ab30b06a.pdf#page=1)。
 
 [17个新增席位中美薪酬横向阅读](../new-compensation.md)
+
+## 进阶阅读：关键决策与员工制度（2026-12-31）
+
+**背景、选择与代价：** 继续生产精细化工，还是把发酵工程迁移到青霉素？ 从糖发酵积累到深罐工艺，1944实现规模化青霉素生产；发明和产业化由多方共享。 耐药、药品质量和可及性决定长期公共价值。
+
+[50家决策故事](../deep/decisions.md#decision-pfizer)
+
+**公司制度：** 员工称 colleagues。勇气、卓越、公平、快乐；按贡献付酬，鼓励反馈，按职位/地区给退休、保险和健康福利。
+
+**美国招聘补充：** Senior Scientist $93,600–156,000/年，目标奖金12.5%，具长期股票激励资格；招聘明确现场实验室40小时/周，居家至多1天。
+
+**中国招聘补充：** 2024管培生36个月轮岗；2026秋招管理培训生/临床实习已有岗位但未核实工资。
+
+[证据1](https://www.pfizer.com/about/careers/who-we-are) · [证据2](https://www.pfizer.com/about/careers/job/4969592) · [证据3](https://www.pfizer.com/about/careers/working-here/compensation-and-benefits) · [17席薪酬证据对照](../deep/employees.md)。上述为公开政策/招聘样本，不代表平均晋升时间或员工普遍体验。
+
+
+## 2026年末经营动态（不是已实现收入）
+
+12月15日公司维持2026全年营收指引620–640亿美元，发布2027全年营收指引580–610亿美元，预计部分专利/监管独占结束带来约50亿美元收入负面影响。这是管理层预测，不是财报实际值。 [公告](https://www.pfizer.com/news/press-release/press-release-detail/pfizer-reaffirms-full-year-2026-guidance-and-provides-full)。

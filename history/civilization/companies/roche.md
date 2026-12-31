@@ -78,3 +78,17 @@
 **核查招聘与员工资料：** [美国/公司资料 1](https://roche.wd3.myworkdayjobs.com/en-US/ROG-A2O-GENE/job/South-San-Francisco/Scientist-3--Immuno-Oncology_202611-130172) · [美国/公司资料 2](https://careers.gene.com/us/en/job/202610-127373) · [中国招聘/员工资料](https://jdjywpt.jlu.edu.cn/portal/jyzp/recruit/details?id=0d205189e9334735bd98710e125257e3)。
 
 [17个新增席位中美薪酬横向阅读](../new-compensation.md)
+
+## 进阶阅读：关键决策与员工制度（2026-12-31）
+
+**背景、选择与代价：** 只卖传统药，还是将生物技术和诊断组合？ 先投资Genentech，1998 Herceptin上市，1997并购Boehringer Mannheim，2009完全收购Genentech。 有靶点不代表必然有效，检测准确性、临床和支付是必要条件。
+
+[50家决策故事](../deep/decisions.md#decision-roche)
+
+**公司制度：** People & Culture负责人才框架、领导力及跨职能支持。罗氏官方中国StartUp明确面向2027届，36个月4次轮岗，市场、准入、医学3类路径；不是晋升到高级管理的保证。
+
+**美国招聘补充：** Genentech Scientist 3 $103,400–192,000/年（此前样本），不视作所有罗氏员工。中国招聘实际出现Principal/Senior Principal Scientist和Senior Director职称但未公开薪资。
+
+**中国招聘补充：** 2026年9–10月罗氏中国管培项目可签正式三方，工资未公开。
+
+[证据1](https://careers.roche.com/global/en/people-and-culture) · [证据2](https://careers.roche.com/cn/zh/startup-china-pharma) · [证据3](https://careers.roche.com/global/en/research-development-jobs/) · [17席薪酬证据对照](../deep/employees.md)。上述为公开政策/招聘样本，不代表平均晋升时间或员工普遍体验。

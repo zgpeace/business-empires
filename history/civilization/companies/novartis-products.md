@@ -20,6 +20,12 @@
 
 **竞争对照：** 后续TKI药物；按患者群体、长期疗效和耐受性比较。不同产品获批范围、竞争市场、生产规模并不相同，不能仅凭广告决定优劣。
 
+**发展里程碑与关键选择（进阶）：** 1996：前身企业合并；2001：Gleevec获FDA批准，特定分子异常成为治疗设计依据；专利期限到期及仿制竞争改变商业模式。
+
+**可量化验收：** 比较分子靶点、真实临床终点、价格与可及性，不把一个癌种结果外推至所有癌症。
+
+[时间线、法规或产品实物资料](https://www.cancer.gov/about-nci/budget/about-budget-proposal/nci-plan-2004.pdf#page=41)。
+
 **SMART 检验：** 明确服务对象及使用场景（S）；以可核实的质量、成本、交付、临床或运行结果为指标（M）；查看已验证的工艺与资金能力（A）；衡量是否真的解决问题（R）；在里程碑和披露期重新判断（T）。上述为阅读框架，并非公司披露的目标。
 
 [官方或专业产品资料（含产品介绍/官方展示）](https://www.cancer.gov/about-nci/budget/about-budget-proposal/nci-plan-2004.pdf#page=41)
@@ -40,6 +46,12 @@
 
 **竞争对照：** 其他CAR-T、抗体及标准治疗；看适应证、临床效果、风险与交付周期。不同产品获批范围、竞争市场、生产规模并不相同，不能仅凭广告决定优劣。
 
+**发展里程碑与关键选择（进阶）：** 2017-08-30：Kymriah成为FDA批准的首批CAR-T商业产品，初始特定人群；实施依赖取样、制造质检、合格医疗中心与随访。
+
+**可量化验收：** 看可交付比例、等待时间、疗效和安全，而不是仅看细胞工程是否成功。
+
+[时间线、法规或产品实物资料](https://www.novartis.com/us-en/news/media-releases/novartis-receives-first-ever-fda-approval-car-t-cell-therapy-kymriahtm-tisagenlecleucel-ctl019-children-and-young-adults-b-cell-all-refractory-or-has-relapsed-least-twice)。
+
 **SMART 检验：** 明确服务对象及使用场景（S）；以可核实的质量、成本、交付、临床或运行结果为指标（M）；查看已验证的工艺与资金能力（A）；衡量是否真的解决问题（R）；在里程碑和披露期重新判断（T）。上述为阅读框架，并非公司披露的目标。
 
 [官方或专业产品资料（含产品介绍/官方展示）](https://www.novartis.com/us-en/news/media-releases/novartis-receives-first-ever-fda-approval-car-t-cell-therapy-kymriahtm-tisagenlecleucel-ctl019-children-and-young-adults-b-cell-all-refractory-or-has-relapsed-least-twice)
@@ -59,6 +71,12 @@
 **关键时间点与证据：** 2026 Q3 Kisqali销售18.21亿美元，Pluvicto 6.74亿；不能把两者疗效互相套用。
 
 **竞争对照：** Pfizer Ibrance、Lilly Verzenio及放射配体竞争者；分别核实适应证、供应能力。不同产品获批范围、竞争市场、生产规模并不相同，不能仅凭广告决定优劣。
+
+**发展里程碑与关键选择（进阶）：** 2017-03-13：Kisqali初始FDA获准；2026Q3两产品分别披露销售额；不同药理技术需要不同制造与交付模式。
+
+**可量化验收：** 按各自获批适应证、医疗中心能力、供货和试验终点判断，不直接比较销售额证明效果。
+
+[时间线、法规或产品实物资料](https://www.fda.gov/drugs/resources-information-approved-drugs/ribociclib-kisqali)。
 
 **SMART 检验：** 明确服务对象及使用场景（S）；以可核实的质量、成本、交付、临床或运行结果为指标（M）；查看已验证的工艺与资金能力（A）；衡量是否真的解决问题（R）；在里程碑和披露期重新判断（T）。上述为阅读框架，并非公司披露的目标。
 

@@ -78,3 +78,17 @@
 **核查招聘与员工资料：** [美国/公司资料 1](https://medtronic.wd1.myworkdayjobs.com/MedtronicCareers/job/Product-Engineer-II_R78890-1) · [美国/公司资料 2](https://medtronic.wd1.myworkdayjobs.com/en-US/MedtronicCareers/job/Mounds-View-Minnesota-United-States-of-America/R-D-Engineer-II_R84103-1) · [中国招聘/员工资料](https://scdc.jnu.edu.cn/campus/view/id/1037719)。
 
 [17个新增席位中美薪酬横向阅读](../new-compensation.md)
+
+## 进阶阅读：关键决策与员工制度（2026-12-31）
+
+**背景、选择与代价：** 只修医疗电子，还是做能在停电时工作的独立设备？ 从维修生意开始，1957电池式起搏器，2016 Micra无导线起搏器获批。 临床安全、可靠寿命、设备适应证、外科培训都必须验证。
+
+[50家决策故事](../deep/decisions.md#decision-medtronic)
+
+**公司制度：** Bakken Fellows是面向卓越技术贡献的荣誉，不是自动晋升等级。公司使命连接工程与患者需求；质量和临床义务不可省略。
+
+**美国招聘补充：** 此前Product Engineer II $80,000–120,000；R&D Engineer II $88,800–133,200。无同岗位高级年薪及平均晋升期。
+
+**中国招聘补充：** 2027届校园招聘在线就业页明确¥10–15千/月，本科+、东北多城市；岗位含销售、临床支持、工厂运营、市场等，不能当研发单一职级。
+
+[证据1](https://www.medtronic.com/en-us/our-company/history.html) · [证据2](https://symc.bysjy.com.cn/detail/online?id=3617940) · [证据3](https://www.career.zju.edu.cn/jyxt/sczp/zpztgl/ckZpgwXq.zf?zpxxbh=5C9A44BC5FCB297FE0653A68DD0E9B18) · [17席薪酬证据对照](../deep/employees.md)。上述为公开政策/招聘样本，不代表平均晋升时间或员工普遍体验。

@@ -42,7 +42,7 @@
 
 - **主业：** 暖通空调与热泵、商业制冷、运输制冷及服务（按现集团口径）。
 - **产品：** AquaEdge冷水机组、暖通控制、运输冷藏设备。
-- **最近核实经营节点（2026-12-31）：** 2026 Q3净销售同比+12%，有机销售+15%；GAAP EPS -3.16美元，调整后0.87美元；自由现金流6.74亿美元。
+- **最近核实经营节点（2026-12-31）：** 2026 Q3净销售62.63亿美元（同比+12%，有机+15%）；GAAP EPS -3.16美元，调整后0.87美元；自由现金流6.74亿美元。公司称数据中心订单同比约+300%（非收入）。
 - **读数边界：** 按报告币种、财季与会计口径；多方共同创新不等于本公司独占发明或收入。 [财报原文](https://www.sec.gov/Archives/edgar/data/1783180/000178318026000035/a99-q32026earningsexhibit.htm)。
 
 ## 五、当时、今天与未来
@@ -78,3 +78,17 @@
 **核查招聘与员工资料：** [美国/公司资料 1](https://carrier.wd5.myworkdayjobs.com/en-US/jobs/job/New-Product-Development---Refrigeration-Systems-Engineer_30218137) · [中国招聘/员工资料](https://jy.hnust.edu.cn/detail/job?id=2434603&online_id=3218495)。
 
 [17个新增席位中美薪酬横向阅读](../new-compensation.md)
+
+## 进阶阅读：关键决策与员工制度（2026-12-31）
+
+**背景、选择与代价：** 印刷颜色总对不齐，只调温度，还是精确控制湿度？ Carrier在Buffalo Forge解决印刷厂湿度，1915与工程师组建公司，1922离心式冷水机扩大冷却应用。 能耗、制冷剂排放及维护成本不能忽视。
+
+[50家决策故事](../deep/decisions.md#decision-carrier)
+
+**公司制度：** 有实习、合作教育项目和早期领导力项目；公司公开说明健康和退休福利因地调整。
+
+**美国招聘补充：** Charlotte或East Syracuse Senior Engineer $79,000–158,000/年，后者公告列最多15天年假、5天病假、13天节假日等，依资格与岗位。
+
+**中国招聘补充：** 上海电子工程师2024招聘历史样本¥7–11千/月，硕士；2026同一职系薪资未核实。
+
+[证据1](https://www.carrier.com/us/en/careers/) · [证据2](https://jobs.carrier.com/en/job/east-syracuse/senior-engineer-fans-and-air-management/29289/100369667520) · [17席薪酬证据对照](../deep/employees.md)。上述为公开政策/招聘样本，不代表平均晋升时间或员工普遍体验。

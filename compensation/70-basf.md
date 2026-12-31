@@ -37,3 +37,13 @@
 - [合成靛蓝与工业染料证据](https://www.basf.com/global/en/who-we-are/history/chronology/1865-1901/1897)
 - [农业氮肥基础原料（工业氨）证据](https://www.basf.com/global/en/who-we-are/history/chronology/1902-1924/1913)
 - [Verbund一体化生产网络证据](https://www.basf.com/global/en/media/news-releases/2026/10/p-26-180)
+
+## 2026-12-31 精选层补充证据
+
+2026 Factbook披露2025全球统一岗位分级（按职责要求）与固定、可变薪酬及福利；增强绩效制度与业务单元成绩挂钩。2025集团培训职业人员2,663人，全球流失率7.5%（含主动离职等多个类别）。
+
+**美国：** 具体职级和薪资样本见原薪酬档案；全球岗位分级不表示中美年薪等额。
+
+**中国：** 中国岗位薪酬需看本地雇主、地区和职位，不以集团全球平均数替代。
+
+[新增资料1](https://www.basf.com/dam/jcr%3Acd6a53ae-cf3d-4bd4-aeb2-219449ee6f48/basf/www/global/documents/en/investor-relations/calendar-and-publications/Factbook/BASF-Factbook_2026.pdf#page=29) · [17席比较](../history/civilization/deep/employees.md)。

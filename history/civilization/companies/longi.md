@@ -78,3 +78,17 @@
 **核查招聘与员工资料：** [美国/公司资料 1](https://www.longi.com/en/sustainability/esg-society-employee-development/) · [中国招聘/员工资料](https://job.xju.edu.cn/Web/Employ/NetEmployDetails?iH1yjTYSyI49NYY401-8vqtuW7qL6nhd4BNe_N-D154=.shtml)。
 
 [17个新增席位中美薪酬横向阅读](../new-compensation.md)
+
+## 进阶阅读：关键决策与员工制度（2026-12-31）
+
+**背景、选择与代价：** 把投资押在当时更贵的单晶路线，还是采用成熟的多晶路线？ 逐步扩大单晶硅片，利用成本、良率和效率迭代扩展到电池和组件；2024发布Hi-MO X10。 技术领先不保证利润，2026第三季度公司仍亏损，竞争和产能周期重要。
+
+[50家决策故事](../deep/decisions.md#decision-longi)
+
+**公司制度：** 2025可持续报告披露培训投入1589万元、平均培训24.50小时、社会保险覆盖100%、常规绩效评价覆盖100%。培训时长不是平均晋升期。
+
+**美国招聘补充：** 未核实美国同级直接雇佣年薪，不能将合资工资当集团薪资。
+
+**中国招聘补充：** 国家大学生就业服务平台2026届全职校招全国7–15千元/月，跨5职类，不是研发单职级；招聘已下线。
+
+[证据1](https://static.longi.com/LON_Gi_2025_Sustainability_Report_EN_0529_6f86586583.pdf#page=120) · [证据2](https://www.ncss.cn/student/jobs/WULdfCw8ChqYad2V8rLXcD/detail.html) · [17席薪酬证据对照](../deep/employees.md)。上述为公开政策/招聘样本，不代表平均晋升时间或员工普遍体验。

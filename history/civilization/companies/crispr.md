@@ -78,3 +78,17 @@
 **核查招聘与员工资料：** [美国/公司资料 1](https://crisprtx.wd12.myworkdayjobs.com/en-US/careers/job/South-Boston-MA/Scientist-II--CRISPR-X---Gene-Insertion_R-100100?source=US_Diversity_Network)。
 
 [17个新增席位中美薪酬横向阅读](../new-compensation.md)
+
+## 进阶阅读：关键决策与员工制度（2026-12-31）
+
+**背景、选择与代价：** 只研究编辑技术，还是将它按治疗产品监管要求验证？ 2013公司成立，2016上市；与Vertex合作的Casgevy于2023成为FDA首个CRISPR疗法。 编辑准确性、长期安全、交付与高昂制造成本；试验不是上市。
+
+[50家决策故事](../deep/decisions.md#decision-crispr)
+
+**公司制度：** 2025代理投票书披露协作、无畏、创业与结果导向；提供技能课程、管理培训、学费报销和跨部门发展通道。
+
+**美国招聘补充：** 美国Quality Site Head基本年薪$230,000–250,000，加奖金、股权及福利；和此前Scientist II $130,000–140,000属不同职系，不能计算固定涨薪阶梯。
+
+**中国招聘补充：** 未核实中国本公司正式雇主的岗位工资或晋升。实验室及制造岗位全现场。
+
+[证据1](https://crisprtx.gcs-web.com/static-files/cb0d4d9c-27e4-4ec5-8326-d2d09f83d6d6#page=23) · [证据2](https://crisprtx.wd12.myworkdayjobs.com/Careers/job/Framingham-MA/Quality-Site-Head_R-100106) · [17席薪酬证据对照](../deep/employees.md)。上述为公开政策/招聘样本，不代表平均晋升时间或员工普遍体验。

@@ -47,3 +47,13 @@
 - [CTP 3.0 麒麟电池证据](https://www.catl.com/en/news/958.html)
 - [神行超充电池证据](https://www.catl.com/en/news/6091.html)
 - [天恒（TENER）储能系统证据](https://www.catl.com/en/news/6232.html)
+
+## 2026-12-31 精选层补充证据
+
+2025 ESG披露绩效激励、管理及核心员工中短期激励、晋升流程与员工代表会议；政策不是实际晋升成功率。
+
+**美国：** 没有统一可比的美国岗位层级报价，原档案已记录地区限制。
+
+**中国：** 南昌大学就业网2026春招¥12–15千/月；湖南大学2027届校招（2026-09-01技术研发工程师条目）宁德本科+ ¥15–25千/月。两条均学校招聘样本，不等于全公司或个人保证。
+
+[新增资料1](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0309/2026030901390.pdf#page=167) · [新增资料2](https://jy.ncu.edu.cn/detail/job?id=2683573) · [新增资料3](https://scc.hnu.edu.cn/detail/job?career_id=719629&id=3232113) · [17席比较](../history/civilization/deep/employees.md)。

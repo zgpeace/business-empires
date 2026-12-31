@@ -110,3 +110,17 @@
 - [工业融资与承销组织证据](https://www.jpmorganchase.com/newsroom/stories/paris-timeline)
 - [Chase零售信用卡与账户证据](https://www.jpmorganchase.com/about/our-history)
 - [企业支付、资金管理与全球交易服务证据](https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/quarterly-earnings/2026/3rd-quarter/corp-q3-2026.pdf)
+
+## 进阶阅读：关键决策与员工制度（2026-12-31）
+
+**背景、选择与代价：** 金融机构只提供单一业务，还是整合跨地区资本与支付能力？ 多个银行及金融公司合并形成集团，大型资本项目、贷款、结算与风险管理协同。 金融杠杆、利益冲突、流动性与集中度需受监管。
+
+[50家决策故事](../history/civilization/deep/decisions.md#decision-78-jpmorgan)
+
+**公司制度：** 2026公开招聘Benefits Design & Strategy VP负责福利计划评价、健康保险和员工家庭支持，说明银行内部不同技术/职能轨道。
+
+**美国招聘补充：** 该VP Jersey City年基本工资$114,000–190,000；Chicago $99,750–160,000，同一岗位不同城市差异。职位为福利设计而非投行交易员。
+
+**中国招聘补充：** 中国岗位、职级和绩效需核查当地法人/业务；不把美国纽约或欧美银行同职称薪水当中国产。
+
+[证据1](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210785722) · [17席薪酬证据对照](../history/civilization/deep/employees.md)。上述为公开政策/招聘样本，不代表平均晋升时间或员工普遍体验。

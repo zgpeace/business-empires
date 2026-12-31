@@ -78,3 +78,17 @@
 **核查招聘与员工资料：** [美国/公司资料 1](https://jobs.veolia.com/en/job/bellevue/electrical-and-instrumentation-engineer-water-technologies/3091/39716222336) · [中国招聘/员工资料](https://www.career.zju.edu.cn/jyxt/sczp/zpztgl/ckZpgwXq.zf?zpxxbh=5EE10821C11D3D70E0653A68DD0E9B18)。
 
 [17个新增席位中美薪酬横向阅读](../new-compensation.md)
+
+## 进阶阅读：关键决策与员工制度（2026-12-31）
+
+**背景、选择与代价：** 零散卖水，还是建设和长期运营城市供水网络？ 法国特许供水企业获里昂合同，随后扩展供水、废弃物和能源服务，2022结合Suez相关业务。 自然垄断下的价格、服务质量、污染和公共监督必须并重。
+
+[50家决策故事](../deep/decisions.md#decision-veolia)
+
+**公司制度：** 美国Sequoia员工购股计划2026年：合资格岗位可选15%参考价折扣；Secure方案匹配100%至€300，条款有门槛及除外；不是免费股票或保薪。
+
+**美国招聘补充：** Senior Application Engineer超纯水/微电子公告$109,296–154,814是总目标薪酬，非单纯底薪；需至多20%出差；此前E&I工程师底薪$90,000–110,000/年。
+
+**中国招聘补充：** 浦东威立雅合资水务校招10000–11000元，周期未明确，非集团普遍报价。
+
+[证据1](https://www.benefits.veolia.us/financial-wellbeing/employee-stock-purchase-plan) · [证据2](https://jobs.veolia.com/en/job/oregon/senior-application-engineer-ultrapure-water-and-microelectronics/3091/43562231872) · [17席薪酬证据对照](../deep/employees.md)。上述为公开政策/招聘样本，不代表平均晋升时间或员工普遍体验。

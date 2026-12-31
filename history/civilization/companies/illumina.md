@@ -78,3 +78,17 @@
 **核查招聘与员工资料：** [美国/公司资料 1](https://illumina.wd1.myworkdayjobs.com/en-US/illumina-careers/job/US---Wisconsin---Madison/Scientist-I_43351-JOB) · [美国/公司资料 2](https://illumina.wd1.myworkdayjobs.com/en-US/illumina-careers/job/Sr-Field-Applications-Scientist_43290-JOB) · [中国招聘/员工资料](https://sapac.illumina.com/content/dam/illumina-marketing/documents/company/2024-csr-report/illumina-2024-csr-report-cn.pdf#page=23)。
 
 [17个新增席位中美薪酬横向阅读](../new-compensation.md)
+
+## 进阶阅读：关键决策与员工制度（2026-12-31）
+
+**背景、选择与代价：** 依靠低通量读取，还是并行读取DNA短片段并用计算分析？ 2007 Genome Analyzer商业化，2010 HiSeq降本，2022发布NovaSeq X系列。 样本质量、变异解读、隐私与长读长竞争；测序不等于诊断。
+
+[50家决策故事](../deep/decisions.md#decision-illumina)
+
+**公司制度：** 强调责任、卓越、目标创新、客户成功、团队合作；员工基因测序福利、心理健康及家庭计划政策属于公司披露。
+
+**美国招聘补充：** San Diego Senior Scientist（Interpretation Platform）$98,400–147,600/年；招聘要求本科学历+5年、硕士+3年或博士无经验等，说明招聘资格不等于晋升必须等待该年限。
+
+**中国招聘补充：** 中国大陆同职级招聘区间未核实，不能拿美国加州数据折算人民币当作中国报价。
+
+[证据1](https://www.illumina.com/company/about-us/corporate-social-responsibility/our-people.html) · [证据2](https://illumina.wd1.myworkdayjobs.com/en-US/illumina-careers/job/Senior-Scientist--Interpretation-Platform-and-Reporting-Development_43990-JOB-1) · [17席薪酬证据对照](../deep/employees.md)。上述为公开政策/招聘样本，不代表平均晋升时间或员工普遍体验。

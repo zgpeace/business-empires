@@ -78,3 +78,17 @@
 **核查招聘与员工资料：** [美国/公司资料 1](https://lilly.wd115.myworkdayjobs.com/en-US/LLY/job/Principal-Scientist-Sr-Principal-Scientist-Molecular-Biology--Cell-Culture-Upstream-Process-Development_R-96109-1) · [中国招聘/员工资料](https://career.nankai.edu.cn/correcruit/content/id/109448.html)。
 
 [17个新增席位中美薪酬横向阅读](../new-compensation.md)
+
+## 进阶阅读：关键决策与员工制度（2026-12-31）
+
+**背景、选择与代价：** 只做已有药品，还是合作把胰岛素从实验室推向供给？ 和多方合作，1923商品化胰岛素，1982重组人胰岛素Humulin，后探索代谢创新药。 药品可及和供应依赖成本、监管、支付、制造，而非仅技术。
+
+[50家决策故事](../deep/decisions.md#decision-lilly)
+
+**公司制度：** 强调诚信、卓越与尊重，员工可参与资源小组；美国薪酬页提到奖励计划、股票机会、符合条件者5年服务后养老金资格。
+
+**美国招聘补充：** Boston Principal Scientist（R3–R4）公开$123,885–142,467.75/年；奖金依公司与个人绩效。职称R3–R4是招聘真实编号，不意味着全公司统一。
+
+**中国招聘补充：** 2027届校园岗位学校公告显示8000–10000元，周期未明确；2026年12月上海医药代表职位转发显示薪资面议。
+
+[证据1](https://careers.lilly.com/us/en/money) · [证据2](https://careers.lilly.com/us/en/job/R-116922/Principal-Scientist-Translational-Research-Group-R3-R4) · [证据3](https://www.ruyuejian.com/job/24101164-b235-4ce1-91d0-521eb1fc9983) · [17席薪酬证据对照](../deep/employees.md)。上述为公开政策/招聘样本，不代表平均晋升时间或员工普遍体验。

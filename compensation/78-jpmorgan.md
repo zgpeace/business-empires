@@ -37,3 +37,13 @@
 - [工业融资与承销组织证据](https://www.jpmorganchase.com/newsroom/stories/paris-timeline)
 - [Chase零售信用卡与账户证据](https://www.jpmorganchase.com/about/our-history)
 - [企业支付、资金管理与全球交易服务证据](https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/quarterly-earnings/2026/3rd-quarter/corp-q3-2026.pdf)
+
+## 2026-12-31 精选层补充证据
+
+2026公开招聘Benefits Design & Strategy VP负责福利计划评价、健康保险和员工家庭支持，说明银行内部不同技术/职能轨道。
+
+**美国：** 该VP Jersey City年基本工资$114,000–190,000；Chicago $99,750–160,000，同一岗位不同城市差异。职位为福利设计而非投行交易员。
+
+**中国：** 中国岗位、职级和绩效需核查当地法人/业务；不把美国纽约或欧美银行同职称薪水当中国产。
+
+[新增资料1](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210785722) · [17席比较](../history/civilization/deep/employees.md)。

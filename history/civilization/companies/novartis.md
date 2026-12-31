@@ -78,3 +78,17 @@ CML与特定异常蛋白相关，需针对其功能 → 基于研究与临床协
 **核查招聘与员工资料：** [美国/公司资料 1](https://novartis.wd3.myworkdayjobs.com/en-US/Novartis_Careers/job/Cambridge-USA/Research-Scientist-I-II--Flow-Cytometry-Scientist_REQ-10094062-1) · [美国/公司资料 2](https://www.novartis.com/us-en/careers/career-search/job/details/req-10085156-research-scientist-i-or-ii-oligonucleotide-chemistry) · [中国招聘/员工资料](https://career.cuhk.edu.cn/job/view/id/467848)。
 
 [17个新增席位中美薪酬横向阅读](../new-compensation.md)
+
+## 进阶阅读：关键决策与员工制度（2026-12-31）
+
+**背景、选择与代价：** 保留传统化工路线，还是集中创新药与新治疗平台？ 前身合并；2001 Gleevec获批、2017 Kymriah获批，展示小分子与细胞疗法两种路径。 研发失败和个性化制造复杂性，不能把同一技术推广到所有癌症。
+
+[50家决策故事](../deep/decisions.md#decision-novartis)
+
+**公司制度：** 公司提倡求知、赋能等理念，鼓励员工创造性和自主性；官网提供福利手册。
+
+**美国招聘补充：** Senior Scientist I $93,800–174,200/年，绩效现金激励，股票按职级资格。旧样本 Research Scientist I $66,800–124,000、II $81,200–150,800。
+
+**中国招聘补充：** 中国官网发布高级代表/资深产品专员岗位；薪酬未核实可比官方全职区间，勿与美国研发比较。
+
+[证据1](https://www.novartis.com/careers/benefits-rewards) · [证据2](https://www.novartis.com/us-en/careers/career-search/job/details/req-10093539-senior-scientist-i) · [证据3](https://novartis.ru/careers/career-search/job/details/req-10092057-gaojiyiyaodaibiao-zishenchanpinzhuanyuan-zh-cn/printable/pdf#page=1) · [17席薪酬证据对照](../deep/employees.md)。上述为公开政策/招聘样本，不代表平均晋升时间或员工普遍体验。

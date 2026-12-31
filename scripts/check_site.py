@@ -54,6 +54,11 @@ for c in selection:
     for key in ("culture","pay"):
         if c.get(key) and (not args.partial or c["slug"] in data["civilization"]["newCompanies"]):
             check_path(c[key].replace(".md",".html"))
+for t in data["civilization"]["deepTopics"]:
+    check_path(t["path"].replace(".md",".html"))
+    check_path(t["preview"])
+    for src in t["figures"]: check_path(src)
+for c in selection: check_path(c["decision"].replace(".md",".html"))
 for p in data["civilization"]["newProducts"]:
     check_path(p["article"])
     check_path(p["diagram"])

@@ -78,3 +78,17 @@
 **核查招聘与员工资料：** [美国/公司资料 1](https://jobs.merck.com/us/en/job/MERCUSR431026ENUS) · [美国/公司资料 2](https://jobs.merck.com/us/en/compensation-and-benefits) · [中国招聘/员工资料](https://career.hebut.edu.cn/home/correcruit/content/id/47241.html)。
 
 [17个新增席位中美薪酬横向阅读](../new-compensation.md)
+
+## 进阶阅读：关键决策与员工制度（2026-12-31）
+
+**背景、选择与代价：** 仅做治疗，还是投资预防疫苗和肿瘤免疫研究？ 2006 Gardasil获批，2014 Keytruda获初期FDA批准；分别形成预防和治疗路线。 疫苗覆盖率、获批适应证、专利和支付不能混在一起。
+
+[50家决策故事](../deep/decisions.md#decision-merck)
+
+**公司制度：** 公司公开主张公平薪酬、尊重员工及学习成长支持；健康、保险覆盖视具体地区。
+
+**美国招聘补充：** 已有Scientist在体药理 $108,000–170,100/年，年度及长期激励按资格。未核实同职系Senior公开薪水。
+
+**中国招聘补充：** 广州医药代表实习生第三方招聘¥6–8千/月；发布时间年份未能确认，非正式全职或2026保证，勿年化比较。
+
+[证据1](https://jobs.merck.com/us/en/compensation-and-benefits?kui=4_HGNxk9CplmpcEYY8SZww) · [证据2](https://www.jobuy.com/jobs/156641.html) · [17席薪酬证据对照](../deep/employees.md)。上述为公开政策/招聘样本，不代表平均晋升时间或员工普遍体验。

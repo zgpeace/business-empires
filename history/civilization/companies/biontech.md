@@ -78,3 +78,17 @@ mRNA承载短暂的蛋白表达信息；可较快改变候选序列但仍需验�
 **核查招聘与员工资料：** [美国/公司资料 1](https://jobs.biontech.com/job/Gaithersburg-Associate-Scientist%2C-Analytical-Development-MD-MD-20878/1443493633) · [美国/公司资料 2](https://www.biontech.com/us/en/home/careers/US-Careers.html) · [中国招聘/员工资料](https://www.jobstore.com/cn/job/l28866316/associate-director-qa-compliance-release-job)。
 
 [17个新增席位中美薪酬横向阅读](../new-compensation.md)
+
+## 进阶阅读：关键决策与员工制度（2026-12-31）
+
+**背景、选择与代价：** 研究癌症mRNA时，是否将平台转向突发疫情？ 2008医学科学家创办，2019上市；2020与辉瑞合作疫苗，验证平台能较快设计候选产品。 新适应证仍需重新试验；2026一项癌症试验终止说明成功不可复制假定。
+
+[50家决策故事](../deep/decisions.md#decision-biontech)
+
+**公司制度：** 官网列健康、家庭支持、有薪休假及职业发展，依国家本地制度，不全员相同。
+
+**美国招聘补充：** 美国Maryland Senior Scientist I工艺开发 $113,600–181,600/年，第三方Indeed转载的招聘（ID 11410），非公司网页确认；与旧Associate Scientist样本区别说明。
+
+**中国招聘补充：** 上海QA Associate Director第三方估计¥35–55千/月，非正式薪酬或可比职系。
+
+[证据1](https://www.biontech.com/us/en/home/careers/US-Careers.html) · [证据2](https://www.indeed.com/viewjob?jk=6801845a0c1516ac) · [17席薪酬证据对照](../deep/employees.md)。上述为公开政策/招聘样本，不代表平均晋升时间或员工普遍体验。

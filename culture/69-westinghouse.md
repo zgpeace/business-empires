@@ -39,3 +39,13 @@
 - [交流发电与输配电系统证据](https://westinghousenuclear.com/media/alnp2wiy/wec-2022-esg-report.pdf)
 - [Shippingport民用核电（历史工程）证据](https://westinghousenuclear.com/media/alnp2wiy/wec-2022-esg-report.pdf)
 - [AP1000民用核电项目证据](https://info.westinghousenuclear.com/news/westinghouse-celebrates-milestone-achievement-as-ap1000-technology-powers-plant-vogtle-unit-4-into-commercial-operation)
+
+## 2026-12-31 精选层补充证据
+
+当代核电公司而非历史同名集团；公开教育报销、职业发展社群和灵活安排。
+
+**美国：** Ogden Machine Operator $25.54/小时，4上4休、每日11小时，公告平均38.5小时/周、可能轮换夜班；安全防护与危险化学品作业为岗位特性。不是研发年薪。
+
+**中国：** 没有同职系、同当代西屋核电中国公开薪水的可比样本。
+
+[新增资料1](https://westinghousenuclear.com/careers/working-here/culture-inclusion/) · [新增资料2](https://careers.westinghousenuclear.com/job/Ogden-Machine-Operator-UT-84404/1351783500/) · [17席比较](../history/civilization/deep/employees.md)。

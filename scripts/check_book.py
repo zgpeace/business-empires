@@ -348,3 +348,17 @@ for p in curated["newProducts"]:
     file,anchor=p["article"].split("#")
     assert f'<a name="{anchor}"></a>' in (root/file.replace(".html",".md")).read_text()
 print("PASS: 13 researched company chapters and 39 separate product stories with diagrams")
+
+# Deep atlas must cover all fifty selected firms without changing the selection size.
+assert len(curated["deepTopics"]) == 4
+assert {r["slug"] for r in curated["deepCoverage"]} == {c["slug"] for c in selected}
+assert len(curated["deepCoverage"]) == 50
+for t in curated["deepTopics"]:
+    assert (root / t["path"]).is_file()
+    assert f"]({t['path']})" in home
+    for src in [t["preview"], *t["figures"]]:
+        ElementTree.parse(root / src)
+for c in selected:
+    file,anchor=c["decision"].split("#")
+    assert f'<a name="{anchor}"></a>' in (root / file).read_text()
+print("PASS: 4 deep atlases, 50 anchored decision cases and original graphics")

@@ -20,6 +20,12 @@
 
 **竞争对照：** Waters、Agilent、Bruker、SCIEX；比灵敏度、分辨率、重复性和成本。不同产品获批范围、竞争市场、生产规模并不相同，不能仅凭广告决定优劣。
 
+**发展里程碑与关键选择（进阶）：** 2005：Thermo Electron发布新质谱技术；2006合并形成现公司，继续扩展分析仪器；Orbitrap是识别分子的一种平台。
+
+**可量化验收：** 比较质量分辨率、灵敏度、重复性、样品处理时间和总成本。
+
+[时间线、法规或产品实物资料](https://ir.thermofisher.com/investors/news-events/news/news-details/2005/Thermo-Electron-Introduces-Breakthrough-Mass-Spectrometry-Technology-2005-6-6/default.aspx)。
+
 **SMART 检验：** 明确服务对象及使用场景（S）；以可核实的质量、成本、交付、临床或运行结果为指标（M）；查看已验证的工艺与资金能力（A）；衡量是否真的解决问题（R）；在里程碑和披露期重新判断（T）。上述为阅读框架，并非公司披露的目标。
 
 [官方或专业产品资料（含产品介绍/官方展示）](https://ir.thermofisher.com/investors/news-events/news/news-details/2005/Thermo-Electron-Introduces-Breakthrough-Mass-Spectrometry-Technology-2005-6-6/default.aspx)
@@ -40,6 +46,12 @@
 
 **竞争对照：** Roche、Bio-Rad、Qiagen；比检测限、质量控制与用途。不同产品获批范围、竞争市场、生产规模并不相同，不能仅凭广告决定优劣。
 
+**发展里程碑与关键选择（进阶）：** 2014-02-03：完成Life Technologies收购（约136亿美元现金价另承债务），扩展分子生物学产品；PCR研究工具需另作适用验证。
+
+**可量化验收：** 按反应通量、重复性、试剂与设备成本；临床诊断须查批准状态。
+
+[时间线、法规或产品实物资料](https://www.thermofisher.com/in/en/home/about-us/news-gallery/press-releases/2014/thermo-fisher-scientific-completes-acquisition-of-life-technologies-corporation.html)。
+
 **SMART 检验：** 明确服务对象及使用场景（S）；以可核实的质量、成本、交付、临床或运行结果为指标（M）；查看已验证的工艺与资金能力（A）；衡量是否真的解决问题（R）；在里程碑和披露期重新判断（T）。上述为阅读框架，并非公司披露的目标。
 
 [官方或专业产品资料（含产品介绍/官方展示）](https://www.genome.gov/genetics-glossary/Polymerase-Chain-Reaction-PCR)
@@ -59,6 +71,12 @@
 **关键时间点与证据：** 2006宣布合并；2026 Q3财报PPI业务体系提升运营，新业务非一项药品。
 
 **竞争对照：** Danaher、Merck KGaA、其他CDMO和实验室供应商；比质量、供货、服务。不同产品获批范围、竞争市场、生产规模并不相同，不能仅凭广告决定优劣。
+
+**发展里程碑与关键选择（进阶）：** 2006：Thermo Electron与Fisher Scientific合并；2021：PPD交易扩展临床研究服务；2026业绩同时包含多分部业务，非单个耗材。
+
+**可量化验收：** 测量实验室采购交付、合格率、按时完成研究、客户成本；并购价并不证明服务质量。
+
+[时间线、法规或产品实物资料](https://www.sec.gov/Archives/edgar/data/97745/000095015721001239/ex99-1.htm)。
 
 **SMART 检验：** 明确服务对象及使用场景（S）；以可核实的质量、成本、交付、临床或运行结果为指标（M）；查看已验证的工艺与资金能力（A）；衡量是否真的解决问题（R）；在里程碑和披露期重新判断（T）。上述为阅读框架，并非公司披露的目标。
 

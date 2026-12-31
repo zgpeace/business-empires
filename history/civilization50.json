@@ -41,7 +41,8 @@
             "path": "history/civilization/current-business.md#current-60-boulton-watt"
           },
           "culture": "culture/60-boulton-watt.md",
-          "pay": "compensation/60-boulton-watt.md"
+          "pay": "compensation/60-boulton-watt.md",
+          "decision": "history/civilization/deep/decisions.md#decision-60-boulton-watt"
         },
         {
           "slug": "56-standard-oil",
@@ -78,7 +79,8 @@
             "path": "history/civilization/current-business.md#current-56-standard-oil"
           },
           "culture": "culture/56-standard-oil.md",
-          "pay": "compensation/56-standard-oil.md"
+          "pay": "compensation/56-standard-oil.md",
+          "decision": "history/civilization/deep/decisions.md#decision-56-standard-oil"
         },
         {
           "slug": "58-general-electric",
@@ -114,7 +116,8 @@
             "path": "history/civilization/current-business.md#current-58-general-electric"
           },
           "culture": "culture/58-general-electric.md",
-          "pay": "compensation/58-general-electric.md"
+          "pay": "compensation/58-general-electric.md",
+          "decision": "history/civilization/deep/decisions.md#decision-58-general-electric"
         },
         {
           "slug": "69-westinghouse",
@@ -150,7 +153,8 @@
             "note": "财报与产品证据分别标注；不能把合作方收入当成自身收入。",
             "checked": "2026-12-31",
             "path": "history/civilization/current-business.md#current-69-westinghouse"
-          }
+          },
+          "decision": "history/civilization/deep/decisions.md#decision-69-westinghouse"
         },
         {
           "slug": "126-catl",
@@ -186,7 +190,8 @@
             "note": "财报与产品证据分别标注；不能把合作方收入当成自身收入。",
             "checked": "2026-12-31",
             "path": "history/civilization/current-business.md#current-126-catl"
-          }
+          },
+          "decision": "history/civilization/deep/decisions.md#decision-126-catl"
         },
         {
           "slug": "longi",
@@ -222,7 +227,8 @@
             "note": "财报与产品证据分别标注；不能把合作方收入当成自身收入。",
             "checked": "2026-12-31",
             "path": "history/civilization/current-business.md#current-longi"
-          }
+          },
+          "decision": "history/civilization/deep/decisions.md#decision-longi"
         }
       ]
     },
@@ -266,7 +272,8 @@
             "path": "history/civilization/current-business.md#current-80-arkwright"
           },
           "culture": "culture/80-arkwright.md",
-          "pay": "compensation/80-arkwright.md"
+          "pay": "compensation/80-arkwright.md",
+          "decision": "history/civilization/deep/decisions.md#decision-80-arkwright"
         },
         {
           "slug": "64-us-steel",
@@ -309,7 +316,8 @@
             "path": "history/civilization/current-business.md#current-64-us-steel"
           },
           "culture": "culture/64-us-steel.md",
-          "pay": "compensation/64-us-steel.md"
+          "pay": "compensation/64-us-steel.md",
+          "decision": "history/civilization/deep/decisions.md#decision-64-us-steel"
         },
         {
           "slug": "70-basf",
@@ -345,7 +353,8 @@
             "note": "财报与产品证据分别标注；不能把合作方收入当成自身收入。",
             "checked": "2026-12-31",
             "path": "history/civilization/current-business.md#current-70-basf"
-          }
+          },
+          "decision": "history/civilization/deep/decisions.md#decision-70-basf"
         },
         {
           "slug": "82-john-deere",
@@ -388,7 +397,8 @@
             "path": "history/civilization/current-business.md#current-82-john-deere"
           },
           "culture": "culture/82-john-deere.md",
-          "pay": "compensation/82-john-deere.md"
+          "pay": "compensation/82-john-deere.md",
+          "decision": "history/civilization/deep/decisions.md#decision-82-john-deere"
         },
         {
           "slug": "59-ford",
@@ -431,7 +441,8 @@
             "path": "history/civilization/current-business.md#current-59-ford"
           },
           "culture": "culture/59-ford.md",
-          "pay": "compensation/59-ford.md"
+          "pay": "compensation/59-ford.md",
+          "decision": "history/civilization/deep/decisions.md#decision-59-ford"
         },
         {
           "slug": "carrier",
@@ -462,12 +473,13 @@
             "status": "现存企业",
             "business": "暖通空调与热泵、商业制冷、运输制冷及服务（按现集团口径）",
             "products": "AquaEdge冷水机组、暖通控制、运输冷藏设备",
-            "latest": "2026 Q3净销售同比+12%，有机销售+15%；GAAP EPS -3.16美元，调整后0.87美元；自由现金流6.74亿美元。",
+            "latest": "2026 Q3净销售62.63亿美元（同比+12%，有机+15%）；GAAP EPS -3.16美元，调整后0.87美元；自由现金流6.74亿美元。公司称数据中心订单同比约+300%（非收入）。",
             "source": "https://www.sec.gov/Archives/edgar/data/1783180/000178318026000035/a99-q32026earningsexhibit.htm",
             "note": "财报与产品证据分别标注；不能把合作方收入当成自身收入。",
             "checked": "2026-12-31",
             "path": "history/civilization/current-business.md#current-carrier"
-          }
+          },
+          "decision": "history/civilization/deep/decisions.md#decision-carrier"
         },
         {
           "slug": "veolia",
@@ -503,7 +515,8 @@
             "note": "财报与产品证据分别标注；不能把合作方收入当成自身收入。",
             "checked": "2026-12-31",
             "path": "history/civilization/current-business.md#current-veolia"
-          }
+          },
+          "decision": "history/civilization/deep/decisions.md#decision-veolia"
         },
         {
           "slug": "62-siemens",
@@ -546,7 +559,8 @@
             "path": "history/civilization/current-business.md#current-62-siemens"
           },
           "culture": "culture/62-siemens.md",
-          "pay": "compensation/62-siemens.md"
+          "pay": "compensation/62-siemens.md",
+          "decision": "history/civilization/deep/decisions.md#decision-62-siemens"
         },
         {
           "slug": "84-maersk",
@@ -589,7 +603,8 @@
             "path": "history/civilization/current-business.md#current-84-maersk"
           },
           "culture": "culture/84-maersk.md",
-          "pay": "compensation/84-maersk.md"
+          "pay": "compensation/84-maersk.md",
+          "decision": "history/civilization/deep/decisions.md#decision-84-maersk"
         },
         {
           "slug": "73-boeing",
@@ -626,7 +641,8 @@
             "path": "history/civilization/current-business.md#current-73-boeing"
           },
           "culture": "culture/73-boeing.md",
-          "pay": "compensation/73-boeing.md"
+          "pay": "compensation/73-boeing.md",
+          "decision": "history/civilization/deep/decisions.md#decision-73-boeing"
         }
       ]
     },
@@ -678,7 +694,8 @@
             "path": "history/civilization/current-business.md#current-195-hughes"
           },
           "culture": "culture/195-hughes.md",
-          "pay": "compensation/195-hughes.md"
+          "pay": "compensation/195-hughes.md",
+          "decision": "history/civilization/deep/decisions.md#decision-195-hughes"
         },
         {
           "slug": "corning",
@@ -712,7 +729,8 @@
             "note": "",
             "checked": "2026-12-31",
             "path": "history/civilization/current-business.md#current-corning"
-          }
+          },
+          "decision": "history/civilization/deep/decisions.md#decision-corning"
         },
         {
           "slug": "trumpf",
@@ -746,7 +764,8 @@
             "note": "",
             "checked": "2026-12-31",
             "path": "history/civilization/current-business.md#current-trumpf"
-          }
+          },
+          "decision": "history/civilization/deep/decisions.md#decision-trumpf"
         },
         {
           "slug": "92-asml",
@@ -782,7 +801,8 @@
             "path": "history/civilization/current-business.md#current-92-asml"
           },
           "culture": "culture/92-asml.md",
-          "pay": "compensation/92-asml.md"
+          "pay": "compensation/92-asml.md",
+          "decision": "history/civilization/deep/decisions.md#decision-92-asml"
         }
       ]
     },
@@ -827,7 +847,8 @@
             "path": "history/civilization/current-business.md#current-57-bell-system"
           },
           "culture": "culture/57-bell-system.md",
-          "pay": "compensation/57-bell-system.md"
+          "pay": "compensation/57-bell-system.md",
+          "decision": "history/civilization/deep/decisions.md#decision-57-bell-system"
         },
         {
           "slug": "95-texas-instruments",
@@ -864,7 +885,8 @@
             "path": "history/civilization/current-business.md#current-95-texas-instruments"
           },
           "culture": "culture/95-texas-instruments.md",
-          "pay": "compensation/95-texas-instruments.md"
+          "pay": "compensation/95-texas-instruments.md",
+          "decision": "history/civilization/deep/decisions.md#decision-95-texas-instruments"
         },
         {
           "slug": "96-fairchild",
@@ -907,7 +929,8 @@
             "path": "history/civilization/current-business.md#current-96-fairchild"
           },
           "culture": "culture/96-fairchild.md",
-          "pay": "compensation/96-fairchild.md"
+          "pay": "compensation/96-fairchild.md",
+          "decision": "history/civilization/deep/decisions.md#decision-96-fairchild"
         },
         {
           "slug": "66-ibm",
@@ -950,7 +973,8 @@
             "path": "history/civilization/current-business.md#current-66-ibm"
           },
           "culture": "culture/66-ibm.md",
-          "pay": "compensation/66-ibm.md"
+          "pay": "compensation/66-ibm.md",
+          "decision": "history/civilization/deep/decisions.md#decision-66-ibm"
         },
         {
           "slug": "08-intel",
@@ -993,7 +1017,8 @@
             "path": "history/civilization/current-business.md#current-08-intel"
           },
           "culture": "culture/08-intel.md",
-          "pay": "compensation/08-intel.md"
+          "pay": "compensation/08-intel.md",
+          "decision": "history/civilization/deep/decisions.md#decision-08-intel"
         },
         {
           "slug": "102-arm",
@@ -1029,7 +1054,8 @@
             "path": "history/civilization/current-business.md#current-102-arm"
           },
           "culture": "culture/102-arm.md",
-          "pay": "compensation/102-arm.md"
+          "pay": "compensation/102-arm.md",
+          "decision": "history/civilization/deep/decisions.md#decision-102-arm"
         },
         {
           "slug": "93-tsmc",
@@ -1065,7 +1091,8 @@
             "path": "history/civilization/current-business.md#current-93-tsmc"
           },
           "culture": "culture/93-tsmc.md",
-          "pay": "compensation/93-tsmc.md"
+          "pay": "compensation/93-tsmc.md",
+          "decision": "history/civilization/deep/decisions.md#decision-93-tsmc"
         },
         {
           "slug": "94-samsung",
@@ -1101,7 +1128,8 @@
             "path": "history/civilization/current-business.md#current-94-samsung"
           },
           "culture": "culture/94-samsung.md",
-          "pay": "compensation/94-samsung.md"
+          "pay": "compensation/94-samsung.md",
+          "decision": "history/civilization/deep/decisions.md#decision-94-samsung"
         },
         {
           "slug": "03-apple",
@@ -1145,7 +1173,8 @@
             "path": "history/civilization/current-business.md#current-03-apple"
           },
           "culture": "culture/03-apple.md",
-          "pay": "compensation/03-apple.md"
+          "pay": "compensation/03-apple.md",
+          "decision": "history/civilization/deep/decisions.md#decision-03-apple"
         },
         {
           "slug": "10-microsoft",
@@ -1188,7 +1217,8 @@
             "path": "history/civilization/current-business.md#current-10-microsoft"
           },
           "culture": "culture/10-microsoft.md",
-          "pay": "compensation/10-microsoft.md"
+          "pay": "compensation/10-microsoft.md",
+          "decision": "history/civilization/deep/decisions.md#decision-10-microsoft"
         }
       ]
     },
@@ -1232,7 +1262,8 @@
             "path": "history/civilization/current-business.md#current-115-cisco"
           },
           "culture": "culture/115-cisco.md",
-          "pay": "compensation/115-cisco.md"
+          "pay": "compensation/115-cisco.md",
+          "decision": "history/civilization/deep/decisions.md#decision-115-cisco"
         },
         {
           "slug": "113-huawei",
@@ -1268,7 +1299,8 @@
             "path": "history/civilization/current-business.md#current-113-huawei"
           },
           "culture": "culture/113-huawei.md",
-          "pay": "compensation/113-huawei.md"
+          "pay": "compensation/113-huawei.md",
+          "decision": "history/civilization/deep/decisions.md#decision-113-huawei"
         },
         {
           "slug": "02-google",
@@ -1311,7 +1343,8 @@
             "path": "history/civilization/current-business.md#current-02-google"
           },
           "culture": "culture/02-google.md",
-          "pay": "compensation/02-google.md"
+          "pay": "compensation/02-google.md",
+          "decision": "history/civilization/deep/decisions.md#decision-02-google"
         },
         {
           "slug": "01-amazon",
@@ -1354,7 +1387,8 @@
             "path": "history/civilization/current-business.md#current-01-amazon"
           },
           "culture": "culture/01-amazon.md",
-          "pay": "compensation/01-amazon.md"
+          "pay": "compensation/01-amazon.md",
+          "decision": "history/civilization/deep/decisions.md#decision-01-amazon"
         },
         {
           "slug": "05-tencent",
@@ -1391,7 +1425,8 @@
             "path": "history/civilization/current-business.md#current-05-tencent"
           },
           "culture": "culture/05-tencent.md",
-          "pay": "compensation/05-tencent.md"
+          "pay": "compensation/05-tencent.md",
+          "decision": "history/civilization/deep/decisions.md#decision-05-tencent"
         },
         {
           "slug": "137-visa",
@@ -1427,7 +1462,8 @@
             "path": "history/civilization/current-business.md#current-137-visa"
           },
           "culture": "culture/137-visa.md",
-          "pay": "compensation/137-visa.md"
+          "pay": "compensation/137-visa.md",
+          "decision": "history/civilization/deep/decisions.md#decision-137-visa"
         },
         {
           "slug": "78-jpmorgan",
@@ -1463,7 +1499,8 @@
             "note": "财报与产品证据分别标注；不能把合作方收入当成自身收入。",
             "checked": "2026-12-31",
             "path": "history/civilization/current-business.md#current-78-jpmorgan"
-          }
+          },
+          "decision": "history/civilization/deep/decisions.md#decision-78-jpmorgan"
         }
       ]
     },
@@ -1514,7 +1551,8 @@
             "path": "history/civilization/current-business.md#current-51-nvidia"
           },
           "culture": "culture/51-nvidia.md",
-          "pay": "compensation/51-nvidia.md"
+          "pay": "compensation/51-nvidia.md",
+          "decision": "history/civilization/deep/decisions.md#decision-51-nvidia"
         },
         {
           "slug": "52-openai",
@@ -1557,7 +1595,8 @@
             "path": "history/civilization/current-business.md#current-52-openai"
           },
           "culture": "culture/52-openai.md",
-          "pay": "compensation/52-openai.md"
+          "pay": "compensation/52-openai.md",
+          "decision": "history/civilization/deep/decisions.md#decision-52-openai"
         },
         {
           "slug": "43-spacex",
@@ -1593,7 +1632,8 @@
             "path": "history/civilization/current-business.md#current-43-spacex"
           },
           "culture": "culture/43-spacex.md",
-          "pay": "compensation/43-spacex.md"
+          "pay": "compensation/43-spacex.md",
+          "decision": "history/civilization/deep/decisions.md#decision-43-spacex"
         }
       ]
     },
@@ -1634,10 +1674,11 @@
             "products": "青霉素历史、Comirnaty、Eliquis、Ibrance等",
             "latest": "2026 Q3营收166亿美元；新上市及收购产品贡献38亿美元，按运营口径增长32%。",
             "source": "https://www.pfizer.com/news/articles/pfizer_s_third_quarter_results_reflect_confidence_and_momentum",
-            "note": "财报与产品证据分别标注；不能把合作方收入当成自身收入。",
+            "note": "2026-12-15公司更新2027年营收指引580–610亿美元、2026年全年620–640亿美元；均为管理层预测而非已实现数据。",
             "checked": "2026-12-31",
             "path": "history/civilization/current-business.md#current-pfizer"
-          }
+          },
+          "decision": "history/civilization/deep/decisions.md#decision-pfizer"
         },
         {
           "slug": "merck",
@@ -1673,7 +1714,8 @@
             "note": "财报与产品证据分别标注；不能把合作方收入当成自身收入。",
             "checked": "2026-12-31",
             "path": "history/civilization/current-business.md#current-merck"
-          }
+          },
+          "decision": "history/civilization/deep/decisions.md#decision-merck"
         },
         {
           "slug": "roche",
@@ -1709,7 +1751,8 @@
             "note": "财报与产品证据分别标注；不能把合作方收入当成自身收入。",
             "checked": "2026-12-31",
             "path": "history/civilization/current-business.md#current-roche"
-          }
+          },
+          "decision": "history/civilization/deep/decisions.md#decision-roche"
         },
         {
           "slug": "novartis",
@@ -1745,7 +1788,8 @@
             "note": "财报与产品证据分别标注；不能把合作方收入当成自身收入。",
             "checked": "2026-12-31",
             "path": "history/civilization/current-business.md#current-novartis"
-          }
+          },
+          "decision": "history/civilization/deep/decisions.md#decision-novartis"
         },
         {
           "slug": "lilly",
@@ -1781,7 +1825,8 @@
             "note": "财报与产品证据分别标注；不能把合作方收入当成自身收入。",
             "checked": "2026-12-31",
             "path": "history/civilization/current-business.md#current-lilly"
-          }
+          },
+          "decision": "history/civilization/deep/decisions.md#decision-lilly"
         },
         {
           "slug": "illumina",
@@ -1817,7 +1862,8 @@
             "note": "财报与产品证据分别标注；不能把合作方收入当成自身收入。",
             "checked": "2026-12-31",
             "path": "history/civilization/current-business.md#current-illumina"
-          }
+          },
+          "decision": "history/civilization/deep/decisions.md#decision-illumina"
         },
         {
           "slug": "crispr",
@@ -1853,7 +1899,8 @@
             "note": "财报与产品证据分别标注；不能把合作方收入当成自身收入。",
             "checked": "2026-12-31",
             "path": "history/civilization/current-business.md#current-crispr"
-          }
+          },
+          "decision": "history/civilization/deep/decisions.md#decision-crispr"
         },
         {
           "slug": "biontech",
@@ -1889,7 +1936,8 @@
             "note": "财报与产品证据分别标注；不能把合作方收入当成自身收入。",
             "checked": "2026-12-31",
             "path": "history/civilization/current-business.md#current-biontech"
-          }
+          },
+          "decision": "history/civilization/deep/decisions.md#decision-biontech"
         },
         {
           "slug": "medtronic",
@@ -1925,7 +1973,8 @@
             "note": "财报与产品证据分别标注；不能把合作方收入当成自身收入。",
             "checked": "2026-12-31",
             "path": "history/civilization/current-business.md#current-medtronic"
-          }
+          },
+          "decision": "history/civilization/deep/decisions.md#decision-medtronic"
         },
         {
           "slug": "thermofisher",
@@ -1961,7 +2010,8 @@
             "note": "财报与产品证据分别标注；不能把合作方收入当成自身收入。",
             "checked": "2026-12-31",
             "path": "history/civilization/current-business.md#current-thermofisher"
-          }
+          },
+          "decision": "history/civilization/deep/decisions.md#decision-thermofisher"
         }
       ]
     }
@@ -2581,5 +2631,311 @@
     "carrier",
     "veolia",
     "longi"
+  ],
+  "deepTopics": [
+    {
+      "id": "technology",
+      "title": "技术进化图",
+      "question": "从青霉素到基因编辑、从晶体管到 AI",
+      "short": "三条技术接力线：工业能源、生命健康、数字计算。",
+      "path": "history/civilization/deep/technology.md",
+      "diagram": "history/civilization/deep/tech-digital.svg",
+      "figures": [
+        "history/civilization/deep/tech-bio.svg",
+        "history/civilization/deep/tech-digital.svg",
+        "history/civilization/deep/tech-material.svg"
+      ],
+      "preview": "history/civilization/deep/preview-technology.svg"
+    },
+    {
+      "id": "industry",
+      "title": "产业链全景图",
+      "question": "一颗芯片、一种药、一顿早餐背后的企业网络",
+      "short": "3条产业链，区分能力依赖和已确认合作。",
+      "path": "history/civilization/deep/industry.md",
+      "diagram": "history/civilization/deep/chain-ai.svg",
+      "figures": [
+        "history/civilization/deep/chain-ai.svg",
+        "history/civilization/deep/chain-medicine.svg",
+        "history/civilization/deep/chain-real.svg"
+      ],
+      "preview": "history/civilization/deep/preview-industry.svg"
+    },
+    {
+      "id": "decisions",
+      "title": "商业决策故事",
+      "question": "50家企业面对关键历史选择时做了什么？",
+      "short": "50个决策案例，复盘选择、代价、失败及 SMART 验证。",
+      "path": "history/civilization/deep/decisions.md",
+      "diagram": "history/civilization/deep/decision-framework.svg",
+      "figures": [
+        "history/civilization/deep/decision-framework.svg"
+      ],
+      "preview": "history/civilization/deep/preview-decisions.svg"
+    },
+    {
+      "id": "impact",
+      "title": "历史影响力图",
+      "question": "从起床到睡觉，企业如何改变生活？",
+      "short": "七类日常情境覆盖50家，连接社会价值与限制。",
+      "path": "history/civilization/deep/impact.md",
+      "diagram": "history/civilization/deep/impact-map.svg",
+      "figures": [
+        "history/civilization/deep/impact-map.svg"
+      ],
+      "preview": "history/civilization/deep/preview-impact.svg"
+    }
+  ],
+  "deepCoverage": [
+    {
+      "slug": "60-boulton-watt",
+      "decision": "history/civilization/deep/decisions.md#decision-60-boulton-watt",
+      "impact": "工厂不必紧挨水力资源，机械动力可以按需部署。"
+    },
+    {
+      "slug": "56-standard-oil",
+      "decision": "history/civilization/deep/decisions.md#decision-56-standard-oil",
+      "impact": "燃料供应走向标准化，但消费者也需要公平竞争。"
+    },
+    {
+      "slug": "58-general-electric",
+      "decision": "history/civilization/deep/decisions.md#decision-58-general-electric",
+      "impact": "灯、家电和工业设备可使用网络化电力。"
+    },
+    {
+      "slug": "69-westinghouse",
+      "decision": "history/civilization/deep/decisions.md#decision-69-westinghouse",
+      "impact": "远距离供电让城市与工厂获得更稳定的用能选择。"
+    },
+    {
+      "slug": "126-catl",
+      "decision": "history/civilization/deep/decisions.md#decision-126-catl",
+      "impact": "电动车、家庭及电网储能需要可批量供应的电池。"
+    },
+    {
+      "slug": "longi",
+      "decision": "history/civilization/deep/decisions.md#decision-longi",
+      "impact": "屋顶可以发电，电力系统需配合逆变、储能与电网。"
+    },
+    {
+      "slug": "80-arkwright",
+      "decision": "history/civilization/deep/decisions.md#decision-80-arkwright",
+      "impact": "大量衣物的制造成本下降，工时和劳动权益成为社会问题。"
+    },
+    {
+      "slug": "64-us-steel",
+      "decision": "history/civilization/deep/decisions.md#decision-64-us-steel",
+      "impact": "桥梁、铁路、住房和机械使用工业钢材。"
+    },
+    {
+      "slug": "70-basf",
+      "decision": "history/civilization/deep/decisions.md#decision-70-basf",
+      "impact": "化肥帮助提高农业产出；塑料与化学品进入日常，但环境成本也需要治理。"
+    },
+    {
+      "slug": "82-john-deere",
+      "decision": "history/civilization/deep/decisions.md#decision-82-john-deere",
+      "impact": "农田作业机械化使每位农民可管理更多土地。"
+    },
+    {
+      "slug": "59-ford",
+      "decision": "history/civilization/deep/decisions.md#decision-59-ford",
+      "impact": "汽车从奢侈品逐步进入普通家庭。"
+    },
+    {
+      "slug": "carrier",
+      "decision": "history/civilization/deep/decisions.md#decision-carrier",
+      "impact": "医院、超市、数据中心等需要温湿度稳定。"
+    },
+    {
+      "slug": "veolia",
+      "decision": "history/civilization/deep/decisions.md#decision-veolia",
+      "impact": "打开水龙头和使用污水管网依赖持续运行的公共服务。"
+    },
+    {
+      "slug": "62-siemens",
+      "decision": "history/civilization/deep/decisions.md#decision-62-siemens",
+      "impact": "工厂、地铁和电网能在控制系统协调下运行。"
+    },
+    {
+      "slug": "84-maersk",
+      "decision": "history/civilization/deep/decisions.md#decision-84-maersk",
+      "impact": "海外商品能以更标准的箱式运输抵达商店。"
+    },
+    {
+      "slug": "73-boeing",
+      "decision": "history/civilization/deep/decisions.md#decision-73-boeing",
+      "impact": "跨洲旅行由更小众的活动走向大众运输。"
+    },
+    {
+      "slug": "195-hughes",
+      "decision": "history/civilization/deep/decisions.md#decision-195-hughes",
+      "impact": "从扫码、医疗到精密测量，受益于可控制的光。"
+    },
+    {
+      "slug": "corning",
+      "decision": "history/civilization/deep/decisions.md#decision-corning",
+      "impact": "远距离高速互联网连接依赖光学通信。"
+    },
+    {
+      "slug": "trumpf",
+      "decision": "history/civilization/deep/decisions.md#decision-trumpf",
+      "impact": "精密金属切割及先进光刻需要受控激光。"
+    },
+    {
+      "slug": "92-asml",
+      "decision": "history/civilization/deep/decisions.md#decision-92-asml",
+      "impact": "更多晶体管可放入先进芯片，性能和能效随设计制造共同提高。"
+    },
+    {
+      "slug": "57-bell-system",
+      "decision": "history/civilization/deep/decisions.md#decision-57-bell-system",
+      "impact": "电子开关缩小，成为电话和电脑的基础元件。"
+    },
+    {
+      "slug": "95-texas-instruments",
+      "decision": "history/civilization/deep/decisions.md#decision-95-texas-instruments",
+      "impact": "计算器、传感器与工业电子设备体积更小。"
+    },
+    {
+      "slug": "96-fairchild",
+      "decision": "history/civilization/deep/decisions.md#decision-96-fairchild",
+      "impact": "芯片量产把科学原型变成日常零件。"
+    },
+    {
+      "slug": "66-ibm",
+      "decision": "history/civilization/deep/decisions.md#decision-66-ibm",
+      "impact": "银行、企业能复用软件和数据系统。"
+    },
+    {
+      "slug": "08-intel",
+      "decision": "history/civilization/deep/decisions.md#decision-08-intel",
+      "impact": "个人电脑的CPU变成可批量购买的零件。"
+    },
+    {
+      "slug": "102-arm",
+      "decision": "history/civilization/deep/decisions.md#decision-102-arm",
+      "impact": "手机可在有限电池下长时间运行。"
+    },
+    {
+      "slug": "93-tsmc",
+      "decision": "history/civilization/deep/decisions.md#decision-93-tsmc",
+      "impact": "手机、汽车和AI设备得以采用更多不同设计的芯片。"
+    },
+    {
+      "slug": "94-samsung",
+      "decision": "history/civilization/deep/decisions.md#decision-94-samsung",
+      "impact": "手机、电脑和服务器需要存储及显示元件。"
+    },
+    {
+      "slug": "03-apple",
+      "decision": "history/civilization/deep/decisions.md#decision-03-apple",
+      "impact": "普通人拍照、通信、导航和使用应用。"
+    },
+    {
+      "slug": "10-microsoft",
+      "decision": "history/civilization/deep/decisions.md#decision-10-microsoft",
+      "impact": "普通人使用通用文档、表格和软件。"
+    },
+    {
+      "slug": "115-cisco",
+      "decision": "history/civilization/deep/decisions.md#decision-115-cisco",
+      "impact": "办公室、学校和家庭连接互联网。"
+    },
+    {
+      "slug": "113-huawei",
+      "decision": "history/civilization/deep/decisions.md#decision-113-huawei",
+      "impact": "基站和网络设备让移动通信覆盖更多场景。"
+    },
+    {
+      "slug": "02-google",
+      "decision": "history/civilization/deep/decisions.md#decision-02-google",
+      "impact": "搜索知识、翻译、地图和AI辅助学习。"
+    },
+    {
+      "slug": "01-amazon",
+      "decision": "history/civilization/deep/decisions.md#decision-01-amazon",
+      "impact": "个人与小公司不必先买机房就能发布应用。"
+    },
+    {
+      "slug": "05-tencent",
+      "decision": "history/civilization/deep/decisions.md#decision-05-tencent",
+      "impact": "远程沟通、付款、娱乐和访问服务。"
+    },
+    {
+      "slug": "137-visa",
+      "decision": "history/civilization/deep/decisions.md#decision-137-visa",
+      "impact": "跨银行消费可用标准化支付网络。"
+    },
+    {
+      "slug": "78-jpmorgan",
+      "decision": "history/civilization/deep/decisions.md#decision-78-jpmorgan",
+      "impact": "个人存款、企业融资、工资发放与支付系统。"
+    },
+    {
+      "slug": "51-nvidia",
+      "decision": "history/civilization/deep/decisions.md#decision-51-nvidia",
+      "impact": "训练AI、图形渲染及科学模拟得到加速。"
+    },
+    {
+      "slug": "52-openai",
+      "decision": "history/civilization/deep/decisions.md#decision-52-openai",
+      "impact": "普通人能用自然语言请求知识与软件辅助。"
+    },
+    {
+      "slug": "43-spacex",
+      "decision": "history/civilization/deep/decisions.md#decision-43-spacex",
+      "impact": "商业发射及卫星连接获得新的供应方案。"
+    },
+    {
+      "slug": "pfizer",
+      "decision": "history/civilization/deep/decisions.md#decision-pfizer",
+      "impact": "细菌感染的治疗选择增加，需合理使用抗生素。"
+    },
+    {
+      "slug": "merck",
+      "decision": "history/civilization/deep/decisions.md#decision-merck",
+      "impact": "疾病预防及部分肿瘤的治疗选择扩展。"
+    },
+    {
+      "slug": "roche",
+      "decision": "history/civilization/deep/decisions.md#decision-roche",
+      "impact": "部分患者可依检测结果选择匹配疗法。"
+    },
+    {
+      "slug": "novartis",
+      "decision": "history/civilization/deep/decisions.md#decision-novartis",
+      "impact": "部分难治疾病获得更有针对性的治疗选择。"
+    },
+    {
+      "slug": "lilly",
+      "decision": "history/civilization/deep/decisions.md#decision-lilly",
+      "impact": "糖尿病的长期管理选择增多。"
+    },
+    {
+      "slug": "illumina",
+      "decision": "history/civilization/deep/decisions.md#decision-illumina",
+      "impact": "大规模基因组研究更可行。"
+    },
+    {
+      "slug": "crispr",
+      "decision": "history/civilization/deep/decisions.md#decision-crispr",
+      "impact": "特定遗传疾病出现新的基因编辑治疗选择。"
+    },
+    {
+      "slug": "biontech",
+      "decision": "history/civilization/deep/decisions.md#decision-biontech",
+      "impact": "疫苗平台拓展，个体化癌症疗法仍需证据。"
+    },
+    {
+      "slug": "medtronic",
+      "decision": "history/civilization/deep/decisions.md#decision-medtronic",
+      "impact": "医疗器械帮助特定患者监测或支持身体功能。"
+    },
+    {
+      "slug": "thermofisher",
+      "decision": "history/civilization/deep/decisions.md#decision-thermofisher",
+      "impact": "实验室可获得标准化工具、试剂和研究服务。"
+    }
   ]
 }
