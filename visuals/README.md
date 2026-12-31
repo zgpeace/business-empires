@@ -1,14 +1,14 @@
 # 图解阅读室：先看图，再读企业故事
 
-[全书目录](../README.md) · [公司图鉴](../companies/README.md) · [452项产品故事](../products/README.md) · [全景路线图](../atlas/README.md)
+[全书目录](../README.md) · [公司图鉴](../companies/README.md) · [492项产品故事](../products/README.md) · [全景路线图](../atlas/README.md)
 
-**从案例提炼方法：** [六种商业思维模型、91家公司对应表和SMART工作表](../frameworks/README.md)，以真实案例检验适用条件及反例。
+**从案例提炼方法：** [六种商业思维模型、103家公司对应表和SMART工作表](../frameworks/README.md)，以真实案例检验适用条件及反例。
 
 **跨企业对照：** [5篇专题、19张图解与真实数据](../comparisons/README.md)，对比云计算、AI、芯片、零售及成败路径。
 
 这里不是另一份企业数据清单。选择一张图，从一笔订单、一件产品或一个关键取舍看进一家企业。图中**机制示意**与**历史实测数据**、**算术假设**分开标注；箭头要结合标题理解，相关不是因果证明。完整来源和企业档案在原章。
 
-**继续深入产品：** [202张产品决策图与10张计算专题图](../product-visuals/README.md)，将企业级机制深入到逐个产品的取舍、成长、资金流与竞争。
+**继续深入产品：** [242张产品决策图与10张计算专题图](../product-visuals/README.md)，将企业级机制深入到逐个产品的取舍、成长、资金流与竞争。
 
 ## 先从三个生活场景开始
 
@@ -30,7 +30,7 @@
 
 [对象储存 S3](../products/01-amazon.md#p05) · [计算实例 EC2](../products/01-amazon.md#p06) · [事件函数 Lambda](../products/01-amazon.md#p08)
 
-## 91 家公司：按问题而不是术语阅读
+## 103 家公司：按问题而不是术语阅读
 
 | 公司 | 图解关键问题 | 图解 | 原章 |
 | --- | --- | --- | --- |
@@ -125,6 +125,18 @@
 | 欧莱雅（L’Oréal） | 为什么同样是美妆产品，需要多个价位和品牌？ | [成长路径](89-loreal.svg) | [故事](../cases/89-loreal.md#图解开场) |
 | 日立制作所（Hitachi） | 为什么制造业公司后来会把工业设备和数据连接起来？ | [成长路径](90-hitachi.svg) | [故事](../cases/90-hitachi.md#图解开场) |
 | 松下控股（Panasonic） | 从一个插头到一座新能源汽车电池工厂，能力如何迁移？ | [成长路径](91-panasonic.svg) | [故事](../cases/91-panasonic.md#图解开场) |
+| 阿斯麦（ASML） | 一台机器为何需要整个产业链共同研发？ | [成长路径](92-asml.svg) | [故事](../cases/92-asml.md#图解开场) |
+| 台积电（TSMC） | 没有自有消费芯片，怎样成为众多芯片设计商的工厂？ | [成长路径](93-tsmc.svg) | [故事](../cases/93-tsmc.md#图解开场) |
+| 三星电子（Samsung Electronics） | 为什么做电视的公司后来会同时造手机、存储芯片和晶圆？ | [成长路径](94-samsung.svg) | [故事](../cases/94-samsung.md#图解开场) |
+| 德州仪器（Texas Instruments） | 为什么不追逐最小制程，也能在电子产业长期赚钱？ | [成长路径](95-texas-instruments.svg) | [故事](../cases/95-texas-instruments.md#图解开场) |
+| 仙童半导体（Fairchild Semiconductor） | 为什么一个后来被收购的公司却成为硅谷创业谱系的起点？ | [成长路径](96-fairchild.svg) | [故事](../cases/96-fairchild.md#图解开场) |
+| 惠普（HP原公司及HP Inc.） | 为什么卖电子仪器的创业公司后来让办公室拥有电脑和打印机？ | [成长路径](97-hp.svg) | [故事](../cases/97-hp.md#图解开场) |
+| 施乐（Xerox） | 为什么发明未来办公室的公司却没有掌控个人计算机时代？ | [成长路径](98-xerox.svg) | [故事](../cases/98-xerox.md#图解开场) |
+| 佳能（Canon） | 一台相机的光学能力怎样变成多个工业市场的进入券？ | [成长路径](99-canon.svg) | [故事](../cases/99-canon.md#图解开场) |
+| 东芝（Toshiba） | 为什么一家公司创造了笔记本和闪存的先驱产品，后来却不得不重组？ | [成长路径](100-toshiba.svg) | [故事](../cases/100-toshiba.md#图解开场) |
+| 博世（Robert Bosch） | 为什么一家没有自有整车品牌的零部件公司能深度参与汽车产业？ | [成长路径](101-bosch.svg) | [故事](../cases/101-bosch.md#图解开场) |
+| Arm（安谋架构授权） | 不直接制造芯片，为什么能收取许多芯片设计的授权费用？ | [成长路径](102-arm.svg) | [故事](../cases/102-arm.md#图解开场) |
+| 高通（Qualcomm） | 为什么一家公司能向手机产业同时销售芯片和授予技术许可？ | [成长路径](103-qualcomm.svg) | [故事](../cases/103-qualcomm.md#图解开场) |
 
 ## 算一算：十个最值得用数字画出来的问题
 
@@ -175,3 +187,9 @@
 [Cromford历史劳动排班](arkwright-schedule.svg) · [证据](../compensation/80-arkwright.md)
 
 [Rolls-Royce同职位地区报价](rolls-royce-location-pay.svg) · [证据](../compensation/85-rolls-royce.md)
+
+### 第四批产业链与薪酬专题图
+
+[半导体产业分工](semiconductor-value-chain.svg) · [历史目录](../history/README.md)
+
+[高通中美软件工程师薪酬分项](qualcomm-us-cn-grade-pay.svg) · [证据](../compensation/103-qualcomm.md)

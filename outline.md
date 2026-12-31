@@ -2,7 +2,7 @@
 
 [图解阅读室](visuals/README.md) · [重量级产品图解](product-visuals/README.md) · 每篇先读图解开场，再读案例故事；公司档案、产品成长史及员工专题后置保留。
 
-**从案例提炼方法：** [六种商业思维模型、91家公司对应表和SMART工作表](frameworks/README.md)，以真实案例检验适用条件及反例。
+**从案例提炼方法：** [六种商业思维模型、103家公司对应表和SMART工作表](frameworks/README.md)，以真实案例检验适用条件及反例。
 
 **跨企业对照：** [5篇专题、19张图解与真实数据](comparisons/README.md)，对比云计算、AI、芯片、零售及成败路径。
 
@@ -164,3 +164,20 @@
 | [欧莱雅（L’Oréal）](cases/89-loreal.md) | 为什么同样是美妆产品，需要多个价位和品牌？ | 多价位消费与高端美妆、专业渠道并行的集团 |
 | [日立制作所（Hitachi）](cases/90-hitachi.md) | 为什么制造业公司后来会把工业设备和数据连接起来？ | 日本工业电气与现代数字基础设施代表；日立能源、日立轨道等子公司具有独立经营口径 |
 | [松下控股（Panasonic）](cases/91-panasonic.md) | 从一个插头到一座新能源汽车电池工厂，能力如何迁移？ | 日本消费电子和现代工业解决方案代表；2022后控股架构下各经营公司有独立职责 |
+
+## 工业革命以来的产业帝国 · 第四批
+
+| 案例 | 问题 | 核心能力 |
+| --- | --- | --- |
+| [阿斯麦（ASML）](cases/92-asml.md) | 一台机器为何需要整个产业链共同研发？ | 光刻设备与服务供应商，先进EUV商业供货的重要参与者 |
+| [台积电（TSMC）](cases/93-tsmc.md) | 没有自有消费芯片，怎样成为众多芯片设计商的工厂？ | 专业晶圆代工模式的开创者；制造、工艺和封装服务而非客户芯片品牌 |
+| [三星电子（Samsung Electronics）](cases/94-samsung.md) | 为什么做电视的公司后来会同时造手机、存储芯片和晶圆？ | 以1969年成立的Samsung Electronics为主体，不将1938年三星集团成立日或其他关联公司业绩混用 |
+| [德州仪器（Texas Instruments）](cases/95-texas-instruments.md) | 为什么不追逐最小制程，也能在电子产业长期赚钱？ | 1930年Geophysical Service Inc为历史起点，1951年转为Texas Instruments |
+| [仙童半导体（Fairchild Semiconductor）](cases/96-fairchild.md) | 为什么一个后来被收购的公司却成为硅谷创业谱系的起点？ | 1957年创办的原仙童半导体；2016年由onsemi收购，非现在独立上市集团 |
+| [惠普（HP原公司及HP Inc.）](cases/97-hp.md) | 为什么卖电子仪器的创业公司后来让办公室拥有电脑和打印机？ | 1939年原Hewlett-Packard起点；2015年分拆后本章当前主体明确为HP Inc.，HPE与Keysight不混同 |
+| [施乐（Xerox）](cases/98-xerox.md) | 为什么发明未来办公室的公司却没有掌控个人计算机时代？ | 1906 Haloid为历史前身，现为Xerox Holdings，PARC与Lexmark主体演变另列 |
+| [佳能（Canon）](cases/99-canon.md) | 一台相机的光学能力怎样变成多个工业市场的进入券？ | 1937年Precision Optical Industry公司正式成立；1933实验室为前史 |
+| [东芝（Toshiba）](cases/100-toshiba.md) | 为什么一家公司创造了笔记本和闪存的先驱产品，后来却不得不重组？ | 1875田中制造所前身为历史起点，1939两企业合并形成东京芝浦电气；2023退市 |
+| [博世（Robert Bosch）](cases/101-bosch.md) | 为什么一家没有自有整车品牌的零部件公司能深度参与汽车产业？ | 1886年精密机械及电气工程工场起点，现Bosch Group |
+| [Arm（安谋架构授权）](cases/102-arm.md) | 不直接制造芯片，为什么能收取许多芯片设计的授权费用？ | 1990 Advanced RISC Machines合资创立，Acorn ARM设计为前史；Arm Holdings与Arm China法律实体区分 |
+| [高通（Qualcomm）](cases/103-qualcomm.md) | 为什么一家公司能向手机产业同时销售芯片和授予技术许可？ | 1985年创办，Qualcomm Incorporated含QCT芯片和QTL技术授权等不同业务 |

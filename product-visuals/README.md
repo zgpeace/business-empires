@@ -1,12 +1,12 @@
 # 产品图解阅读室｜从普通人的问题看产品如何长大
 
-[首页](../README.md) · [全部452项产品故事](../products/README.md) · [91家公司机制图](../visuals/README.md)
+[首页](../README.md) · [全部492项产品故事](../products/README.md) · [103家公司机制图](../visuals/README.md)
 
-**从案例提炼方法：** [六种商业思维模型、91家公司对应表和SMART工作表](../frameworks/README.md)，以真实案例检验适用条件及反例。
+**从案例提炼方法：** [六种商业思维模型、103家公司对应表和SMART工作表](../frameworks/README.md)，以真实案例检验适用条件及反例。
 
 **跨企业对照：** [5篇专题、19张图解与真实数据](../comparisons/README.md)，对比云计算、AI、芯片、零售及成败路径。
 
-这一阶段为 **202 项代表产品、业务、失败项目和研究系统** 单独制作决策与演进图，覆盖全部 91 家公司。每张图先问一个具体问题，画出原先的解决方式和新的选择，再以三个关键节点展示扩张过程。原档案中的产品实物、服务或历史照片全部保留；这些新图是原创机制或数据示意，不是历史实物照片、真实界面截图或公司宣传画。
+这一阶段为 **242 项代表产品、业务、失败项目和研究系统** 单独制作决策与演进图，覆盖全部 103 家公司。每张图先问一个具体问题，画出原先的解决方式和新的选择，再以三个关键节点展示扩张过程。原档案中的产品实物、服务或历史照片全部保留；这些新图是原创机制或数据示意，不是历史实物照片、真实界面截图或公司宣传画。
 
 ## 读图示范
 
@@ -26,7 +26,7 @@
 
 [图解 RDS](01-amazon-p07.svg) · [图解 Bedrock](01-amazon-p13.svg) · [图解 CUDA](51-nvidia-p03.svg) · [图解 DGX](51-nvidia-p05.svg) · [图解 MCP](53-anthropic-p06.svg)
 
-## 按产品查找：202张产品决策与成长图
+## 按产品查找：242张产品决策与成长图
 
 | 公司 | 产品或业务 | 先问一个问题 | 读图 | 读完整故事 |
 | --- | --- | --- | --- | --- |
@@ -232,6 +232,46 @@
 | 松下控股（Panasonic） | National自行车灯和便携电器 | 骑车或移动时需要不依赖家庭电源的可靠照明。 | [图解](91-panasonic-p02.svg) | [故事](../products/91-panasonic.md#p02) |
 | 松下控股（Panasonic） | 收音机、电视与家电系列 | 普通家庭希望能娱乐、取得信息，并减少日常家务时间。 | [图解](91-panasonic-p03.svg) | [故事](../products/91-panasonic.md#p03) |
 | 松下控股（Panasonic） | Panasonic Energy动力电池业务 | 新能源汽车厂希望获得长期、符合安全要求的电池供货。 | [图解](91-panasonic-p04.svg) | [故事](../products/91-panasonic.md#p04) |
+| 阿斯麦（ASML） | PAS 5500模块化光刻平台 | 晶圆厂换一代工艺就得重新改造所有设备，停工成本高。 | [图解](92-asml-p01.svg) | [故事](../products/92-asml.md#p01) |
+| 阿斯麦（ASML） | TWINSCAN：双工作台DUV光刻 | 一台设备曝光时，下一片晶圆必须等着测量。 | [图解](92-asml-p02.svg) | [故事](../products/92-asml.md#p02) |
+| 阿斯麦（ASML） | EUV极紫外光刻（NXE） | 先进芯片图形越来越密，多次曝光令工序复杂。 | [图解](92-asml-p03.svg) | [故事](../products/92-asml.md#p03) |
+| 阿斯麦（ASML） | High-NA EUV（EXE平台） | 更致密的图形可能需要更高光学分辨能力，但设备更复杂。 | [图解](92-asml-p04.svg) | [故事](../products/92-asml.md#p04) |
+| 台积电（TSMC） | 纯晶圆代工（Pure-play Foundry） | 设计师画出芯片，却没有资本购买一整套晶圆厂。 | [图解](93-tsmc-p01.svg) | [故事](../products/93-tsmc.md#p01) |
+| 台积电（TSMC） | N3 FinFET先进制程 | 计算设计需要更多性能或更低功耗，原工艺不能满足目标面积。 | [图解](93-tsmc-p02.svg) | [故事](../products/93-tsmc.md#p02) |
+| 台积电（TSMC） | N2纳米片晶体管先进工艺 | 继续缩小图形时，漏电、驱动和热等问题越来越难。 | [图解](93-tsmc-p03.svg) | [故事](../products/93-tsmc.md#p03) |
+| 台积电（TSMC） | CoWoS与3DFabric先进封装 | 加速器计算很快，却等着内存搬数据。 | [图解](93-tsmc-p04.svg) | [故事](../products/93-tsmc.md#p04) |
+| 三星电子（Samsung Electronics） | DRAM：从64K芯片到DDR与HBM | 计算设备需要快速暂存正在处理的数据，存储供给跟不上。 | [图解](94-samsung-p01.svg) | [故事](../products/94-samsung.md#p01) |
+| 三星电子（Samsung Electronics） | Galaxy S手机系列 | 消费者想要电脑功能和摄像头装在口袋里。 | [图解](94-samsung-p02.svg) | [故事](../products/94-samsung.md#p02) |
+| 三星电子（Samsung Electronics） | HBM4高带宽存储 | AI加速器与内存吞吐不匹配，计算资源闲置。 | [图解](94-samsung-p03.svg) | [故事](../products/94-samsung.md#p03) |
+| 三星电子（Samsung Electronics） | Samsung Foundry晶圆代工 | 无厂设计公司需要先进工艺，又希望第二供应选择。 | [图解](94-samsung-p04.svg) | [故事](../products/94-samsung.md#p04) |
+| 德州仪器（Texas Instruments） | Kilby集成电路原型与半导体商业化 | 复杂电路需要焊接许多分立元件，连接越多失效机会越大。 | [图解](95-texas-instruments-p01.svg) | [故事](../products/95-texas-instruments.md#p01) |
+| 德州仪器（Texas Instruments） | 手持计算器和TI-30 | 学生和工程师需要随时得到计算结果，而不是依赖昂贵设备。 | [图解](95-texas-instruments-p02.svg) | [故事](../products/95-texas-instruments.md#p02) |
+| 德州仪器（Texas Instruments） | 300mm模拟和嵌入式芯片制造 | 汽车、工业设备需要大量可靠的小芯片，未必追求最小晶体管。 | [图解](95-texas-instruments-p03.svg) | [故事](../products/95-texas-instruments.md#p03) |
+| 仙童半导体（Fairchild Semiconductor） | 硅Mesa晶体管 | 电子系统客户需要能承受特定工作条件的高压硅晶体管，既有供应商没有合适产品。 | [图解](96-fairchild-p01.svg) | [故事](../products/96-fairchild.md#p01) |
+| 仙童半导体（Fairchild Semiconductor） | 平面工艺与2N1613晶体管 | 敏感的硅结区暴露，器件在使用中容易失效。 | [图解](96-fairchild-p02.svg) | [故事](../products/96-fairchild.md#p02) |
+| 仙童半导体（Fairchild Semiconductor） | 单片IC与TTL逻辑产品 | 即使晶体管更可靠，复杂电路仍要连接多个器件。 | [图解](96-fairchild-p03.svg) | [故事](../products/96-fairchild.md#p03) |
+| 惠普（HP原公司及HP Inc.） | 音频振荡器与电子测试仪器 | 工程师需要稳定信号测试音频与电子系统，既有仪器价格和性能不匹配。 | [图解](97-hp-p01.svg) | [故事](../products/97-hp.md#p01) |
+| 惠普（HP原公司及HP Inc.） | 个人电脑与个人系统 | 企业和家庭想在各自桌面处理文档，而不必依赖中央机房。 | [图解](97-hp-p02.svg) | [故事](../products/97-hp.md#p02) |
+| 惠普（HP原公司及HP Inc.） | LaserJet与Instant Ink打印生态 | 办公室需要快速打印，购买机器后仍担心缺耗材或维修。 | [图解](97-hp-p03.svg) | [故事](../products/97-hp.md#p03) |
+| 施乐（Xerox） | Xerox 914普通纸复印 | 公司要复印大量文档，但特殊纸张与旧式工艺费时。 | [图解](98-xerox-p01.svg) | [故事](../products/98-xerox.md#p01) |
+| 施乐（Xerox） | Xerox Alto与PARC个人计算实验 | 办公研究人员想在个人显示器上直接处理文件并通过网络协作。 | [图解](98-xerox-p02.svg) | [故事](../products/98-xerox.md#p02) |
+| 施乐（Xerox） | 管理打印服务与Lexmark整合 | 企业希望减少打印设备的维护复杂度与耗材库存。 | [图解](98-xerox-p03.svg) | [故事](../products/98-xerox.md#p03) |
+| 佳能（Canon） | Hansa Canon与EOS镜头系统 | 摄影师需要更可靠的相机和可更换镜头，不想每次升级放弃所有器材。 | [图解](99-canon-p01.svg) | [故事](../products/99-canon.md#p01) |
+| 佳能（Canon） | EOS D30数字单反与数字影像 | 胶片拍完要冲洗才能检查是否成功，新闻和商业摄影需要更快。 | [图解](99-canon-p02.svg) | [故事](../products/99-canon.md#p02) |
+| 佳能（Canon） | NP-1100与办公数字多功能设备 | 1960年代办公复印依赖特殊设备与专利，客户需要低门槛的普通纸复制。 | [图解](99-canon-p03.svg) | [故事](../products/99-canon.md#p03) |
+| 佳能（Canon） | 半导体光刻与纳米压印FPA-1200NZ2C | 部分芯片图形转移工艺昂贵且步骤多，客户寻找新方法。 | [图解](99-canon-p04.svg) | [故事](../products/99-canon.md#p04) |
+| 东芝（Toshiba） | 综合电气与工业基础设施 | 通信、电力和城市工业需要可靠设备及长期工程交付。 | [图解](100-toshiba-p01.svg) | [故事](../products/100-toshiba.md#p01) |
+| 东芝（Toshiba） | T1100便携电脑 | 电脑能办公，但固定在桌上的机器无法支持出差。 | [图解](100-toshiba-p02.svg) | [故事](../products/100-toshiba.md#p02) |
+| 东芝（Toshiba） | NAND闪存与Kioxia分拆 | 设备断电后仍要保留文件，高容量存储需更紧凑。 | [图解](100-toshiba-p03.svg) | [故事](../products/100-toshiba.md#p03) |
+| 博世（Robert Bosch） | 磁电点火系统 | 早期内燃机工作不稳定，整车厂需要可靠点火。 | [图解](101-bosch-p01.svg) | [故事](../products/101-bosch.md#p01) |
+| 博世（Robert Bosch） | 柴油喷射泵与共轨系统 | 柴油机不再需要原有点火系统，却需要精确燃油供给。 | [图解](101-bosch-p02.svg) | [故事](../products/101-bosch.md#p02) |
+| 博世（Robert Bosch） | ABS电子防抱死制动系统 | 紧急制动时车轮可能抱死，驾驶员失去部分转向能力。 | [图解](101-bosch-p03.svg) | [故事](../products/101-bosch.md#p03) |
+| Arm（安谋架构授权） | Arm处理器IP与许可/版税模式 | 一个芯片设计商希望有低功耗CPU，却不想从零开发整个指令生态。 | [图解](102-arm-p01.svg) | [故事](../products/102-arm.md#p01) |
+| Arm（安谋架构授权） | Armv9架构与移动/通用处理器生态 | 应用需要更多性能、安全与专用计算，仍必须兼容大量软件。 | [图解](102-arm-p02.svg) | [故事](../products/102-arm.md#p02) |
+| Arm（安谋架构授权） | Neoverse基础设施处理器IP | 云厂商需要更适配服务器负载和数据中心能效的处理器。 | [图解](102-arm-p03.svg) | [故事](../products/102-arm.md#p03) |
+| 高通（Qualcomm） | CDMA通信技术与标准相关许可 | 手机用户共享有限无线频谱，运营商需要提高容量和通话质量。 | [图解](103-qualcomm-p01.svg) | [故事](../products/103-qualcomm.md#p01) |
+| 高通（Qualcomm） | Snapdragon骁龙移动计算平台 | 手机厂希望迅速上市，却要自己整合CPU、无线、显示和电池控制。 | [图解](103-qualcomm-p02.svg) | [故事](../products/103-qualcomm.md#p02) |
+| 高通（Qualcomm） | 5G调制解调器与RF前端 | 手机接入新频段时，不仅要解码信号，还要处理射频和天线系统。 | [图解](103-qualcomm-p03.svg) | [故事](../products/103-qualcomm.md#p03) |
 
 ## 算清楚一笔账：10张专题图
 

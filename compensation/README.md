@@ -1,8 +1,8 @@
-# 91 家公司：中美薪酬体系、工作强度与晋升横向研究
+# 103 家公司：中美薪酬体系、工作强度与晋升横向研究
 
-[全书目录](../README.md) · [文化与员工发展](../culture/README.md) · [公司图鉴](../companies/README.md) · [可下载/筛选原始数据 CSV](data.csv) · [42组中美同职级软件工程师对照](same-role-benchmark.md) · [工作强度与晋升实证](work-and-promotion.md) · [职业指标CSV](career-metrics.csv)
+[全书目录](../README.md) · [文化与员工发展](../culture/README.md) · [公司图鉴](../companies/README.md) · [可下载/筛选原始数据 CSV](data.csv) · [45组中美同职级软件工程师对照](same-role-benchmark.md) · [工作强度与晋升实证](work-and-promotion.md) · [职业指标CSV](career-metrics.csv)
 
-**更新核对：2026-12-31（北京时间；旧档保留原核对日）。** 已建立91家公司的独立薪酬专题。共 367 条薪酬/奖励观测（含历史报价、同职级不同源快照、原始币种分表、前线个案；不是员工样本数）。66 家至少有一地数值；美国 63 家、中国大陆 38 家、两地各有数据 35 家。两地都有数字不代表存在同岗数据。未核实有效薪资的易到、太子奶和本次若干历史企业保留专页和历史风险。全量来源、职位、地点、单位、奖金与股权的可核实分项见CSV和各章。
+**更新核对：2026-12-31（北京时间；旧档保留原核对日）。** 已建立103家公司的独立薪酬专题。共 397 条薪酬/奖励观测（含历史报价、同职级不同源快照、原始币种分表、前线个案；不是员工样本数）。77 家至少有一地数值；美国 74 家、中国大陆 44 家、两地各有数据 41 家。两地都有数字不代表存在同岗数据。未核实有效薪资的易到、太子奶和本次若干历史企业保留专页和历史风险。全量来源、职位、地点、单位、奖金与股权的可核实分项见CSV和各章。
 
 **第二轮更新：** 新增54条独立薪酬观测，强化中国职级、基础工资/奖金/股权拆分与AI基础设施官方职位报价；形成42组同公司同职级的中美软件工程师对照、8组近似零售岗位对照与34条职业发展及工时/股权覆盖指标。 [独立对照](same-role-benchmark.md) · [工时与晋升专章](work-and-promotion.md)。
 
@@ -11,6 +11,8 @@
 **第二批历史扩展：** 波音IAM District 751于2026-12-04生效的13个合同工资分类区间及2024一次性批准奖金，共14条可核对观测；非实际均值、非普遍职级工资。
 
 **第三批历史扩展：** 19条工资观测（雇主报价、平台汇总/估计及中国岗位转载分别标注）；6条职业或历史劳动条件指标，累计42条。报价不是实际收入，内部岗位资格不是实际晋升。
+
+**第四批历史扩展：** 30条薪酬观测、12条职业指标（合计54条）；高通同职级补充美国及中国三个等级的年化总包及分项，招聘报价与平台样本分别标注。
 
 ## 统计口径（先选可比组，再比较数字）
 
@@ -173,7 +175,7 @@
 
 没有可靠的逐职级平均晋升时间、通过率或实际周均工时的公司，一律保留缺失；尤其不把年资或内部提拔比率加工成晋升年限。请使用各章的风险、工时来源、福利和SMART核验证据，不做无依据的强度评分或公司好坏排名。
 
-## 91 家企业逐项薪酬与成长研究
+## 103 家企业逐项薪酬与成长研究
 
 | 公司 | 美国薪酬观测 | 中国大陆薪酬观测 | 薪酬/福利/晋升详解 |
 | --- | ---: | ---: | --- |
@@ -268,6 +270,18 @@
 | [欧莱雅（L’Oréal）](../cases/89-loreal.md) | 2 | 1 | [薪酬专题](89-loreal.md) · [文化](../culture/89-loreal.md) |
 | [日立制作所（Hitachi）](../cases/90-hitachi.md) | 1 | 1 | [薪酬专题](90-hitachi.md) · [文化](../culture/90-hitachi.md) |
 | [松下控股（Panasonic）](../cases/91-panasonic.md) | 1 | 1 | [薪酬专题](91-panasonic.md) · [文化](../culture/91-panasonic.md) |
+| [阿斯麦（ASML）](../cases/92-asml.md) | 1 | 1 | [薪酬专题](92-asml.md) · [文化](../culture/92-asml.md) |
+| [台积电（TSMC）](../cases/93-tsmc.md) | 1 | 1 | [薪酬专题](93-tsmc.md) · [文化](../culture/93-tsmc.md) |
+| [三星电子（Samsung Electronics）](../cases/94-samsung.md) | 3 | 0 | [薪酬专题](94-samsung.md) · [文化](../culture/94-samsung.md) |
+| [德州仪器（Texas Instruments）](../cases/95-texas-instruments.md) | 3 | 1 | [薪酬专题](95-texas-instruments.md) · [文化](../culture/95-texas-instruments.md) |
+| [仙童半导体（Fairchild Semiconductor）](../cases/96-fairchild.md) | 0 | 0 | [薪酬专题](96-fairchild.md) · [文化](../culture/96-fairchild.md) |
+| [惠普（HP原公司及HP Inc.）](../cases/97-hp.md) | 1 | 1 | [薪酬专题](97-hp.md) · [文化](../culture/97-hp.md) |
+| [施乐（Xerox）](../cases/98-xerox.md) | 2 | 0 | [薪酬专题](98-xerox.md) · [文化](../culture/98-xerox.md) |
+| [佳能（Canon）](../cases/99-canon.md) | 1 | 0 | [薪酬专题](99-canon.md) · [文化](../culture/99-canon.md) |
+| [东芝（Toshiba）](../cases/100-toshiba.md) | 1 | 1 | [薪酬专题](100-toshiba.md) · [文化](../culture/100-toshiba.md) |
+| [博世（Robert Bosch）](../cases/101-bosch.md) | 1 | 0 | [薪酬专题](101-bosch.md) · [文化](../culture/101-bosch.md) |
+| [Arm（安谋架构授权）](../cases/102-arm.md) | 4 | 0 | [薪酬专题](102-arm.md) · [文化](../culture/102-arm.md) |
+| [高通（Qualcomm）](../cases/103-qualcomm.md) | 4 | 3 | [薪酬专题](103-qualcomm.md) · [文化](../culture/103-qualcomm.md) |
 
 ## 数据维护
 

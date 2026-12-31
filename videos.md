@@ -144,3 +144,20 @@
 | [欧莱雅（L’Oréal）](cases/89-loreal.md) | [L’Oréal Colour Riche口红实物](https://commons.wikimedia.org/wiki/File:L%27Oreal_Colour_Riche_Lipsticks.jpg) | 为什么同样是美妆产品，需要多个价位和品牌？ |
 | [日立制作所（Hitachi）](cases/90-hitachi.md) | [日立HS-266-A铁路电机实物（制造年不明，2008拍摄）](https://commons.wikimedia.org/wiki/File:Electric_motor%2C_Hitachi_HS-266-A.jpg) | 为什么制造业公司后来会把工业设备和数据连接起来？ |
 | [松下控股（Panasonic）](cases/91-panasonic.md) | [约1960–1961年National Panasonic便携晶体管收音机历史产品](https://commons.wikimedia.org/wiki/File:Vintage_National_Panasonic_Transistor_Radio_%28Chassis_View%29%2C_Model_AB-210U%2C_AM-SW_Bands%2C_9_Transistors%2C_Matsushita_Electric_Industrial_Company%2C_Made_In_Japan%2C_Circa_1960_-_1961_%2849429775468%29.jpg) | 从一个插头到一座新能源汽车电池工厂，能力如何迁移？ |
+
+## 工业革命以来 · 第四批档案影像（不是视频）
+
+| 案例 | 档案入口 | 阅读提示 |
+| --- | --- | --- |
+| [阿斯麦（ASML）](cases/92-asml.md) | [荷兰Veldhoven ASML总部办公楼实拍（非光刻机）](https://commons.wikimedia.org/wiki/File:ASML_headquarters_Veldhoven.jpg) | 一台机器为何需要整个产业链共同研发？ |
+| [台积电（TSMC）](cases/93-tsmc.md) | [台积电晶圆十二A厂与总部建筑（非内部产线）](https://commons.wikimedia.org/wiki/File:TSMC_Fab_12A_01.jpg) | 没有自有消费芯片，怎样成为众多芯片设计商的工厂？ |
+| [三星电子（Samsung Electronics）](cases/94-samsung.md) | [2010年Samsung Galaxy S i9000实拍](https://commons.wikimedia.org/wiki/File:Samsung_i9000_galaxy_s.jpeg) | 为什么做电视的公司后来会同时造手机、存储芯片和晶圆？ |
+| [德州仪器（Texas Instruments）](cases/95-texas-instruments.md) | [1976年TI-30科学计算器LED显示版本](https://commons.wikimedia.org/wiki/File:Texas_Instruments_TI-30_Calculator.jpg) | 为什么不追逐最小制程，也能在电子产业长期赚钱？ |
+| [仙童半导体（Fairchild Semiconductor）](cases/96-fairchild.md) | [1964年Fairchild TTµL-103 TTL双四输入NAND集成电路](https://commons.wikimedia.org/wiki/File:TT%C2%B5L-103.jpg) | 为什么一个后来被收购的公司却成为硅谷创业谱系的起点？ |
+| [惠普（HP原公司及HP Inc.）](cases/97-hp.md) | [美国Palo Alto原惠普车库现存建筑实拍](https://commons.wikimedia.org/wiki/File:HP_Garage.jpg) | 为什么卖电子仪器的创业公司后来让办公室拥有电脑和打印机？ |
+| [施乐（Xerox）](cases/98-xerox.md) | [美国Business History and Technology博物馆的Xerox 914复印机](https://commons.wikimedia.org/wiki/File:Museumofbusinesshistoryandtechnology_%2832000833342%29.jpg) | 为什么发明未来办公室的公司却没有掌控个人计算机时代？ |
+| [佳能（Canon）](cases/99-canon.md) | [佳能EOS 650 35mm单反相机实拍](https://commons.wikimedia.org/wiki/File:CanonEos650.jpg) | 一台相机的光学能力怎样变成多个工业市场的进入券？ |
+| [东芝（Toshiba）](cases/100-toshiba.md) | [东芝T1100便携电脑德国版实拍](https://commons.wikimedia.org/wiki/File:Toshiba_T1100_In_Betrieb.jpg) | 为什么一家公司创造了笔记本和闪存的先驱产品，后来却不得不重组？ |
+| [博世（Robert Bosch）](cases/101-bosch.md) | [Mack E7柴油机上的Bosch单体泵喷射系统](https://commons.wikimedia.org/wiki/File:Bosch_unit_pump.JPG) | 为什么一家没有自有整车品牌的零部件公司能深度参与汽车产业？ |
+| [Arm（安谋架构授权）](cases/102-arm.md) | [Acorn Risc PC的ARM710 CPU卡（早期Arm生态，非首代ARM1）](https://commons.wikimedia.org/wiki/File:Acorn-Risc-PC-ARM710-CPU.jpg) | 不直接制造芯片，为什么能收取许多芯片设计的授权费用？ |
+| [高通（Qualcomm）](cases/103-qualcomm.md) | [Qualcomm Snapdragon 450芯片实拍（非首代）](https://commons.wikimedia.org/wiki/File:Qualcomm_snapdragon_450_chipset.jpg) | 为什么一家公司能向手机产业同时销售芯片和授予技术许可？ |

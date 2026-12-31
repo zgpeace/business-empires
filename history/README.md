@@ -6,7 +6,7 @@
 
 ![从蒸汽动力到AI的六个历史阶段](../images/industrial-timeline.svg)
 
-本页按案例起点组织全部 **91** 家已写企业（三批共36家新增、117个新增产品或业务故事），时间段用于导航，不代表每家公司只属于该时代。工业革命以来的企业没有统一、可穷尽的名单；下方另外列出拟建设主题。历史上存在特许经营、殖民剥削或垄断等情况，应结合制度、劳工、环境及竞争责任分析，而非只讲成功。
+本页按案例起点组织全部 **103** 家已写企业（四批共48家新增、157个新增产品或业务故事），时间段用于导航，不代表每家公司只属于该时代。工业革命以来的企业没有统一、可穷尽的名单；下方另外列出拟建设主题。历史上存在特许经营、殖民剥削或垄断等情况，应结合制度、劳工、环境及竞争责任分析，而非只讲成功。
 
 ## 先读12家新增企业：从工业底座到计算与汽车
 
@@ -59,7 +59,26 @@
 | [联合利华（Unilever） · 1930](../cases/87-unilever.md) | 从一块肥皂到全球快消品牌，复购如何形成？ | [4项](../products/87-unilever.md) | 2026Q3营业额133亿欧元、基础销售增长5.2%（量+2.9%、价格+2.3%）；冰淇淋已分离 |
 | [空中客车（Airbus） · 1970](../cases/86-airbus.md) | 如何用跨国合作打破美国民航制造商的优势？ | [4项](../products/86-airbus.md) | 2026年前九个月交付547架商用飞机、84个客户；净订单1105架，9月底积压订单9310架（订单≠交付） |
 
-## 全部91家：按创立时代浏览
+## 第四批12家：半导体、计算、影像与精密制造
+
+[半导体产业链分工图](../visuals/semiconductor-value-chain.svg) · [高通中美同职级薪酬图](../visuals/qualcomm-us-cn-grade-pay.svg)
+
+| 企业与成立起点 | 商业问题 | 详细产品故事 | 最近核实节点 |
+| --- | --- | --- | --- |
+| [东芝（Toshiba） · 1875](../cases/100-toshiba.md) | 为什么一家公司创造了笔记本和闪存的先驱产品，后来却不得不重组？ | [3项](../products/100-toshiba.md) | 公司财务资料页确认2023-12-20退市，2026-12-22发布综合报告入口；不沿用公开上市市值 |
+| [博世（Robert Bosch） · 1886](../cases/101-bosch.md) | 为什么一家没有自有整车品牌的零部件公司能深度参与汽车产业？ | [3项](../products/101-bosch.md) | 2025年集团销售910亿欧元、经营EBIT18亿欧元；2026核对公司事实与数字页面（完整2026年度未披露） |
+| [施乐（Xerox） · 1906](../cases/98-xerox.md) | 为什么发明未来办公室的公司却没有掌控个人计算机时代？ | [3项](../products/98-xerox.md) | 2026-10-29 Q3营收18.7亿美元、GAAP净亏损10.15亿美元 |
+| [德州仪器（Texas Instruments） · 1930](../cases/95-texas-instruments.md) | 为什么不追逐最小制程，也能在电子产业长期赚钱？ | [3项](../products/95-texas-instruments.md) | 2026-10-21披露Q3营收60.6亿美元、净利润24.3亿美元 |
+| [佳能（Canon） · 1937](../cases/99-canon.md) | 一台相机的光学能力怎样变成多个工业市场的进入券？ | [4项](../products/99-canon.md) | 2026前九月合并净销售3.433357万亿日元，同比增长4.0%；营业利润3276.86亿日元 |
+| [惠普（HP原公司及HP Inc.） · 1939](../cases/97-hp.md) | 为什么卖电子仪器的创业公司后来让办公室拥有电脑和打印机？ | [3项](../products/97-hp.md) | 2026-11-24 HP Inc.公布FY2026 GAAP稀释EPS2.62美元、自由现金流33亿美元 |
+| [仙童半导体（Fairchild Semiconductor） · 1957](../cases/96-fairchild.md) | 为什么一个后来被收购的公司却成为硅谷创业谱系的起点？ | [3项](../products/96-fairchild.md) | 2016年onsemi收购Fairchild；2026核对收购后公司官方历史，非独立财报 |
+| [三星电子（Samsung Electronics） · 1969](../cases/94-samsung.md) | 为什么做电视的公司后来会同时造手机、存储芯片和晶圆？ | [4项](../products/94-samsung.md) | 2026-10-29披露Q3合并营收195.3万亿韩元、营业利润107.4万亿韩元 |
+| [阿斯麦（ASML） · 1984](../cases/92-asml.md) | 一台机器为何需要整个产业链共同研发？ | [4项](../products/92-asml.md) | 2026-10-14披露Q3集团净销售117亿欧元、净利润50亿欧元、毛利率57.5% |
+| [高通（Qualcomm） · 1985](../cases/103-qualcomm.md) | 为什么一家公司能向手机产业同时销售芯片和授予技术许可？ | [3项](../products/103-qualcomm.md) | 截至2026-09-27的FY2026 10-K：合并营收431.20亿美元（FY2025 442.84亿美元） |
+| [台积电（TSMC） · 1987](../cases/93-tsmc.md) | 没有自有消费芯片，怎样成为众多芯片设计商的工厂？ | [4项](../products/93-tsmc.md) | 2026-10-15披露Q3合并营收1.49424万亿新台币、净利7630.6亿新台币 |
+| [Arm（安谋架构授权） · 1990](../cases/102-arm.md) | 不直接制造芯片，为什么能收取许多芯片设计的授权费用？ | [3项](../products/102-arm.md) | 2026-11-04 FY2027 Q2营收14.4亿美元，同比增长27%；非GAAP每股收益0.52美元 |
+
+## 全部103家：按创立时代浏览
 
 ### 1750–1849 · 蒸汽、机械化与早期工业（10 家）
 
@@ -76,7 +95,7 @@
 - 1846 · [宾夕法尼亚铁路 Pennsylvania Railroad](../cases/63-pennsylvania-railroad.md) — 货运铁路、客运与车站工程
 - 1847 · [西门子 Siemens](../cases/62-siemens.md) — 电气工程、工业自动化与轨道交通
 
-### 1850–1913 · 钢铁、石油、电气与量产（27 家）
+### 1850–1913 · 钢铁、石油、电气与量产（30 家）
 
 关键产业：铁路、重工业、电力通信、城市与汽车。
 
@@ -90,7 +109,9 @@
 - 1870 · [标准石油 Standard Oil](../cases/56-standard-oil.md) — 炼油、运输和石油分销
 - 1871 · [摩根大通（J.P. Morgan / Chase）](../cases/78-jpmorgan.md) — 工业融资、银行与支付
 - 1872 · [招商局集团](../cases/77-china-merchants.md) — 航运、港口、物流与产业园
+- 1875 · [东芝（Toshiba）](../cases/100-toshiba.md) — 电气、便携计算、存储与工业系统
 - 1877 · [贝尔电话体系 Bell System / AT&T](../cases/57-bell-system.md) — 通信网络、交换设备与研发
+- 1886 · [博世（Robert Bosch）](../cases/101-bosch.md) — 汽车零部件、传感与工业技术
 - 1886 · [西屋电气（历史与核电后继）](../cases/69-westinghouse.md) — 交流电气与民用核能
 - 1888 · [伊士曼柯达（Kodak）](../cases/72-kodak.md) — 影像、胶片与印刷
 - 1889 · [Nintendo 任天堂](../cases/37-nintendo.md) — 游戏主机、游戏软件与 IP
@@ -100,6 +121,7 @@
 - 1902 · [3M（明尼苏达矿业制造公司）](../cases/88-3m.md) — 工业材料、胶粘与办公用品
 - 1903 · [福特汽车 Ford](../cases/59-ford.md) — 汽车生产、皮卡与车队服务
 - 1904 · [马士基（A.P. Moller–Maersk）](../cases/84-maersk.md) — 集装箱航运、码头与供应链物流
+- 1906 · [施乐（Xerox）](../cases/98-xerox.md) — 办公复印、数字交互与文档服务
 - 1906 · [罗尔斯·罗伊斯（Rolls-Royce工程集团）](../cases/85-rolls-royce.md) — 民用航空动力与长期服务
 - 1907 · [壳牌（Shell）](../cases/71-shell.md) — 石油、天然气与零售能源
 - 1908 · [通用汽车 General Motors](../cases/65-general-motors.md) — 汽车多品牌、汽车金融及电动化
@@ -108,7 +130,7 @@
 - 1910 · [日立制作所（Hitachi）](../cases/90-hitachi.md) — 电机、城市基础设施与数字工业
 - 1911 · [国际商业机器 IBM](../cases/66-ibm.md) — 数据处理、计算平台与混合云
 
-### 1914–1945 · 规模制造与组织革命（9 家）
+### 1914–1945 · 规模制造与组织革命（12 家）
 
 关键产业：企业管理、汽车、通信、材料与消费品牌。
 
@@ -116,24 +138,29 @@
 - 1918 · [松下控股（Panasonic）](../cases/91-panasonic.md) — 家电、电子制造与电池
 - 1921 · [Gucci 古驰](../cases/31-gucci.md) — 高端皮具、鞋履与时装
 - 1923 · [The Walt Disney Company 迪士尼](../cases/16-disney.md) — 影视内容、乐园与授权
+- 1930 · [德州仪器（Texas Instruments）](../cases/95-texas-instruments.md) — 模拟芯片、嵌入式处理与计算器
 - 1930 · [联合利华（Unilever）](../cases/87-unilever.md) — 日化、个人护理与食品品牌
 - 1931 · [Porsche 保时捷](../cases/26-porsche.md) — 跑车、高端 SUV 与电动车
 - 1932 · [LEGO 乐高](../cases/09-lego.md) — 积木玩具与主题娱乐
 - 1937 · [丰田汽车 Toyota](../cases/67-toyota.md) — 汽车、生产系统与混合动力
+- 1937 · [佳能（Canon）](../cases/99-canon.md) — 照相机、办公影像与精密光学
+- 1939 · [惠普（HP原公司及HP Inc.）](../cases/97-hp.md) — 电子测量、个人电脑与打印
 - 1940 · [McDonald's 麦当劳](../cases/12-mcdonalds.md) — 快餐与加盟经营
 
-### 1946–1979 · 战后消费、电子与计算机（14 家）
+### 1946–1979 · 战后消费、电子与计算机（16 家）
 
 关键产业：供应链、家电、航空、电视、半导体与计算。
 
 - 1946 · [Dior 迪奥](../cases/30-dior.md) — 高级时装、美妆与皮具
 - 1946 · [Sony 索尼](../cases/38-sony.md) — 电子产品、游戏与娱乐
 - 1955 · [Berkshire Hathaway 伯克希尔·哈撒韦](../cases/39-berkshire.md) — 保险、铁路、能源及多元控股
+- 1957 · [仙童半导体（Fairchild Semiconductor）](../cases/96-fairchild.md) — 硅晶体管与平面集成电路
 - 1962 · [Walmart 沃尔玛](../cases/32-walmart.md) — 大众零售、会员仓储与电商
 - 1964 · [Nike 耐克](../cases/13-nike.md) — 运动鞋、服装与装备
 - 1967 · [Southwest Airlines 西南航空](../cases/27-southwest.md) — 民航客运
 - 1968 · [Intel 英特尔](../cases/08-intel.md) — 处理器、半导体与制造
 - 1969 · [AMD 超威半导体](../cases/55-amd.md) — CPU、GPU 与计算平台
+- 1969 · [三星电子（Samsung Electronics）](../cases/94-samsung.md) — 消费电子、存储与晶圆代工
 - 1970 · [空中客车（Airbus）](../cases/86-airbus.md) — 民用商用飞机
 - 1971 · [FedEx 联邦快递](../cases/24-fedex.md) — 快递、航空货运与物流
 - 1971 · [Starbucks 星巴克](../cases/11-starbucks.md) — 咖啡饮品、食品与门店零售
@@ -141,14 +168,18 @@
 - 1975 · [Microsoft 微软](../cases/10-microsoft.md) — 软件、云计算与游戏
 - 1976 · [Apple 苹果](../cases/03-apple.md) — 消费电子、软件与服务
 
-### 1980–1999 · 全球化与数字入口（17 家）
+### 1980–1999 · 全球化与数字入口（21 家）
 
 关键产业：PC、企业软件、互联网、移动通信。
 
 - 1980 · [MUJI 无印良品](../cases/14-muji.md) — 生活用品、服装与食品
 - 1983 · [Costco 好市多](../cases/33-costco.md) — 会员制仓储零售
 - 1984 · [健力宝](../cases/25-jianlibao.md) — 运动饮料与饮品
+- 1984 · [阿斯麦（ASML）](../cases/92-asml.md) — 光刻设备与计算光刻
+- 1985 · [高通（Qualcomm）](../cases/103-qualcomm.md) — 移动通信标准、芯片与授权
 - 1986 · [Pixar 皮克斯](../cases/17-pixar.md) — 计算机动画与影视制作
+- 1987 · [台积电（TSMC）](../cases/93-tsmc.md) — 专业晶圆代工与先进封装
+- 1990 · [Arm（安谋架构授权）](../cases/102-arm.md) — 处理器指令集与IP授权
 - 1993 · [NVIDIA 英伟达](../cases/51-nvidia.md) — GPU、并行计算、AI 基础设施
 - 1994 · [Amazon 亚马逊](../cases/01-amazon.md) — 电子商务、物流与云计算
 - 1996 · [Under Armour 安德玛](../cases/50-ua.md) — 运动服装、鞋履与配件
@@ -190,9 +221,9 @@
 | --- | --- |
 | 1750–1849 | Cockerill、Vickers前身、Jardine Matheson、P&O、Cunard、B&O Railroad、Procter & Gamble（已写） |
 | 1850–1913 | Rothschild银行网络（起源较早，工业融资专题）、Coca-Cola（已写）、Sears、Woolworth、NCR、Mitsui、住友工业谱系、Nippon Steel前身、南满铁路（殖民历史须独立审慎处理）、开平矿务局、汉冶萍、张謇大生纱厂 |
-| 1914–1945 | RCA、Chrysler、Volkswagen、BMW、Toshiba谱系、Canon、Disney（已写）、Mercedes-Benz谱系、China Resources华润 |
-| 1946–1979 | Samsung（三星1938起步，电子扩张）、Honda、Hyundai、LG、Nokia（1865起步，电信转型）、Ericsson（1876起步，电信扩张）、Motorola、Xerox、HP（1939起步）、Texas Instruments、Fairchild Semiconductor、DHL、中国石油工业体系、中国一汽、海尔前史 |
-| 1980–1999 | TSMC、ASML、Cisco、Oracle（1977起步）、SAP（1972起步）、Dell、Qualcomm、Adobe、ARM、Samsung Electronics、联想、华为、中兴、海尔、格力、比亚迪、台达电子、中芯国际前史、Alibaba（已写）、Amazon（已写） |
+| 1914–1945 | RCA、Chrysler、Volkswagen、BMW、Disney（已写）、Mercedes-Benz谱系、China Resources华润 |
+| 1946–1979 | Honda、Hyundai、LG、Nokia（1865起步，电信转型）、Ericsson（1876起步，电信扩张）、Motorola、DHL、中国石油工业体系、中国一汽、海尔前史 |
+| 1980–1999 | Cisco、Oracle（1977起步）、SAP（1972起步）、Dell、Adobe、联想、华为、中兴、海尔、格力、比亚迪、台达电子、中芯国际前史、Alibaba（已写）、Amazon（已写） |
 | 2000–至今 | 中芯国际、宁德时代（CATL）、字节跳动、滴滴、Zoom、Salesforce（1999创办，SaaS扩张）、ServiceNow、Palantir、Stripe、Shopify、Mercado Libre、Spotify、ARM与ASML后续产品扩展、Microsoft/Azure（已写，后续深化）、DeepMind（已写）、OpenAI（已写） |
 
 ## 收录与验收标准

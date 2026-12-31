@@ -2,7 +2,7 @@
 
 [薪酬总览](README.md) · [同岗对照](same-role-benchmark.md) · [结构化职业指标CSV](career-metrics.csv)
 
-截至2026-12-31：42 条职业发展、工作强度、股权覆盖及合同工资阶梯指标（含已有证据的结构化记录与本轮新证据）。实际首次晋升平均时间、晋升准备、内部录用比例、员工晋升率、职业发展人数、工时偏好和实际工时**不能混排**。
+截至2026-12-31：54 条职业发展、工作强度、股权覆盖及合同工资阶梯指标（含已有证据的结构化记录与本轮新证据）。实际首次晋升平均时间、晋升准备、内部录用比例、员工晋升率、职业发展人数、工时偏好和实际工时**不能混排**。
 
 ## 1. 晋升速度的真正证据
 
@@ -156,6 +156,18 @@ Comparably非概率抽样；不能把其总评价人数当成某一道工时问�
 | [欧莱雅（L’Oréal）](89-loreal.md) | 1 | 未核实逐级实际晋升耗时；具体指标见专章 |
 | [日立制作所（Hitachi）](90-hitachi.md) | 3 | 未核实逐级实际晋升耗时；具体指标见专章 |
 | [松下控股（Panasonic）](91-panasonic.md) | 0 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [阿斯麦（ASML）](92-asml.md) | 2 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [台积电（TSMC）](93-tsmc.md) | 1 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [三星电子（Samsung Electronics）](94-samsung.md) | 1 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [德州仪器（Texas Instruments）](95-texas-instruments.md) | 1 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [仙童半导体（Fairchild Semiconductor）](96-fairchild.md) | 0 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [惠普（HP原公司及HP Inc.）](97-hp.md) | 2 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [施乐（Xerox）](98-xerox.md) | 1 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [佳能（Canon）](99-canon.md) | 1 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [东芝（Toshiba）](100-toshiba.md) | 0 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [博世（Robert Bosch）](101-bosch.md) | 1 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [Arm（安谋架构授权）](102-arm.md) | 1 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [高通（Qualcomm）](103-qualcomm.md) | 1 | 未核实逐级实际晋升耗时；具体指标见专章 |
 
 ### 历史工业企业新增证据：工资档位不是晋升职位
 
@@ -178,3 +190,20 @@ Comparably非概率抽样；不能把其总评价人数当成某一道工时问�
 | [日立制作所（Hitachi）](90-hitachi.md) | 2023校招Q&A资料 | 13 年 | 日立能源校园招聘资料所述员工；未说明地区和统计总体；任职年限不是晋升时间 | [A·雇主校园招聘](https://campus.51job.com/Hitachi-Energy-2023/html/qa.html) |
 | [日立制作所（Hitachi）](90-hitachi.md) | 2023校招Q&A资料 | 25–35 % | 资料所述每年由内部人才补充的职位；并非晋升率；内部平级转岗或地区变化可能包括在内 | [A·雇主校园招聘](https://campus.51job.com/Hitachi-Energy-2023/html/qa.html) |
 | [日立制作所（Hitachi）](90-hitachi.md) | 2023校招Q&A资料 | 2 年 | 资料所列工作满两年以上可申请内部职位；资格条件，不保证录用或晋升，也不是实际平均耗时 | [A·雇主校园招聘](https://campus.51job.com/Hitachi-Energy-2023/html/qa.html) |
+
+### 第四批：历史劳动条件、任职及内部岗位资格（非实际晋升耗时）
+
+| 企业 | 时期 | 指标／数值 | 适用对象及局限 | 来源 |
+| --- | --- | --- | --- | --- |
+| [阿斯麦（ASML）](92-asml.md) | 2026-12-31招聘核对 | JG06–JG12 职责级别范围 | San Jose SEM Systems Engineering岗位；职责范围，并非公开正式年资要求或实际晋升耗时 | [A·雇主招聘](https://www.asml.com/en/careers/find-your-job/sr-engineer-sem-systems-engineering-j00353722) |
+| [阿斯麦（ASML）](92-asml.md) | 2026-12-31招聘核对 | 10 % | 同一SEM岗位招聘栏；岗位预期出差占比，非实际员工工时或全公司平均 | [A·雇主招聘](https://www.asml.com/en/careers/find-your-job/sr-engineer-sem-systems-engineering-j00353722) |
+| [台积电（TSMC）](93-tsmc.md) | 2025 | 90.4 小时/员工/年 | 公司2025永续报告员工；学习时数，非加班或实际晋升时间 | [A·雇主披露](https://esg.tsmc.com/en-US/file/public/e-AnAdmiredEmployer_3.pdf#page=6) |
+| [三星电子（Samsung Electronics）](94-samsung.md) | 2025 | 61.9 小时/员工/年 | 2026可持续报告全球员工；培训统计，非工时或晋升；报告口径见脚注 | [A·公司报告](https://d1cdkxcaxt9oo6.cloudfront.net/data/Sustainability_report_2026_en.pdf#page=67) |
+| [德州仪器（Texas Instruments）](95-texas-instruments.md) | 2025 | 59 小时/员工/年 | TI公司2025员工学习；内部学习资源统计，非净工作时长 | [A·雇主披露](https://www.ti.com/about-ti/behind-chip/articles/where-innovation-meets-impact.html) |
+| [惠普（HP原公司及HP Inc.）](97-hp.md) | 2025 | 27 小时/员工/年 | HP Inc.可持续报告员工；估算参与学习发展，非加班工时 | [A·雇主披露](https://h20195.www2.hp.com/v2/getpdf.aspx/c09282379.pdf#page=89) |
+| [惠普（HP原公司及HP Inc.）](97-hp.md) | 2025 | 99 %（估计） | HP Inc.员工；估算学习参与比例，非晋升率 | [A·雇主披露](https://h20195.www2.hp.com/v2/getpdf.aspx/c09282379.pdf#page=89) |
+| [施乐（Xerox）](98-xerox.md) | 2025年末 | 15 %（约） | Xerox合并员工；工会或类似组织代表比例，非晋升率 | [A·SEC公司披露](https://www.sec.gov/Archives/edgar/data/108772/000177045026000020/xrx-20260407.htm) |
+| [佳能（Canon）](99-canon.md) | 2025 | 26 小时/员工/年（约） | Canon Inc.员工（日本母公司）；不同于全球集团，不是工作时长或晋升时间 | [A·雇主披露](https://global.canon/en/sustainability/report/pdf/canon-sus-2026-e-04.pdf#page=22) |
+| [博世（Robert Bosch）](101-bosch.md) | 2025 | 16 小时/员工/年 | Bosch员工（associates）；报告所称培训措施，非实际平均工作时数 | [A·雇主披露](https://assets.bosch.com/media/global/sustainability/reporting_and_data/2025/bosch-sustainability-report-2025.pdf#page=59) |
+| [Arm（安谋架构授权）](102-arm.md) | 2026-12-31官网核对 | 4 年任职 | 官网福利所述带薪sabbatical；四年后四周带薪休假资格，按所在地政策；非实际晋升周期 | [A·雇主福利](https://careers.arm.com/benefits) |
+| [高通（Qualcomm）](103-qualcomm.md) | 2025 | >110000 小时（合计） | Qualcomm工程师关键技术培训；工程师关键技术培训总时数，无分母不推算人均；非实际工作或晋升时间 | [A·雇主披露](https://www.qualcomm.com/content/dam/qcomm-martech/dm-assets/documents/qualcomm-2025-corporate-responsibility-report.pdf#page=24) |

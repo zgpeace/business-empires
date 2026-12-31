@@ -2,7 +2,7 @@
 
 [薪酬研究总览](README.md) · [原始薪酬数据](data.csv) · [工时与晋升证据](work-and-promotion.md)
 
-**截至2026-12-30（北京时间）：** 42 组软件工程师同公司、同职级标签的中美对照（13家公司）。这不是同一人的迁移报价；同级别在不同国家可能有不同职责与岗位空缺。Levels.fyi 自报样本的统计口径、更新日期、样本覆盖、股价均会变化。无真实可比职位不造数据；中国美元显示与人民币摘要来自网站，不自行换算。
+**截至2026-12-31（北京时间；既有行保留原快照）：** 45 组软件工程师同公司、同职级标签的中美对照（14家公司）。这不是同一人的迁移报价；同级别在不同国家可能有不同职责与岗位空缺。Levels.fyi 自报样本的统计口径、更新日期、样本覆盖、股价均会变化。无真实可比职位不造数据；中国美元显示与人民币摘要来自网站，不自行换算。
 
 ## 1. 软件工程师：年化总薪酬（TC）
 
@@ -42,6 +42,11 @@
 | [AMD](55-amd.md) | L6 | 187,000（142,000 / 9,100 / 36,300） | 83,600（61,400 / 1,300 / 20,900） USD | 564,018 | [美国](https://www.levels.fyi/companies/amd/salaries/software-engineer/locations/united-states) · [中国分项](https://www.levels.fyi/companies/amd/salaries/software-engineer/locations/china) · [人民币摘要](https://www.levels.fyi/companies/amd/salaries/software-engineer/locations/china) |
 | [AMD](55-amd.md) | L7 | 242,000（181,000 / 11,200 / 49,500） | 100,000（70,300 / 4,800 / 25,000） USD | 676,082 | [美国](https://www.levels.fyi/companies/amd/salaries/software-engineer/locations/united-states) · [中国分项/TC](https://www.levels.fyi/companies/amd/salaries/software-engineer/locations/china) · [人民币摘要](https://www.levels.fyi/companies/amd/salaries/software-engineer/locations/china) |
 | [AMD](55-amd.md) | L8 | 343,000（220,000 / 40,400 / 82,900） | 172,000（115,000 / 18,500 / 38,400） USD | — | [美国](https://www.levels.fyi/companies/amd/salaries/software-engineer/locations/united-states) · [中国分项](https://www.levels.fyi/companies/amd/salaries/software-engineer/locations/china) |
+| [高通](103-qualcomm.md) | Engineer | 164,005（128,000 / 6,500 / 29,100） | 351,601（291,000 / 19,200 / 41,600） CNY | 351,601 | [美国](https://www.levels.fyi/companies/qualcomm/salaries/software-engineer) · [中国](https://www.levels.fyi/companies/qualcomm/salaries/software-engineer/locations/china) |
+| [高通](103-qualcomm.md) | Senior Engineer | 199,538（150,000 / 12,100 / 37,600） | 489,672（401,000 / 18,900 / 69,600） CNY | 489,672 | [美国](https://www.levels.fyi/companies/qualcomm/salaries/software-engineer) · [中国](https://www.levels.fyi/companies/qualcomm/salaries/software-engineer/locations/china) |
+| [高通](103-qualcomm.md) | Staff Engineer | 267,947（177,000 / 18,000 / 72,700） | 612,056（456,000 / 17,600 / 139,000） CNY | 612,056 | [美国](https://www.levels.fyi/companies/qualcomm/salaries/software-engineer) · [中国](https://www.levels.fyi/companies/qualcomm/salaries/software-engineer/locations/china) |
+
+高通新增3组：美国2026-12-22、中国2026-11-17页面样本；分项四舍五入值不强求等于精确TC。见[双市场薪酬图](../visuals/qualcomm-us-cn-grade-pay.svg)。
 
 ## 2. 首年总薪酬（TC）
 
@@ -115,3 +120,4 @@
 1. 书面确认法律雇主、城市、职位、是否管理岗位、级别及团队归属（Amazon 不自动等于 AWS）。
 2. 逐年列工资、目标奖金、签约金、实际归属股票；中国确认固定薪资月数、社保公积金、奖金是否保证；美国确认医疗保费/自付额、401(k) match、PTO。
 3. 按目标团队查实际排班、on-call、夜间响应、调休与晋升数据。更多见[工作强度与晋升证据](work-and-promotion.md)。
+

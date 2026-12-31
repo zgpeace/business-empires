@@ -1,8 +1,8 @@
-# 91家公司 × 六种经营模型：读完一家公司之后读什么？
+# 103家公司 × 六种经营模型：读完一家公司之后读什么？
 
 [模型目录](README.md) · [公司案例](../README.md) · [生态位地图](../atlas/README.md)
 
-本索引给91家公司各选择两个具有教学价值的观察角度和一个具体检查问题。它不是客观企业分类、得分、排名、或公司声称的战略。部分问题针对历史失败、产品或一段业务，不是集团当前状态。沿链接回到原公司故事、产品、员工资料，再找能回答问题的证据。
+本索引给103家公司各选择两个具有教学价值的观察角度和一个具体检查问题。它不是客观企业分类、得分、排名、或公司声称的战略。部分问题针对历史失败、产品或一段业务，不是集团当前状态。沿链接回到原公司故事、产品、员工资料，再找能回答问题的证据。
 
 | 公司 | 首选模型 | 交叉模型 | 带着这个问题读 |
 | --- | --- | --- | --- |
@@ -97,3 +97,15 @@
 | [89 欧莱雅（L’Oréal）](../cases/89-loreal.md) | [护城河](03-moat.md) | [商业飞轮](01-flywheel.md) | 为什么同样是美妆产品，需要多个价位和品牌？ |
 | [90 日立制作所（Hitachi）](../cases/90-hitachi.md) | [第二增长曲线](02-second-curve.md) | [护城河](03-moat.md) | 为什么制造业公司后来会把工业设备和数据连接起来？ |
 | [91 松下控股（Panasonic）](../cases/91-panasonic.md) | [组织能力](04-organization.md) | [第二增长曲线](02-second-curve.md) | 从一个插头到一座新能源汽车电池工厂，能力如何迁移？ |
+| [92 阿斯麦（ASML）](../cases/92-asml.md) | [护城河](03-moat.md) | [组织能力](04-organization.md) | 一台机器为何需要整个产业链共同研发？ |
+| [93 台积电（TSMC）](../cases/93-tsmc.md) | [护城河](03-moat.md) | [资本配置](05-capital.md) | 没有自有消费芯片，怎样成为众多芯片设计商的工厂？ |
+| [94 三星电子（Samsung Electronics）](../cases/94-samsung.md) | [第二增长曲线](02-second-curve.md) | [资本配置](05-capital.md) | 为什么做电视的公司后来会同时造手机、存储芯片和晶圆？ |
+| [95 德州仪器（Texas Instruments）](../cases/95-texas-instruments.md) | [第二增长曲线](02-second-curve.md) | [资本配置](05-capital.md) | 为什么不追逐最小制程，也能在电子产业长期赚钱？ |
+| [96 仙童半导体（Fairchild Semiconductor）](../cases/96-fairchild.md) | [组织能力](04-organization.md) | [衰败与恢复](06-decline.md) | 为什么一个后来被收购的公司却成为硅谷创业谱系的起点？ |
+| [97 惠普（HP原公司及HP Inc.）](../cases/97-hp.md) | [第二增长曲线](02-second-curve.md) | [组织能力](04-organization.md) | 为什么卖电子仪器的创业公司后来让办公室拥有电脑和打印机？ |
+| [98 施乐（Xerox）](../cases/98-xerox.md) | [衰败与恢复](06-decline.md) | [第二增长曲线](02-second-curve.md) | 为什么发明未来办公室的公司却没有掌控个人计算机时代？ |
+| [99 佳能（Canon）](../cases/99-canon.md) | [护城河](03-moat.md) | [第二增长曲线](02-second-curve.md) | 一台相机的光学能力怎样变成多个工业市场的进入券？ |
+| [100 东芝（Toshiba）](../cases/100-toshiba.md) | [衰败与恢复](06-decline.md) | [资本配置](05-capital.md) | 为什么一家公司创造了笔记本和闪存的先驱产品，后来却不得不重组？ |
+| [101 博世（Robert Bosch）](../cases/101-bosch.md) | [护城河](03-moat.md) | [第二增长曲线](02-second-curve.md) | 为什么一家没有自有整车品牌的零部件公司能深度参与汽车产业？ |
+| [102 Arm（安谋架构授权）](../cases/102-arm.md) | [护城河](03-moat.md) | [组织能力](04-organization.md) | 不直接制造芯片，为什么能收取许多芯片设计的授权费用？ |
+| [103 高通（Qualcomm）](../cases/103-qualcomm.md) | [护城河](03-moat.md) | [第二增长曲线](02-second-curve.md) | 为什么一家公司能向手机产业同时销售芯片和授予技术许可？ |

@@ -36,7 +36,7 @@ def save(name):
 out=[]
 entries=[]
 rows=dict(row.split('|',1) for row in (A/'routes.txt').read_text().splitlines())
-files=sorted((ROOT/'cases').glob('*.md'))
+files=sorted((ROOT/'cases').glob('*.md'),key=lambda p:int(p.stem.split('-',1)[0]))
 assert rows.keys()=={p.stem for p in files}
 for i,p in enumerate(files,1):
  row=rows[p.stem]

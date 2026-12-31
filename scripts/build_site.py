@@ -29,7 +29,7 @@ def clean(s):
     s = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", s)
     return html.unescape(re.sub(r"<[^>]*>", "", s).replace("**", "").replace("\\|","|")).strip()
 def slug_for(s):
-    m = re.search(r"(?:cases|products|culture|compensation)/([\d]{2}-[\w-]+)\.md", s)
+    m = re.search(r"(?:cases|products|culture|compensation)/([\d]{2,}-[\w-]+)\.md", s)
     return m.group(1) if m else ""
 def img_src(s):
     m = re.search(r'<img\s+[^>]*src="([^"]+)"', s, re.I)
@@ -68,7 +68,7 @@ def build_data():
         if len(r)<5 or not (slug:=slug_for(r[0])): continue
         companies[slug].update(productStory=clean(r[2]), latest=clean(r[3]), latestSource=first_link(r[4])[1])
     products=[]
-    for slug,c in sorted(companies.items()):
+    for slug,c in sorted(companies.items(),key=lambda x:int(x[0].split('-',1)[0])):
         text=read(f"products/{slug}.md")
         sections=re.split(r'<a name="(p\d+)"></a>', text)
         for anchor,section in zip(sections[1::2], sections[2::2]):
@@ -94,7 +94,7 @@ def build_data():
             figs=[dict(label=clean(a),src=f"{group}/{b}") for a,b in re.findall(r"!\[([^\]]+)\]\((figures/[^)]+\.svg)\)",s)]
             topics.append(dict(group=group, title=s.splitlines()[0].lstrip("# "), path=f"{group}/{p.stem}.html", figures=figs))
     galleries=[]
-    for c in sorted(companies.values(),key=lambda x:x["slug"]):
+    for c in sorted(companies.values(),key=lambda x:int(x["slug"].split("-",1)[0])):
         galleries.append(dict(title=c["title"],src=c["diagram"],path=f"cases/{c['slug']}.html#图解开场",kind="企业机制",slug=c["slug"]))
     for p in products:
         if p["diagram"]:
@@ -114,7 +114,7 @@ def build_data():
     datasets={key:dataset(p) for key,p in (
         ("industry","comparisons/data.csv"),("models","frameworks/data.csv"),
         ("pay","compensation/data.csv"),("career","compensation/career-metrics.csv"))}
-    return dict(companies=sorted(companies.values(),key=lambda x:x["slug"]),products=products,
+    return dict(companies=sorted(companies.values(),key=lambda x:int(x["slug"].split("-",1)[0])),products=products,
                 topics=topics, galleries=galleries, datasets=datasets,
                 categories=list(CATEGORIES.values()), stats=dict(companies=len(companies),
                     products=len(products),figures=len(galleries),topics=len(topics),
@@ -195,7 +195,7 @@ def article(p,out,mdset,assetset):
     toc_html='<nav class="article-toc" aria-label="章节导航"><strong>本篇目录</strong>'+''.join(toc)+'</nav>' if toc else ""
     slug=p.stem
     quick=""
-    if re.fullmatch(r"\d{2}-[\w-]+",slug) and p.parent.name in {"cases","products","culture","compensation"}:
+    if re.fullmatch(r"\d{2,}-[\w-]+",slug) and p.parent.name in {"cases","products","culture","compensation"}:
         quick='<div class="quicklinks">'+''.join(f'<a{" aria-current=\"page\"" if p.parent.name==folder else ""} href="{base}{folder}/{slug}.html">{label}</a>' for folder,label in (("cases","企业故事"),("products","产品成长史"),("culture","员工文化"),("compensation","薪酬与晋升")))+f'<a href="{base}index.html#timeline/{slug}">时间轴</a></div>'
     page=f'''<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{html.escape(title)} · 图解商业帝国</title><link rel="stylesheet" href="{base}assets/styles.css?v=apple-20261230"><script src="{base}assets/theme.js?v=apple-20261230"></script><script defer src="{base}assets/article.js?v=apple-20261230"></script></head><body>{nav(base)}<main class="article-shell"><div class="article-toolbar"><a href="{base}index.html#companies">← 返回企业图鉴</a><button id="mark-read" data-path="{html.escape(rel)}">标为已读</button><a href="{REPO}{rel}">原始 Markdown ↗</a></div>{quick}<div class="article-layout"><article class="prose">{body}</article>{toc_html}</div></main><footer class="footer">图解商业帝国 · 案例与公开证据 · <a href="{base}index.html">探索全书</a></footer><dialog id="image-dialog"><button aria-label="关闭放大图">关闭</button><img alt=""></dialog></body></html>'''
     dest=out/Path(rel).with_suffix(".html")

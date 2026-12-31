@@ -1,16 +1,16 @@
-# 重量级产品成长史 · 91 家公司 / 452 项产品与业务
+# 重量级产品成长史 · 103 家公司 / 492 项产品与业务
 
 [全书目录](../README.md) · [企业文化与员工发展](../culture/README.md) · [公司图鉴](../companies/README.md) · [生态位全景](../atlas/README.md)
 
-**从案例提炼方法：** [六种商业思维模型、91家公司对应表和SMART工作表](../frameworks/README.md)，以真实案例检验适用条件及反例。
+**从案例提炼方法：** [六种商业思维模型、103家公司对应表和SMART工作表](../frameworks/README.md)，以真实案例检验适用条件及反例。
 
 **跨企业对照：** [5篇专题、19张图解与真实数据](../comparisons/README.md)，对比云计算、AI、芯片、零售及成败路径。
 
 **资料核对截止：2026-12-30（北京时间）。** 原案例延续到最近有可靠公开证据的产品或经营节点；上市、预览、正式商用、交付、财务结果及未来计划分别标注。公司未公开的产品级营收、利润、市场份额不拿集团数据冒充。个别历史品牌无连续数据，明确记录可核实的最后节点与局限。
 
-[202项产品决策与成长图及10张专题图](../product-visuals/README.md)：覆盖91家公司，按真实需求、旧方案、新选择、扩张节点、数据与竞争边界阅读。原有335项及三批新纳入117项产品的史实、图片和资料保留。
+[242项产品决策与成长图及10张专题图](../product-visuals/README.md)：覆盖103家公司，按真实需求、旧方案、新选择、扩张节点、数据与竞争边界阅读。原有335项及四批新纳入157项产品的史实、图片和资料保留。
 
-**452 项各自独立展开**：背景与选择、成长故事、关键数据、竞争对手与验证、产品或服务视觉资料及出处。原有公司时间线继续保留；历史档案照片和原创机制图并列，逐产品入口直接跳至对应章节。历史业务、研究成果、失败项目和不同渠道按实际口径标明。图片为有出处的外链，少数难以取得合适照片的案例采用原创机制示意图；外部页面和图库可能变更。
+**492 项各自独立展开**：背景与选择、成长故事、关键数据、竞争对手与验证、产品或服务视觉资料及出处。原有公司时间线继续保留；历史档案照片和原创机制图并列，逐产品入口直接跳至对应章节。历史业务、研究成果、失败项目和不同渠道按实际口径标明。图片为有出处的外链，少数难以取得合适照片的案例采用原创机制示意图；外部页面和图库可能变更。
 
 每篇沿着真实需求、首版产品、产品化与扩张、规模证据和所遇限制展开；SMART（具体、可衡量、可实现、相关、有时限）是读者的复盘及试点验收框架，不是历史企业内部 KPI 的推定。
 
@@ -107,3 +107,15 @@
 | [欧莱雅（L’Oréal）](../cases/89-loreal.md#重量级产品成长史) | [4 项逐项详解](89-loreal.md) | 为什么同样是美妆产品，需要多个价位和品牌？ | 2026-10-22披露前九个月销售353.3亿欧元，同比报告增长7.7%、同口径增长6.9% | [核对资料](https://www.loreal-finance.com/eng/press-release/sales-30-september-2026) |
 | [日立制作所（Hitachi）](../cases/90-hitachi.md#重量级产品成长史) | [3 项逐项详解](90-hitachi.md) | 为什么制造业公司后来会把工业设备和数据连接起来？ | 截至2026-09-30六个月，归母净利4166.21亿日元；上年同期4728.62亿日元 | [核对资料](https://www.hitachi.com/content/dam/hitachi/global/en/ir/media/library/stock/hit_sr_fy2026_1_en.pdf) |
 | [松下控股（Panasonic）](../cases/91-panasonic.md#重量级产品成长史) | [4 项逐项详解](91-panasonic.md) | 从一个插头到一座新能源汽车电池工厂，能力如何迁移？ | 截至2026-09-30六个月净销售4.09252万亿日元，对比3.820476万亿，集团合并口径 | [核对资料](https://holdings.panasonic/content/dam/holdings/global/en/corporate/investors/pdf/securities-report/Semi-annualReport2027.pdf) |
+| [阿斯麦（ASML）](../cases/92-asml.md#重量级产品成长史) | [4 项逐项详解](92-asml.md) | 一台机器为何需要整个产业链共同研发？ | 2026-10-14披露Q3集团净销售117亿欧元、净利润50亿欧元、毛利率57.5% | [核对资料](https://www.investor.asml.com/news-releases/news-release-details/asml-reports-eu11.7-billion-total-net-sales-and-eu5.0-billion-net-income-q3-2026) |
+| [台积电（TSMC）](../cases/93-tsmc.md#重量级产品成长史) | [4 项逐项详解](93-tsmc.md) | 没有自有消费芯片，怎样成为众多芯片设计商的工厂？ | 2026-10-15披露Q3合并营收1.49424万亿新台币、净利7630.6亿新台币 | [核对资料](https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/526b65af7305df2dde6b9ece6812b1fdf1e49f9b/3Q26%20EarningsRelease.pdf#page=1) |
+| [三星电子（Samsung Electronics）](../cases/94-samsung.md#重量级产品成长史) | [4 项逐项详解](94-samsung.md) | 为什么做电视的公司后来会同时造手机、存储芯片和晶圆？ | 2026-10-29披露Q3合并营收195.3万亿韩元、营业利润107.4万亿韩元 | [核对资料](https://news.samsung.com/global/samsung-electronics-announces-third-quarter-2026-results) |
+| [德州仪器（Texas Instruments）](../cases/95-texas-instruments.md#重量级产品成长史) | [3 项逐项详解](95-texas-instruments.md) | 为什么不追逐最小制程，也能在电子产业长期赚钱？ | 2026-10-21披露Q3营收60.6亿美元、净利润24.3亿美元 | [核对资料](https://www.ti.com/en-us/about-ti/newsroom/news-releases/2026/2026-10-21-ti-reports-third-quarter-2026-financial-results-and-shareholder-returns) |
+| [仙童半导体（Fairchild Semiconductor）](../cases/96-fairchild.md#重量级产品成长史) | [3 项逐项详解](96-fairchild.md) | 为什么一个后来被收购的公司却成为硅谷创业谱系的起点？ | 2016年onsemi收购Fairchild；2026核对收购后公司官方历史，非独立财报 | [核对资料](https://www.onsemi.com/company/about-onsemi/company-history) |
+| [惠普（HP原公司及HP Inc.）](../cases/97-hp.md#重量级产品成长史) | [3 项逐项详解](97-hp.md) | 为什么卖电子仪器的创业公司后来让办公室拥有电脑和打印机？ | 2026-11-24 HP Inc.公布FY2026 GAAP稀释EPS2.62美元、自由现金流33亿美元 | [核对资料](https://investor.hp.com/news-events/news/news-details/2026/HP-Inc--Reports-Fiscal-2026-Full-Year-and-Fourth-Quarter-Results-Announces-Dividend-Increase/default.aspx) |
+| [施乐（Xerox）](../cases/98-xerox.md#重量级产品成长史) | [3 项逐项详解](98-xerox.md) | 为什么发明未来办公室的公司却没有掌控个人计算机时代？ | 2026-10-29 Q3营收18.7亿美元、GAAP净亏损10.15亿美元 | [核对资料](https://investors.xerox.com/node/31701) |
+| [佳能（Canon）](../cases/99-canon.md#重量级产品成长史) | [4 项逐项详解](99-canon.md) | 一台相机的光学能力怎样变成多个工业市场的进入券？ | 2026前九月合并净销售3.433357万亿日元，同比增长4.0%；营业利润3276.86亿日元 | [核对资料](https://global.canon/en/ir/results/2026/rslt2026q3e.pdf#page=2) |
+| [东芝（Toshiba）](../cases/100-toshiba.md#重量级产品成长史) | [3 项逐项详解](100-toshiba.md) | 为什么一家公司创造了笔记本和闪存的先驱产品，后来却不得不重组？ | 公司财务资料页确认2023-12-20退市，2026-12-22发布综合报告入口；不沿用公开上市市值 | [核对资料](https://www.global.toshiba/ww/ir/corporate.html) |
+| [博世（Robert Bosch）](../cases/101-bosch.md#重量级产品成长史) | [3 项逐项详解](101-bosch.md) | 为什么一家没有自有整车品牌的零部件公司能深度参与汽车产业？ | 2025年集团销售910亿欧元、经营EBIT18亿欧元；2026核对公司事实与数字页面（完整2026年度未披露） | [核对资料](https://www.bosch.com/company/facts-and-figures/) |
+| [Arm（安谋架构授权）](../cases/102-arm.md#重量级产品成长史) | [3 项逐项详解](102-arm.md) | 不直接制造芯片，为什么能收取许多芯片设计的授权费用？ | 2026-11-04 FY2027 Q2营收14.4亿美元，同比增长27%；非GAAP每股收益0.52美元 | [核对资料](https://www.sec.gov/Archives/edgar/data/1973239/000197323926000141/exhibit992fye27q230-sepx26.htm) |
+| [高通（Qualcomm）](../cases/103-qualcomm.md#重量级产品成长史) | [3 项逐项详解](103-qualcomm.md) | 为什么一家公司能向手机产业同时销售芯片和授予技术许可？ | 截至2026-09-27的FY2026 10-K：合并营收431.20亿美元（FY2025 442.84亿美元） | [核对资料](https://s204.q4cdn.com/645488518/files/content_files/QCOM-09-27-26-10-K_Final-v2-IR.pdf#page=57) |

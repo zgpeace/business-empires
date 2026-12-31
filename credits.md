@@ -184,3 +184,32 @@
 - 空中客车（Airbus） · A320 Family单通道客机：[1988年展示的A320原型机档案](https://commons.wikimedia.org/wiki/File:F-WWAI_A320-131_Airbus_Industrie%28prototype%29_FAB_SEP88_%2813753510323%29.jpg)（作者和许可见文件页）
 - 空中客车（Airbus） · A380超大型宽体客机：[Emirates A380客机照片](https://commons.wikimedia.org/wiki/File:Airbus_A380_Eirates.jpg)（作者和许可见文件页）
 - 3M（明尼苏达矿业制造公司） · Scotch遮蔽胶带和透明胶带：[Scotch零售胶带实物](https://commons.wikimedia.org/wiki/File:Scotch_tape.jpg)（作者和许可见文件页）
+
+## 第四批工业革命档案与品牌图（远程引用）
+
+各图为 Wikimedia Commons 的源文件外链，作者、原始来源、版权与许可见文件页；商标归权利人，非合作或背书。历史图不是宣传图。若远程资源受限，可用资料页与本书原创图；不将档案照伪称当时广告。仙童与惠普采用历史标志；部分历史档案为后期设备或相关厂房，见图注。
+
+| 公司 | 标志出处 | 档案图片及许可 |
+| --- | --- | --- |
+| 阿斯麦（ASML） | [品牌标志](https://commons.wikimedia.org/wiki/File:ASML_Logo.svg) | [荷兰Veldhoven ASML总部办公楼实拍（非光刻机）](https://commons.wikimedia.org/wiki/File:ASML_headquarters_Veldhoven.jpg) |
+| 台积电（TSMC） | [品牌标志](https://commons.wikimedia.org/wiki/File:TSMC_wordmark.svg) | [台积电晶圆十二A厂与总部建筑（非内部产线）](https://commons.wikimedia.org/wiki/File:TSMC_Fab_12A_01.jpg) |
+| 三星电子（Samsung Electronics） | [品牌标志](https://commons.wikimedia.org/wiki/File:Samsung_Black_icon.svg) | [2010年Samsung Galaxy S i9000实拍](https://commons.wikimedia.org/wiki/File:Samsung_i9000_galaxy_s.jpeg) |
+| 德州仪器（Texas Instruments） | [品牌标志](https://commons.wikimedia.org/wiki/File:Texas_Instruments_logo_2024.svg) | [1976年TI-30科学计算器LED显示版本](https://commons.wikimedia.org/wiki/File:Texas_Instruments_TI-30_Calculator.jpg) |
+| 仙童半导体（Fairchild Semiconductor） | [品牌标志](https://commons.wikimedia.org/wiki/File:Fairchild_Semiconductor_Logo.svg) | [1964年Fairchild TTµL-103 TTL双四输入NAND集成电路](https://commons.wikimedia.org/wiki/File:TT%C2%B5L-103.jpg) |
+| 惠普（HP原公司及HP Inc.） | [品牌标志](https://commons.wikimedia.org/wiki/File:HP_%282007%29.svg) | [美国Palo Alto原惠普车库现存建筑实拍](https://commons.wikimedia.org/wiki/File:HP_Garage.jpg) |
+| 施乐（Xerox） | [品牌标志](https://commons.wikimedia.org/wiki/File:Xerox_logo.svg) | [美国Business History and Technology博物馆的Xerox 914复印机](https://commons.wikimedia.org/wiki/File:Museumofbusinesshistoryandtechnology_%2832000833342%29.jpg) |
+| 佳能（Canon） | [品牌标志](https://commons.wikimedia.org/wiki/File:Canon_logo.svg) | [佳能EOS 650 35mm单反相机实拍](https://commons.wikimedia.org/wiki/File:CanonEos650.jpg) |
+| 东芝（Toshiba） | [品牌标志](https://commons.wikimedia.org/wiki/File:Toshiba_Logo.svg) | [东芝T1100便携电脑德国版实拍](https://commons.wikimedia.org/wiki/File:Toshiba_T1100_In_Betrieb.jpg) |
+| 博世（Robert Bosch） | [品牌标志](https://commons.wikimedia.org/wiki/File:Bosch-Logo.svg) | [Mack E7柴油机上的Bosch单体泵喷射系统](https://commons.wikimedia.org/wiki/File:Bosch_unit_pump.JPG) |
+| Arm（安谋架构授权） | [品牌标志](https://commons.wikimedia.org/wiki/File:Arm_logo_2025.svg) | [Acorn Risc PC的ARM710 CPU卡（早期Arm生态，非首代ARM1）](https://commons.wikimedia.org/wiki/File:Acorn-Risc-PC-ARM710-CPU.jpg) |
+| 高通（Qualcomm） | [品牌标志](https://commons.wikimedia.org/wiki/File:Qualcomm-Logo.svg) | [Qualcomm Snapdragon 450芯片实拍（非首代）](https://commons.wikimedia.org/wiki/File:Qualcomm_snapdragon_450_chipset.jpg) |
+
+### 第四批逐产品实物与档案图片
+
+- 阿斯麦（ASML） · EUV极紫外光刻（NXE）：[1990年代美国能源部EUV研究工具；技术史示例，并非ASML商用NXE](https://commons.wikimedia.org/wiki/File:Extreme_ultraviolet_lithography_tool.jpg)（作者和许可见文件页）
+- 三星电子（Samsung Electronics） · DRAM：从64K芯片到DDR与HBM：[三星DDR2内存模组（后续产品）](https://commons.wikimedia.org/wiki/File:Samsung_DDR2_RAM.jpg)（作者和许可见文件页）
+- 惠普（HP原公司及HP Inc.） · 个人电脑与个人系统：[1968年HP早期2115A计算机（PC之前的计算历史）](https://commons.wikimedia.org/wiki/File:Hewlett_Packard_2115A_Computer_%281968%29.jpg)（作者和许可见文件页）
+- 惠普（HP原公司及HP Inc.） · LaserJet与Instant Ink打印生态：[HP LaserJet 4实拍，较后期产品，不是1984首代](https://commons.wikimedia.org/wiki/File:HP_LaserJet_4.jpg)（作者和许可见文件页）
+- 施乐（Xerox） · Xerox Alto与PARC个人计算实验：[馆藏Xerox Alto个人工作站](https://commons.wikimedia.org/wiki/File:Xerox_Alto_computer.jpg)（作者和许可见文件页）
+- 佳能（Canon） · NP-1100与办公数字多功能设备：[佳能后期imageRUNNER Advance C7570i多功能复印设备](https://commons.wikimedia.org/wiki/File:Canon_ImageRUNNER_Advance_C7570i_photocopier.jpg)（作者和许可见文件页）
+- 博世（Robert Bosch） · ABS电子防抱死制动系统：[计算机历史博物馆藏Bosch ABS-2控制器](https://commons.wikimedia.org/wiki/File:Bosch_ABS-2_anti-lock_brake_controller_at_CHM.jpg)（作者和许可见文件页）
