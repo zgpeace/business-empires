@@ -1,12 +1,12 @@
 # 产品图解阅读室｜从普通人的问题看产品如何长大
 
-[首页](../README.md) · [全部797项产品故事](../products/README.md) · [175家公司机制图](../visuals/README.md)
+[首页](../README.md) · [全部857项产品故事](../products/README.md) · [187家公司机制图](../visuals/README.md)
 
-**从案例提炼方法：** [六种商业思维模型、175家公司对应表和SMART工作表](../frameworks/README.md)，以真实案例检验适用条件及反例。
+**从案例提炼方法：** [六种商业思维模型、187家公司对应表和SMART工作表](../frameworks/README.md)，以真实案例检验适用条件及反例。
 
 **跨企业对照：** [5篇专题、19张图解与真实数据](../comparisons/README.md)，对比云计算、AI、芯片、零售及成败路径。
 
-这一阶段为 **547 项代表产品、业务、失败项目和研究系统** 单独制作决策与演进图，覆盖全部 175 家公司。每张图先问一个具体问题，画出原先的解决方式和新的选择，再以三个关键节点展示扩张过程。原档案中的产品实物、服务或历史照片全部保留；这些新图是原创机制或数据示意，不是历史实物照片、真实界面截图或公司宣传画。
+这一阶段为 **610 项代表产品、业务、失败项目和研究系统** 单独制作决策与演进图，覆盖全部 187 家公司。每张图先问一个具体问题，画出原先的解决方式和新的选择，再以三个关键节点展示扩张过程。原档案中的产品实物、服务或历史照片全部保留；这些新图是原创机制或数据示意，不是历史实物照片、真实界面截图或公司宣传画。
 
 ## 读图示范
 
@@ -26,7 +26,7 @@
 
 [图解 RDS](01-amazon-p07.svg) · [图解 Bedrock](01-amazon-p13.svg) · [图解 CUDA](51-nvidia-p03.svg) · [图解 DGX](51-nvidia-p05.svg) · [图解 MCP](53-anthropic-p06.svg)
 
-## 按产品查找：547张产品决策与成长图
+## 按产品查找：610张产品决策与成长图
 
 | 公司 | 产品或业务 | 先问一个问题 | 读图 | 读完整故事 |
 | --- | --- | --- | --- | --- |
@@ -577,6 +577,69 @@
 | 美的集团（Midea） | 多联机、楼宇控制与数据中心冷却 | 大型公共建筑和数据中心负荷集中，设备与能耗需要整体管理。 | [图解](175-midea-p04.svg) | [故事](../products/175-midea.md#p04) |
 | 美的集团（Midea） | KUKA工业机器人与自动化 | 工厂需精准、可重复动作，例如搬运、装配与不同负载零件的柔性生产。 | [图解](175-midea-p05.svg) | [故事](../products/175-midea.md#p05) |
 | 美的集团（Midea） | 安得智联与物流协同 | 大型家电零件与整机的库存和跨仓配送复杂，旺季订单容易造成库存错配。 | [图解](175-midea-p06.svg) | [故事](../products/175-midea.md#p06) |
+| 美国铝业（Alcoa） | Hall–Héroult原铝冶炼 | 一件重量不大的金属器具却比多数日用金属贵得多；小批实验成功仍不代表可负担。 | [图解](176-alcoa-p01.svg) | [故事](../products/176-alcoa.md#p01) |
+| 美国铝业（Alcoa） | 铝土矿与氧化铝 | 冶炼厂需要连续稳定的氧化铝，矿石品位和运输变化会使工厂停料。 | [图解](176-alcoa-p02.svg) | [故事](../products/176-alcoa.md#p02) |
+| 美国铝业（Alcoa） | 轧制板材、航空铝与罐材（历史） | 飞机减重意味着运输和燃油收益，饮料罐则要求薄、成形好和批次一致。 | [图解](176-alcoa-p03.svg) | [故事](../products/176-alcoa.md#p03) |
+| 美国铝业（Alcoa） | ELYSIS惰性阳极技术 | 传统制铝消耗碳基阳极并产生排放，电力低碳化不能单独解决工艺排放。 | [图解](176-alcoa-p04.svg) | [故事](../products/176-alcoa.md#p04) |
+| 陶氏化学（Dow） | 盐水制溴与基础化学（历史） | 药品与染料工业需稳定化学原料，而天然盐水中有可回收的成分。 | [图解](177-dow-p01.svg) | [故事](../products/177-dow.md#p01) |
+| 陶氏化学（Dow） | 聚乙烯与包装材料 | 食物储运同时需要阻水、韧性、可热封和低成本，单一树脂未必满足全部条件。 | [图解](177-dow-p02.svg) | [故事](../products/177-dow.md#p02) |
+| 陶氏化学（Dow） | 聚氨酯材料 | 保温、软垫、粘接和轻质部件要求多种硬度、密度与耐久性能。 | [图解](177-dow-p03.svg) | [故事](../products/177-dow.md#p03) |
+| 陶氏化学（Dow） | Dow Corning硅材料 | 电子密封、工业粘接和建筑耐候需要材料适应温差与潮湿的长期考验。 | [图解](177-dow-p04.svg) | [故事](../products/177-dow.md#p04) |
+| 陶氏化学（Dow） | 苯乙烯与历史泡沫塑料 | 建筑、运输和工业设备要用轻质可成形塑料及绝热材料，普通金属太重。 | [图解](177-dow-p05.svg) | [故事](../products/177-dow.md#p05) |
+| 帝国化学工业（ICI） | 基础化学联合生产 | 单厂面对国际大化工企业时研发和原料能力有限，投入大、需求周期波动。 | [图解](178-ici-p01.svg) | [故事](../products/178-ici.md#p01) |
+| 帝国化学工业（ICI） | Perspex透明丙烯酸板 | 需要透明又可成形的轻质材料，玻璃重且有破碎风险。 | [图解](178-ici-p02.svg) | [故事](../products/178-ici.md#p02) |
+| 帝国化学工业（ICI） | 聚乙烯与工业塑料 | 电缆绝缘及包装需要轻且有良好绝缘和化学稳定性的材料。 | [图解](178-ici-p03.svg) | [故事](../products/178-ici.md#p03) |
+| 帝国化学工业（ICI） | Terylene聚酯纤维 | 纺织品需要更耐磨、易护理且规模化的纤维供给，棉、毛单一来源受季节影响。 | [图解](178-ici-p04.svg) | [故事](../products/178-ici.md#p04) |
+| 帝国化学工业（ICI） | Dulux装饰涂料 | 家庭刷墙希望颜色稳定、容易施工、能长久覆盖，不想自行调制化工原料。 | [图解](178-ici-p05.svg) | [故事](../products/178-ici.md#p05) |
+| 帝国化学工业（ICI） | 制药与Zeneca分拆（历史） | 化学实验中可产生治疗疾病的候选分子，但临床验证、监管和专利逻辑不同于大宗化学。 | [图解](178-ici-p06.svg) | [故事](../products/178-ici.md#p06) |
+| 凡士通（Firestone） | 汽车充气轮胎与福特供应 | 大量新汽车上路后，用户需要可持续更换的耐用轮胎，整车厂需要一致规格。 | [图解](179-firestone-p01.svg) | [故事](../products/179-firestone.md#p01) |
+| 凡士通（Firestone） | 农机轮胎 | 泥地里重型农机容易打滑、压实土壤，钢轮道路行驶不便。 | [图解](179-firestone-p02.svg) | [故事](../products/179-firestone.md#p02) |
+| 凡士通（Firestone） | 商用车、车队与翻新 | 物流车每停一天都损失运营收入，轮胎可用寿命与维修安排影响成本。 | [图解](179-firestone-p03.svg) | [故事](../products/179-firestone.md#p03) |
+| 凡士通（Firestone） | Firestone Complete Auto Care | 用户换胎往往同时涉及保养检查，重复找店增加时间与不确定。 | [图解](179-firestone-p04.svg) | [故事](../products/179-firestone.md#p04) |
+| 凡士通（Firestone） | Wilderness AT及质量危机（反面案例） | SUV轮胎长期承载、温度、胎压及制造一致性须在真实使用条件下验证。 | [图解](179-firestone-p05.svg) | [故事](../products/179-firestone.md#p05) |
+| 古德里奇（B.F. Goodrich／百路驰） | 工业橡胶制品（历史） | 工厂和交通机械需要柔性、耐磨和密封材料，天然橡胶原料不等于可用零件。 | [图解](180-goodrich-p01.svg) | [故事](../products/180-goodrich.md#p01) |
+| 古德里奇（B.F. Goodrich／百路驰） | 无内胎汽车轮胎 | 旧式胎的内胎与外胎分离，维护麻烦，漏气和装配是用户痛点。 | [图解](180-goodrich-p02.svg) | [故事](../products/180-goodrich.md#p02) |
+| 古德里奇（B.F. Goodrich／百路驰） | 子午线与All-Terrain T/A | 用户希望公路胎寿命和操控之外，也应付非铺装土石路。 | [图解](180-goodrich-p03.svg) | [故事](../products/180-goodrich.md#p03) |
+| 古德里奇（B.F. Goodrich／百路驰） | 商业飞机起落架、轮与制动（航天谱系） | 民航需要飞机落地承载、制动、可靠维修，部件必须通过严格适航验证。 | [图解](180-goodrich-p04.svg) | [故事](../products/180-goodrich.md#p04) |
+| 普利司通（Bridgestone） | 乘用车子午线与Potenza | 高速驾驶、雨天制动、节能与耐磨是同时存在、相互制约的需求。 | [图解](181-bridgestone-p01.svg) | [故事](../products/181-bridgestone.md#p01) |
+| 普利司通（Bridgestone） | 卡客车与车队翻新解决方案 | 车队运输成本受每公里磨损和停运影响，纯粹最低采购价未必最省。 | [图解](181-bridgestone-p02.svg) | [故事](../products/181-bridgestone.md#p02) |
+| 普利司通（Bridgestone） | 矿山和工程机械巨型轮胎 | 露天矿重型运输车停工昂贵，载荷与地面条件远超乘用车。 | [图解](181-bridgestone-p03.svg) | [故事](../products/181-bridgestone.md#p03) |
+| 普利司通（Bridgestone） | Run-flat缺气保用轮胎 | 车辆失压时驾驶者需要安全到达维修地点，传统备胎占用空间且换胎不便。 | [图解](181-bridgestone-p04.svg) | [故事](../products/181-bridgestone.md#p04) |
+| 普利司通（Bridgestone） | Firestone品牌与北美服务网络 | 美国车主和厂商已有信任品牌和维修网，新进入者从零建设耗时。 | [图解](181-bridgestone-p05.svg) | [故事](../products/181-bridgestone.md#p05) |
+| 韩华集团（Hanwha） | PVC、PE等基础化学材料 | 韩国制造业需要管材、包装和工业部件的原材料，本地供给提高稳定性。 | [图解](182-hanwha-p01.svg) | [故事](../products/182-hanwha.md#p01) |
+| 韩华集团（Hanwha） | Hanwha Life寿险 | 家庭与企业面临长期风险，需要有偿付能力的机构承保和管理长期资金。 | [图解](182-hanwha-p02.svg) | [故事](../products/182-hanwha.md#p02) |
+| 韩华集团（Hanwha） | Qcells太阳能电池与组件 | 工商业和居民需要可预测的发电成本；光伏性能、可靠性及供应决定项目收益。 | [图解](182-hanwha-p03.svg) | [故事](../products/182-hanwha.md#p03) |
+| 韩华集团（Hanwha） | 光伏开发、EPC与能源服务 | 客户愿买可用电，而不一定愿自行组织许可、设备、施工与维护。 | [图解](182-hanwha-p04.svg) | [故事](../products/182-hanwha.md#p04) |
+| 韩华集团（Hanwha） | Hanwha Ocean商船与海洋工程 | 全球航运需定制的大型商船和能源运输设备，建造周期及安全标准高。 | [图解](182-hanwha-p05.svg) | [故事](../products/182-hanwha.md#p05) |
+| SK集团 | 炼油及能源产品 | 制造业高速增长需要交通燃料、化学原料和可靠供给。 | [图解](183-sk-group-p01.svg) | [故事](../products/183-sk-group.md#p01) |
+| SK集团 | SK Telecom移动网络 | 消费者需要随地通信，企业需要覆盖与稳定的数据服务；网络前期投资大。 | [图解](183-sk-group-p02.svg) | [故事](../products/183-sk-group.md#p02) |
+| SK集团 | SK hynix DRAM与HBM | 计算设备必须反复读取大量数据；AI加速器尤其受数据搬运速度、带宽及能耗约束。 | [图解](183-sk-group-p03.svg) | [故事](../products/183-sk-group.md#p03) |
+| SK集团 | NAND闪存与企业SSD | 数据库和服务器需要掉电后仍保存数据，同时响应及时、耐写并能管理容量成本。 | [图解](183-sk-group-p04.svg) | [故事](../products/183-sk-group.md#p04) |
+| SK集团 | SK On动力电池 | 汽车电动化要求电池能量、寿命、安全、低温表现与大批生产一致性。 | [图解](183-sk-group-p05.svg) | [故事](../products/183-sk-group.md#p05) |
+| 现代摩比斯（Hyundai Mobis） | 底盘、座舱与前端模块 | 整车厂若在总装线逐个安装零件，调度、质量及接口误差增加。 | [图解](184-hyundai-mobis-p01.svg) | [故事](../products/184-hyundai-mobis.md#p01) |
+| 现代摩比斯（Hyundai Mobis） | 售后原厂零件配送 | 汽车使用十几年，事故、磨损和维护都需要匹配不同年份车型的零件。 | [图解](184-hyundai-mobis-p02.svg) | [故事](../products/184-hyundai-mobis.md#p02) |
+| 现代摩比斯（Hyundai Mobis） | 电驱与电池系统部件 | 电动汽车动力、功率转换、热管理和电池装配变成整车能效与可靠性关键。 | [图解](184-hyundai-mobis-p03.svg) | [故事](../products/184-hyundai-mobis.md#p03) |
+| 现代摩比斯（Hyundai Mobis） | ADAS与座舱智能电子 | 驾驶者需要安全辅助与清晰交互；车辆不同传感、控制和显示之间必须协作。 | [图解](184-hyundai-mobis-p04.svg) | [故事](../products/184-hyundai-mobis.md#p04) |
+| 现代摩比斯（Hyundai Mobis） | e-Corner/e-CCPM新型底盘（展示原型） | 城市狭窄停车场和未来移动平台需要不同转向及底盘空间布局。 | [图解](184-hyundai-mobis-p05.svg) | [故事](../products/184-hyundai-mobis.md#p05) |
+| 美国国际集团（AIG） | 商业财产与意外险 | 企业厂房发生事故或自然灾害会产生无法自行吸收的损失，贷款方也需要保障。 | [图解](185-aig-p01.svg) | [故事](../products/185-aig.md#p01) |
+| 美国国际集团（AIG） | 责任险及董事高管责任险（D&O） | 经营决策、职业行为和第三者损害可能带来长期诉讼与防御费用。 | [图解](185-aig-p02.svg) | [故事](../products/185-aig.md#p02) |
+| 美国国际集团（AIG） | 航空、海运及旅行特殊保险 | 飞机、货物或旅行跨多个国家，单次损失大且条件复杂。 | [图解](185-aig-p03.svg) | [故事](../products/185-aig.md#p03) |
+| 美国国际集团（AIG） | 寿险与退休产品（历史、Corebridge谱系） | 家庭寿命、退休收入与资产保值之间存在长期不确定。 | [图解](185-aig-p04.svg) | [故事](../products/185-aig.md#p04) |
+| 美国国际集团（AIG） | AIG Financial Products（历史失败业务） | 金融机构寻求转移复杂市场和信用风险，但模型与市场压力可能同时失效。 | [图解](185-aig-p05.svg) | [故事](../products/185-aig.md#p05) |
+| 三一重工（SANY） | 混凝土泵车与固定式泵 | 工地要把混凝土连续输送到指定位置，人工与传统吊运受施工高度、时效和质量限制。 | [图解](186-sany-p01.svg) | [故事](../products/186-sany.md#p01) |
+| 三一重工（SANY） | 挖掘机械 | 土方、道路和矿山工地需要在不同地质下高效挖装，设备闲置会损失工期。 | [图解](186-sany-p02.svg) | [故事](../products/186-sany.md#p02) |
+| 三一重工（SANY） | 起重机械 | 钢结构、工厂设备和重型组件需要安全吊装，项目高度、半径和重量条件不同。 | [图解](186-sany-p03.svg) | [故事](../products/186-sany.md#p03) |
+| 三一重工（SANY） | 桩工机械与旋挖钻机 | 高层建筑和桥梁基础要按地层施工，地质变化会影响成孔质量及工期。 | [图解](186-sany-p04.svg) | [故事](../products/186-sany.md#p04) |
+| 三一重工（SANY） | 路面机械与电动、数字设备 | 道路施工要完成铺筑压实，设备排放、能源和项目进度也成为采购考虑。 | [图解](186-sany-p05.svg) | [故事](../products/186-sany.md#p05) |
+| 米其林（Michelin） | 可拆卸自行车充气胎（历史） | 自行车途中爆胎时，永久粘结的旧轮胎需要费时修补，用户损失旅行时间。 | [图解](187-michelin-p01.svg) | [故事](../products/187-michelin.md#p01) |
+| 米其林（Michelin） | Michelin X子午线轮胎 | 汽车提速、长途出行增多，轮胎需改善耐磨、滚动与操纵。 | [图解](187-michelin-p02.svg) | [故事](../products/187-michelin.md#p02) |
+| 米其林（Michelin） | 卡车轮胎与翻新服务 | 货运公司计算的是单位公里总成本，而不是第一次买胎支出。 | [图解](187-michelin-p03.svg) | [故事](../products/187-michelin.md#p03) |
+| 米其林（Michelin） | 矿山与重型工程胎 | 露天矿运输车辆价值高，轮胎故障停机时间可能比换胎费用昂贵。 | [图解](187-michelin-p04.svg) | [故事](../products/187-michelin.md#p04) |
+| 米其林（Michelin） | 米其林指南与餐厅星级 | 1900年前后汽车旅行者寻找维修、加油住宿和就餐信息的成本很高。 | [图解](187-michelin-p05.svg) | [故事](../products/187-michelin.md#p05) |
+| 米其林（Michelin） | MICHELIN X Tweel免充气轮胎 | 工程小型车辆可能在施工碎屑环境反复扎胎，换胎令设备停运。 | [图解](187-michelin-p06.svg) | [故事](../products/187-michelin.md#p06) |
+| 美国运通 | 旅行支票 | 一位旅客要携带异地资金，但怕现金遗失。 | [图解](40-amex-p01.svg) | [故事](../products/40-amex.md#p01) |
+| 美国运通 | 签账卡 | 旅客消费后不愿随身带钱，商户希望得到付款保证。 | [图解](40-amex-p02.svg) | [故事](../products/40-amex.md#p02) |
+| 美国运通 | Membership Rewards | 持卡用户常用多个支付工具，权益必须真正可以使用。 | [图解](40-amex-p04.svg) | [故事](../products/40-amex.md#p04) |
 
 ## 算清楚一笔账：10张专题图
 

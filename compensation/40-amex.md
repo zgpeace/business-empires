@@ -2,7 +2,7 @@
 
 [全书目录](../README.md) · [中美薪酬横向对比](README.md) · [公司主案例](../cases/40-amex.md) · [员工文化](../culture/40-amex.md) · [逐产品故事](../products/40-amex.md)
 
-**资料核对日期：2026-12-30（北京时间）。** 薪酬均为公开来源快照，除明确注明外为税前或源未明税务口径，不是保证所得。中国指大陆；港澳台、境外子公司、合作方和平台从业者不能自动等同于母公司正式员工。职级来自该职位或来源标签，不是官方统一薪级。
+**资料核对日期：2026-12-31（北京时间）。** 薪酬均为公开来源快照，除明确注明外为税前或源未明税务口径，不是保证所得。中国指大陆；港澳台、境外子公司、合作方和平台从业者不能自动等同于母公司正式员工。职级来自该职位或来源标签，不是官方统一薪级。
 
 ## 薪酬机制与商业逻辑
 
@@ -25,6 +25,14 @@ Amex 银行/卡组织工程职级样本不同于销售、风控和高管；岗�
 - **软件工程师 · Software Engineer II**（December 15, 2026）：源表取整；与摘要精确值可能略异。 [S1](https://www.levels.fyi/companies/american-express/salaries/software-engineer/locations/united-states)
 - **软件工程师 · Software Engineer III**（December 15, 2026）：源表取整；与摘要精确值可能略异。 [S1](https://www.levels.fyi/companies/american-express/salaries/software-engineer/locations/united-states)
 - **软件工程师 · Band 35 Senior Software Engineer I**（December 15, 2026）：源表取整；与摘要精确值可能略异。 [S1](https://www.levels.fyi/companies/american-express/salaries/software-engineer/locations/united-states)
+
+### 2026年美国官方招聘增补（不是员工实际总包）
+
+| 岗位 | 年基本薪资 USD | 奖金与股票边界 | 官方招聘日期和来源 |
+| --- | --- | --- | --- |
+| Senior Software Engineer I | 123000–215250 | 另有奖金福利，未明股权。 岗位招聘底薪非实际员工总包。 | 2026-12-04 · [原岗位](https://careers.americanexpress.com/en/sites/CX_1/job/26017252) |
+| Staff AI Engineer - Personalization, Brand, Communications Tech | 144250–256250 | 另有奖金、适用时股权、福利。 岗位招聘底薪非实际员工总包。 | 2026-10-12 · [原岗位](https://careers.americanexpress.com/en/sites/CX_1/job/26013157/) |
+| Director - AI Engineering | 144250–256250 | 另有奖金、适用时股权、福利；与Staff区间相同不代表两者总包相同。 岗位招聘底薪非实际员工总包。 | 2026-12-15 · [原岗位](https://careers.americanexpress.com/en/sites/CX_1/job/26017753) |
 
 ## 中国大陆薪酬与不同职级
 
@@ -76,3 +84,4 @@ Amex U、Career Growth @ Amex、实时教练反馈及健康/心理支持 Healthy
 - S1 [American Express Software Engineer Salary in United States ／ $105K-$258K+ ／ Levels.fyi](https://www.levels.fyi/companies/american-express/salaries/software-engineer/locations/united-states) — B·匿名薪酬样本（Levels.fyi）；December 15, 2026。
 - [员工文化专题的原始来源与地区适用说明](../culture/40-amex.md#参考资料)。
 - [统一统计口径、数据局限及下载CSV](README.md)。
+

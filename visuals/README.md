@@ -1,14 +1,14 @@
 # 图解阅读室：先看图，再读企业故事
 
-[全书目录](../README.md) · [公司图鉴](../companies/README.md) · [797项产品故事](../products/README.md) · [全景路线图](../atlas/README.md)
+[全书目录](../README.md) · [公司图鉴](../companies/README.md) · [857项产品故事](../products/README.md) · [全景路线图](../atlas/README.md)
 
-**从案例提炼方法：** [六种商业思维模型、175家公司对应表和SMART工作表](../frameworks/README.md)，以真实案例检验适用条件及反例。
+**从案例提炼方法：** [六种商业思维模型、187家公司对应表和SMART工作表](../frameworks/README.md)，以真实案例检验适用条件及反例。
 
 **跨企业对照：** [5篇专题、19张图解与真实数据](../comparisons/README.md)，对比云计算、AI、芯片、零售及成败路径。
 
 这里不是另一份企业数据清单。选择一张图，从一笔订单、一件产品或一个关键取舍看进一家企业。图中**机制示意**与**历史实测数据**、**算术假设**分开标注；箭头要结合标题理解，相关不是因果证明。完整来源和企业档案在原章。
 
-**继续深入产品：** [547张产品决策图与10张计算专题图](../product-visuals/README.md)，将企业级机制深入到逐个产品的取舍、成长、资金流与竞争。
+**继续深入产品：** [610张产品决策图与10张计算专题图](../product-visuals/README.md)，将企业级机制深入到逐个产品的取舍、成长、资金流与竞争。
 
 ## 先从三个生活场景开始
 
@@ -30,7 +30,7 @@
 
 [对象储存 S3](../products/01-amazon.md#p05) · [计算实例 EC2](../products/01-amazon.md#p06) · [事件函数 Lambda](../products/01-amazon.md#p08)
 
-## 175 家公司：按问题而不是术语阅读
+## 187 家公司：按问题而不是术语阅读
 
 | 公司 | 图解关键问题 | 图解 | 原章 |
 | --- | --- | --- | --- |
@@ -209,6 +209,18 @@
 | 汉冶萍煤铁公司 | 钢铁厂为什么要同时控制矿山和煤矿，却没能稳住企业的资金与控制权？ | [成长路径](173-hanyeping.svg) | [故事](../cases/173-hanyeping.md#图解开场) |
 | 宝钢（宝钢股份／中国宝武谱系） | 中国为何选择在沿海建立大型现代钢厂，又怎样从吨数转向汽车与电机材料？ | [成长路径](174-baosteel.svg) | [故事](../cases/174-baosteel.md#图解开场) |
 | 美的集团（Midea） | 从小作坊做风扇到空调、压缩机与机器人，哪些能力能复用？ | [成长路径](175-midea.svg) | [故事](../cases/175-midea.md#图解开场) |
+| 美国铝业（Alcoa） | 昂贵的实验室金属，如何变成飞机、建筑与包装材料？ | [成长路径](176-alcoa.svg) | [故事](../cases/176-alcoa.md#图解开场) |
+| 陶氏化学（Dow） | 为什么从盐水提取化学品的公司能变成材料平台？ | [成长路径](177-dow.svg) | [故事](../cases/177-dow.md#图解开场) |
+| 帝国化学工业（ICI） | 为什么一家英国超级化工集团拆分成多个现代产业谱系？ | [成长路径](178-ici.svg) | [故事](../cases/178-ici.md#图解开场) |
+| 凡士通（Firestone） | 为什么从一条胎扩展到车辆全生命周期服务，却也遇到信任危机？ | [成长路径](179-firestone.svg) | [故事](../cases/179-firestone.md#图解开场) |
+| 古德里奇（B.F. Goodrich／百路驰） | 同一个品牌姓氏，为什么今天要分别去米其林和RTX寻找产品？ | [成长路径](180-goodrich.svg) | [故事](../cases/180-goodrich.md#图解开场) |
+| 普利司通（Bridgestone） | 为什么日本轮胎公司买下美国老品牌后，开始卖车队的使用结果？ | [成长路径](181-bridgestone.svg) | [故事](../cases/181-bridgestone.md#图解开场) |
+| 韩华集团（Hanwha） | 为什么工业材料集团可以同时做保险、太阳能和造船？ | [成长路径](182-hanwha.svg) | [故事](../cases/182-hanwha.md#图解开场) |
+| SK集团 | 一家纺织厂为什么走到AI芯片的核心供应链？ | [成长路径](183-sk-group.svg) | [故事](../cases/183-sk-group.md#图解开场) |
+| 现代摩比斯（Hyundai Mobis） | 车厂为什么把大量看不见的部件交给模块化供应商？ | [成长路径](184-hyundai-mobis.svg) | [故事](../cases/184-hyundai-mobis.md#图解开场) |
+| 美国国际集团（AIG） | 为什么懂风险的全球保险集团自己也曾陷入风险？ | [成长路径](185-aig.svg) | [故事](../cases/185-aig.md#图解开场) |
+| 三一重工（SANY） | 工程现场最难复制的是机器，还是机器背后的交付和服务？ | [成长路径](186-sany.svg) | [故事](../cases/186-sany.md#图解开场) |
+| 米其林（Michelin） | 轮胎公司为什么认真做餐厅指南，后来又怎样用技术做成轮胎巨头？ | [成长路径](187-michelin.svg) | [故事](../cases/187-michelin.md#图解开场) |
 
 ## 算一算：十个最值得用数字画出来的问题
 
@@ -289,3 +301,12 @@
 ### 第十批：能源与控制、产权、煤铁产业链及职业发展
 
 [能源与工业控制路径](industrial-power-automation.svg) · [UTC与GKN拆分谱系](utc-gkn-split.svg) · [煤铁产业链历史对照](kaiping-hanyeping-baosteel.svg) · [美的远航项目](midea-promotion-cohort.svg)
+
+### 第十一批：产权、财务、员工成长与支付机制
+
+- [材料与化工集团的产权边界](alcoa-ici-boundaries.svg)
+- [轮胎品牌产权变化](tire-brand-ownership.svg)
+- [韩国集团产业路径](sk-hanwha-portfolio.svg)
+- [AIG保险承保经营](aig-underwriting.svg)
+- [米其林4–6年管培目标](michelin-promotion-path.svg)
+- [美国运通闭环网络](amex-network-economics.svg)

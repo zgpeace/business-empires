@@ -435,3 +435,49 @@
 - 汉冶萍煤铁公司 · 汉阳铁厂钢轨与钢铁：[汉阳铁厂历史影像（《亚东印画辑》）](https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_05_072_%22%E6%BC%A2%E9%99%BD%E9%90%B5%E5%BB%A0%EF%BC%88%E6%B9%96%E5%8C%97%E7%9C%81%EF%BC%89%22.jpg)（作者及许可见文件页）
 - 宝钢（宝钢股份／中国宝武谱系） · 一贯制钢铁与热轧钢卷：[宝钢集团相关实景档案（非2026产线状态）](https://commons.wikimedia.org/wiki/File:Baosteel_Group_%28424284468%29.jpg)（作者及许可见文件页）
 - 美的集团（Midea） · 多联机、楼宇控制与数据中心冷却：[美的MDV-X商用多联机实物](https://commons.wikimedia.org/wiki/File:Midea_MDV-X.jpg)（作者及许可见文件页）
+
+## 第十一批工业革命档案与品牌图（远程引用）
+
+各图为 Wikimedia Commons 的源文件外链，作者、原始来源、版权与许可见文件页；商标归权利人，非合作或背书。历史图不是宣传图。若远程资源受限，可用资料页与本书原创图；不将档案照伪称当时广告。部分历史档案为后期设备或相关厂房，见图注。
+
+| 公司 | 标志出处 | 档案图片及许可 |
+| --- | --- | --- |
+| 美国铝业（Alcoa） | [品牌标志](https://commons.wikimedia.org/wiki/File:Alcoa-logo.jpg) | [冰岛Reyðarfjörður的Alcoa冶炼厂实景](https://commons.wikimedia.org/wiki/File:Alcoa_Reydarfj%C3%B6rdur.JPG) |
+| 陶氏化学（Dow） | [品牌标志](https://commons.wikimedia.org/wiki/File:Dow_Chemical_logo.svg) | [陶氏乳胶厂历史馆藏照](https://commons.wikimedia.org/wiki/File:Dow_Chemical_Company_Latex_plant_-_DPLA_-_a101dce77ab4fc6c2062ba0016faf4ff.jpg) |
+| 帝国化学工业（ICI） | [品牌标志](https://commons.wikimedia.org/wiki/File:ICI_logo_low_res.png) | [1955年ICI英国工厂分布图档案](https://commons.wikimedia.org/wiki/File:ICI_UK_Works_Map_May_1955.png) |
+| 凡士通（Firestone） | [品牌标志](https://commons.wikimedia.org/wiki/File:Firestone.svg) | [早期Red Ball运输公司使用Firestone的历史广告](https://commons.wikimedia.org/wiki/File:We_Are_Now_Using_Firestone_Exclusively_-_Red_Ball_Transportation_Co._Firestone_Ad.jpg) |
+| 古德里奇（B.F. Goodrich／百路驰） | [品牌标志](https://commons.wikimedia.org/wiki/File:BF-GoodrichVintageLogo.png) | [雪佛兰车轮及BFGoodrich All-Terrain T/A轮胎实物](https://commons.wikimedia.org/wiki/File:Chevrolet_Wheel_with_BFGoodrich_All-Terrain_TA_Tire.jpg) |
+| 普利司通（Bridgestone） | [品牌标志](https://commons.wikimedia.org/wiki/File:Bridgestone_logo.svg) | [Bridgestone Potenza轮胎实物](https://commons.wikimedia.org/wiki/File:Bridgestone_Potenza_tyres.jpg) |
+| 韩华集团（Hanwha） | [品牌标志](https://commons.wikimedia.org/wiki/File:Hanwha_logo.svg) | [韩华Qcells美国Dalton工厂图片](https://commons.wikimedia.org/wiki/File:Hanwha_Q_CELLS_Dalton_J_009.jpg) |
+| SK集团 | [品牌标志](https://commons.wikimedia.org/wiki/File:SK_logo.svg) | [SK hynix DDR3存储芯片实例（不是HBM）](https://commons.wikimedia.org/wiki/File:SK_hynix_H5TQ2G63FFR-PBC_20150616.jpg) |
+| 现代摩比斯（Hyundai Mobis） | [品牌标志](https://commons.wikimedia.org/wiki/File:Hyundai_Mobis_Logo.svg) | [2023 IAA Hyundai Mobis e-CCPM平台展示（原型/展示件）](https://commons.wikimedia.org/wiki/File:Hyundai_Mobis_e-CCPM-Platform_IAA_2023_1X7A0019.jpg) |
+| 美国国际集团（AIG） | [品牌标志](https://commons.wikimedia.org/wiki/File:AIG_logo.svg) | [纽约American International Building历史建筑外观](https://commons.wikimedia.org/wiki/File:American_International_Building.jpg) |
+| 三一重工（SANY） | [品牌标志](https://commons.wikimedia.org/wiki/File:Logo_Sany_Heavy_Industry_Co.%2C_Ltd.svg) | [三一混凝土泵车设备实物](https://commons.wikimedia.org/wiki/File:Sany_concrete_pump_trucks1.jpg) |
+| 米其林（Michelin） | [品牌标志](https://commons.wikimedia.org/wiki/File:Michelin_Wordmark.svg) | [MICHELIN X Tweel SSL免充气轮胎实物（非1946子午线首发）](https://commons.wikimedia.org/wiki/File:MICHELIN_X_Tweel_SSL.JPG) |
+
+### 第十一批逐产品实物与档案图片
+
+- 美国铝业（Alcoa） · 铝土矿与氧化铝：[美国阿肯色州Alcoa矿山铝土矿标本](https://commons.wikimedia.org/wiki/File:Pisolitic_bauxite_%28Alcoa_Bauxite_Mine%2C_Arkansas%2C_USA%29_2.jpg)（作者和许可见文件页）
+- 陶氏化学（Dow） · 苯乙烯与历史泡沫塑料：[历史Styrofoam保温宣传展品馆藏](https://commons.wikimedia.org/wiki/File:Promotional_display_for_Styrofoam_insulation_-_DPLA_-_a4d2573f8b0cca37cd9294d0ab6d2593.jpg)（作者和许可见文件页）
+- 帝国化学工业（ICI） · Dulux装饰涂料：[香港荷李活道ICI Dulux涂料历史店铺照片（时期与市场限定）](https://commons.wikimedia.org/wiki/File:HK_Central_Hollywood_Road_Yuen_Fat_Ho_ICI_Dulux_shop.JPG)（作者和许可见文件页）
+- 凡士通（Firestone） · 汽车充气轮胎与福特供应：[Firestone无内胎轮胎历史广告（非1906首发型号）](https://commons.wikimedia.org/wiki/File:Firestone_Tubeless_tyres.jpg)（作者和许可见文件页）
+- 凡士通（Firestone） · 农机轮胎：[历史Firestone拖拉机轮胎展品档案](https://commons.wikimedia.org/wiki/File:Firestone_Tractor_and_Farm_Implement_Tires%2C_Save_Fuel%2C_Time%2C_Money%2C_tractor_on_exhibit_%28NBY_417310%29.jpg)（作者和许可见文件页）
+- 凡士通（Firestone） · Wilderness AT及质量危机（反面案例）：[特定历史Wilderness AT轮胎实物，非当前所有产品](https://commons.wikimedia.org/wiki/File:Firestone_Wilderness_AT_P235_75R15.png)（作者和许可见文件页）
+- 三一重工（SANY） · 挖掘机械：[三一SY35U挖掘机实例](https://commons.wikimedia.org/wiki/File:Excavator_Sany_SY35U.jpg)（作者和许可见文件页）
+- 三一重工（SANY） · 起重机械：[SANY SCC550C履带起重机实例](https://commons.wikimedia.org/wiki/File:Sany_SCC550C_crane_01.jpg)（作者和许可见文件页）
+- 米其林（Michelin） · 矿山与重型工程胎：[Michelin巨型工程轮胎实物（非1959首发）](https://commons.wikimedia.org/wiki/File:Michelin_59-80R63XDR_5230.JPG)（作者和许可见文件页）
+- 米其林（Michelin） · 米其林指南与餐厅星级：[米其林指南相关视觉档案（非1900首版，请见源文件说明）](https://commons.wikimedia.org/wiki/File:Guide_Michelin.png)（作者和许可见文件页）
+- 美国铝业（Alcoa） · Hall–Héroult原铝冶炼：[冰岛Reyðarfjörður的Alcoa冶炼厂实景](https://commons.wikimedia.org/wiki/File:Alcoa_Reydarfj%C3%B6rdur.JPG)（作者及许可见文件页）
+- 帝国化学工业（ICI） · 基础化学联合生产：[1955年ICI英国工厂分布图档案](https://commons.wikimedia.org/wiki/File:ICI_UK_Works_Map_May_1955.png)（作者及许可见文件页）
+- 凡士通（Firestone） · 商用车、车队与翻新：[早期Red Ball运输公司使用Firestone的历史广告](https://commons.wikimedia.org/wiki/File:We_Are_Now_Using_Firestone_Exclusively_-_Red_Ball_Transportation_Co._Firestone_Ad.jpg)（作者及许可见文件页）
+- 古德里奇（B.F. Goodrich／百路驰） · 子午线与All-Terrain T/A：[雪佛兰车轮及BFGoodrich All-Terrain T/A轮胎实物](https://commons.wikimedia.org/wiki/File:Chevrolet_Wheel_with_BFGoodrich_All-Terrain_TA_Tire.jpg)（作者及许可见文件页）
+- 普利司通（Bridgestone） · 乘用车子午线与Potenza：[Bridgestone Potenza轮胎实物](https://commons.wikimedia.org/wiki/File:Bridgestone_Potenza_tyres.jpg)（作者及许可见文件页）
+- 韩华集团（Hanwha） · Qcells太阳能电池与组件：[韩华Qcells美国Dalton工厂图片](https://commons.wikimedia.org/wiki/File:Hanwha_Q_CELLS_Dalton_J_009.jpg)（作者及许可见文件页）
+- SK集团 · SK hynix DRAM与HBM：[SK hynix DDR3存储芯片实例（不是HBM）](https://commons.wikimedia.org/wiki/File:SK_hynix_H5TQ2G63FFR-PBC_20150616.jpg)（作者及许可见文件页）
+- 现代摩比斯（Hyundai Mobis） · e-Corner/e-CCPM新型底盘（展示原型）：[2023 IAA Hyundai Mobis e-CCPM平台展示（原型/展示件）](https://commons.wikimedia.org/wiki/File:Hyundai_Mobis_e-CCPM-Platform_IAA_2023_1X7A0019.jpg)（作者及许可见文件页）
+- 三一重工（SANY） · 混凝土泵车与固定式泵：[三一混凝土泵车设备实物](https://commons.wikimedia.org/wiki/File:Sany_concrete_pump_trucks1.jpg)（作者及许可见文件页）
+- 米其林（Michelin） · MICHELIN X Tweel免充气轮胎：[MICHELIN X Tweel SSL免充气轮胎实物（非1946子午线首发）](https://commons.wikimedia.org/wiki/File:MICHELIN_X_Tweel_SSL.JPG)（作者及许可见文件页）
+
+### 美国运通补充真实产品照片
+
+- [约2012年购入的四张50美元旅行支票实物（Wikimedia Commons，作者与许可见文件页）](https://commons.wikimedia.org/wiki/File:Four_Travelers_Cheques_of_50_USD_each%2C_issued_by_American_Express%2C_bought_ca._2012%2C_have_long_been_spent.jpg)

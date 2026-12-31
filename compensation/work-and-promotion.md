@@ -2,7 +2,7 @@
 
 [薪酬总览](README.md) · [同岗对照](same-role-benchmark.md) · [结构化职业指标CSV](career-metrics.csv)
 
-截至2026-12-31：145 条职业发展、工作强度、股权覆盖及合同工资阶梯指标（含已有证据的结构化记录与本轮新证据）。实际首次晋升平均时间、晋升准备、内部录用比例、员工晋升率、职业发展人数、工时偏好和实际工时**不能混排**。
+截至2026-12-31：169 条职业发展、工作强度、股权覆盖及合同工资阶梯指标（含已有证据的结构化记录与本轮新证据）。实际首次晋升平均时间、晋升准备、内部录用比例、员工晋升率、职业发展人数、工时偏好和实际工时**不能混排**。
 
 ## 1. 晋升速度的真正证据
 
@@ -240,6 +240,18 @@ Comparably非概率抽样；不能把其总评价人数当成某一道工时问�
 | [汉冶萍煤铁公司](173-hanyeping.md) | 2 | 未核实逐级实际晋升耗时；具体指标见专章 |
 | [宝钢（宝钢股份／中国宝武谱系）](174-baosteel.md) | 2 | 未核实逐级实际晋升耗时；具体指标见专章 |
 | [美的集团（Midea）](175-midea.md) | 4 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [美国铝业（Alcoa）](176-alcoa.md) | 0 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [陶氏化学（Dow）](177-dow.md) | 0 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [帝国化学工业（ICI）](178-ici.md) | 1 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [凡士通（Firestone）](179-firestone.md) | 4 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [古德里奇（B.F. Goodrich／百路驰）](180-goodrich.md) | 1 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [普利司通（Bridgestone）](181-bridgestone.md) | 0 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [韩华集团（Hanwha）](182-hanwha.md) | 2 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [SK集团](183-sk-group.md) | 3 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [现代摩比斯（Hyundai Mobis）](184-hyundai-mobis.md) | 0 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [美国国际集团（AIG）](185-aig.md) | 1 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [三一重工（SANY）](186-sany.md) | 8 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [米其林（Michelin）](187-michelin.md) | 4 | 未核实逐级实际晋升耗时；具体指标见专章 |
 
 ### 历史工业企业新增证据：工资档位不是晋升职位
 
@@ -400,3 +412,32 @@ Comparably非概率抽样；不能把其总评价人数当成某一道工时问�
 | [美的集团（Midea）](175-midea.md) | 2025 | 30 % | 远航项目学员完成后能力提升晋升比例；公司自报特定项目学员；非全员年度晋升率或平均晋升耗时。 | [美的2025 ESG报告](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0424/2026042400797_c.pdf#page=33) |
 | [美的集团（Midea）](175-midea.md) | 2025制度 | 6 月 | 美的绩效评价（6月、12月）；评价周期不等于升职周期。 | [美的2025 ESG报告](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0424/2026042400797_c.pdf#page=33) |
 | [现代重工（HD Hyundai Heavy Industries）](168-hd-hyundai-heavy-industries.md) | 2025 | 约94700000 KRW/年 | 韩国2025事业报告二手计算；年薪总额除以期末人数的二手计算，并非实际在职全员均值或中美工资，不替代原始DART。 | [企业研究所转述及计算](https://biz.smithlab.co.kr/company/hd-hyundai-heavy/) |
+
+### 第十一批：员工发展与历史劳动指标（非实际晋升耗时）
+
+| 企业 | 时期 | 指标／数值 | 适用对象及局限 | 来源 |
+| --- | --- | --- | --- | --- |
+| [凡士通（Firestone）](179-firestone.md) | 1937-04-28 | 0.77 历史USD/小时 | 清洁工历史工资率（Akron指定工厂）；名义历史工资率，非当前工资或员工全年收入。 | [BLS表2](https://fraser.stlouisfed.org/files/docs/publications/bls/bls_2011_1979.pdf#page=21) |
+| [凡士通（Firestone）](179-firestone.md) | 1937-04-28 | 1.15 历史USD/小时 | 电工历史工资率（Akron指定工厂）；名义历史工资率，非当前工资或员工全年收入。 | [BLS表2](https://fraser.stlouisfed.org/files/docs/publications/bls/bls_2011_1979.pdf#page=21) |
+| [凡士通（Firestone）](179-firestone.md) | 1953-08-24 | 1.75 历史USD/小时 | 清洁工历史工资率（Akron指定工厂）；名义历史工资率，非当前工资或员工全年收入。 | [BLS表2](https://fraser.stlouisfed.org/files/docs/publications/bls/bls_2011_1979.pdf#page=21) |
+| [凡士通（Firestone）](179-firestone.md) | 1953-08-24 | 2.25 历史USD/小时 | 电工历史工资率（Akron指定工厂）；名义历史工资率，非当前工资或员工全年收入。 | [BLS表2](https://fraser.stlouisfed.org/files/docs/publications/bls/bls_2011_1979.pdf#page=21) |
+| [古德里奇（B.F. Goodrich／百路驰）](180-goodrich.md) | 1971-07-05 | 0.26 历史USD/小时 | Akron一般工资调整；增量非完整时薪；熟练工有其他条款。 | [BLS表1](https://fraser.stlouisfed.org/title/wage-chronology-firestone-tire-rubber-co-bf-goodrich-co-akron-plants-rubber-workers-4908/wage-chronology-firestone-tire-rubber-co-bf-goodrich-co-akron-plants-rubber-workers-1939-79-499671/fulltext) |
+| [帝国化学工业（ICI）](178-ici.md) | 1981–1998 | 约20000→11000 人 | Teesside地区化学工业就业；OECD行业地区样本，非ICI全员，不是离职率。 | [OECD化工创新报告](https://www.oecd.org/content/dam/oecd/en/publications/reports/2010/09/trade-and-innovation-report-on-the-chemicals-sector_g17a1ed2/5km69t4hmr6c-en.pdf#page=21) |
+| [韩华集团（Hanwha）](182-hanwha.md) | 2024（2025报告） | 11.3 小时/人 | Hanwha Solutions报告特定范围；培训非工作时数、集团其他企业不适用。 | [Hanwha Solutions 2025可持续报告](https://hcc.hanwha.co.kr/static/en/data/Hanwha_Solutions_Sustainability_Report_2025_en.pdf#page=7) |
+| [韩华集团（Hanwha）](182-hanwha.md) | 2024（2025报告） | 5910 人 | Hanwha Solutions报告特定范围；非全集团。 | [Hanwha Solutions 2025可持续报告](https://hcc.hanwha.co.kr/static/en/data/Hanwha_Solutions_Sustainability_Report_2025_en.pdf#page=7) |
+| [SK集团](183-sk-group.md) | 2026招聘 | 7+ 年 | SK hynix America Staff HBM FAE；优先相关客户支持经验，非晋升周期。 | [SK hynix官方岗位](https://job-boards.greenhouse.io/skhynixamerica/jobs/5254535008?gh_src=Simplify) |
+| [SK集团](183-sk-group.md) | 2026招聘 | 10000 USD/年 | SK hynix America HBM FAE福利；上限非实际每人兑现。 | [SK hynix官方岗位](https://job-boards.greenhouse.io/skhynixamerica/jobs/5254535008?gh_src=Simplify) |
+| [SK集团](183-sk-group.md) | 2026招聘 | 12 %（双方各） | 大连技术员正式岗位住房公积金；招聘所述比例；非实际金额或全国其他子公司。 | [辽宁石化职业技术学院招聘](https://www.lnpc.edu.cn/jyw/2026/1122/c1289a49213/page.htm) |
+| [美国国际集团（AIG）](185-aig.md) | 2026招聘 | 1+ 年 | AIG Underwriter II纽约Financial Lines；相关经验要求，不等于从I升到II耗时。 | [AIG官方岗位](https://aig.wd1.myworkdayjobs.com/en-US/aig/job/NY-New-York/Underwriter-II--Financial-Institutions--Financial-Lines_JR2603194) |
+| [三一重工（SANY）](186-sany.md) | 2025 | 5.23 亿元 | 2025员工持股计划规模；计划规模非兑现、非每人平均。 | [三一重工2025可持续报告官方摘要](https://m.sanygroup.com/news/16305.html) |
+| [三一重工（SANY）](186-sany.md) | 2025 | 5382 人 | 2025员工持股计划覆盖；覆盖名单不等同授予人人同额。 | [三一重工2025可持续报告官方摘要](https://m.sanygroup.com/news/16305.html) |
+| [三一重工（SANY）](186-sany.md) | 2025 | 3.32 亿元 | 2025兑现往年授予中长期激励；已兑现历史方案总额非每人总包。 | [三一重工2025可持续报告官方摘要](https://m.sanygroup.com/news/16305.html) |
+| [三一重工（SANY）](186-sany.md) | 2025 | 140.56 小时/人 | 上市公司2025员工受训；非实际工作时数。 | [三一重工2025可持续报告官方摘要](https://m.sanygroup.com/news/16305.html) |
+| [三一重工（SANY）](186-sany.md) | 2025 | 4841 场 | 上市公司2025职业培训；场次非员工数。 | [三一重工2025可持续报告官方摘要](https://m.sanygroup.com/news/16305.html) |
+| [三一重工（SANY）](186-sany.md) | 2025 | 31717 人次 | 上市公司2025职业培训；人次非独立人数。 | [三一重工2025可持续报告官方摘要](https://m.sanygroup.com/news/16305.html) |
+| [三一重工（SANY）](186-sany.md) | 2025 | 20 人 | 2025新送读；非晋升人数。 | [三一重工2025可持续报告官方摘要](https://m.sanygroup.com/news/16305.html) |
+| [三一重工（SANY）](186-sany.md) | 2025 | 289 人 | 累计送读；非实际晋升通过率。 | [三一重工2025可持续报告官方摘要](https://m.sanygroup.com/news/16305.html) |
+| [米其林（Michelin）](187-michelin.md) | 2027届校招 | 4–6 年 | 工业管培生的中层管理成长目标；招聘目标；不等于实际平均晋升时间、保证或晋升率。 | [米其林官方招聘](https://michelin.51job.com/info.html?jobid=173752353) |
+| [米其林（Michelin）](187-michelin.md) | 2027届校招 | 0–2 年 | 工业管培生第一阶段；项目规划；技术和工厂学习，非实际晋升时间。 | [国家大学生就业服务平台](https://www.ncss.cn/student/jobs/NtzWRZFJ5sVf4WuonXsomH/detail.html) |
+| [米其林（Michelin）](187-michelin.md) | 2027届校招 | 2–4 年 | 工业管培生第二阶段；跨职能轮岗和项目，非实际晋升时间。 | [国家大学生就业服务平台](https://www.ncss.cn/student/jobs/NtzWRZFJ5sVf4WuonXsomH/detail.html) |
+| [米其林（Michelin）](187-michelin.md) | 2027届校招 | 4–6 年 | 工业管培生第三阶段；计划承担更重要职责，非保证。 | [国家大学生就业服务平台](https://www.ncss.cn/student/jobs/NtzWRZFJ5sVf4WuonXsomH/detail.html) |

@@ -263,3 +263,20 @@
 | [汉冶萍煤铁公司](cases/173-hanyeping.md) | [汉阳铁厂历史影像（《亚东印画辑》）](https://commons.wikimedia.org/wiki/File:%E4%BA%9C%E6%9D%B1%E5%8D%B0%E7%94%BB%E8%BC%AF_05_072_%22%E6%BC%A2%E9%99%BD%E9%90%B5%E5%BB%A0%EF%BC%88%E6%B9%96%E5%8C%97%E7%9C%81%EF%BC%89%22.jpg) | 钢铁厂为什么要同时控制矿山和煤矿，却没能稳住企业的资金与控制权？ |
 | [宝钢（宝钢股份／中国宝武谱系）](cases/174-baosteel.md) | [宝钢集团相关实景档案（非2026产线状态）](https://commons.wikimedia.org/wiki/File:Baosteel_Group_%28424284468%29.jpg) | 中国为何选择在沿海建立大型现代钢厂，又怎样从吨数转向汽车与电机材料？ |
 | [美的集团（Midea）](cases/175-midea.md) | [美的MDV-X商用多联机实物](https://commons.wikimedia.org/wiki/File:Midea_MDV-X.jpg) | 从小作坊做风扇到空调、压缩机与机器人，哪些能力能复用？ |
+
+## 工业革命以来 · 第十一批档案影像（不是视频）
+
+| 案例 | 档案入口 | 阅读提示 |
+| --- | --- | --- |
+| [美国铝业（Alcoa）](cases/176-alcoa.md) | [冰岛Reyðarfjörður的Alcoa冶炼厂实景](https://commons.wikimedia.org/wiki/File:Alcoa_Reydarfj%C3%B6rdur.JPG) | 昂贵的实验室金属，如何变成飞机、建筑与包装材料？ |
+| [陶氏化学（Dow）](cases/177-dow.md) | [陶氏乳胶厂历史馆藏照](https://commons.wikimedia.org/wiki/File:Dow_Chemical_Company_Latex_plant_-_DPLA_-_a101dce77ab4fc6c2062ba0016faf4ff.jpg) | 为什么从盐水提取化学品的公司能变成材料平台？ |
+| [帝国化学工业（ICI）](cases/178-ici.md) | [1955年ICI英国工厂分布图档案](https://commons.wikimedia.org/wiki/File:ICI_UK_Works_Map_May_1955.png) | 为什么一家英国超级化工集团拆分成多个现代产业谱系？ |
+| [凡士通（Firestone）](cases/179-firestone.md) | [早期Red Ball运输公司使用Firestone的历史广告](https://commons.wikimedia.org/wiki/File:We_Are_Now_Using_Firestone_Exclusively_-_Red_Ball_Transportation_Co._Firestone_Ad.jpg) | 为什么从一条胎扩展到车辆全生命周期服务，却也遇到信任危机？ |
+| [古德里奇（B.F. Goodrich／百路驰）](cases/180-goodrich.md) | [雪佛兰车轮及BFGoodrich All-Terrain T/A轮胎实物](https://commons.wikimedia.org/wiki/File:Chevrolet_Wheel_with_BFGoodrich_All-Terrain_TA_Tire.jpg) | 同一个品牌姓氏，为什么今天要分别去米其林和RTX寻找产品？ |
+| [普利司通（Bridgestone）](cases/181-bridgestone.md) | [Bridgestone Potenza轮胎实物](https://commons.wikimedia.org/wiki/File:Bridgestone_Potenza_tyres.jpg) | 为什么日本轮胎公司买下美国老品牌后，开始卖车队的使用结果？ |
+| [韩华集团（Hanwha）](cases/182-hanwha.md) | [韩华Qcells美国Dalton工厂图片](https://commons.wikimedia.org/wiki/File:Hanwha_Q_CELLS_Dalton_J_009.jpg) | 为什么工业材料集团可以同时做保险、太阳能和造船？ |
+| [SK集团](cases/183-sk-group.md) | [SK hynix DDR3存储芯片实例（不是HBM）](https://commons.wikimedia.org/wiki/File:SK_hynix_H5TQ2G63FFR-PBC_20150616.jpg) | 一家纺织厂为什么走到AI芯片的核心供应链？ |
+| [现代摩比斯（Hyundai Mobis）](cases/184-hyundai-mobis.md) | [2023 IAA Hyundai Mobis e-CCPM平台展示（原型/展示件）](https://commons.wikimedia.org/wiki/File:Hyundai_Mobis_e-CCPM-Platform_IAA_2023_1X7A0019.jpg) | 车厂为什么把大量看不见的部件交给模块化供应商？ |
+| [美国国际集团（AIG）](cases/185-aig.md) | [纽约American International Building历史建筑外观](https://commons.wikimedia.org/wiki/File:American_International_Building.jpg) | 为什么懂风险的全球保险集团自己也曾陷入风险？ |
+| [三一重工（SANY）](cases/186-sany.md) | [三一混凝土泵车设备实物](https://commons.wikimedia.org/wiki/File:Sany_concrete_pump_trucks1.jpg) | 工程现场最难复制的是机器，还是机器背后的交付和服务？ |
+| [米其林（Michelin）](cases/187-michelin.md) | [MICHELIN X Tweel SSL免充气轮胎实物（非1946子午线首发）](https://commons.wikimedia.org/wiki/File:MICHELIN_X_Tweel_SSL.JPG) | 轮胎公司为什么认真做餐厅指南，后来又怎样用技术做成轮胎巨头？ |
