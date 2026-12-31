@@ -158,3 +158,5 @@
 第十一批陶氏化学材料科学家、现代摩比斯上海ADAS与美国工程师、SK hynix大连技术员及美国HBM工程师、米其林上海管培和北美工业工程师等均非同公司同职级同岗位数据，不加入67组严格横向对照。美国运通发布Senior I、Staff AI及Director AI的招聘区间，不能与Levels.fyi实际总包混作一列。
 
 第十二批CAT美国Design及Manufacturing Engineer、中国无锡研发校招；DENSO美国Process Engineer I及Quality Engineer II、中国上海电动化硬件岗；徐工、博格华纳等岗位专业及资历不同，不纳入67组同公司同职级同岗软件工程师严格横比。历史IH合同调整和AMC条件式分红预测也不是当代个人总包。
+
+第十三批美国FANUC America服务工程师（含可能奖金）与中国上海合资技术工程师、CNH制造与传动设计、基恩士中美应届技术销售（不同地点、口径）、Parker及Rockwell工程岗等均不新增到67组严格同职级软件工程师配对。

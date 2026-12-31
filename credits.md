@@ -543,3 +543,47 @@
 - [2020 LG Chem官方资料：正极粉末及分拆前电芯图片](https://www.lgchem.com/upload/file/introduce/2020_IntroductionofLGChem_ENG%5B11%5D.pdf#page=35)
 
 官方PDF仅提供原始页面入口，未将品牌标志误称实物图片。
+
+## 第十三批工业革命档案与品牌图（远程引用）
+
+各图为 Wikimedia Commons 的源文件外链，作者、原始来源、版权与许可见文件页；商标归权利人，非合作或背书。历史图不是宣传图。若远程资源受限，可用资料页与本书原创图；不将档案照伪称当时广告。部分历史档案为后期设备或相关厂房，见图注。
+
+| 公司 | 标志出处 | 档案图片及许可 |
+| --- | --- | --- |
+| 久保田（Kubota） | [品牌标志](https://commons.wikimedia.org/wiki/File:Kubota_Logo.svg) | [久保田小型挖掘机实物（后期机型）](https://commons.wikimedia.org/wiki/File:KubotaCompactExcavator.JPG) |
+| 发那科（FANUC） | [品牌标志](https://commons.wikimedia.org/wiki/File:Fanuc_logo.svg) | [FANUC ROBODRILL数控加工机实物](https://commons.wikimedia.org/wiki/File:FANUC_ROBODRILL_091.jpg) |
+| 安川电机（Yaskawa） | [品牌标志](https://commons.wikimedia.org/wiki/File:Yaskawa_logo.svg) | [安川MOTOMAN工业机器人展品](https://commons.wikimedia.org/wiki/File:%E5%AE%89%E5%B7%9D%E9%9B%BB%E6%A9%9F_MOTOMAN_2009_%289049001111%29.jpg) |
+| 大金工业（Daikin） | [品牌标志](https://commons.wikimedia.org/wiki/File:DAIKIN_Logo_Stacked.svg) | [大金VRV III室外系统实物](https://commons.wikimedia.org/wiki/File:Condizionatore_Daikin_VRV_III.jpg) |
+| 川崎重工业（Kawasaki Heavy Industries） | [品牌标志](https://commons.wikimedia.org/wiki/File:Kawasaki_Heavy_Industries_Logo.svg) | [川崎FS-03N工业机械臂实物](https://commons.wikimedia.org/wiki/File:KawasakiFS03N.jpg) |
+| 麦格纳国际（Magna International） | [品牌标志](https://commons.wikimedia.org/wiki/File:Magna-Logo-LR-V1.0.png) | [2018年Magna Steyr Graz整车工厂实景](https://commons.wikimedia.org/wiki/File:Magna_Steyr_Plant_Graz_2018_72_dpi.jpg) |
+| 凯斯纽荷兰工业（CNH Industrial） | [品牌标志](https://commons.wikimedia.org/wiki/File:CNH_Industrial.svg) | [2009年Case IH Magnum 225 CVT拖拉机实物](https://commons.wikimedia.org/wiki/File:Case_IH_Magnum_225_CVT.jpg) |
+| 基恩士（KEYENCE） | [品牌标志](https://commons.wikimedia.org/wiki/File:Keyence.svg) | [基恩士数字显微镜实物](https://commons.wikimedia.org/wiki/File:Keyence_Digitalmikroskop.jpg) |
+| 欧姆龙（OMRON） | [品牌标志](https://commons.wikimedia.org/wiki/File:Omron-logo_blue.svg) | [欧姆龙M3血压计实物（较后期设备，非1973首款）](https://commons.wikimedia.org/wiki/File:Omrom_M3_20091103.jpg) |
+| SMC株式会社（SMC） | [品牌标志](https://commons.wikimedia.org/wiki/File:Logo_SMC_Corporation.svg) | [SMC总部建筑实景（不是设备或广告）](https://commons.wikimedia.org/wiki/File:SMC_headquaters.jpg) |
+| 派克汉尼汾（Parker Hannifin） | [品牌标志](https://commons.wikimedia.org/wiki/File:Parker_Hannifin.svg) | [Parker展台设备及部件实物（以原档案为准）](https://commons.wikimedia.org/wiki/File:Parker_Hannifin_display_%2823861606383%29.jpg) |
+| 罗克韦尔自动化（Rockwell Automation） | [品牌标志](https://commons.wikimedia.org/wiki/File:Rockwell_Automation_logo_%282019%29.svg) | [Allen-Bradley PLC安装现场实物](https://commons.wikimedia.org/wiki/File:PLC_AB_InstaladoV1.JPG) |
+
+### 第十三批逐产品实物与档案图片
+
+- 久保田（Kubota） · 紧凑型拖拉机：[久保田拖拉机实物](https://commons.wikimedia.org/wiki/File:Kubota_tractor_%2850600439387%29.jpg)（作者和许可见文件页）
+- 久保田（Kubota） · 水稻插秧机与联合收割机：[久保田ARN 690 AeroStar水稻收割机实物](https://commons.wikimedia.org/wiki/File:Kubota_ARN_690_AeroStar.jpg)（作者和许可见文件页）
+- 发那科（FANUC） · CNC与伺服数控系统：[FANUC CNC数控模拟设备实物](https://commons.wikimedia.org/wiki/File:FANUC_CNC_Simulator.jpeg)（作者和许可见文件页）
+- 发那科（FANUC） · 工业机器人（R系列）：[FANUC工业机器人实物](https://commons.wikimedia.org/wiki/File:Fanuc_robot.jpg)（作者和许可见文件页）
+- 安川电机（Yaskawa） · AC伺服与Σ系列：[安川伺服驱动及电机实物](https://commons.wikimedia.org/wiki/File:Yeskawa_Servo_Drive_%26_Motor.jpg)（作者和许可见文件页）
+- 大金工业（Daikin） · 成套家用与商用空调：[大金室外机实物](https://commons.wikimedia.org/wiki/File:DAIKIN_AIR_CONDITIONER_OUTDOOR_UNIT.jpg)（作者和许可见文件页）
+- 川崎重工业（Kawasaki Heavy Industries） · 川崎摩托车与Jet Ski：[1991年川崎Ninja ZX-7摩托车实物，非Jet Ski](https://commons.wikimedia.org/wiki/File:Kawasaki_Ninja_ZX-7_1991.jpg)（作者和许可见文件页）
+- 麦格纳国际（Magna International） · Magna Steyr整车工程与代工：[2009年G-Class Graz装配相关实景](https://commons.wikimedia.org/wiki/File:G-Class_assembly%2C_2009_%2820%29.JPG)（作者和许可见文件页）
+- 凯斯纽荷兰工业（CNH Industrial） · CASE Construction挖掘装载机：[CASE挖掘装载机实物](https://commons.wikimedia.org/wiki/File:CASE-Backhoe.jpg)（作者和许可见文件页）
+- 欧姆龙（OMRON） · 继电器、定时器与开关：[欧姆龙B3G-S系列开关实物](https://commons.wikimedia.org/wiki/File:Omron_B3G-S_series.jpg)（作者和许可见文件页）
+- SMC株式会社（SMC） · 烧结过滤与FRL空气处理：[调压阀通用实物示意，非SMC品牌鉴定](https://commons.wikimedia.org/wiki/File:Pressure_regulating_valves.jpg)（作者和许可见文件页）
+- SMC株式会社（SMC） · 气缸及气动执行器：[通用气缸实物，非SMC品牌鉴定](https://commons.wikimedia.org/wiki/File:Pneumatic_cylinder.jpg)（作者和许可见文件页）
+- SMC株式会社（SMC） · 电磁阀与阀岛：[通用气动执行与电磁阀示意，非SMC品牌鉴定](https://commons.wikimedia.org/wiki/File:Solenoid_valve_on_an_on-off_pneumatic_valve_actuator.jpg)（作者和许可见文件页）
+- 久保田（Kubota） · 小型挖掘机：[久保田小型挖掘机实物（后期机型）](https://commons.wikimedia.org/wiki/File:KubotaCompactExcavator.JPG)（作者及许可见文件页）
+- 发那科（FANUC） · ROBODRILL高速立式加工：[FANUC ROBODRILL数控加工机实物](https://commons.wikimedia.org/wiki/File:FANUC_ROBODRILL_091.jpg)（作者及许可见文件页）
+- 安川电机（Yaskawa） · MOTOMAN工业机器人：[安川MOTOMAN工业机器人展品](https://commons.wikimedia.org/wiki/File:%E5%AE%89%E5%B7%9D%E9%9B%BB%E6%A9%9F_MOTOMAN_2009_%289049001111%29.jpg)（作者及许可见文件页）
+- 大金工业（Daikin） · VRV多联机：[大金VRV III室外系统实物](https://commons.wikimedia.org/wiki/File:Condizionatore_Daikin_VRV_III.jpg)（作者及许可见文件页）
+- 川崎重工业（Kawasaki Heavy Industries） · 工业机器人：[川崎FS-03N工业机械臂实物](https://commons.wikimedia.org/wiki/File:KawasakiFS03N.jpg)（作者及许可见文件页）
+- 凯斯纽荷兰工业（CNH Industrial） · Case IH Magnum与Steiger拖拉机：[2009年Case IH Magnum 225 CVT拖拉机实物](https://commons.wikimedia.org/wiki/File:Case_IH_Magnum_225_CVT.jpg)（作者及许可见文件页）
+- 基恩士（KEYENCE） · VHX数字显微镜：[基恩士数字显微镜实物](https://commons.wikimedia.org/wiki/File:Keyence_Digitalmikroskop.jpg)（作者及许可见文件页）
+- 欧姆龙（OMRON） · 家用电子血压计：[欧姆龙M3血压计实物（较后期设备，非1973首款）](https://commons.wikimedia.org/wiki/File:Omrom_M3_20091103.jpg)（作者及许可见文件页）
+- 罗克韦尔自动化（Rockwell Automation） · ControlLogix与CompactLogix PLC：[Allen-Bradley PLC安装现场实物](https://commons.wikimedia.org/wiki/File:PLC_AB_InstaladoV1.JPG)（作者及许可见文件页）

@@ -6,7 +6,7 @@
 
 ![从蒸汽动力到AI的六个历史阶段](../images/industrial-timeline.svg)
 
-本页按案例起点组织全部 **199** 家已写企业（十二批共144家新增、587个新增产品或业务故事），时间段用于导航，不代表每家公司只属于该时代。工业革命以来的企业没有统一、可穷尽的名单；下方另外列出拟建设主题。历史上存在特许经营、殖民剥削或垄断等情况，应结合制度、劳工、环境及竞争责任分析，而非只讲成功。
+本页按案例起点组织全部 **211** 家已写企业（十三批共156家新增、652个新增产品或业务故事），时间段用于导航，不代表每家公司只属于该时代。工业革命以来的企业没有统一、可穷尽的名单；下方另外列出拟建设主题。历史上存在特许经营、殖民剥削或垄断等情况，应结合制度、劳工、环境及竞争责任分析，而非只讲成功。
 
 ## 先读12家新增企业：从工业底座到计算与汽车
 
@@ -230,7 +230,26 @@
 | [美国汽车公司（American Motors / AMC） · 1954](../cases/194-amc.md) | 一家无法在规模上挑战通用、福特、克莱斯勒的车企怎样找到自己的市场？ | [5项](../products/194-amc.md) | 截至2026 AMC已无独立报告集团；1987 Chrysler并购，Jeep现属于Stellantis，不把继承品牌当原公司现代营收。 |
 | [TCL产业与TCL科技 · 1981](../cases/198-tcl.md) | 电视公司为什么会选择投入巨资制造屏幕？ | [6项](../products/198-tcl.md) | TCL科技2026年前三季收入1387.00亿元（+2.03%）、扣非归母净利41.52亿元（+70.96%）；TCL电子同期电视业务收入520.3亿港元（+16.7%），两者口径不同。 |
 
-## 全部199家：按创立时代浏览
+## 第十三批12家：工业自动化、农业及汽车供应链
+
+[自动化闭环](../visuals/automation-control-loop.svg) · [农机成长](../visuals/kubota-cnh-farm.svg) · [VRV及热泵](../visuals/daikin-hvac-evolution.svg) · [整车供应链](../visuals/magna-vehicle-value-chain.svg) · [川崎能力谱系](../visuals/kawasaki-capability.svg) · [基恩士薪酬及培养](../visuals/keyence-pay-development.svg)
+
+| 企业与成立起点 | 商业问题 | 详细产品故事 | 最近核实节点 |
+| --- | --- | --- | --- |
+| [久保田（Kubota） · 1890](../cases/200-kubota.md) | 从一根水管到农场全套机械：为什么同一家企业同时服务粮食和水？ | [6项](../products/200-kubota.md) | 2026年前9个月营收2.478111万亿日元，同比+12.4%；营业利润3025.70亿日元，同比+40.9%，集团合并非单品。 |
+| [川崎重工业（Kawasaki Heavy Industries） · 1896](../cases/204-kawasaki-heavy.md) | 造船厂为什么同时造列车、机械臂和摩托车？ | [5项](../products/204-kawasaki-heavy.md) | 截至2026-09上半年集团营收1.084419万亿日元、事业利润738.66亿日元；精密机械与机器人外部营收1468.85亿、Powersports等3189.42亿，均非单品。 |
+| [罗克韦尔自动化（Rockwell Automation） · 1903](../cases/211-rockwell-automation.md) | 为什么工厂的软件与控制柜比单台机器更像一个操作系统？ | [5项](../products/211-rockwell-automation.md) | FY2026（截至2026-09）年度销售89.89亿美元（上年83.42亿），分部营业利润等管理口径与GAAP指标有别；Q4销售23.32亿美元。 |
+| [安川电机（Yaskawa） · 1915](../cases/202-yaskawa.md) | 为什么一家电机厂成为现代工业机器人的控制专家？ | [5项](../products/202-yaskawa.md) | FY2026上半年销售2856亿日元（+9.8%），营业利润同比-5.5%；中国销售667亿日元（+15.1%），运动控制与机器人为两大业务；均不是单品数据。 |
+| [派克汉尼汾（Parker Hannifin） · 1917](../cases/210-parker-hannifin.md) | 小小管接头如何成长为跨工业和航空的运动与控制公司？ | [5项](../products/210-parker-hannifin.md) | FY2027Q1合并净销售59.92亿美元（上年50.84亿）；摊薄EPS 6.92美元（上年6.29）。分部销售60.19亿与合并净销售口径不同。 |
+| [大金工业（Daikin） · 1924](../cases/203-daikin.md) | 一台空调为什么能变成整栋楼的能源系统？ | [5项](../products/203-daikin.md) | 2026财年上半年净销售2.910766万亿日元、营业利润2707.93亿、归母利润1729.59亿；11月公告对原预测偏差不等于同比变化。 |
+| [欧姆龙（OMRON） · 1933](../cases/208-omron.md) | 一个X光定时器如何演变成工厂的感知与控制系统，还进入每个家庭？ | [6项](../products/208-omron.md) | 截至2026-09上半年持续经营收入4252.64亿日元（上年3459.15亿）；工业自动化外部2602.03亿，健康774.31亿日元；社会及数据解决方案为不同事业。 |
+| [麦格纳国际（Magna International） · 1957](../cases/205-magna.md) | 汽车制造商为什么会把整辆车交给零部件公司生产？ | [5项](../products/205-magna.md) | 2026Q3销售101亿美元（-4%），调整后EBIT 6.83亿美元（+11%）、利润率6.8%（+90基点）；税前经营利润5.52亿美元（+17%）。调整指标非单品或GAAP净利润。 |
+| [SMC株式会社（SMC） · 1959](../cases/209-smc.md) | 自动化生产线为何离不开看起来不起眼的气缸和阀？ | [5项](../products/209-smc.md) | FY2026上半年集团净销售5536.36亿日元（+38.3%），营业利润1579.45亿（+74.0%），净利润1289.79亿（+62.9%）；非气缸单品。 |
+| [发那科（FANUC） · 1972](../cases/201-fanuc.md) | 从一台数控机床开始，为什么机器人最终遍布汽车与电子工厂？ | [6项](../products/201-fanuc.md) | 截至2026-09中期，机器人业务1943.24亿日元（+12.6%），智能机832.72亿日元（+31.2%），服务762.14亿（+12.7%）；分部非单机收入。 |
+| [基恩士（KEYENCE） · 1974](../cases/207-keyence.md) | 为什么不盖大量工厂，也能成为高利润工业巨头？ | [6项](../products/207-keyence.md) | 2026-03-21至09-20中间期：营收7353.99亿日元（上年5453亿，+34.9%），国内2265.39亿、海外5088.60亿，归母中期利润2986.75亿；地域数据非产品收入。 |
+| [凯斯纽荷兰工业（CNH Industrial） · 2013](../cases/206-cnh.md) | 数百年品牌并入同一集团后，如何从卖机械转向卖农场效率？ | [6项](../products/206-cnh.md) | 2026Q3集团营收44亿美元，同比基本持平；净利润3500万美元，调整净利润2.05亿美元（上年1.09亿）。前三季营收129.83亿美元。 |
+
+## 全部211家：按创立时代浏览
 
 ### 1750–1849 · 蒸汽、机械化与早期工业（20 家）
 
@@ -257,7 +276,7 @@
 - 1846 · [宾夕法尼亚铁路 Pennsylvania Railroad](../cases/63-pennsylvania-railroad.md) — 货运铁路、客运与车站工程
 - 1847 · [西门子 Siemens](../cases/62-siemens.md) — 电气工程、工业自动化与轨道交通
 
-### 1850–1913 · 钢铁、石油、电气与量产（48 家）
+### 1850–1913 · 钢铁、石油、电气与量产（51 家）
 
 关键产业：铁路、重工业、电力通信、城市与汽车。
 
@@ -288,10 +307,12 @@
 - 1888 · [美国铝业（Alcoa）](../cases/176-alcoa.md) — 铝土矿、氧化铝、原铝及历史加工
 - 1889 · [Nintendo 任天堂](../cases/37-nintendo.md) — 游戏主机、游戏软件与 IP
 - 1889 · [米其林（Michelin）](../cases/187-michelin.md) — 乘用及商用轮胎、矿用胎、翻新与旅行餐饮指南
+- 1890 · [久保田（Kubota）](../cases/200-kubota.md) — 农机、小型工程机械、发动机、水环境
 - 1890 · [汉冶萍煤铁公司](../cases/173-hanyeping.md) — 铁矿、焦煤、钢轨、一贯钢铁
 - 1892 · [Coca-Cola 可口可乐](../cases/41-coke.md) — 非酒精饮料与品牌授权
 - 1892 · [通用电气 General Electric](../cases/58-general-electric.md) — 电气、能源、航空、医疗
 - 1895 · [大生纱厂与江苏大生集团](../cases/163-dasheng.md) — 棉纺、织造、产业配套与城市工业
+- 1896 · [川崎重工业（Kawasaki Heavy Industries）](../cases/204-kawasaki-heavy.md) — 船舶、铁路、工业机器人、液压及摩托车
 - 1897 · [陶氏化学（Dow）](../cases/177-dow.md) — 基础化学、塑料、聚氨酯、硅材料
 - 1900 · [凡士通（Firestone）](../cases/179-firestone.md) — 历史汽车轮胎、农用胎、商用胎与维修
 - 1901 · [卡内基钢铁 / 美国钢铁 U.S. Steel](../cases/64-us-steel.md) — 钢铁制造、板材与一体化工厂
@@ -299,6 +320,7 @@
 - 1902 · [3M（明尼苏达矿业制造公司）](../cases/88-3m.md) — 工业材料、胶粘与办公用品
 - 1902 · [国际收割机公司（International Harvester）](../cases/191-international-harvester.md) — 历史收获机械、拖拉机、商用车与Scout
 - 1903 · [福特汽车 Ford](../cases/59-ford.md) — 汽车生产、皮卡与车队服务
+- 1903 · [罗克韦尔自动化（Rockwell Automation）](../cases/211-rockwell-automation.md) — 工业控制、PLC、变频、工业软件和移动机器人
 - 1904 · [马士基（A.P. Moller–Maersk）](../cases/84-maersk.md) — 集装箱航运、码头与供应链物流
 - 1906 · [施乐（Xerox）](../cases/98-xerox.md) — 办公复印、数字交互与文档服务
 - 1906 · [罗尔斯·罗伊斯（Rolls-Royce工程集团）](../cases/85-rolls-royce.md) — 民用航空动力与长期服务
@@ -310,12 +332,14 @@
 - 1910 · [日立制作所（Hitachi）](../cases/90-hitachi.md) — 电机、城市基础设施与数字工业
 - 1911 · [国际商业机器 IBM](../cases/66-ibm.md) — 数据处理、计算平台与混合云
 
-### 1914–1945 · 规模制造与组织革命（30 家）
+### 1914–1945 · 规模制造与组织革命（34 家）
 
 关键产业：企业管理、汽车、通信、材料与消费品牌。
 
+- 1915 · [安川电机（Yaskawa）](../cases/202-yaskawa.md) — 电机、伺服、变频器、机器人与系统工程
 - 1916 · [宝马集团（BMW）](../cases/106-bmw.md) — 豪华汽车、摩托车与金融服务
 - 1916 · [波音（Boeing）](../cases/73-boeing.md) — 民用商用飞机
+- 1917 · [派克汉尼汾（Parker Hannifin）](../cases/210-parker-hannifin.md) — 连接件、液压气动、密封过滤与运动控制
 - 1918 · [松下控股（Panasonic）](../cases/91-panasonic.md) — 家电、电子制造与电池
 - 1919 · [住友商事（Sumitomo Corporation）](../cases/143-sumitomo-corporation.md) — 综合商社与产业投资
 - 1919 · [美国国际集团（AIG）](../cases/185-aig.md) — 财产意外险、责任险、特殊风险及历史寿险
@@ -324,6 +348,7 @@
 - 1921 · [Gucci 古驰](../cases/31-gucci.md) — 高端皮具、鞋履与时装
 - 1921 · [小松制作所（Komatsu）](../cases/189-komatsu.md) — 工程矿山装备、工业机械与数字施工
 - 1923 · [The Walt Disney Company 迪士尼](../cases/16-disney.md) — 影视内容、乐园与授权
+- 1924 · [大金工业（Daikin）](../cases/203-daikin.md) — 空调、热泵、制冷剂和商用暖通
 - 1925 · [克莱斯勒（Chrysler）](../cases/160-chrysler.md) — 汽车、家庭乘用车与品牌重组
 - 1925 · [卡特彼勒（Caterpillar）](../cases/188-caterpillar.md) — 工程机械、矿山设备、发动机与能源系统
 - 1926 · [帝国化学工业（ICI）](../cases/178-ici.md) — 历史大宗化工、丙烯酸材料、聚乙烯、纤维及涂料
@@ -336,6 +361,7 @@
 - 1931 · [普利司通（Bridgestone）](../cases/181-bridgestone.md) — 乘用车胎、商用胎、矿山工程胎与服务
 - 1932 · [LEGO 乐高](../cases/09-lego.md) — 积木玩具与主题娱乐
 - 1932 · [休斯飞机公司（Hughes Aircraft）](../cases/195-hughes.md) — 历史航空工程、民用卫星通信与航天系统
+- 1933 · [欧姆龙（OMRON）](../cases/208-omron.md) — 工业自动化、继电器、医疗测量及社会系统
 - 1935 · [富士通（Fujitsu）](../cases/169-fujitsu.md) — 通信、计算机、超级计算、企业及数字服务
 - 1937 · [丰田汽车 Toyota](../cases/67-toyota.md) — 汽车、生产系统与混合动力
 - 1937 · [佳能（Canon）](../cases/99-canon.md) — 照相机、办公影像与精密光学
@@ -345,7 +371,7 @@
 - 1940 · [McDonald's 麦当劳](../cases/12-mcdonalds.md) — 快餐与加盟经营
 - 1943 · [徐工机械（XCMG）](../cases/190-xcmg.md) — 起重机械、挖掘铲运、混凝土、道路与矿山机械
 
-### 1946–1979 · 战后消费、电子与计算机（41 家）
+### 1946–1979 · 战后消费、电子与计算机（45 家）
 
 关键产业：供应链、家电、航空、电视、半导体与计算。
 
@@ -363,8 +389,10 @@
 - 1954 · [美国汽车公司（American Motors / AMC）](../cases/194-amc.md) — 历史紧凑型汽车、个人多用途车、Jeep与四驱
 - 1955 · [Berkshire Hathaway 伯克希尔·哈撒韦](../cases/39-berkshire.md) — 保险、铁路、能源及多元控股
 - 1957 · [仙童半导体（Fairchild Semiconductor）](../cases/96-fairchild.md) — 硅晶体管与平面集成电路
+- 1957 · [麦格纳国际（Magna International）](../cases/205-magna.md) — 车身底盘、座椅、动力、ADAS与整车工程
 - 1958 · [LG电子（LG Electronics）](../cases/109-lg-electronics.md) — 家电、显示终端、汽车电子与暖通
 - 1958 · [Visa](../cases/137-visa.md) — 全球卡支付网络
+- 1959 · [SMC株式会社（SMC）](../cases/209-smc.md) — 气动过滤、阀、执行器、电动执行与温控
 - 1962 · [Walmart 沃尔玛](../cases/32-walmart.md) — 大众零售、会员仓储与电商
 - 1964 · [Nike 耐克](../cases/13-nike.md) — 运动鞋、服装与装备
 - 1966 · [Mastercard](../cases/138-mastercard.md) — 全球支付网络
@@ -383,8 +411,10 @@
 - 1971 · [Starbucks 星巴克](../cases/11-starbucks.md) — 咖啡饮品、食品与门店零售
 - 1971 · [台达电子](../cases/136-delta-electronics.md) — 电源与能源管理
 - 1972 · [Atari 雅达利](../cases/36-atari.md) — 电子游戏与游戏硬件
+- 1972 · [发那科（FANUC）](../cases/201-fanuc.md) — 数控、伺服、工业机器人与智能加工机
 - 1972 · [思爱普（SAP）](../cases/117-sap.md) — ERP、企业数据管理、云应用与Business AI
 - 1972 · [现代重工（HD Hyundai Heavy Industries）](../cases/168-hd-hyundai-heavy-industries.md) — 商业造船、船舶动力、海洋工程
+- 1974 · [基恩士（KEYENCE）](../cases/207-keyence.md) — 传感、机器视觉、测量、显微镜及标识
 - 1975 · [Microsoft 微软](../cases/10-microsoft.md) — 软件、云计算与游戏
 - 1976 · [Apple 苹果](../cases/03-apple.md) — 消费电子、软件与服务
 - 1977 · [现代摩比斯（Hyundai Mobis）](../cases/184-hyundai-mobis.md) — 汽车模块、售后零件、电动化及智能汽车部件
@@ -431,7 +461,7 @@
 - 1999 · [Shanda 盛大网络](../cases/46-shanda.md) — 历史案例：互联网娱乐与游戏运营
 - 1999 · [赛富时（Salesforce）](../cases/119-salesforce.md) — 云CRM、应用平台、数据分析、协作与AI代理
 
-### 2000–至今 · 互联网、平台与人工智能（25 家）
+### 2000–至今 · 互联网、平台与人工智能（26 家）
 
 关键产业：云、移动生态、AI、能源转型。
 
@@ -457,6 +487,7 @@
 - 2011 · [宁德时代（CATL）](../cases/126-catl.md) — 动力电池、电池系统、快充与储能
 - 2012 · [字节跳动（ByteDance）](../cases/128-bytedance.md) — 信息推荐、短视频、创作工具、企业AI
 - 2012 · [滴滴出行（DiDi）](../cases/129-didi.md) — 网约车、司机服务、国际出行和自动驾驶
+- 2013 · [凯斯纽荷兰工业（CNH Industrial）](../cases/206-cnh.md) — 农业装备、工程机械、精准农业与金融
 - 2015 · [OpenAI](../cases/52-openai.md) — 人工智能研究、模型及开发者产品
 - 2015 · [PDD / Pinduoduo 拼多多](../cases/28-pdd.md) — 电商平台与跨境零售
 - 2021 · [Anthropic](../cases/53-anthropic.md) — 人工智能模型与开发工具
@@ -470,7 +501,7 @@
 | 1750–1849 | East India Company工业时代尾声（特许与殖民历史，须区别早期企业）、John Brown & Company、Robert Stephenson & Co. |
 | 1850–1913 | American Tobacco、British American Tobacco（仅历史与监管，不宣传烟草）、南满铁路（殖民历史须独立审慎处理） |
 | 1914–1945 | Allis-Chalmers、Bucyrus、ITT后续（已有）、Northrop Grumman（民用与企业史） |
-| 1946–1979 | Kawasaki Heavy Industries、Daikin、Yaskawa、Fanuc、Kubota、CNH、Magna |
+| 1946–1979 | Allis-Chalmers、Bucyrus、Liebherr、JCB、KUKA、Festo、Danfoss |
 | 1980–1999 | Alibaba（已写）、Amazon（已写） |
 | 2000–至今 | ARM与ASML后续产品扩展、Microsoft/Azure（已写，后续深化）、DeepMind（已写）、OpenAI（已写） |
 

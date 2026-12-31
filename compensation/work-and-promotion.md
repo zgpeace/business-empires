@@ -2,7 +2,7 @@
 
 [薪酬总览](README.md) · [同岗对照](same-role-benchmark.md) · [结构化职业指标CSV](career-metrics.csv)
 
-截至2026-12-31：196 条职业发展、工作强度、股权覆盖及合同工资阶梯指标（含已有证据的结构化记录与本轮新证据）。实际首次晋升平均时间、晋升准备、内部录用比例、员工晋升率、职业发展人数、工时偏好和实际工时**不能混排**。
+截至2026-12-31：219 条职业发展、工作强度、股权覆盖及合同工资阶梯指标（含已有证据的结构化记录与本轮新证据）。实际首次晋升平均时间、晋升准备、内部录用比例、员工晋升率、职业发展人数、工时偏好和实际工时**不能混排**。
 
 ## 1. 晋升速度的真正证据
 
@@ -264,6 +264,18 @@ Comparably非概率抽样；不能把其总评价人数当成某一道工时问�
 | [乐天集团（LOTTE，非Rakuten）](197-lotte.md) | 0 | 未核实逐级实际晋升耗时；具体指标见专章 |
 | [TCL产业与TCL科技](198-tcl.md) | 1 | 未核实逐级实际晋升耗时；具体指标见专章 |
 | [缅甸石油公司（Burmah Oil / Burmah Castrol，历史）](199-burmah-oil.md) | 0 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [久保田（Kubota）](200-kubota.md) | 2 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [发那科（FANUC）](201-fanuc.md) | 1 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [安川电机（Yaskawa）](202-yaskawa.md) | 3 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [大金工业（Daikin）](203-daikin.md) | 1 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [川崎重工业（Kawasaki Heavy Industries）](204-kawasaki-heavy.md) | 2 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [麦格纳国际（Magna International）](205-magna.md) | 3 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [凯斯纽荷兰工业（CNH Industrial）](206-cnh.md) | 3 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [基恩士（KEYENCE）](207-keyence.md) | 3 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [欧姆龙（OMRON）](208-omron.md) | 3 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [SMC株式会社（SMC）](209-smc.md) | 1 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [派克汉尼汾（Parker Hannifin）](210-parker-hannifin.md) | 0 | 未核实逐级实际晋升耗时；具体指标见专章 |
+| [罗克韦尔自动化（Rockwell Automation）](211-rockwell-automation.md) | 1 | 未核实逐级实际晋升耗时；具体指标见专章 |
 
 ### 历史工业企业新增证据：工资档位不是晋升职位
 
@@ -485,3 +497,31 @@ Comparably非概率抽样；不能把其总评价人数当成某一道工时问�
 | [电装（DENSO）](192-denso.md) | FY2026 | 10 小时 | 新任安全经理；培训项目26名参加者；非晋升耗时。 | [DENSO官方分层安全培训](https://www.denso.com/global/en/sustainability/society/social-data/) |
 | [电装（DENSO）](192-denso.md) | 2026招聘 | 4 % | Process Engineer 1 401(k)；匹配条件、缴费及归属依计划，不是固定加薪。 | [DENSO官方招聘](https://hcwt.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/24671) |
 | [TCL产业与TCL科技](198-tcl.md) | 2027届 | 100 人 | TCL华星技术类校园岗位；招聘计划，非录用、晋升或人数实际结果。 | [湖南大学就业网](https://hnu.bysjy.com.cn/detail/job?career_id=714316&id=2585545) |
+
+### 第十三批：员工发展与历史劳动指标（非实际晋升耗时）
+
+| 企业 | 时期 | 指标／数值 | 适用对象及局限 | 来源 |
+| --- | --- | --- | --- | --- |
+| [久保田（Kubota）](200-kubota.md) | 2019招聘 | 40 小时/周 | 苏州生产相关岗位；历史5天8小时制，另付加班；非2026实际工作时数。 | [江苏农林职业技术学院雇主公告](https://jdgc.jsafc.edu.cn/info/1033/2975.htm) |
+| [久保田（Kubota）](200-kubota.md) | 2026报告 | 2 入职第几年 | 日本久保田新员工；第2年跟进课程及人资面谈安排，不是升职耗时。 | [Kubota Integrated Report 2026](https://www.kubota.com/ir/financial/integrated/integrated-report/data/kubota_report_2026_en.pdf#page=180) |
+| [发那科（FANUC）](201-fanuc.md) | 2027校招 | 适应出差 岗位要求 | 上海发那科技术工程师；招聘要求，无实际平均出差天数。 | [LinkedIn猎聘雇主公告](https://cn.linkedin.com/jobs/view/%E6%8A%80%E6%9C%AF%E5%B7%A5%E7%A8%8B%E5%B8%88-2027%E5%B1%8A%E6%A0%A1%E6%8B%9B-at-%E4%B8%8A%E6%B5%B7%E5%8F%91%E9%82%A3%E7%A7%91%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8-4491972883) |
+| [安川电机（Yaskawa）](202-yaskawa.md) | 2027校招 | 约6 月 | 安川中国应用技术及销售新人；轮岗期限非晋升；2027-07计划入职。 | [安川中国招聘官网](https://yaskawa.zhiye.com/jobs?3=%5B%7B%22id%22%3A%226%22%2C%22label%22%3A%22%E5%AE%89%E5%B7%9D%E7%94%B5%E6%9C%BA%EF%BC%88%E4%B8%AD%E5%9B%BD%EF%BC%89%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%22%7D%5D) |
+| [安川电机（Yaskawa）](202-yaskawa.md) | 2027校招 | 3 事业部 | 安川中国新人；事业部轮岗研修数量，不是职级。 | [安川中国招聘官网](https://yaskawa.zhiye.com/jobs?3=%5B%7B%22id%22%3A%226%22%2C%22label%22%3A%22%E5%AE%89%E5%B7%9D%E7%94%B5%E6%9C%BA%EF%BC%88%E4%B8%AD%E5%9B%BD%EF%BC%89%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%22%7D%5D) |
+| [安川电机（Yaskawa）](202-yaskawa.md) | 2027校招 | 4 处 | 安川集团中国生产据点；学习与实践安排，非调职或升职次数。 | [安川中国招聘官网](https://yaskawa.zhiye.com/jobs?3=%5B%7B%22id%22%3A%226%22%2C%22label%22%3A%22%E5%AE%89%E5%B7%9D%E7%94%B5%E6%9C%BA%EF%BC%88%E4%B8%AD%E5%9B%BD%EF%BC%89%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8%22%7D%5D) |
+| [大金工业（Daikin）](203-daikin.md) | 2026校招 | 本科及以上 学历 | 上海热交工程师；职位门槛，不等于晋升概率。 | [LinkedIn猎聘](https://cn.linkedin.com/jobs/view/%E7%83%AD%E4%BA%A4%E5%B7%A5%E8%89%BA%E5%B7%A5%E7%A8%8B%E5%B8%88%EF%BC%882026%E5%B1%8A%E5%BA%94%E5%B1%8A%E7%94%9F%EF%BC%89-at-%E5%A4%A7%E9%87%91%E7%A9%BA%E8%B0%83%E6%8A%80%E6%9C%AF-%E4%B8%AD%E5%9B%BD-%E6%9C%89%E9%99%90%E5%85%AC%E5%8F%B8-4439298025) |
+| [川崎重工业（Kawasaki Heavy Industries）](204-kawasaki-heavy.md) | FY2024 | 742700 小时 | 日本川崎重工、川崎车辆及川崎Motors主要培训；部门负责主培训项目累计时数，不是人均或晋升。 | [川崎ESG数据](https://global.kawasaki.com/en/corp/sustainability/esg/data.html) |
+| [川崎重工业（Kawasaki Heavy Industries）](204-kawasaki-heavy.md) | FY2025 | 836429 小时 | 日本川崎重工、川崎车辆及川崎Motors主要培训；部门负责主培训项目累计时数，不是人均或晋升。 | [川崎ESG数据](https://global.kawasaki.com/en/corp/sustainability/esg/data.html) |
+| [麦格纳国际（Magna International）](205-magna.md) | 2026招聘 | 10 % | Lowell质量工程师；招聘注明出差上限，不是实际均值。 | [Magna官方招聘](https://magna.wd3.myworkdayjobs.com/en-US/Magna/job/Lowell-Massachusetts-US/Quality-Engineer_R00266257) |
+| [麦格纳国际（Magna International）](205-magna.md) | 2025 | 487593以上 小时 | 集团LMS记录课程；部分厂区培训未被集团系统追踪，非实际全部时数。 | [Magna 2026 Annual Information Form](https://www.magna.com/docs/default-source/financial-reports-public-filings/annual-information-forms/magna-2026-annual-information-form.pdf#page=107) |
+| [麦格纳国际（Magna International）](205-magna.md) | 2025 | 8.3 小时/被跟踪员工 | 集团LMS记录课程；非全员平均或晋升时间。 | [Magna 2026 Annual Information Form](https://www.magna.com/docs/default-source/financial-reports-public-filings/annual-information-forms/magna-2026-annual-information-form.pdf#page=107) |
+| [凯斯纽荷兰工业（CNH Industrial）](206-cnh.md) | 2026招聘 | 至少2 年 | Manufacturing Engineer II；招聘经验门槛，非I升II实际时长。 | [CNH官方招聘](https://join.cnh.com/job/Manufacturing-Engineer-II/6256-en_US/) |
+| [凯斯纽荷兰工业（CNH Industrial）](206-cnh.md) | 2026招聘 | 至少3 年 | Manufacturing Product Quality Engineer；重型制造质量经验，非实际晋升耗时。 | [CNH官方招聘](https://join.cnh.com/job/Manufacturing-Product-Quality-Engineer/5977-en_US/) |
+| [凯斯纽荷兰工业（CNH Industrial）](206-cnh.md) | 2026招聘 | 至少3 年 | Sensor Design Engineer；传感/电子硬件等经验条件，非晋升。 | [CNH官方招聘](https://join.cnh.com/job/Oak-Brook-Sensor-Design-Engineer-IL-60521/6544-en_US/) |
+| [基恩士（KEYENCE）](207-keyence.md) | 2027校招 | 6 月 | 中国技术销售新人；每半年调薪升职机会，不是实际升职或保证。 | [华南理工大学基恩士公告](https://www2.scut.edu.cn/ce/2026/0626/c2474a630956/page.htm) |
+| [基恩士（KEYENCE）](207-keyence.md) | 2027校招 | 2 次/年 | 中国校招岗位；半年奖金次数；达到一定级别另可能每月业绩奖，非实际奖金金额。 | [华南理工大学基恩士公告](https://www2.scut.edu.cn/ce/2026/0626/c2474a630956/page.htm) |
+| [基恩士（KEYENCE）](207-keyence.md) | 2027校招 | 约4 周 | Technical Sales首完整年；带薪休假福利非工作时数。 | [KEYENCE官方招聘](https://careers.keyence.com/job/Technical-Sales-Representative-%26apos%3B27/1407539900/?ad=sales) |
+| [欧姆龙（OMRON）](208-omron.md) | 2025招聘 | 15 薪/月数标签 | 深圳设备技术员；公告另列月综合和年综合；不能×15重算总包。 | [广州城建职业学院欧姆龙公告](https://jypd.gzccc.edu.cn/info/1005/3030.htm) |
+| [欧姆龙（OMRON）](208-omron.md) | 2025招聘 | 倒班 排班制度 | 深圳生产相关部门；夜班有津贴及免费夜餐；非所有岗位。 | [广州城建职业学院欧姆龙公告](https://jypd.gzccc.edu.cn/info/1005/3030.htm) |
+| [欧姆龙（OMRON）](208-omron.md) | 2026招聘 | 50 % | Omron Automation field application engineer；职位最高出差比例，不是所有员工实际时间。 | [Built In招聘](https://builtin.com/job/field-application-engineer/12706829) |
+| [SMC株式会社（SMC）](209-smc.md) | 2027校招 | 0 年 | SMC中国应届岗位；官方校招简章无需工作经验，不意味着晋升。 | [河北工业大学SMC公告](https://career.hebut.edu.cn/correcruit/content/id/80460.html) |
+| [罗克韦尔自动化（Rockwell Automation）](211-rockwell-automation.md) | FY2026 | 约1000000 小时 | 集团参与培训员工；年度学习量，非人均实际工时或升职。 | [Rockwell FY2026年报](https://www.rockwellautomation.com/content/dam/rockwell-automation/documents/pdf/company/about-us/ir/2026/rok-ar-2026-web-ready.pdf#page=22) |

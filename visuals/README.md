@@ -1,14 +1,14 @@
 # 图解阅读室：先看图，再读企业故事
 
-[全书目录](../README.md) · [公司图鉴](../companies/README.md) · [922项产品故事](../products/README.md) · [全景路线图](../atlas/README.md)
+[全书目录](../README.md) · [公司图鉴](../companies/README.md) · [987项产品故事](../products/README.md) · [全景路线图](../atlas/README.md)
 
-**从案例提炼方法：** [六种商业思维模型、199家公司对应表和SMART工作表](../frameworks/README.md)，以真实案例检验适用条件及反例。
+**从案例提炼方法：** [六种商业思维模型、211家公司对应表和SMART工作表](../frameworks/README.md)，以真实案例检验适用条件及反例。
 
 **跨企业对照：** [5篇专题、19张图解与真实数据](../comparisons/README.md)，对比云计算、AI、芯片、零售及成败路径。
 
 这里不是另一份企业数据清单。选择一张图，从一笔订单、一件产品或一个关键取舍看进一家企业。图中**机制示意**与**历史实测数据**、**算术假设**分开标注；箭头要结合标题理解，相关不是因果证明。完整来源和企业档案在原章。
 
-**继续深入产品：** [675张产品决策图与10张计算专题图](../product-visuals/README.md)，将企业级机制深入到逐个产品的取舍、成长、资金流与竞争。
+**继续深入产品：** [740张产品决策图与10张计算专题图](../product-visuals/README.md)，将企业级机制深入到逐个产品的取舍、成长、资金流与竞争。
 
 ## 先从三个生活场景开始
 
@@ -30,7 +30,7 @@
 
 [对象储存 S3](../products/01-amazon.md#p05) · [计算实例 EC2](../products/01-amazon.md#p06) · [事件函数 Lambda](../products/01-amazon.md#p08)
 
-## 199 家公司：按问题而不是术语阅读
+## 211 家公司：按问题而不是术语阅读
 
 | 公司 | 图解关键问题 | 图解 | 原章 |
 | --- | --- | --- | --- |
@@ -233,6 +233,18 @@
 | 乐天集团（LOTTE，非Rakuten） | 一块口香糖为什么能成长成零售、地产和化工集团？ | [成长路径](197-lotte.svg) | [故事](../cases/197-lotte.md#图解开场) |
 | TCL产业与TCL科技 | 电视公司为什么会选择投入巨资制造屏幕？ | [成长路径](198-tcl.svg) | [故事](../cases/198-tcl.md#图解开场) |
 | 缅甸石油公司（Burmah Oil / Burmah Castrol，历史） | 殖民时期油田企业如何通过股权与消费品牌扩张，又为何在危机中丧失核心资产？ | [成长路径](199-burmah-oil.svg) | [故事](../cases/199-burmah-oil.md#图解开场) |
+| 久保田（Kubota） | 从一根水管到农场全套机械：为什么同一家企业同时服务粮食和水？ | [成长路径](200-kubota.svg) | [故事](../cases/200-kubota.md#图解开场) |
+| 发那科（FANUC） | 从一台数控机床开始，为什么机器人最终遍布汽车与电子工厂？ | [成长路径](201-fanuc.svg) | [故事](../cases/201-fanuc.md#图解开场) |
+| 安川电机（Yaskawa） | 为什么一家电机厂成为现代工业机器人的控制专家？ | [成长路径](202-yaskawa.svg) | [故事](../cases/202-yaskawa.md#图解开场) |
+| 大金工业（Daikin） | 一台空调为什么能变成整栋楼的能源系统？ | [成长路径](203-daikin.svg) | [故事](../cases/203-daikin.md#图解开场) |
+| 川崎重工业（Kawasaki Heavy Industries） | 造船厂为什么同时造列车、机械臂和摩托车？ | [成长路径](204-kawasaki-heavy.svg) | [故事](../cases/204-kawasaki-heavy.md#图解开场) |
+| 麦格纳国际（Magna International） | 汽车制造商为什么会把整辆车交给零部件公司生产？ | [成长路径](205-magna.svg) | [故事](../cases/205-magna.md#图解开场) |
+| 凯斯纽荷兰工业（CNH Industrial） | 数百年品牌并入同一集团后，如何从卖机械转向卖农场效率？ | [成长路径](206-cnh.svg) | [故事](../cases/206-cnh.md#图解开场) |
+| 基恩士（KEYENCE） | 为什么不盖大量工厂，也能成为高利润工业巨头？ | [成长路径](207-keyence.svg) | [故事](../cases/207-keyence.md#图解开场) |
+| 欧姆龙（OMRON） | 一个X光定时器如何演变成工厂的感知与控制系统，还进入每个家庭？ | [成长路径](208-omron.svg) | [故事](../cases/208-omron.md#图解开场) |
+| SMC株式会社（SMC） | 自动化生产线为何离不开看起来不起眼的气缸和阀？ | [成长路径](209-smc.svg) | [故事](../cases/209-smc.md#图解开场) |
+| 派克汉尼汾（Parker Hannifin） | 小小管接头如何成长为跨工业和航空的运动与控制公司？ | [成长路径](210-parker-hannifin.svg) | [故事](../cases/210-parker-hannifin.md#图解开场) |
+| 罗克韦尔自动化（Rockwell Automation） | 为什么工厂的软件与控制柜比单台机器更像一个操作系统？ | [成长路径](211-rockwell-automation.svg) | [故事](../cases/211-rockwell-automation.md#图解开场) |
 
 ## 算一算：十个最值得用数字画出来的问题
 
@@ -331,3 +343,12 @@
 - [休斯卫星与产权分支](hughes-satellite-ownership.svg)
 - [TCL及LG化学产业链法人边界](display-battery-boundary.svg)
 - [徐工真实内部晋升与培养](xcmg-employee-development.svg)
+
+### 第十三批：工业自动化与农业及汽车供应链
+
+- [工厂自动化闭环](automation-control-loop.svg)
+- [久保田与CNH农机成长](kubota-cnh-farm.svg)
+- [大金暖通系统成长](daikin-hvac-evolution.svg)
+- [麦格纳汽车价值链](magna-vehicle-value-chain.svg)
+- [川崎重工能力谱系](kawasaki-capability.svg)
+- [基恩士真实招聘与职业发展](keyence-pay-development.svg)

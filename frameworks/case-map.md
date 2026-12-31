@@ -1,8 +1,8 @@
-# 199家公司 × 六种经营模型：读完一家公司之后读什么？
+# 211家公司 × 六种经营模型：读完一家公司之后读什么？
 
 [模型目录](README.md) · [公司案例](../README.md) · [生态位地图](../atlas/README.md)
 
-本索引给199家公司各选择两个具有教学价值的观察角度和一个具体检查问题。它不是客观企业分类、得分、排名、或公司声称的战略。部分问题针对历史失败、产品或一段业务，不是集团当前状态。沿链接回到原公司故事、产品、员工资料，再找能回答问题的证据。
+本索引给211家公司各选择两个具有教学价值的观察角度和一个具体检查问题。它不是客观企业分类、得分、排名、或公司声称的战略。部分问题针对历史失败、产品或一段业务，不是集团当前状态。沿链接回到原公司故事、产品、员工资料，再找能回答问题的证据。
 
 | 公司 | 首选模型 | 交叉模型 | 带着这个问题读 |
 | --- | --- | --- | --- |
@@ -205,3 +205,15 @@
 | [197 乐天集团（LOTTE，非Rakuten）](../cases/197-lotte.md) | [第二增长曲线](02-second-curve.md) | [资本配置](05-capital.md) | 一块口香糖为什么能成长成零售、地产和化工集团？ |
 | [198 TCL产业与TCL科技](../cases/198-tcl.md) | [第二增长曲线](02-second-curve.md) | [资本配置](05-capital.md) | 电视公司为什么会选择投入巨资制造屏幕？ |
 | [199 缅甸石油公司（Burmah Oil / Burmah Castrol，历史）](../cases/199-burmah-oil.md) | [衰败与恢复](06-decline.md) | [资本配置](05-capital.md) | 殖民时期油田企业如何通过股权与消费品牌扩张，又为何在危机中丧失核心资产？ |
+| [200 久保田（Kubota）](../cases/200-kubota.md) | [商业飞轮](01-flywheel.md) | [护城河](03-moat.md) | 从一根水管到农场全套机械：为什么同一家企业同时服务粮食和水？ |
+| [201 发那科（FANUC）](../cases/201-fanuc.md) | [护城河](03-moat.md) | [商业飞轮](01-flywheel.md) | 从一台数控机床开始，为什么机器人最终遍布汽车与电子工厂？ |
+| [202 安川电机（Yaskawa）](../cases/202-yaskawa.md) | [护城河](03-moat.md) | [组织能力](04-organization.md) | 为什么一家电机厂成为现代工业机器人的控制专家？ |
+| [203 大金工业（Daikin）](../cases/203-daikin.md) | [第二增长曲线](02-second-curve.md) | [护城河](03-moat.md) | 一台空调为什么能变成整栋楼的能源系统？ |
+| [204 川崎重工业（Kawasaki Heavy Industries）](../cases/204-kawasaki-heavy.md) | [第二增长曲线](02-second-curve.md) | [资本配置](05-capital.md) | 造船厂为什么同时造列车、机械臂和摩托车？ |
+| [205 麦格纳国际（Magna International）](../cases/205-magna.md) | [护城河](03-moat.md) | [组织能力](04-organization.md) | 汽车制造商为什么会把整辆车交给零部件公司生产？ |
+| [206 凯斯纽荷兰工业（CNH Industrial）](../cases/206-cnh.md) | [商业飞轮](01-flywheel.md) | [第二增长曲线](02-second-curve.md) | 数百年品牌并入同一集团后，如何从卖机械转向卖农场效率？ |
+| [207 基恩士（KEYENCE）](../cases/207-keyence.md) | [商业飞轮](01-flywheel.md) | [护城河](03-moat.md) | 为什么不盖大量工厂，也能成为高利润工业巨头？ |
+| [208 欧姆龙（OMRON）](../cases/208-omron.md) | [护城河](03-moat.md) | [第二增长曲线](02-second-curve.md) | 一个X光定时器如何演变成工厂的感知与控制系统，还进入每个家庭？ |
+| [209 SMC株式会社（SMC）](../cases/209-smc.md) | [护城河](03-moat.md) | [商业飞轮](01-flywheel.md) | 自动化生产线为何离不开看起来不起眼的气缸和阀？ |
+| [210 派克汉尼汾（Parker Hannifin）](../cases/210-parker-hannifin.md) | [护城河](03-moat.md) | [资本配置](05-capital.md) | 小小管接头如何成长为跨工业和航空的运动与控制公司？ |
+| [211 罗克韦尔自动化（Rockwell Automation）](../cases/211-rockwell-automation.md) | [商业飞轮](01-flywheel.md) | [护城河](03-moat.md) | 为什么工厂的软件与控制柜比单台机器更像一个操作系统？ |

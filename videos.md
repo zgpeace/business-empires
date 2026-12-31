@@ -297,3 +297,20 @@
 | [乐天集团（LOTTE，非Rakuten）](cases/197-lotte.md) | [韩国乐天百货本店实景](https://commons.wikimedia.org/wiki/File:Lotte_Department_Main_Store.JPG) | 一块口香糖为什么能成长成零售、地产和化工集团？ |
 | [TCL产业与TCL科技](cases/198-tcl.md) | [2023年TCL电视陈列实物（非首发广告）](https://commons.wikimedia.org/wiki/File:TCL_TVs_%282023-06-22%29.jpg) | 电视公司为什么会选择投入巨资制造屏幕？ |
 | [缅甸石油公司（Burmah Oil / Burmah Castrol，历史）](cases/199-burmah-oil.md) | [缅甸仁安羌油井历史档案（地域图，不表示所有井均归Burmah）](https://commons.wikimedia.org/wiki/File:Yenangyaung_oil_wells.jpg) | 殖民时期油田企业如何通过股权与消费品牌扩张，又为何在危机中丧失核心资产？ |
+
+## 工业革命以来 · 第十三批档案影像（不是视频）
+
+| 案例 | 档案入口 | 阅读提示 |
+| --- | --- | --- |
+| [久保田（Kubota）](cases/200-kubota.md) | [久保田小型挖掘机实物（后期机型）](https://commons.wikimedia.org/wiki/File:KubotaCompactExcavator.JPG) | 从一根水管到农场全套机械：为什么同一家企业同时服务粮食和水？ |
+| [发那科（FANUC）](cases/201-fanuc.md) | [FANUC ROBODRILL数控加工机实物](https://commons.wikimedia.org/wiki/File:FANUC_ROBODRILL_091.jpg) | 从一台数控机床开始，为什么机器人最终遍布汽车与电子工厂？ |
+| [安川电机（Yaskawa）](cases/202-yaskawa.md) | [安川MOTOMAN工业机器人展品](https://commons.wikimedia.org/wiki/File:%E5%AE%89%E5%B7%9D%E9%9B%BB%E6%A9%9F_MOTOMAN_2009_%289049001111%29.jpg) | 为什么一家电机厂成为现代工业机器人的控制专家？ |
+| [大金工业（Daikin）](cases/203-daikin.md) | [大金VRV III室外系统实物](https://commons.wikimedia.org/wiki/File:Condizionatore_Daikin_VRV_III.jpg) | 一台空调为什么能变成整栋楼的能源系统？ |
+| [川崎重工业（Kawasaki Heavy Industries）](cases/204-kawasaki-heavy.md) | [川崎FS-03N工业机械臂实物](https://commons.wikimedia.org/wiki/File:KawasakiFS03N.jpg) | 造船厂为什么同时造列车、机械臂和摩托车？ |
+| [麦格纳国际（Magna International）](cases/205-magna.md) | [2018年Magna Steyr Graz整车工厂实景](https://commons.wikimedia.org/wiki/File:Magna_Steyr_Plant_Graz_2018_72_dpi.jpg) | 汽车制造商为什么会把整辆车交给零部件公司生产？ |
+| [凯斯纽荷兰工业（CNH Industrial）](cases/206-cnh.md) | [2009年Case IH Magnum 225 CVT拖拉机实物](https://commons.wikimedia.org/wiki/File:Case_IH_Magnum_225_CVT.jpg) | 数百年品牌并入同一集团后，如何从卖机械转向卖农场效率？ |
+| [基恩士（KEYENCE）](cases/207-keyence.md) | [基恩士数字显微镜实物](https://commons.wikimedia.org/wiki/File:Keyence_Digitalmikroskop.jpg) | 为什么不盖大量工厂，也能成为高利润工业巨头？ |
+| [欧姆龙（OMRON）](cases/208-omron.md) | [欧姆龙M3血压计实物（较后期设备，非1973首款）](https://commons.wikimedia.org/wiki/File:Omrom_M3_20091103.jpg) | 一个X光定时器如何演变成工厂的感知与控制系统，还进入每个家庭？ |
+| [SMC株式会社（SMC）](cases/209-smc.md) | [SMC总部建筑实景（不是设备或广告）](https://commons.wikimedia.org/wiki/File:SMC_headquaters.jpg) | 自动化生产线为何离不开看起来不起眼的气缸和阀？ |
+| [派克汉尼汾（Parker Hannifin）](cases/210-parker-hannifin.md) | [Parker展台设备及部件实物（以原档案为准）](https://commons.wikimedia.org/wiki/File:Parker_Hannifin_display_%2823861606383%29.jpg) | 小小管接头如何成长为跨工业和航空的运动与控制公司？ |
+| [罗克韦尔自动化（Rockwell Automation）](cases/211-rockwell-automation.md) | [Allen-Bradley PLC安装现场实物](https://commons.wikimedia.org/wiki/File:PLC_AB_InstaladoV1.JPG) | 为什么工厂的软件与控制柜比单台机器更像一个操作系统？ |

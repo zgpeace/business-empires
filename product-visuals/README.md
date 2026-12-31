@@ -1,12 +1,12 @@
 # 产品图解阅读室｜从普通人的问题看产品如何长大
 
-[首页](../README.md) · [全部922项产品故事](../products/README.md) · [199家公司机制图](../visuals/README.md)
+[首页](../README.md) · [全部987项产品故事](../products/README.md) · [211家公司机制图](../visuals/README.md)
 
-**从案例提炼方法：** [六种商业思维模型、199家公司对应表和SMART工作表](../frameworks/README.md)，以真实案例检验适用条件及反例。
+**从案例提炼方法：** [六种商业思维模型、211家公司对应表和SMART工作表](../frameworks/README.md)，以真实案例检验适用条件及反例。
 
 **跨企业对照：** [5篇专题、19张图解与真实数据](../comparisons/README.md)，对比云计算、AI、芯片、零售及成败路径。
 
-这一阶段为 **675 项代表产品、业务、失败项目和研究系统** 单独制作决策与演进图，覆盖全部 199 家公司。每张图先问一个具体问题，画出原先的解决方式和新的选择，再以三个关键节点展示扩张过程。原档案中的产品实物、服务或历史照片全部保留；这些新图是原创机制或数据示意，不是历史实物照片、真实界面截图或公司宣传画。
+这一阶段为 **740 项代表产品、业务、失败项目和研究系统** 单独制作决策与演进图，覆盖全部 211 家公司。每张图先问一个具体问题，画出原先的解决方式和新的选择，再以三个关键节点展示扩张过程。原档案中的产品实物、服务或历史照片全部保留；这些新图是原创机制或数据示意，不是历史实物照片、真实界面截图或公司宣传画。
 
 ## 读图示范
 
@@ -26,7 +26,7 @@
 
 [图解 RDS](01-amazon-p07.svg) · [图解 Bedrock](01-amazon-p13.svg) · [图解 CUDA](51-nvidia-p03.svg) · [图解 DGX](51-nvidia-p05.svg) · [图解 MCP](53-anthropic-p06.svg)
 
-## 按产品查找：675张产品决策与成长图
+## 按产品查找：740张产品决策与成长图
 
 | 公司 | 产品或业务 | 先问一个问题 | 读图 | 读完整故事 |
 | --- | --- | --- | --- | --- |
@@ -705,6 +705,71 @@
 | 缅甸石油公司（Burmah Oil / Burmah Castrol，历史） | Anglo-Persian石油股权投资 | 大油田开发耗资巨大，石油企业需要通过资本与合作获得其他资源区域的收益。 | [图解](199-burmah-oil-p03.svg) | [故事](../products/199-burmah-oil.md#p03) |
 | 缅甸石油公司（Burmah Oil / Burmah Castrol，历史） | Castrol汽车与工业润滑油 | 汽车维护不仅需要燃油，还需在摩擦、热和负荷环境下保护机械。 | [图解](199-burmah-oil-p04.svg) | [故事](../products/199-burmah-oil.md#p04) |
 | 缅甸石油公司（Burmah Oil / Burmah Castrol，历史） | 危机、资本处置与Burmah Castrol重组（业务失败） | 拥有长期油业和股票资产的公司也可能遇到立即到期的债务，现金不足不能等资产自然升值。 | [图解](199-burmah-oil-p05.svg) | [故事](../products/199-burmah-oil.md#p05) |
+| 久保田（Kubota） | 铸铁与球墨铸铁水管 | 城市管道漏水与维修会阻断公共服务。 | [图解](200-kubota-p01.svg) | [故事](../products/200-kubota.md#p01) |
+| 久保田（Kubota） | 紧凑型柴油发动机 | 农业和小型施工设备需要比大型发动机更易维护的稳定动力。 | [图解](200-kubota-p02.svg) | [故事](../products/200-kubota.md#p02) |
+| 久保田（Kubota） | 紧凑型拖拉机 | 小农场和园林业不用大型拖拉机，但仍需要切换农具。 | [图解](200-kubota-p03.svg) | [故事](../products/200-kubota.md#p03) |
+| 久保田（Kubota） | 水稻插秧机与联合收割机 | 水田种植和收获窗口很短，人工插秧和脱粒成本高。 | [图解](200-kubota-p04.svg) | [故事](../products/200-kubota.md#p04) |
+| 久保田（Kubota） | 小型挖掘机 | 住宅、园林以及管道施工场地受限，大型挖掘机不易运输转身。 | [图解](200-kubota-p05.svg) | [故事](../products/200-kubota.md#p05) |
+| 久保田（Kubota） | 智能农业与自动作业 | 农场希望减少驾驶时间，同时精确记录不同田块投入。 | [图解](200-kubota-p06.svg) | [故事](../products/200-kubota.md#p06) |
+| 发那科（FANUC） | CNC与伺服数控系统 | 车床依赖熟练技师手工控制，重复性和规模受限。 | [图解](201-fanuc-p01.svg) | [故事](../products/201-fanuc.md#p01) |
+| 发那科（FANUC） | 工业机器人（R系列） | 焊接、搬运和冲压上下料重复且生产节拍紧。 | [图解](201-fanuc-p02.svg) | [故事](../products/201-fanuc.md#p02) |
+| 发那科（FANUC） | CRX协作机器人 | 多品种小批量车间希望改线时不重新搭建大型自动化单元。 | [图解](201-fanuc-p03.svg) | [故事](../products/201-fanuc.md#p03) |
+| 发那科（FANUC） | ROBODRILL高速立式加工 | 精密小件需要高频换刀、攻丝和切削，不适合为每个工件设计专机。 | [图解](201-fanuc-p04.svg) | [故事](../products/201-fanuc.md#p04) |
+| 发那科（FANUC） | ROBOCUT线切割与ROBOSHOT电动注塑 | 传统液压和切削工艺难在某些模具与塑料件上兼顾精度及重复性。 | [图解](201-fanuc-p05.svg) | [故事](../products/201-fanuc.md#p05) |
+| 发那科（FANUC） | 机器人诊断与全寿命服务 | 生产线核心设备故障时，停线成本可能远高于零件。 | [图解](201-fanuc-p06.svg) | [故事](../products/201-fanuc.md#p06) |
+| 安川电机（Yaskawa） | AC伺服与Σ系列 | 精密设备需要电机不仅转动，还要在指定位置、速度与转矩停靠。 | [图解](202-yaskawa-p01.svg) | [故事](../products/202-yaskawa.md#p01) |
+| 安川电机（Yaskawa） | 变频器与GA系列 | 泵、风机、电梯等用固定转速可能浪费电，速度变化需稳定。 | [图解](202-yaskawa-p02.svg) | [故事](../products/202-yaskawa.md#p02) |
+| 安川电机（Yaskawa） | MOTOMAN工业机器人 | 汽车焊装、搬运和涂装需要重复路径及稳定节拍。 | [图解](202-yaskawa-p03.svg) | [故事](../products/202-yaskawa.md#p03) |
+| 安川电机（Yaskawa） | 大型运动与系统工程 | 工业起重和生产线需要轨迹、重载设备及多驱动协同。 | [图解](202-yaskawa-p04.svg) | [故事](../products/202-yaskawa.md#p04) |
+| 安川电机（Yaskawa） | i3-Mechatronics与MOTOMAN NEXT | 大量机器已自动化，但故障和工艺质量数据常分散于不同设备。 | [图解](202-yaskawa-p05.svg) | [故事](../products/202-yaskawa.md#p05) |
+| 大金工业（Daikin） | 成套家用与商用空调 | 房间降温曾需要复杂单独安装工程。 | [图解](203-daikin-p01.svg) | [故事](../products/203-daikin.md#p01) |
+| 大金工业（Daikin） | VRV多联机 | 办公楼各区域负荷不同，固定中央系统可能过度制冷。 | [图解](203-daikin-p02.svg) | [故事](../products/203-daikin.md#p02) |
+| 大金工业（Daikin） | 热泵与低温供暖 | 建筑供暖依赖燃烧或电阻加热，电气化要求在冬季保持热量输出。 | [图解](203-daikin-p03.svg) | [故事](../products/203-daikin.md#p03) |
+| 大金工业（Daikin） | 氟化学与新型制冷剂 | 传统制冷剂面临环境标准和能效约束，替代剂需验证安全及压力。 | [图解](203-daikin-p04.svg) | [故事](../products/203-daikin.md#p04) |
+| 大金工业（Daikin） | Goodman北美管道式住宅暖通 | 北美住宅大量使用管道送风，当地安装网络与日本分体市场不同。 | [图解](203-daikin-p05.svg) | [故事](../products/203-daikin.md#p05) |
+| 川崎重工业（Kawasaki Heavy Industries） | 商船与海洋工程 | 岛国商业贸易需要可持续建造及维修船舶。 | [图解](204-kawasaki-heavy-p01.svg) | [故事](../products/204-kawasaki-heavy.md#p01) |
+| 川崎重工业（Kawasaki Heavy Industries） | 轨道车辆与新干线 | 城市及城际运输需要在限定线路中高效运送乘客。 | [图解](204-kawasaki-heavy-p02.svg) | [故事](../products/204-kawasaki-heavy.md#p02) |
+| 川崎重工业（Kawasaki Heavy Industries） | 工业机器人 | 重复高负荷工厂作业既要生产率也要安全与稳定。 | [图解](204-kawasaki-heavy-p03.svg) | [故事](../products/204-kawasaki-heavy.md#p03) |
+| 川崎重工业（Kawasaki Heavy Industries） | 液压泵、马达与控制阀 | 施工机械需要在紧凑空间稳定输出大扭矩与压力。 | [图解](204-kawasaki-heavy-p04.svg) | [故事](../products/204-kawasaki-heavy.md#p04) |
+| 川崎重工业（Kawasaki Heavy Industries） | 川崎摩托车与Jet Ski | 个人运输及水上休闲需要不同于大型机械的轻量化动力和消费品牌。 | [图解](204-kawasaki-heavy-p05.svg) | [故事](../products/204-kawasaki-heavy.md#p05) |
+| 麦格纳国际（Magna International） | 车身模具、冲压与车身结构 | 整车厂需要大量尺寸严格一致的结构件，独自制造每种工具成本高。 | [图解](205-magna-p01.svg) | [故事](../products/205-magna.md#p01) |
+| 麦格纳国际（Magna International） | 汽车座椅系统 | 每款车需要不同座椅舒适、固定与布局，主机厂集成多零件成本高。 | [图解](205-magna-p02.svg) | [故事](../products/205-magna.md#p02) |
+| 麦格纳国际（Magna International） | Magna Steyr整车工程与代工 | 小批量或特别车型，品牌若自建全新工厂需要巨额资本。 | [图解](205-magna-p03.svg) | [故事](../products/205-magna.md#p03) |
+| 麦格纳国际（Magna International） | 主驱电机与eDrive电驱系统 | 电动车取消传统发动机后仍需传动、逆变及热管理，整车厂希望模块化。 | [图解](205-magna-p04.svg) | [故事](../products/205-magna.md#p04) |
+| 麦格纳国际（Magna International） | ADAS主动安全与传感系统 | 汽车驾驶辅助需获取环境信息并可靠融合，单独摄像头不足以成为完整功能。 | [图解](205-magna-p05.svg) | [故事](../products/205-magna.md#p05) |
+| 凯斯纽荷兰工业（CNH Industrial） | Case IH Magnum与Steiger拖拉机 | 大农场需在有限农时牵引大型农具，对牵引力和可靠性有要求。 | [图解](206-cnh-p01.svg) | [故事](../products/206-cnh.md#p01) |
+| 凯斯纽荷兰工业（CNH Industrial） | New Holland CR与Case IH轴流收割机 | 收获期短，处理更大作物量又要减少籽粒破损。 | [图解](206-cnh-p02.svg) | [故事](../products/206-cnh.md#p02) |
+| 凯斯纽荷兰工业（CNH Industrial） | 干草打捆与饲草装备 | 畜牧农场需要按天气窗口完成割草、集草、打捆与储存。 | [图解](206-cnh-p03.svg) | [故事](../products/206-cnh.md#p03) |
+| 凯斯纽荷兰工业（CNH Industrial） | CASE Construction挖掘装载机 | 小型施工现场既需要挖沟又需铲装，调两台机器成本高。 | [图解](206-cnh-p04.svg) | [故事](../products/206-cnh.md#p04) |
+| 凯斯纽荷兰工业（CNH Industrial） | Raven精准农业与自动控制 | 农场肥料、喷洒和重叠路径浪费投入，人工记录难优化。 | [图解](206-cnh-p05.svg) | [故事](../products/206-cnh.md#p05) |
+| 凯斯纽荷兰工业（CNH Industrial） | 客户融资与经销服务 | 农机通常需一次大额投资，农户收入却按季节发生。 | [图解](206-cnh-p06.svg) | [故事](../products/206-cnh.md#p06) |
+| 基恩士（KEYENCE） | 光电与接近传感器 | 流水线上需要知道一个工件是否到达指定位置，人工观察难保证高速一致。 | [图解](207-keyence-p01.svg) | [故事](../products/207-keyence.md#p01) |
+| 基恩士（KEYENCE） | LJ激光轮廓测量 | 尺寸和轮廓关系良率，接触式量具线下抽检可能漏掉连续缺陷。 | [图解](207-keyence-p02.svg) | [故事](../products/207-keyence.md#p02) |
+| 基恩士（KEYENCE） | 机器视觉与视觉传感器 | 人工目检有疲劳和判定差异，复杂缺陷不只需要开关。 | [图解](207-keyence-p03.svg) | [故事](../products/207-keyence.md#p03) |
+| 基恩士（KEYENCE） | IM影像尺寸测量仪 | 多尺寸零件逐点手工测量耗时，并受操作人差异影响。 | [图解](207-keyence-p04.svg) | [故事](../products/207-keyence.md#p04) |
+| 基恩士（KEYENCE） | VHX数字显微镜 | 工程师需要查看裂纹、断面或材料表面，不仅希望放大还要测量和记录。 | [图解](207-keyence-p05.svg) | [故事](../products/207-keyence.md#p05) |
+| 基恩士（KEYENCE） | 条码读取与激光刻印 | 追溯零件从哪批材料来，需要识别码和可耐工艺的标识。 | [图解](207-keyence-p06.svg) | [故事](../products/207-keyence.md#p06) |
+| 欧姆龙（OMRON） | 继电器、定时器与开关 | 机器需要在设定时刻切换电路，手工操作无法保证一致。 | [图解](208-omron-p01.svg) | [故事](../products/208-omron.md#p01) |
+| 欧姆龙（OMRON） | 非接触式接近及光电传感器 | 机械接点频繁使用会磨损，流水线需要判断物体到位。 | [图解](208-omron-p02.svg) | [故事](../products/208-omron.md#p02) |
+| 欧姆龙（OMRON） | Sysmac PLC控制系统 | 继电器柜修改动作需重新接线，生产线改造慢。 | [图解](208-omron-p03.svg) | [故事](../products/208-omron.md#p03) |
+| 欧姆龙（OMRON） | 机器视觉与工厂检验 | 只知道工件经过不足以判断位置和缺陷，人工抽样难覆盖高速产线。 | [图解](208-omron-p04.svg) | [故事](../products/208-omron.md#p04) |
+| 欧姆龙（OMRON） | 自动检票与社会系统 | 客流增加时，人工查票成为车站拥堵与运营成本来源。 | [图解](208-omron-p05.svg) | [故事](../products/208-omron.md#p05) |
+| 欧姆龙（OMRON） | 家用电子血压计 | 健康测量曾较依赖医疗人员和专用仪器，家庭需要便捷的记录方式。 | [图解](208-omron-p06.svg) | [故事](../products/208-omron.md#p06) |
+| SMC株式会社（SMC） | 烧结过滤与FRL空气处理 | 压缩空气含油、水和颗粒，若直接进入精密阀可能卡滞。 | [图解](209-smc-p01.svg) | [故事](../products/209-smc.md#p01) |
+| SMC株式会社（SMC） | 气缸及气动执行器 | 装配工序要夹紧、推送、升降等短行程，逐个装电机复杂。 | [图解](209-smc-p02.svg) | [故事](../products/209-smc.md#p02) |
+| SMC株式会社（SMC） | 电磁阀与阀岛 | 气缸需要按控制器指令准确改变气流方向，单独布管费时。 | [图解](209-smc-p03.svg) | [故事](../products/209-smc.md#p03) |
+| SMC株式会社（SMC） | 电动执行器 | 精密位置、不同速度和多停点无法都由简单气缸经济地完成。 | [图解](209-smc-p04.svg) | [故事](../products/209-smc.md#p04) |
+| SMC株式会社（SMC） | 真空搬运与温控设备 | 薄片、晶圆等不易硬夹持，精密设备又需稳定温度。 | [图解](209-smc-p05.svg) | [故事](../products/209-smc.md#p05) |
+| 派克汉尼汾（Parker Hannifin） | 流体连接件、胶管与接头 | 流体系统管路泄漏可能使整套机械停工。 | [图解](210-parker-hannifin-p01.svg) | [故事](../products/210-parker-hannifin.md#p01) |
+| 派克汉尼汾（Parker Hannifin） | 液压及气动运动控制 | 较大机械负载需要可控的力、压力和速度。 | [图解](210-parker-hannifin-p02.svg) | [故事](../products/210-parker-hannifin.md#p02) |
+| 派克汉尼汾（Parker Hannifin） | 精密密封与材料 | 机械中相互运动的表面必须密封，同时经受温度、压力和介质。 | [图解](210-parker-hannifin-p03.svg) | [故事](../products/210-parker-hannifin.md#p03) |
+| 派克汉尼汾（Parker Hannifin） | 过滤系统及CLARCOR、Filtration Group | 液压油、空气和工业过程的颗粒污染会损伤器件和降低成品率。 | [图解](210-parker-hannifin-p04.svg) | [故事](../products/210-parker-hannifin.md#p04) |
+| 派克汉尼汾（Parker Hannifin） | 民用航空流体、热管理与Meggitt | 民航设备需要高可靠性、重量控制及受监管的维护流程。 | [图解](210-parker-hannifin-p05.svg) | [故事](../products/210-parker-hannifin.md#p05) |
+| 罗克韦尔自动化（Rockwell Automation） | Allen-Bradley电机控制与PowerFlex驱动 | 工业电机启动、停止、保护及调速需安全且稳定。 | [图解](211-rockwell-automation-p01.svg) | [故事](../products/211-rockwell-automation.md#p01) |
+| 罗克韦尔自动化（Rockwell Automation） | ControlLogix与CompactLogix PLC | 传统继电器逻辑更改需要大量重新接线，维护复杂。 | [图解](211-rockwell-automation-p02.svg) | [故事](../products/211-rockwell-automation.md#p02) |
+| 罗克韦尔自动化（Rockwell Automation） | FactoryTalk工业软件与HMI | 生产数据曾分散在各控制柜和纸质记录，班组看不到全厂状态。 | [图解](211-rockwell-automation-p03.svg) | [故事](../products/211-rockwell-automation.md#p03) |
+| 罗克韦尔自动化（Rockwell Automation） | Plex云制造执行系统（MES） | 生产订单、材料批次、质检和库存记录不一致会导致交付与追溯困难。 | [图解](211-rockwell-automation-p04.svg) | [故事](../products/211-rockwell-automation.md#p04) |
+| 罗克韦尔自动化（Rockwell Automation） | OTTO自主移动机器人 | 工厂内原料和成品反复搬运，固定输送线很难随布局变化。 | [图解](211-rockwell-automation-p05.svg) | [故事](../products/211-rockwell-automation.md#p05) |
 
 ## 算清楚一笔账：10张专题图
 
