@@ -22,15 +22,15 @@
 
 ## 01 · 旅行支票
 
-**场景引入（教学示例）：** 一位旅客要携带异地资金，但怕现金遗失。
+**场景引入（虚构示例）：** 一位旅客要携带异地资金，但怕现金遗失。
 
 ![旅行支票四步产品决策图](../product-visuals/40-amex-p01.svg)
 
-*原创图解；非历史实测因果。*
+*原创产品决策与成长图。起点资料：[美国运通公司与业务历史](https://www.americanexpress.com/en-us/company/who-we-are/) · [2025年报](https://www.sec.gov/Archives/edgar/data/4962/000000496226000080/axp-20251231.htm)。图为机制示意，非历史实测因果。*
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/4/4d/Four_Travelers_Cheques_of_50_USD_each%2C_issued_by_American_Express%2C_bought_ca._2012%2C_have_long_been_spent.jpg" alt="约2012年购买的四张美国运通50美元旅行支票实物" width="460">
 
-*档案照片：[约2012年旅行支票实物，并非1891首发](https://commons.wikimedia.org/wiki/File:Four_Travelers_Cheques_of_50_USD_each%2C_issued_by_American_Express%2C_bought_ca._2012%2C_have_long_been_spent.jpg)；作者与许可见源文件页。*
+*图片出处：[约2012年旅行支票实物，并非1891首发](https://commons.wikimedia.org/wiki/File:Four_Travelers_Cheques_of_50_USD_each%2C_issued_by_American_Express%2C_bought_ca._2012%2C_have_long_been_spent.jpg)；作者与许可见源文件页。*
 
 **背景与选择：** 1890年代远行携带现金怕丢，异地支票不被认；两次签名可核验所有者，并提供补发路径。
 
@@ -54,11 +54,11 @@
 
 ## 02 · 签账卡
 
-**场景引入（教学示例）：** 旅客消费后不愿随身带钱，商户希望得到付款保证。
+**场景引入（虚构示例）：** 旅客消费后不愿随身带钱，商户希望得到付款保证。
 
 ![签账卡四步产品决策图](../product-visuals/40-amex-p02.svg)
 
-*原创图解；非历史实测因果。*
+*原创产品决策与成长图。起点资料：[美国运通公司与业务历史](https://www.americanexpress.com/en-us/company/who-we-are/) · [2025年报](https://www.sec.gov/Archives/edgar/data/4962/000000496226000080/axp-20251231.htm)。图为机制示意，非历史实测因果。*
 
 <img src="https://i.ebayimg.com/images/g/aMgAAOSwEt9kYX~w/s-l1200.jpg" alt="签账卡 产品／服务的视觉参考" width="460">
 
@@ -115,11 +115,11 @@
 
 ## 04 · Membership Rewards
 
-**场景引入（教学示例）：** 持卡用户常用多个支付工具，权益必须真正可以使用。
+**场景引入（虚构示例）：** 持卡用户常用多个支付工具，权益必须真正可以使用。
 
 ![Membership Rewards四步产品决策图](../product-visuals/40-amex-p04.svg)
 
-*原创图解；非历史实测因果。*
+*原创产品决策与成长图。起点资料：[美国运通公司与业务历史](https://www.americanexpress.com/en-us/company/who-we-are/) · [2025年报](https://www.sec.gov/Archives/edgar/data/4962/000000496226000080/axp-20251231.htm)。图为机制示意，非历史实测因果。*
 
 <img src="https://www.americanexpress.com/content/dam/amex/ja-jp/point/membership-rewards-plus/mr-plus-ss-01.png" alt="Membership Rewards 产品／服务的视觉参考" width="460">
 
