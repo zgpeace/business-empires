@@ -49,6 +49,13 @@
 | 隆基绿能 LONGi → 西门子 | 发电→控制 | 能力依赖 | 产业示意 | 光伏发电需要电力系统与控制能力；不表示这两家公司存在直接供应合同。 | [出处](https://static.longi.com/LON_Gi_Third_Quarter_Report_2026_7a5c048af1.pdf#page=2) |
 | 康宁 Corning → 思科 | 传输→路由 | 能力依赖 | 产业示意 | 光纤传输和网络路由承担不同层级的职责；不确认二者直接供货。 | [出处](https://investor.corning.com/news-and-events/news/news-details/2026/Corning-Delivers-Outstanding-Third-Quarter-Results1/default.aspx) |
 | 通用电气 GE → 波音 | 航空发动机 | 已披露 | 产品页面（2026查阅） | 现 GE Aerospace 的 GE9X 为波音 777X 设计。历史 GE 与现主体须区分。 | [出处](https://www.geaerospace.com/commercial/aircraft-engines/ge9x) |
+| 谷歌 → 雅虎 | 算法搜索服务 | 已披露 | 2000–2004 | 雅虎2008年参议院证词确认在2000–2004年采用Google算法搜索，2003–2004年逐步内建；历史服务关系不代表现在仍合作。 | [出处](https://www.govinfo.gov/content/pkg/CHRG-110shrg45092/pdf/CHRG-110shrg45092.pdf#page=61) |
+
+## 免费互联网的商业生态
+
+![雅虎广告支持的免费服务与模式演进](../companies/yahoo.svg)
+
+[雅虎企业故事](../companies/yahoo.md)；门户（展示广告）、搜索（查询意图与点击）、社交（关系与兴趣）、AI答案并非严格线性继承。免费访问不等于没有成本，须兼顾广告透明、隐私和内容贡献者回报。
 
 ### 动手练习：供应冲击
 
@@ -64,7 +71,7 @@
 | 材料与仪器 | 化学材料、超纯水、激光及光刻设备支持精密制造 | [巴斯夫](../../../cases/70-basf.md)、[威立雅 Veolia](../../../history/civilization/companies/veolia.md)、[通快 TRUMPF](../../../history/civilization/trumpf.md)、[阿斯麦 ASML](../../../cases/92-asml.md) |
 | 设计、代工、内存 | Arm授权架构；Intel、NVIDIA设计处理器；TSMC、Samsung制造或提供存储 | [Arm](../../../cases/102-arm.md)、[英特尔](../../../cases/08-intel.md)、[英伟达 NVIDIA](../../../cases/51-nvidia.md)、[台积电 TSMC](../../../cases/93-tsmc.md)、[三星电子](../../../cases/94-samsung.md) |
 | 互联与存储计算 | 光纤、网络设备和云平台；数据及软件在其上运行 | [康宁 Corning](../../../history/civilization/corning.md)、[思科](../../../cases/115-cisco.md)、[华为](../../../cases/113-huawei.md)、[亚马逊／AWS](../../../cases/01-amazon.md)、[IBM](../../../cases/66-ibm.md)、[微软](../../../cases/10-microsoft.md) |
-| 模型与用户 | Google研究、OpenAI服务、Apple终端、腾讯应用为例 | [谷歌](../../../cases/02-google.md)、[OpenAI](../../../cases/52-openai.md)、[苹果](../../../cases/03-apple.md)、[腾讯](../../../cases/05-tencent.md) |
+| 模型与用户 | Google研究、OpenAI服务、Apple终端及雅虎门户/AI搜索为例 | [谷歌](../../../cases/02-google.md)、[OpenAI](../../../cases/52-openai.md)、[苹果](../../../cases/03-apple.md)、[雅虎](../companies/yahoo.md) |
 
 ## 从科研到医院
 

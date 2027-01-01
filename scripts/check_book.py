@@ -331,13 +331,15 @@ for c in selected:
     file,anchor=r["path"].split("#",1)
     assert f'<a name="{anchor}"></a>' in (root/file).read_text()
     assert f"]({r['source']})" in home
-assert "665亿" in next(c for c in selected if c["slug"]=="05-tencent")["current"]["latest"]
+assert "30亿" in next(c for c in selected if c["slug"]=="yahoo")["current"]["latest"]
+assert "05-tencent" not in {c["slug"] for c in selected}
+assert (root/"cases/05-tencent.md").is_file() and (root/"history/civilization/tencent-archive.md").is_file()
 ElementTree.parse(root/curated["currentOverview"]["diagram"])
-print("PASS: all 50 current business profiles, original sources and Tencent revenue chart")
+print("PASS: all 50 current business profiles, original sources and Yahoo evidence chart")
 
 # New selection: seven topics, 13 newly researched company chapters and 39 product stories.
-assert len(curated["groups"])==7 and len(curated["newCompanies"])==13
-assert len(curated["newProducts"])==39
+assert len(curated["groups"])==7 and len(curated["newCompanies"])==14
+assert len(curated["newProducts"])==44
 for c in selected:
     if c["slug"] in curated["newCompanies"]:
         for key in ("path","products","culture","pay"):
@@ -347,7 +349,7 @@ for p in curated["newProducts"]:
     ElementTree.parse(root/p["diagram"])
     file,anchor=p["article"].split("#")
     assert f'<a name="{anchor}"></a>' in (root/file.replace(".html",".md")).read_text()
-print("PASS: 13 researched company chapters and 39 separate product stories with diagrams")
+print("PASS: 14 researched company chapters and 44 separate product stories with diagrams")
 
 # Deep atlas must cover all fifty selected firms without changing the selection size.
 assert len(curated["deepTopics"]) == 4
@@ -375,13 +377,13 @@ for r in atlas["decisionLab"]:
 assert len(atlas["cases"])==10 and len(atlas["metrics"])==4
 for r in atlas["relations"]:
     assert r["a"] in slugs and r["b"] in slugs and r["status"] in ("已披露","能力依赖") and r["source"].startswith("https://")
-assert len(atlas["relations"])==19 and sum(r["status"]=="已披露" for r in atlas["relations"])==14
+assert len(atlas["relations"])==20 and sum(r["status"]=="已披露" for r in atlas["relations"])==15
 for g in atlas["figures"]:
     x=ElementTree.parse(root/g["src"]).getroot()
     assert x.get("viewBox") and x.find("s:title",ns) is not None and x.find("s:desc",ns) is not None
     assert (root/g["path"]).is_file()
 assert len(atlas["quiz"])==5
-print("PASS: six new atlas diagrams, 19 scoped relationships, ten researched cases, 50 inquiry labs, four societal metrics")
+print("PASS: six new atlas diagrams, 20 scoped relationships, ten researched cases, 50 inquiry labs, four societal metrics")
 
 # V3.2: each curated company must have exactly one historical anchor, social and ecosystem layer.
 journey=json.loads((root/"history/civilization/deep/journey.json").read_text())

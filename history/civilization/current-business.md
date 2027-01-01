@@ -2,17 +2,17 @@
 
 [返回精选50](../../README.md) · [四个深度专题](deep/README.md) · [新增企业员工证据](deep/employees.md) · [网页交互版](https://zgpeace.github.io/business-empires/)
 
-**更新：2026-12-31。** 研究口径：在既有案例已核实节点的基础上，优先重新核对容易遗漏的主要业务、财报分部变动及最新官方披露。每条给出原始链接及明确的报告期；不把更新日当财报期，不用预测值代替已实现收入。部分只有历史档案、产品公告或非完整财报；不虚构分部金额。金额保留原币种。
+**更新：2027-01-01（雅虎）；其余按原核验日。** 研究口径：在既有案例已核实节点的基础上，优先重新核对容易遗漏的主要业务、财报分部变动及最新官方披露。每条给出原始链接及明确的报告期；不把更新日当财报期，不用预测值代替已实现收入。部分只有历史档案、产品公告或非完整财报；不虚构分部金额。金额保留原币种。
 
 ## 先看四个容易误解的例子
 
-![腾讯各业务收入占比](tencent-revenue-2026q3.svg)
+![雅虎早期全球受众与浏览量](yahoo-evidence.svg)
 
 | 公司 | 常见印象 | 财报告诉我们的事实 |
 
 | --- | --- | --- |
 
-| 腾讯 | 主要靠聊天 | 2026 Q3游戏665亿元，约占总收入32.1%；聊天是入口，游戏、广告和金融科技等是收入来源。 |
+| 雅虎 | 已经消失 | 2021年Apollo基金完成收购Verizon Media；2026年Scout累计回答逾30亿次，现公司不是历史上市Yahoo。 |
 
 | 苹果 | 卖电脑 | FY2026 Q4 iPhone约占50.3%，服务约占27.6%。 |
 
@@ -578,21 +578,21 @@
 
 [财报或原始资料](https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/) · [企业故事](../../cases/01-amazon.md)
 
-<a name="current-05-tencent"></a>
+<a name="current-yahoo"></a>
 
-## 腾讯
+## 雅虎 Yahoo!
 
-**主体：** 现存企业
+**主体：** 历史主体与现私人运营公司分开
 
-**主营：** 游戏（国内+海外）是大支柱，此外是金融科技与企业服务、广告和社交增值服务。微信免费聊天本身不是全部商业模式
+**主营：** 新闻、金融、体育与邮件入口，搜索及AI问答，以及展示/程序化广告与其他商业服务；现私人公司未核实与上市同行可比的完整财报。
 
-**代表产品：** 王者荣耀、和平精英、三角洲行动、无畏契约、英雄联盟、PUBG MOBILE、Supercell游戏；微信/QQ、微信支付、视频号、小程序、腾讯云
+**代表产品：** Yahoo Portal / Directory（历史）、Yahoo Mail、Yahoo Finance、Yahoo Sports、Yahoo Search / Scout、Yahoo DSP
 
-**最近核实的经营节点：** 2026 Q3集团营收2073.36亿元；国内游戏476亿（+11%）、国际游戏189亿（-9%），合计665亿约32.1%；金融科技及企业服务636.55亿、广告430.49亿。
+**最近核实的经营节点：** 2026-11-10官方宣布Yahoo Scout结束测试，自一季度上线累计回答超过30亿次；12月体育内容继续扩张。
 
-**口径说明：** 游戏与社交网络同属增值服务；不得与增值服务合计重复相加。
+**口径说明：** 30亿是累计回答次数，不是独立用户、收入或利润。2021年Apollo完成收购原Verizon Media并更名为Yahoo，公告称Verizon保留10%股权（当时口径）；2026最新股权比例与全年财务未核实。
 
-[财报或原始资料](https://www.tencent.com/wp-content/uploads/2026/11/E700_3Qresults.pdf#page=6) · [企业故事](../../cases/05-tencent.md)
+[财报或原始资料](https://www.yahooinc.com/press/after-delivering-more-than-3-billion-answers-yahoo-scout-exits-beta-to-underpin-all-of-yahoo-search) · [2021交易公告](https://www.apollo.com/institutional/insights-news/pressreleases/2021/09/apollo-funds-complete-acquisition-of-yahoo-161530593) · [企业故事](companies/yahoo.md)
 
 <a name="current-137-visa"></a>
 
@@ -835,3 +835,7 @@
 **口径说明：** 财报与产品证据分别标注；不能把合作方收入当成自身收入。
 
 [财报或原始资料](https://ir.thermofisher.com/investors/news-events/news/news-details/2026/Thermo-Fisher-Scientific-Reports-Third-Quarter-2026-Results/) · [企业故事](../../history/civilization/companies/thermofisher.md)
+
+<a name="current-05-tencent"></a>
+
+腾讯原经营数据及收入图移至[腾讯扩展档案](tencent-archive.md)。

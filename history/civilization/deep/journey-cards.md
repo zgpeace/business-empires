@@ -507,6 +507,21 @@
 
 [历史资料](https://developer.arm.com/community/arm-community-blogs/b/architectures-and-processors-blog/posts/a-brief-history-of-arm-part-1) · [完整企业故事](../../../cases/102-arm.md) · [原决策实验](decisions.md#lab-102-arm)
 
+<a name="journey-yahoo"></a>
+
+### 雅虎 Yahoo!｜1994 / 1995：免费门户与数字广告
+
+[独立长篇决策](strategy-atlas.md#index-yahoo)
+
+- **当时的难题：** 网页增长很快，用户无法记住每个网址；提供信息服务也要付服务器与编辑成本。
+- **关键跨越：** 1994用人工目录导航，1995销售网页广告，随后聚合新闻、邮箱、财经和搜索服务。
+- **产业生态：** 网站作者、网络服务商、门户编辑/搜索技术、用户与广告商共同形成互联网生态。
+- **生活影响：** 上网不再必须记住每个网址；普通人可从一个免费入口浏览新闻、找网站、收邮件。
+- **代价与边界：** 万维网免费开放及早期横幅广告早于雅虎；用户量不是利润。搜索质量、隐私、广告干扰和市场竞争仍是约束。
+- **跨公司对照：** [谷歌](#journey-02-google)。雅虎先规模化门户展示广告；谷歌提升按查询意图检索与按点击计费的效率，并非简单复制。
+
+[历史资料](https://www.sec.gov/Archives/edgar/data/1011006/000091205702001744/a2068061zex-99_1.htm) · [完整企业故事](../companies/yahoo.md) · [原决策实验](decisions.md#lab-yahoo)
+
 <a name="journey-02-google"></a>
 
 ### 谷歌｜1998 / 2017：搜索与算法研究
@@ -674,20 +689,6 @@
 
 ## 2010–2026 · 智能化、生命科学与新能源
 
-<a name="journey-05-tencent"></a>
-
-### 腾讯｜1999 / 2011：社交网络与游戏数字服务
-
-[独立长篇决策](strategy-atlas.md#index-05-tencent)
-
-- **当时的难题：** 人们需要持续、方便的联络与娱乐，不愿每项服务重新建立关系。
-- **关键跨越：** 腾讯通过QQ、微信、游戏及内容、支付拓展平台，用户关系和开发生态形成网络价值。
-- **产业生态：** 网络、终端、游戏开发者、内容商户与支付系统协作。
-- **生活影响：** 信息交流、数字娱乐和交易形成日常使用能力。
-- **代价与边界：** 使用时长或收入不等于福祉，保护未成年人、隐私及竞争仍重要。
-- **跨公司对照：** [Visa](#journey-137-visa)。社交平台可提供支付入口，支付网络本身依赖清算和机构协同。
-
-[历史资料](https://static.www.tencent.com/uploads/2025/05/21/fdfcf682b7e7d91908f0f1008a4c7721.pdf#page=3) · [完整企业故事](../../../cases/05-tencent.md) · [原决策实验](decisions.md#lab-05-tencent)
 
 <a name="journey-126-catl"></a>
 
@@ -764,3 +765,7 @@
 
 [历史资料](https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapies-treat-patients-sickle-cell-disease) · [完整企业故事](../../../history/civilization/companies/crispr.md) · [原决策实验](decisions.md#lab-crispr)
 
+
+<a name="journey-05-tencent"></a>
+
+原腾讯因果故事见[腾讯扩展档案](../tencent-archive.md)。

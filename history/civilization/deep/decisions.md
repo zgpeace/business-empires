@@ -504,14 +504,14 @@
 - **刹车条件：** 若出租挤压电商核心业务或客户不愿迁移，应缩小范围。
 - [实际历史决策](#decision-01-amazon) · [人物资料](https://www.aboutamazon.com/news/company-news/amazons-original-1997-letter-to-shareholders)
 
-<a name="lab-05-tencent"></a>
+<a name="lab-yahoo"></a>
 
-### 腾讯（1999–2011）
+### 雅虎 Yahoo!（1994–2004）
 
-- **选择题：** 社交工具为什么扩展到游戏、内容和支付？
-- **验证指标：** 留存、付费转化、游戏收入与未成年人保护。
-- **刹车条件：** 若赚取收入的功能损害用户信任或安全，就需调整。
-- [实际历史决策](#decision-05-tencent) · [人物资料](https://www.tencent.com/en-us/articles/80153.html)
+- **选择题：** 免费门户如何赚钱？搜索技术该外包还是自建？
+- **验证指标：** 搜索任务成功率、回访用户、每千次展示收益、每次搜索成本与广告相关性。
+- **刹车条件：** 若短期广告收益增长却伴随搜索质量下降、用户流失或隐私风险，应小规模试验、调整广告和技术投资。
+- [实际历史决策](#decision-yahoo) · [史料](https://www.govinfo.gov/content/pkg/CHRG-110shrg45092/pdf/CHRG-110shrg45092.pdf#page=61)
 
 <a name="lab-137-visa"></a>
 
@@ -1134,19 +1134,19 @@
 
 [完整故事](../../../cases/01-amazon.md) · [人物与史料](https://www.aboutamazon.com/news/company-news/amazons-original-1997-letter-to-shareholders) · [最近经营资料](https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/)
 
-<a name="decision-05-tencent"></a>
+<a name="decision-yahoo"></a>
 
-### 腾讯 · 1999–2011
+### 雅虎 Yahoo! · 1994–2004
 
-**背景与两条路线：** 只保留原聊天产品，还是在移动时代试验新的通信入口？
+**背景与两条路线：** 门户已有品牌和用户，但网页不断增长，人工目录难以覆盖，搜索质量成为竞争重点。 可继续外包算法搜索以改善体验、把资源留给门户；也可尽早自建索引、排序与广告竞价系统。后者需要人才、资本及多年验证。
 
-**实际选择：** QQ发展社交关系链，张小龙等团队推出微信并发展支付、小程序；游戏同样是重要收入来源。
+**实际选择：** 1995年销售网页广告；2000–2004年采用Google算法搜索；2003–2004年收购Overture、Inktomi并将搜索与广告内建。
 
-**为什么有影响、为什么也可能失败：** 内容治理、隐私、未成年人保护及平台竞争需要约束。
+**为什么有影响、为什么也可能失败：** 门户的展示广告与搜索质量不是同一指标；外包会产生依赖，内建也可能投入巨大而无法追上对手。
 
-**SMART 验证题：** 是否解决“从文字聊天走向群、语音、支付、小程序，把沟通入口变成应用平台。”所指的具体问题？找一个可测指标（成本、质量、安全、供给或用户使用）、一个比较基准及明确时间，并解释指标无法证明什么。历史事实不等于未来预测。
+**SMART 验证题：** 在同样一组真实搜索任务上比较结果质量、回访率、广告转化与自建总成本；90天试验并观察长期用户留存及隐私风险；若结果恶化，重新分配资源。教学建议而非历史上已实施的试验。
 
-[完整故事](../../../cases/05-tencent.md) · [人物与史料](https://www.tencent.com/en-us/articles/80153.html) · [最近经营资料](https://www.tencent.com/wp-content/uploads/2026/11/E700_3Qresults.pdf#page=6)
+[完整故事](../companies/yahoo.md) · [参议院证词](https://www.govinfo.gov/content/pkg/CHRG-110shrg45092/pdf/CHRG-110shrg45092.pdf#page=61) · [最近经营资料](https://www.yahooinc.com/press/after-delivering-more-than-3-billion-answers-yahoo-scout-exits-beta-to-underpin-all-of-yahoo-search)
 
 <a name="decision-137-visa"></a>
 
@@ -1373,3 +1373,8 @@
 
 [继续阅读历史旅程进阶内容](journey-decisions.md) · [全部50张因果卡](journey-cards.md)。
 
+
+<a name="lab-05-tencent"></a>
+<a name="decision-05-tencent"></a>
+
+原腾讯决策已移至[腾讯扩展档案](../tencent-archive.md)。

@@ -40,7 +40,7 @@
 | [Arm](#index-102-arm) × [通快](#index-trumpf) | 一个授权处理器设计，另一个整合设备与光源。专业化或垂直整合取决于瓶颈。 | 一体化的额外成本是否换来可测的系统收益？ |
 | [标准石油](#index-56-standard-oil) × [台积电](#index-93-tsmc) | 规模和控制力不是同一件事；一家被反垄断拆分，另一家通过专门代工组织客户。 | 市场进入、客户选择、质量、价格、风险。 |
 | [辉瑞](#index-pfizer) × [默沙东](#index-merck) × [诺华](#index-novartis) | 抗感染药的生产、预防疫苗和分子靶向治疗各有独立证据要求。 | 安全性、适用人群、获益、质量、可及性。 |
-| [苹果](#index-03-apple) × [微软](#index-10-microsoft) × [腾讯](#index-05-tencent) | 平台让其他人参与，但设备、软件、游戏和金融等价值来源、治理规则不同。 | 分产品看留存、收入与安全，不只看总人数。 |
+| [苹果](#index-03-apple) × [微软](#index-10-microsoft) × [雅虎](#index-yahoo) | 平台让其他人参与，但设备、软件、门户广告等价值来源、治理规则不同。 | 分产品看留存、收入与安全，不只看总人数。 |
 
 ## 50席长案例入口
 
@@ -109,12 +109,12 @@
 | <a name="index-10-microsoft"></a>微软 · 1981 | [微软为什么能把软件卖给许多电脑厂商？](strategy-stories.md#strategy-10-microsoft) |
 | <a name="index-93-tsmc"></a>台积电 TSMC · 1987 | [1987 台积电｜不做客户的竞争对手](decisions.md#case-93-tsmc) |
 | <a name="index-102-arm"></a>Arm · 1990 | [不亲自造芯片，也能成为芯片帝国？](strategy-stories.md#strategy-102-arm) |
+| <a name="index-yahoo"></a>雅虎 Yahoo! · 2000–2004 | [已有门户流量，为什么还要外包搜索，又为何收回来？](strategy-stories.md#strategy-yahoo) |
 | <a name="index-01-amazon"></a>亚马逊／AWS · 2006 | [2006 AWS｜把自用 IT 基础设施变成可租用的产品](decisions.md#case-01-amazon) |
 | <a name="index-51-nvidia"></a>英伟达 NVIDIA · 2006 | [2006 英伟达｜把为游戏设计的芯片变为通用算力](decisions.md#case-51-nvidia) |
 | <a name="index-thermofisher"></a>赛默飞 Thermo Fisher · 2006 | [为什么实验室工具也可以成为基础设施？](strategy-stories.md#strategy-thermofisher) |
 | <a name="index-illumina"></a>因美纳 Illumina · 2007 | [买下一种新测序技术，为什么不够？](strategy-stories.md#strategy-illumina) |
 | <a name="index-03-apple"></a>苹果 · 2008 | [一部手机，为什么要邀请别人来开发软件？](strategy-stories.md#strategy-03-apple) · [1984年Mac广告与产品选择](spotlight-mac-1984.md#story-apple-1984) |
-| <a name="index-05-tencent"></a>腾讯 · 2011 | [有QQ，为什么还要做手机通信新入口？](strategy-stories.md#strategy-05-tencent) |
 
 ### 选择组织与边界 · 8席
 
@@ -135,3 +135,7 @@
 
 公司历史适合核对公司公开的节点和产品路线，但对于影响、功劳或风险需谨慎；监管文件支持获批范围而不是全部临床效果，公告中的预计值不视作已实现结果。课程中的反事实、指标与停止条件为编辑分析。任何后续补充经营主题都应更新具体报告期和出处。
 
+
+<a name="index-05-tencent"></a>
+
+原腾讯长篇决策见[腾讯扩展档案](../tencent-archive.md)。

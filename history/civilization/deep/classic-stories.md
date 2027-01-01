@@ -804,27 +804,27 @@
 
 [核实资料1](https://press.aboutamazon.com/news-releases/news-release-details/amazon-web-services-launches-amazon-s3-simple-storage-service/) · [核实资料2](https://aws.amazon.com/blogs/aws/amazon_s3/) · [长案例与SMART验收](decisions.md#case-01-amazon)
 
-<a name="classic-05-tencent"></a>
+<a name="classic-yahoo"></a>
 
-## 2014–2016 · 腾讯｜一只春节红包怎样改变支付习惯
+## 1994–1995 · 雅虎 Yahoo!｜两名研究生把书签变成免费互联网门户
 
-![2015—2016年前后，中国春节：一家人在餐桌上用手机发红包，节日赠礼转成移动支付习惯；为社会场景示意，非某个真实家庭。](scene-images/05-tencent-scene.jpg)
+![1994年，美国加州斯坦福大学：研究生杨致远与大卫·费罗整理网页链接，将杂乱网络变成易找的目录；原创历史场景想象，非真实合影。](scene-images/yahoo-scene.jpg)
 
-*原创历史场景复原｜2015—2016年前后，中国春节：一家人在餐桌上用手机发红包，节日赠礼转成移动支付习惯；为社会场景示意，非某个真实家庭。 生成式原创历史场景插画；非历史照片、非考证肖像，不证明人物同场、图中动作或时代细节。*
+*原创历史场景复原｜1994年，美国加州斯坦福大学：研究生杨致远与大卫·费罗整理网页链接，将杂乱网络变成易找的目录；原创历史场景想象，非真实合影。 生成式原创历史场景插画；非历史照片、非考证肖像。*
 
 **辅助机制图**
 
-![手机红包与商户支付](classic-illustrations/05-tencent.svg)
+![网站目录、免费服务与广告](classic-illustrations/yahoo.svg)
 
 *机制示意；不是历史现场。*
 
-**故事：** 春节红包是一种熟悉的社交礼仪。微信把礼仪移到手机上，使发红包、收红包成为支付入口；腾讯2015年报披露2016春节假期六天交换超过320亿个微信红包。腾讯由社交扩展到支付、服务和游戏生态，但游戏仍是集团重要收入支柱。
+**故事：** 在斯坦福读书时，杨致远与大卫·费罗把收藏的网站按主题分类。网页目录1994年公开，1995年3月成立公司，8月开始销售网页广告。免费入口聚集用户，广告商付费支撑内容与服务。Yahoo 2001年第四季度披露全球独立用户2.19亿，较2000年同期1.80亿增加约21.7%。
 
-**另一面：** 红包数量并非唯一用户数或支付利润；数字支付仍须防诈骗、保护隐私，游戏注意消费和未成年人保护。
+**另一面：** 万维网免费开放及早期横幅广告早于雅虎；用户量不是利润。搜索质量、隐私、广告干扰和市场竞争仍是约束。
 
-**讨论题：** 怎样把新技术藏进人已经习惯的行为，而不是要求用户先学一门课？
+**讨论题：** 如果用户不付费，谁支付网站的成本？广告越多是否一定越好？
 
-[核实资料1](https://static.www.tencent.com/storage/uploads/2019/11/09/7ff11f32cb38df8cacc59374c0e94b84.pdf#page=8) · [长案例与SMART验收](strategy-stories.md#strategy-05-tencent)
+[创始人史料](https://engineering.stanford.edu/about/history/heroes/2013-heroes/david-filo) · [SEC经营史](https://www.sec.gov/Archives/edgar/data/1011006/000091205799005431/0000912057-99-005431-d2.html) · [用户数据](https://www.sec.gov/Archives/edgar/data/1011006/000091205702001744/a2068061zex-99_1.htm) · [长案例与SMART验收](strategy-stories.md#strategy-yahoo)
 
 <a name="classic-137-visa"></a>
 
@@ -1177,3 +1177,7 @@
 [反应停：安全证据不足与监管改革](responsibility.md#thalidomide) · [泰诺：及时召回与防拆封制度](responsibility.md#tylenol)
 
 这两个案例不占核心50席。
+
+<a name="classic-05-tencent"></a>
+
+原腾讯经典故事与场景插画见[腾讯扩展档案](../tencent-archive.md)。

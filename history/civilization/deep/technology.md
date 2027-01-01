@@ -71,7 +71,7 @@
 | 1970–1980年代 光学与网络 | 休斯实验室1960激光、康宁1970光纤；思科与华为网络设备把信息送远。 | [休斯飞机／休斯研究实验室](../../../cases/195-hughes.md)、[康宁 Corning](../../../history/civilization/corning.md)、[思科](../../../cases/115-cisco.md)、[华为](../../../cases/113-huawei.md) |
 | 1977–1990 大众电脑与低功耗设计 | 苹果整机、微软软件、Arm指令集许可，让更多人使用计算。 | [苹果](../../../cases/03-apple.md)、[微软](../../../cases/10-microsoft.md)、[Arm](../../../cases/102-arm.md) |
 | 1984–2000年代 设备、制造和存储生态 | ASML光刻、TRUMPF激光、台积电代工、三星存储与显示共同支撑芯片产业。 | [阿斯麦 ASML](../../../cases/92-asml.md)、[通快 TRUMPF](../../../history/civilization/trumpf.md)、[台积电 TSMC](../../../cases/93-tsmc.md)、[三星电子](../../../cases/94-samsung.md) |
-| 1998–2006 互联网、云与并行计算 | Google检索、腾讯通信、AWS租用算力；NVIDIA CUDA使GPU并行计算可编程。 | [谷歌](../../../cases/02-google.md)、[腾讯](../../../cases/05-tencent.md)、[亚马逊／AWS](../../../cases/01-amazon.md)、[英伟达 NVIDIA](../../../cases/51-nvidia.md) |
+| 1994–2006 互联网、云与并行计算 | 雅虎普及免费门户与广告、Google检索、AWS租用算力；NVIDIA CUDA使GPU并行计算可编程。 | [谷歌](../../../cases/02-google.md)、[雅虎](../companies/yahoo.md)、[亚马逊／AWS](../../../cases/01-amazon.md)、[英伟达 NVIDIA](../../../cases/51-nvidia.md) |
 | 2017–2022 Transformer与对话AI | Google团队提出Transformer；OpenAI把生成模型产品化为ChatGPT。 | [谷歌](../../../cases/02-google.md)、[OpenAI](../../../cases/52-openai.md) |
 
 ## 从蒸汽到现代制造与能源

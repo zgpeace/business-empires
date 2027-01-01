@@ -902,28 +902,28 @@
       "figureTitle": "亚马逊／AWS｜2006 历史决策"
     },
     {
-      "slug": "05-tencent",
-      "name": "腾讯",
-      "year": "2011",
+      "slug": "yahoo",
+      "name": "雅虎 Yahoo!",
+      "year": "2000–2004",
       "pattern": "platform",
-      "title": "有QQ，为什么还要做手机通信新入口？",
-      "person": "腾讯管理层、微信团队及独立游戏业务团队",
-      "problem": "用户从桌面电脑转向智能手机；旧产品积累的好友关系不保证新版移动入口成功，游戏也有独立创作与发行逻辑。",
-      "alternative": "只将PC端QQ功能搬到手机，保留熟悉体验但未必充分适配移动环境；也可把新功能作为独立试验。",
-      "choice": "2011年推出微信，后加入朋友圈、支付、小程序等；同时在游戏制作、发行和国际业务中继续投资，形成多条收入线。",
-      "evidence": "腾讯微信产品页记录2011上线；FY2025公告记载本土游戏1642亿元、国际游戏774亿元，合计2416亿元，占同期总收入7518亿元约32.1%；未把社交网络中的其他收入全部计作游戏。",
-      "impact": "从聊天、游戏娱乐到支付和生活服务，移动平台改变日常接触信息的方式；沉迷、隐私和商家规则也需治理。",
-      "test": "分别跟踪聊天任务成功、游戏用户长期满意与质量、各收入线利润和合规；不以一个总日活替代不同业务的健康度。",
-      "peer": "03-apple",
+      "title": "已有门户流量，为什么还要外包搜索，又为何收回来？",
+      "person": "杨致远、大卫·费罗及雅虎管理与搜索团队（不把所有组织选择归因于创始人个人）",
+      "problem": "门户已有品牌和用户，但网页不断增长，人工目录难以覆盖，搜索质量成为竞争重点。",
+      "alternative": "可继续外包算法搜索以改善体验、把资源留给门户；也可尽早自建索引、排序与广告竞价系统。后者需要人才、资本及多年验证。",
+      "choice": "1995年销售网页广告；2000–2004年采用Google算法搜索；2003–2004年收购Overture、Inktomi并将搜索与广告内建。",
+      "evidence": "2008年参议院证词直接确认2000–2004年Google提供算法搜索、2003年前Overture提供赞助搜索广告，之后雅虎收购Inktomi及Overture。Google招股书显示2002年AdWords转为按点击收费。",
+      "impact": "普通人更快找到资料，商户能触达有明确需求的用户。雅虎退出原独立上市运营形态，提供关于资源配置与关键能力控制权的反例；不能仅用一次外包归因其衰落。",
+      "test": "在同样一组真实搜索任务上比较结果质量、回访率、广告转化与自建总成本；90天试验并观察长期用户留存及隐私风险；若结果恶化，重新分配资源。教学建议而非历史上已实施的试验。",
+      "peer": "02-google",
       "sources": [
-        "https://www.tencent.com/products/weixin-wechat/",
-        "https://static.www.tencent.com/uploads/2026/03/18/bd32d8ee320b72f0d72d545fd2d65851.pdf#page=2"
+        "https://www.govinfo.gov/content/pkg/CHRG-110shrg45092/pdf/CHRG-110shrg45092.pdf#page=61",
+        "https://www.sec.gov/Archives/edgar/data/1288776/000119312504135503/ds1a.htm"
       ],
-      "path": "history/civilization/deep/strategy-stories.md#strategy-05-tencent",
+      "path": "history/civilization/deep/strategy-stories.md#strategy-yahoo",
       "edition": "V3.3 新篇",
       "relatedStories": [],
-      "figure": "history/civilization/deep/story-illustrations/05-tencent.svg",
-      "figureTitle": "腾讯｜2011 历史决策"
+      "figure": "history/civilization/deep/story-illustrations/yahoo.svg",
+      "figureTitle": "雅虎｜2000–2004 搜索：外包到内建"
     },
     {
       "slug": "137-visa",

@@ -1,4 +1,4 @@
-# 17个新增席位进阶：员工制度与真实招聘证据
+# 18个累计新增席位进阶：员工制度与真实招聘证据
 
 [返回首页](../../../README.md) · [原中美薪酬总表](../new-compensation.md)
 
@@ -23,6 +23,7 @@
 | [巴斯夫](../../../cases/70-basf.md) | 2026 Factbook披露2025全球统一岗位分级（按职责要求）与固定、可变薪酬及福利；增强绩效制度与业务单元成绩挂钩。2025集团培训职业人员2,663人，全球流失率7.5%（含主动离职等多个类别）。 | 具体职级和薪资样本见原薪酬档案；全球岗位分级不表示中美年薪等额。 | 中国岗位薪酬需看本地雇主、地区和职位，不以集团全球平均数替代。 | [1](https://www.basf.com/dam/jcr%3Acd6a53ae-cf3d-4bd4-aeb2-219449ee6f48/basf/www/global/documents/en/investor-relations/calendar-and-publications/Factbook/BASF-Factbook_2026.pdf#page=29) |
 | [宁德时代](../../../cases/126-catl.md) | 2025 ESG披露绩效激励、管理及核心员工中短期激励、晋升流程与员工代表会议；政策不是实际晋升成功率。 | 没有统一可比的美国岗位层级报价，原档案已记录地区限制。 | 南昌大学就业网2026春招¥12–15千/月；湖南大学2027届校招（2026-09-01技术研发工程师条目）宁德本科+ ¥15–25千/月。两条均学校招聘样本，不等于全公司或个人保证。 | [1](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0309/2026030901390.pdf#page=167) · [2](https://jy.ncu.edu.cn/detail/job?id=2683573) · [3](https://scc.hnu.edu.cn/detail/job?career_id=719629&id=3232113) |
 | [摩根大通](../../../cases/78-jpmorgan.md) | 2026公开招聘Benefits Design & Strategy VP负责福利计划评价、健康保险和员工家庭支持，说明银行内部不同技术/职能轨道。 | 该VP Jersey City年基本工资$114,000–190,000；Chicago $99,750–160,000，同一岗位不同城市差异。职位为福利设计而非投行交易员。 | 中国岗位、职级和绩效需核查当地法人/业务；不把美国纽约或欧美银行同职称薪水当中国产。 | [1](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210785722) |
+| [雅虎 Yahoo!](../companies/yahoo.md) | 官方招聘披露医疗、401(k)、临时托儿、教育补贴、员工资源小组和导师项目。 | Engineer II USD 111,000–231,250；Senior USD 128,250–266,875/年（第三方转载，按地区与技能浮动）。 | 未核实中国大陆同雇主样本；平均晋升和工时未知。 | [官网](https://www.yahooinc.com/careers/) · [岗位1](https://builtin.com/job/senior-software-engineer/8408641) · [岗位2](https://builtin.com/job/senior-software-engineer-developer-experience-tools/9552984) |
 
 ## 看懂晋升和工作强度
 

@@ -82,6 +82,7 @@
 | 1987（1987后） | [华为](journey-cards.md#journey-113-huawei) | 通信设备从交换到移动网络 |
 | 1987（1987） | [台积电 TSMC](journey-cards.md#journey-93-tsmc) | 专门替设计公司制造芯片 |
 | 1990（1990） | [Arm](journey-cards.md#journey-102-arm) | 把处理器设计授权出去 |
+| 1995（1994 / 1995） | [雅虎](journey-cards.md#journey-yahoo) | 免费门户与数字广告 |
 | 1998（1998 / 2017） | [谷歌](journey-cards.md#journey-02-google) | 搜索与算法研究 |
 | 1998（1998后） | [罗氏 Roche（含Genentech）](journey-cards.md#journey-roche) | 靶向治疗与检测 |
 | 2000（2000） | [摩根大通](journey-cards.md#journey-78-jpmorgan) | 综合金融集团服务 |
@@ -104,7 +105,6 @@
 
 | 阅读锚点 | 转折 | 核心能力 |
 | --- | --- | --- |
-| 2011（1999 / 2011） | [腾讯](journey-cards.md#journey-05-tencent) | 社交网络与游戏数字服务 |
 | 2011（2011起） | [宁德时代](journey-cards.md#journey-126-catl) | 动力电池规模化 |
 | 2012（2012 / 2015） | [SpaceX](journey-cards.md#journey-43-spacex) | 商业航天补给与回收 |
 | 2020（2020–2021） | [BioNTech](journey-cards.md#journey-biontech) | mRNA疫苗平台 |

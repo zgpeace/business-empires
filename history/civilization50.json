@@ -1391,42 +1391,42 @@
           "decision": "history/civilization/deep/decisions.md#decision-01-amazon"
         },
         {
-          "slug": "05-tencent",
-          "name": "腾讯",
-          "pivot": "1999 QQ；2011 微信",
-          "why": "从文字聊天走向群、语音、支付、小程序，把沟通入口变成应用平台。",
-          "past": "朋友沟通更方便，后来商户和服务也可在社交场景触达用户。",
-          "present": "微信与视频、游戏及企业服务共同成为数字生活工具。",
-          "future": "智能助手可能帮助用户办事；联系人隐私、交易权限和人工确认必须可控。",
-          "source": "",
-          "path": "cases/05-tencent.md",
-          "diagram": "visuals/05-tencent.svg",
-          "products": "products/05-tencent.md",
-          "extra": false,
+          "slug": "yahoo",
+          "name": "雅虎 Yahoo!",
+          "pivot": "1994 网站目录；1995 广告盈利",
+          "why": "让人们更容易找到网上的信息，把免费门户、新闻、邮箱与广告收入组织成可规模化的互联网商业模式。",
+          "past": "上网不再必须记住每个网址；普通人可从一个免费入口浏览新闻、找网站、收邮件。",
+          "present": "搜索、社交与推荐广告延续了免费服务、第三方付费的逻辑，但各自技术和定价方式不同。",
+          "future": "AI答案可能取代部分链接浏览；平台须核验答案、来源、广告透明和内容供给的公平性。",
+          "source": "https://www.sec.gov/Archives/edgar/data/1011006/000091205799005431/0000912057-99-005431-d2.html",
+          "path": "history/civilization/companies/yahoo.md",
+          "diagram": "history/civilization/companies/yahoo.svg",
+          "products": "history/civilization/companies/yahoo-products.md",
+          "extra": true,
           "people": {
-            "english": "Tencent Holdings Limited",
-            "origin": "1998，中国深圳",
-            "founders": "马化腾 Pony Ma、张志东 Tony Zhang、许晨晔 Daniel Xu、陈一丹 Charles Chen、曾李青 Jason Zeng",
-            "bio": "马化腾学计算机及应用，曾在润迅参与互联网传呼研发；张志东等承担技术，许晨晔有网络系统管理经验，其他合伙人参与行政与经营。",
-            "story": "他们从即时通信切入，把网络聊天发展为社交关系链；微信则是后续由张小龙等团队推出的产品。创始人和产品创办团队不混同。",
-            "lesson": "先打通真实沟通需求，再谨慎扩展交易和服务。",
-            "source": "https://www.tencent.com/en-us/articles/80153.html",
-            "source2": "https://www.tencent.com/zh-cn/team/ma-huateng-pony-ma/",
-            "path": "history/civilization/founders-v2.md#bio-05-tencent"
+            "english": "Yahoo! Inc.（历史主体）；Yahoo Inc.（现运营业务）",
+            "origin": "1994 网络目录；1995年3月公司成立，美国加州",
+            "founders": "杨致远 Jerry Yang；大卫·费罗 David Filo",
+            "bio": "杨致远出生于台北，1978移居美国，1990获斯坦福电气工程本科及硕士；2007–2009任Yahoo CEO，2012创办AME Cloud Ventures。费罗在斯坦福获电气工程硕士，负责早期全球网站网络技术。",
+            "story": "两人在斯坦福读研究生时按类别整理书签，从解决自己的信息检索困难发展出全球门户。1995开始经营广告，1996上市。",
+            "lesson": "免费不意味着没有商业模式；先解决真实需求，再用可持续的收入支持服务，同时不要把关键技术控制权永久外包。",
+            "source": "https://news.stanford.edu/stories/2021/01/jerry-yang-elected-chair-stanford-university-board-trustees",
+            "source2": "https://engineering.stanford.edu/about/history/heroes/2013-heroes/david-filo",
+            "path": "history/civilization/founders-v2.md#bio-yahoo"
           },
           "current": {
-            "status": "现存企业",
-            "business": "游戏（国内+海外）是大支柱，此外是金融科技与企业服务、广告和社交增值服务。微信免费聊天本身不是全部商业模式",
-            "products": "王者荣耀、和平精英、三角洲行动、无畏契约、英雄联盟、PUBG MOBILE、Supercell游戏；微信/QQ、微信支付、视频号、小程序、腾讯云",
-            "latest": "2026 Q3集团营收2073.36亿元；国内游戏476亿（+11%）、国际游戏189亿（-9%），合计665亿约32.1%；金融科技及企业服务636.55亿、广告430.49亿。",
-            "source": "https://www.tencent.com/wp-content/uploads/2026/11/E700_3Qresults.pdf#page=6",
-            "note": "游戏与社交网络同属增值服务；不得与增值服务合计重复相加。",
-            "checked": "2026-12-31",
-            "path": "history/civilization/current-business.md#current-05-tencent"
+            "status": "历史主体与现私人运营公司分开",
+            "business": "新闻、金融、体育与邮件入口，搜索及AI问答，以及展示/程序化广告与其他商业服务；现私人公司未核实与上市同行可比的完整财报。",
+            "products": "Yahoo Portal / Directory（历史）、Yahoo Mail、Yahoo Finance、Yahoo Sports、Yahoo Search / Scout、Yahoo DSP",
+            "latest": "2026-11-10官方宣布Yahoo Scout结束测试，自一季度上线累计回答超过30亿次；12月体育内容继续扩张。",
+            "source": "https://www.yahooinc.com/press/after-delivering-more-than-3-billion-answers-yahoo-scout-exits-beta-to-underpin-all-of-yahoo-search",
+            "note": "30亿是累计回答次数，不是独立用户、收入或利润。2021年Apollo完成收购原Verizon Media并更名为Yahoo，公告称Verizon保留10%股权（当时口径）；2026最新股权比例与全年财务未核实。",
+            "checked": "2027-01-01",
+            "path": "history/civilization/current-business.md#current-yahoo"
           },
-          "culture": "culture/05-tencent.md",
-          "pay": "compensation/05-tencent.md",
-          "decision": "history/civilization/deep/decisions.md#decision-05-tencent"
+          "culture": "history/civilization/companies/yahoo.md#culture",
+          "pay": "history/civilization/companies/yahoo.md#pay",
+          "decision": "history/civilization/deep/decisions.md#decision-yahoo"
         },
         {
           "slug": "137-visa",
@@ -2104,8 +2104,8 @@
   },
   "currentOverview": {
     "path": "history/civilization/current-business.md",
-    "diagram": "history/civilization/tencent-revenue-2026q3.svg",
-    "checked": "2026-12-31",
+    "diagram": "history/civilization/yahoo-evidence.svg",
+    "checked": "2027-01-01",
     "count": 50
   },
   "newProducts": [
@@ -2615,6 +2615,71 @@
       "competition": "其他组件和系统集成方；按地点模拟发电、并网及运维、回收",
       "metric": "2026 Q3财报显示亏损与收入下降；不能由组件功率推算电站收入。",
       "source": "https://www.longi.com/en/investor/"
+    },
+    {
+      "slug": "yahoo",
+      "company": "雅虎 Yahoo!",
+      "name": "Yahoo 门户与展示广告",
+      "background": "网页太多、网址难记；网站经营需要资金",
+      "article": "history/civilization/companies/yahoo-products.html#p01",
+      "diagram": "history/civilization/companies/yahoo-p01.svg",
+      "highlight": "2000 Q4 / 2001 Q4独立用户1.80亿 / 2.19亿（全网口径），不是门户单品人数。",
+      "choice": "按主题整理网站，免费提供入口，向广告商出售网页广告位",
+      "competition": "AOL、MSN等门户；以任务成功、广告干扰、回访和每千次曝光收益比较。",
+      "metric": "2000 Q4 / 2001 Q4独立用户1.80亿 / 2.19亿（全网口径），不是门户单品人数。",
+      "source": "https://www.sec.gov/Archives/edgar/data/1011006/000091205799005431/0000912057-99-005431-d2.html"
+    },
+    {
+      "slug": "yahoo",
+      "company": "雅虎 Yahoo!",
+      "name": "Yahoo Mail",
+      "background": "传统邮箱常绑定网络服务商或特定电脑，跨设备访问不方便",
+      "article": "history/civilization/companies/yahoo-products.html#p02",
+      "diagram": "history/civilization/companies/yahoo-p02.svg",
+      "highlight": "1997-10-20收购Four11；2026 NewFront公布AI Planner及赞助活动广告。收购是历史事实，未核实2026 Mail独立营收。",
+      "choice": "1997收购Four11，整合RocketMail一类的网页邮件服务；邮箱成为反复使用的入口，后来发展搜索、反垃圾、移动与智能整理",
+      "competition": "Hotmail/Outlook、Gmail；比较投递可靠性、误拦截率、存储与隐私，而非仅以账号数评价。",
+      "metric": "1997-10-20收购Four11；2026 NewFront公布AI Planner及赞助活动广告。收购是历史事实，未核实2026 Mail独立营收。",
+      "source": "https://www.yahooinc.com/press/yahoo-newfront-2026-every-pixel-is-smarter"
+    },
+    {
+      "slug": "yahoo",
+      "company": "雅虎 Yahoo!",
+      "name": "Yahoo Finance",
+      "background": "普通人获取市场报价、公司新闻和组合工具需要跨多个渠道",
+      "article": "history/civilization/companies/yahoo-products.html#p03",
+      "diagram": "history/civilization/companies/yahoo-p03.svg",
+      "highlight": "2026-11-12宣布向TikTok股票搜索卡提供实时行情与图表，点击回Yahoo Finance；未披露合作金额。",
+      "choice": "把金融资讯和报价聚合成入口，结合图表、内容与订阅；2026向TikTok等渠道分发财经数据",
+      "competition": "Bloomberg、Google Finance及券商工具；以覆盖、数据授权、延迟、准确性与易懂程度比较，不当作投资建议。",
+      "metric": "2026-11-12宣布向TikTok股票搜索卡提供实时行情与图表，点击回Yahoo Finance；未披露合作金额。",
+      "source": "https://unified.www.yahooinc.com/press/yahoo-finance-brings-real-time-stock-prices-and-charts-to-tiktok-through-new-partnership"
+    },
+    {
+      "slug": "yahoo",
+      "company": "雅虎 Yahoo!",
+      "name": "Yahoo Search / Overture / Scout",
+      "background": "人工目录难覆盖全网，搜索质量与广告效率成为新竞争焦点",
+      "article": "history/civilization/companies/yahoo-products.html#p04",
+      "diagram": "history/civilization/companies/yahoo-p04.svg",
+      "highlight": "2026-11-10公司自述Scout累计回答超过30亿次，自Q1推出起。不是30亿人或营收。",
+      "choice": "2000–04外包Google算法搜索，2003–04收购Inktomi与Overture内建；2026推出Scout，融合链接与AI答案",
+      "competition": "Google Search、Bing、AI搜索；测试真实任务完成率、引用准确、响应成本和广告标识。",
+      "metric": "2026-11-10公司自述Scout累计回答超过30亿次，自Q1推出起。不是30亿人或营收。",
+      "source": "https://www.yahooinc.com/press/after-delivering-more-than-3-billion-answers-yahoo-scout-exits-beta-to-underpin-all-of-yahoo-search"
+    },
+    {
+      "slug": "yahoo",
+      "company": "雅虎 Yahoo!",
+      "name": "Yahoo Sports / Fantasy",
+      "background": "体育数据与比赛信息分散，球迷需要持续跟进赛事与联赛",
+      "article": "history/civilization/companies/yahoo-products.html#p05",
+      "diagram": "history/civilization/companies/yahoo-p05.svg",
+      "highlight": "2026年12月公司公布多项体育直播合作；未核实独立营收、订阅或观看人数。",
+      "choice": "整合比分、新闻、数据与梦幻体育活动，建立日常访问习惯；2026扩展直播内容",
+      "competition": "ESPN、各赛事官方App及体育媒体；比较版权、直播稳定性、内容质量及健康参与方式。",
+      "metric": "2026年12月公司公布多项体育直播合作；未核实独立营收、订阅或观看人数。",
+      "source": "https://www.yahooinc.com/press-release-listing"
     }
   ],
   "newCompanies": [
@@ -2630,7 +2695,8 @@
     "thermofisher",
     "carrier",
     "veolia",
-    "longi"
+    "longi",
+    "yahoo"
   ],
   "deepTopics": [
     {
@@ -2858,9 +2924,9 @@
       "impact": "个人与小公司不必先买机房就能发布应用。"
     },
     {
-      "slug": "05-tencent",
-      "decision": "history/civilization/deep/decisions.md#decision-05-tencent",
-      "impact": "远程沟通、付款、娱乐和访问服务。"
+      "slug": "yahoo",
+      "decision": "history/civilization/deep/decisions.md#decision-yahoo",
+      "impact": "上网不再必须记住每个网址；普通人可从一个免费入口浏览新闻、找网站、收邮件。"
     },
     {
       "slug": "137-visa",
@@ -3155,6 +3221,15 @@
         "year": "产品页面（2026查阅）",
         "detail": "现 GE Aerospace 的 GE9X 为波音 777X 设计。历史 GE 与现主体须区分。",
         "source": "https://www.geaerospace.com/commercial/aircraft-engines/ge9x"
+      },
+      {
+        "a": "02-google",
+        "b": "yahoo",
+        "kind": "算法搜索服务",
+        "status": "已披露",
+        "year": "2000–2004",
+        "detail": "雅虎2008年参议院证词确认在2000–2004年采用Google算法搜索，2003–2004年逐步内建；历史服务关系不代表现在仍合作。",
+        "source": "https://www.govinfo.gov/content/pkg/CHRG-110shrg45092/pdf/CHRG-110shrg45092.pdf#page=61"
       }
     ],
     "decisionLab": [
@@ -3601,17 +3676,17 @@
         "path": "history/civilization/deep/decisions.md#decision-01-amazon"
       },
       {
-        "slug": "05-tencent",
-        "name": "腾讯",
+        "slug": "yahoo",
+        "name": "雅虎 Yahoo!",
         "group": "05 互联网、通信与数字交易",
-        "period": "1999–2011",
-        "question": "社交工具为什么扩展到游戏、内容和支付？",
-        "choice": "QQ发展社交关系链，张小龙等团队推出微信并发展支付、小程序；游戏同样是重要收入来源。",
-        "risk": "内容治理、隐私、未成年人保护及平台竞争需要约束。",
-        "metric": "留存、付费转化、游戏收入与未成年人保护",
-        "stop": "若赚取收入的功能损害用户信任或安全，就需调整。",
-        "source": "https://www.tencent.com/en-us/articles/80153.html",
-        "path": "history/civilization/deep/decisions.md#decision-05-tencent"
+        "period": "1994–2004",
+        "question": "免费门户如何赚钱？搜索技术该外包还是自建？",
+        "choice": "1995年销售网页广告；2000–2004年采用Google算法搜索；2003–2004年收购Overture、Inktomi并将搜索与广告内建。",
+        "risk": "门户的展示广告与搜索质量不是同一指标；外包会产生依赖，内建也可能投入巨大而无法追上对手。",
+        "metric": "搜索任务成功率、回访用户、每千次展示收益、每次搜索成本与广告相关性",
+        "stop": "若短期广告收益增长却伴随搜索质量下降、用户流失或隐私风险，应小规模试验、调整广告和技术投资。",
+        "source": "https://www.govinfo.gov/content/pkg/CHRG-110shrg45092/pdf/CHRG-110shrg45092.pdf#page=61",
+        "path": "history/civilization/deep/decisions.md#decision-yahoo"
       },
       {
         "slug": "137-visa",

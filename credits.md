@@ -830,3 +830,11 @@
 
 日本生活指标：家电及乘用车历史普及率参考[《三田商学研究》表6](https://koara.lib.keio.ac.jp/xoonips/modules/xoonips/download.php/AN00234698-20051200-0165.pdf?file_id=191#page=13)与[厚生劳动省劳动经济白皮书图2-(1)-7](https://www.mhlw.go.jp/wp/hakusyo/roudou/11/dl/02-1.pdf#page=9)；实际人均GDP与婴儿死亡率参考世界银行 WDI 经 FRED 发布的[GDP系列](https://fred.stlouisfed.org/data/NYGDPPCAPKDJPN)及[婴儿死亡率系列](https://fred.stlouisfed.org/data/SPDYNIMRTINJPN)。图表是作者根据这些统计重绘，来源与口径见[序言](PREFACE.md)。医疗、公共卫生、制度和污染等反例不省略。
 
+
+<a name="yahoo-v40"></a>
+
+## V4.0 雅虎故事与技术图解
+
+- [雅虎历史场景复原](history/civilization/deep/scene-images/yahoo-scene.jpg)：生成式原创编辑插画，1994斯坦福研究生办公室的艺术想象，非真实照片或屏幕档案；人物与时间参考[斯坦福大学](https://engineering.stanford.edu/about/history/heroes/2013-heroes/david-filo)。
+- [免费门户机制图](history/civilization/companies/yahoo.svg)、[数据图](history/civilization/yahoo-evidence.svg)、[经典故事图](history/civilization/deep/classic-illustrations/yahoo.svg)、[搜索决策图](history/civilization/deep/story-illustrations/yahoo.svg)及五项产品机制图：本书原创图解。数据引用[SEC历史披露](https://www.sec.gov/Archives/edgar/data/1011006/000091205702001744/a2068061zex-99_1.htm)与[2026产品公告](https://www.yahooinc.com/press/after-delivering-more-than-3-billion-answers-yahoo-scout-exits-beta-to-underpin-all-of-yahoo-search)。无受保护宣传素材复制。
+- 网络主题图重排、新增雅虎场景，其余图片沿用V3.8已记载素材。腾讯历史场景、原图及来源仍保留，移至[扩展档案](history/civilization/tencent-archive.md)。

@@ -1,8 +1,8 @@
-# 新版50家：17个新增席位
+# 新版50家：18个累计新增席位
 
 [新版首页](../../README.md) · [中美薪酬核对](new-compensation.md)
 
-13个新长章与39个独立产品故事加上4个原有档案；原历史档案不删除。
+14个新长章与44个独立产品故事加上4个原有档案；原历史档案不删除。
 
 - [辉瑞 Pfizer](../../history/civilization/companies/pfizer.md) · [产品](../../history/civilization/companies/pfizer-products.md) · [文化](../../history/civilization/companies/pfizer.md#culture) · [薪酬](../../history/civilization/companies/pfizer.md#pay)
 - [默沙东 Merck & Co.](../../history/civilization/companies/merck.md) · [产品](../../history/civilization/companies/merck-products.md) · [文化](../../history/civilization/companies/merck.md#culture) · [薪酬](../../history/civilization/companies/merck.md#pay)
@@ -21,3 +21,5 @@
 - [巴斯夫](../../cases/70-basf.md) · [产品](../../products/70-basf.md) · [文化](../../culture/70-basf.md) · [薪酬](../../compensation/70-basf.md)
 - [宁德时代](../../cases/126-catl.md) · [产品](../../products/126-catl.md) · [文化](../../culture/126-catl.md) · [薪酬](../../compensation/126-catl.md)
 - [摩根大通](../../cases/78-jpmorgan.md) · [产品](../../products/78-jpmorgan.md) · [文化](../../culture/78-jpmorgan.md) · [薪酬](../../compensation/78-jpmorgan.md)
+
+- [雅虎 Yahoo!](companies/yahoo.md) · [五项独立产品故事](companies/yahoo-products.md) · [文化](companies/yahoo.md#culture) · [薪酬](companies/yahoo.md#pay)（2027-01-01替换腾讯，精选总数仍50）

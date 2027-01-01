@@ -582,21 +582,21 @@
 
 [主要来源](https://www.aboutamazon.com/news/company-news/amazons-original-1997-letter-to-shareholders) · [企业案例](../../cases/01-amazon.md)
 
-<a name="bio-05-tencent"></a>
+<a name="bio-yahoo"></a>
 
-### 腾讯 · Tencent Holdings Limited
+### 雅虎 Yahoo! · Yahoo! Inc.（历史主体）；Yahoo Inc.（现运营业务）
 
-**成立：** 1998，中国深圳
+**成立与地点：** 1994 网络目录；1995年3月公司成立，美国加州
 
-**创办者与关键人物：** 马化腾 Pony Ma、张志东 Tony Zhang、许晨晔 Daniel Xu、陈一丹 Charles Chen、曾李青 Jason Zeng
+**创办者与关键人物：** 杨致远 Jerry Yang；大卫·费罗 David Filo
 
-**简历：** 马化腾学计算机及应用，曾在润迅参与互联网传呼研发；张志东等承担技术，许晨晔有网络系统管理经验，其他合伙人参与行政与经营。
+**简历：** 杨致远出生于台北，1978移居美国，1990获斯坦福电气工程本科及硕士；2007–2009任Yahoo CEO，2012创办AME Cloud Ventures。费罗在斯坦福获电气工程硕士，负责早期全球网站网络技术。
 
-**故事：** 他们从即时通信切入，把网络聊天发展为社交关系链；微信则是后续由张小龙等团队推出的产品。创始人和产品创办团队不混同。
+**故事：** 两人在斯坦福读研究生时按类别整理书签，从解决自己的信息检索困难发展出全球门户。1995开始经营广告，1996上市。
 
-**经营启示（编辑总结）：** 先打通真实沟通需求，再谨慎扩展交易和服务。
+**经营启示（编辑总结，非人物原话）：** 免费不意味着没有商业模式；先解决真实需求，再用可持续的收入支持服务，同时不要把关键技术控制权永久外包。
 
-[主要来源](https://www.tencent.com/en-us/articles/80153.html) · [补充出处](https://www.tencent.com/zh-cn/team/ma-huateng-pony-ma/) · [企业案例](../../cases/05-tencent.md)
+[主要来源](https://news.stanford.edu/stories/2021/01/jerry-yang-elected-chair-stanford-university-board-trustees) · [补充出处](https://engineering.stanford.edu/about/history/heroes/2013-heroes/david-filo) · [企业案例](companies/yahoo.md) · [企业机制图](companies/yahoo.svg)
 
 <a name="bio-137-visa"></a>
 
@@ -845,3 +845,7 @@
 **经营启示（编辑总结）：** 测量工具决定科研是否能够可靠重复；销售量不等同科学发现归属。
 
 [主要来源](https://ir.thermofisher.com/investors/news-events/news/news-details/2006/Thermo-Electron-and-Fisher-Scientific-to-Combine-in-Industry-Transforming-Transaction-2006-5-8/default.aspx) · [企业案例](../../history/civilization/companies/thermofisher.md)
+
+<a name="bio-05-tencent"></a>
+
+原精选腾讯人物见[腾讯扩展档案](tencent-archive.md)及[原完整企业故事](../../cases/05-tencent.md)。

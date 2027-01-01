@@ -83,7 +83,7 @@
 
 [原始详图](history/civilization/deep/preview-technology.svg)
 
-[全部图解专题](history/civilization/deep/README.md) · [17席最新文化与招聘证据](history/civilization/deep/employees.md)
+[全部图解专题](history/civilization/deep/README.md) · [新增席位文化与招聘证据](history/civilization/deep/employees.md)
 
 ### 交互式现代商业文明图谱 · V3.1
 
@@ -100,7 +100,7 @@
 
 [原始详图](history/civilization/deep/atlas-life.svg)
 
-[十个长篇商业决策案例、50个 SMART 决策实验](history/civilization/deep/decisions.md) · [19条关系证据台账](history/civilization/deep/industry.md) · [影响力指标与小练习](history/civilization/deep/impact.md)。保留全部50席，不把技术发明归于单一企业，不凭示意推定供应合同。
+[十个长篇商业决策案例、50个 SMART 决策实验](history/civilization/deep/decisions.md) · [20条关系证据台账](history/civilization/deep/industry.md) · [影响力指标与小练习](history/civilization/deep/impact.md)。保留全部50席，不把技术发明归于单一企业，不凭示意推定供应合同。
 
 ### V3.2 · 五个历史章节：从工厂到 AI 与基因编辑
 
@@ -137,7 +137,7 @@
 
 ## 选题覆盖审计：健康与其他基础能力
 
-**新版50席已正式启用。** 新增17席，覆盖抗生素、疫苗、癌症治疗、基因检测/编辑、医疗器械、科研工具、清洁水、冷链与新能源。原有完整案例保留在档案中。[选题审计与调整依据](history/civilization/coverage-audit.md) · [17个新增席位](history/civilization/new-companies.md) · [中美薪酬对照](history/civilization/new-compensation.md)。
+**新版50席已正式启用。** 2027-01-01，第35席雅虎替换腾讯，人数不变。 上一轮新增17席，覆盖抗生素、疫苗、癌症治疗、基因检测/编辑、医疗器械、科研工具、清洁水、冷链与新能源。原有完整案例保留在档案中。[选题审计与调整依据](history/civilization/coverage-audit.md) · [17个新增席位](history/civilization/new-companies.md) · [中美薪酬对照](history/civilization/new-compensation.md)。
 
 ## 三项核心能力与集成电路、AI 如何相互支持？
 
@@ -199,13 +199,13 @@
 
 ## 今天这些公司靠什么经营？
 
-历史贡献不等于现在的主业。**50 家精选公司均补充当前核心业务、代表产品、最新已核实的经营节点和资料链接（2026-12-31 更新）。** 例如：腾讯游戏约占集团营收三成；英伟达数据中心已成为主要收入来源；亚马逊 AWS 收入占比与营业利润占比相差很大。没有独立主体或财报的机构按历史/组织边界标注，不编造营收。
+历史贡献不等于现在的主业。**50 家精选公司均补充当前核心业务、代表产品、最新已核实的经营节点和资料链接（原2026-12-31；雅虎2027-01-01补充）。** 例如：雅虎用历史流量与当代AI产品节点分别说明经营变化；英伟达数据中心已成为主要收入来源；亚马逊 AWS 收入占比与营业利润占比相差很大。没有独立主体或财报的机构按历史/组织边界标注，不编造营收。
 
-![腾讯2026年第三季度收入结构：游戏约占32%，与金融科技及企业服务同为重要支柱](history/civilization/tencent-revenue-2026q3.svg)
+![雅虎早期全球受众与浏览量：2000—2001，单位分列](history/civilization/yahoo-evidence.svg)
 
 **2026年末补充：** 辉瑞12月15日发布2027财年预测，已与实际季度财报区分；开利财报补足净销售金额及数据中心订单变化。[辉瑞公告](https://www.pfizer.com/news/press-release/press-release-detail/pfizer-reaffirms-full-year-2026-guidance-and-provides-full)。
 
-[50 家企业的当前业务与经营数据总览](history/civilization/current-business.md) · [腾讯游戏与其他业务的收入拆解](cases/05-tencent.md#今天的收入结构)
+[50 家企业的当前业务与经营数据总览](history/civilization/current-business.md) · [雅虎经营主体及AI新节点](history/civilization/current-business.md#current-yahoo) · [腾讯原收入研究（扩展档案）](history/civilization/tencent-archive.md)
 
 ## 01 动力、电力与新能源
 
@@ -1649,45 +1649,49 @@ Arm于1990年由Acorn、Apple与VLSI Technology合资创办。Arm技术历史回
 
 [原始AWS详图](visuals/aws-three.svg) · [播放 AWS 服务动图](history/civilization/visuals-v39/aws-mechanism.gif)
 
-### 35. [腾讯](cases/05-tencent.md) · 1999 QQ；2011 微信
+### 35. [雅虎 Yahoo!](history/civilization/companies/yahoo.md) · 1994 网站目录；1995 广告盈利
 
-**经典故事｜2014–2016 · 一只春节红包怎样改变支付习惯**
+**经典故事｜1994–1995 · 两名研究生把书签变成免费互联网门户**
 
-![2015—2016年前后，中国春节：一家人在餐桌上用手机发红包，节日赠礼转成移动支付习惯；为社会场景示意，非某个真实家庭。](history/civilization/deep/scene-images/05-tencent-scene.jpg)
+![1994年，美国加州斯坦福大学：研究生杨致远与大卫·费罗整理网页链接，将杂乱网络变成易找的目录；原创历史场景想象，非真实合影。](history/civilization/deep/scene-images/yahoo-scene.jpg)
 
-*原创历史场景复原｜2015—2016年前后，中国春节：一家人在餐桌上用手机发红包，节日赠礼转成移动支付习惯；为社会场景示意，非某个真实家庭。 生成式原创历史场景插画；非历史照片、非考证肖像，不证明人物同场、图中动作或时代细节。*
+*原创历史场景复原｜1994年，美国加州斯坦福大学：研究生杨致远与大卫·费罗整理网页链接，将杂乱网络变成易找的目录；原创历史场景想象，非真实合影。 生成式原创编辑插画；非历史照片、非考证肖像。*
 
-[辅助机制图](history/civilization/deep/classic-illustrations/05-tencent.svg)
+[辅助机制图](history/civilization/deep/classic-illustrations/yahoo.svg)
 
-春节红包是一种熟悉的社交礼仪。微信把礼仪移到手机上，使发红包、收红包成为支付入口；腾讯2015年报披露2016春节假期六天交换超过320亿个微信红包。腾讯由社交扩展到支付、服务和游戏生态，但游戏仍是集团重要收入支柱。
+在斯坦福读书时，杨致远与大卫·费罗把收藏的网站按主题分类。网页目录1994年公开，1995年3月成立公司，8月开始销售网页广告。免费入口聚集用户，广告商付费支撑内容与服务。Yahoo 2001年第四季度披露全球独立用户2.19亿，较2000年同期1.80亿增加约21.7%。
 
-**另一面：** 红包数量并非唯一用户数或支付利润；数字支付仍须防诈骗、保护隐私，游戏注意消费和未成年人保护。
+**另一面：** 万维网免费开放及早期横幅广告早于雅虎；用户量不是利润。搜索质量、隐私、广告干扰和市场竞争仍是约束。
 
-[故事详情、证据与讨论题](history/civilization/deep/classic-stories.md#classic-05-tencent)
+[故事详情、证据与讨论题](history/civilization/deep/classic-stories.md#classic-yahoo)
 
-**英文名：** Tencent Holdings Limited　·　**成立：** 1998，中国深圳
+**英文名：** Yahoo! Inc.（历史主体）；Yahoo Inc.（现运营业务）　·　**成立：** 1994 网络目录；1995年3月公司成立，美国加州
 
-**创始人及关键人物：** 马化腾 Pony Ma、张志东 Tony Zhang、许晨晔 Daniel Xu、陈一丹 Charles Chen、曾李青 Jason Zeng
+**创始人及关键人物：** 杨致远 Jerry Yang；大卫·费罗 David Filo
 
-**早期故事：** 他们从即时通信切入，把网络聊天发展为社交关系链；微信则是后续由张小龙等团队推出的产品。创始人和产品创办团队不混同。
+**早期故事：** 两人在斯坦福读研究生时按类别整理书签，从解决自己的信息检索困难发展出全球门户。1995开始经营广告，1996上市。
 
-**经营启示（编辑总结，非原话）：** 先打通真实沟通需求，再谨慎扩展交易和服务。
+**经营启示（编辑总结，非原话）：** 免费不意味着没有商业模式；先解决真实需求，再用可持续的收入支持服务，同时不要把关键技术控制权永久外包。
 
-[创始人完整简历、故事与资料](history/civilization/founders-v2.md#bio-05-tencent)
+[创始人完整简历、故事与资料](history/civilization/founders-v2.md#bio-yahoo)
 
-**为什么重要：** 从文字聊天走向群、语音、支付、小程序，把沟通入口变成应用平台。
+**为什么重要：** 让人们更容易找到网上的信息，把免费门户、新闻、邮箱与广告收入组织成可规模化的互联网商业模式。
 
-- **当时改变了什么：** 朋友沟通更方便，后来商户和服务也可在社交场景触达用户。
-- **今天留下了什么：** 微信与视频、游戏及企业服务共同成为数字生活工具。
-- **未来可能影响什么：** 智能助手可能帮助用户办事；联系人隐私、交易权限和人工确认必须可控。
+- **当时改变了什么：** 上网不再必须记住每个网址；普通人可从一个免费入口浏览新闻、找网站、收邮件。
+- **今天留下了什么：** 搜索、社交与推荐广告延续了免费服务、第三方付费的逻辑，但各自技术和定价方式不同。
+- **未来可能影响什么：** AI答案可能取代部分链接浏览；平台须核验答案、来源、广告透明和内容供给的公平性。
 
-**当前核心业务（现存企业）：** 游戏（国内+海外）是大支柱，此外是金融科技与企业服务、广告和社交增值服务。微信免费聊天本身不是全部商业模式。
+**当前核心业务（历史主体与现私人运营公司分开）：** 新闻、金融、体育与邮件入口，搜索及AI问答，以及展示/程序化广告与其他商业服务；现私人公司未核实与上市同行可比的完整财报。
 
-**代表产品与服务：** 王者荣耀、和平精英、三角洲行动、无畏契约、英雄联盟、PUBG MOBILE、Supercell游戏；微信/QQ、微信支付、视频号、小程序、腾讯云。
+**代表产品与服务：** Yahoo Portal / Directory（历史）、Yahoo Mail、Yahoo Finance、Yahoo Sports、Yahoo Search / Scout、Yahoo DSP
 
-**最近核实的经营节点：** 2026 Q3集团营收2073.36亿元；国内游戏476亿（+11%）、国际游戏189亿（-9%），合计665亿约32.1%；金融科技及企业服务636.55亿、广告430.49亿。 [来源](https://www.tencent.com/wp-content/uploads/2026/11/E700_3Qresults.pdf#page=6) · [经营资料](history/civilization/current-business.md#current-05-tencent)
+**最近核实的经营节点：** 2026-11-10官方宣布Yahoo Scout结束测试，自一季度上线累计回答超过30亿次；12月体育内容继续扩张。 [来源](https://www.yahooinc.com/press/after-delivering-more-than-3-billion-answers-yahoo-scout-exits-beta-to-underpin-all-of-yahoo-search) · [经营资料](history/civilization/current-business.md#current-yahoo)
 
-[关键商业决策](history/civilization/deep/decisions.md#decision-05-tencent) · [文明因果卡](history/civilization/deep/journey-cards.md#journey-05-tencent) · [长篇决策](history/civilization/deep/strategy-atlas.md#index-05-tencent) · [看企业图解](visuals/05-tencent.svg) · [完整故事](cases/05-tencent.md) · [重量级产品](products/05-tencent.md) · [员工文化](culture/05-tencent.md) · [中美薪酬与晋升](compensation/05-tencent.md)
+[关键商业决策](history/civilization/deep/decisions.md#decision-yahoo) · [文明因果卡](history/civilization/deep/journey-cards.md#journey-yahoo) · [长篇决策](history/civilization/deep/strategy-atlas.md#index-yahoo) · [看企业图解](history/civilization/companies/yahoo.svg) · [完整故事](history/civilization/companies/yahoo.md) · [重量级产品](history/civilization/companies/yahoo-products.md) · [员工文化](history/civilization/companies/yahoo.md#culture) · [中美薪酬与晋升](history/civilization/companies/yahoo.md#pay)
+
+![雅虎：免费服务如何由广告资助，以及搜索与AI怎样演化](history/civilization/companies/yahoo.svg)
+
+选题变化：腾讯的移动超级应用与游戏贡献保留于[扩展档案](history/civilization/tencent-archive.md)，不再计入精选50。
 
 ### 36. [Visa](cases/137-visa.md) · 1958 BankAmericard；后来 Visa 网络
 
@@ -2345,7 +2349,7 @@ BioNTech曾长期探索mRNA技术与疾病治疗，2020年与辉瑞联合开发�
 
 ## 完整研究档案
 
-精选首页只讲上述 50 家，不删除此前的 **235 家完整企业案例**。康宁、通快及本轮13家新长章为精选层独立案例，暂不计入235家原档案；此前退出精选的17家仍可在档案中阅读。
+精选首页只讲上述 50 家，不删除此前的 **235 家完整企业案例**。康宁、通快及14家精选独立长章（含雅虎）为精选层独立案例，暂不计入235家原档案；累计退出精选的18家仍可在档案中阅读。
 
 [完整档案](ARCHIVE.md) · [公司图鉴](companies/README.md) · [产品成长史](products/README.md) · [文化与员工发展](culture/README.md) · [中美薪酬](compensation/README.md) · [图解阅读室](visuals/README.md) · [SMART 商业练习](frameworks/README.md) · [跨企业对照](comparisons/README.md) · [原始资料及图片来源](credits.md)
 

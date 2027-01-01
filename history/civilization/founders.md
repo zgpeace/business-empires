@@ -54,7 +54,7 @@
 - [华为 · Huawei Technologies Co., Ltd.](founders-v2.md#bio-113-huawei) — 任正非 Ren Zhengfei（1944–，主要创办人）；早期创业团队
 - [谷歌 · Google LLC (Alphabet Inc. 旗下)](founders-v2.md#bio-02-google) — 拉里·佩奇 Larry Page（1973–）；谢尔盖·布林 Sergey Brin（1973–）
 - [亚马逊／AWS · Amazon.com, Inc. / Amazon Web Services (AWS)](founders-v2.md#bio-01-amazon) — 杰夫·贝索斯 Jeff Bezos（1964–）；早期团队；Andy Jassy（AWS 后续关键领导者）
-- [腾讯 · Tencent Holdings Limited](founders-v2.md#bio-05-tencent) — 马化腾 Pony Ma、张志东 Tony Zhang、许晨晔 Daniel Xu、陈一丹 Charles Chen、曾李青 Jason Zeng
+- [雅虎 Yahoo! · Yahoo! Inc.（历史主体）；Yahoo Inc.（现运营业务）](founders-v2.md#bio-yahoo) — 杨致远 Jerry Yang；大卫·费罗 David Filo
 - [Visa · Visa Inc. (BankAmericard network heritage)](founders-v2.md#bio-137-visa) — Bank of America 发起早期卡项目；迪伊·霍克 Dee Hock（1929–2022，联盟组织创办领导者）
 - [摩根大通 · JPMorgan Chase & Co.](founders-v2.md#bio-78-jpmorgan) — 历史组织人物 Aaron Burr、John Pierpont Morgan 等；非单一现代集团创始人
 

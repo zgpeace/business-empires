@@ -10,6 +10,14 @@
 
 <a id="visual-v39"></a>
 
+## V4.0｜雅虎：免费互联网的商业化
+
+![雅虎免费门户与广告生态](history/civilization/companies/yahoo.svg)
+
+![历史受众与2026 AI产品节点](history/civilization/yahoo-evidence.svg)
+
+[雅虎完整故事与五项产品](history/civilization/companies/yahoo.md) · [广告与搜索的决策长篇](history/civilization/deep/strategy-stories.md#strategy-yahoo) · [图源](credits.md#yahoo-v40)
+
 ## V3.9｜商业如何改变人的生活
 
 本阶段先重做写作初心、日本生活水平、五个历史章节、创业决策、安全责任与代表产品的机制；不是统一把所有信息塞进同一种流程框。

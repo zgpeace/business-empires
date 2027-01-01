@@ -482,6 +482,30 @@
 
 [公开证据1](https://www.accessdata.fda.gov/scripts/opdlisting/oopd/detailedIndex.cfm?cfgridkey=140100) · [公开证据2](https://www.ncbi.nlm.nih.gov/books/NBK13502/) · [诺华 Novartis文明因果卡](journey-cards.md#journey-novartis) · [对照：罗氏 Roche（含Genentech）](strategy-atlas.md#index-roche)
 
+<a name="strategy-yahoo"></a>
+
+## 2000–2004 雅虎 Yahoo!｜已有门户流量，为什么还要外包搜索，又为何收回来？
+
+![雅虎｜2000–2004 搜索：外包到内建](story-illustrations/yahoo.svg)
+
+*原创商业决策机制图，非历史实拍。*
+
+**决策者与团队：** 杨致远、大卫·费罗及雅虎管理与搜索团队（不把所有组织选择归因于创始人个人）。 · **决策类型：** 让伙伴共同创造
+
+**当时的冲突：** 门户已有品牌和用户，但网页不断增长，人工目录难以覆盖，搜索质量成为竞争重点。
+
+**另一条路（教学反事实）：** 可继续外包算法搜索以改善体验、把资源留给门户；也可尽早自建索引、排序与广告竞价系统。后者需要人才、资本及多年验证。
+
+**实际选择与演进：** 1995年销售网页广告；2000–2004年采用Google算法搜索；2003–2004年收购Overture、Inktomi并将搜索与广告内建。
+
+**历史证据：** 2008年参议院证词直接确认2000–2004年Google提供算法搜索、2003年前Overture提供赞助搜索广告，之后雅虎收购Inktomi及Overture。Google招股书显示2002年AdWords转为按点击收费。
+
+**对普通人的影响与边界：** 普通人更快找到资料，商户能触达有明确需求的用户。雅虎退出原独立上市运营形态，提供关于资源配置与关键能力控制权的反例；不能仅用一次外包归因其衰落。
+
+**SMART验证与刹车：** 在同样一组真实搜索任务上比较结果质量、回访率、广告转化与自建总成本；90天试验并观察长期用户留存及隐私风险；若结果恶化，重新分配资源。教学建议而非历史上已实施的试验。
+
+[公开证据1](https://www.govinfo.gov/content/pkg/CHRG-110shrg45092/pdf/CHRG-110shrg45092.pdf#page=61) · [公开证据2](https://www.sec.gov/Archives/edgar/data/1288776/000119312504135503/ds1a.htm) · [雅虎文明因果卡](journey-cards.md#journey-yahoo) · [对照：谷歌](strategy-atlas.md#index-02-google)
+
 <a name="strategy-longi"></a>
 
 ## 2006 隆基绿能 LONGi｜单晶硅贵，为什么还走单晶路线？
@@ -628,29 +652,6 @@
 
 [公开证据1](https://www.jpmorganchase.com/content/dam/jpmc/jpmorgan-chase-and-co/investor-relations/documents/annualreport-2023.pdf#page=8) · [公开证据2](https://jpmorganchaseco.gcs-web.com/news-releases/news-release-details/jpmorgan-chase-completes-bear-stearns-acquisition/) · [摩根大通文明因果卡](journey-cards.md#journey-78-jpmorgan) · [对照：Visa](strategy-atlas.md#index-137-visa)
 
-<a name="strategy-05-tencent"></a>
-
-## 2011 腾讯｜有QQ，为什么还要做手机通信新入口？
-
-![腾讯｜2011 历史决策](story-illustrations/05-tencent.svg)
-
-*原创商业决策机制图，非历史实拍。*
-
-**决策者与团队：** 腾讯管理层、微信团队及独立游戏业务团队。 · **决策类型：** 让伙伴共同创造
-
-**当时的冲突：** 用户从桌面电脑转向智能手机；旧产品积累的好友关系不保证新版移动入口成功，游戏也有独立创作与发行逻辑。
-
-**另一条路（教学反事实）：** 只将PC端QQ功能搬到手机，保留熟悉体验但未必充分适配移动环境；也可把新功能作为独立试验。
-
-**实际选择与演进：** 2011年推出微信，后加入朋友圈、支付、小程序等；同时在游戏制作、发行和国际业务中继续投资，形成多条收入线。
-
-**历史证据：** 腾讯微信产品页记录2011上线；FY2025公告记载本土游戏1642亿元、国际游戏774亿元，合计2416亿元，占同期总收入7518亿元约32.1%；未把社交网络中的其他收入全部计作游戏。
-
-**对普通人的影响与边界：** 从聊天、游戏娱乐到支付和生活服务，移动平台改变日常接触信息的方式；沉迷、隐私和商家规则也需治理。
-
-**SMART验证与刹车：** 分别跟踪聊天任务成功、游戏用户长期满意与质量、各收入线利润和合规；不以一个总日活替代不同业务的健康度。
-
-[公开证据1](https://www.tencent.com/products/weixin-wechat/) · [公开证据2](https://static.www.tencent.com/uploads/2026/03/18/bd32d8ee320b72f0d72d545fd2d65851.pdf#page=2) · [腾讯文明因果卡](journey-cards.md#journey-05-tencent) · [对照：苹果](strategy-atlas.md#index-03-apple)
 
 <a name="strategy-43-spacex"></a>
 
@@ -724,3 +725,7 @@
 
 [公开证据1](https://openai.com/index/chatgpt/) · [OpenAI文明因果卡](journey-cards.md#journey-52-openai) · [对照：英伟达 NVIDIA](strategy-atlas.md#index-51-nvidia)
 
+
+<a name="strategy-05-tencent"></a>
+
+原腾讯长篇故事见[腾讯扩展档案](../tencent-archive.md)。

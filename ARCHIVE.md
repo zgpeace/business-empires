@@ -517,3 +517,8 @@
 
 
 [返回精选 50 家首页](README.md)
+
+## 精选层独立案例补充
+
+- [雅虎 Yahoo!：免费门户与广告商业模式](history/civilization/companies/yahoo.md)（2027-01-01进入精选50；独立长章，不增加原235家档案计数）
+- [腾讯原精选专题材料](history/civilization/tencent-archive.md)（原完整案例仍在本目录）
