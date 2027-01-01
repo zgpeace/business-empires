@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 1040" role="img" aria-labelledby="title desc"><title id="title">十类产业的经营证据</title><desc id="desc">不同单位、不同期间独立构成十张证据切片，不作规模排名或加总。</desc><defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#f5faff"/><stop offset="1" stop-color="#ecf0f6"/></linearGradient><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10Z" fill="#688499"/></marker></defs><rect width="100%" height="100%" rx="32" fill="url(#bg)"/><g font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">
+<text x="60" y="76" font-size="46" fill="#16334a" font-weight="700" text-anchor="start">不是市值榜：十类产业的真实经营切面</text>
+<text x="60" y="125" font-size="25" fill="#4c6477" font-weight="500" text-anchor="start">截至 2027-01-01 可核实的披露｜金额、销量、交易笔数、增幅及分部占比不可直接相比较</text>
+<rect x="60" y="170" width="830" height="146" rx="17" fill="#fff" stroke="#d7e2eb" stroke-width="2"/>
+<rect x="75" y="185" width="8" height="116" rx="4" fill="#0e7490" stroke="none" stroke-width="2"/>
+<text x="100" y="205" font-size="24" fill="#16334a" font-weight="700" text-anchor="start">宁德时代  ·  能源与动力</text>
+<text x="100" y="255" font-size="41" fill="#0e7490" font-weight="700" text-anchor="start">1,652.21 亿元</text>
+<text x="100" y="294" font-size="23" fill="#506a7c" font-weight="500" text-anchor="start">2026 Q3｜人民币营收</text>
+<text x="870" y="256" font-size="19" fill="#506a7c" font-weight="500" text-anchor="end">集团动力电池与储能等</text>
+<rect x="910" y="170" width="830" height="146" rx="17" fill="#fff" stroke="#d7e2eb" stroke-width="2"/>
+<rect x="925" y="185" width="8" height="116" rx="4" fill="#a16207" stroke="none" stroke-width="2"/>
+<text x="950" y="205" font-size="24" fill="#16334a" font-weight="700" text-anchor="start">卡特彼勒  ·  材料、工程与制造</text>
+<text x="950" y="255" font-size="41" fill="#a16207" font-weight="700" text-anchor="start">207 亿美元</text>
+<text x="950" y="294" font-size="23" fill="#506a7c" font-weight="500" text-anchor="start">2026 Q3｜销售及收入</text>
+<text x="1720" y="256" font-size="19" fill="#506a7c" font-weight="500" text-anchor="end">工程和动力设备等</text>
+<rect x="60" y="334" width="830" height="146" rx="17" fill="#fff" stroke="#d7e2eb" stroke-width="2"/>
+<rect x="75" y="349" width="8" height="116" rx="4" fill="#2563eb" stroke="none" stroke-width="2"/>
+<text x="100" y="369" font-size="24" fill="#16334a" font-weight="700" text-anchor="start">ASML  ·  光学与精密技术</text>
+<text x="100" y="419" font-size="41" fill="#2563eb" font-weight="700" text-anchor="start">117 亿欧元</text>
+<text x="100" y="458" font-size="23" fill="#506a7c" font-weight="500" text-anchor="start">2026 Q3｜净销售</text>
+<text x="870" y="420" font-size="19" fill="#506a7c" font-weight="500" text-anchor="end">光刻设备与服务</text>
+<rect x="910" y="334" width="830" height="146" rx="17" fill="#fff" stroke="#d7e2eb" stroke-width="2"/>
+<rect x="925" y="349" width="8" height="116" rx="4" fill="#5145a5" stroke="none" stroke-width="2"/>
+<text x="950" y="369" font-size="24" fill="#16334a" font-weight="700" text-anchor="start">台积电  ·  芯片、电脑与企业软件</text>
+<text x="950" y="419" font-size="41" fill="#5145a5" font-weight="700" text-anchor="start">1.49424 万亿新台币</text>
+<text x="950" y="458" font-size="23" fill="#506a7c" font-weight="500" text-anchor="start">2026 Q3｜合并营收</text>
+<text x="1720" y="420" font-size="19" fill="#506a7c" font-weight="500" text-anchor="end">晶圆制造等</text>
+<rect x="60" y="498" width="830" height="146" rx="17" fill="#fff" stroke="#d7e2eb" stroke-width="2"/>
+<rect x="75" y="513" width="8" height="116" rx="4" fill="#0f766e" stroke="none" stroke-width="2"/>
+<text x="100" y="533" font-size="24" fill="#16334a" font-weight="700" text-anchor="start">腾讯  ·  互联与数字平台</text>
+<text x="100" y="583" font-size="41" fill="#0f766e" font-weight="700" text-anchor="start">665 亿元</text>
+<text x="100" y="622" font-size="23" fill="#506a7c" font-weight="500" text-anchor="start">2026 Q3｜人民币游戏收入</text>
+<text x="870" y="584" font-size="19" fill="#506a7c" font-weight="500" text-anchor="end">国内与国际游戏合计</text>
+<rect x="910" y="498" width="830" height="146" rx="17" fill="#fff" stroke="#d7e2eb" stroke-width="2"/>
+<rect x="925" y="513" width="8" height="116" rx="4" fill="#7c3aed" stroke="none" stroke-width="2"/>
+<text x="950" y="533" font-size="24" fill="#16334a" font-weight="700" text-anchor="start">NVIDIA  ·  AI与前沿工程</text>
+<text x="950" y="583" font-size="41" fill="#7c3aed" font-weight="700" text-anchor="start">92.9%</text>
+<text x="950" y="622" font-size="23" fill="#506a7c" font-weight="500" text-anchor="start">FY2027 Q3｜数据中心收入占比</text>
+<text x="1720" y="584" font-size="19" fill="#506a7c" font-weight="500" text-anchor="end">1,076／1,158亿美元</text>
+<rect x="60" y="662" width="830" height="146" rx="17" fill="#fff" stroke="#d7e2eb" stroke-width="2"/>
+<rect x="75" y="677" width="8" height="116" rx="4" fill="#b64759" stroke="none" stroke-width="2"/>
+<text x="100" y="697" font-size="24" fill="#16334a" font-weight="700" text-anchor="start">罗氏  ·  医疗与生命科学</text>
+<text x="100" y="747" font-size="41" fill="#b64759" font-weight="700" text-anchor="start">464.93 亿瑞郎</text>
+<text x="100" y="786" font-size="23" fill="#506a7c" font-weight="500" text-anchor="start">2026年前9个月｜销售</text>
+<text x="870" y="748" font-size="19" fill="#506a7c" font-weight="500" text-anchor="end">药品362.12亿＋诊断102.81亿</text>
+<rect x="910" y="662" width="830" height="146" rx="17" fill="#fff" stroke="#d7e2eb" stroke-width="2"/>
+<rect x="925" y="677" width="8" height="116" rx="4" fill="#15803d" stroke="none" stroke-width="2"/>
+<text x="950" y="697" font-size="24" fill="#16334a" font-weight="700" text-anchor="start">沃尔玛  ·  消费与流通</text>
+<text x="950" y="747" font-size="41" fill="#15803d" font-weight="700" text-anchor="start">+17%</text>
+<text x="950" y="786" font-size="23" fill="#506a7c" font-weight="500" text-anchor="start">FY2027 Q3｜全球电商销售同比</text>
+<text x="1720" y="748" font-size="19" fill="#506a7c" font-weight="500" text-anchor="end">不是集团利润增长</text>
+<rect x="60" y="826" width="830" height="146" rx="17" fill="#fff" stroke="#d7e2eb" stroke-width="2"/>
+<rect x="75" y="841" width="8" height="116" rx="4" fill="#9a580f" stroke="none" stroke-width="2"/>
+<text x="100" y="861" font-size="24" fill="#16334a" font-weight="700" text-anchor="start">Visa  ·  金融、风险与资本</text>
+<text x="100" y="911" font-size="41" fill="#9a580f" font-weight="700" text-anchor="start">2,813 亿笔</text>
+<text x="100" y="950" font-size="23" fill="#506a7c" font-weight="500" text-anchor="start">FY2026｜处理交易数</text>
+<text x="870" y="912" font-size="19" fill="#506a7c" font-weight="500" text-anchor="end">非支付额或公司营收</text>
+<rect x="910" y="826" width="830" height="146" rx="17" fill="#fff" stroke="#d7e2eb" stroke-width="2"/>
+<rect x="925" y="841" width="8" height="116" rx="4" fill="#8b4b93" stroke="none" stroke-width="2"/>
+<text x="950" y="861" font-size="24" fill="#16334a" font-weight="700" text-anchor="start">Netflix  ·  媒体与文化娱乐</text>
+<text x="950" y="911" font-size="41" fill="#8b4b93" font-weight="700" text-anchor="start">129 亿美元</text>
+<text x="950" y="950" font-size="23" fill="#506a7c" font-weight="500" text-anchor="start">2026 Q3｜营收</text>
+<text x="1720" y="912" font-size="19" fill="#506a7c" font-weight="500" text-anchor="end">订阅与广告</text>
+<text x="62" y="1020" font-size="21" fill="#536b7d" font-weight="500" text-anchor="start">图解商业帝国｜来源：各公司财报、公告及交易所/监管披露；详见 current-business.md。非预测、估值、排名或总量。</text>
+</g></svg>

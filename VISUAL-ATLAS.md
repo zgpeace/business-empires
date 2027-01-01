@@ -508,3 +508,14 @@ CPU与内存反复交换数据；图中三步是一个简化的程序执行循�
 ![全球成年人账户拥有率](history/civilization/origins-images/money-inclusion.jpg)
 
 这组额外序章图解独立于原45张 V3.8–V3.9 视觉图谱。见[六个货币故事](BUSINESS-CIVILIZATION.md#money-evolution)及[图源、证据与口径](credits.md#v42)。
+
+
+## V4.3｜现代商业文明经营全景
+
+![原创全景场景](history/civilization/portfolio/panorama.jpg)
+
+![十种能力](history/civilization/portfolio/ecosystem.svg)
+
+![十类经营数据](history/civilization/portfolio/metrics.svg)
+
+[数据与出处](history/civilization/current-business.md) · [案例选择及数量核验](history/civilization/portfolio-audit.md) · [图片说明](credits.md#v43)

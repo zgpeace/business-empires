@@ -874,3 +874,12 @@
 - [雅虎历史场景复原](history/civilization/deep/scene-images/yahoo-scene.jpg)：生成式原创编辑插画，1994斯坦福研究生办公室的艺术想象，非真实照片或屏幕档案；人物与时间参考[斯坦福大学](https://engineering.stanford.edu/about/history/heroes/2013-heroes/david-filo)。
 - [免费门户机制图](history/civilization/companies/yahoo.svg)、[数据图](history/civilization/yahoo-evidence.svg)、[经典故事图](history/civilization/deep/classic-illustrations/yahoo.svg)、[搜索决策图](history/civilization/deep/story-illustrations/yahoo.svg)及五项产品机制图：本书原创图解。数据引用[SEC历史披露](https://www.sec.gov/Archives/edgar/data/1011006/000091205702001744/a2068061zex-99_1.htm)与[2026产品公告](https://www.yahooinc.com/press/after-delivering-more-than-3-billion-answers-yahoo-scout-exits-beta-to-underpin-all-of-yahoo-search)。无受保护宣传素材复制。
 - 网络主题图重排、新增雅虎场景，其余图片沿用V3.8已记载素材。腾讯历史场景、原图及来源仍保留，移至[扩展档案](history/civilization/tencent-archive.md)。
+
+
+<a name="v43"></a>
+
+## V4.3 现代经济全景与经营证据（2027-01-01）
+
+- [现代经济全景](history/civilization/portfolio/panorama.jpg)：本项目AI原创编辑插画，非实际城市、公司厂区、产品照片；无外部照片复制。
+- [十类能力图](history/civilization/portfolio/ecosystem.svg)：原创编辑图解，91为逐项审计的实际精选数；箭头为教学依赖，非合同关系。
+- [经营证据图](history/civilization/portfolio/metrics.svg)：原创图表，十项来自企业财报或公告，分别保留单位与期间；[对应原始链接](history/civilization/current-business.md)。

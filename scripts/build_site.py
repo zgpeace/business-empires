@@ -153,7 +153,10 @@ def build_data():
     founder= civilization["founderOverview"]
     galleries.append(dict(title="创始人：创业能力路径",src=founder["diagram"],path=founder["path"].replace(".md",".html"),kind="创始人与关键人物",slug=""))
     current=civilization["currentOverview"]
-    galleries.append(dict(title="雅虎早期全球受众与浏览量（2000–2001）",src=current["diagram"],path=current["path"].replace(".md",".html"),kind="企业经营数据",slug="yahoo"))
+    galleries.append(dict(title="雅虎早期全球受众与浏览量（2000–2001）",src="history/civilization/yahoo-evidence.svg",path=current["path"].replace(".md",".html")+"#current-yahoo",kind="企业经营数据",slug="yahoo"))
+    portfolio=civilization["portfolio"]
+    for key,title in (("poster","现代商业文明城市全景"),("diagram","十类能力与精选对象数量"),("metricsDiagram","十类产业最新经营证据")):
+        galleries.append(dict(title=title,src=portfolio[key],path=current["path"].replace(".md",".html"),kind="企业经营数据",slug=""))
     for lesson in civilization["lessons"]:
         galleries.append(dict(title=lesson["name"]+"第一课："+lesson["question"],src=lesson["diagram"],path=lesson["path"].replace(".md",".html"),kind="核心技术第一课",slug=""))
     for topic in civilization["deepTopics"]:
@@ -187,7 +190,7 @@ def build_data():
                     models=len(datasets["models"]),career=len(datasets["career"])))
 
 def nav(base):
-    return f'<header class="topbar"><div class="navwrap"><a class="brand" href="{base}index.html"><span class="brandmark">图</span> 图解商业帝国</a><nav aria-label="主导航"><a href="{base}index.html#origins">商业文明序章</a><a href="{base}index.html#home">精选50</a><a href="{base}index.html#companies">企业档案</a><a href="{base}index.html#products">产品</a><a href="{base}index.html#gallery">图解</a><a href="{base}index.html#timeline">时间轴</a><a href="{base}index.html#topics">专题</a><a href="{base}index.html#journey">历史旅程</a><a href="{base}index.html#decisions">决策故事</a><a href="{base}index.html#data">数据</a><a href="{base}index.html#practice">练习</a></nav><div class="header-tools"><a class="home-link" href="https://zgpeace.github.io/" aria-label="返回 zgpeace 首页">总站</a><a class="github" href="https://github.com/zgpeace/business-empires">GitHub ↗</a><button class="theme-toggle" id="theme" type="button" aria-label="切换深色模式">☾</button></div></div></header>'
+    return f'<header class="topbar"><div class="navwrap"><a class="brand" href="{base}index.html"><span class="brandmark">图</span> 图解商业帝国</a><nav aria-label="主导航"><a href="{base}index.html#origins">商业文明序章</a><a href="{base}index.html#home">精选研究</a><a href="{base}index.html#companies">企业档案</a><a href="{base}index.html#products">产品</a><a href="{base}index.html#gallery">图解</a><a href="{base}index.html#timeline">时间轴</a><a href="{base}index.html#topics">专题</a><a href="{base}index.html#journey">历史旅程</a><a href="{base}index.html#decisions">决策故事</a><a href="{base}index.html#data">数据</a><a href="{base}index.html#practice">练习</a></nav><div class="header-tools"><a class="home-link" href="https://zgpeace.github.io/" aria-label="返回 zgpeace 首页">总站</a><a class="github" href="https://github.com/zgpeace/business-empires">GitHub ↗</a><button class="theme-toggle" id="theme" type="button" aria-label="切换深色模式">☾</button></div></div></header>'
 
 def rewrite_link(href,rel,mdset,assetset):
     split=urlsplit(html.unescape(href))
@@ -286,6 +289,7 @@ def main():
         if not directory.exists(): continue
         files.extend(p for p in directory.rglob("*.md") if p.is_file())
         assets.extend(p for p in directory.rglob("*") if p.is_file() and p.suffix.lower() in ASSETS)
+    assets.append(ROOT/"history/civilization/portfolio-audit.json")
     mdset={p.relative_to(ROOT).as_posix() for p in files}
     assetset={p.relative_to(ROOT).as_posix() for p in assets}
     for p in assets:

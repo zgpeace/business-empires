@@ -1,0 +1,2030 @@
+{
+  "summary": {
+    "selectedCount": 91,
+    "baselineCount": 50,
+    "additionalCount": 41,
+    "archiveCount": 235,
+    "independentChapterCount": 16,
+    "recordCount": 251,
+    "duplicateCount": 1,
+    "dedupCount": 250,
+    "comparisonCount": 142,
+    "reviewCount": 17,
+    "checked": "2027-01-01",
+    "audit": "history/civilization/portfolio-audit.md",
+    "auditData": "history/civilization/portfolio-audit.json",
+    "poster": "history/civilization/portfolio/panorama.jpg",
+    "diagram": "history/civilization/portfolio/ecosystem.svg",
+    "metricsDiagram": "history/civilization/portfolio/metrics.svg"
+  },
+  "records": [
+    {
+      "slug": "01-amazon",
+      "name": "亚马逊",
+      "state": "原深研",
+      "representative": "01-amazon",
+      "reason": "先把买东西搬到网上，再把自己需要的储存、服务器等能力做成可按需租用的服务。",
+      "path": "cases/01-amazon.md"
+    },
+    {
+      "slug": "02-google",
+      "name": "谷歌",
+      "state": "原深研",
+      "representative": "02-google",
+      "reason": "让搜索引擎从网页链接和信号中寻找有用信息，之后探索浏览器、移动系统和 AI。",
+      "path": "cases/02-google.md"
+    },
+    {
+      "slug": "03-apple",
+      "name": "苹果",
+      "state": "原深研",
+      "representative": "03-apple",
+      "reason": "把复杂技术藏在容易使用的界面里，把硬件、软件和服务做成配合的产品。",
+      "path": "cases/03-apple.md"
+    },
+    {
+      "slug": "04-facebook",
+      "name": "Facebook",
+      "state": "新增精选",
+      "representative": "04-facebook",
+      "reason": "社交关系图谱、用户生产内容与个性化广告；雅虎门户目录、谷歌搜索不能代替关系网络。",
+      "path": "cases/04-facebook.md"
+    },
+    {
+      "slug": "05-tencent",
+      "name": "腾讯",
+      "state": "新增精选",
+      "representative": "05-tencent",
+      "reason": "把社交、支付、小程序和游戏联在同一移动生态；雅虎继续代表免费门户广告，腾讯新增代表超级应用和游戏发行。",
+      "path": "cases/05-tencent.md"
+    },
+    {
+      "slug": "06-jd",
+      "name": "京东",
+      "state": "对照保留",
+      "representative": "01-amazon",
+      "reason": "最近的已选教学能力：亚马逊／AWS；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/06-jd.md"
+    },
+    {
+      "slug": "07-alibaba",
+      "name": "阿里巴巴",
+      "state": "对照保留",
+      "representative": "01-amazon",
+      "reason": "最近的已选教学能力：亚马逊／AWS；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/07-alibaba.md"
+    },
+    {
+      "slug": "08-intel",
+      "name": "英特尔",
+      "state": "原深研",
+      "representative": "08-intel",
+      "reason": "把处理器主要功能集成到芯片，并沿架构和制造工艺推出多代 CPU。",
+      "path": "cases/08-intel.md"
+    },
+    {
+      "slug": "09-lego",
+      "name": "乐高",
+      "state": "对照保留",
+      "representative": "03-apple",
+      "reason": "最近的已选教学能力：苹果；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/09-lego.md"
+    },
+    {
+      "slug": "10-microsoft",
+      "name": "微软",
+      "state": "原深研",
+      "representative": "10-microsoft",
+      "reason": "先让不同电脑能用相似的软件，再用办公工具让普通人编辑文档和处理表格。",
+      "path": "cases/10-microsoft.md"
+    },
+    {
+      "slug": "11-starbucks",
+      "name": "星巴克",
+      "state": "对照保留",
+      "representative": "12-mcdonalds",
+      "reason": "最近的已选教学能力：麦当劳 McDonald’s；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/11-starbucks.md"
+    },
+    {
+      "slug": "12-mcdonalds",
+      "name": "麦当劳",
+      "state": "新增精选",
+      "representative": "12-mcdonalds",
+      "reason": "让加盟商通过标准配方、选址、供应链与服务流程复制门店；不同于卖商品的零售网络。",
+      "path": "cases/12-mcdonalds.md"
+    },
+    {
+      "slug": "13-nike",
+      "name": "耐克",
+      "state": "对照保留",
+      "representative": "03-apple",
+      "reason": "最近的已选教学能力：苹果；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/13-nike.md"
+    },
+    {
+      "slug": "14-muji",
+      "name": "无印良品",
+      "state": "对照保留",
+      "representative": "03-apple",
+      "reason": "最近的已选教学能力：苹果；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/14-muji.md"
+    },
+    {
+      "slug": "15-hermes",
+      "name": "爱马仕",
+      "state": "对照保留",
+      "representative": "03-apple",
+      "reason": "最近的已选教学能力：苹果；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/15-hermes.md"
+    },
+    {
+      "slug": "16-disney",
+      "name": "迪士尼",
+      "state": "新增精选",
+      "representative": "16-disney",
+      "reason": "同一角色故事跨电影、电视、授权和主题乐园形成长期体验；内容IP不等于分发流媒体的技术。",
+      "path": "cases/16-disney.md"
+    },
+    {
+      "slug": "17-pixar",
+      "name": "皮克斯",
+      "state": "对照保留",
+      "representative": "16-disney",
+      "reason": "最近的已选教学能力：迪士尼 Disney；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/17-pixar.md"
+    },
+    {
+      "slug": "18-netflix",
+      "name": "Netflix",
+      "state": "新增精选",
+      "representative": "18-netflix",
+      "reason": "使视频从固定节目表和DVD迁移到互联网按需订阅与分布式播放；迪士尼代表IP体验，RCA代表广播。",
+      "path": "cases/18-netflix.md"
+    },
+    {
+      "slug": "19-yc",
+      "name": "Y Combinator",
+      "state": "新增精选",
+      "representative": "19-yc",
+      "reason": "把风险投资变成批次训练、快速实验与融资网络；不等于摩根大通的银行信贷。",
+      "path": "cases/19-yc.md"
+    },
+    {
+      "slug": "20-uber",
+      "name": "Uber",
+      "state": "新增精选",
+      "representative": "20-uber",
+      "reason": "即时出行匹配、供需定价与司机网络把分散的运输能力连接；不同于出租车制造及货运枢纽。",
+      "path": "cases/20-uber.md"
+    },
+    {
+      "slug": "21-paypal",
+      "name": "PayPal",
+      "state": "对照保留",
+      "representative": "137-visa",
+      "reason": "最近的已选教学能力：Visa；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/21-paypal.md"
+    },
+    {
+      "slug": "22-airbnb",
+      "name": "Airbnb",
+      "state": "新增精选",
+      "representative": "22-airbnb",
+      "reason": "通过评论、身份、支付和保障降低陌生人间住宿交易的不确定性；与Uber实时运力匹配及传统酒店自建资产不同。",
+      "path": "cases/22-airbnb.md"
+    },
+    {
+      "slug": "23-ctrip",
+      "name": "携程",
+      "state": "待独立能力复核",
+      "representative": "",
+      "reason": "现有代表不能充分确认涵盖其独特贡献；保留独立档案，需进一步比较原创性、跨产业影响及普及证据，暂不宣称可替代。",
+      "path": "cases/23-ctrip.md"
+    },
+    {
+      "slug": "24-fedex",
+      "name": "联邦快递",
+      "state": "新增精选",
+      "representative": "24-fedex",
+      "reason": "枢纽辐射和班次承诺让小件包裹跨城按时送达；马士基代表跨洋箱货而非时限快递。",
+      "path": "cases/24-fedex.md"
+    },
+    {
+      "slug": "25-jianlibao",
+      "name": "健力宝",
+      "state": "对照保留",
+      "representative": "34-pg",
+      "reason": "最近的已选教学能力：宝洁 Procter & Gamble；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/25-jianlibao.md"
+    },
+    {
+      "slug": "26-porsche",
+      "name": "保时捷",
+      "state": "对照保留",
+      "representative": "59-ford",
+      "reason": "最近的已选教学能力：福特；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/26-porsche.md"
+    },
+    {
+      "slug": "27-southwest",
+      "name": "西南航空",
+      "state": "新增精选",
+      "representative": "27-southwest",
+      "reason": "低成本短途航空通过机队与周转组织降低大众飞行门槛；波音生产飞机而非运营客运网络。",
+      "path": "cases/27-southwest.md"
+    },
+    {
+      "slug": "28-pdd",
+      "name": "拼多多",
+      "state": "对照保留",
+      "representative": "01-amazon",
+      "reason": "最近的已选教学能力：亚马逊／AWS；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/28-pdd.md"
+    },
+    {
+      "slug": "29-lv",
+      "name": "路易威登",
+      "state": "对照保留",
+      "representative": "03-apple",
+      "reason": "最近的已选教学能力：苹果；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/29-lv.md"
+    },
+    {
+      "slug": "30-dior",
+      "name": "迪奥",
+      "state": "对照保留",
+      "representative": "03-apple",
+      "reason": "最近的已选教学能力：苹果；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/30-dior.md"
+    },
+    {
+      "slug": "31-gucci",
+      "name": "古驰",
+      "state": "对照保留",
+      "representative": "03-apple",
+      "reason": "最近的已选教学能力：苹果；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/31-gucci.md"
+    },
+    {
+      "slug": "32-walmart",
+      "name": "沃尔玛",
+      "state": "新增精选",
+      "representative": "32-walmart",
+      "reason": "把配送中心、低价零售及门店规模变成普通家庭的购买力；与亚马逊线上市场互为不同阶段的零售范式。",
+      "path": "cases/32-walmart.md"
+    },
+    {
+      "slug": "33-costco",
+      "name": "好市多",
+      "state": "对照保留",
+      "representative": "32-walmart",
+      "reason": "最近的已选教学能力：沃尔玛 Walmart；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/33-costco.md"
+    },
+    {
+      "slug": "34-pg",
+      "name": "宝洁",
+      "state": "新增精选",
+      "representative": "34-pg",
+      "reason": "把消费者实验、卫生用品研发、品牌和全球分销结合；改变家庭清洁与个人护理，非零售商能力。",
+      "path": "cases/34-pg.md"
+    },
+    {
+      "slug": "35-dsc",
+      "name": "Dollar Shave Club",
+      "state": "对照保留",
+      "representative": "34-pg",
+      "reason": "最近的已选教学能力：宝洁 Procter & Gamble；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/35-dsc.md"
+    },
+    {
+      "slug": "36-atari",
+      "name": "雅达利",
+      "state": "对照保留",
+      "representative": "37-nintendo",
+      "reason": "最近的已选教学能力：任天堂 Nintendo；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/36-atari.md"
+    },
+    {
+      "slug": "37-nintendo",
+      "name": "任天堂",
+      "state": "新增精选",
+      "representative": "37-nintendo",
+      "reason": "通过主机、互动玩法和授权吸引消费者主动参与内容；区别于影视被动观看和腾讯的移动社交游戏发行。",
+      "path": "cases/37-nintendo.md"
+    },
+    {
+      "slug": "38-sony",
+      "name": "索尼",
+      "state": "对照保留",
+      "representative": "37-nintendo",
+      "reason": "最近的已选教学能力：任天堂 Nintendo；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/38-sony.md"
+    },
+    {
+      "slug": "39-berkshire",
+      "name": "伯克希尔·哈撒韦",
+      "state": "新增精选",
+      "representative": "39-berkshire",
+      "reason": "用保险浮存金、留存收益和分散企业的长期资产配置组织资本；AIG代表保险承保本身而不是资本配置模型。",
+      "path": "cases/39-berkshire.md"
+    },
+    {
+      "slug": "40-amex",
+      "name": "美国运通",
+      "state": "对照保留",
+      "representative": "137-visa",
+      "reason": "最近的已选教学能力：Visa；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/40-amex.md"
+    },
+    {
+      "slug": "41-coke",
+      "name": "可口可乐",
+      "state": "对照保留",
+      "representative": "12-mcdonalds",
+      "reason": "最近的已选教学能力：麦当劳 McDonald’s；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/41-coke.md"
+    },
+    {
+      "slug": "42-tesla",
+      "name": "特斯拉",
+      "state": "新增精选",
+      "representative": "42-tesla",
+      "reason": "用电动整车、软件升级与充电网络共同降低电动车使用门槛；宁德时代代表电芯，不代表整车、补能体验。",
+      "path": "cases/42-tesla.md"
+    },
+    {
+      "slug": "43-spacex",
+      "name": "SpaceX",
+      "state": "原深研",
+      "representative": "43-spacex",
+      "reason": "让昂贵火箭的一部分可以回收再用，而不是每次都彻底丢掉。",
+      "path": "cases/43-spacex.md"
+    },
+    {
+      "slug": "44-meituan",
+      "name": "美团",
+      "state": "对照保留",
+      "representative": "01-amazon",
+      "reason": "最近的已选教学能力：亚马逊／AWS；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/44-meituan.md"
+    },
+    {
+      "slug": "45-yidao",
+      "name": "易到用车",
+      "state": "待独立能力复核",
+      "representative": "",
+      "reason": "现有代表不能充分确认涵盖其独特贡献；保留独立档案，需进一步比较原创性、跨产业影响及普及证据，暂不宣称可替代。",
+      "path": "cases/45-yidao.md"
+    },
+    {
+      "slug": "46-shanda",
+      "name": "盛大",
+      "state": "对照保留",
+      "representative": "37-nintendo",
+      "reason": "最近的已选教学能力：任天堂 Nintendo；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/46-shanda.md"
+    },
+    {
+      "slug": "47-taizi",
+      "name": "太子奶",
+      "state": "对照保留",
+      "representative": "12-mcdonalds",
+      "reason": "最近的已选教学能力：麦当劳 McDonald’s；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/47-taizi.md"
+    },
+    {
+      "slug": "48-nvc",
+      "name": "雷士照明",
+      "state": "对照保留",
+      "representative": "58-general-electric",
+      "reason": "最近的已选教学能力：通用电气 GE；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/48-nvc.md"
+    },
+    {
+      "slug": "49-gopro",
+      "name": "GoPro",
+      "state": "对照保留",
+      "representative": "03-apple",
+      "reason": "最近的已选教学能力：苹果；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/49-gopro.md"
+    },
+    {
+      "slug": "50-ua",
+      "name": "Under Armour",
+      "state": "对照保留",
+      "representative": "03-apple",
+      "reason": "最近的已选教学能力：苹果；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/50-ua.md"
+    },
+    {
+      "slug": "51-nvidia",
+      "name": "NVIDIA",
+      "state": "原深研",
+      "representative": "51-nvidia",
+      "reason": "让一个芯片同时做很多类似计算；CUDA 让程序员把这种并行能力用于图形之外的任务。",
+      "path": "cases/51-nvidia.md"
+    },
+    {
+      "slug": "52-openai",
+      "name": "OpenAI",
+      "state": "原深研",
+      "representative": "52-openai",
+      "reason": "把语言模型包装成人人能尝试的聊天工具，通过人类反馈等方法改进使用体验。",
+      "path": "cases/52-openai.md"
+    },
+    {
+      "slug": "53-anthropic",
+      "name": "Anthropic",
+      "state": "对照保留",
+      "representative": "52-openai",
+      "reason": "最近的已选教学能力：OpenAI；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/53-anthropic.md"
+    },
+    {
+      "slug": "54-deepmind",
+      "name": "DeepMind",
+      "state": "对照保留",
+      "representative": "52-openai",
+      "reason": "最近的已选教学能力：OpenAI；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/54-deepmind.md"
+    },
+    {
+      "slug": "55-amd",
+      "name": "AMD",
+      "state": "对照保留",
+      "representative": "95-texas-instruments",
+      "reason": "最近的已选教学能力：德州仪器 TI；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/55-amd.md"
+    },
+    {
+      "slug": "56-standard-oil",
+      "name": "标准石油 Standard Oil",
+      "state": "原深研",
+      "representative": "56-standard-oil",
+      "reason": "用规模炼油、管道、铁路运输和销售渠道，把油从零散货品变成标准商品。",
+      "path": "cases/56-standard-oil.md"
+    },
+    {
+      "slug": "57-bell-system",
+      "name": "贝尔电话体系 Bell System / AT&T",
+      "state": "原深研",
+      "representative": "57-bell-system",
+      "reason": "先让声音走远，再让电信号能被小元件放大、开关；研究实验室推动晶体管、通信与软件。",
+      "path": "cases/57-bell-system.md"
+    },
+    {
+      "slug": "58-general-electric",
+      "name": "通用电气 General Electric",
+      "state": "原深研",
+      "representative": "58-general-electric",
+      "reason": "让发电、供电和电器能成套使用，而不只是卖灯泡。",
+      "path": "cases/58-general-electric.md"
+    },
+    {
+      "slug": "59-ford",
+      "name": "福特汽车 Ford",
+      "state": "原深研",
+      "representative": "59-ford",
+      "reason": "让汽车沿着生产线移动，工人只做一小步，而非每个人造整辆车。",
+      "path": "cases/59-ford.md"
+    },
+    {
+      "slug": "60-boulton-watt",
+      "name": "博尔顿与瓦特 Boulton & Watt",
+      "state": "原深研",
+      "representative": "60-boulton-watt",
+      "reason": "用煤烧水产生蒸汽，把热变成持续的机械动力；不再完全依赖河水和人力。",
+      "path": "cases/60-boulton-watt.md"
+    },
+    {
+      "slug": "61-dupont",
+      "name": "杜邦 DuPont",
+      "state": "新增精选",
+      "representative": "61-dupont",
+      "reason": "长期实验室将分子设计变成尼龙等功能材料；区别于巴斯夫基础化学品的一体化体系。",
+      "path": "cases/61-dupont.md"
+    },
+    {
+      "slug": "62-siemens",
+      "name": "西门子 Siemens",
+      "state": "原深研",
+      "representative": "62-siemens",
+      "reason": "由远距离发送信号走向电网、铁路和工厂控制，让机器按程序协调。",
+      "path": "cases/62-siemens.md"
+    },
+    {
+      "slug": "63-pennsylvania-railroad",
+      "name": "宾夕法尼亚铁路 Pennsylvania Railroad",
+      "state": "新增精选",
+      "representative": "63-pennsylvania-railroad",
+      "reason": "把铁路从孤立线路变成连接城市、工厂与市场的时刻与网络；与马士基的海运标准、福特的公路交通不同。",
+      "path": "cases/63-pennsylvania-railroad.md"
+    },
+    {
+      "slug": "64-us-steel",
+      "name": "卡内基钢铁 / 美国钢铁 U.S. Steel",
+      "state": "原深研",
+      "representative": "64-us-steel",
+      "reason": "将矿石、炼钢和运输连接起来；钢像现代城市的骨架。",
+      "path": "cases/64-us-steel.md"
+    },
+    {
+      "slug": "65-general-motors",
+      "name": "通用汽车 General Motors",
+      "state": "对照保留",
+      "representative": "59-ford",
+      "reason": "最近的已选教学能力：福特；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/65-general-motors.md"
+    },
+    {
+      "slug": "66-ibm",
+      "name": "国际商业机器 IBM",
+      "state": "原深研",
+      "representative": "66-ibm",
+      "reason": "把不同大小的电脑做成能运行相容软件的家族，企业升级机器不必全部重写程序。",
+      "path": "cases/66-ibm.md"
+    },
+    {
+      "slug": "67-toyota",
+      "name": "丰田汽车 Toyota",
+      "state": "新增精选",
+      "representative": "67-toyota",
+      "reason": "精益生产、准时制与持续改善让小批量、多品类也能高效制造；与福特的早期大规模流水线不同。",
+      "path": "cases/67-toyota.md"
+    },
+    {
+      "slug": "68-krupp",
+      "name": "克虏伯 / 蒂森克虏伯",
+      "state": "对照保留",
+      "representative": "64-us-steel",
+      "reason": "最近的已选教学能力：卡内基钢铁／美国钢铁；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/68-krupp.md"
+    },
+    {
+      "slug": "69-westinghouse",
+      "name": "西屋电气（历史与核电后继）",
+      "state": "原深研",
+      "representative": "69-westinghouse",
+      "reason": "以变压器改变电压，让电能更高效地远距离输送并分配。",
+      "path": "cases/69-westinghouse.md"
+    },
+    {
+      "slug": "70-basf",
+      "name": "巴斯夫（BASF）",
+      "state": "原深研",
+      "representative": "70-basf",
+      "reason": "用工业化学把原料变成染料、化肥、聚合物等基础材料；以连续规模化供应服务其他产业。",
+      "path": "cases/70-basf.md"
+    },
+    {
+      "slug": "71-shell",
+      "name": "壳牌（Shell）",
+      "state": "对照保留",
+      "representative": "56-standard-oil",
+      "reason": "最近的已选教学能力：标准石油；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/71-shell.md"
+    },
+    {
+      "slug": "72-kodak",
+      "name": "伊士曼柯达（Kodak）",
+      "state": "新增精选",
+      "representative": "72-kodak",
+      "reason": "把拍照变成人人可用的产品，并揭示胶片复购如何阻碍数字化；不是康宁光纤的通信功能。",
+      "path": "cases/72-kodak.md"
+    },
+    {
+      "slug": "73-boeing",
+      "name": "波音（Boeing）",
+      "state": "原深研",
+      "representative": "73-boeing",
+      "reason": "把航空工程、生产、供应商、航空公司与维修连成一个系统，使远距离飞行更普及。",
+      "path": "cases/73-boeing.md"
+    },
+    {
+      "slug": "74-nestle",
+      "name": "雀巢（Nestlé）",
+      "state": "新增精选",
+      "representative": "74-nestle",
+      "reason": "工业食品保藏、稳定生产和营养供应形成全球食品链；不同于餐饮现场履约。",
+      "path": "cases/74-nestle.md"
+    },
+    {
+      "slug": "75-tata",
+      "name": "塔塔集团（Tata）",
+      "state": "待独立能力复核",
+      "representative": "",
+      "reason": "现有代表不能充分确认涵盖其独特贡献；保留独立档案，需进一步比较原创性、跨产业影响及普及证据，暂不宣称可替代。",
+      "path": "cases/75-tata.md"
+    },
+    {
+      "slug": "76-mitsubishi",
+      "name": "三菱集团（Mitsubishi）",
+      "state": "待独立能力复核",
+      "representative": "",
+      "reason": "现有代表不能充分确认涵盖其独特贡献；保留独立档案，需进一步比较原创性、跨产业影响及普及证据，暂不宣称可替代。",
+      "path": "cases/76-mitsubishi.md"
+    },
+    {
+      "slug": "77-china-merchants",
+      "name": "招商局集团",
+      "state": "对照保留",
+      "representative": "78-jpmorgan",
+      "reason": "最近的已选教学能力：摩根大通；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/77-china-merchants.md"
+    },
+    {
+      "slug": "78-jpmorgan",
+      "name": "摩根大通（J.P. Morgan / Chase）",
+      "state": "原深研",
+      "representative": "78-jpmorgan",
+      "reason": "储蓄、信贷、支付与承销把分散的资金转化为持续商业投资，同时管理信用与流动性风险。",
+      "path": "cases/78-jpmorgan.md"
+    },
+    {
+      "slug": "79-bayer",
+      "name": "拜耳（Bayer）",
+      "state": "对照保留",
+      "representative": "pfizer",
+      "reason": "最近的已选教学能力：辉瑞 Pfizer；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/79-bayer.md"
+    },
+    {
+      "slug": "80-arkwright",
+      "name": "阿克莱特纺纱工厂体系",
+      "state": "原深研",
+      "representative": "80-arkwright",
+      "reason": "让纺纱机、动力和工人集中在一个地方，像把小作坊变成一套可重复的流水系统。",
+      "path": "cases/80-arkwright.md"
+    },
+    {
+      "slug": "81-wedgwood",
+      "name": "韦奇伍德陶瓷（Wedgwood）",
+      "state": "待独立能力复核",
+      "representative": "",
+      "reason": "现有代表不能充分确认涵盖其独特贡献；保留独立档案，需进一步比较原创性、跨产业影响及普及证据，暂不宣称可替代。",
+      "path": "cases/81-wedgwood.md"
+    },
+    {
+      "slug": "82-john-deere",
+      "name": "约翰迪尔（John Deere）",
+      "state": "原深研",
+      "representative": "82-john-deere",
+      "reason": "让硬土更容易翻耕，后来把拖拉机、播种机和收割机结合到农场工作中。",
+      "path": "cases/82-john-deere.md"
+    },
+    {
+      "slug": "83-bp",
+      "name": "英国石油（bp）",
+      "state": "对照保留",
+      "representative": "56-standard-oil",
+      "reason": "最近的已选教学能力：标准石油；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/83-bp.md"
+    },
+    {
+      "slug": "84-maersk",
+      "name": "马士基（A.P. Moller–Maersk）",
+      "state": "原深研",
+      "representative": "84-maersk",
+      "reason": "让货物装在尺寸标准的箱子里，船、港口、卡车能用同一种装卸办法；参与全球集装箱规模化。",
+      "path": "cases/84-maersk.md"
+    },
+    {
+      "slug": "85-rolls-royce",
+      "name": "罗尔斯·罗伊斯（Rolls-Royce工程集团）",
+      "state": "对照保留",
+      "representative": "73-boeing",
+      "reason": "最近的已选教学能力：波音；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/85-rolls-royce.md"
+    },
+    {
+      "slug": "86-airbus",
+      "name": "空中客车（Airbus）",
+      "state": "对照保留",
+      "representative": "73-boeing",
+      "reason": "最近的已选教学能力：波音；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/86-airbus.md"
+    },
+    {
+      "slug": "87-unilever",
+      "name": "联合利华（Unilever）",
+      "state": "对照保留",
+      "representative": "34-pg",
+      "reason": "最近的已选教学能力：宝洁 Procter & Gamble；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/87-unilever.md"
+    },
+    {
+      "slug": "88-3m",
+      "name": "3M（明尼苏达矿业制造公司）",
+      "state": "对照保留",
+      "representative": "61-dupont",
+      "reason": "最近的已选教学能力：杜邦 DuPont；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/88-3m.md"
+    },
+    {
+      "slug": "89-loreal",
+      "name": "欧莱雅（L’Oréal）",
+      "state": "对照保留",
+      "representative": "34-pg",
+      "reason": "最近的已选教学能力：宝洁 Procter & Gamble；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/89-loreal.md"
+    },
+    {
+      "slug": "90-hitachi",
+      "name": "日立制作所（Hitachi）",
+      "state": "对照保留",
+      "representative": "62-siemens",
+      "reason": "最近的已选教学能力：西门子；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/90-hitachi.md"
+    },
+    {
+      "slug": "91-panasonic",
+      "name": "松下控股（Panasonic）",
+      "state": "对照保留",
+      "representative": "94-samsung",
+      "reason": "最近的已选教学能力：三星电子；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/91-panasonic.md"
+    },
+    {
+      "slug": "92-asml",
+      "name": "阿斯麦（ASML）",
+      "state": "原深研",
+      "representative": "92-asml",
+      "reason": "像用极细的笔把电路图印在硅片上。EUV 设备用激光打击微小锡滴产生短波光。",
+      "path": "cases/92-asml.md"
+    },
+    {
+      "slug": "93-tsmc",
+      "name": "台积电（TSMC）",
+      "state": "原深研",
+      "representative": "93-tsmc",
+      "reason": "把“设计芯片”和“造芯片”拆开；创业公司不必先建一座昂贵工厂。",
+      "path": "cases/93-tsmc.md"
+    },
+    {
+      "slug": "94-samsung",
+      "name": "三星电子（Samsung Electronics）",
+      "state": "原深研",
+      "representative": "94-samsung",
+      "reason": "把存储器、显示屏和电子设备的制造能力做到大规模，既供零件也卖终端。",
+      "path": "cases/94-samsung.md"
+    },
+    {
+      "slug": "95-texas-instruments",
+      "name": "德州仪器（Texas Instruments）",
+      "state": "原深研",
+      "representative": "95-texas-instruments",
+      "reason": "不再用一堆导线把零件拼起来，把多个电子元件做进同一块半导体材料。",
+      "path": "cases/95-texas-instruments.md"
+    },
+    {
+      "slug": "96-fairchild",
+      "name": "仙童半导体（Fairchild Semiconductor）",
+      "state": "原深研",
+      "representative": "96-fairchild",
+      "reason": "像用印刷术做电路，通过平面工艺在硅片上制造并连接元件，更适合重复生产。",
+      "path": "cases/96-fairchild.md"
+    },
+    {
+      "slug": "97-hp",
+      "name": "惠普（HP原公司及HP Inc.）",
+      "state": "对照保留",
+      "representative": "03-apple",
+      "reason": "最近的已选教学能力：苹果；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/97-hp.md"
+    },
+    {
+      "slug": "98-xerox",
+      "name": "施乐（Xerox）",
+      "state": "新增精选",
+      "representative": "98-xerox",
+      "reason": "复印按使用付费与PARC办公计算原型改变信息复制和人机界面；苹果代表PC商品化，施乐代表另一阶段及失误。",
+      "path": "cases/98-xerox.md"
+    },
+    {
+      "slug": "99-canon",
+      "name": "佳能（Canon）",
+      "state": "对照保留",
+      "representative": "72-kodak",
+      "reason": "最近的已选教学能力：伊士曼柯达 Kodak；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/99-canon.md"
+    },
+    {
+      "slug": "100-toshiba",
+      "name": "东芝（Toshiba）",
+      "state": "对照保留",
+      "representative": "94-samsung",
+      "reason": "最近的已选教学能力：三星电子；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/100-toshiba.md"
+    },
+    {
+      "slug": "101-bosch",
+      "name": "博世（Robert Bosch）",
+      "state": "待独立能力复核",
+      "representative": "",
+      "reason": "现有代表不能充分确认涵盖其独特贡献；保留独立档案，需进一步比较原创性、跨产业影响及普及证据，暂不宣称可替代。",
+      "path": "cases/101-bosch.md"
+    },
+    {
+      "slug": "102-arm",
+      "name": "Arm（安谋架构授权）",
+      "state": "原深研",
+      "representative": "102-arm",
+      "reason": "不是只卖芯片成品，而是授权芯片的设计规则和核心设计，让多家公司各自制造。",
+      "path": "cases/102-arm.md"
+    },
+    {
+      "slug": "103-qualcomm",
+      "name": "高通（Qualcomm）",
+      "state": "新增精选",
+      "representative": "103-qualcomm",
+      "reason": "移动通信标准、专利许可和手机芯片共同商业化；Arm代表处理器架构授权，不等于通信标准。",
+      "path": "cases/103-qualcomm.md"
+    },
+    {
+      "slug": "104-volkswagen",
+      "name": "大众集团（Volkswagen）",
+      "state": "对照保留",
+      "representative": "59-ford",
+      "reason": "最近的已选教学能力：福特；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/104-volkswagen.md"
+    },
+    {
+      "slug": "105-mercedes-benz",
+      "name": "梅赛德斯-奔驰集团",
+      "state": "对照保留",
+      "representative": "59-ford",
+      "reason": "最近的已选教学能力：福特；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/105-mercedes-benz.md"
+    },
+    {
+      "slug": "106-bmw",
+      "name": "宝马集团（BMW）",
+      "state": "对照保留",
+      "representative": "59-ford",
+      "reason": "最近的已选教学能力：福特；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/106-bmw.md"
+    },
+    {
+      "slug": "107-honda",
+      "name": "本田技研工业（Honda）",
+      "state": "对照保留",
+      "representative": "59-ford",
+      "reason": "最近的已选教学能力：福特；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/107-honda.md"
+    },
+    {
+      "slug": "108-hyundai",
+      "name": "现代汽车（Hyundai Motor）",
+      "state": "对照保留",
+      "representative": "59-ford",
+      "reason": "最近的已选教学能力：福特；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/108-hyundai.md"
+    },
+    {
+      "slug": "109-lg-electronics",
+      "name": "LG电子（LG Electronics）",
+      "state": "对照保留",
+      "representative": "03-apple",
+      "reason": "最近的已选教学能力：苹果；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/109-lg-electronics.md"
+    },
+    {
+      "slug": "110-nokia",
+      "name": "诺基亚（Nokia）",
+      "state": "对照保留",
+      "representative": "115-cisco",
+      "reason": "最近的已选教学能力：思科；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/110-nokia.md"
+    },
+    {
+      "slug": "111-ericsson",
+      "name": "爱立信（Ericsson）",
+      "state": "对照保留",
+      "representative": "115-cisco",
+      "reason": "最近的已选教学能力：思科；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/111-ericsson.md"
+    },
+    {
+      "slug": "112-motorola",
+      "name": "摩托罗拉历史谱系（Motorola Solutions）",
+      "state": "对照保留",
+      "representative": "115-cisco",
+      "reason": "最近的已选教学能力：思科；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/112-motorola.md"
+    },
+    {
+      "slug": "113-huawei",
+      "name": "华为（Huawei）",
+      "state": "原深研",
+      "representative": "113-huawei",
+      "reason": "以交换机、无线基站、光网络和终端方案解决“把信号送到人身边”的问题。",
+      "path": "cases/113-huawei.md"
+    },
+    {
+      "slug": "114-lenovo",
+      "name": "联想集团（Lenovo）",
+      "state": "对照保留",
+      "representative": "03-apple",
+      "reason": "最近的已选教学能力：苹果；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/114-lenovo.md"
+    },
+    {
+      "slug": "115-cisco",
+      "name": "思科（Cisco）",
+      "state": "原深研",
+      "representative": "115-cisco",
+      "reason": "互联网像大量道路组成的城市；路由器负责把数据包送向下一段正确道路。",
+      "path": "cases/115-cisco.md"
+    },
+    {
+      "slug": "116-oracle",
+      "name": "甲骨文（Oracle）",
+      "state": "新增精选",
+      "representative": "116-oracle",
+      "reason": "让关系数据库和事务处理成为独立商业平台；不同于IBM整套计算硬件与服务。",
+      "path": "cases/116-oracle.md"
+    },
+    {
+      "slug": "117-sap",
+      "name": "思爱普（SAP）",
+      "state": "新增精选",
+      "representative": "117-sap",
+      "reason": "把订单、库存、会计和生产串成企业共同账本；数据库存放信息，ERP规定组织怎么运作。",
+      "path": "cases/117-sap.md"
+    },
+    {
+      "slug": "118-adobe",
+      "name": "奥多比（Adobe）",
+      "state": "新增精选",
+      "representative": "118-adobe",
+      "reason": "使文档跨设备显示、数字设计与出版工作流标准化；操作系统不提供同一创意生产能力。",
+      "path": "cases/118-adobe.md"
+    },
+    {
+      "slug": "119-salesforce",
+      "name": "赛富时（Salesforce）",
+      "state": "对照保留",
+      "representative": "117-sap",
+      "reason": "最近的已选教学能力：思爱普 SAP；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/119-salesforce.md"
+    },
+    {
+      "slug": "120-servicenow",
+      "name": "ServiceNow",
+      "state": "对照保留",
+      "representative": "117-sap",
+      "reason": "最近的已选教学能力：思爱普 SAP；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/120-servicenow.md"
+    },
+    {
+      "slug": "121-palantir",
+      "name": "帕兰泰尔（Palantir）",
+      "state": "对照保留",
+      "representative": "116-oracle",
+      "reason": "最近的已选教学能力：甲骨文 Oracle；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/121-palantir.md"
+    },
+    {
+      "slug": "122-dell",
+      "name": "戴尔科技（Dell Technologies）",
+      "state": "对照保留",
+      "representative": "03-apple",
+      "reason": "最近的已选教学能力：苹果；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/122-dell.md"
+    },
+    {
+      "slug": "123-haier",
+      "name": "海尔智家（Haier Smart Home）",
+      "state": "对照保留",
+      "representative": "carrier",
+      "reason": "最近的已选教学能力：开利 Carrier；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/123-haier.md"
+    },
+    {
+      "slug": "124-gree",
+      "name": "格力电器",
+      "state": "对照保留",
+      "representative": "carrier",
+      "reason": "最近的已选教学能力：开利 Carrier；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/124-gree.md"
+    },
+    {
+      "slug": "125-byd",
+      "name": "比亚迪（BYD）",
+      "state": "对照保留",
+      "representative": "42-tesla",
+      "reason": "最近的已选教学能力：特斯拉 Tesla；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/125-byd.md"
+    },
+    {
+      "slug": "126-catl",
+      "name": "宁德时代（CATL）",
+      "state": "原深研",
+      "representative": "126-catl",
+      "reason": "将锂电池从小型电子设备延伸至电动车和电网储能，用电池包和电池管理系统控制风险。",
+      "path": "cases/126-catl.md"
+    },
+    {
+      "slug": "127-smic",
+      "name": "中芯国际（SMIC）",
+      "state": "对照保留",
+      "representative": "93-tsmc",
+      "reason": "最近的已选教学能力：台积电 TSMC；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/127-smic.md"
+    },
+    {
+      "slug": "128-bytedance",
+      "name": "字节跳动（ByteDance）",
+      "state": "新增精选",
+      "representative": "128-bytedance",
+      "reason": "以兴趣算法和创作工具让内容分发不依赖已有好友或主动搜索；不是Meta社交图谱或雅虎门户。",
+      "path": "cases/128-bytedance.md"
+    },
+    {
+      "slug": "129-didi",
+      "name": "滴滴出行（DiDi）",
+      "state": "待独立能力复核",
+      "representative": "",
+      "reason": "现有代表不能充分确认涵盖其独特贡献；保留独立档案，需进一步比较原创性、跨产业影响及普及证据，暂不宣称可替代。",
+      "path": "cases/129-didi.md"
+    },
+    {
+      "slug": "130-zoom",
+      "name": "Zoom Communications",
+      "state": "对照保留",
+      "representative": "04-facebook",
+      "reason": "最近的已选教学能力：Meta（Facebook）；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/130-zoom.md"
+    },
+    {
+      "slug": "131-stripe",
+      "name": "Stripe",
+      "state": "新增精选",
+      "representative": "131-stripe",
+      "reason": "为开发者封装收款API、订阅账单、平台分账与风控；Visa是卡网络，Stripe帮助商户接入不同支付方式。",
+      "path": "cases/131-stripe.md"
+    },
+    {
+      "slug": "132-shopify",
+      "name": "Shopify",
+      "state": "对照保留",
+      "representative": "01-amazon",
+      "reason": "最近的已选教学能力：亚马逊／AWS；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/132-shopify.md"
+    },
+    {
+      "slug": "133-mercado-libre",
+      "name": "Mercado Libre（美客多）",
+      "state": "对照保留",
+      "representative": "01-amazon",
+      "reason": "最近的已选教学能力：亚马逊／AWS；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/133-mercado-libre.md"
+    },
+    {
+      "slug": "134-spotify",
+      "name": "Spotify",
+      "state": "对照保留",
+      "representative": "18-netflix",
+      "reason": "最近的已选教学能力：奈飞 Netflix；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/134-spotify.md"
+    },
+    {
+      "slug": "135-zte",
+      "name": "中兴通讯",
+      "state": "对照保留",
+      "representative": "115-cisco",
+      "reason": "最近的已选教学能力：思科；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/135-zte.md"
+    },
+    {
+      "slug": "136-delta-electronics",
+      "name": "台达电子",
+      "state": "对照保留",
+      "representative": "62-siemens",
+      "reason": "最近的已选教学能力：西门子；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/136-delta-electronics.md"
+    },
+    {
+      "slug": "137-visa",
+      "name": "Visa",
+      "state": "原深研",
+      "representative": "137-visa",
+      "reason": "像跨银行的通行证，统一商户、银行与持卡人之间的交易传递规则。",
+      "path": "cases/137-visa.md"
+    },
+    {
+      "slug": "138-mastercard",
+      "name": "Mastercard",
+      "state": "对照保留",
+      "representative": "137-visa",
+      "reason": "最近的已选教学能力：Visa；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/138-mastercard.md"
+    },
+    {
+      "slug": "139-adyen",
+      "name": "Adyen",
+      "state": "对照保留",
+      "representative": "137-visa",
+      "reason": "最近的已选教学能力：Visa；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/139-adyen.md"
+    },
+    {
+      "slug": "140-rothschild",
+      "name": "罗斯柴尔德（Rothschild & Co）",
+      "state": "对照保留",
+      "representative": "39-berkshire",
+      "reason": "最近的已选教学能力：伯克希尔·哈撒韦 Berkshire Hathaway；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/140-rothschild.md"
+    },
+    {
+      "slug": "141-jardine-matheson",
+      "name": "怡和洋行（Jardine Matheson）",
+      "state": "对照保留",
+      "representative": "39-berkshire",
+      "reason": "最近的已选教学能力：伯克希尔·哈撒韦 Berkshire Hathaway；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/141-jardine-matheson.md"
+    },
+    {
+      "slug": "142-mitsui",
+      "name": "三井物产（Mitsui & Co.）",
+      "state": "对照保留",
+      "representative": "39-berkshire",
+      "reason": "最近的已选教学能力：伯克希尔·哈撒韦 Berkshire Hathaway；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/142-mitsui.md"
+    },
+    {
+      "slug": "143-sumitomo-corporation",
+      "name": "住友商事（Sumitomo Corporation）",
+      "state": "对照保留",
+      "representative": "39-berkshire",
+      "reason": "最近的已选教学能力：伯克希尔·哈撒韦 Berkshire Hathaway；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/143-sumitomo-corporation.md"
+    },
+    {
+      "slug": "144-sears",
+      "name": "西尔斯（Sears, Roebuck & Co.）",
+      "state": "对照保留",
+      "representative": "32-walmart",
+      "reason": "最近的已选教学能力：沃尔玛 Walmart；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/144-sears.md"
+    },
+    {
+      "slug": "145-woolworth",
+      "name": "F. W. Woolworth（伍尔沃斯）",
+      "state": "对照保留",
+      "representative": "32-walmart",
+      "reason": "最近的已选教学能力：沃尔玛 Walmart；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/145-woolworth.md"
+    },
+    {
+      "slug": "146-dhl",
+      "name": "DHL Group（敦豪）",
+      "state": "对照保留",
+      "representative": "24-fedex",
+      "reason": "最近的已选教学能力：联邦快递 FedEx；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/146-dhl.md"
+    },
+    {
+      "slug": "147-ups",
+      "name": "UPS（联合包裹）",
+      "state": "对照保留",
+      "representative": "24-fedex",
+      "reason": "最近的已选教学能力：联邦快递 FedEx；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/147-ups.md"
+    },
+    {
+      "slug": "148-fedex",
+      "name": "FedEx（联邦快递）",
+      "state": "重复档案",
+      "representative": "24-fedex",
+      "reason": "同为FedEx；两份案例保留，研究对象仅计一次。",
+      "path": "cases/148-fedex.md"
+    },
+    {
+      "slug": "149-china-resources",
+      "name": "华润集团（China Resources）",
+      "state": "对照保留",
+      "representative": "32-walmart",
+      "reason": "最近的已选教学能力：沃尔玛 Walmart；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/149-china-resources.md"
+    },
+    {
+      "slug": "150-cnpc",
+      "name": "中国石油集团与中国石油股份（CNPC / PetroChina）",
+      "state": "对照保留",
+      "representative": "56-standard-oil",
+      "reason": "最近的已选教学能力：标准石油；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/150-cnpc.md"
+    },
+    {
+      "slug": "151-faw",
+      "name": "中国一汽（FAW）",
+      "state": "对照保留",
+      "representative": "59-ford",
+      "reason": "最近的已选教学能力：福特；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/151-faw.md"
+    },
+    {
+      "slug": "152-cockerill",
+      "name": "科克里尔（John Cockerill）",
+      "state": "对照保留",
+      "representative": "64-us-steel",
+      "reason": "最近的已选教学能力：卡内基钢铁／美国钢铁；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/152-cockerill.md"
+    },
+    {
+      "slug": "153-vickers",
+      "name": "维克斯（Vickers）",
+      "state": "对照保留",
+      "representative": "73-boeing",
+      "reason": "最近的已选教学能力：波音；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/153-vickers.md"
+    },
+    {
+      "slug": "154-nippon-steel",
+      "name": "日本制铁（Nippon Steel）",
+      "state": "对照保留",
+      "representative": "64-us-steel",
+      "reason": "最近的已选教学能力：卡内基钢铁／美国钢铁；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/154-nippon-steel.md"
+    },
+    {
+      "slug": "155-posco",
+      "name": "浦项制铁（POSCO）",
+      "state": "对照保留",
+      "representative": "64-us-steel",
+      "reason": "最近的已选教学能力：卡内基钢铁／美国钢铁；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/155-posco.md"
+    },
+    {
+      "slug": "156-nucor",
+      "name": "纽柯钢铁（Nucor）",
+      "state": "对照保留",
+      "representative": "64-us-steel",
+      "reason": "最近的已选教学能力：卡内基钢铁／美国钢铁；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/156-nucor.md"
+    },
+    {
+      "slug": "157-bo-railroad",
+      "name": "巴尔的摩与俄亥俄铁路（B&O）",
+      "state": "对照保留",
+      "representative": "63-pennsylvania-railroad",
+      "reason": "最近的已选教学能力：宾夕法尼亚铁路 Pennsylvania Railroad；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/157-bo-railroad.md"
+    },
+    {
+      "slug": "158-po-shipping",
+      "name": "半岛东方航运（P&O）",
+      "state": "对照保留",
+      "representative": "84-maersk",
+      "reason": "最近的已选教学能力：马士基；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/158-po-shipping.md"
+    },
+    {
+      "slug": "159-cunard",
+      "name": "冠达邮轮（Cunard）",
+      "state": "对照保留",
+      "representative": "84-maersk",
+      "reason": "最近的已选教学能力：马士基；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/159-cunard.md"
+    },
+    {
+      "slug": "160-chrysler",
+      "name": "克莱斯勒（Chrysler）",
+      "state": "对照保留",
+      "representative": "59-ford",
+      "reason": "最近的已选教学能力：福特；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/160-chrysler.md"
+    },
+    {
+      "slug": "161-rca",
+      "name": "美国无线电公司（RCA）",
+      "state": "新增精选",
+      "representative": "161-rca",
+      "reason": "将收音机、广播网络、电视终端与内容广告结合；门户网站之前的大众电子媒体已形成双边商业模式。",
+      "path": "cases/161-rca.md"
+    },
+    {
+      "slug": "162-ncr",
+      "name": "国民收银机公司（NCR）",
+      "state": "新增精选",
+      "representative": "162-ncr",
+      "reason": "用收银机与ATM把零售收款、自动记账和金融自助变为可规模部署的实体设备；Visa网络不提供这些物理终端。",
+      "path": "cases/162-ncr.md"
+    },
+    {
+      "slug": "163-dasheng",
+      "name": "大生纱厂与江苏大生集团",
+      "state": "待独立能力复核",
+      "representative": "",
+      "reason": "现有代表不能充分确认涵盖其独特贡献；保留独立档案，需进一步比较原创性、跨产业影响及普及证据，暂不宣称可替代。",
+      "path": "cases/163-dasheng.md"
+    },
+    {
+      "slug": "164-schneider-electric",
+      "name": "施耐德电气（Schneider Electric）",
+      "state": "对照保留",
+      "representative": "62-siemens",
+      "reason": "最近的已选教学能力：西门子；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/164-schneider-electric.md"
+    },
+    {
+      "slug": "165-gkn",
+      "name": "GKN（Guest, Keen and Nettlefolds）",
+      "state": "待独立能力复核",
+      "representative": "",
+      "reason": "现有代表不能充分确认涵盖其独特贡献；保留独立档案，需进一步比较原创性、跨产业影响及普及证据，暂不宣称可替代。",
+      "path": "cases/165-gkn.md"
+    },
+    {
+      "slug": "166-united-technologies",
+      "name": "联合技术公司（UTC／RTX谱系）",
+      "state": "对照保留",
+      "representative": "62-siemens",
+      "reason": "最近的已选教学能力：西门子；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/166-united-technologies.md"
+    },
+    {
+      "slug": "167-itt",
+      "name": "ITT（International Telephone & Telegraph）",
+      "state": "对照保留",
+      "representative": "115-cisco",
+      "reason": "最近的已选教学能力：思科；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/167-itt.md"
+    },
+    {
+      "slug": "168-hd-hyundai-heavy-industries",
+      "name": "现代重工（HD Hyundai Heavy Industries）",
+      "state": "新增精选",
+      "representative": "168-hd-hyundai-heavy-industries",
+      "reason": "大型船舶批量建造、总装分段和船舶动力让世界航运有物理运力；马士基运营船队但不代表船舶制造。",
+      "path": "cases/168-hd-hyundai-heavy-industries.md"
+    },
+    {
+      "slug": "169-fujitsu",
+      "name": "富士通（Fujitsu）",
+      "state": "对照保留",
+      "representative": "94-samsung",
+      "reason": "最近的已选教学能力：三星电子；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/169-fujitsu.md"
+    },
+    {
+      "slug": "170-sanyo",
+      "name": "三洋电机（SANYO）",
+      "state": "对照保留",
+      "representative": "126-catl",
+      "reason": "最近的已选教学能力：宁德时代；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/170-sanyo.md"
+    },
+    {
+      "slug": "171-swire",
+      "name": "太古集团（Swire）",
+      "state": "对照保留",
+      "representative": "39-berkshire",
+      "reason": "最近的已选教学能力：伯克希尔·哈撒韦 Berkshire Hathaway；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/171-swire.md"
+    },
+    {
+      "slug": "172-kaiping-mining",
+      "name": "开平矿务局与开滦谱系",
+      "state": "对照保留",
+      "representative": "56-standard-oil",
+      "reason": "最近的已选教学能力：标准石油；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/172-kaiping-mining.md"
+    },
+    {
+      "slug": "173-hanyeping",
+      "name": "汉冶萍煤铁公司",
+      "state": "对照保留",
+      "representative": "64-us-steel",
+      "reason": "最近的已选教学能力：卡内基钢铁／美国钢铁；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/173-hanyeping.md"
+    },
+    {
+      "slug": "174-baosteel",
+      "name": "宝钢（宝钢股份／中国宝武谱系）",
+      "state": "对照保留",
+      "representative": "64-us-steel",
+      "reason": "最近的已选教学能力：卡内基钢铁／美国钢铁；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/174-baosteel.md"
+    },
+    {
+      "slug": "175-midea",
+      "name": "美的集团（Midea）",
+      "state": "对照保留",
+      "representative": "carrier",
+      "reason": "最近的已选教学能力：开利 Carrier；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/175-midea.md"
+    },
+    {
+      "slug": "176-alcoa",
+      "name": "美国铝业（Alcoa）",
+      "state": "新增精选",
+      "representative": "176-alcoa",
+      "reason": "电解铝规模化带来轻量化材料，航空、包装、电网有不同于钢铁的性能和能耗约束。",
+      "path": "cases/176-alcoa.md"
+    },
+    {
+      "slug": "177-dow",
+      "name": "陶氏化学（Dow）",
+      "state": "对照保留",
+      "representative": "70-basf",
+      "reason": "最近的已选教学能力：巴斯夫；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/177-dow.md"
+    },
+    {
+      "slug": "178-ici",
+      "name": "帝国化学工业（ICI）",
+      "state": "对照保留",
+      "representative": "70-basf",
+      "reason": "最近的已选教学能力：巴斯夫；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/178-ici.md"
+    },
+    {
+      "slug": "179-firestone",
+      "name": "凡士通（Firestone）",
+      "state": "对照保留",
+      "representative": "61-dupont",
+      "reason": "最近的已选教学能力：杜邦 DuPont；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/179-firestone.md"
+    },
+    {
+      "slug": "180-goodrich",
+      "name": "古德里奇（B.F. Goodrich／百路驰）",
+      "state": "对照保留",
+      "representative": "61-dupont",
+      "reason": "最近的已选教学能力：杜邦 DuPont；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/180-goodrich.md"
+    },
+    {
+      "slug": "181-bridgestone",
+      "name": "普利司通（Bridgestone）",
+      "state": "对照保留",
+      "representative": "61-dupont",
+      "reason": "最近的已选教学能力：杜邦 DuPont；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/181-bridgestone.md"
+    },
+    {
+      "slug": "182-hanwha",
+      "name": "韩华集团（Hanwha）",
+      "state": "对照保留",
+      "representative": "62-siemens",
+      "reason": "最近的已选教学能力：西门子；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/182-hanwha.md"
+    },
+    {
+      "slug": "183-sk-group",
+      "name": "SK集团",
+      "state": "对照保留",
+      "representative": "62-siemens",
+      "reason": "最近的已选教学能力：西门子；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/183-sk-group.md"
+    },
+    {
+      "slug": "184-hyundai-mobis",
+      "name": "现代摩比斯（Hyundai Mobis）",
+      "state": "对照保留",
+      "representative": "67-toyota",
+      "reason": "最近的已选教学能力：丰田 Toyota；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/184-hyundai-mobis.md"
+    },
+    {
+      "slug": "185-aig",
+      "name": "美国国际集团（AIG）",
+      "state": "新增精选",
+      "representative": "185-aig",
+      "reason": "让企业将难以自行承担的风险转移给承保、再保险与理赔网络；银行资金中介不能代替保险。",
+      "path": "cases/185-aig.md"
+    },
+    {
+      "slug": "186-sany",
+      "name": "三一重工（SANY）",
+      "state": "对照保留",
+      "representative": "188-caterpillar",
+      "reason": "最近的已选教学能力：卡特彼勒 Caterpillar；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/186-sany.md"
+    },
+    {
+      "slug": "187-michelin",
+      "name": "米其林（Michelin）",
+      "state": "对照保留",
+      "representative": "61-dupont",
+      "reason": "最近的已选教学能力：杜邦 DuPont；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/187-michelin.md"
+    },
+    {
+      "slug": "188-caterpillar",
+      "name": "卡特彼勒（Caterpillar）",
+      "state": "新增精选",
+      "representative": "188-caterpillar",
+      "reason": "用工程机械、经销商和配件保障大型工程的可用时间；约翰迪尔代表农业，而道路矿山建设并非农机。",
+      "path": "cases/188-caterpillar.md"
+    },
+    {
+      "slug": "189-komatsu",
+      "name": "小松制作所（Komatsu）",
+      "state": "对照保留",
+      "representative": "188-caterpillar",
+      "reason": "最近的已选教学能力：卡特彼勒 Caterpillar；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/189-komatsu.md"
+    },
+    {
+      "slug": "190-xcmg",
+      "name": "徐工机械（XCMG）",
+      "state": "对照保留",
+      "representative": "188-caterpillar",
+      "reason": "最近的已选教学能力：卡特彼勒 Caterpillar；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/190-xcmg.md"
+    },
+    {
+      "slug": "191-international-harvester",
+      "name": "国际收割机公司（International Harvester）",
+      "state": "对照保留",
+      "representative": "82-john-deere",
+      "reason": "最近的已选教学能力：约翰迪尔；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/191-international-harvester.md"
+    },
+    {
+      "slug": "192-denso",
+      "name": "电装（DENSO）",
+      "state": "对照保留",
+      "representative": "67-toyota",
+      "reason": "最近的已选教学能力：丰田 Toyota；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/192-denso.md"
+    },
+    {
+      "slug": "193-borgwarner",
+      "name": "博格华纳（BorgWarner）",
+      "state": "对照保留",
+      "representative": "67-toyota",
+      "reason": "最近的已选教学能力：丰田 Toyota；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/193-borgwarner.md"
+    },
+    {
+      "slug": "194-amc",
+      "name": "美国汽车公司（American Motors / AMC）",
+      "state": "对照保留",
+      "representative": "59-ford",
+      "reason": "最近的已选教学能力：福特；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/194-amc.md"
+    },
+    {
+      "slug": "195-hughes",
+      "name": "休斯飞机公司（Hughes Aircraft）",
+      "state": "原深研",
+      "representative": "195-hughes",
+      "reason": "研究员梅曼用红宝石做出可工作的激光，让光可以非常集中、有规律地发出。",
+      "path": "cases/195-hughes.md"
+    },
+    {
+      "slug": "196-lg-chem",
+      "name": "LG化学（LG Chem）",
+      "state": "对照保留",
+      "representative": "126-catl",
+      "reason": "最近的已选教学能力：宁德时代；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/196-lg-chem.md"
+    },
+    {
+      "slug": "197-lotte",
+      "name": "乐天集团（LOTTE，非Rakuten）",
+      "state": "对照保留",
+      "representative": "32-walmart",
+      "reason": "最近的已选教学能力：沃尔玛 Walmart；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/197-lotte.md"
+    },
+    {
+      "slug": "198-tcl",
+      "name": "TCL产业与TCL科技",
+      "state": "对照保留",
+      "representative": "03-apple",
+      "reason": "最近的已选教学能力：苹果；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/198-tcl.md"
+    },
+    {
+      "slug": "199-burmah-oil",
+      "name": "缅甸石油公司（Burmah Oil / Burmah Castrol，历史）",
+      "state": "对照保留",
+      "representative": "56-standard-oil",
+      "reason": "最近的已选教学能力：标准石油；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/199-burmah-oil.md"
+    },
+    {
+      "slug": "200-kubota",
+      "name": "久保田（Kubota）",
+      "state": "对照保留",
+      "representative": "82-john-deere",
+      "reason": "最近的已选教学能力：约翰迪尔；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/200-kubota.md"
+    },
+    {
+      "slug": "201-fanuc",
+      "name": "发那科（FANUC）",
+      "state": "新增精选",
+      "representative": "201-fanuc",
+      "reason": "将机床动作编程并让机器人重复精密工作；与西门子总体工业控制互补。",
+      "path": "cases/201-fanuc.md"
+    },
+    {
+      "slug": "202-yaskawa",
+      "name": "安川电机（Yaskawa）",
+      "state": "对照保留",
+      "representative": "201-fanuc",
+      "reason": "最近的已选教学能力：发那科 FANUC；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/202-yaskawa.md"
+    },
+    {
+      "slug": "203-daikin",
+      "name": "大金工业（Daikin）",
+      "state": "对照保留",
+      "representative": "carrier",
+      "reason": "最近的已选教学能力：开利 Carrier；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/203-daikin.md"
+    },
+    {
+      "slug": "204-kawasaki-heavy",
+      "name": "川崎重工业（Kawasaki Heavy Industries）",
+      "state": "对照保留",
+      "representative": "73-boeing",
+      "reason": "最近的已选教学能力：波音；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/204-kawasaki-heavy.md"
+    },
+    {
+      "slug": "205-magna",
+      "name": "麦格纳国际（Magna International）",
+      "state": "对照保留",
+      "representative": "67-toyota",
+      "reason": "最近的已选教学能力：丰田 Toyota；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/205-magna.md"
+    },
+    {
+      "slug": "206-cnh",
+      "name": "凯斯纽荷兰工业（CNH Industrial）",
+      "state": "对照保留",
+      "representative": "82-john-deere",
+      "reason": "最近的已选教学能力：约翰迪尔；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/206-cnh.md"
+    },
+    {
+      "slug": "207-keyence",
+      "name": "基恩士（KEYENCE）",
+      "state": "新增精选",
+      "representative": "207-keyence",
+      "reason": "传感、机器视觉及测量让工厂能看见缺陷并实时检测，而非只按程序执行动作的机器人。",
+      "path": "cases/207-keyence.md"
+    },
+    {
+      "slug": "208-omron",
+      "name": "欧姆龙（OMRON）",
+      "state": "对照保留",
+      "representative": "62-siemens",
+      "reason": "最近的已选教学能力：西门子；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/208-omron.md"
+    },
+    {
+      "slug": "209-smc",
+      "name": "SMC株式会社（SMC）",
+      "state": "新增精选",
+      "representative": "209-smc",
+      "reason": "气动缸、阀、调压与模块化执行元件用压缩空气完成反复运动；与高力液压和电伺服有不同应用和物理约束。",
+      "path": "cases/209-smc.md"
+    },
+    {
+      "slug": "210-parker-hannifin",
+      "name": "派克汉尼汾（Parker Hannifin）",
+      "state": "新增精选",
+      "representative": "210-parker-hannifin",
+      "reason": "流体动力与运动控制普及到工程设备、工厂及航空，使液压动力、密封和输送成为模块化工业基础。",
+      "path": "cases/210-parker-hannifin.md"
+    },
+    {
+      "slug": "211-rockwell-automation",
+      "name": "罗克韦尔自动化（Rockwell Automation）",
+      "state": "对照保留",
+      "representative": "62-siemens",
+      "reason": "最近的已选教学能力：西门子；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/211-rockwell-automation.md"
+    },
+    {
+      "slug": "212-liebherr",
+      "name": "利勃海尔（Liebherr）",
+      "state": "对照保留",
+      "representative": "188-caterpillar",
+      "reason": "最近的已选教学能力：卡特彼勒 Caterpillar；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/212-liebherr.md"
+    },
+    {
+      "slug": "213-jcb",
+      "name": "杰西博（JCB Excavators）",
+      "state": "对照保留",
+      "representative": "188-caterpillar",
+      "reason": "最近的已选教学能力：卡特彼勒 Caterpillar；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/213-jcb.md"
+    },
+    {
+      "slug": "214-kuka",
+      "name": "库卡（KUKA）",
+      "state": "对照保留",
+      "representative": "201-fanuc",
+      "reason": "最近的已选教学能力：发那科 FANUC；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/214-kuka.md"
+    },
+    {
+      "slug": "215-festo",
+      "name": "费斯托（Festo）",
+      "state": "待独立能力复核",
+      "representative": "",
+      "reason": "现有代表不能充分确认涵盖其独特贡献；保留独立档案，需进一步比较原创性、跨产业影响及普及证据，暂不宣称可替代。",
+      "path": "cases/215-festo.md"
+    },
+    {
+      "slug": "216-danfoss",
+      "name": "丹佛斯（Danfoss）",
+      "state": "对照保留",
+      "representative": "carrier",
+      "reason": "最近的已选教学能力：开利 Carrier；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/216-danfoss.md"
+    },
+    {
+      "slug": "217-allis-chalmers",
+      "name": "阿利斯-查默斯（Allis-Chalmers，历史）",
+      "state": "对照保留",
+      "representative": "82-john-deere",
+      "reason": "最近的已选教学能力：约翰迪尔；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/217-allis-chalmers.md"
+    },
+    {
+      "slug": "218-bucyrus",
+      "name": "比塞洛斯（Bucyrus International，历史）",
+      "state": "对照保留",
+      "representative": "188-caterpillar",
+      "reason": "最近的已选教学能力：卡特彼勒 Caterpillar；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/218-bucyrus.md"
+    },
+    {
+      "slug": "219-terex",
+      "name": "特雷克斯（Terex）",
+      "state": "对照保留",
+      "representative": "188-caterpillar",
+      "reason": "最近的已选教学能力：卡特彼勒 Caterpillar；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/219-terex.md"
+    },
+    {
+      "slug": "220-manitowoc",
+      "name": "马尼托瓦克（Manitowoc）",
+      "state": "待独立能力复核",
+      "representative": "",
+      "reason": "现有代表不能充分确认涵盖其独特贡献；保留独立档案，需进一步比较原创性、跨产业影响及普及证据，暂不宣称可替代。",
+      "path": "cases/220-manitowoc.md"
+    },
+    {
+      "slug": "221-atlas-copco",
+      "name": "阿特拉斯·科普柯（Atlas Copco）",
+      "state": "新增精选",
+      "representative": "221-atlas-copco",
+      "reason": "压缩空气和真空使自动化、半导体工艺与工业生产稳定可用，属于跨行业公用工程能力。",
+      "path": "cases/221-atlas-copco.md"
+    },
+    {
+      "slug": "222-skf",
+      "name": "斯凯孚（SKF）",
+      "state": "新增精选",
+      "representative": "222-skf",
+      "reason": "滚动轴承降低旋转部件摩擦、磨损、维修成本；电机和整机不能充分解释这一通用机械基础件。",
+      "path": "cases/222-skf.md"
+    },
+    {
+      "slug": "223-ingersoll-rand",
+      "name": "英格索兰（Ingersoll Rand Inc.）",
+      "state": "待独立能力复核",
+      "representative": "",
+      "reason": "现有代表不能充分确认涵盖其独特贡献；保留独立档案，需进一步比较原创性、跨产业影响及普及证据，暂不宣称可替代。",
+      "path": "cases/223-ingersoll-rand.md"
+    },
+    {
+      "slug": "224-otis",
+      "name": "奥的斯（Otis）",
+      "state": "新增精选",
+      "representative": "224-otis",
+      "reason": "电梯安全和维保使摩天楼与垂直城市可行；不是通用电气的发电设备或西门子的工业控制。",
+      "path": "cases/224-otis.md"
+    },
+    {
+      "slug": "225-kone",
+      "name": "通力（KONE）",
+      "state": "对照保留",
+      "representative": "224-otis",
+      "reason": "最近的已选教学能力：奥的斯 Otis；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/225-kone.md"
+    },
+    {
+      "slug": "226-schindler",
+      "name": "迅达（Schindler）",
+      "state": "对照保留",
+      "representative": "224-otis",
+      "reason": "最近的已选教学能力：奥的斯 Otis；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/226-schindler.md"
+    },
+    {
+      "slug": "227-hitachi-construction",
+      "name": "日立建机（Hitachi Construction Machinery）",
+      "state": "对照保留",
+      "representative": "188-caterpillar",
+      "reason": "最近的已选教学能力：卡特彼勒 Caterpillar；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/227-hitachi-construction.md"
+    },
+    {
+      "slug": "228-eaton",
+      "name": "伊顿（Eaton）",
+      "state": "对照保留",
+      "representative": "62-siemens",
+      "reason": "最近的已选教学能力：西门子；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/228-eaton.md"
+    },
+    {
+      "slug": "229-emerson",
+      "name": "艾默生（Emerson Electric）",
+      "state": "对照保留",
+      "representative": "62-siemens",
+      "reason": "最近的已选教学能力：西门子；适合并读差异，不意味着该企业的特殊历史、产品或法律主体被替代。",
+      "path": "cases/229-emerson.md"
+    },
+    {
+      "slug": "230-sandvik",
+      "name": "山特维克（Sandvik）",
+      "state": "待独立能力复核",
+      "representative": "",
+      "reason": "现有代表不能充分确认涵盖其独特贡献；保留独立档案，需进一步比较原创性、跨产业影响及普及证据，暂不宣称可替代。",
+      "path": "cases/230-sandvik.md"
+    },
+    {
+      "slug": "231-alfa-laval",
+      "name": "阿法拉伐（Alfa Laval）",
+      "state": "新增精选",
+      "representative": "231-alfa-laval",
+      "reason": "离心分离与换热把牛奶、油、水等流体的分离和能量回收变为工业过程；区别于生产基础化工材料。",
+      "path": "cases/231-alfa-laval.md"
+    },
+    {
+      "slug": "232-hilti",
+      "name": "喜利得（Hilti）",
+      "state": "待独立能力复核",
+      "representative": "",
+      "reason": "现有代表不能充分确认涵盖其独特贡献；保留独立档案，需进一步比较原创性、跨产业影响及普及证据，暂不宣称可替代。",
+      "path": "cases/232-hilti.md"
+    },
+    {
+      "slug": "233-husqvarna",
+      "name": "富世华集团（Husqvarna Group）",
+      "state": "待独立能力复核",
+      "representative": "",
+      "reason": "现有代表不能充分确认涵盖其独特贡献；保留独立档案，需进一步比较原创性、跨产业影响及普及证据，暂不宣称可替代。",
+      "path": "cases/233-husqvarna.md"
+    },
+    {
+      "slug": "234-weir",
+      "name": "伟尔集团（Weir）",
+      "state": "待独立能力复核",
+      "representative": "",
+      "reason": "现有代表不能充分确认涵盖其独特贡献；保留独立档案，需进一步比较原创性、跨产业影响及普及证据，暂不宣称可替代。",
+      "path": "cases/234-weir.md"
+    },
+    {
+      "slug": "235-flowserve",
+      "name": "福斯（Flowserve）",
+      "state": "待独立能力复核",
+      "representative": "",
+      "reason": "现有代表不能充分确认涵盖其独特贡献；保留独立档案，需进一步比较原创性、跨产业影响及普及证据，暂不宣称可替代。",
+      "path": "cases/235-flowserve.md"
+    },
+    {
+      "slug": "longi",
+      "name": "隆基绿能 LONGi",
+      "state": "原深研",
+      "representative": "longi",
+      "reason": "用半导体材料把阳光转为电，硅片、电池、组件、系统各环节成本决定大规模普及。",
+      "path": "history/civilization/companies/longi.md"
+    },
+    {
+      "slug": "carrier",
+      "name": "开利 Carrier",
+      "state": "原深研",
+      "representative": "carrier",
+      "reason": "不是简单吹冷风，而是控制温度、湿度、空气流动，为制造、建筑和冷链提供环境。",
+      "path": "history/civilization/companies/carrier.md"
+    },
+    {
+      "slug": "veolia",
+      "name": "威立雅 Veolia",
+      "state": "原深研",
+      "representative": "veolia",
+      "reason": "城市用水不是卖一瓶水，而是原水净化、输送、污水处理与长期维护系统。",
+      "path": "history/civilization/companies/veolia.md"
+    },
+    {
+      "slug": "corning",
+      "name": "康宁 Corning",
+      "state": "原深研",
+      "representative": "corning",
+      "reason": "把光关在非常细的玻璃丝里，引导它走很远；研究者解决了玻璃太容易吸收光的问题。",
+      "path": "history/civilization/corning.md"
+    },
+    {
+      "slug": "trumpf",
+      "name": "通快 TRUMPF",
+      "state": "原深研",
+      "representative": "trumpf",
+      "reason": "用聚焦的激光切割金属、焊接零件，再配合数控机床精确控制轨迹。",
+      "path": "history/civilization/trumpf.md"
+    },
+    {
+      "slug": "yahoo",
+      "name": "雅虎 Yahoo!",
+      "state": "原深研",
+      "representative": "yahoo",
+      "reason": "让人们更容易找到网上的信息，把免费门户、新闻、邮箱与广告收入组织成可规模化的互联网商业模式。",
+      "path": "history/civilization/companies/yahoo.md"
+    },
+    {
+      "slug": "pfizer",
+      "name": "辉瑞 Pfizer",
+      "state": "原深研",
+      "representative": "pfizer",
+      "reason": "实验室发现只有微量物质，深罐发酵把产量放大，让药品走出实验室。",
+      "path": "history/civilization/companies/pfizer.md"
+    },
+    {
+      "slug": "merck",
+      "name": "默沙东 Merck & Co.",
+      "state": "原深研",
+      "representative": "merck",
+      "reason": "医药企业从销售化学品走向有临床证据的疫苗、药物，以及规模生产和分发。",
+      "path": "history/civilization/companies/merck.md"
+    },
+    {
+      "slug": "roche",
+      "name": "罗氏 Roche（含Genentech）",
+      "state": "原深研",
+      "representative": "roche",
+      "reason": "诊断识别病人群体，生物药对特定靶点发挥作用，形成检测和治疗相互支持的模式。",
+      "path": "history/civilization/companies/roche.md"
+    },
+    {
+      "slug": "novartis",
+      "name": "诺华 Novartis",
+      "state": "原深研",
+      "representative": "novartis",
+      "reason": "从广泛杀伤肿瘤细胞，走向针对特定异常分子、甚至利用工程化免疫细胞。",
+      "path": "history/civilization/companies/novartis.md"
+    },
+    {
+      "slug": "lilly",
+      "name": "礼来 Eli Lilly",
+      "state": "原深研",
+      "representative": "lilly",
+      "reason": "治疗药物把过去难以控制的慢病变为可管理疾病；科研发现需要可靠生产。",
+      "path": "history/civilization/companies/lilly.md"
+    },
+    {
+      "slug": "illumina",
+      "name": "因美纳 Illumina",
+      "state": "原深研",
+      "representative": "illumina",
+      "reason": "测序像把DNA长文字拆成许多小片一起读取，然后由软件拼接与分析。",
+      "path": "history/civilization/companies/illumina.md"
+    },
+    {
+      "slug": "crispr",
+      "name": "CRISPR Therapeutics",
+      "state": "原深研",
+      "representative": "crispr",
+      "reason": "把基因编辑转成特定患者细胞疗法，需要精确编辑、细胞制备、安全验证和医疗中心交付。",
+      "path": "history/civilization/companies/crispr.md"
+    },
+    {
+      "slug": "biontech",
+      "name": "BioNTech",
+      "state": "原深研",
+      "representative": "biontech",
+      "reason": "mRNA承载短暂的蛋白表达信息；可较快改变候选序列但仍需验证稳定性、安全、保护效果及制造。",
+      "path": "history/civilization/companies/biontech.md"
+    },
+    {
+      "slug": "medtronic",
+      "name": "美敦力 Medtronic",
+      "state": "原深研",
+      "representative": "medtronic",
+      "reason": "把电子设备变成能在临床安全使用的治疗工具，持续检测及控制身体功能。",
+      "path": "history/civilization/companies/medtronic.md"
+    },
+    {
+      "slug": "thermofisher",
+      "name": "赛默飞 Thermo Fisher",
+      "state": "原深研",
+      "representative": "thermofisher",
+      "reason": "科研人员不仅需要理论，也需要可重复的测量、试剂、制造和服务能力。",
+      "path": "history/civilization/companies/thermofisher.md"
+    }
+  ]
+}

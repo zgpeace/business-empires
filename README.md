@@ -1,6 +1,8 @@
-# 图解商业帝国：改变商业文明的 50 家公司
+# 图解商业帝国：改变商业文明的 91 个精选研究对象
 
 **写作初心：让每个人发挥所长，让更多人的生活变得更好。** 在学习企业之前，先追问：商业如何成为跨越文明的合作方式？财富的道德地位如何变化？人类怎样一起承担创新风险？
+
+**本版精选 91 个研究对象（50个原深研 + 41个独立贡献补充），全部251份案例记录。** 已核实FedEx的一处重复后，按编辑对象口径为250个记录，不等于250个法律主体。不能用固定50替代史实。[完整逐案审计](history/civilization/portfolio-audit.md)
 
 ## 序章｜五千年商业文明：从泥板、货币到战争、重建与风险投资
 
@@ -91,13 +93,13 @@
 
 **[新版视觉图谱 V3.9：45 张场景图解 · 12 项动图](VISUAL-ATLAS.md)** — 以场景、技术接力和生活变化为线索；新图与旧的机制详图并存。
 
-**如何读这 50 家：** 选改变基础能力、带动其他产业、让技术普及并长久留下影响的代表。不是市值榜，不是全球唯一的 50 家，也不是预测谁会赢。按主题而非影响力排名，历史企业、企业集团内研究机构和现存公司均明确标识。未来栏是条件性的分析，不是公司承诺。
+**如何读原50个深研对象：** 选改变基础能力、带动其他产业、让技术普及并长久留下影响的代表。不是市值榜，不是全球唯一的 50 家，也不是预测谁会赢。按主题而非影响力排名，历史企业、企业集团内研究机构和现存公司均明确标识。未来栏是条件性的分析，不是公司承诺。
 
 [网页交互版](https://zgpeace.github.io/business-empires/) · [完整案例与研究档案](ARCHIVE.md) · [按年代阅读](history/README.md)
 
 ## 图解商业文明 · 四个深度专题
 
-不新增首页企业数量。把50家公司串成技术、产业链、商业决策和日常生活的知识网络。
+保留原50个对象的四条深研主线，同时将独立文明能力补充列在精选层。把原50个对象串成技术、产业链、商业决策和日常生活的知识网络。
 
 | 专题 | 中学生版问题 | 图解 |
 | --- | --- | --- |
@@ -164,7 +166,7 @@
 
 ## 选题覆盖审计：健康与其他基础能力
 
-**新版50席已正式启用。** 2027-01-01，第35席雅虎替换腾讯，人数不变。 上一轮新增17席，覆盖抗生素、疫苗、癌症治疗、基因检测/编辑、医疗器械、科研工具、清洁水、冷链与新能源。原有完整案例保留在档案中。[选题审计与调整依据](history/civilization/coverage-audit.md) · [17个新增席位](history/civilization/new-companies.md) · [中美薪酬对照](history/civilization/new-compensation.md)。
+**历史选题记录（原50深研主线）。** 2027-01-01，第35席雅虎替换腾讯，人数不变。 上一轮新增17席，覆盖抗生素、疫苗、癌症治疗、基因检测/编辑、医疗器械、科研工具、清洁水、冷链与新能源。原有完整案例保留在档案中。[选题审计与调整依据](history/civilization/coverage-audit.md) · [17个新增席位](history/civilization/new-companies.md) · [中美薪酬对照](history/civilization/new-compensation.md)。
 
 ## 三项核心能力与集成电路、AI 如何相互支持？
 
@@ -224,15 +226,82 @@
 
 [人物档案总览：50 家创始团队、简历、创业故事与名言](history/civilization/founders.md)。每个企业条目新增英文名称、成立信息和人物故事。对于合并、合资或研究机构，把组织创办者、关键发明者、早期投资人与后来经营者分别标明。15 家收录可查证的引语、公司口号或组织声明；其他条目保留明确标注的编辑启示，不编造名人原话。
 
-## 今天这些公司靠什么经营？
+## 今天这些公司靠什么经营？｜91个对象的经营全景
 
-历史贡献不等于现在的主业。**50 家精选公司均补充当前核心业务、代表产品、最新已核实的经营节点和资料链接（原2026-12-31；雅虎2027-01-01补充）。** 例如：雅虎用历史流量与当代AI产品节点分别说明经营变化；英伟达数据中心已成为主要收入来源；亚马逊 AWS 收入占比与营业利润占比相差很大。没有独立主体或财报的机构按历史/组织边界标注，不编造营收。
+一座城市需要能源、材料、工厂、芯片、网络、医疗、物流、交易和文化。公司不是孤岛；它们通过供应、服务、知识、资金和人的需求组成商业文明。
 
-![雅虎早期全球受众与浏览量：2000—2001，单位分列](history/civilization/yahoo-evidence.svg)
+![现代商业文明全景：港口、太阳能、铁路、机器人、晶圆、购物、医院、数据中心与支付](history/civilization/portfolio/panorama.jpg)
 
-**2026年末补充：** 辉瑞12月15日发布2027财年预测，已与实际季度财报区分；开利财报补足净销售金额及数据中心订单变化。[辉瑞公告](https://www.pfizer.com/news/press-release/press-release-detail/pfizer-reaffirms-full-year-2026-guidance-and-provides-full)。
+![十类能力及实际研究对象数](history/civilization/portfolio/ecosystem.svg)
 
-[50 家企业的当前业务与经营数据总览](history/civilization/current-business.md) · [雅虎经营主体及AI新节点](history/civilization/current-business.md#current-yahoo) · [腾讯原收入研究（扩展档案）](history/civilization/tencent-archive.md)
+![十类产业的最新已披露经营证据：独立口径，非排名](history/civilization/portfolio/metrics.svg)
+
+| 能力 | 原深研 | 补充 | 合计 | 主要影响 |
+|---|---:|---:|---:|---|
+| 能源与动力 | 6 | 0 | 6 | 让机器开工、家庭有电 |
+| 材料、工程与制造 | 10 | 14 | 24 | 建城市、造车、把货运得更远 |
+| 光学与精密技术 | 4 | 2 | 6 | 看见、测量并加工微观世界 |
+| 芯片、电脑与企业软件 | 10 | 5 | 15 | 让计算、账本和创意可以复制 |
+| 互联与数字平台 | 5 | 3 | 8 | 跨距离发现、交流与协作 |
+| AI与前沿工程 | 3 | 0 | 3 | 用计算与工程打开新的能力 |
+| 医疗与生命科学 | 10 | 0 | 10 | 减少疾病与失能 |
+| 消费与流通 | 0 | 8 | 8 | 把商品和服务送到普通家庭 |
+| 金融、风险与资本 | 2 | 5 | 7 | 陌生人能结算、融资并共同担风险 |
+| 媒体与文化娱乐 | 0 | 4 | 4 | 将创作传播为共享的文化体验 |
+
+[阅读全部91个经营档案及原始数据](history/civilization/current-business.md) · [251份逐案审计](history/civilization/portfolio-audit.md) · [完整旧档案](ARCHIVE.md)
+
+原50深研包括历史、图解、产品、文化、薪酬及四专题；新增研究来自已有独立档案，当前新增41个经营证据和独立贡献理由。已核实数据保留财报期间、币种和主体，避免把估值、交易额、子公司营收、预测与集团收入混在一起。雅虎的独立历史流量图保留在[雅虎条目](history/civilization/current-business.md#current-yahoo)，不再代替整个现代商业全景。
+
+## 新增精选｜41个不可用原50充分解释的能力
+
+这些公司不是为了凑数而选，而是有可识别的独立能力。表中企业各自链接已有故事、产品、文化和薪酬档案；未宣称已有原50同深度的历史场景。
+
+| 企业及图解 | 独立贡献与现状 | 深入档案 |
+|---|---|---|
+| [宾夕法尼亚铁路 Pennsylvania Railroad](cases/63-pennsylvania-railroad.md) · [图解](visuals/63-pennsylvania-railroad.svg) | 把铁路从孤立线路变成连接城市、工厂与市场的时刻与网络；与马士基的海运标准、福特的公路交通不同。 [经营证据](history/civilization/current-business.md#current-63-pennsylvania-railroad) | [产品](products/63-pennsylvania-railroad.md) · [文化](culture/63-pennsylvania-railroad.md) · [薪酬](compensation/63-pennsylvania-railroad.md) |
+| [奥的斯 Otis](cases/224-otis.md) · [图解](visuals/224-otis.svg) | 电梯安全和维保使摩天楼与垂直城市可行；不是通用电气的发电设备或西门子的工业控制。 [经营证据](history/civilization/current-business.md#current-224-otis) | [产品](products/224-otis.md) · [文化](culture/224-otis.md) · [薪酬](compensation/224-otis.md) |
+| [卡特彼勒 Caterpillar](cases/188-caterpillar.md) · [图解](visuals/188-caterpillar.svg) | 用工程机械、经销商和配件保障大型工程的可用时间；约翰迪尔代表农业，而道路矿山建设并非农机。 [经营证据](history/civilization/current-business.md#current-188-caterpillar) | [产品](products/188-caterpillar.md) · [文化](culture/188-caterpillar.md) · [薪酬](compensation/188-caterpillar.md) |
+| [美国铝业 Alcoa](cases/176-alcoa.md) · [图解](visuals/176-alcoa.svg) | 电解铝规模化带来轻量化材料，航空、包装、电网有不同于钢铁的性能和能耗约束。 [经营证据](history/civilization/current-business.md#current-176-alcoa) | [产品](products/176-alcoa.md) · [文化](culture/176-alcoa.md) · [薪酬](compensation/176-alcoa.md) |
+| [杜邦 DuPont](cases/61-dupont.md) · [图解](visuals/61-dupont.svg) | 长期实验室将分子设计变成尼龙等功能材料；区别于巴斯夫基础化学品的一体化体系。 [经营证据](history/civilization/current-business.md#current-61-dupont) | [产品](products/61-dupont.md) · [文化](culture/61-dupont.md) · [薪酬](compensation/61-dupont.md) |
+| [丰田 Toyota](cases/67-toyota.md) · [图解](visuals/67-toyota.svg) | 精益生产、准时制与持续改善让小批量、多品类也能高效制造；与福特的早期大规模流水线不同。 [经营证据](history/civilization/current-business.md#current-67-toyota) | [产品](products/67-toyota.md) · [文化](culture/67-toyota.md) · [薪酬](compensation/67-toyota.md) |
+| [特斯拉 Tesla](cases/42-tesla.md) · [图解](visuals/42-tesla.svg) | 用电动整车、软件升级与充电网络共同降低电动车使用门槛；宁德时代代表电芯，不代表整车、补能体验。 [经营证据](history/civilization/current-business.md#current-42-tesla) | [产品](products/42-tesla.md) · [文化](culture/42-tesla.md) · [薪酬](compensation/42-tesla.md) |
+| [发那科 FANUC](cases/201-fanuc.md) · [图解](visuals/201-fanuc.svg) | 将机床动作编程并让机器人重复精密工作；与西门子总体工业控制互补。 [经营证据](history/civilization/current-business.md#current-201-fanuc) | [产品](products/201-fanuc.md) · [文化](culture/201-fanuc.md) · [薪酬](compensation/201-fanuc.md) |
+| [沃尔玛 Walmart](cases/32-walmart.md) · [图解](visuals/32-walmart.svg) | 把配送中心、低价零售及门店规模变成普通家庭的购买力；与亚马逊线上市场互为不同阶段的零售范式。 [经营证据](history/civilization/current-business.md#current-32-walmart) | [产品](products/32-walmart.md) · [文化](culture/32-walmart.md) · [薪酬](compensation/32-walmart.md) |
+| [宝洁 Procter & Gamble](cases/34-pg.md) · [图解](visuals/34-pg.svg) | 把消费者实验、卫生用品研发、品牌和全球分销结合；改变家庭清洁与个人护理，非零售商能力。 [经营证据](history/civilization/current-business.md#current-34-pg) | [产品](products/34-pg.md) · [文化](culture/34-pg.md) · [薪酬](compensation/34-pg.md) |
+| [联邦快递 FedEx](cases/24-fedex.md) · [图解](visuals/24-fedex.svg) | 枢纽辐射和班次承诺让小件包裹跨城按时送达；马士基代表跨洋箱货而非时限快递。 [经营证据](history/civilization/current-business.md#current-24-fedex) | [产品](products/24-fedex.md) · [文化](culture/24-fedex.md) · [薪酬](compensation/24-fedex.md) |
+| [麦当劳 McDonald’s](cases/12-mcdonalds.md) · [图解](visuals/12-mcdonalds.svg) | 让加盟商通过标准配方、选址、供应链与服务流程复制门店；不同于卖商品的零售网络。 [经营证据](history/civilization/current-business.md#current-12-mcdonalds) | [产品](products/12-mcdonalds.md) · [文化](culture/12-mcdonalds.md) · [薪酬](compensation/12-mcdonalds.md) |
+| [雀巢 Nestlé](cases/74-nestle.md) · [图解](visuals/74-nestle.svg) | 工业食品保藏、稳定生产和营养供应形成全球食品链；不同于餐饮现场履约。 [经营证据](history/civilization/current-business.md#current-74-nestle) | [产品](products/74-nestle.md) · [文化](culture/74-nestle.md) · [薪酬](compensation/74-nestle.md) |
+| [Y Combinator 创业加速器](cases/19-yc.md) · [图解](visuals/19-yc.svg) | 把风险投资变成批次训练、快速实验与融资网络；不等于摩根大通的银行信贷。 [经营证据](history/civilization/current-business.md#current-19-yc) | [产品](products/19-yc.md) · [文化](culture/19-yc.md) · [薪酬](compensation/19-yc.md) |
+| [美国国际集团 AIG](cases/185-aig.md) · [图解](visuals/185-aig.svg) | 让企业将难以自行承担的风险转移给承保、再保险与理赔网络；银行资金中介不能代替保险。 [经营证据](history/civilization/current-business.md#current-185-aig) | [产品](products/185-aig.md) · [文化](culture/185-aig.md) · [薪酬](compensation/185-aig.md) |
+| [伯克希尔·哈撒韦 Berkshire Hathaway](cases/39-berkshire.md) · [图解](visuals/39-berkshire.svg) | 用保险浮存金、留存收益和分散企业的长期资产配置组织资本；AIG代表保险承保本身而不是资本配置模型。 [经营证据](history/civilization/current-business.md#current-39-berkshire) | [产品](products/39-berkshire.md) · [文化](culture/39-berkshire.md) · [薪酬](compensation/39-berkshire.md) |
+| [美国无线电公司 RCA](cases/161-rca.md) · [图解](visuals/161-rca.svg) | 将收音机、广播网络、电视终端与内容广告结合；门户网站之前的大众电子媒体已形成双边商业模式。 [经营证据](history/civilization/current-business.md#current-161-rca) | [产品](products/161-rca.md) · [文化](culture/161-rca.md) · [薪酬](compensation/161-rca.md) |
+| [伊士曼柯达 Kodak](cases/72-kodak.md) · [图解](visuals/72-kodak.svg) | 把拍照变成人人可用的产品，并揭示胶片复购如何阻碍数字化；不是康宁光纤的通信功能。 [经营证据](history/civilization/current-business.md#current-72-kodak) | [产品](products/72-kodak.md) · [文化](culture/72-kodak.md) · [薪酬](compensation/72-kodak.md) |
+| [施乐 Xerox](cases/98-xerox.md) · [图解](visuals/98-xerox.svg) | 复印按使用付费与PARC办公计算原型改变信息复制和人机界面；苹果代表PC商品化，施乐代表另一阶段及失误。 [经营证据](history/civilization/current-business.md#current-98-xerox) | [产品](products/98-xerox.md) · [文化](culture/98-xerox.md) · [薪酬](compensation/98-xerox.md) |
+| [高通 Qualcomm](cases/103-qualcomm.md) · [图解](visuals/103-qualcomm.svg) | 移动通信标准、专利许可和手机芯片共同商业化；Arm代表处理器架构授权，不等于通信标准。 [经营证据](history/civilization/current-business.md#current-103-qualcomm) | [产品](products/103-qualcomm.md) · [文化](culture/103-qualcomm.md) · [薪酬](compensation/103-qualcomm.md) |
+| [甲骨文 Oracle](cases/116-oracle.md) · [图解](visuals/116-oracle.svg) | 让关系数据库和事务处理成为独立商业平台；不同于IBM整套计算硬件与服务。 [经营证据](history/civilization/current-business.md#current-116-oracle) | [产品](products/116-oracle.md) · [文化](culture/116-oracle.md) · [薪酬](compensation/116-oracle.md) |
+| [思爱普 SAP](cases/117-sap.md) · [图解](visuals/117-sap.svg) | 把订单、库存、会计和生产串成企业共同账本；数据库存放信息，ERP规定组织怎么运作。 [经营证据](history/civilization/current-business.md#current-117-sap) | [产品](products/117-sap.md) · [文化](culture/117-sap.md) · [薪酬](compensation/117-sap.md) |
+| [奥多比 Adobe](cases/118-adobe.md) · [图解](visuals/118-adobe.svg) | 使文档跨设备显示、数字设计与出版工作流标准化；操作系统不提供同一创意生产能力。 [经营证据](history/civilization/current-business.md#current-118-adobe) | [产品](products/118-adobe.md) · [文化](culture/118-adobe.md) · [薪酬](compensation/118-adobe.md) |
+| [Meta（Facebook）](cases/04-facebook.md) · [图解](visuals/04-facebook.svg) | 社交关系图谱、用户生产内容与个性化广告；雅虎门户目录、谷歌搜索不能代替关系网络。 [经营证据](history/civilization/current-business.md#current-04-facebook) | [产品](products/04-facebook.md) · [文化](culture/04-facebook.md) · [薪酬](compensation/04-facebook.md) |
+| [腾讯 Tencent](cases/05-tencent.md) · [图解](visuals/05-tencent.svg) | 把社交、支付、小程序和游戏联在同一移动生态；雅虎继续代表免费门户广告，腾讯新增代表超级应用和游戏发行。 [经营证据](history/civilization/current-business.md#current-05-tencent) | [产品](products/05-tencent.md) · [文化](culture/05-tencent.md) · [薪酬](compensation/05-tencent.md) |
+| [字节跳动 ByteDance](cases/128-bytedance.md) · [图解](visuals/128-bytedance.svg) | 以兴趣算法和创作工具让内容分发不依赖已有好友或主动搜索；不是Meta社交图谱或雅虎门户。 [经营证据](history/civilization/current-business.md#current-128-bytedance) | [产品](products/128-bytedance.md) · [文化](culture/128-bytedance.md) · [薪酬](compensation/128-bytedance.md) |
+| [任天堂 Nintendo](cases/37-nintendo.md) · [图解](visuals/37-nintendo.svg) | 通过主机、互动玩法和授权吸引消费者主动参与内容；区别于影视被动观看和腾讯的移动社交游戏发行。 [经营证据](history/civilization/current-business.md#current-37-nintendo) | [产品](products/37-nintendo.md) · [文化](culture/37-nintendo.md) · [薪酬](compensation/37-nintendo.md) |
+| [迪士尼 Disney](cases/16-disney.md) · [图解](visuals/16-disney.svg) | 同一角色故事跨电影、电视、授权和主题乐园形成长期体验；内容IP不等于分发流媒体的技术。 [经营证据](history/civilization/current-business.md#current-16-disney) | [产品](products/16-disney.md) · [文化](culture/16-disney.md) · [薪酬](compensation/16-disney.md) |
+| [奈飞 Netflix](cases/18-netflix.md) · [图解](visuals/18-netflix.svg) | 使视频从固定节目表和DVD迁移到互联网按需订阅与分布式播放；迪士尼代表IP体验，RCA代表广播。 [经营证据](history/civilization/current-business.md#current-18-netflix) | [产品](products/18-netflix.md) · [文化](culture/18-netflix.md) · [薪酬](compensation/18-netflix.md) |
+| [Stripe](cases/131-stripe.md) · [图解](visuals/131-stripe.svg) | 为开发者封装收款API、订阅账单、平台分账与风控；Visa是卡网络，Stripe帮助商户接入不同支付方式。 [经营证据](history/civilization/current-business.md#current-131-stripe) | [产品](products/131-stripe.md) · [文化](culture/131-stripe.md) · [薪酬](compensation/131-stripe.md) |
+| [优步 Uber](cases/20-uber.md) · [图解](visuals/20-uber.svg) | 即时出行匹配、供需定价与司机网络把分散的运输能力连接；不同于出租车制造及货运枢纽。 [经营证据](history/civilization/current-business.md#current-20-uber) | [产品](products/20-uber.md) · [文化](culture/20-uber.md) · [薪酬](compensation/20-uber.md) |
+| [爱彼迎 Airbnb](cases/22-airbnb.md) · [图解](visuals/22-airbnb.svg) | 通过评论、身份、支付和保障降低陌生人间住宿交易的不确定性；与Uber实时运力匹配及传统酒店自建资产不同。 [经营证据](history/civilization/current-business.md#current-22-airbnb) | [产品](products/22-airbnb.md) · [文化](culture/22-airbnb.md) · [薪酬](compensation/22-airbnb.md) |
+| [西南航空 Southwest Airlines](cases/27-southwest.md) · [图解](visuals/27-southwest.svg) | 低成本短途航空通过机队与周转组织降低大众飞行门槛；波音生产飞机而非运营客运网络。 [经营证据](history/civilization/current-business.md#current-27-southwest) | [产品](products/27-southwest.md) · [文化](culture/27-southwest.md) · [薪酬](compensation/27-southwest.md) |
+| [NCR 国民收银机公司](cases/162-ncr.md) · [图解](visuals/162-ncr.svg) | 用收银机与ATM把零售收款、自动记账和金融自助变为可规模部署的实体设备；Visa网络不提供这些物理终端。 [经营证据](history/civilization/current-business.md#current-162-ncr) | [产品](products/162-ncr.md) · [文化](culture/162-ncr.md) · [薪酬](compensation/162-ncr.md) |
+| [斯凯孚 SKF](cases/222-skf.md) · [图解](visuals/222-skf.svg) | 滚动轴承降低旋转部件摩擦、磨损、维修成本；电机和整机不能充分解释这一通用机械基础件。 [经营证据](history/civilization/current-business.md#current-222-skf) | [产品](products/222-skf.md) · [文化](culture/222-skf.md) · [薪酬](compensation/222-skf.md) |
+| [阿特拉斯·科普柯 Atlas Copco](cases/221-atlas-copco.md) · [图解](visuals/221-atlas-copco.svg) | 压缩空气和真空使自动化、半导体工艺与工业生产稳定可用，属于跨行业公用工程能力。 [经营证据](history/civilization/current-business.md#current-221-atlas-copco) | [产品](products/221-atlas-copco.md) · [文化](culture/221-atlas-copco.md) · [薪酬](compensation/221-atlas-copco.md) |
+| [派克汉尼汾 Parker Hannifin](cases/210-parker-hannifin.md) · [图解](visuals/210-parker-hannifin.svg) | 流体动力与运动控制普及到工程设备、工厂及航空，使液压动力、密封和输送成为模块化工业基础。 [经营证据](history/civilization/current-business.md#current-210-parker-hannifin) | [产品](products/210-parker-hannifin.md) · [文化](culture/210-parker-hannifin.md) · [薪酬](compensation/210-parker-hannifin.md) |
+| [基恩士 KEYENCE](cases/207-keyence.md) · [图解](visuals/207-keyence.svg) | 传感、机器视觉及测量让工厂能看见缺陷并实时检测，而非只按程序执行动作的机器人。 [经营证据](history/civilization/current-business.md#current-207-keyence) | [产品](products/207-keyence.md) · [文化](culture/207-keyence.md) · [薪酬](compensation/207-keyence.md) |
+| [现代重工 HD Hyundai Heavy Industries](cases/168-hd-hyundai-heavy-industries.md) · [图解](visuals/168-hd-hyundai-heavy-industries.svg) | 大型船舶批量建造、总装分段和船舶动力让世界航运有物理运力；马士基运营船队但不代表船舶制造。 [经营证据](history/civilization/current-business.md#current-168-hd-hyundai-heavy-industries) | [产品](products/168-hd-hyundai-heavy-industries.md) · [文化](culture/168-hd-hyundai-heavy-industries.md) · [薪酬](compensation/168-hd-hyundai-heavy-industries.md) |
+| [阿法拉伐 Alfa Laval](cases/231-alfa-laval.md) · [图解](visuals/231-alfa-laval.svg) | 离心分离与换热把牛奶、油、水等流体的分离和能量回收变为工业过程；区别于生产基础化工材料。 [经营证据](history/civilization/current-business.md#current-231-alfa-laval) | [产品](products/231-alfa-laval.md) · [文化](culture/231-alfa-laval.md) · [薪酬](compensation/231-alfa-laval.md) |
+| [SMC](cases/209-smc.md) · [图解](visuals/209-smc.svg) | 气动缸、阀、调压与模块化执行元件用压缩空气完成反复运动；与高力液压和电伺服有不同应用和物理约束。 [经营证据](history/civilization/current-business.md#current-209-smc) | [产品](products/209-smc.md) · [文化](culture/209-smc.md) · [薪酬](compensation/209-smc.md) |
+
+## 原50深研主线｜七类基础能力
 
 ## 01 动力、电力与新能源
 
@@ -1718,7 +1787,7 @@ Arm于1990年由Acorn、Apple与VLSI Technology合资创办。Arm技术历史回
 
 ![雅虎：免费服务如何由广告资助，以及搜索与AI怎样演化](history/civilization/companies/yahoo.svg)
 
-选题变化：腾讯的移动超级应用与游戏贡献保留于[扩展档案](history/civilization/tencent-archive.md)，不再计入精选50。
+原50深研选题变化：雅虎取代腾讯的位置，腾讯作为超级应用及游戏发行的独立能力在V4.3重新入选补充层，详见[选题审计](history/civilization/portfolio-audit.md)。
 
 ### 36. [Visa](cases/137-visa.md) · 1958 BankAmericard；后来 Visa 网络
 
@@ -2376,9 +2445,9 @@ BioNTech曾长期探索mRNA技术与疾病治疗，2020年与辉瑞联合开发�
 
 ## 完整研究档案
 
-精选首页只讲上述 50 家，不删除此前的 **235 家完整企业案例**。康宁、通快及14家精选独立长章（含雅虎）为精选层独立案例，暂不计入235家原档案；累计退出精选的18家仍可在档案中阅读。
+精选首页现有 91 个对象，保留原50深研与41个新增精选。原编号235篇案例与16份编号外独立精选档案共251篇，FedEx两份档案仅计一个已识别研究对象；详见[逐案审计](history/civilization/portfolio-audit.md)。
 
 [完整档案](ARCHIVE.md) · [公司图鉴](companies/README.md) · [产品成长史](products/README.md) · [文化与员工发展](culture/README.md) · [中美薪酬](compensation/README.md) · [图解阅读室](visuals/README.md) · [SMART 商业练习](frameworks/README.md) · [跨企业对照](comparisons/README.md) · [原始资料及图片来源](credits.md)
 
-最后整理：2026-12-31。图解为原创机制示意，不代表专利图纸、独家因果关系或实际市场份额。
+最后整理：2027-01-01。图解为原创机制示意，不代表专利图纸、独家因果关系或实际市场份额。
 

@@ -65,6 +65,15 @@ for p in data["civilization"]["newProducts"]:
 for c in selection:
     assert c["current"]["source"].startswith("https://")
     check_path(c["current"]["path"].replace(".md",".html"))
+portfolio=data["civilization"]["portfolio"]
+assert len(portfolio["extensions"])==41 and portfolio["selectedCount"]==91
+assert len({r["slug"] for r in selection+portfolio["extensions"]})==91
+for key in ("diagram","metricsDiagram","poster","auditData"): check_path(portfolio[key])
+check_path(portfolio["audit"].replace(".md",".html"))
+for r in portfolio["extensions"]:
+    for key in ("path","productPath","culture","pay","currentPath"):
+        check_path(r[key].replace(".md",".html"))
+    check_path(r["diagram"])
 check_path(data["civilization"]["currentOverview"]["diagram"])
 check_path(data["civilization"]["currentOverview"]["path"].replace(".md",".html"))
 for c in selection: check_path(c["people"]["path"].replace(".md",".html"))

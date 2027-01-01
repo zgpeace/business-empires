@@ -335,7 +335,34 @@ assert "30亿" in next(c for c in selected if c["slug"]=="yahoo")["current"]["la
 assert "05-tencent" not in {c["slug"] for c in selected}
 assert (root/"cases/05-tencent.md").is_file() and (root/"history/civilization/tencent-archive.md").is_file()
 ElementTree.parse(root/curated["currentOverview"]["diagram"])
-print("PASS: all 50 current business profiles, original sources and Yahoo evidence chart")
+print("PASS: original 50 current business profiles and original sources")
+portfolio=curated["portfolio"]
+extensions=portfolio["extensions"]
+audit=json.loads((root/portfolio["auditData"]).read_text())["records"]
+assert len(extensions)==portfolio["additionalCount"]==41
+assert len({r["slug"] for r in selected+extensions})==portfolio["selectedCount"]==91
+assert len(audit)==len({r["slug"] for r in audit})==portfolio["recordCount"]==251
+assert portfolio["archiveCount"]==len(articles)==235
+assert len([r for r in audit if r["state"]=="重复档案"])==portfolio["duplicateCount"]==1
+assert portfolio["dedupCount"]==portfolio["recordCount"]-portfolio["duplicateCount"]
+assert {r["slug"] for r in audit if r["state"] in {"原深研","新增精选"}}=={r["slug"] for r in selected+extensions}
+assert sum(f["count"] for f in portfolio["families"])==portfolio["selectedCount"]
+assert sum(f["newCount"] for f in portfolio["families"])==portfolio["additionalCount"]
+assert {r["slug"] for r in extensions} <= {p.stem for p in articles}
+assert all((root/r["path"]).is_file() for r in audit)
+assert all(r["representative"] in {c["slug"] for c in selected+extensions} for r in audit if r["representative"])
+for r in extensions:
+    for key in ("path","diagram","productPath","culture","pay"):
+        assert (root/r[key]).is_file(),r
+    assert r["source"].startswith("https://") and r["why"] and r["latest"]
+    file,anchor=r["currentPath"].split("#")
+    assert f'<a name="{anchor}"></a>' in (root/file).read_text()
+    assert f"]({r['path']})" in home
+for key in ("diagram","metricsDiagram"):
+    ElementTree.parse(root/portfolio[key])
+assert (root/portfolio["poster"]).is_file()
+assert len(portfolio["metrics"])==len(portfolio["families"])==10
+print("PASS: 91 selected research objects, 251 audited records, 41 additional source-linked profiles and three visual atlas assets")
 
 # New selection: seven topics, 13 newly researched company chapters and 39 product stories.
 assert len(curated["groups"])==7 and len(curated["newCompanies"])==14
