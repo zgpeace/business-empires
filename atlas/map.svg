@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1360" height="8750" viewBox="0 0 1360 8750" font-family="-apple-system, BlinkMacSystemFont, Helvetica Neue, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" data-visual-system="apple-editorial-v47"><title>图解商业帝国 · 235家公司的商业全景</title>
 <rect x="0" y="0" width="1360" height="8750" fill="#f5f5f7" rx="0"/>
-<rect x="0" y="0" width="1360" height="171" fill="#1d1d1f" rx="0"/>
+<rect x="0" y="0" width="1360" height="171" fill="#ffffff" rx="0"/>
 <text x="53" y="82" fill="#1d1d1f" font-size="54" font-weight="700">商业全景图</text>
 <text x="55" y="133" fill="#6e6e73" font-size="28" font-weight="400">一家公司，靠解决哪一个问题占住位置？</text>
 <text x="999" y="84" fill="#0066cc" font-size="32" font-weight="650">235 家  /  8 个视角</text>
@@ -9,8 +9,8 @@
 <rect x="38" y="203" width="622" height="91" fill="#b64729" rx="12"/>
 <rect x="38" y="277" width="622" height="17" fill="#b64729" rx="0"/>
 <path transform="translate(60 222)" d="M4 8h40l-4 12H8Z M9 20v23h30V20 M19 43V29h10v14" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="130" y="242" fill="#1d1d1f" font-size="29" font-weight="700">零售与货架</text>
-<text x="130" y="275" fill="#1d1d1f" font-size="22" font-weight="400">谁把分散的买卖凑到一起？</text>
+<text x="130" y="242" fill="#ffffff" font-size="29" font-weight="700">零售与货架</text>
+<text x="130" y="275" fill="#ffffff" font-size="22" font-weight="400">谁把分散的买卖凑到一起？</text>
 <rect x="71" y="323" width="3" height="1110" fill="#b64729" rx="0"/>
 <circle cx="72" cy="323" r="8" fill="#b64729"/>
 <text x="93" y="330" fill="#963a22" font-size="18" font-weight="700">01</text>
@@ -52,8 +52,8 @@
 <rect x="700" y="203" width="622" height="91" fill="#09636c" rx="12"/>
 <rect x="700" y="277" width="622" height="17" fill="#09636c" rx="0"/>
 <path transform="translate(722 222)" d="M3 7h42v30H3Z M15 44h18 M24 37v7 M12 16l7 6-7 6 M25 28h10" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="792" y="242" fill="#1d1d1f" font-size="29" font-weight="700">数字入口与模型</text>
-<text x="792" y="275" fill="#1d1d1f" font-size="22" font-weight="400">谁把计算能力交到用户手里？</text>
+<text x="792" y="242" fill="#ffffff" font-size="29" font-weight="700">数字入口与模型</text>
+<text x="792" y="275" fill="#ffffff" font-size="22" font-weight="400">谁把计算能力交到用户手里？</text>
 <rect x="733" y="323" width="3" height="1110" fill="#09636c" rx="0"/>
 <circle cx="734" cy="323" r="8" fill="#09636c"/>
 <text x="755" y="330" fill="#09646c" font-size="18" font-weight="700">02</text>
@@ -163,8 +163,8 @@
 <rect x="38" y="1481" width="622" height="91" fill="#6f41a7" rx="12"/>
 <rect x="38" y="1555" width="622" height="17" fill="#6f41a7" rx="0"/>
 <path transform="translate(60 1500)" d="M3 12h42v28H3Z M20 20l11 6-11 6Z M14 3l10 9L34 3" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="130" y="1520" fill="#1d1d1f" font-size="29" font-weight="700">内容与游戏</text>
-<text x="130" y="1553" fill="#1d1d1f" font-size="22" font-weight="400">谁让观众一次次回来？</text>
+<text x="130" y="1520" fill="#ffffff" font-size="29" font-weight="700">内容与游戏</text>
+<text x="130" y="1553" fill="#ffffff" font-size="22" font-weight="400">谁让观众一次次回来？</text>
 <rect x="71" y="1601" width="3" height="422" fill="#6f41a7" rx="0"/>
 <circle cx="72" cy="1601" r="8" fill="#6f41a7"/>
 <text x="93" y="1608" fill="#583483" font-size="18" font-weight="700">09</text>
@@ -210,8 +210,8 @@
 <rect x="700" y="1481" width="622" height="91" fill="#936114" rx="12"/>
 <rect x="700" y="1555" width="622" height="17" fill="#936114" rx="0"/>
 <path transform="translate(722 1500)" d="M7 13h34l-3 31H10Z M16 18V9a8 8 0 0 1 16 0v9" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="792" y="1520" fill="#1d1d1f" font-size="29" font-weight="700">日常消费</text>
-<text x="792" y="1553" fill="#1d1d1f" font-size="22" font-weight="400">一次试用怎样变成下一次购买？</text>
+<text x="792" y="1520" fill="#ffffff" font-size="29" font-weight="700">日常消费</text>
+<text x="792" y="1553" fill="#ffffff" font-size="22" font-weight="400">一次试用怎样变成下一次购买？</text>
 <rect x="733" y="1601" width="3" height="422" fill="#936114" rx="0"/>
 <circle cx="734" cy="1601" r="8" fill="#936114"/>
 <text x="755" y="1608" fill="#936114" font-size="18" font-weight="700">11</text>
@@ -253,8 +253,8 @@
 <rect x="38" y="2071" width="622" height="91" fill="#a5375e" rx="12"/>
 <rect x="38" y="2145" width="622" height="17" fill="#a5375e" rx="0"/>
 <path transform="translate(60 2090)" d="M3 17l9-11h24l9 11-21 26Z M3 17h42 M12 6l12 37L36 6" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="130" y="2110" fill="#1d1d1f" font-size="29" font-weight="700">设计与品牌</text>
-<text x="130" y="2143" fill="#1d1d1f" font-size="22" font-weight="400">顾客愿意为哪一种差别付钱？</text>
+<text x="130" y="2110" fill="#ffffff" font-size="29" font-weight="700">设计与品牌</text>
+<text x="130" y="2143" fill="#ffffff" font-size="22" font-weight="400">顾客愿意为哪一种差别付钱？</text>
 <rect x="71" y="2191" width="3" height="680" fill="#a5375e" rx="0"/>
 <circle cx="72" cy="2191" r="8" fill="#a5375e"/>
 <text x="93" y="2198" fill="#8a2e4e" font-size="18" font-weight="700">13</text>
@@ -308,8 +308,8 @@
 <rect x="700" y="2071" width="622" height="91" fill="#32618c" rx="12"/>
 <rect x="700" y="2145" width="622" height="17" fill="#32618c" rx="0"/>
 <path transform="translate(722 2090)" d="M3 15L24 4l21 11Z M5 42h38 M9 35h30 M12 21v14 M24 21v14 M36 21v14" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="792" y="2110" fill="#1d1d1f" font-size="29" font-weight="700">资金与信任</text>
-<text x="792" y="2143" fill="#1d1d1f" font-size="22" font-weight="400">谁把资金送到需要它的地方？</text>
+<text x="792" y="2110" fill="#ffffff" font-size="29" font-weight="700">资金与信任</text>
+<text x="792" y="2143" fill="#ffffff" font-size="22" font-weight="400">谁把资金送到需要它的地方？</text>
 <rect x="733" y="2191" width="3" height="680" fill="#32618c" rx="0"/>
 <circle cx="734" cy="2191" r="8" fill="#32618c"/>
 <text x="755" y="2198" fill="#305e87" font-size="18" font-weight="700">19</text>
@@ -379,8 +379,8 @@
 <rect x="38" y="2919" width="622" height="91" fill="#287349" rx="12"/>
 <rect x="38" y="2993" width="622" height="17" fill="#287349" rx="0"/>
 <path transform="translate(60 2938)" d="M3 10h26v24H3Z M29 19h9l7 9v6H29 M16 37a5 5 0 1 1-10 0 5 5 0 1 1 10 0 M42 37a5 5 0 1 1-10 0 5 5 0 1 1 10 0" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="130" y="2958" fill="#1d1d1f" font-size="29" font-weight="700">出行与交付</text>
-<text x="130" y="2991" fill="#1d1d1f" font-size="22" font-weight="400">谁能在约定时间把人或货送到？</text>
+<text x="130" y="2958" fill="#ffffff" font-size="29" font-weight="700">出行与交付</text>
+<text x="130" y="2991" fill="#ffffff" font-size="22" font-weight="400">谁能在约定时间把人或货送到？</text>
 <rect x="71" y="3039" width="3" height="5625" fill="#287349" rx="0"/>
 <circle cx="72" cy="3039" r="8" fill="#287349"/>
 <text x="93" y="3046" fill="#287349" font-size="18" font-weight="700">20</text>
@@ -474,8 +474,8 @@
 <rect x="700" y="2919" width="622" height="91" fill="#6e6e73" rx="12"/>
 <rect x="700" y="2993" width="622" height="17" fill="#6e6e73" rx="0"/>
 <path transform="translate(722 2938)" d="M3 44V19l13 8V15l14 8V5h10l4 39Z M11 35h4 M22 35h4 M33 35h4" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="792" y="2958" fill="#1d1d1f" font-size="29" font-weight="700">工程与制造</text>
-<text x="792" y="2991" fill="#1d1d1f" font-size="22" font-weight="400">谁把一次突破变成可靠产品？</text>
+<text x="792" y="2958" fill="#ffffff" font-size="29" font-weight="700">工程与制造</text>
+<text x="792" y="2991" fill="#ffffff" font-size="22" font-weight="400">谁把一次突破变成可靠产品？</text>
 <rect x="733" y="3039" width="3" height="5625" fill="#6e6e73" rx="0"/>
 <circle cx="734" cy="3039" r="8" fill="#6e6e73"/>
 <text x="755" y="3046" fill="#6e6e73" font-size="18" font-weight="700">26</text>

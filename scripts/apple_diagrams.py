@@ -44,7 +44,7 @@ def eligible(path: str | Path) -> bool:
         return False
     s = p.as_posix()
     return s.startswith(('visuals/', 'product-visuals/', 'atlas/', 'comparisons/figures/',
-                         'frameworks/figures/', 'history/civilization/')) or s == 'images/industrial-timeline.svg'
+                         'frameworks/figures/', 'history/civilization/')) or s in {'images/industrial-timeline.svg','images/amd.svg','images/anthropic.svg','images/deepmind.svg','images/nvidia.svg','images/openai.svg'}
 
 def rgb(hexval):
     x = hexval.lstrip('#')
@@ -95,7 +95,21 @@ def normalize_svg(source: str, path: str | Path = "") -> str:
     if f'data-visual-system="{VERSION}"' in source: return source
     # The old atlas has a book-cover-like dark header and ochre ribbon. Its
     # fixed template admits a stronger redesign than general SVG recoloring.
-    if str(path).startswith("atlas/") and '#102f39' in source and '#f6f3e9' in source:
+    sp=Path(path).as_posix()
+    if sp=="atlas/map.svg" and '#102f39' in source:
+        # The overview's eight colored group headers still require white labels.
+        cut=source.find('<rect x="38" y="203"')
+        assert cut!=-1,"Unexpected atlas overview layout"
+        head=source[:cut].replace('height="171" fill="#102f39"','height="171" fill="#ffffff"')
+        head=head.replace('fill="#fffdf6"','fill="#1d1d1f"').replace('fill="#a8dbd0"','fill="#6e6e73"').replace('fill="#ffd07a"','fill="#0066cc"')
+        source=head+source[cut:]
+    elif sp.startswith("images/") and '#102f39' in source and 'height="98" fill="#102f39"' in source:
+        cut=source.find('<rect x="36" y="126"')
+        if cut!=-1:
+            head=source[:cut].replace('height="98" fill="#102f39"','height="98" fill="#ffffff"').replace('fill="#fffdf6"','fill="#1d1d1f"')
+            source=head+source[cut:]
+        source=source.replace('fill="#f8e6bf"','fill="#eaf3ff"')
+    elif sp.startswith("atlas/") and '#102f39' in source and '#f6f3e9' in source:
         source=source.replace('height="163" fill="#102f39"','height="163" fill="#ffffff"')
         source=source.replace('height="92" fill="#f8e6bf"','height="92" fill="#eaf3ff"')
         source=source.replace('fill="#102f39"','fill="#1d1d1f"').replace('fill="#a8dbd0"','fill="#6e6e73"')

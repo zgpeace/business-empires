@@ -659,7 +659,7 @@ print("PASS: AI frontier spotlight, 63 unique featured, OpenAI score unchanged, 
 # V4.7: design-system marker on all source diagrams, photos and logos excluded.
 from apple_diagrams import eligible, VERSION, normalize_svg
 vectors=[p for p in root.rglob("*.svg") if eligible(p.relative_to(root))]
-assert len(vectors)>=1691,len(vectors)
+assert len(vectors)>=1696,len(vectors)
 for p in vectors:
     source=p.read_text(encoding="utf-8")
     assert f'data-visual-system="{VERSION}"' in source,p

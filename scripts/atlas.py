@@ -3,6 +3,7 @@ from pathlib import Path
 from html import escape as esc
 import re
 import unicodedata
+from apple_diagrams import normalize_svg
 ROOT=Path(__file__).resolve().parents[1]
 A=ROOT/'atlas'
 ink='#102f39'
@@ -32,7 +33,9 @@ def dot(x,y,r,c):
 def icon(x,y,d,c):
  out.append(f'<path transform="translate({x} {y})" d="{d}" fill="none" stroke="{c}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>')
 def save(name):
- (A/name).write_text('\n'.join(out+['</svg>','']))
+ target=(A/name).resolve()
+ source='\n'.join(out+['</svg>',''])
+ target.write_text(normalize_svg(source,target.relative_to(ROOT)),encoding='utf-8')
 out=[]
 entries=[]
 rows=dict(row.split('|',1) for row in (A/'routes.txt').read_text().splitlines())

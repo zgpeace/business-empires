@@ -268,7 +268,7 @@ print("PASS: AI frontier story anchors and image, consistent distinct featured a
 # V4.7: source and published SVGs share one style; generated Mermaid too.
 from apple_diagrams import eligible, VERSION
 vector=[p for p in OUT.rglob("*.svg") if eligible(p.relative_to(OUT))]
-assert len(vector)>=1691,len(vector)
+assert len(vector)>=1696,len(vector)
 assert all(f'data-visual-system="{VERSION}"' in p.read_text(encoding="utf-8") for p in vector)
 generated=list((OUT/"assets/diagrams").glob("*.svg"))
 assert all(f'data-visual-system="{VERSION}"' in p.read_text(encoding="utf-8") for p in generated)
