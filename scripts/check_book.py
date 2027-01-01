@@ -617,18 +617,18 @@ for i,r in enumerate(ranks):
     f,anchor=r["detailPath"].split("#")
     assert f'<a name="{anchor}"></a>' in (root/f).read_text()
     if r["core"]: assert f"]({r['path']})" in front
-assert "62个精选研究对象" in front and "README-RESEARCH-ARCHIVE.md" in front
+assert "63个精选研究对象" in front and "README-RESEARCH-ARCHIVE.md" in front
 assert (root/ranking["csv"]).is_file() and (root/ranking["data"]).is_file()
 ElementTree.parse(root/ranking["diagram"])
 print("PASS: 91 ranked evidence profiles; 62 selected and 57 robust across weights; legacy research preserved")
 
 # V4.5: classified exactly 62 (all ties) with 29 list-only recommendations, new scene stories only where absent.
 edition=curated["selection"]
-assert edition["count"]==62 and edition["recommendedCount"]==29
+assert edition["count"]==63 and edition["recommendedCount"]==28
 assert len(edition["groups"])==10 and all(g["count"]==len(g["slugs"])>0 for g in edition["groups"])
 grouped=[slug for g in edition["groups"] for slug in g["slugs"]]
-assert len(grouped)==len(set(grouped))==62 and set(grouped)=={r["slug"] for r in ranks if r["core"]}
-assert {r["slug"] for r in ranks if r["rank"]<=60}==set(grouped)
+assert len(grouped)==len(set(grouped))==63 and set(grouped)=={r["slug"] for r in ranks if r["featured"]}
+assert {r["slug"] for r in ranks if r["rank"]<=60} | {"52-openai"} == set(grouped)
 assert len(edition["newStories"])==20 and {s["slug"] for s in edition["newStories"]}==set(grouped)&{e["slug"] for e in extensions}
 storytext=(root/edition["storyPath"]).read_text()
 for row in edition["newStories"]:
@@ -638,5 +638,20 @@ for row in edition["newStories"]:
     assert f'<a name="featured-{row["slug"]}"></a>' in storytext
     assert row["sceneImage"] in front
 assert front.index("## 一、按十种能力") < front.index("## 二、继续推荐阅读") < front.index("## 四、商业文明影响力排名")
-assert len([l for l in front.splitlines() if l.startswith("- [") and " · " in l and "详情与反例" in l])==29
-print("PASS: ten categories cover 62 selected cases; 20 added illustrated histories; 29 recommendations; all 91 ranked")
+assert len([l for l in front.splitlines() if l.startswith("- [") and " · " in l and "详情与反例" in l])==28
+print("PASS: ten categories cover 63 featured cases; 62 score-qualified plus OpenAI editorial exception; 28 recommendations; all 91 ranked")
+
+# V4.6: preserve rank and score-qualified threshold; separate editorial exception from rank.
+assert ranking["featuredCount"]==63 and ranking["editorialExceptions"]==["52-openai"]
+assert edition["scoreSelectedCount"]==62 and edition["editorialExceptions"]==["52-openai"]
+assert set(next(g for g in edition["groups"] if g["id"]=="ai")["slugs"])=={"02-google","51-nvidia","52-openai"}
+assert "02-google" not in next(g for g in edition["groups"] if g["id"]=="network")["slugs"]
+op=next(r for r in ranks if r["slug"]=="52-openai")
+assert op["score"]==73 and op["rank"]==83 and not op["core"] and op["featured"]
+assert sum(r["featured"] for r in ranks)==63
+for row in edition["spotlights"]:
+    assert (root/row["sceneImage"]).is_file()
+    f,anchor=row["path"].split("#")
+    assert f'<a name="{anchor}"></a>' in (root/f).read_text()
+assert "AlphaFold 3" in front
+print("PASS: AI frontier spotlight, 63 unique featured, OpenAI score unchanged, 28 recommendations")

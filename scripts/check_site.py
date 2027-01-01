@@ -243,10 +243,10 @@ for r in ranking["rows"]:
 print("PASS: ranked 91 evidence profiles, downloadable scores and core reading routes")
 
 edition=data["civilization"]["selection"]
-assert edition["count"]==62 and edition["recommendedCount"]==29
+assert edition["count"]==63 and edition["recommendedCount"]==28
 assert len(edition["groups"])==10 and all(g["count"]>0 for g in edition["groups"])
 chosen=[slug for g in edition["groups"] for slug in g["slugs"]]
-assert len(chosen)==len(set(chosen))==62 and set(chosen)=={r["slug"] for r in ranking["rows"] if r["core"]}
+assert len(chosen)==len(set(chosen))==63 and set(chosen)=={r["slug"] for r in ranking["rows"] if r["featured"]}
 assert len(edition["newStories"])==20
 for r in edition["newStories"]:
     check_path(r["sceneImage"])
@@ -255,3 +255,12 @@ for r in edition["newStories"]:
     assert r["sceneKind"]=="原创历史场景复原"
     assert any(g["src"]==r["sceneImage"] for g in data["galleries"])
 print("PASS: new classic stories, images, ten category groups, ranked and recommended counts")
+
+assert ranking["featuredCount"]==63 and ranking["coreCount"]==62
+assert set(next(g for g in edition["groups"] if g["id"]=="ai")["slugs"])=={"02-google","51-nvidia","52-openai"}
+for row in edition["spotlights"]:
+    check_path(row["sceneImage"])
+    check_path(row["path"].replace(".md",".html"))
+    check_path(row["originPath"].replace(".md",".html"))
+check_path("credits.html#v46")
+print("PASS: AI frontier story anchors and image, consistent distinct featured and score counts")

@@ -5169,7 +5169,8 @@
     ],
     "tiers": {
       "精选": 62,
-      "推荐阅读": 29
+      "前沿专题精选（例外）": 1,
+      "推荐阅读": 28
     },
     "scenarios": [
       {
@@ -5283,7 +5284,10 @@
         "range": [
           99,
           99
-        ]
+        ],
+        "featured": true,
+        "selectionFamily": "compute",
+        "selectionFamilyLabel": "芯片、电脑与企业软件"
       },
       {
         "slug": "59-ford",
@@ -5332,7 +5336,10 @@
         "range": [
           98,
           98
-        ]
+        ],
+        "featured": true,
+        "selectionFamily": "foundation",
+        "selectionFamilyLabel": "材料、工程与制造"
       },
       {
         "slug": "60-boulton-watt",
@@ -5381,7 +5388,10 @@
         "range": [
           98,
           98
-        ]
+        ],
+        "featured": true,
+        "selectionFamily": "energy",
+        "selectionFamilyLabel": "能源与动力"
       },
       {
         "slug": "70-basf",
@@ -5430,7 +5440,10 @@
         "range": [
           98,
           98
-        ]
+        ],
+        "featured": true,
+        "selectionFamily": "foundation",
+        "selectionFamilyLabel": "材料、工程与制造"
       },
       {
         "slug": "08-intel",
@@ -5479,7 +5492,10 @@
         "range": [
           97,
           97
-        ]
+        ],
+        "featured": true,
+        "selectionFamily": "compute",
+        "selectionFamilyLabel": "芯片、电脑与企业软件"
       },
       {
         "slug": "66-ibm",
@@ -5528,7 +5544,10 @@
         "range": [
           97,
           97
-        ]
+        ],
+        "featured": true,
+        "selectionFamily": "compute",
+        "selectionFamilyLabel": "芯片、电脑与企业软件"
       },
       {
         "slug": "pfizer",
@@ -5577,7 +5596,10 @@
         "range": [
           97,
           97
-        ]
+        ],
+        "featured": true,
+        "selectionFamily": "health",
+        "selectionFamilyLabel": "医疗与生命科学"
       },
       {
         "slug": "58-general-electric",
@@ -5626,7 +5648,10 @@
         "range": [
           96,
           96
-        ]
+        ],
+        "featured": true,
+        "selectionFamily": "energy",
+        "selectionFamilyLabel": "能源与动力"
       },
       {
         "slug": "69-westinghouse",
@@ -5675,7 +5700,10 @@
         "range": [
           96,
           96
-        ]
+        ],
+        "featured": true,
+        "selectionFamily": "energy",
+        "selectionFamilyLabel": "能源与动力"
       },
       {
         "slug": "96-fairchild",
@@ -5729,7 +5757,10 @@
         "range": [
           95,
           97
-        ]
+        ],
+        "featured": true,
+        "selectionFamily": "compute",
+        "selectionFamilyLabel": "芯片、电脑与企业软件"
       },
       {
         "slug": "56-standard-oil",
@@ -5778,7 +5809,10 @@
         "range": [
           95,
           95
-        ]
+        ],
+        "featured": true,
+        "selectionFamily": "energy",
+        "selectionFamilyLabel": "能源与动力"
       },
       {
         "slug": "veolia",
@@ -5827,7 +5861,10 @@
         "range": [
           95,
           95
-        ]
+        ],
+        "featured": true,
+        "selectionFamily": "foundation",
+        "selectionFamilyLabel": "材料、工程与制造"
       },
       {
         "slug": "64-us-steel",
@@ -5876,7 +5913,10 @@
         "range": [
           94,
           94
-        ]
+        ],
+        "featured": true,
+        "selectionFamily": "foundation",
+        "selectionFamilyLabel": "材料、工程与制造"
       },
       {
         "slug": "95-texas-instruments",
@@ -5925,7 +5965,10 @@
         "range": [
           93,
           95
-        ]
+        ],
+        "featured": true,
+        "selectionFamily": "compute",
+        "selectionFamilyLabel": "芯片、电脑与企业软件"
       },
       {
         "slug": "corning",
@@ -5974,7 +6017,10 @@
         "range": [
           93,
           95
-        ]
+        ],
+        "featured": true,
+        "selectionFamily": "light",
+        "selectionFamilyLabel": "光学与精密技术"
       },
       {
         "slug": "92-asml",
@@ -6023,7 +6069,10 @@
         "range": [
           92,
           96
-        ]
+        ],
+        "featured": true,
+        "selectionFamily": "light",
+        "selectionFamilyLabel": "光学与精密技术"
       },
       {
         "slug": "93-tsmc",
@@ -6072,7 +6121,10 @@
         "range": [
           92,
           96
-        ]
+        ],
+        "featured": true,
+        "selectionFamily": "compute",
+        "selectionFamilyLabel": "芯片、电脑与企业软件"
       },
       {
         "slug": "195-hughes",
@@ -6121,7 +6173,10 @@
         "range": [
           91,
           95
-        ]
+        ],
+        "featured": true,
+        "selectionFamily": "light",
+        "selectionFamilyLabel": "光学与精密技术"
       },
       {
         "slug": "lilly",
@@ -6170,7 +6225,10 @@
         "range": [
           92,
           94
-        ]
+        ],
+        "featured": true,
+        "selectionFamily": "health",
+        "selectionFamilyLabel": "医疗与生命科学"
       },
       {
         "slug": "merck",
@@ -6224,7 +6282,10 @@
         "range": [
           92,
           94
-        ]
+        ],
+        "featured": true,
+        "selectionFamily": "health",
+        "selectionFamilyLabel": "医疗与生命科学"
       },
       {
         "slug": "67-toyota",
@@ -6273,7 +6334,10 @@
         "range": [
           93,
           93
-        ]
+        ],
+        "featured": true,
+        "selectionFamily": "foundation",
+        "selectionFamilyLabel": "材料、工程与制造"
       },
       {
         "slug": "01-amazon",
@@ -6327,7 +6391,10 @@
         "range": [
           91,
           95
-        ]
+        ],
+        "featured": true,
+        "selectionFamily": "network",
+        "selectionFamilyLabel": "互联与数字平台"
       },
       {
         "slug": "10-microsoft",
@@ -6376,7 +6443,10 @@
         "range": [
           91,
           95
-        ]
+        ],
+        "featured": true,
+        "selectionFamily": "compute",
+        "selectionFamilyLabel": "芯片、电脑与企业软件"
       },
       {
         "slug": "80-arkwright",
@@ -6425,7 +6495,10 @@
         "range": [
           91,
           93
-        ]
+        ],
+        "featured": true,
+        "selectionFamily": "foundation",
+        "selectionFamilyLabel": "材料、工程与制造"
       },
       {
         "slug": "137-visa",
@@ -6474,7 +6547,10 @@
         "range": [
           92,
           92
-        ]
+        ],
+        "featured": true,
+        "selectionFamily": "finance",
+        "selectionFamilyLabel": "金融、风险与资本"
       },
       {
         "slug": "62-siemens",
@@ -6523,7 +6599,10 @@
         "range": [
           92,
           92
-        ]
+        ],
+        "featured": true,
+        "selectionFamily": "foundation",
+        "selectionFamilyLabel": "材料、工程与制造"
       },
       {
         "slug": "82-john-deere",
@@ -6572,7 +6651,10 @@
         "range": [
           92,
           92
-        ]
+        ],
+        "featured": true,
+        "selectionFamily": "foundation",
+        "selectionFamilyLabel": "材料、工程与制造"
       },
       {
         "slug": "carrier",
@@ -6621,7 +6703,10 @@
         "range": [
           92,
           92
-        ]
+        ],
+        "featured": true,
+        "selectionFamily": "foundation",
+        "selectionFamilyLabel": "材料、工程与制造"
       },
       {
         "slug": "32-walmart",
@@ -6670,7 +6755,10 @@
         "range": [
           91,
           91
-        ]
+        ],
+        "featured": true,
+        "selectionFamily": "commerce",
+        "selectionFamilyLabel": "消费与流通"
       },
       {
         "slug": "61-dupont",
@@ -6719,7 +6807,10 @@
         "range": [
           91,
           91
-        ]
+        ],
+        "featured": true,
+        "selectionFamily": "foundation",
+        "selectionFamilyLabel": "材料、工程与制造"
       },
       {
         "slug": "02-google",
@@ -6748,7 +6839,16 @@
         "counterexample": "早期搜索和广告模式有多家先驱；Transformer源自Google研究但现代AI由多方实现，广告垄断、个人信息和信息偏差亦是代价。",
         "confidence": "历史及实际部署证据较充分；公司独立归因仍有限",
         "source": "https://arxiv.org/abs/1706.03762",
-        "extraSources": [],
+        "extraSources": [
+          {
+            "label": "AlphaFold 3同行评审论文",
+            "url": "https://doi.org/10.1038/s41586-024-07487-w"
+          },
+          {
+            "label": "2024年诺贝尔化学奖",
+            "url": "https://www.nobelprize.org/prizes/chemistry/2024/press-release/"
+          }
+        ],
         "path": "cases/02-google.md",
         "diagram": "visuals/02-google.svg",
         "currentPath": "history/civilization/current-business.md#current-02-google",
@@ -6768,7 +6868,10 @@
         "range": [
           89,
           93
-        ]
+        ],
+        "featured": true,
+        "selectionFamily": "ai",
+        "selectionFamilyLabel": "AI与前沿工程"
       },
       {
         "slug": "03-apple",
@@ -6822,7 +6925,10 @@
         "range": [
           89,
           93
-        ]
+        ],
+        "featured": true,
+        "selectionFamily": "compute",
+        "selectionFamilyLabel": "芯片、电脑与企业软件"
       },
       {
         "slug": "84-maersk",
@@ -6871,7 +6977,10 @@
         "range": [
           90,
           90
-        ]
+        ],
+        "featured": true,
+        "selectionFamily": "foundation",
+        "selectionFamilyLabel": "材料、工程与制造"
       },
       {
         "slug": "224-otis",
@@ -6920,7 +7029,10 @@
         "range": [
           89,
           91
-        ]
+        ],
+        "featured": true,
+        "selectionFamily": "foundation",
+        "selectionFamilyLabel": "材料、工程与制造"
       },
       {
         "slug": "102-arm",
@@ -6969,7 +7081,10 @@
         "range": [
           87,
           91
-        ]
+        ],
+        "featured": true,
+        "selectionFamily": "compute",
+        "selectionFamilyLabel": "芯片、电脑与企业软件"
       },
       {
         "slug": "51-nvidia",
@@ -7018,7 +7133,10 @@
         "range": [
           85,
           93
-        ]
+        ],
+        "featured": true,
+        "selectionFamily": "ai",
+        "selectionFamilyLabel": "AI与前沿工程"
       },
       {
         "slug": "78-jpmorgan",
@@ -7067,7 +7185,10 @@
         "range": [
           88,
           88
-        ]
+        ],
+        "featured": true,
+        "selectionFamily": "finance",
+        "selectionFamilyLabel": "金融、风险与资本"
       },
       {
         "slug": "176-alcoa",
@@ -7116,7 +7237,10 @@
         "range": [
           87,
           89
-        ]
+        ],
+        "featured": true,
+        "selectionFamily": "foundation",
+        "selectionFamilyLabel": "材料、工程与制造"
       },
       {
         "slug": "73-boeing",
@@ -7165,7 +7289,10 @@
         "range": [
           87,
           89
-        ]
+        ],
+        "featured": true,
+        "selectionFamily": "foundation",
+        "selectionFamilyLabel": "材料、工程与制造"
       },
       {
         "slug": "medtronic",
@@ -7214,7 +7341,10 @@
         "range": [
           87,
           89
-        ]
+        ],
+        "featured": true,
+        "selectionFamily": "health",
+        "selectionFamilyLabel": "医疗与生命科学"
       },
       {
         "slug": "roche",
@@ -7263,7 +7393,10 @@
         "range": [
           87,
           89
-        ]
+        ],
+        "featured": true,
+        "selectionFamily": "health",
+        "selectionFamilyLabel": "医疗与生命科学"
       },
       {
         "slug": "161-rca",
@@ -7312,7 +7445,10 @@
         "range": [
           86,
           88
-        ]
+        ],
+        "featured": true,
+        "selectionFamily": "media",
+        "selectionFamilyLabel": "媒体与文化娱乐"
       },
       {
         "slug": "162-ncr",
@@ -7361,7 +7497,10 @@
         "range": [
           86,
           88
-        ]
+        ],
+        "featured": true,
+        "selectionFamily": "finance",
+        "selectionFamilyLabel": "金融、风险与资本"
       },
       {
         "slug": "72-kodak",
@@ -7410,7 +7549,10 @@
         "range": [
           86,
           88
-        ]
+        ],
+        "featured": true,
+        "selectionFamily": "light",
+        "selectionFamilyLabel": "光学与精密技术"
       },
       {
         "slug": "74-nestle",
@@ -7459,7 +7601,10 @@
         "range": [
           86,
           88
-        ]
+        ],
+        "featured": true,
+        "selectionFamily": "commerce",
+        "selectionFamilyLabel": "消费与流通"
       },
       {
         "slug": "103-qualcomm",
@@ -7508,7 +7653,10 @@
         "range": [
           85,
           89
-        ]
+        ],
+        "featured": true,
+        "selectionFamily": "compute",
+        "selectionFamilyLabel": "芯片、电脑与企业软件"
       },
       {
         "slug": "115-cisco",
@@ -7557,7 +7705,10 @@
         "range": [
           85,
           89
-        ]
+        ],
+        "featured": true,
+        "selectionFamily": "network",
+        "selectionFamilyLabel": "互联与数字平台"
       },
       {
         "slug": "117-sap",
@@ -7606,7 +7757,10 @@
         "range": [
           85,
           89
-        ]
+        ],
+        "featured": true,
+        "selectionFamily": "compute",
+        "selectionFamilyLabel": "芯片、电脑与企业软件"
       },
       {
         "slug": "201-fanuc",
@@ -7655,7 +7809,10 @@
         "range": [
           85,
           87
-        ]
+        ],
+        "featured": true,
+        "selectionFamily": "foundation",
+        "selectionFamilyLabel": "材料、工程与制造"
       },
       {
         "slug": "113-huawei",
@@ -7704,7 +7861,10 @@
         "range": [
           84,
           88
-        ]
+        ],
+        "featured": true,
+        "selectionFamily": "network",
+        "selectionFamilyLabel": "互联与数字平台"
       },
       {
         "slug": "116-oracle",
@@ -7753,7 +7913,10 @@
         "range": [
           84,
           88
-        ]
+        ],
+        "featured": true,
+        "selectionFamily": "compute",
+        "selectionFamilyLabel": "芯片、电脑与企业软件"
       },
       {
         "slug": "94-samsung",
@@ -7802,7 +7965,10 @@
         "range": [
           84,
           88
-        ]
+        ],
+        "featured": true,
+        "selectionFamily": "compute",
+        "selectionFamilyLabel": "芯片、电脑与企业软件"
       },
       {
         "slug": "63-pennsylvania-railroad",
@@ -7851,7 +8017,10 @@
         "range": [
           82,
           86
-        ]
+        ],
+        "featured": true,
+        "selectionFamily": "foundation",
+        "selectionFamilyLabel": "材料、工程与制造"
       },
       {
         "slug": "98-xerox",
@@ -7905,7 +8074,10 @@
         "range": [
           82,
           86
-        ]
+        ],
+        "featured": true,
+        "selectionFamily": "compute",
+        "selectionFamilyLabel": "芯片、电脑与企业软件"
       },
       {
         "slug": "16-disney",
@@ -7954,7 +8126,10 @@
         "range": [
           82,
           84
-        ]
+        ],
+        "featured": true,
+        "selectionFamily": "media",
+        "selectionFamilyLabel": "媒体与文化娱乐"
       },
       {
         "slug": "34-pg",
@@ -8003,7 +8178,10 @@
         "range": [
           82,
           84
-        ]
+        ],
+        "featured": true,
+        "selectionFamily": "commerce",
+        "selectionFamilyLabel": "消费与流通"
       },
       {
         "slug": "37-nintendo",
@@ -8052,7 +8230,10 @@
         "range": [
           82,
           84
-        ]
+        ],
+        "featured": true,
+        "selectionFamily": "media",
+        "selectionFamilyLabel": "媒体与文化娱乐"
       },
       {
         "slug": "illumina",
@@ -8101,7 +8282,10 @@
         "range": [
           80,
           86
-        ]
+        ],
+        "featured": true,
+        "selectionFamily": "health",
+        "selectionFamilyLabel": "医疗与生命科学"
       },
       {
         "slug": "novartis",
@@ -8150,7 +8334,10 @@
         "range": [
           80,
           86
-        ]
+        ],
+        "featured": true,
+        "selectionFamily": "health",
+        "selectionFamilyLabel": "医疗与生命科学"
       },
       {
         "slug": "12-mcdonalds",
@@ -8199,7 +8386,10 @@
         "range": [
           81,
           83
-        ]
+        ],
+        "featured": true,
+        "selectionFamily": "commerce",
+        "selectionFamilyLabel": "消费与流通"
       },
       {
         "slug": "118-adobe",
@@ -8248,7 +8438,10 @@
         "range": [
           81,
           83
-        ]
+        ],
+        "featured": true,
+        "selectionFamily": "compute",
+        "selectionFamilyLabel": "芯片、电脑与企业软件"
       },
       {
         "slug": "trumpf",
@@ -8297,7 +8490,10 @@
         "range": [
           81,
           83
-        ]
+        ],
+        "featured": true,
+        "selectionFamily": "light",
+        "selectionFamilyLabel": "光学与精密技术"
       },
       {
         "slug": "185-aig",
@@ -8351,7 +8547,10 @@
         "range": [
           79,
           83
-        ]
+        ],
+        "featured": false,
+        "selectionFamily": null,
+        "selectionFamilyLabel": null
       },
       {
         "slug": "188-caterpillar",
@@ -8400,7 +8599,10 @@
         "range": [
           80,
           82
-        ]
+        ],
+        "featured": false,
+        "selectionFamily": null,
+        "selectionFamilyLabel": null
       },
       {
         "slug": "210-parker-hannifin",
@@ -8449,7 +8651,10 @@
         "range": [
           80,
           82
-        ]
+        ],
+        "featured": false,
+        "selectionFamily": null,
+        "selectionFamilyLabel": null
       },
       {
         "slug": "221-atlas-copco",
@@ -8498,7 +8703,10 @@
         "range": [
           80,
           82
-        ]
+        ],
+        "featured": false,
+        "selectionFamily": null,
+        "selectionFamilyLabel": null
       },
       {
         "slug": "222-skf",
@@ -8547,7 +8755,10 @@
         "range": [
           80,
           82
-        ]
+        ],
+        "featured": false,
+        "selectionFamily": null,
+        "selectionFamilyLabel": null
       },
       {
         "slug": "231-alfa-laval",
@@ -8596,7 +8807,10 @@
         "range": [
           80,
           82
-        ]
+        ],
+        "featured": false,
+        "selectionFamily": null,
+        "selectionFamilyLabel": null
       },
       {
         "slug": "thermofisher",
@@ -8645,7 +8859,10 @@
         "range": [
           79,
           81
-        ]
+        ],
+        "featured": false,
+        "selectionFamily": null,
+        "selectionFamilyLabel": null
       },
       {
         "slug": "168-hd-hyundai-heavy-industries",
@@ -8694,7 +8911,10 @@
         "range": [
           77,
           81
-        ]
+        ],
+        "featured": false,
+        "selectionFamily": null,
+        "selectionFamilyLabel": null
       },
       {
         "slug": "27-southwest",
@@ -8743,7 +8963,10 @@
         "range": [
           77,
           81
-        ]
+        ],
+        "featured": false,
+        "selectionFamily": null,
+        "selectionFamilyLabel": null
       },
       {
         "slug": "39-berkshire",
@@ -8792,7 +9015,10 @@
         "range": [
           77,
           81
-        ]
+        ],
+        "featured": false,
+        "selectionFamily": null,
+        "selectionFamilyLabel": null
       },
       {
         "slug": "209-smc",
@@ -8841,7 +9067,10 @@
         "range": [
           76,
           80
-        ]
+        ],
+        "featured": false,
+        "selectionFamily": null,
+        "selectionFamilyLabel": null
       },
       {
         "slug": "04-facebook",
@@ -8890,7 +9119,10 @@
         "range": [
           76,
           78
-        ]
+        ],
+        "featured": false,
+        "selectionFamily": null,
+        "selectionFamilyLabel": null
       },
       {
         "slug": "24-fedex",
@@ -8939,7 +9171,10 @@
         "range": [
           76,
           78
-        ]
+        ],
+        "featured": false,
+        "selectionFamily": null,
+        "selectionFamilyLabel": null
       },
       {
         "slug": "yahoo",
@@ -8988,7 +9223,10 @@
         "range": [
           76,
           78
-        ]
+        ],
+        "featured": false,
+        "selectionFamily": null,
+        "selectionFamilyLabel": null
       },
       {
         "slug": "126-catl",
@@ -9037,7 +9275,10 @@
         "range": [
           74,
           80
-        ]
+        ],
+        "featured": false,
+        "selectionFamily": null,
+        "selectionFamilyLabel": null
       },
       {
         "slug": "42-tesla",
@@ -9086,7 +9327,10 @@
         "range": [
           74,
           80
-        ]
+        ],
+        "featured": false,
+        "selectionFamily": null,
+        "selectionFamilyLabel": null
       },
       {
         "slug": "longi",
@@ -9135,7 +9379,10 @@
         "range": [
           74,
           80
-        ]
+        ],
+        "featured": false,
+        "selectionFamily": null,
+        "selectionFamilyLabel": null
       },
       {
         "slug": "207-keyence",
@@ -9184,7 +9431,10 @@
         "range": [
           75,
           77
-        ]
+        ],
+        "featured": false,
+        "selectionFamily": null,
+        "selectionFamilyLabel": null
       },
       {
         "slug": "19-yc",
@@ -9233,7 +9483,10 @@
         "range": [
           72,
           76
-        ]
+        ],
+        "featured": false,
+        "selectionFamily": null,
+        "selectionFamilyLabel": null
       },
       {
         "slug": "43-spacex",
@@ -9282,7 +9535,10 @@
         "range": [
           72,
           76
-        ]
+        ],
+        "featured": false,
+        "selectionFamily": null,
+        "selectionFamilyLabel": null
       },
       {
         "slug": "52-openai",
@@ -9311,7 +9567,12 @@
         "counterexample": "模型研究并非一家独有，Google Transformer、GPU和公开研究是前提；2022年以来时间短，可靠性、劳动力影响、隐私和能耗尚未有长期证据，不能按假设中的AGI评分。",
         "confidence": "前沿或时间较短；长期影响不确定",
         "source": "https://openai.com/index/chatgpt/",
-        "extraSources": [],
+        "extraSources": [
+          {
+            "label": "ChatGPT 2022年发布公告",
+            "url": "https://openai.com/index/chatgpt/"
+          }
+        ],
         "path": "cases/52-openai.md",
         "diagram": "visuals/52-openai.svg",
         "currentPath": "history/civilization/current-business.md#current-52-openai",
@@ -9320,7 +9581,7 @@
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 83,
         "rank": 83,
-        "tier": "推荐阅读",
+        "tier": "前沿专题精选（例外）",
         "detailPath": "history/civilization/impact-ranking.md#impact-52-openai",
         "scenarioScores": {
           "baseline": 73,
@@ -9331,7 +9592,11 @@
         "range": [
           68,
           78
-        ]
+        ],
+        "featured": true,
+        "selectionFamily": "ai",
+        "selectionFamilyLabel": "AI与前沿工程",
+        "editorialException": "2022年ChatGPT推动生成式AI的大众使用；作为前沿观察的编辑例外入选，不改变73分、并列第83名或82分评分线。"
       },
       {
         "slug": "biontech",
@@ -9380,7 +9645,10 @@
         "range": [
           68,
           78
-        ]
+        ],
+        "featured": false,
+        "selectionFamily": null,
+        "selectionFamilyLabel": null
       },
       {
         "slug": "05-tencent",
@@ -9429,7 +9697,10 @@
         "range": [
           69,
           75
-        ]
+        ],
+        "featured": false,
+        "selectionFamily": null,
+        "selectionFamilyLabel": null
       },
       {
         "slug": "18-netflix",
@@ -9478,7 +9749,10 @@
         "range": [
           69,
           75
-        ]
+        ],
+        "featured": false,
+        "selectionFamily": null,
+        "selectionFamilyLabel": null
       },
       {
         "slug": "131-stripe",
@@ -9527,7 +9801,10 @@
         "range": [
           67,
           71
-        ]
+        ],
+        "featured": false,
+        "selectionFamily": null,
+        "selectionFamilyLabel": null
       },
       {
         "slug": "20-uber",
@@ -9576,7 +9853,10 @@
         "range": [
           66,
           70
-        ]
+        ],
+        "featured": false,
+        "selectionFamily": null,
+        "selectionFamilyLabel": null
       },
       {
         "slug": "22-airbnb",
@@ -9625,7 +9905,10 @@
         "range": [
           66,
           70
-        ]
+        ],
+        "featured": false,
+        "selectionFamily": null,
+        "selectionFamilyLabel": null
       },
       {
         "slug": "128-bytedance",
@@ -9674,7 +9957,10 @@
         "range": [
           60,
           68
-        ]
+        ],
+        "featured": false,
+        "selectionFamily": null,
+        "selectionFamilyLabel": null
       },
       {
         "slug": "crispr",
@@ -9723,17 +10009,24 @@
         "range": [
           51,
           57
-        ]
+        ],
+        "featured": false,
+        "selectionFamily": null,
+        "selectionFamilyLabel": null
       }
     ],
     "path": "history/civilization/impact-ranking.md",
     "data": "history/civilization/impact-ranking.json",
     "csv": "history/civilization/impact-ranking.csv",
-    "diagram": "history/civilization/portfolio/impact-ranking.svg"
+    "diagram": "history/civilization/portfolio/impact-ranking.svg",
+    "featuredCount": 63,
+    "editorialExceptions": [
+      "52-openai"
+    ]
   },
   "selection": {
-    "count": 62,
-    "recommendedCount": 29,
+    "count": 63,
+    "recommendedCount": 28,
     "groups": [
       {
         "id": "energy",
@@ -9810,11 +10103,10 @@
       {
         "id": "network",
         "title": "互联与数字平台",
-        "impact": "跨距离发现、交流与协作",
-        "count": 4,
+        "impact": "跨距离发现、交流与协作；谷歌的搜索与广告故事仍在原档案，精选卡归入AI以避免重复计数。",
+        "count": 3,
         "slugs": [
           "01-amazon",
-          "02-google",
           "115-cisco",
           "113-huawei"
         ]
@@ -9822,10 +10114,12 @@
       {
         "id": "ai",
         "title": "AI与前沿工程",
-        "impact": "用计算与工程打开新的能力",
-        "count": 1,
+        "impact": "理解三层能力：英伟达提供并行算力，Google DeepMind把AI用于科学，OpenAI推动生成式AI成为大众与开发者的工具。",
+        "count": 3,
         "slugs": [
-          "51-nvidia"
+          "02-google",
+          "51-nvidia",
+          "52-openai"
         ]
       },
       {
@@ -10361,6 +10655,62 @@
       }
     ],
     "storyPath": "history/civilization/featured-stories.md",
-    "checked": "2027-01-01"
+    "checked": "2027-01-01",
+    "scoreSelectedCount": 62,
+    "editorialExceptions": [
+      "52-openai"
+    ],
+    "spotlights": [
+      {
+        "slug": "02-google",
+        "name": "谷歌 Google／DeepMind",
+        "year": "2016–2024",
+        "title": "从围棋到生命分子：AlphaFold 3如何帮助科学家理解生命",
+        "story": "2016年AlphaGo在围棋挑战中击败李世石；DeepMind随后把机器学习用于蛋白质结构预测。2020年AlphaFold 2在CASP14取得突破，2024年5月Google DeepMind与Isomorphic Labs共同发表AlphaFold 3，让模型进一步预测蛋白质、DNA、RNA及小分子等组成的复合物结构。",
+        "risk": "结构预测不是实验测量、临床疗效或药物获批；模型不保证任何相互作用结果正确；药物研发仍需实验、毒理、安全性和临床试验。2024年诺贝尔奖表彰结构预测工作，不是单独授予AlphaFold 3。",
+        "products": "Google Search、Android、GCP、Gemini；DeepMind AlphaGo、AlphaFold 2、AlphaFold 3（与Isomorphic Labs共同开发）",
+        "impact": "搜索将信息变得容易发现；DeepMind的AlphaFold系列为生物研究提供结构预测工具，帮助科学家选择更有价值的实验候选路径。这是AI由处理信息延伸到科学研究的代表，尚不能直接推定治病结果。",
+        "steps": "2016 AlphaGo展示策略学习能力 → 2018 AlphaFold在CASP13表现领先 → 2020 AlphaFold 2在CASP14取得突破 → 2024 AlphaFold 3扩展到复合分子结构预测。Google的搜索、云、AI与科学研究分别构成不同贡献。",
+        "actors": "Demis Hassabis、John Jumper、AlphaFold研究团队及Isomorphic Labs合作团队",
+        "sceneImage": "history/civilization/ai-frontier/google-alphafold3.jpg",
+        "sceneKind": "原创科学场景示意",
+        "sceneCaption": "2024年，伦敦AI生物学研究环境的原创概念画。屏幕分子为教学示意，而非真实AlphaFold输出、实测结构或实拍照片。",
+        "sceneSource": "https://blog.google/innovation-and-ai/products/google-deepmind-isomorphic-alphafold-3-ai-model/",
+        "sceneCredit": "本书生成式原创编辑插画",
+        "creditPath": "credits.html#v46",
+        "source": [
+          "https://doi.org/10.1038/s41586-024-07487-w",
+          "https://blog.google/innovation-and-ai/products/google-deepmind-isomorphic-alphafold-3-ai-model/",
+          "https://www.nobelprize.org/prizes/chemistry/2024/press-release/"
+        ],
+        "path": "history/civilization/ai-frontier.md#google-deepmind",
+        "originPath": "history/civilization/deep/classic-stories.md#classic-02-google"
+      },
+      {
+        "slug": "52-openai",
+        "name": "OpenAI",
+        "year": "2022–2025",
+        "title": "ChatGPT：让普通人用一句话调用人工智能",
+        "story": "2022年11月30日，OpenAI将ChatGPT以研究预览形式向公众开放。此前的大模型技术多由研究人员及开发者使用，而自然语言对话、反馈与产品界面让更多普通用户能够尝试写作、学习、编程等任务，推动生成式AI产品与应用生态的扩张。",
+        "risk": "OpenAI并非独立发明生成式AI，现代模型依赖公开研究、Transformer、GPU、数据及人类反馈。模型可能编造事实、产生偏差或泄露敏感信息；长期生产率、劳动力与环境效应仍待验证。",
+        "products": "ChatGPT、GPT系列、API、Codex；模型、对话产品和开发者工具分别服务不同需求",
+        "impact": "让AI从研究与专门接口进入大众交互界面，并允许开发者借助API构建新工具；是否提高长期生产率及创造社会净收益，需要用独立数据、任务测试和风险追踪验证。",
+        "steps": "2015成立 → 2020 GPT-3和API面向开发者 → 2022 ChatGPT研究预览 → 2023 GPT-4及订阅产品 → 后续模型、企业应用与编程工具扩展。付费订阅及API使用构成可经营的路径。",
+        "actors": "OpenAI多学科研究、工程、产品与人类反馈团队；2015年创办团队及后续成员",
+        "sceneImage": "history/civilization/deep/scene-images/52-openai-scene.jpg",
+        "sceneKind": "原创历史场景复原",
+        "sceneCaption": "2022年，公众试用对话式AI的原创场景。不是实际发布会照片或真实产品界面截图。",
+        "sceneSource": "https://openai.com/index/chatgpt/",
+        "sceneCredit": "本书生成式原创编辑插画",
+        "creditPath": "credits.html#v36",
+        "source": [
+          "https://openai.com/index/chatgpt/",
+          "https://openai.com/index/openai-api/",
+          "https://openai.com/index/gpt-4-research/"
+        ],
+        "path": "history/civilization/ai-frontier.md#openai",
+        "originPath": "history/civilization/deep/classic-stories.md#classic-52-openai"
+      }
+    ]
   }
 }

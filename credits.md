@@ -916,3 +916,10 @@
 - [任天堂 Nintendo｜电视不只是观看，也可以参与故事](history/civilization/selection-scenes/37-nintendo.jpg)：1983，日本，家庭客厅与电视游戏机。 [事件依据](https://www.nintendo.co.jp/corporate/en/history/index.html)。
 - [麦当劳 McDonald’s｜把一家小餐厅的方法复制到许多城市](history/civilization/selection-scenes/12-mcdonalds.jpg)：1948—1955，美国加州圣贝纳迪诺及伊利诺伊州。 [事件依据](https://corporate.mcdonalds.com/corpmcd/our-company/who-we-are/our-history.html)。
 - [奥多比 Adobe｜屏幕上的设计，怎样准确地印到纸上？](history/civilization/selection-scenes/118-adobe.jpg)：1985，美国加州，个人电脑与激光打印的早期办公场景。 [事件依据](https://collections.museumsvictoria.com.au/articles/1666)。
+
+
+<a name="v46"></a>
+
+## V4.6 AI科学与生成式AI
+
+- [AlphaFold 3科学场景](history/civilization/ai-frontier/google-alphafold3.jpg)：原创科学示意，非实拍、非真实结构或模型预测；[Nature论文](https://doi.org/10.1038/s41586-024-07487-w)。OpenAI经典场景沿用V3.6原创图。

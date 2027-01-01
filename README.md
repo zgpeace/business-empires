@@ -1,4 +1,4 @@
-# 图解商业帝国｜改变现代商业文明的62个精选研究对象
+# 图解商业帝国｜改变现代商业文明的63个精选研究对象
 
 **写作初心：让每个人发挥所长，让更多人的生活变得更好。** 商业的分工、交换和创新可能创造共同价值，也必须检验污染、健康安全、劳动与公平竞争等代价。不是市值榜，而是人类如何拥有更好的生活。
 
@@ -8,9 +8,9 @@
 
 从美索不达米亚、古埃及、货币与信用，到股市、风险投资、工业革命和战争重建，理解为什么陌生人能够合作。
 
-## 一、按十种能力读62家精选企业
+## 一、按十种能力读63家精选企业
 
-82分以上全部入选，包含并列第60名的三家。分类是阅读路线，不是人为分配名额。同一主体只分到一个主类，其他贡献在原文中交叉阅读。42家沿用既有经典原图与故事，20家新增可核验场景、产品成长和反例。
+82分及以上62家全部入选（含并列第60名三家），另纳入OpenAI作为前沿专题编辑例外，共63家；OpenAI仍为73分、并列第83名，不调整评分。分类是阅读路线，不是人为分配名额。同一主体只分到一个主类，其他贡献在原文中交叉阅读。43家来自原50份深研，20家在上一版补齐经典场景；本版增加Google DeepMind与OpenAI的AI产品故事。
 
 ![现代产业生态概念全景](history/civilization/portfolio/panorama.jpg)
 
@@ -20,8 +20,8 @@
 | [材料、工程与制造](#selection-foundation) | 16 | 建城市、造车、把货运得更远 |
 | [光学与精密技术](#selection-light) | 5 | 看见、测量并加工微观世界 |
 | [芯片、电脑与企业软件](#selection-compute) | 15 | 让计算、账本和创意可以复制 |
-| [互联与数字平台](#selection-network) | 4 | 跨距离发现、交流与协作 |
-| [AI与前沿工程](#selection-ai) | 1 | 用计算与工程打开新的能力 |
+| [互联与数字平台](#selection-network) | 3 | 跨距离发现、交流与协作 |
+| [AI与前沿工程](#selection-ai) | 3 | AI算力、科学智能与生成式AI |
 | [医疗与生命科学](#selection-health) | 7 | 减少疾病与失能 |
 | [消费与流通](#selection-commerce) | 4 | 把商品和服务送到普通家庭 |
 | [金融、风险与资本](#selection-finance) | 3 | 陌生人能结算、融资并共同担风险 |
@@ -107,26 +107,27 @@
 
 <a name="selection-network"></a>
 
-### 互联与数字平台（4家）
+### 互联与数字平台（3家）
 
-跨距离发现、交流与协作
+跨距离发现、交流与协作。Google的搜索与广告[原经典故事](history/civilization/deep/classic-stories.md#classic-02-google)仍保留，主阅读卡移到AI分类，不重复计数。
 
 | 历史场景 | 企业 · 经典故事 · 核心产品及文明影响 |
 |---|---|
 | ![15美分，让小公司不必先买硬盘](history/civilization/deep/scene-images/01-amazon-scene.jpg) | **[亚马逊／AWS](cases/01-amazon.md) · 93分**<br>**经典故事：** [15美分，让小公司不必先买硬盘](history/civilization/deep/classic-stories.md#classic-01-amazon) — 2006年3月AWS推出S3。<br>**核心产品：** Marketplace、Prime、FBA、Amazon Ads、S3、EC2、Lambda、Bedrock<br>**文明影响：** 电商、履约及卖家平台降低跨距离购买成本，AWS按需租用计算资源使创业者不必先建服务器机房；S3、EC2、Lambda分别改变存储、算力和部署。<br>[产品成长史](products/01-amazon.md) · [机制图解](visuals/01-amazon.svg) · [经营档案](history/civilization/current-business.md#current-01-amazon) · [评分理由与反例](history/civilization/impact-ranking.md#impact-01-amazon) |
-| ![斯坦福宿舍里的搜索引擎和第一张支票](history/civilization/deep/scene-images/02-google-scene.jpg) | **[谷歌](cases/02-google.md) · 91分**<br>**经典故事：** [斯坦福宿舍里的搜索引擎和第一张支票](history/civilization/deep/classic-stories.md#classic-02-google) — 拉里·佩奇与谢尔盖·布林在斯坦福研究用网页链接评价页面重要性的搜索引擎。<br>**核心产品：** Google Search、YouTube、Android、Ads、GCP、Gemini<br>**文明影响：** 依靠网页链接分析、索引及搜索广告将海量信息转化为可发现、有商业回报的服务；Android、浏览器、地图和Transformer研究进一步支持数字经济。<br>[产品成长史](products/02-google.md) · [机制图解](visuals/02-google.svg) · [经营档案](history/civilization/current-business.md#current-02-google) · [评分理由与反例](history/civilization/impact-ranking.md#impact-02-google) |
 | ![不能对话的两个网络让夫妻团队看到市场](history/civilization/deep/scene-images/115-cisco-scene.jpg) | **[思科](cases/115-cisco.md) · 87分**<br>**经典故事：** [不能对话的两个网络让夫妻团队看到市场](history/civilization/deep/classic-stories.md#classic-115-cisco) — 思科公司历史记录1984年由莱昂纳德·波萨克与桑迪·勒纳创立。<br>**核心产品：** 交换机、路由器、Webex、Splunk、安全软件、AI网络<br>**文明影响：** 将路由器、交换设备和网络管理系统化商业推广，帮助企业、校园及运营商连接不同计算机，互联网协议成为可部署的商业基础设施。<br>[产品成长史](products/115-cisco.md) · [机制图解](visuals/115-cisco.svg) · [经营档案](history/civilization/current-business.md#current-115-cisco) · [评分理由与反例](history/civilization/impact-ranking.md#impact-115-cisco) |
 | ![从代理商到自己设计农村交换机](history/civilization/deep/scene-images/113-huawei-scene.jpg) | **[华为](cases/113-huawei.md) · 86分**<br>**经典故事：** [从代理商到自己设计农村交换机](history/civilization/deep/classic-stories.md#classic-113-huawei) — 华为公司时间线记载1987年以代理交换设备起步，1990年开始自主PBX研发，1992年推出农村数字交换方案C&C08，1995年销售约15亿元、主要来自农村市场。<br>**核心产品：** 基站、Mate/Pura、昇腾、鲲鹏、华为云、FusionSolar、智能驾驶解决方案<br>**文明影响：** 从交换机扩展至光网、移动基站及终端，参与低成本大规模通信建设，把远程联络与数字服务送到更多人和企业；跨行业影响来自网络普及。<br>[产品成长史](products/113-huawei.md) · [机制图解](visuals/113-huawei.svg) · [经营档案](history/civilization/current-business.md#current-113-huawei) · [评分理由与反例](history/civilization/impact-ranking.md#impact-113-huawei) |
 
 <a name="selection-ai"></a>
 
-### AI与前沿工程（1家）
+### AI与前沿工程（3家）
 
-用计算与工程打开新的能力
+从AI算力（英伟达）、科学智能（Google DeepMind）到大众及企业生成式AI（OpenAI）。三家形成协作关系，不代表唯一的技术来源。
 
 | 历史场景 | 企业 · 经典故事 · 核心产品及文明影响 |
 |---|---|
+| ![从围棋到生命分子：AlphaFold 3如何帮助科学家理解生命](history/civilization/ai-frontier/google-alphafold3.jpg) | **[谷歌 Google／DeepMind](cases/02-google.md) · 91分**<br>**经典故事：** [从围棋到生命分子：AlphaFold 3如何帮助科学家理解生命](history/civilization/ai-frontier.md#google-deepmind) — 2016年AlphaGo在围棋挑战中击败李世石；DeepMind随后把机器学习用于蛋白质结构预测。2020年AlphaFold 2在CASP14取得突破，2024年5月Google DeepMind与Isomorphic Labs共同发表AlphaFold 3，让模型进一步预测蛋白质、DNA、RNA及小分子等组成的复合物结构。<br>**核心产品：** Google Search、Android、GCP、Gemini；DeepMind AlphaGo、AlphaFold 2、AlphaFold 3（与Isomorphic Labs共同开发）<br>**文明影响：** 搜索将信息变得容易发现；DeepMind的AlphaFold系列为生物研究提供结构预测工具，帮助科学家选择更有价值的实验候选路径。这是AI由处理信息延伸到科学研究的代表，尚不能直接推定治病结果。<br>[原经典故事](history/civilization/deep/classic-stories.md#classic-02-google) · [产品成长史](products/02-google.md) · [机制图解](visuals/02-google.svg) · [评分理由与反例](history/civilization/impact-ranking.md#impact-02-google) |
 | ![游戏显卡为什么帮助机器识别照片](history/civilization/deep/scene-images/51-nvidia-scene.jpg) | **[英伟达 NVIDIA](cases/51-nvidia.md) · 89分**<br>**经典故事：** [游戏显卡为什么帮助机器识别照片](history/civilization/deep/classic-stories.md#classic-51-nvidia) — 2012年Alex Krizhevsky、Ilya Sutskever、Geoffrey Hinton发表深度卷积网络研究，使用高效GPU实现训练，ImageNet实验误差大幅改善。<br>**核心产品：** Vera Rubin、Blackwell、CUDA、NVLink、InfiniBand、GeForce、汽车计算<br>**文明影响：** GPU并行计算、CUDA程序接口和连接体系把并行能力转化为研究者与开发者可复用的计算平台，现代图形、科学计算和AI训练广泛采用。<br>[产品成长史](products/51-nvidia.md) · [机制图解](visuals/51-nvidia.svg) · [经营档案](history/civilization/current-business.md#current-51-nvidia) · [评分理由与反例](history/civilization/impact-ranking.md#impact-51-nvidia) |
+| ![ChatGPT：让普通人用一句话调用人工智能](history/civilization/deep/scene-images/52-openai-scene.jpg) | **[OpenAI](cases/52-openai.md) · 73分（前沿专题例外）**<br>**经典故事：** [ChatGPT：让普通人用一句话调用人工智能](history/civilization/ai-frontier.md#openai) — 2022年11月30日，OpenAI将ChatGPT以研究预览形式向公众开放。此前的大模型技术多由研究人员及开发者使用，而自然语言对话、反馈与产品界面让更多普通用户能够尝试写作、学习、编程等任务，推动生成式AI产品与应用生态的扩张。<br>**核心产品：** ChatGPT、GPT系列、API、Codex；模型、对话产品和开发者工具分别服务不同需求<br>**文明影响：** 让AI从研究与专门接口进入大众交互界面，并允许开发者借助API构建新工具；是否提高长期生产率及创造社会净收益，需要用独立数据、任务测试和风险追踪验证。<br>[原经典故事](history/civilization/deep/classic-stories.md#classic-52-openai) · [产品成长史](products/52-openai.md) · [机制图解](visuals/52-openai.svg) · [评分理由与反例](history/civilization/impact-ranking.md#impact-52-openai) |
 
 <a name="selection-health"></a>
 
@@ -181,7 +182,7 @@
 | ![让动画故事从短片走进电影院](history/civilization/selection-scenes/16-disney.jpg) | **[迪士尼 Disney](cases/16-disney.md) · 83分**<br>**经典故事：** [让动画故事从短片走进电影院](history/civilization/featured-stories.md#featured-16-disney) — 动画短片已能吸引观众，但制作长片需要更多成本、专门工种和发行安排。<br>**核心产品：** 动画、主题乐园、Disney+、授权<br>**文明影响：** 动画、电影、角色授权、电视和主题乐园形成跨媒介内容体验，故事IP可延伸几十年并推动全球文化产业的商业组织。<br>[产品成长史](products/16-disney.md) · [机制图解](visuals/16-disney.svg) · [经营档案](history/civilization/current-business.md#current-16-disney) · [评分理由与反例](history/civilization/impact-ranking.md#impact-16-disney) |
 | ![电视不只是观看，也可以参与故事](history/civilization/selection-scenes/37-nintendo.jpg) | **[任天堂 Nintendo](cases/37-nintendo.md) · 83分**<br>**经典故事：** [电视不只是观看，也可以参与故事](history/civilization/featured-stories.md#featured-37-nintendo) — 家用电子游戏需要足够便宜的机器、丰富可靠的软件与便于学习的操作，单一种游戏或设备难持续吸引消费者。<br>**核心产品：** Famicom、Switch、Mario作品<br>**文明影响：** 协调主机、玩法、软件IP和开发者渠道，家用互动娱乐长期获得独特文化产品形态，扩大游戏产业与创作者职业。<br>[产品成长史](products/37-nintendo.md) · [机制图解](visuals/37-nintendo.svg) · [经营档案](history/civilization/current-business.md#current-37-nintendo) · [评分理由与反例](history/civilization/impact-ranking.md#impact-37-nintendo) |
 
-## 二、继续推荐阅读（29家）
+## 二、继续推荐阅读（28家）
 
 低于82分不是不重要；这里保留独立比较、责任案例和仍需长期证据的前沿企业。均有完整档案及排名理由。
 
@@ -205,7 +206,6 @@
 - [基恩士 KEYENCE](cases/207-keyence.md) · 76分 · 光学与精密技术 — 把光学传感、机器视觉与测量系统面向各种生产现场商品化，让工厂能识别缺陷并反馈，而不是只能按程序运行。 [详情与反例](history/civilization/impact-ranking.md#impact-207-keyence)
 - [Y Combinator 创业加速器](cases/19-yc.md) · 74分 · 金融、风险与资本 — 批次投资、SAFE、导师和融资网络降低部分早期创业组织成本，使小团队可以验证需求并连接资本；模式被许多加速器复制。 [详情与反例](history/civilization/impact-ranking.md#impact-19-yc)
 - [SpaceX](cases/43-spacex.md) · 74分 · AI与前沿工程 — 复用火箭一级并逐步高频商业发射，改变昂贵部件一次性消耗的成本结构；卫星发射、科研、通信与物流获得新的工程可能。 [详情与反例](history/civilization/impact-ranking.md#impact-43-spacex)
-- [OpenAI](cases/52-openai.md) · 73分 · AI与前沿工程 — 把语言模型作为通用聊天和API产品，让普通人与程序员能直接使用生成式AI；开发工作流、写作和知识服务已出现新用法。 [详情与反例](history/civilization/impact-ranking.md#impact-52-openai)
 - [BioNTech](history/civilization/companies/biontech.md) · 73分 · 医疗与生命科学 — 与辉瑞把mRNA疫苗从研发转为大规模疫情接种，验证了可快速调整候选序列的药物开发方式，形成新的生产与监管经验。 [详情与反例](history/civilization/impact-ranking.md#impact-biontech)
 - [腾讯 Tencent](cases/05-tencent.md) · 72分 · 互联与数字平台 — 把即时通信、微信支付、小程序及游戏发行合为移动入口，中国日常支付、社交和数字服务减少多个App之间的操作摩擦。 [详情与反例](history/civilization/impact-ranking.md#impact-05-tencent)
 - [奈飞 Netflix](cases/18-netflix.md) · 72分 · 媒体与文化娱乐 — 将DVD租赁推进按需流媒体订阅，互联网内容播放与视频制作合作改变家庭观看和发行模式，并带动流媒体服务范式。 [详情与反例](history/civilization/impact-ranking.md#impact-18-netflix)
@@ -217,7 +217,7 @@
 
 ## 三、专题与原研究档案
 
-[全部91个经营档案](history/civilization/current-business.md) · [原50深研及41个补充研究档案](README-RESEARCH-ARCHIVE.md) · [新增20篇经典故事](history/civilization/featured-stories.md) · [251案例逐案审计](history/civilization/portfolio-audit.md)
+[全部91个经营档案](history/civilization/current-business.md) · [原50深研及41个补充研究档案](README-RESEARCH-ARCHIVE.md) · [新增20篇经典故事](history/civilization/featured-stories.md) · [AI科学与生成式AI专题](history/civilization/ai-frontier.md) · [251案例逐案审计](history/civilization/portfolio-audit.md)
 
 [创始人和人物故事](history/civilization/founders.md) · [52个历史决策故事](history/civilization/deep/strategy-atlas.md) · [四大文明图谱](history/civilization/deep/README.md) · [责任案例：反例和安全](history/civilization/deep/responsibility.md)
 
@@ -225,9 +225,9 @@
 
 ## 四、商业文明影响力排名与理由（全部91个）
 
-影响深度25%、广度20%、已验证持续性25%、产业化15%、独立归因10%、可证实社会益处及代价5%。评分标准及总分与上版完全相同；同分并列。权重变动时57个对象三案均入选，临界席位保留不确定性。
+影响深度25%、广度20%、已验证持续性25%、产业化15%、独立归因10%、可证实社会益处及代价5%。评分标准及总分与上版完全相同；同分并列，62个达到原评分线、1个前沿专题例外。权重变动时57个对象三案均达到评分线，临界席位保留不确定性。
 
-![62个精选对象六维影响力排名](history/civilization/portfolio/impact-ranking.svg)
+![62个达到评分线对象的六维影响力排名](history/civilization/portfolio/impact-ranking.svg)
 
 [完整方法、91项逐个证据和反例](history/civilization/impact-ranking.md) · [CSV复算](history/civilization/impact-ranking.csv)
 
@@ -315,7 +315,7 @@
 | 80 | [基恩士 KEYENCE](cases/207-keyence.md) | **76** | 把光学传感、机器视觉与测量系统面向各种生产现场商品化，让工厂能识别缺陷并反馈，而不是只能按程序运行。 [六维及反例](history/civilization/impact-ranking.md#impact-207-keyence) |
 | 81 | [Y Combinator 创业加速器](cases/19-yc.md) | **74** | 批次投资、SAFE、导师和融资网络降低部分早期创业组织成本，使小团队可以验证需求并连接资本；模式被许多加速器复制。 [六维及反例](history/civilization/impact-ranking.md#impact-19-yc) |
 | 81 | [SpaceX](cases/43-spacex.md) | **74** | 复用火箭一级并逐步高频商业发射，改变昂贵部件一次性消耗的成本结构；卫星发射、科研、通信与物流获得新的工程可能。 [六维及反例](history/civilization/impact-ranking.md#impact-43-spacex) |
-| 83 | [OpenAI](cases/52-openai.md) | **73** | 把语言模型作为通用聊天和API产品，让普通人与程序员能直接使用生成式AI；开发工作流、写作和知识服务已出现新用法。 [六维及反例](history/civilization/impact-ranking.md#impact-52-openai) |
+| 83 | [OpenAI](cases/52-openai.md) | **73** | 把语言模型作为通用聊天和API产品，让普通人与程序员能直接使用生成式AI；开发工作流、写作和知识服务已出现新用法。 [六维及反例](history/civilization/impact-ranking.md#impact-52-openai) · 本版作为前沿专题例外纳入精选 |
 | 83 | [BioNTech](history/civilization/companies/biontech.md) | **73** | 与辉瑞把mRNA疫苗从研发转为大规模疫情接种，验证了可快速调整候选序列的药物开发方式，形成新的生产与监管经验。 [六维及反例](history/civilization/impact-ranking.md#impact-biontech) |
 | 85 | [腾讯 Tencent](cases/05-tencent.md) | **72** | 把即时通信、微信支付、小程序及游戏发行合为移动入口，中国日常支付、社交和数字服务减少多个App之间的操作摩擦。 [六维及反例](history/civilization/impact-ranking.md#impact-05-tencent) |
 | 85 | [奈飞 Netflix](cases/18-netflix.md) | **72** | 将DVD租赁推进按需流媒体订阅，互联网内容播放与视频制作合作改变家庭观看和发行模式，并带动流媒体服务范式。 [六维及反例](history/civilization/impact-ranking.md#impact-18-netflix) |

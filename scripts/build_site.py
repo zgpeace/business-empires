@@ -144,6 +144,10 @@ def build_data():
 
     for item in civilization["selection"]["newStories"]:
         galleries.append(dict(title=item["name"]+" · "+item["title"],src=item["sceneImage"],path=item["path"].replace(".md",".html"),kind=item["sceneKind"],slug=item["slug"]))
+    # The OpenAI scene is reused from the classic gallery, only add Google's new science illustration.
+    for item in civilization["selection"]["spotlights"]:
+        if item["slug"]=="02-google":
+            galleries.append(dict(title=item["name"]+" · "+item["title"],src=item["sceneImage"],path=item["path"].replace(".md",".html"),kind=item["sceneKind"],slug=item["slug"]))
     for g in civilization["groups"]:
         galleries.append(dict(title=g["title"],src=g["figure"],path="README.html",kind="商业文明精选",slug=""))
         for c in g["companies"]:
@@ -158,7 +162,7 @@ def build_data():
     galleries.append(dict(title="雅虎早期全球受众与浏览量（2000–2001）",src="history/civilization/yahoo-evidence.svg",path=current["path"].replace(".md",".html")+"#current-yahoo",kind="企业经营数据",slug="yahoo"))
     portfolio=civilization["portfolio"]
     ranking=civilization["ranking"]
-    galleries.append(dict(title="62个精选研究对象六维影响评分",src=ranking["diagram"],path=ranking["path"].replace(".md",".html"),kind="文明影响力评分",slug=""))
+    galleries.append(dict(title="62个达到评分线对象的六维影响评分",src=ranking["diagram"],path=ranking["path"].replace(".md",".html"),kind="文明影响力评分",slug=""))
     for key,title in (("poster","现代商业文明城市全景"),("diagram","十类能力与精选对象数量"),("metricsDiagram","十类产业最新经营证据")):
         galleries.append(dict(title=title,src=portfolio[key],path=current["path"].replace(".md",".html"),kind="企业经营数据",slug=""))
     for lesson in civilization["lessons"]:
@@ -194,7 +198,7 @@ def build_data():
                     models=len(datasets["models"]),career=len(datasets["career"])))
 
 def nav(base):
-    return f'<header class="topbar"><div class="navwrap"><a class="brand" href="{base}index.html"><span class="brandmark">图</span> 图解商业帝国</a><nav aria-label="主导航"><a href="{base}index.html#origins">商业文明序章</a><a href="{base}index.html#featured">精选62</a><a href="{base}index.html#companies">企业档案</a><a href="{base}index.html#products">产品</a><a href="{base}index.html#gallery">图解</a><a href="{base}index.html#timeline">时间轴</a><a href="{base}index.html#topics">专题</a><a href="{base}index.html#journey">历史旅程</a><a href="{base}index.html#decisions">决策故事</a><a href="{base}index.html#data">数据</a><a href="{base}index.html#practice">练习</a></nav><div class="header-tools"><a class="home-link" href="https://zgpeace.github.io/" aria-label="返回 zgpeace 首页">总站</a><a class="github" href="https://github.com/zgpeace/business-empires">GitHub ↗</a><button class="theme-toggle" id="theme" type="button" aria-label="切换深色模式">☾</button></div></div></header>'
+    return f'<header class="topbar"><div class="navwrap"><a class="brand" href="{base}index.html"><span class="brandmark">图</span> 图解商业帝国</a><nav aria-label="主导航"><a href="{base}index.html#origins">商业文明序章</a><a href="{base}index.html#featured">精选63</a><a href="{base}index.html#companies">企业档案</a><a href="{base}index.html#products">产品</a><a href="{base}index.html#gallery">图解</a><a href="{base}index.html#timeline">时间轴</a><a href="{base}index.html#topics">专题</a><a href="{base}index.html#journey">历史旅程</a><a href="{base}index.html#decisions">决策故事</a><a href="{base}index.html#data">数据</a><a href="{base}index.html#practice">练习</a></nav><div class="header-tools"><a class="home-link" href="https://zgpeace.github.io/" aria-label="返回 zgpeace 首页">总站</a><a class="github" href="https://github.com/zgpeace/business-empires">GitHub ↗</a><button class="theme-toggle" id="theme" type="button" aria-label="切换深色模式">☾</button></div></div></header>'
 
 def rewrite_link(href,rel,mdset,assetset):
     split=urlsplit(html.unescape(href))
