@@ -1,0 +1,450 @@
+{
+  "title": "商业文明如何形成？",
+  "intro": "从古代商人的泥板账目到现代风险投资：我们不是今天才开始做生意，而是不断学习怎样让陌生人可信地合作、如何正当获利、怎样承担长期风险。",
+  "map": "history/civilization/origins-map.svg",
+  "path": "BUSINESS-CIVILIZATION.md",
+  "stages": [
+    {
+      "id": "mesopotamia",
+      "year": "约公元前2000—1800年",
+      "title": "商队出发前，先在泥板上记账",
+      "place": "亚述城—卡内什（今伊拉克、土耳其）",
+      "summary": "陌生人隔着千里做生意，靠的不只是信任，还有账本、借贷、契约和可追索的承诺。",
+      "caption": "古亚述商人、书吏在贸易站清点货物、书写泥板，驴队准备启程。",
+      "story": "想象你是住在亚述城的商人，准备把锡和纺织品运往安纳托利亚。他人的货物、借出的银子以及几个月后的还款都要记清。考古学家在卡内什（库尔特佩）商人聚落发现大量楔形文字泥板，其中有银贷契约、商队开支和还款收据。商人使用封印、亲属和代理网络，在相隔很远的城市之间交换商品。这不是传说，而是一笔笔留存下来的真实交易。",
+      "decision": "如何让一笔交易在当事人不在场时仍然有效？把口头约定写下来，明确数量、债务与交付，再用见证和制度减少违约的不确定性。信用使交易不必每次都当场付清，分工因此可能超越一个村庄。",
+      "impact": "账本、合同、信用与商业网络，是后来公司和银行的基础能力。今天的电子合同和跨境供应链仍然在解决类似的问题。",
+      "risk": "贸易并非在这一刻或唯独在两河流域诞生；现存泥板只是重要早期证据。债务也可能让弱者陷入困境，古代社会还存在奴役、身份不平等和政治强制。",
+      "sources": [
+        [
+          "大都会艺术博物馆：银贷泥板",
+          "https://www.metmuseum.org/art/collection/search/325858"
+        ],
+        [
+          "商队账目",
+          "https://www.metmuseum.org/art/collection/search/325851"
+        ],
+        [
+          "还款收据",
+          "https://www.metmuseum.org/art/collection/search/325857"
+        ]
+      ],
+      "path": "BUSINESS-CIVILIZATION.md#origin-mesopotamia",
+      "image": "history/civilization/origins-images/mesopotamia-scene.jpg",
+      "kind": "原创历史场景复原",
+      "imageSource": "credits.md#v37",
+      "archives": [
+        {
+          "image": "history/civilization/origins-images/mesopotamia-archive.jpg",
+          "caption": "古亚述商人聚落库尔特佩出土的银贷楔形文字泥板，约公元前20—19世纪，纽约大都会艺术博物馆藏。",
+          "credit": "大都会艺术博物馆 · CC0",
+          "source": "https://commons.wikimedia.org/wiki/File:Cuneiform_tablet-_loan_of_silver_MET_DP-13441-009.jpg",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+        }
+      ]
+    },
+    {
+      "id": "quanzhou",
+      "year": "古代至中世纪；泉州10—14世纪",
+      "title": "海洋账本：从丝路到宋元泉州",
+      "place": "欧亚陆路、印度洋与中国东南沿海",
+      "summary": "道路、港口、不同信仰的商人和分担风险的契约，将地方市场连成跨文明网络。",
+      "caption": "宋元泉州港的示意复原：海船、瓷器、商人、搬运工，来自不同地方的人在清点货物。",
+      "story": "一只中国瓷碗为什么会在远洋的另一端出现？商人要先筹货、找船、支付运费，并承担风浪或销路不佳的风险。陆上丝路和印度洋海上航路经过多个地区，不同语言、宗教和习俗的人依靠通商规范合作。宋元时期的泉州是世界性海洋商贸中心之一；码头、桥梁、窑址及清净寺等遗存记录了供应、运送、贸易网络和多元社群。",
+      "decision": "让不便远行的人出资、熟悉航线的商人经营，按约分配盈利。伊斯兰商贸传统中的 qirad/mudaraba 与欧洲地中海的 commenda 等合伙安排都应对这种难题；其制度渊源和传播关系仍有学术争论，不能写成单一发明链。",
+      "impact": "跨文明贸易带来商品、工艺、知识与文化的流动，也说明大规模商业并不必然依赖欧洲宗教改革。现代港口、物流、跨境支付延续这一合作能力。",
+      "risk": "贸易扩展不一定意味着人人平等受益。航路上的战争、垄断、海难与强制劳动，以及港口兴衰，都能让收益与风险分布不均。",
+      "sources": [
+        [
+          "UNESCO：丝绸之路",
+          "https://www.unesco.org/en/silk-roads/about-silk-roads"
+        ],
+        [
+          "世界遗产：泉州——宋元中国的世界海洋商贸中心",
+          "https://whc.unesco.org/en/list/1561/"
+        ],
+        [
+          "地中海商人与伊斯兰法研究",
+          "https://escholarship.org/uc/item/6px5817r"
+        ]
+      ],
+      "path": "BUSINESS-CIVILIZATION.md#origin-quanzhou",
+      "image": "history/civilization/origins-images/quanzhou-scene.jpg",
+      "kind": "原创历史场景复原",
+      "imageSource": "credits.md#v37",
+      "archives": [
+        {
+          "image": "history/civilization/origins-images/quanzhou-archive.jpg",
+          "caption": "2019年福建泉州清净寺旧礼拜堂实拍，证明古代多文化贸易港相关遗存；建筑现状非宋元港口照片。",
+          "credit": "ScareCriterion12 · CC BY-SA 4.0",
+          "source": "https://commons.wikimedia.org/wiki/File:%E6%B8%85%E5%87%80%E5%AF%BA%E6%98%8E%E5%96%84%E5%A0%822019.jpg",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+        }
+      ]
+    },
+    {
+      "id": "christian",
+      "year": "约13世纪（更早已有基督教传统）",
+      "title": "赚钱是罪吗？中世纪的伦理难题",
+      "place": "意大利、巴黎等中世纪基督教社会",
+      "summary": "基督教传统警惕贪婪、强调慈善；但并不一概反对劳动、财产与合理利润。",
+      "caption": "中世纪学者与商人讨论账本和交易的示意复原；不代表某场有记录的真实会面。",
+      "story": "一个商人买入粮食再运到另一城销售，他加价是否就是贪婪？在中世纪基督教世界，这个问题同时关乎家庭生计、救济穷人和道德。圣方济各选择贫穷生活，代表一种自愿的宗教修行理想；不是所有基督徒都被要求贫穷或受苦。13世纪托马斯·阿奎那讨论交易、公正价格与利息，认为以家庭生活、救济或公共需要为目的的适度商人收益可以是正当的。",
+      "decision": "问题不再只是『能不能赚钱』，还要问利润从哪里来。通过运输、劳动或提供有用商品获得适度回报，与欺骗、强迫或利用困窘牟取不公正收益并不一样。阿奎那还反对他所理解的高利贷；其对借款的具体分类不能直接套用到现代所有有息融资。",
+      "impact": "宗教伦理与商业社会不断协商：劳动、诚信、契约、慈善和公正仍是许多市场社会讨论的主题。今天讨论企业社会责任，也需要区分创造价值与攫取价值。",
+      "risk": "把基督教概括为『鼓励受苦、禁止赚钱』不准确。反例是宗教改革之前天主教社会已经有发达的佛罗伦萨银行和商业网络。制度、地方实践与神学并非总是一致。",
+      "sources": [
+        [
+          "阿奎那《神学大全》第二部分第二部第77题：交易与欺诈",
+          "https://www.newadvent.org/summa/3077.htm"
+        ],
+        [
+          "大都会艺术博物馆：中世纪欧洲贸易与银行",
+          "https://82nd-and-fifth.metmuseum.org/toah/ht/07/eust.html"
+        ],
+        [
+          "天主教教理：内心的贫穷（当代教理综述）",
+          "https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_10/iii_poverty_of_heart.html"
+        ]
+      ],
+      "path": "BUSINESS-CIVILIZATION.md#origin-christian",
+      "image": "history/civilization/origins-images/christian-scene.jpg",
+      "kind": "原创历史场景复原",
+      "imageSource": "credits.md#v37",
+      "archives": [
+        {
+          "image": "history/civilization/origins-images/christian-archive.jpg",
+          "caption": "阿西西圣方济各弃绝世俗财物的中世纪壁画，传统归名乔托，作者归属存在争议；体现自愿贫穷的宗教理想，不是历史实拍。",
+          "credit": "Giotto · Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Giotto_di_Bondone_-_Legend_of_St_Francis_-_5._Renunciation_of_Wordly_Goods_-_WGA09123.jpg",
+          "license": "Public domain",
+          "licenseUrl": ""
+        }
+      ]
+    },
+    {
+      "id": "accounting",
+      "year": "1494年（更早已有实践）",
+      "title": "修士帕乔利，把商人的账写成教科书",
+      "place": "威尼斯，意大利",
+      "summary": "复式记账让经营状况更可计算；天主教社会本身就是商业制度创新的参与者。",
+      "caption": "方济各会修士卢卡·帕乔利与威尼斯商人查看双栏账簿的原创示意；城市远景并非1494年建筑复原。",
+      "story": "如果一家商行有仓库、欠款、投资者和十几笔跨城交易，老板怎么知道自己究竟赚了钱还是只收到了现金？1494年，数学家、方济各会修士卢卡·帕乔利在威尼斯出版《算术、几何、比及比例概要》，系统记述商人已经使用的复式记账法。他没有发明这套方法，却帮助把成熟实践传播为可学习的知识。",
+      "decision": "让同一件经济事件在两个相互平衡的账目中记录。假设商店用100元现金购买库存，现金少100、库存多100；这不是马上亏了100。若商品以150元售出并结清款项，忽略其他费用时才产生50元利润。",
+      "impact": "账目有共同语言，企业才能更可靠地计算经营成果、向股东说明资金去向、接受审计。技术的发展取决于知识可以被记录、传播和核查。",
+      "risk": "账本平衡不等于账本真实。虚假交易、遗漏负债或不合理估值仍可掩盖风险；会计需要证据、审计和问责。",
+      "sources": [
+        [
+          "英格兰及威尔士特许会计师协会：帕乔利与历史会计文献",
+          "https://www.icaew.com/library/library-collection/historical-accounting-literature/medieval-accounting-tome-raises-1m-in-new-york"
+        ]
+      ],
+      "path": "BUSINESS-CIVILIZATION.md#origin-accounting",
+      "image": "history/civilization/origins-images/accounting-scene.jpg",
+      "kind": "原创历史场景复原",
+      "imageSource": "credits.md#v37",
+      "archives": [
+        {
+          "image": "history/civilization/origins-images/accounting-archive.jpg",
+          "caption": "约1495年卢卡·帕乔利与学生的历史绘画，通常归于雅科波·德·巴尔巴里，作者归属并不完全确定。",
+          "credit": "Attributed to Jacopo de' Barbari · Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Pacioli.jpg",
+          "license": "Public domain",
+          "licenseUrl": ""
+        }
+      ]
+    },
+    {
+      "id": "reformation",
+      "year": "1517年以后",
+      "title": "宗教改革：日常工作也是一种召唤",
+      "place": "德意志诸地与随后欧洲各宗教改革地区",
+      "summary": "某些新教传统重新理解日常职业、纪律与节制；经济影响存在多种解释，不是发财即蒙神祝福。",
+      "caption": "马丁·路德与印刷工、读者在16世纪印刷作坊的原创示意，突出思想传播而非虚构钉门瞬间。",
+      "story": "1517年，马丁·路德关于赎罪券的争论成为宗教改革的标志。印刷传播使大量普通人接触新思想。部分新教传统强调普通人的日常职业也可以具有道德和宗教意义；某些信徒把勤勉、纪律、节制视为值得遵守的生活要求。这与以炫耀财富为目标不同，也不是路德或加尔文宣布『越有钱越正义』。",
+      "decision": "如果劳动与节制具有价值，一个人就可以把持续工作、储蓄、经营和履行责任看作有意义的生活的一部分。20世纪初韦伯在《新教伦理与资本主义精神》中提出，某些新教禁欲传统与现代资本主义精神之间可能有联系。",
+      "impact": "商业伦理不只是外在规则：信任、信用、责任与长期观念可以影响合作。韦伯的著作使宗教与经济制度的关系成为重要研究问题。",
+      "risk": "这不是已证明的唯一因果链。Becker 与 Woessmann（2009）研究19世纪普鲁士，认为重视读《圣经》带来的扫盲和人力资本可以解释当地的新教经济优势；不能外推为全球定律。此前意大利与中国、伊斯兰世界的繁荣也是重要反例。法律制度、印刷教育、政治、航运和资本同样重要。",
+      "sources": [
+        [
+          "斯坦福哲学百科：路德的影响",
+          "https://plato.stanford.edu/entries/luther-influence/"
+        ],
+        [
+          "斯坦福哲学百科：资本主义及其解释",
+          "https://plato.stanford.edu/entries/capitalism/"
+        ],
+        [
+          "Becker 与 Woessmann，2009，QJE",
+          "https://doi.org/10.1162/qjec.2009.124.2.531"
+        ],
+        [
+          "论文开放存档",
+          "https://dspace.stir.ac.uk/handle/1893/1653"
+        ]
+      ],
+      "path": "BUSINESS-CIVILIZATION.md#origin-reformation",
+      "image": "history/civilization/origins-images/reformation-scene.jpg",
+      "kind": "原创历史场景复原",
+      "imageSource": "credits.md#v37",
+      "archives": [
+        {
+          "image": "history/civilization/origins-images/reformation-archive.jpg",
+          "caption": "1529年卢卡斯·克拉纳赫所绘马丁·路德肖像，宗教改革时期的历史艺术记录。",
+          "credit": "Lucas Cranach the Elder · Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Martin_Luther_by_Cranach-restoration.jpg",
+          "license": "Public domain",
+          "licenseUrl": ""
+        }
+      ]
+    },
+    {
+      "id": "voc",
+      "year": "1602年起",
+      "title": "一艘远洋船太贵，那就大家一起出钱",
+      "place": "荷兰阿姆斯特丹等城市",
+      "summary": "荷兰东印度公司将长期汇集资本与可交易股权结合；股东可以退出而公司仍能经营。",
+      "caption": "阿姆斯特丹以商船、货物、认购记录与投资者表现1602年联合出资的原创历史场景；非具体签约照片。",
+      "story": "远洋贸易需要昂贵的船只、船员、货物以及数年的等待。一名商人可能承担不起全部成本。1602年荷兰东印度公司（VOC）成立，将多个地方的贸易业务和长期资本组织起来，认购者可以转让自己的权益。阿姆斯特丹的股票交易发展成为早期现代证券市场的重要节点；它早于富兰克林一个多世纪。",
+      "decision": "例如10人各投入100元，公司得到1000元出资，能够进行单个人难以承担的项目；在假设的二级市场中，甲把所持股权以120元卖给乙，钱通常从乙给甲，并不会直接增加公司的现金。这是简化教学模型，不是VOC实际认购价格。",
+      "impact": "公司持续经营和投资者转让股权不必绑在一起。公共股权市场日后有助于大规模筹集基础设施和产业资本，风险也能由更多人自愿承担。",
+      "risk": "VOC不是人类第一宗股份安排，也不能被当成纯粹自由贸易的榜样。它拥有国家授予的特权，涉及殖民统治、战争与奴役；利润有时来自强制掠夺。资本可以放大合作，也能放大权力失衡。",
+      "sources": [
+        [
+          "Swiss Finance Museum：交易历史",
+          "https://www.finanzmuseum.ch/en/home/visit/guided-tours/history-of-trading.html"
+        ],
+        [
+          "荷兰国立博物馆：荷兰东印度公司",
+          "https://www.rijksmuseum.nl/en/collection/node/The-Dutch-East-India-Company-VOC--45d4a3daf93e41baae6017768c3d93df"
+        ],
+        [
+          "荷兰国立博物馆：十件与奴役有关的文物",
+          "https://www.rijksmuseum.nl/en/story/10-objects-with-a-connection-to-slavery"
+        ]
+      ],
+      "path": "BUSINESS-CIVILIZATION.md#origin-voc",
+      "image": "history/civilization/origins-images/voc-scene.jpg",
+      "kind": "原创历史场景复原",
+      "imageSource": "credits.md#v37",
+      "archives": [
+        {
+          "image": "history/civilization/origins-images/voc-archive.jpg",
+          "caption": "1606年荷兰东印度公司霍恩商会股份缴款凭据，真实历史文件；非1602年公司成立现场。",
+          "credit": "Unknown authorUnknown author · Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Verenigde_Oostindische_Compagnie_-_Stock_-_Aandeel_-_Hoorn_-_8_december_1606.jpg",
+          "license": "Public domain",
+          "licenseUrl": ""
+        },
+        {
+          "image": "history/civilization/origins-images/voc-exchange-archive.jpg",
+          "caption": "17世纪早期阿姆斯特丹证券交易场所的版画，呈现股份交易逐渐集中的城市空间。",
+          "credit": "Claes Jansz. Visscher · Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Engraving_depicting_the_Amsterdam_Stock_Exchange,_built_by_Hendrik_de_Keyser_c._1612.jpg",
+          "license": "Public domain",
+          "licenseUrl": ""
+        }
+      ]
+    },
+    {
+      "id": "bubble",
+      "year": "1720年",
+      "title": "南海泡沫：如果财富只靠下一位买家",
+      "place": "英国伦敦",
+      "summary": "股票市场可以筹资，也可能因乐观预期、信息不透明和投机形成泡沫。",
+      "story": "英国南海公司与政府债务安排、投资者对未来收益的期待相结合。1720年股价急升，随后崩塌。次年威廉·霍加斯创作讽刺版画《南海计划》，用荒诞的场景批评投机狂热。不要把版画当作真实照片，也不要把所有1720年投资者都想象成受骗或盲目的人。",
+      "decision": "买入权益前，应该分辨两件事：企业未来确实可能创造收入，还是价格上涨主要依赖于其他人继续以更高价格买入？价格反映预期，不能保证预期成真。",
+      "impact": "泡沫提醒商业文明：交易制度之外必须关注真实披露、利益冲突和市场规则，否则储蓄可能在价格崩塌时遭受损失。",
+      "risk": "新技术和投机可以同时存在，高估值本身不证明泡沫；相反，股价下跌也不必然证明企业没有真实价值。历史崩溃不是所有投资的终点。",
+      "sources": [
+        [
+          "英格兰银行：历史与南海泡沫",
+          "https://www.bankofengland.co.uk/about/history"
+        ],
+        [
+          "美国国家美术馆：霍加斯《The South Sea Scheme》图档",
+          "https://commons.wikimedia.org/wiki/File:William_Hogarth,_The_South_Sea_Scheme,_1721,_NGA_30435.jpg"
+        ]
+      ],
+      "path": "BUSINESS-CIVILIZATION.md#origin-bubble",
+      "image": "history/civilization/origins-images/bubble-archive.jpg",
+      "caption": "1721年威廉·荷加斯《南海计划》讽刺版画，回应1720年南海泡沫；含寓意性夸张，不是交易现场照片。",
+      "kind": "历史档案",
+      "credit": "William Hogarth · CC0",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:William_Hogarth,_The_South_Sea_Scheme,_1721,_NGA_30435.jpg",
+      "archives": []
+    },
+    {
+      "id": "franklin",
+      "year": "1733—1758年",
+      "title": "富兰克林：勤勉、节俭与财富的正当性",
+      "place": "美国费城（当时英属北美殖民地）",
+      "summary": "实用商业伦理走进大众阅读：珍惜时间、保持信用、勤奋、节制、积累；赚钱并非道德勋章。",
+      "caption": "印刷商本杰明·富兰克林向学徒展示年鉴，窗外是18世纪费城；原创编辑复原，并非一次已记录对话。",
+      "story": "年轻的印刷工人本杰明·富兰克林后来经营印刷出版事业。他在1732年出版供次年使用的《穷理查年鉴》（Poor Richard’s Almanack），其中有历法、天气预测和生活格言。1758年年鉴的序言，后来以《致富之道》（The Way to Wealth）流传，以虚构的父亲亚伯拉罕向拍卖会听众讲述工作、时间、节俭与债务的道理。把这些实用观念印给大众，是财富伦理传播的重要故事。",
+      "decision": "与其期待运气或身份继承，不如提高技能、用时间创造收入、珍惜信用、节制消费，把盈余投入有用的事业。富兰克林并没有发明储蓄，更没有发明股票市场。他也不能证明每个努力的人都能致富。",
+      "impact": "经营与独立谋生，能够在一定条件下成为值得尊重的生活道路。富兰克林将日常商业伦理写成易传播的文字，让它不只属于神学家和贵族。20世纪投资者查理·芒格也借用年鉴式命名，其2005年出版的《穷查理宝典》（Poor Charlie’s Almanack）由彼得·考夫曼编纂，是另一部书。",
+      "risk": "财富既受技能和选择影响，也受教育、出身、制度、健康、市场与运气制约。历史上的权利、机会与工作条件也不平等，不能把贫穷简化为个人不够勤勉。更不能用收入判断人的价值。",
+      "sources": [
+        [
+          "美国国会图书馆：富兰克林的印刷与出版生涯",
+          "https://www.loc.gov/exhibits/franklin/franklin-printer.html"
+        ],
+        [
+          "国会图书馆：富兰克林商业与科学资料",
+          "https://guides.loc.gov/franklin-business-science/business"
+        ],
+        [
+          "《穷查理宝典》出版资料",
+          "https://www.poorcharliesalmanack.com/"
+        ]
+      ],
+      "path": "BUSINESS-CIVILIZATION.md#origin-franklin",
+      "image": "history/civilization/origins-images/franklin-scene.jpg",
+      "kind": "原创历史场景复原",
+      "imageSource": "credits.md#v37",
+      "archives": [
+        {
+          "image": "history/civilization/origins-images/franklin-archive.jpg",
+          "caption": "《穷理查年鉴》1733年版题页图像，署名笔名Richard Saunders，印刷商B. Franklin；存档图页标注来自Internet Archive，未核验纸质原件版本。",
+          "credit": "Benjamin Franklin（本杰明·富兰克林） · Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Poor_Richard%27s_Almanac%2C_1733%2C_cover.jpg",
+          "license": "Public domain",
+          "licenseUrl": ""
+        }
+      ]
+    },
+    {
+      "id": "industry",
+      "year": "1775年以后；1830年铁路",
+      "title": "发明变成产业：科学家、制造商与工厂",
+      "place": "英国伯明翰、利物浦—曼彻斯特",
+      "summary": "斯密用分工解释生产率增长；瓦特与博尔顿把科学、资本和制造变成可靠产品，规模化降低成本。",
+      "caption": "月光社与伯明翰科学工业网络的原创复原，瓦特与博尔顿的故事；不主张两人在这场虚构画面首次会面。",
+      "story": "1760年代瓦特改进蒸汽机，但发明本身并不能解决制造精度、资金、销售和维护。1775年他与制造商马修·博尔顿建立合作。伯明翰月光社的科学与工业交流让实验、知识与生产产生联系。1830年利物浦—曼彻斯特铁路开通，是交通组织与机器技术结合的代表。 同一时期，亚当·斯密在1759年的《道德情操论》中研究人如何理解他人的感受，在1776年的《国富论》中用制针工序的分工说明生产率为什么会提高：与其每人从头做到尾，不如分别拉丝、切割、磨尖、包装并协调生产。个人交换的动力可以服务社会，但不代表自利必然产生善果；公正、竞争与制度仍重要。",
+      "decision": "企业要选择的不只是做一个样机，还是建立制造、维修、销售、培训、资金和供应链，使机器持续产生收益。工厂与交通网络需要超过个人工坊的协调规模。",
+      "impact": "动力、生产和运输能力逐步扩展，更多人有机会使用成本下降的新产品；这也是本书50家工业及科技企业故事的前史。",
+      "risk": "工业化也产生长工时、童工、污染、职业伤害、贫民窟等社会代价。公共科学、法规、基础设施、工人权利和竞争政策同样参与改善生活；不能只看产量。",
+      "sources": [
+        [
+          "英国科学博物馆：记忆中的詹姆斯·瓦特",
+          "https://blog.sciencemuseum.org.uk/remembering-james-watt/"
+        ],
+        [
+          "曼彻斯特科学与工业博物馆：1830年铁路故事",
+          "https://blog.scienceandindustrymuseum.org.uk/1830-a-rebellious-year/"
+        ],
+        [
+          "斯坦福哲学百科：斯密《道德情操论》与《国富论》",
+          "https://plato.stanford.edu/entries/scottish-18th/"
+        ],
+        [
+          "斯密：分工的原理与物质财富",
+          "https://dev.oll.libertyfund.org/titles/smith-an-inquiry-into-the-nature-and-causes-of-the-wealth-of-nations-cannan-ed-vol-1"
+        ]
+      ],
+      "path": "BUSINESS-CIVILIZATION.md#origin-industry",
+      "image": "history/civilization/deep/scene-images/60-boulton-watt-scene.jpg",
+      "kind": "原创历史场景复原",
+      "imageSource": "credits.md#v36",
+      "archives": [
+        {
+          "image": "history/civilization/origins-images/industry-archive.jpg",
+          "caption": "1830年利物浦—曼彻斯特铁路开通记述性历史绘画，展示工业运输的发展，不是现场摄影。",
+          "credit": "A.B. Clayton · Public domain",
+          "source": "https://commons.wikimedia.org/wiki/File:Opening_Liverpool_and_Manchester_Railway.jpg",
+          "license": "Public domain",
+          "licenseUrl": ""
+        }
+      ]
+    },
+    {
+      "id": "public-market",
+      "year": "1792—1934年（延续至今）",
+      "title": "公开证券市场：让资金与企业相遇，也给它加护栏",
+      "place": "美国纽约",
+      "summary": "证券交易从交易规则到披露监管；买卖老股并不是公司融资，公开发行才直接筹集新资本。",
+      "story": "1792年，纽约24名经纪人签署梧桐树协议，约定交易安排，后来发展为纽约证券交易所的历史起点之一。铁路、工厂和城市基础设施需要大额资本，证券市场逐渐成为重要融资渠道。1929年股市崩盘以及其后经济危机推动美国重新审视证券市场，1933、1934年证券法律及证券交易委员会（SEC）确立披露和监管框架。",
+      "decision": "在公司首次公开募股（IPO）或后续发行新股时，投资者支付的新增出资可流入公司（老股出售部分除外）。二级市场交易让投资者彼此转让权益；价格发现、流动性及退出机会间接支持融资。公开披露和反欺诈规则用于降低信息不对称，并不担保投资赚钱。",
+      "impact": "大型企业的建设资本有机会来自广泛投资者，储蓄通过不同渠道参与组织生产，普通人也能持有企业权益。规则逐步增强信息披露与问责能力。",
+      "risk": "1929年崩盘与大萧条相联系，不是后者唯一原因。市场会经历危机，企业会倒闭，少数股东也可能受损；流动性并不能保证每个人在想卖时都能按满意价格成交。",
+      "sources": [
+        [
+          "纽约证券交易所：历史",
+          "https://www.nyse.com/history-of-nyse"
+        ],
+        [
+          "美国证券交易委员会：1933及1934证券法律",
+          "https://www.sec.gov/files/about/laws.shtml"
+        ]
+      ],
+      "path": "BUSINESS-CIVILIZATION.md#origin-public-market",
+      "image": "history/civilization/origins-images/public-market-archive.jpg",
+      "caption": "1908年出版的纽约证券交易所交易大厅历史图片；并非1792年协议签署或1929年崩盘当天。",
+      "kind": "历史档案",
+      "credit": "Helen D Van Eaton, published in Leslie's Monthly Magazine · Public domain",
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Stockexchange.jpg",
+      "archives": []
+    },
+    {
+      "id": "venture",
+      "year": "1946年；1957年DEC",
+      "title": "风险投资：给尚未证明自己的人一次机会",
+      "place": "美国波士顿及马萨诸塞州",
+      "summary": "风险资本以可能失去投资的方式支持高不确定性创新，除了钱还提供长期组织帮助。",
+      "caption": "乔治·多里奥与工程师讨论早期电子计算设备、研发计划的原创历史场景；不声称重现某次真实会议。",
+      "story": "一位工程师有把计算机做得更便宜、更易使用的想法，但没有成熟产品、稳定现金流，也难以提供银行需要的抵押和还款记录。1946年成立的美国研究与发展公司（ARD）是现代制度化风险投资的重要先驱，乔治·多里奥长期领导它。1957年，ARD向数字设备公司（DEC）投资7万美元。后者成为重要计算机企业。",
+      "decision": "银行贷款通常要求按时还本付息；风险投资通常以权益换取长期上行可能，投资可能全部损失。投资者不仅给钱，还可提供招聘、技术、治理和市场支持；分阶段验证产品、用户、增长与经济性，再决定是否继续投资。这里是典型模式，不是所有融资协议的固定规则。",
+      "impact": "风险投资让某些需要长期试验、且价值潜力大但无法提前证明的研发获得私人资金。后来计算机、互联网、生物科技等领域都利用了这种机制；政府科研、大学和公共基础设施也是重要来源。",
+      "risk": "不能只看DEC成功案例。大量项目可能失败，创始人会被稀释，资本的增长压力也可能导致过度扩张、不安全产品或跳过验证。VC适合一部分高成长项目，不是所有中小企业的最佳融资方式。",
+      "sources": [
+        [
+          "哈佛商学院贝克图书馆：Doriot与ARD的风险投资创新",
+          "https://www.library.hbs.edu/hc/doriot/innovation-vc/ard/"
+        ],
+        [
+          "哈佛商学院：Doriot关键历史节点与DEC投资",
+          "https://www.hbs.edu/leadership/20th-century-leaders/details?profile=georges_f_doriot"
+        ]
+      ],
+      "path": "BUSINESS-CIVILIZATION.md#origin-venture",
+      "image": "history/civilization/origins-images/venture-scene.jpg",
+      "kind": "原创历史场景复原",
+      "imageSource": "credits.md#v37",
+      "archives": []
+    },
+    {
+      "id": "modern",
+      "year": "21世纪至今",
+      "title": "从服务器到人工智能：资本、技术与人类问题再次相遇",
+      "place": "全球研发、云计算与应用网络",
+      "summary": "计算、网络、芯片、科学研究、风险资本和公共制度组装成新的生产能力。",
+      "caption": "2022年旧金山及公众使用场景的合成复原：研究人员、数据中心与在家询问知识的学生；通用聊天界面，不是产品截图。",
+      "story": "看一眼手机，背后有芯片制造、操作系统、通信网络和云计算。2006年AWS推出S3和EC2，让创业者可以租用存储和算力；2022年ChatGPT使生成式AI成为大众可体验的工具。这些路径连接了早期科学发现、长期工程投入、资金、数据库、互联网以及许多不同组织的贡献，而不是一位创始人单独改变世界。",
+      "decision": "当建设服务器的固定成本变成可按用量购买的服务时，创业者可以更快验证产品；当AI成为一种可调用的能力，使用者既能创造新产品，也必须检验可靠性、隐私与安全。",
+      "impact": "这正是50家核心企业章节的入口：逐一研究它们提供什么基础能力，如何降低成本和扩大可及性，以及其成长对社会有什么长期影响。",
+      "risk": "新技术并不能自动带来公平、正确或繁荣。工作转型、垄断、隐私、能源、安全与责任需要与效率一起评价。盈利、增长和人类福祉是相关但不等同的指标。",
+      "sources": [
+        [
+          "AWS S3发布档案",
+          "https://aws.amazon.com/blogs/aws/amazon_s3/"
+        ],
+        [
+          "AWS EC2发布档案",
+          "https://aws.amazon.com/blogs/aws/amazon_ec2_beta/"
+        ],
+        [
+          "OpenAI：Introducing ChatGPT",
+          "https://openai.com/index/chatgpt/"
+        ]
+      ],
+      "path": "BUSINESS-CIVILIZATION.md#origin-modern",
+      "image": "history/civilization/deep/scene-images/52-openai-scene.jpg",
+      "kind": "原创编辑插画",
+      "imageSource": "credits.md#v36",
+      "archives": []
+    }
+  ]
+}

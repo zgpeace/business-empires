@@ -190,3 +190,17 @@ for r in classic["stories"]+classic["responsibility"]:
     assert any(g["src"]==r["sceneImage"] and g["kind"]==r["sceneKind"] for g in data["galleries"])
     if r.get("archiveImage"):check_path(r["archiveImage"]["image"])
 print("PASS: new scene images and source metadata in all 52 story cards")
+
+origins=data["civilization"]["origins"]
+assert len(origins["stages"])==12
+check_path("BUSINESS-CIVILIZATION.html")
+check_path(origins["map"])
+check_path("credits.html#v37")
+for r in origins["stages"]:
+    check_path(r["path"].replace(".md",".html"))
+    check_path(r["image"])
+    assert any(g["src"]==r["image"] for g in data["galleries"])
+    for a in r["archives"]:
+        check_path(a["image"])
+        assert any(g["src"]==a["image"] for g in data["galleries"])
+print("PASS: civilization origins chapter, 12 historical cards and supporting archives")

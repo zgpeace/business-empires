@@ -1,5 +1,35 @@
 # 图解商业帝国：改变商业文明的 50 家公司
 
+**写作初心：让每个人发挥所长，让更多人的生活变得更好。** 在学习企业之前，先追问：商业如何成为跨越文明的合作方式？财富的道德地位如何变化？人类怎样一起承担创新风险？
+
+## 序章｜从泥板账本到风险投资：四千年的商业文明
+
+商业不是工业革命才诞生的，也不是宗教改革之后才发展起来的。反复出现的难题是**信任、正当收益、资本与风险**。以下十二个转折连起制度、伦理和技术，并保留反例。
+
+![三条商业文明演进路线](history/civilization/origins-map.svg)
+
+[完整序章：12个历史故事、真实史料、原创插画与参考来源](BUSINESS-CIVILIZATION.md)
+
+| 历史场景 | 为什么重要 |
+| --- | --- |
+| ![古亚述商人、书吏在贸易站清点货物、书写泥板，驴队准备启程。](history/civilization/origins-images/mesopotamia-scene.jpg) | **约公元前2000—1800年 · [商队出发前，先在泥板上记账](BUSINESS-CIVILIZATION.md#origin-mesopotamia)** · 陌生人隔着千里做生意，靠的不只是信任，还有账本、借贷、契约和可追索的承诺。 *（原创历史场景复原）* |
+| ![宋元泉州港的示意复原：海船、瓷器、商人、搬运工，来自不同地方的人在清点货物。](history/civilization/origins-images/quanzhou-scene.jpg) | **古代至中世纪；泉州10—14世纪 · [海洋账本：从丝路到宋元泉州](BUSINESS-CIVILIZATION.md#origin-quanzhou)** · 道路、港口、不同信仰的商人和分担风险的契约，将地方市场连成跨文明网络。 *（原创历史场景复原）* |
+| ![中世纪学者与商人讨论账本和交易的示意复原；不代表某场有记录的真实会面。](history/civilization/origins-images/christian-scene.jpg) | **约13世纪（更早已有基督教传统） · [赚钱是罪吗？中世纪的伦理难题](BUSINESS-CIVILIZATION.md#origin-christian)** · 基督教传统警惕贪婪、强调慈善；但并不一概反对劳动、财产与合理利润。 *（原创历史场景复原）* |
+| ![方济各会修士卢卡·帕乔利与威尼斯商人查看双栏账簿的原创示意；城市远景并非1494年建筑复原。](history/civilization/origins-images/accounting-scene.jpg) | **1494年（更早已有实践） · [修士帕乔利，把商人的账写成教科书](BUSINESS-CIVILIZATION.md#origin-accounting)** · 复式记账让经营状况更可计算；天主教社会本身就是商业制度创新的参与者。 *（原创历史场景复原）* |
+| ![马丁·路德与印刷工、读者在16世纪印刷作坊的原创示意，突出思想传播而非虚构钉门瞬间。](history/civilization/origins-images/reformation-scene.jpg) | **1517年以后 · [宗教改革：日常工作也是一种召唤](BUSINESS-CIVILIZATION.md#origin-reformation)** · 某些新教传统重新理解日常职业、纪律与节制；经济影响存在多种解释，不是发财即蒙神祝福。 *（原创历史场景复原）* |
+| ![阿姆斯特丹以商船、货物、认购记录与投资者表现1602年联合出资的原创历史场景；非具体签约照片。](history/civilization/origins-images/voc-scene.jpg) | **1602年起 · [一艘远洋船太贵，那就大家一起出钱](BUSINESS-CIVILIZATION.md#origin-voc)** · 荷兰东印度公司将长期汇集资本与可交易股权结合；股东可以退出而公司仍能经营。 *（原创历史场景复原）* |
+| ![1721年威廉·荷加斯《南海计划》讽刺版画，回应1720年南海泡沫；含寓意性夸张，不是交易现场照片。](history/civilization/origins-images/bubble-archive.jpg) | **1720年 · [南海泡沫：如果财富只靠下一位买家](BUSINESS-CIVILIZATION.md#origin-bubble)** · 股票市场可以筹资，也可能因乐观预期、信息不透明和投机形成泡沫。 *（历史档案）* |
+| ![印刷商本杰明·富兰克林向学徒展示年鉴，窗外是18世纪费城；原创编辑复原，并非一次已记录对话。](history/civilization/origins-images/franklin-scene.jpg) | **1733—1758年 · [富兰克林：勤勉、节俭与财富的正当性](BUSINESS-CIVILIZATION.md#origin-franklin)** · 实用商业伦理走进大众阅读：珍惜时间、保持信用、勤奋、节制、积累；赚钱并非道德勋章。 *（原创历史场景复原）* |
+| ![月光社与伯明翰科学工业网络的原创复原，瓦特与博尔顿的故事；不主张两人在这场虚构画面首次会面。](history/civilization/deep/scene-images/60-boulton-watt-scene.jpg) | **1775年以后；1830年铁路 · [发明变成产业：科学家、制造商与工厂](BUSINESS-CIVILIZATION.md#origin-industry)** · 斯密用分工解释生产率增长；瓦特与博尔顿把科学、资本和制造变成可靠产品，规模化降低成本。 *（原创历史场景复原）* |
+| ![1908年出版的纽约证券交易所交易大厅历史图片；并非1792年协议签署或1929年崩盘当天。](history/civilization/origins-images/public-market-archive.jpg) | **1792—1934年（延续至今） · [公开证券市场：让资金与企业相遇，也给它加护栏](BUSINESS-CIVILIZATION.md#origin-public-market)** · 证券交易从交易规则到披露监管；买卖老股并不是公司融资，公开发行才直接筹集新资本。 *（历史档案）* |
+| ![乔治·多里奥与工程师讨论早期电子计算设备、研发计划的原创历史场景；不声称重现某次真实会议。](history/civilization/origins-images/venture-scene.jpg) | **1946年；1957年DEC · [风险投资：给尚未证明自己的人一次机会](BUSINESS-CIVILIZATION.md#origin-venture)** · 风险资本以可能失去投资的方式支持高不确定性创新，除了钱还提供长期组织帮助。 *（原创历史场景复原）* |
+| ![2022年旧金山及公众使用场景的合成复原：研究人员、数据中心与在家询问知识的学生；通用聊天界面，不是产品截图。](history/civilization/deep/scene-images/52-openai-scene.jpg) | **21世纪至今 · [从服务器到人工智能：资本、技术与人类问题再次相遇](BUSINESS-CIVILIZATION.md#origin-modern)** · 计算、网络、芯片、科学研究、风险资本和公共制度组装成新的生产能力。 *（原创编辑插画）* |
+
+
+**三个历史提醒：** 1602年荷兰东印度公司的股票市场早于富兰克林；富兰克林写的是《穷理查年鉴》，芒格的《穷查理宝典》是另一部著作。基督教并非一概反对财富，宗教改革与资本主义的关联是有争议的历史解释，不能忽略其他文明的贸易、法律与教育。详见序章的来源和反例。
+
+[继续阅读序章](BUSINESS-CIVILIZATION.md) · [插画及历史档案图源](credits.md#v37)
+
 ## 写在最前面｜商业是最好的善良吗？
 
 **写作初心：让每个人发挥所长，让更多人的生活变得更好。** 我相信商业可以成为一种非常有力量、可以持续的善良。你用工资买早餐，面包师用收入支持家庭；科学家、工程师、工人和企业把新技术变成陌生人也能使用的产品。这就是分工与交换的意义。

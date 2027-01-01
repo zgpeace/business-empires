@@ -1,5 +1,39 @@
 # 图片来源与许可
 
+<a id="v37"></a>
+
+## V3.7 · 商业文明序章｜2027-01-01
+
+[序章](BUSINESS-CIVILIZATION.md) · [全书首页](README.md)。图片通过下列来源与许可协议使用；原图为公有领域或 CC0 的以对应档案页为准。CC BY-SA 图仅缩放和JPEG转换，保留相同许可，注明署名与许可链接。原创场景复原为 AI 辅助创作，非真实历史照片；构图、人物姿态、街景、器具细节为编辑示意，不能用于证明某次会面或具体史实。
+
+| 史料图片 | 作者及档案机构 | 许可 |
+| --- | --- | --- |
+| [古亚述商人聚落库尔特佩出土的银贷楔形文字泥板，约公元前20—19世纪，纽约大都会艺术博物馆藏。](https://commons.wikimedia.org/wiki/File:Cuneiform_tablet-_loan_of_silver_MET_DP-13441-009.jpg) · [本地图片](history/civilization/origins-images/mesopotamia-archive.jpg) | 纽约大都会艺术博物馆（Open Access） | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en)；缩放和JPEG转换 |
+| [2019年福建泉州清净寺旧礼拜堂实拍，证明古代多文化贸易港相关遗存；建筑现状非宋元港口照片。](https://commons.wikimedia.org/wiki/File:%E6%B8%85%E5%87%80%E5%AF%BA%E6%98%8E%E5%96%84%E5%A0%822019.jpg) · [本地图片](history/civilization/origins-images/quanzhou-archive.jpg) | ScareCriterion12 | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)；缩放和JPEG转换 |
+| [阿西西圣方济各弃绝世俗财物的中世纪壁画，传统归名乔托，作者归属存在争议；体现自愿贫穷的宗教理想，不是历史实拍。](https://commons.wikimedia.org/wiki/File:Giotto_di_Bondone_-_Legend_of_St_Francis_-_5._Renunciation_of_Wordly_Goods_-_WGA09123.jpg) · [本地图片](history/civilization/origins-images/christian-archive.jpg) | Giotto | Public domain；缩放和JPEG转换 |
+| [约1495年卢卡·帕乔利与学生的历史绘画，通常归于雅科波·德·巴尔巴里，作者归属并不完全确定。](https://commons.wikimedia.org/wiki/File:Pacioli.jpg) · [本地图片](history/civilization/origins-images/accounting-archive.jpg) | Attributed to Jacopo de' Barbari | Public domain；缩放和JPEG转换 |
+| [1529年卢卡斯·克拉纳赫所绘马丁·路德肖像，宗教改革时期的历史艺术记录。](https://commons.wikimedia.org/wiki/File:Martin_Luther_by_Cranach-restoration.jpg) · [本地图片](history/civilization/origins-images/reformation-archive.jpg) | Lucas Cranach the Elder | Public domain；缩放和JPEG转换 |
+| [1606年荷兰东印度公司霍恩商会股份缴款凭据，真实历史文件；非1602年公司成立现场。](https://commons.wikimedia.org/wiki/File:Verenigde_Oostindische_Compagnie_-_Stock_-_Aandeel_-_Hoorn_-_8_december_1606.jpg) · [本地图片](history/civilization/origins-images/voc-archive.jpg) | Unknown authorUnknown author | Public domain；缩放和JPEG转换 |
+| [17世纪早期阿姆斯特丹证券交易场所的版画，呈现股份交易逐渐集中的城市空间。](https://commons.wikimedia.org/wiki/File:Engraving_depicting_the_Amsterdam_Stock_Exchange,_built_by_Hendrik_de_Keyser_c._1612.jpg) · [本地图片](history/civilization/origins-images/voc-exchange-archive.jpg) | Claes Jansz. Visscher | Public domain；缩放和JPEG转换 |
+| [1721年威廉·荷加斯《南海计划》讽刺版画，回应1720年南海泡沫；含寓意性夸张，不是交易现场照片。](https://commons.wikimedia.org/wiki/File:William_Hogarth,_The_South_Sea_Scheme,_1721,_NGA_30435.jpg) · [本地图片](history/civilization/origins-images/bubble-archive.jpg) | William Hogarth | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en)；缩放和JPEG转换 |
+| [1830年利物浦—曼彻斯特铁路开通记述性历史绘画，展示工业运输的发展，不是现场摄影。](https://commons.wikimedia.org/wiki/File:Opening_Liverpool_and_Manchester_Railway.jpg) · [本地图片](history/civilization/origins-images/industry-archive.jpg) | A.B. Clayton | Public domain；缩放和JPEG转换 |
+| [1908年出版的纽约证券交易所交易大厅历史图片；并非1792年协议签署或1929年崩盘当天。](https://commons.wikimedia.org/wiki/File:Stockexchange.jpg) · [本地图片](history/civilization/origins-images/public-market-archive.jpg) | Helen D Van Eaton, published in Leslie's Monthly Magazine | Public domain；缩放和JPEG转换 |
+| [《穷理查年鉴》1733年版题页图像，署名笔名Richard Saunders，印刷商B. Franklin；存档图页标注来自Internet Archive，未核验纸质原件版本。](https://commons.wikimedia.org/wiki/File:Poor_Richard%27s_Almanac%2C_1733%2C_cover.jpg) · [本地图片](history/civilization/origins-images/franklin-archive.jpg) | Benjamin Franklin（本杰明·富兰克林） | Public domain；缩放和JPEG转换 |
+
+**原创场景复原：**
+
+- [商队出发前，先在泥板上记账](history/civilization/origins-images/mesopotamia-scene.jpg)：AI辅助原创历史场景，古亚述商人、书吏在贸易站清点货物、书写泥板，驴队准备启程。
+- [海洋账本：从丝路到宋元泉州](history/civilization/origins-images/quanzhou-scene.jpg)：AI辅助原创历史场景，宋元泉州港的示意复原：海船、瓷器、商人、搬运工，来自不同地方的人在清点货物。
+- [赚钱是罪吗？中世纪的伦理难题](history/civilization/origins-images/christian-scene.jpg)：AI辅助原创历史场景，中世纪学者与商人讨论账本和交易的示意复原；不代表某场有记录的真实会面。
+- [修士帕乔利，把商人的账写成教科书](history/civilization/origins-images/accounting-scene.jpg)：AI辅助原创历史场景，方济各会修士卢卡·帕乔利与威尼斯商人查看双栏账簿的原创示意；城市远景并非1494年建筑复原。
+- [宗教改革：日常工作也是一种召唤](history/civilization/origins-images/reformation-scene.jpg)：AI辅助原创历史场景，马丁·路德与印刷工、读者在16世纪印刷作坊的原创示意，突出思想传播而非虚构钉门瞬间。
+- [一艘远洋船太贵，那就大家一起出钱](history/civilization/origins-images/voc-scene.jpg)：AI辅助原创历史场景，阿姆斯特丹以商船、货物、认购记录与投资者表现1602年联合出资的原创历史场景；非具体签约照片。
+- [富兰克林：勤勉、节俭与财富的正当性](history/civilization/origins-images/franklin-scene.jpg)：AI辅助原创历史场景，印刷商本杰明·富兰克林向学徒展示年鉴，窗外是18世纪费城；原创编辑复原，并非一次已记录对话。
+- [风险投资：给尚未证明自己的人一次机会](history/civilization/origins-images/venture-scene.jpg)：AI辅助原创历史场景，乔治·多里奥与工程师讨论早期电子计算设备、研发计划的原创历史场景；不声称重现某次真实会议。
+
+- [三条商业文明演进路线](history/civilization/origins-map.svg)：原创机制示意图。
+- 瓦特和OpenAI场景沿用 [V3.6原创图像说明](#v36)。
+
 [回到首页](README.md)
 
 <a name="v36"></a>

@@ -115,6 +115,15 @@ def build_data():
     civilization["journey"]=json.loads(read("history/civilization/deep/journey.json"))
     civilization["strategy"]=json.loads(read("history/civilization/deep/strategy-atlas.json"))
     civilization["classics"]=json.loads(read("history/civilization/deep/classic-stories.json"))
+    civilization["origins"]=json.loads(read("history/civilization/origins.json"))
+    origins=civilization["origins"]
+    galleries.append(dict(title="四千年商业文明：三条演进路线",src=origins["map"],path="BUSINESS-CIVILIZATION.html",kind="商业文明序章",slug=""))
+    for r in origins["stages"]:
+        path=r["path"].replace(".md",".html")
+        if "/deep/scene-images/" not in r["image"]:
+            galleries.append(dict(title=r["title"],src=r["image"],path=path,kind=r["kind"],slug=""))
+        for a in r["archives"]:
+            galleries.append(dict(title=r["title"]+" · 档案对照",src=a["image"],path=path,kind="历史档案",slug=""))
     classic_by_slug={r["slug"]:r for r in civilization["classics"]["stories"]}
     for g in civilization["groups"]:
         for c in g["companies"]:
@@ -170,7 +179,7 @@ def build_data():
                     models=len(datasets["models"]),career=len(datasets["career"])))
 
 def nav(base):
-    return f'<header class="topbar"><div class="navwrap"><a class="brand" href="{base}index.html"><span class="brandmark">图</span> 图解商业帝国</a><nav aria-label="主导航"><a href="{base}index.html#home">精选50</a><a href="{base}index.html#companies">企业档案</a><a href="{base}index.html#products">产品</a><a href="{base}index.html#gallery">图解</a><a href="{base}index.html#timeline">时间轴</a><a href="{base}index.html#topics">专题</a><a href="{base}index.html#journey">历史旅程</a><a href="{base}index.html#decisions">决策故事</a><a href="{base}index.html#data">数据</a><a href="{base}index.html#practice">练习</a></nav><div class="header-tools"><a class="home-link" href="https://zgpeace.github.io/" aria-label="返回 zgpeace 首页">总站</a><a class="github" href="https://github.com/zgpeace/business-empires">GitHub ↗</a><button class="theme-toggle" id="theme" type="button" aria-label="切换深色模式">☾</button></div></div></header>'
+    return f'<header class="topbar"><div class="navwrap"><a class="brand" href="{base}index.html"><span class="brandmark">图</span> 图解商业帝国</a><nav aria-label="主导航"><a href="{base}index.html#origins">商业文明序章</a><a href="{base}index.html#home">精选50</a><a href="{base}index.html#companies">企业档案</a><a href="{base}index.html#products">产品</a><a href="{base}index.html#gallery">图解</a><a href="{base}index.html#timeline">时间轴</a><a href="{base}index.html#topics">专题</a><a href="{base}index.html#journey">历史旅程</a><a href="{base}index.html#decisions">决策故事</a><a href="{base}index.html#data">数据</a><a href="{base}index.html#practice">练习</a></nav><div class="header-tools"><a class="home-link" href="https://zgpeace.github.io/" aria-label="返回 zgpeace 首页">总站</a><a class="github" href="https://github.com/zgpeace/business-empires">GitHub ↗</a><button class="theme-toggle" id="theme" type="button" aria-label="切换深色模式">☾</button></div></div></header>'
 
 def rewrite_link(href,rel,mdset,assetset):
     split=urlsplit(html.unescape(href))
@@ -245,7 +254,7 @@ def article(p,out,mdset,assetset):
     quick=""
     if re.fullmatch(r"\d{2,}-[\w-]+",slug) and p.parent.name in {"cases","products","culture","compensation"}:
         quick='<div class="quicklinks">'+''.join(f'<a{" aria-current=\"page\"" if p.parent.name==folder else ""} href="{base}{folder}/{slug}.html">{label}</a>' for folder,label in (("cases","企业故事"),("products","产品成长史"),("culture","员工文化"),("compensation","薪酬与晋升")))+f'<a href="{base}index.html#timeline/{slug}">时间轴</a></div>'
-    page=f'''<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{html.escape(title)} · 图解商业帝国</title><link rel="stylesheet" href="{base}assets/styles.css?v=civilization-scenes-20270101"><script src="{base}assets/theme.js?v=civilization-deep-20261231"></script><script defer src="{base}assets/article.js?v=civilization-deep-20261231"></script></head><body>{nav(base)}<main class="article-shell"><div class="article-toolbar"><a href="{base}index.html#companies">← 返回企业图鉴</a><button id="mark-read" data-path="{html.escape(rel)}">标为已读</button><a href="{REPO}{rel}">原始 Markdown ↗</a></div>{quick}<div class="article-layout"><article class="prose">{body}</article>{toc_html}</div></main><footer class="footer">图解商业帝国 · 案例与公开证据 · <a href="{base}index.html">探索全书</a></footer><dialog id="image-dialog"><button aria-label="关闭放大图">关闭</button><img alt=""></dialog></body></html>'''
+    page=f'''<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{html.escape(title)} · 图解商业帝国</title><link rel="stylesheet" href="{base}assets/styles.css?v=civilization-origins-20270101"><script src="{base}assets/theme.js?v=civilization-deep-20261231"></script><script defer src="{base}assets/article.js?v=civilization-deep-20261231"></script></head><body>{nav(base)}<main class="article-shell"><div class="article-toolbar"><a href="{base}index.html#companies">← 返回企业图鉴</a><button id="mark-read" data-path="{html.escape(rel)}">标为已读</button><a href="{REPO}{rel}">原始 Markdown ↗</a></div>{quick}<div class="article-layout"><article class="prose">{body}</article>{toc_html}</div></main><footer class="footer">图解商业帝国 · 案例与公开证据 · <a href="{base}index.html">探索全书</a></footer><dialog id="image-dialog"><button aria-label="关闭放大图">关闭</button><img alt=""></dialog></body></html>'''
     dest=out/Path(rel).with_suffix(".html")
     dest.parent.mkdir(parents=True,exist_ok=True);dest.write_text(page,encoding="utf-8")
     return rel

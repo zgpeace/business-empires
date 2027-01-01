@@ -501,3 +501,23 @@ for r in all_classics:
         pic=root/r["contextImage"]
         assert pic.is_file() and r.get("contextCaption") and f"](scene-images/{pic.name})" in chapter
 print("PASS: archival and context image filenames match their story sections")
+
+# V3.7: 12 independent historical stories, explicit provenance and opening placement.
+origins=json.loads((root/"history/civilization/origins.json").read_text())
+chapter=(root/"BUSINESS-CIVILIZATION.md").read_text()
+assert home.index("## 序章｜") < home.index("## 写在最前面")
+assert len(origins["stages"])==len({r["id"] for r in origins["stages"]})==12
+assert len({r["image"] for r in origins["stages"]})==12
+assert (root/origins["map"]).is_file()
+node=ElementTree.parse(root/origins["map"]).getroot()
+assert node.get("viewBox") and node.find("s:title",ns) is not None and node.find("s:desc",ns) is not None
+for r in origins["stages"]:
+    assert f'<a id="origin-{r["id"]}"></a>' in chapter and r["path"] in home
+    assert (root/r["image"]).is_file() and (root/r["image"]).read_bytes()[:2]==b"\xff\xd8"
+    assert f"]({r['image']})" in chapter and f"]({r['image']})" in home
+    assert all(r[k] for k in ("story","decision","impact","risk","caption","imageSource","kind","sources"))
+    assert all(url.startswith("https://") for _,url in r["sources"])
+    for a in r["archives"]:
+        assert (root/a["image"]).is_file() and a["license"] and a["credit"] and a["source"].startswith("https://")
+        assert f"]({a['image']})" in chapter and a["source"] in (root/"credits.md").read_text()
+print("PASS: 12 historical origin stories with scenes, archival provenance, source links and opposing evidence")
