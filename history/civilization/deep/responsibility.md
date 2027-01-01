@@ -8,6 +8,10 @@
 
 ## 01 · 反应停悲剧：当一位审评员选择不签字
 
+![1962年8月凯尔西在白宫接受肯尼迪颁发杰出联邦公务员服务奖的真实FDA档案照片。](scene-images/thalidomide-archive.jpg)
+
+*历史档案｜1962年8月凯尔西在白宫接受肯尼迪颁发杰出联邦公务员服务奖的真实FDA档案照片。 U.S. Food and Drug Administration · [档案原图与来源](https://commons.wikimedia.org/wiki/File:FDA_History_-_Dr._Kelsey_and_John_F._Kennedy.jpg) · Public domain (U.S. federal government)（以来源页权利说明为准）；网站副本仅缩放或转换为JPEG。*
+
 ![艺术想象：医学审评人员审慎阅读一份药物上市档案](classic-illustrations/thalidomide.jpg)
 
 *生成式原创编辑插画（匿名人物，非弗朗西丝·凯尔西本人考证肖像、非历史照片）。*
@@ -53,6 +57,10 @@
 <a name="tylenol"></a>
 
 ## 02 · 强生泰诺：把消费者安全放在货架销售之前
+
+![1982年强生董事长詹姆斯·伯克手持泰诺产品的历史照片；非召回现场。](scene-images/tylenol-archive.jpg)
+
+*历史档案｜1982年强生董事长詹姆斯·伯克手持泰诺产品的历史照片；非召回现场。 Suzanne Vlamis · [档案原图与来源](https://commons.wikimedia.org/wiki/File:James_E._Burke_holding_Tylenol_bottle_in_1982_(cropped).jpg) · Public domain in the U.S. (Commons: published without notice)（以来源页权利说明为准）；网站副本仅缩放或转换为JPEG。*
 
 ![艺术想象：药师与产品安全人员将通用药盒撤下货架](classic-illustrations/tylenol.jpg)
 

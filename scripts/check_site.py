@@ -184,3 +184,9 @@ for r in classic["stories"]+classic["responsibility"]:
     assert any(g["src"]==r["figure"] and g["path"]==r["path"].replace(".md",".html") for g in data["galleries"])
     if r.get("illustration"):check_path(r["illustration"])
 print("PASS: all 50 classic story cards, gallery and 2 product safety stories")
+
+for r in classic["stories"]+classic["responsibility"]:
+    check_path(r["sceneImage"])
+    assert any(g["src"]==r["sceneImage"] and g["kind"]==r["sceneKind"] for g in data["galleries"])
+    if r.get("archiveImage"):check_path(r["archiveImage"]["image"])
+print("PASS: new scene images and source metadata in all 52 story cards")

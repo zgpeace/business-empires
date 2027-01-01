@@ -19,9 +19,17 @@
 
 ### 满月之夜：瓦特与月光社
 
-![月光社的跨学科晚餐：艺术想象](../history/civilization/deep/story-illustrations/lunar-society.jpg)
+![1770年代，英国伯明翰Soho House：瓦特与博尔顿等月光社成员，在满月附近的聚会中讨论改良蒸汽机；桌面模型与工艺器物象征科学与制造的结合。无会议纪要，画面为合成艺术想象。](../history/civilization/deep/scene-images/60-boulton-watt-scene.jpg)
 
-*原创历史题材插画：满月、烛光、工场模型与跨学科讨论，非史实照片或某次有据可考的会议，人物非考证肖像。*
+*原创历史场景复原｜1770年代，英国伯明翰Soho House：瓦特与博尔顿等月光社成员，在满月附近的聚会中讨论改良蒸汽机；桌面模型与工艺器物象征科学与制造的结合。无会议纪要，画面为合成艺术想象。*
+
+![博尔顿在伯明翰的Soho House现址照片；月光社聚会地点之一，不是18世纪照片。](../history/civilization/deep/scene-images/60-boulton-watt-archive.jpg)
+
+*档案实物对照｜博尔顿在伯明翰的Soho House现址照片；月光社聚会地点之一，不是18世纪照片。 Tony Hisgett from Birmingham, UK · [档案原图与来源](https://commons.wikimedia.org/wiki/File:Soho_House_(4598811530).jpg) · [CC BY 2.0](https://creativecommons.org/licenses/by/2.0)；网站副本仅缩放或转换为JPEG。*
+
+[此前的主题插画](../history/civilization/deep/story-illustrations/lunar-society.jpg)
+
+
 
 想象18世纪的英国中部，太阳落下后，骑马或坐马车进城的人需要借月光认路。一群研究者、医生与制造商选择在接近满月的时间相聚；这就是后来所称的伯明翰月光社（Lunar Society）。历史资料把活动时期约定在1765年至1800年。博尔顿是制造商，瓦特是工程师，伊拉斯谟·达尔文是医生和自然研究者，乔赛亚·韦奇伍德经营陶瓷，约瑟夫·普里斯特利研究化学。博尔顿的Soho House是聚会地点之一。他们交换不同学科与产业的知识，而不是组成一家统一公司。社团没有正式的会员名册或会议纪要，不能虚构某晚的原话，也不能把瓦特的每个发明直接归因于这群人。[牛津国家人物传记辞典：月光社](https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article-abstract/579331392) · [英国西米德兰历史资料](https://historywm.com/collections/lunar-society) · [月光社现今机构的历史说明](https://www.lunarsociety.org.uk/the-lunar-founders)。
 

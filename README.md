@@ -80,7 +80,7 @@
 
 | 瓦特与月光社：科学与商业怎么相遇 | 苹果1984广告：个人电脑为什么不只是机器 |
 | --- | --- |
-| ![月光社艺术想象](history/civilization/deep/story-illustrations/lunar-society.jpg) | ![个人计算的想象 原创插画](history/civilization/deep/story-illustrations/mac-1984-editorial.jpg) |
+| ![月光社艺术想象](history/civilization/deep/scene-images/60-boulton-watt-scene.jpg) | ![1984 Mac广告原创视觉隐喻](history/civilization/deep/scene-images/03-apple-scene.jpg) |
 | [读月光社、蒸汽机和博尔顿的合伙故事](history/civilization/deep/strategy-stories.md#strategy-60-boulton-watt) | [读Mac、女性投锤广告与竞争故事](history/civilization/deep/spotlight-mac-1984.md#story-apple-1984) |
 
 *原创编辑插画，非历史照片或1984广告截图；原广告历史档案链接见正文。*
@@ -117,19 +117,23 @@
 
 图中每小时 2 页是假设数据，用来解释 AI 从样本学习的基本概念，不是模型真实表现。
 
-## V3.5 · 50家企业的经典故事图册
+## V3.6 · 50家企业的历史场景图册
 
-从瀑布发电到日本计算器订单，从世界棋王遇上深蓝到春节红包，每一家首页企业都有一个可记住的人物、关键事件和独立配图。这些故事也写技术的不足、劳动条件、竞争失败、药品伤害等证据与代价。
+从瀑布发电到日本计算器订单，从世界棋王遇上深蓝到春节红包，每一家首页企业都有一个可记住的人物、真实历史背景和独立场景主图。这些故事也写技术的不足、劳动条件、竞争失败、药品伤害等证据与代价。
 
-[50家企业的经典故事图册（每家独立图解与资料）](history/civilization/deep/classic-stories.md)
+**V3.6 图像编辑标准：** 52个故事主图（50家核心企业＋2个责任案例）含9张历史档案及43张原创场景复原。优先使用事件相关且有明确许可的原图；缺少合适档案时用具有年代、地点、人物、标志性物件和核心事件的编辑插画。档案图注明作者、日期与许可；艺术复原不冒充摄影，不证明某一具体会面。原机制图保留为辅助。[图片来源与许可](credits.md#v36)
+
+[50家企业的历史场景图册（每家独立配图与资料）](history/civilization/deep/classic-stories.md)
 
 ### 商业责任与安全：两次真实历史事件（附录，不增加核心席位）
 
 | 沙利度胺：安全审评不能让位于销量 | 泰诺：消费者安全优先于短期销售 |
 |---|---|
-| ![药品安全审评者读档案：原创艺术想象](history/civilization/deep/classic-illustrations/thalidomide.jpg) | ![药师主动撤回产品：原创艺术想象](history/civilization/deep/classic-illustrations/tylenol.jpg) |
+| ![1962年8月凯尔西在白宫接受肯尼迪颁发杰出联邦公务员服务奖的真实FDA档案照片。](history/civilization/deep/scene-images/thalidomide-archive.jpg) | ![1982年强生董事长詹姆斯·伯克手持泰诺产品的历史照片；非召回现场。](history/civilization/deep/scene-images/tylenol-archive.jpg) |
 | [反应停事件、凯尔西与1962年药品监管改革](history/civilization/deep/responsibility.md#thalidomide) | [1982年强生大规模召回与防拆封制度](history/civilization/deep/responsibility.md#tylenol) |
 | 关注受影响儿童与家庭、充分试验和独立审查。 | 关注及时报告、追溯、召回、重新验收。防拆封能降低风险，不能保证绝不再发生。 |
+
+*上两张为1962年凯尔西获奖及1982年伯克手持产品的历史档案；作者、来源与许可见[图片来源](credits.md#v36)。*
 
 再读四个核心企业的反例：[标准石油拆分](history/civilization/deep/classic-stories.md#classic-56-standard-oil) · [福特高薪与劳动条件](history/civilization/deep/classic-stories.md#classic-59-ford) · [默沙东Vioxx撤市](history/civilization/deep/classic-stories.md#classic-merck) · [波音安全审查](history/civilization/deep/classic-stories.md#classic-73-boeing)。
 
@@ -157,9 +161,13 @@
 
 ### 01. [博尔顿与瓦特](cases/60-boulton-watt.md) · 1775 蒸汽机伙伴关系
 
-**经典故事｜1775 · 满月之夜，发明家遇见制造商**
+**经典故事｜1775 · 满月之夜，科学与制造相遇**
 
-![满月下的跨学科聚会](history/civilization/deep/classic-illustrations/60-boulton-watt.svg)
+![1770年代，英国伯明翰Soho House：瓦特与博尔顿等月光社成员，在满月附近的聚会中讨论改良蒸汽机；桌面模型与工艺器物象征科学与制造的结合。无会议纪要，画面为合成艺术想象。](history/civilization/deep/scene-images/60-boulton-watt-scene.jpg)
+
+*原创历史场景复原｜1770年代，英国伯明翰Soho House：瓦特与博尔顿等月光社成员，在满月附近的聚会中讨论改良蒸汽机；桌面模型与工艺器物象征科学与制造的结合。无会议纪要，画面为合成艺术想象。 生成式原创历史场景插画；非历史照片、非考证肖像，不证明人物同场、图中动作或时代细节。*
+
+[辅助机制图](history/civilization/deep/classic-illustrations/60-boulton-watt.svg)
 
 18世纪英国的制造商、医生与自然研究者在满月附近聚会，便于借月光出行。瓦特掌握独立冷凝器，博尔顿带来工场、人脉与商业组织能力。1775年两人合作，不再只是卖发明，而是让矿主获得可安装、维护的动力设备。
 
@@ -195,7 +203,11 @@
 
 **经典故事｜1911 · 洛克菲勒的帝国为什么被拆开**
 
-![炼油厂与法院](history/civilization/deep/classic-illustrations/56-standard-oil.svg)
+![1904年9月7日乌多·凯普勒发表于《Puck》的历史讽刺画《Next!》，以章鱼象征标准石油市场力量；是当时观点而非客观现场，早于1911年判决。](history/civilization/deep/scene-images/56-standard-oil-archive.jpg)
+
+*历史档案｜1904年9月7日乌多·凯普勒发表于《Puck》的历史讽刺画《Next!》，以章鱼象征标准石油市场力量；是当时观点而非客观现场，早于1911年判决。 Udo Keppler · [档案原图与来源](https://commons.wikimedia.org/wiki/File:Standard_oil_octopus_loc_color.jpg) · Public domain（以来源页权利说明为准）；网站副本仅缩放或转换为JPEG。*
+
+[辅助机制图](history/civilization/deep/classic-illustrations/56-standard-oil.svg)
 
 标准石油把炼油、运输和销售组织成大型网络，规模降低部分成本，但市场力量也能用于排挤对手。1911年美国最高法院判决这种组合不合理限制贸易，并要求拆分。曾推动石油产品标准化的组织，最终也成为竞争制度的著名警示。
 
@@ -231,7 +243,11 @@
 
 **经典故事｜1882–1892 · 一盏电灯，不是一门完整生意**
 
-![街区发电与灯泡](history/civilization/deep/classic-illustrations/58-general-electric.svg)
+![1882年，美国纽约珍珠街：以爱迪生和工程师的艺术形象、早期发电机及街区灯光，表现发电、配电和用户组成的完整电力系统；并非当年的精确肖像。](history/civilization/deep/scene-images/58-general-electric-scene.jpg)
+
+*原创历史场景复原｜1882年，美国纽约珍珠街：以爱迪生和工程师的艺术形象、早期发电机及街区灯光，表现发电、配电和用户组成的完整电力系统；并非当年的精确肖像。 生成式原创历史场景插画；非历史照片、非考证肖像，不证明人物同场、图中动作或时代细节。*
+
+[辅助机制图](history/civilization/deep/classic-illustrations/58-general-electric.svg)
 
 爱迪生的灯泡要真正走进夜晚的街区，必须同时有发电机、线路、计量和用户。1882年珍珠街电站运行，电从实验室走进城市；1892年爱迪生通用电气与汤姆森-休斯顿合并，形成GE。值得记住的是系统商业化，而不是单一灯泡发明。
 
@@ -267,7 +283,11 @@
 
 **经典故事｜1895–1896 · 瀑布的力量，怎样走进另一座城市**
 
-![尼亚加拉发电与输电](history/civilization/deep/classic-illustrations/69-westinghouse.svg)
+![1904年尼亚加拉爱德华·迪恩·亚当斯电厂的西屋交流发电机档案照片，电厂始建于1895年；非1895年首台投运瞬间。](history/civilization/deep/scene-images/69-westinghouse-archive.jpg)
+
+*历史档案｜1904年尼亚加拉爱德华·迪恩·亚当斯电厂的西屋交流发电机档案照片，电厂始建于1895年；非1895年首台投运瞬间。 Works of the Westinghouse Electric & Manufacturing Company · [档案原图与来源](https://commons.wikimedia.org/wiki/File:Westinghouse_Generators_at_Niagara_Falls.jpg) · Public domain（以来源页权利说明为准）；网站副本仅缩放或转换为JPEG。*
+
+[辅助机制图](history/civilization/deep/classic-illustrations/69-westinghouse.svg)
 
 尼亚加拉瀑布日夜奔流。1895年西屋制造的交流发电机投入使用，次年输电线路把电力送到布法罗。企业与工程团队解决的不只是大发电机，而是把自然动力转换成可远距离输送、客户能使用的电。
 
@@ -303,7 +323,11 @@
 
 **经典故事｜2021 · 锂电之外，曾毓群为什么还要研究钠**
 
-![两种电池材料](history/civilization/deep/classic-illustrations/126-catl.svg)
+![2021年，中国：曾毓群与电池研发人员、钠离子电芯及电池包，表现宁德时代探索另一条电池材料路线；并非发布会现场。](history/civilization/deep/scene-images/126-catl-scene.jpg)
+
+*原创历史场景复原｜2021年，中国：曾毓群与电池研发人员、钠离子电芯及电池包，表现宁德时代探索另一条电池材料路线；并非发布会现场。 生成式原创历史场景插画；非历史照片、非考证肖像，不证明人物同场、图中动作或时代细节。*
+
+[辅助机制图](history/civilization/deep/classic-illustrations/126-catl.svg)
 
 2021年宁德时代推出首代钠离子电池及混合电池包方案。已经形成锂电能力的企业仍然探索另一条技术路线，因为电池供应、成本、低温性能和适配场景各有约束；将新材料能力与系统集成结合，可能为更多场景提供选择。
 
@@ -339,7 +363,11 @@
 
 **经典故事｜2006–2015 · 一块硅片为什么越切越薄**
 
-![硅棒与金刚线](history/civilization/deep/classic-illustrations/longi.svg)
+![2010年代中期，中国硅片工厂：工程师、单晶硅棒与切片设备，表现降低材料消耗和制造成本的努力。](history/civilization/deep/scene-images/longi-scene.jpg)
+
+*原创历史场景复原｜2010年代中期，中国硅片工厂：工程师、单晶硅棒与切片设备，表现降低材料消耗和制造成本的努力。 生成式原创历史场景插画；非历史照片、非考证肖像，不证明人物同场、图中动作或时代细节。*
+
+[辅助机制图](history/civilization/deep/classic-illustrations/longi.svg)
 
 隆基早期选择单晶硅，后来企业年报记录2015年规模采用金刚线切割。光伏发电不只靠光电原理：硅片成本受材料的利用率、切割损耗、加工速度和成品率影响。把昂贵材料做得更省，才能让单晶路线扩大应用。
 
@@ -381,7 +409,11 @@
 
 **经典故事｜1771 · 一条河改变了纺纱工人的一天**
 
-![水力驱动与机器纺纱](history/civilization/deep/classic-illustrations/80-arkwright.svg)
+![1771年，英国德比郡克罗姆福德：阿克赖特、水轮和纺纱机器，把河水的力量转成工厂动力；人物动作及设备布置为复原想象。](history/civilization/deep/scene-images/80-arkwright-scene.jpg)
+
+*原创历史场景复原｜1771年，英国德比郡克罗姆福德：阿克赖特、水轮和纺纱机器，把河水的力量转成工厂动力；人物动作及设备布置为复原想象。 生成式原创历史场景插画；非历史照片、非考证肖像，不证明人物同场、图中动作或时代细节。*
+
+[辅助机制图](history/civilization/deep/classic-illustrations/80-arkwright.svg)
 
 阿克莱特的水力纺纱工厂沿稳定水源布局，把纺纱设备与一批工人的工作放在同一工场。曾经分散在家庭里的工作开始按机器、班次和质量标准组织。工厂是一次生产组织创新，不只是更大的房子。
 
@@ -417,7 +449,11 @@
 
 **经典故事｜1901 · 卡内基的钢铁厂与摩根的资本整合**
 
-![钢梁与企业合并](history/civilization/deep/classic-illustrations/64-us-steel.svg)
+![1901年，美国：摩根、卡内基与庞大的钢铁工厂，分组合成呈现资本协调和工业生产，非某次真实会面。](history/civilization/deep/scene-images/64-us-steel-scene.jpg)
+
+*原创历史场景复原｜1901年，美国：摩根、卡内基与庞大的钢铁工厂，分组合成呈现资本协调和工业生产，非某次真实会面。 生成式原创历史场景插画；非历史照片、非考证肖像，不证明人物同场、图中动作或时代细节。*
+
+[辅助机制图](history/civilization/deep/classic-illustrations/64-us-steel.svg)
 
 钢铁是建设桥梁、建筑、铁路的重要材料。1901年以卡内基钢铁等企业为基础，摩根等组织美国钢铁公司。巨大的冶炼与采购体系把许多生产环节置于共同资本组织下，也把工人、供应商与经济周期风险集中。
 
@@ -455,7 +491,11 @@
 
 **经典故事｜1913 · 一项化学发现如何变成农田里的肥料**
 
-![高压化工厂与麦田](history/civilization/deep/classic-illustrations/70-basf.svg)
+![1913年，德国奥保：以卡尔·博施、高压大型工业设备与工程团队表现合成氨从实验室到工厂的突破；设备与人物布置为复原想象。](history/civilization/deep/scene-images/70-basf-scene.jpg)
+
+*原创历史场景复原｜1913年，德国奥保：以卡尔·博施、高压大型工业设备与工程团队表现合成氨从实验室到工厂的突破；设备与人物布置为复原想象。 生成式原创历史场景插画；非历史照片、非考证肖像，不证明人物同场、图中动作或时代细节。*
+
+[辅助机制图](history/civilization/deep/classic-illustrations/70-basf.svg)
 
 哈伯的实验室固氮路线能够合成氨，博施与巴斯夫团队面对另一道题：材料、反应器、稳定生产与安全要在工业规模下成立。1913年Oppau工厂投产，让氮肥供应逐渐不再只依赖天然来源。科学公式变成产线，是商业文明的重要一跃。
 
@@ -491,7 +531,11 @@
 
 **经典故事｜1837 · 泥土粘住了犁，铁匠看见机会**
 
-![农田与光滑钢犁](history/civilization/deep/classic-illustrations/82-john-deere.svg)
+![1837年，美国伊利诺伊州大迪图尔：约翰·迪尔在铁匠铺展示钢犁，农民与粘泥的草原说明他为何改进农具。](history/civilization/deep/scene-images/82-john-deere-scene.jpg)
+
+*原创历史场景复原｜1837年，美国伊利诺伊州大迪图尔：约翰·迪尔在铁匠铺展示钢犁，农民与粘泥的草原说明他为何改进农具。 生成式原创历史场景插画；非历史照片、非考证肖像，不证明人物同场、图中动作或时代细节。*
+
+[辅助机制图](history/civilization/deep/classic-illustrations/82-john-deere.svg)
 
 约翰·迪尔在美国中西部观察到当地粘土会黏住旧式犁，农民需要反复清理。1837年，他开发了具有商业成功的钢犁，改变材料和表面，使土更易脱离。产品的起点不是办公室新概念，而是在土地上观察劳动中的浪费。
 
@@ -529,7 +573,11 @@
 
 **经典故事｜1914 · 五美元日薪背后的流水线难题**
 
-![工厂和工人薪包](history/civilization/deep/classic-illustrations/59-ford.svg)
+![1914年，美国密歇根州高地公园：工人到福特工厂寻求工作，工厂与早期汽车表现五美元日薪背后的留工与生产问题。](history/civilization/deep/scene-images/59-ford-scene.jpg)
+
+*原创历史场景复原｜1914年，美国密歇根州高地公园：工人到福特工厂寻求工作，工厂与早期汽车表现五美元日薪背后的留工与生产问题。 生成式原创历史场景插画；非历史照片、非考证肖像，不证明人物同场、图中动作或时代细节。*
+
+[辅助机制图](history/civilization/deep/classic-illustrations/59-ford.svg)
 
 流水线提升效率，却也带来高度重复的工作。亨利福特博物馆记载，1913年底劳动流动率达到380%，1914年福特宣布符合条件的工人可获得每天5美元、8小时工作，相比此前9小时2.34美元显著改善。提高报酬是对人员流失和生产稳定性的商业回应。
 
@@ -567,7 +615,11 @@
 
 **经典故事｜1902 · 第一台现代空调为什么先拯救印刷厂**
 
-![纸张变形与湿度控制](history/civilization/deep/classic-illustrations/carrier.svg)
+![1902年，美国纽约布鲁克林印刷厂：开利与印刷工人观察早期空气处理设备、纸卷和潮湿的生产环境。](history/civilization/deep/scene-images/carrier-scene.jpg)
+
+*原创历史场景复原｜1902年，美国纽约布鲁克林印刷厂：开利与印刷工人观察早期空气处理设备、纸卷和潮湿的生产环境。 生成式原创历史场景插画；非历史照片、非考证肖像，不证明人物同场、图中动作或时代细节。*
+
+[辅助机制图](history/civilization/deep/classic-illustrations/carrier.svg)
 
 布鲁克林印刷厂遇到空气湿度引起纸张尺寸变化、套色不准的问题。威利斯·开利设计空气处理系统以控制湿度。它的早期商业价值不是让客厅舒服，而是让工业产品质量稳定；随后空调拓展到建筑与生活。
 
@@ -603,7 +655,11 @@
 
 **经典故事｜1853 · 一座城市怎样把水送进日常生活**
 
-![水源净化与城市管网](history/civilization/deep/classic-illustrations/veolia.svg)
+![1853年，法国里昂：市政供水工程人员、河岸、铁制设备与居民取水，表现规模化供水如何改变城市生活。](history/civilization/deep/scene-images/veolia-scene.jpg)
+
+*原创历史场景复原｜1853年，法国里昂：市政供水工程人员、河岸、铁制设备与居民取水，表现规模化供水如何改变城市生活。 生成式原创历史场景插画；非历史照片、非考证肖像，不证明人物同场、图中动作或时代细节。*
+
+[辅助机制图](history/civilization/deep/classic-illustrations/veolia.svg)
 
 1853年威立雅前身获得里昂供水项目。城市供水不是送一桶水那么简单，需要长期维护水源、处理设施与管网，并提供稳定服务。这使企业、城市政府、收费机制与公共监管形成长期关系。
 
@@ -639,7 +695,11 @@
 
 **经典故事｜1849 · 一条670公里的线路改变信息速度**
 
-![电报终端与跨城线路](history/civilization/deep/classic-illustrations/62-siemens.svg)
+![1849年，德国柏林—法兰克福：西门子及技师在电报站调试早期设备，线路把远方城市联系起来。](history/civilization/deep/scene-images/62-siemens-scene.jpg)
+
+*原创历史场景复原｜1849年，德国柏林—法兰克福：西门子及技师在电报站调试早期设备，线路把远方城市联系起来。 生成式原创历史场景插画；非历史照片、非考证肖像，不证明人物同场、图中动作或时代细节。*
+
+[辅助机制图](history/civilization/deep/classic-illustrations/62-siemens.svg)
 
 在消息主要靠人和交通工具传递的年代，西门子团队承接跨城电报系统。公司历史记载1849年柏林至法兰克福约670公里线路投入使用。卖一台电报机不够，电缆、施工、供电、终端与长期维护必须一起运作。
 
@@ -677,7 +737,11 @@
 
 **经典故事｜1975 · 为什么一只标准箱比一艘更大的船重要**
 
-![集装箱和港口联运](history/civilization/deep/classic-illustrations/84-maersk.svg)
+![1975年，马士基早期集装箱运输时期：海港、集装箱船、起重机与码头工人表现标准箱如何使陆海联运更顺畅；港口为示意。](history/civilization/deep/scene-images/84-maersk-scene.jpg)
+
+*原创历史场景复原｜1975年，马士基早期集装箱运输时期：海港、集装箱船、起重机与码头工人表现标准箱如何使陆海联运更顺畅；港口为示意。 生成式原创历史场景插画；非历史照片、非考证肖像，不证明人物同场、图中动作或时代细节。*
+
+[辅助机制图](history/civilization/deep/classic-illustrations/84-maersk.svg)
 
 马士基企业史记录1975年首条完全集装箱化航线启航，ADRIAN MAERSK装载385个集装箱。箱子的意义在于货物可以在船、港口、卡车之间整体转移，不必每段重新搬运散件。公司要改变的是系统和接口，不只是船舶尺寸。
 
@@ -715,7 +779,11 @@
 
 **经典故事｜2019–2020 · 飞机停飞，比准时交货更重要**
 
-![飞机与安全核查](history/civilization/deep/classic-illustrations/73-boeing.svg)
+![2019年4月西雅图波音机场停放的737 MAX，实际停飞危机的档案照片。](history/civilization/deep/scene-images/73-boeing-archive.jpg)
+
+*历史档案｜2019年4月西雅图波音机场停放的737 MAX，实际停飞危机的档案照片。 SounderBruce · [档案原图与来源](https://commons.wikimedia.org/wiki/File:Boeing_737_MAX_grounded_aircraft_near_Boeing_Field,_April_2019.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0)；网站副本仅缩放或转换为JPEG。*
+
+[辅助机制图](history/civilization/deep/classic-illustrations/73-boeing.svg)
 
 737 MAX安全危机造成严重后果，航空监管者开展停飞、调查以及复飞审查。美国交通部监察机构的审计公告记载FAA在2020年解除停飞指令。飞机的性能、成本和交付速度必须经过独立安全验证，不能仅靠企业自己的保证。
 
@@ -757,7 +825,11 @@
 
 **经典故事｜1960 · 一颗红宝石让光成为新工具**
 
-![红宝石与光束](history/civilization/deep/classic-illustrations/195-hughes.svg)
+![1960年7月，梅曼在纽约展示新激光器的同期新闻照片；并非5月实验现场。](history/civilization/deep/scene-images/195-hughes-archive.jpg)
+
+*历史档案｜1960年7月，梅曼在纽约展示新激光器的同期新闻照片；并非5月实验现场。 Unknown (Associated Press) · [档案原图与来源](https://commons.wikimedia.org/wiki/File:Theodore_Maiman_1960.jpg) · Public domain（以来源页权利说明为准）；网站副本仅缩放或转换为JPEG。*
+
+[辅助机制图](history/civilization/deep/classic-illustrations/195-hughes.svg)
 
 1960年梅曼在休斯研究实验室展示可工作的红宝石激光器。当时激光不仅是一种更亮的灯，关键是能从受激过程获得有特定性质的光。此后科研、加工、信息传输等领域发展出不同激光路线。
 
@@ -795,7 +867,11 @@
 
 **经典故事｜1970 · 让一束光在玻璃里走得更远**
 
-![玻璃纤维和信号](history/civilization/deep/classic-illustrations/corning.svg)
+![1970年，美国纽约州康宁：毛雷尔、凯克和舒尔茨等研究者，光纤与测试仪器表现光信号在玻璃中低损耗传播的突破。](history/civilization/deep/scene-images/corning-scene.jpg)
+
+*原创历史场景复原｜1970年，美国纽约州康宁：毛雷尔、凯克和舒尔茨等研究者，光纤与测试仪器表现光信号在玻璃中低损耗传播的突破。 生成式原创历史场景插画；非历史照片、非考证肖像，不证明人物同场、图中动作或时代细节。*
+
+[辅助机制图](history/civilization/deep/classic-illustrations/corning.svg)
 
 光可以传递信息，却会在材料中逐渐损失。康宁团队在1970年取得低损耗光纤突破：公司史记载约16—17 dB，低于当时约20 dB目标。通过材料纯度和制造控制，人们才可逐步搭建远距离光通信。
 
@@ -831,7 +907,11 @@
 
 **经典故事｜1985 · 光束为什么成为一把不接触工件的刀**
 
-![金属加工与激光源](history/civilization/deep/classic-illustrations/trumpf.svg)
+![1980年代，德国迪青根：通快工业厂房中的工程师和激光加工设备，表现以光束加工金属的工业选择。](history/civilization/deep/scene-images/trumpf-scene.jpg)
+
+*原创历史场景复原｜1980年代，德国迪青根：通快工业厂房中的工程师和激光加工设备，表现以光束加工金属的工业选择。 生成式原创历史场景插画；非历史照片、非考证肖像，不证明人物同场、图中动作或时代细节。*
+
+[辅助机制图](history/civilization/deep/classic-illustrations/trumpf.svg)
 
 机床企业通快曾依赖外部激光源，1985年推出首台自研CO₂激光器，官方历史记载功率约1 kW。它将光源、工件运动和工艺控制整合进设备，使客户能够把光当作制造工具。
 
@@ -867,7 +947,11 @@
 
 **经典故事｜2010–2016 · 一台原型机为什么走了多年才进入产线**
 
-![光刻光路与晶圆](history/civilization/deep/classic-illustrations/92-asml.svg)
+![2010年代初中期，荷兰费尔德霍芬：洁净室内的工程师、EUV光刻设备与晶圆，表现原型走向芯片制造产线的漫长过程。](history/civilization/deep/scene-images/92-asml-scene.jpg)
+
+*原创历史场景复原｜2010年代初中期，荷兰费尔德霍芬：洁净室内的工程师、EUV光刻设备与晶圆，表现原型走向芯片制造产线的漫长过程。 生成式原创历史场景插画；非历史照片、非考证肖像，不证明人物同场、图中动作或时代细节。*
+
+[辅助机制图](history/civilization/deep/classic-illustrations/92-asml.svg)
 
 ASML公司历史记录2010年交付EUV原型设备，2013年收购光源企业Cymer，2016年开始取得生产准备系统批量订单。只有光源还不够，精密光学、真空、控制、供应商和客户工艺必须同时满足要求。
 
@@ -909,7 +993,11 @@ ASML公司历史记录2010年交付EUV原型设备，2013年收购光源企业Cy
 
 **经典故事｜1876 · 贝尔的第一句话为什么能穿过电线**
 
-![早期电话与听筒](history/civilization/deep/classic-illustrations/57-bell-system.svg)
+![1876年，美国波士顿：贝尔与沃森在相邻工作空间测试早期电传声装置，电线、实验台与记录本表现声音穿过电路。](history/civilization/deep/scene-images/57-bell-system-scene.jpg)
+
+*原创历史场景复原｜1876年，美国波士顿：贝尔与沃森在相邻工作空间测试早期电传声装置，电线、实验台与记录本表现声音穿过电路。 生成式原创历史场景插画；非历史照片、非考证肖像，不证明人物同场、图中动作或时代细节。*
+
+[辅助机制图](history/civilization/deep/classic-illustrations/57-bell-system.svg)
 
 1876年3月10日，贝尔在实验中向助手托马斯·沃森发出可辨认的讲话，国会图书馆保存他的实验笔记。电话从传输信号迈向传递人声；1877年电话公司成立，之后交换网和长途线路让一对设备形成社会通信能力。
 
@@ -945,7 +1033,11 @@ ASML公司历史记录2010年交付EUV原型设备，2013年收购光源企业Cy
 
 **经典故事｜1967 · 把计算器装进手里**
 
-![小型计算器与芯片](history/civilization/deep/classic-illustrations/95-texas-instruments.svg)
+![1967年，美国得州达拉斯：基尔比、梅里曼、范塔塞尔等工程师在工作台测试早期掌上电子计算器原型。](history/civilization/deep/scene-images/95-texas-instruments-scene.jpg)
+
+*原创历史场景复原｜1967年，美国得州达拉斯：基尔比、梅里曼、范塔塞尔等工程师在工作台测试早期掌上电子计算器原型。 生成式原创历史场景插画；非历史照片、非考证肖像，不证明人物同场、图中动作或时代细节。*
+
+[辅助机制图](history/civilization/deep/classic-illustrations/95-texas-instruments.svg)
 
 1958年基尔比等人的集成电路实验留下了新的制造思路。到1967年，德州仪器Cal Tech手持计算器原型用集成电路把计算从大机箱向便携设备推进；后来与合作伙伴推出商业产品。技术的意义，是让曾经昂贵的计算变成可以随身获得的能力。
 
@@ -981,7 +1073,11 @@ ASML公司历史记录2010年交付EUV原型设备，2013年收购光源企业Cy
 
 **经典故事｜1957 · 八个人离开实验室，硅谷为何开始分枝**
 
-![实验人员与芯片家族](history/civilization/deep/classic-illustrations/96-fairchild.svg)
+![1957年，美国加州帕洛阿尔托：以诺伊斯、摩尔等八位工程师为主角，呈现新团队与早期半导体工作台；非原始八人合影。](history/civilization/deep/scene-images/96-fairchild-scene.jpg)
+
+*原创历史场景复原｜1957年，美国加州帕洛阿尔托：以诺伊斯、摩尔等八位工程师为主角，呈现新团队与早期半导体工作台；非原始八人合影。 生成式原创历史场景插画；非历史照片、非考证肖像，不证明人物同场、图中动作或时代细节。*
+
+[辅助机制图](history/civilization/deep/classic-illustrations/96-fairchild.svg)
 
 1957年，八名研究工程师离开肖克利半导体实验室，在资金支持下建立仙童半导体。1959年的平面工艺使硅器件更适合重复制造。后来诺伊斯与摩尔等再创立英特尔，人才、技术和资本的流动形成企业谱系。
 
@@ -1019,7 +1115,11 @@ ASML公司历史记录2010年交付EUV原型设备，2013年收购光源企业Cy
 
 **经典故事｜1997 · 当世界棋王遇到深蓝**
 
-![国际象棋与并行计算](history/civilization/deep/classic-illustrations/66-ibm.svg)
+![1997年，美国纽约：卡斯帕罗夫、国际象棋棋盘和深蓝计算机，以艺术复原表现人类棋手与计算系统的较量。](history/civilization/deep/scene-images/66-ibm-scene.jpg)
+
+*原创历史场景复原｜1997年，美国纽约：卡斯帕罗夫、国际象棋棋盘和深蓝计算机，以艺术复原表现人类棋手与计算系统的较量。 生成式原创历史场景插画；非历史照片、非考证肖像，不证明人物同场、图中动作或时代细节。*
+
+[辅助机制图](history/civilization/deep/classic-illustrations/66-ibm.svg)
 
 1997年IBM深蓝击败当时的国际象棋世界冠军卡斯帕罗夫。它借助并行计算、高速搜索及棋类知识来择优，IBM记载可评估约每秒两亿个棋局位置。机器能在清晰规则下完成极高水平任务，推动了公众理解计算能力的边界。
 
@@ -1057,7 +1157,11 @@ ASML公司历史记录2010年交付EUV原型设备，2013年收购光源企业Cy
 
 **经典故事｜1969–1971 · 日本计算器订单怎样催生微处理器**
 
-![计算器和可编程芯片](history/civilization/deep/classic-illustrations/08-intel.svg)
+![1969—1971年，美国加州圣克拉拉：费德里科·法金、特德·霍夫、斯坦·马佐与日本Busicom合作方面的工程师、计算器与微处理器，合成表现跨国研发合作。](history/civilization/deep/scene-images/08-intel-scene.jpg)
+
+*原创历史场景复原｜1969—1971年，美国加州圣克拉拉：费德里科·法金、特德·霍夫、斯坦·马佐与日本Busicom合作方面的工程师、计算器与微处理器，合成表现跨国研发合作。 生成式原创历史场景插画；非历史照片、非考证肖像，不证明人物同场、图中动作或时代细节。*
+
+[辅助机制图](history/civilization/deep/classic-illustrations/08-intel.svg)
 
 1969年日本Busicom向年轻的英特尔订购计算器芯片。霍夫、费金、马佐尔及Busicom的岛正利等参与开发可编程处理器，1971年4004用于计算器，英特尔随后取得面向其他客户销售的权利。计算能力从专用硬件逐渐走向可编程产品。
 
@@ -1095,7 +1199,11 @@ ASML公司历史记录2010年交付EUV原型设备，2013年收购光源企业Cy
 
 **经典故事｜1990 · 12名工程师为什么不从建晶圆厂开始**
 
-![芯片蓝图和合作设计](history/civilization/deep/classic-illustrations/102-arm.svg)
+![1990年，英国剑桥：早期Arm团队、RISC处理器与个人计算机，在有限资源下选择设计芯片而非建晶圆厂。](history/civilization/deep/scene-images/102-arm-scene.jpg)
+
+*原创历史场景复原｜1990年，英国剑桥：早期Arm团队、RISC处理器与个人计算机，在有限资源下选择设计芯片而非建晶圆厂。 生成式原创历史场景插画；非历史照片、非考证肖像，不证明人物同场、图中动作或时代细节。*
+
+[辅助机制图](history/civilization/deep/classic-illustrations/102-arm.svg)
 
 Arm于1990年由Acorn、Apple与VLSI Technology合资创办。Arm技术历史回顾记载早期12名工程师。团队核心资产是低功耗处理器架构设计与伙伴授权，而不是自己拥有全部制造设备；由此逐渐形成芯片设计生态。
 
@@ -1131,7 +1239,11 @@ Arm于1990年由Acorn、Apple与VLSI Technology合资创办。Arm技术历史回
 
 **经典故事｜1987 · 张忠谋为何承诺不做客户的芯片对手**
 
-![设计图纸与晶圆代工](history/civilization/deep/classic-illustrations/93-tsmc.svg)
+![1987年，中国台湾新竹：张忠谋与工程人员、晶圆及客户设计图，表现建立独立晶圆代工业务。](history/civilization/deep/scene-images/93-tsmc-scene.jpg)
+
+*原创历史场景复原｜1987年，中国台湾新竹：张忠谋与工程人员、晶圆及客户设计图，表现建立独立晶圆代工业务。 生成式原创历史场景插画；非历史照片、非考证肖像，不证明人物同场、图中动作或时代细节。*
+
+[辅助机制图](history/civilization/deep/classic-illustrations/93-tsmc.svg)
 
 1987年台积电创立时，芯片设计制造通常由同一企业承担。张忠谋选择专注制造服务，把设计企业从自建晶圆厂的巨大资本约束中释放一部分。公司与客户共同提升工艺及良率，形成长期分工。
 
@@ -1167,7 +1279,11 @@ Arm于1990年由Acorn、Apple与VLSI Technology合资创办。Arm技术历史回
 
 **经典故事｜1983 · 一个家电企业为什么敢闯入存储芯片**
 
-![存储芯片与制造厂](history/civilization/deep/classic-illustrations/94-samsung.svg)
+![1983年，韩国器兴：三星存储芯片研究人员、早期洁净室与DRAM晶圆，表现从家电向存储器制造跨越。](history/civilization/deep/scene-images/94-samsung-scene.jpg)
+
+*原创历史场景复原｜1983年，韩国器兴：三星存储芯片研究人员、早期洁净室与DRAM晶圆，表现从家电向存储器制造跨越。 生成式原创历史场景插画；非历史照片、非考证肖像，不证明人物同场、图中动作或时代细节。*
+
+[辅助机制图](history/civilization/deep/classic-illustrations/94-samsung.svg)
 
 三星官方历史记载了1983年首款64Kb DRAM。进入存储芯片不是把电视机生产线换个牌子，而是投入高精度工艺、工程人才、资本与反复的良率提升。即使市场已有技术领先者，也需要选择可持续的学习路线。
 
@@ -1203,7 +1319,11 @@ Arm于1990年由Acorn、Apple与VLSI Technology合资创办。Arm技术历史回
 
 **经典故事｜1984 · 一把锤子砸开的个人电脑想象**
 
-![个人计算与巨型屏幕象征](history/civilization/deep/classic-illustrations/03-apple.svg)
+![1984年，美国：以手持大锤的女性运动员、代表集中控制的巨大屏幕与1984年Macintosh为独立的原创视觉隐喻，解释广告与个人电脑的象征意义；非原广告截图、非演员肖像、非原镜头构图。](history/civilization/deep/scene-images/03-apple-scene.jpg)
+
+*原创历史场景复原｜1984年，美国：以手持大锤的女性运动员、代表集中控制的巨大屏幕与1984年Macintosh为独立的原创视觉隐喻，解释广告与个人电脑的象征意义；非原广告截图、非演员肖像、非原镜头构图。 生成式原创历史场景插画；非历史照片、非考证肖像，不证明人物同场、图中动作或时代细节。*
+
+[辅助机制图](history/civilization/deep/classic-illustrations/03-apple.svg)
 
 1984年超级碗广告里，一位女性将大锤投向象征集权的大屏幕。苹果用它表达个人计算和自由创造，随后推出Macintosh，首发价2495美元、内存128KB。图形界面和鼠标把复杂操作变得直观，广告必须经真实软件和采购需求检验。
 
@@ -1241,7 +1361,11 @@ Arm于1990年由Acorn、Apple与VLSI Technology合资创办。Arm技术历史回
 
 **经典故事｜1981–1990年代 · Windows生态的成功也带来了反垄断审查**
 
-![电脑软件与公平竞争](history/civilization/deep/classic-illustrations/10-microsoft.svg)
+![1980—1990年代，美国：比尔·盖茨、早期个人电脑与开发团队，合成表现操作系统生态的扩展；后来的竞争与反垄断审查见正文。](history/civilization/deep/scene-images/10-microsoft-scene.jpg)
+
+*原创历史场景复原｜1980—1990年代，美国：比尔·盖茨、早期个人电脑与开发团队，合成表现操作系统生态的扩展；后来的竞争与反垄断审查见正文。 生成式原创历史场景插画；非历史照片、非考证肖像，不证明人物同场、图中动作或时代细节。*
+
+[辅助机制图](history/civilization/deep/classic-illustrations/10-microsoft.svg)
 
 1981年IBM PC选择微软MS-DOS。非独家授权让软件可随不同厂商的兼容机销售，软件生态逐渐扩大。进入1990年代，微软的部分许可行为受到美国司法部审查，显示平台从扩大市场到限制竞争之间存在边界。
 
@@ -1285,7 +1409,11 @@ Arm于1990年由Acorn、Apple与VLSI Technology合资创办。Arm技术历史回
 
 **经典故事｜1984 · 不能对话的两个网络让夫妻团队看到市场**
 
-![两张网络与路由设备](history/civilization/deep/classic-illustrations/115-cisco.svg)
+![1980年代，美国斯坦福大学：伦·博萨克、桑迪·勒纳与早期路由器、不同类型电脑，表现网络互通的需求。](history/civilization/deep/scene-images/115-cisco-scene.jpg)
+
+*原创历史场景复原｜1980年代，美国斯坦福大学：伦·博萨克、桑迪·勒纳与早期路由器、不同类型电脑，表现网络互通的需求。 生成式原创历史场景插画；非历史照片、非考证肖像，不证明人物同场、图中动作或时代细节。*
+
+[辅助机制图](history/civilization/deep/classic-illustrations/115-cisco.svg)
 
 思科公司历史记录1984年由莱昂纳德·波萨克与桑迪·勒纳创立。大学计算机网络中存在不同协议和互通障碍，团队商业化多协议路由能力。路由器的价值不只是运算速度，而是帮助不同机器找到彼此。
 
@@ -1321,7 +1449,11 @@ Arm于1990年由Acorn、Apple与VLSI Technology合资创办。Arm技术历史回
 
 **经典故事｜1987–1995 · 从代理商到自己设计农村交换机**
 
-![村镇通信与交换机](history/civilization/deep/classic-illustrations/113-huawei.svg)
+![1990年代初，中国小城镇：华为工程人员、电话交换机和运营人员，表现从代理商向自主交换机业务过渡。](history/civilization/deep/scene-images/113-huawei-scene.jpg)
+
+*原创历史场景复原｜1990年代初，中国小城镇：华为工程人员、电话交换机和运营人员，表现从代理商向自主交换机业务过渡。 生成式原创历史场景插画；非历史照片、非考证肖像，不证明人物同场、图中动作或时代细节。*
+
+[辅助机制图](history/civilization/deep/classic-illustrations/113-huawei.svg)
 
 华为公司时间线记载1987年以代理交换设备起步，1990年开始自主PBX研发，1992年推出农村数字交换方案C&C08，1995年销售约15亿元、主要来自农村市场。较小场景给企业机会了解客户、建立研发和服务能力。
 
@@ -1357,7 +1489,11 @@ Arm于1990年由Acorn、Apple与VLSI Technology合资创办。Arm技术历史回
 
 **经典故事｜1998 · 斯坦福宿舍里的搜索引擎和第一张支票**
 
-![网页链接与查询框](history/civilization/deep/classic-illustrations/02-google.svg)
+![1998年，美国加州斯坦福及硅谷创业时期：拉里·佩奇与谢尔盖·布林、早期电脑及简陋服务器，表现搜索技术走向创业。](history/civilization/deep/scene-images/02-google-scene.jpg)
+
+*原创历史场景复原｜1998年，美国加州斯坦福及硅谷创业时期：拉里·佩奇与谢尔盖·布林、早期电脑及简陋服务器，表现搜索技术走向创业。 生成式原创历史场景插画；非历史照片、非考证肖像，不证明人物同场、图中动作或时代细节。*
+
+[辅助机制图](history/civilization/deep/classic-illustrations/02-google.svg)
 
 拉里·佩奇与谢尔盖·布林在斯坦福研究用网页链接评价页面重要性的搜索引擎。Google公司历史记载1998年安迪·贝托尔斯海姆提供10万美元支票；论文中的原型数据库包含至少2400万网页。研究成果需要服务器、资金和产品化。
 
@@ -1395,7 +1531,11 @@ Arm于1990年由Acorn、Apple与VLSI Technology合资创办。Arm技术历史回
 
 **经典故事｜2006 · 15美分，让小公司不必先买硬盘**
 
-![创业者与共享存储](history/civilization/deep/classic-illustrations/01-amazon.svg)
+![2006年，美国西雅图及云计算早期：初创开发者、数据中心服务器与工程人员，合成表现按需租用存储和计算如何改变创业门槛。](history/civilization/deep/scene-images/01-amazon-scene.jpg)
+
+*原创历史场景复原｜2006年，美国西雅图及云计算早期：初创开发者、数据中心服务器与工程人员，合成表现按需租用存储和计算如何改变创业门槛。 生成式原创历史场景插画；非历史照片、非考证肖像，不证明人物同场、图中动作或时代细节。*
+
+[辅助机制图](history/civilization/deep/classic-illustrations/01-amazon.svg)
 
 2006年3月AWS推出S3。首发公告及AWS博客记录每GB每月15美分的存储费用，开发者可以按需存取数据；随后EC2提供按需计算。把大企业内部资源抽象成服务，使创业者不必把全部资金先投入机房。
 
@@ -1433,7 +1573,11 @@ Arm于1990年由Acorn、Apple与VLSI Technology合资创办。Arm技术历史回
 
 **经典故事｜2014–2016 · 一只春节红包怎样改变支付习惯**
 
-![手机红包与商户支付](history/civilization/deep/classic-illustrations/05-tencent.svg)
+![2015—2016年前后，中国春节：一家人在餐桌上用手机发红包，节日赠礼转成移动支付习惯；为社会场景示意，非某个真实家庭。](history/civilization/deep/scene-images/05-tencent-scene.jpg)
+
+*原创历史场景复原｜2015—2016年前后，中国春节：一家人在餐桌上用手机发红包，节日赠礼转成移动支付习惯；为社会场景示意，非某个真实家庭。 生成式原创历史场景插画；非历史照片、非考证肖像，不证明人物同场、图中动作或时代细节。*
+
+[辅助机制图](history/civilization/deep/classic-illustrations/05-tencent.svg)
 
 春节红包是一种熟悉的社交礼仪。微信把礼仪移到手机上，使发红包、收红包成为支付入口；腾讯2015年报披露2016春节假期六天交换超过320亿个微信红包。腾讯由社交扩展到支付、服务和游戏生态，但游戏仍是集团重要收入支柱。
 
@@ -1469,7 +1613,11 @@ Arm于1990年由Acorn、Apple与VLSI Technology合资创办。Arm技术历史回
 
 **经典故事｜1970年代 · 同一张卡为什么能在不同商店使用**
 
-![银行卡与跨行网络](history/civilization/deep/classic-illustrations/137-visa.svg)
+![1970年代，美国零售店：顾客、商户、早期银行卡与纸质签购单，表现同一张卡在不同商户使用的支付网络。](history/civilization/deep/scene-images/137-visa-scene.jpg)
+
+*原创历史场景复原｜1970年代，美国零售店：顾客、商户、早期银行卡与纸质签购单，表现同一张卡在不同商户使用的支付网络。 生成式原创历史场景插画；非历史照片、非考证肖像，不证明人物同场、图中动作或时代细节。*
+
+[辅助机制图](history/civilization/deep/classic-illustrations/137-visa.svg)
 
 银行卡若只能在自己开户银行和少数商户使用，便利性非常有限。银行通过共同网络、清算规则和商户接入形成更大支付体系，Visa的组织演进是代表。消费者付款时，发卡行、收单行和网络分别完成工作。
 
@@ -1505,7 +1653,11 @@ Arm于1990年由Acorn、Apple与VLSI Technology合资创办。Arm技术历史回
 
 **经典故事｜1907–1913 · 银行恐慌为什么不能永远靠一位银行家**
 
-![银行挤兑与公共制度](history/civilization/deep/classic-illustrations/78-jpmorgan.svg)
+![1907年纽约华尔街金融恐慌中的真实人群；非摩根私人协调会议现场。](history/civilization/deep/scene-images/78-jpmorgan-archive.jpg)
+
+*历史档案｜1907年纽约华尔街金融恐慌中的真实人群；非摩根私人协调会议现场。 作者不详，纽约公共图书馆（NYPL）馆藏 · [档案原图与来源](https://commons.wikimedia.org/wiki/File:1907_Panic.png) · Public domain（以来源页权利说明为准）；网站副本仅缩放或转换为JPEG。*
+
+[辅助机制图](history/civilization/deep/classic-illustrations/78-jpmorgan.svg)
 
 1907年金融恐慌时，美国缺少现代中央银行机制。J. P. Morgan及其他金融人士和公共机构参与协调危机应对。美联储历史研究指出该危机推动金融改革，1913年联邦储备体系成立。私人金融协调能救急，但不能成为公共稳定的唯一制度。
 
@@ -1547,7 +1699,11 @@ Arm于1990年由Acorn、Apple与VLSI Technology合资创办。Arm技术历史回
 
 **经典故事｜2012 · 游戏显卡为什么帮助机器识别照片**
 
-![图像识别与图形芯片](history/civilization/deep/classic-illustrations/51-nvidia.svg)
+![2012年，加拿大多伦多：以克里热夫斯基、苏茨克维尔、辛顿等研究团队、GPU工作站和图片识别实验为场景，表现游戏显卡走向AI。](history/civilization/deep/scene-images/51-nvidia-scene.jpg)
+
+*原创历史场景复原｜2012年，加拿大多伦多：以克里热夫斯基、苏茨克维尔、辛顿等研究团队、GPU工作站和图片识别实验为场景，表现游戏显卡走向AI。 生成式原创历史场景插画；非历史照片、非考证肖像，不证明人物同场、图中动作或时代细节。*
+
+[辅助机制图](history/civilization/deep/classic-illustrations/51-nvidia.svg)
 
 2012年Alex Krizhevsky、Ilya Sutskever、Geoffrey Hinton发表深度卷积网络研究，使用高效GPU实现训练，ImageNet实验误差大幅改善。游戏图形擅长并行计算，经过算法和软件生态推进，GPU成为科研及AI的重要计算工具。
 
@@ -1585,7 +1741,11 @@ Arm于1990年由Acorn、Apple与VLSI Technology合资创办。Arm技术历史回
 
 **经典故事｜2022 · ChatGPT为什么先让公众对话**
 
-![研究模型与聊天界面](history/civilization/deep/classic-illustrations/52-openai.svg)
+![2022年，美国旧金山及公众使用场景：研究人员、数据中心与一位在家询问重力知识的学生，合成表现ChatGPT以自然语言交互向公众开放；屏幕是原创通用聊天界面而非当年的产品截图。](history/civilization/deep/scene-images/52-openai-scene.jpg)
+
+*原创历史场景复原｜2022年，美国旧金山及公众使用场景：研究人员、数据中心与一位在家询问重力知识的学生，合成表现ChatGPT以自然语言交互向公众开放；屏幕是原创通用聊天界面而非当年的产品截图。 生成式原创历史场景插画；非历史照片、非考证肖像，不证明人物同场、图中动作或时代细节。*
+
+[辅助机制图](history/civilization/deep/classic-illustrations/52-openai.svg)
 
 2022年11月30日，OpenAI发布ChatGPT研究预览，让原本主要由技术人士测试的语言模型变成公众可以通过自然语言交互的产品。用户可从写作、提问和代码中发现用途；反馈也暴露模型自信地答错等限制。
 
@@ -1623,7 +1783,11 @@ Arm于1990年由Acorn、Apple与VLSI Technology合资创办。Arm技术历史回
 
 **经典故事｜2006–2008 · Falcon 1从试验走到入轨**
 
-![火箭与地球轨道](history/civilization/deep/classic-illustrations/43-spacex.svg)
+![2008年9月28日，Falcon 1第四次飞行从Omelek岛发射的SpaceX官方照片。](history/civilization/deep/scene-images/43-spacex-archive.jpg)
+
+*历史档案｜2008年9月28日，Falcon 1第四次飞行从Omelek岛发射的SpaceX官方照片。 SpaceX · [档案原图与来源](https://commons.wikimedia.org/wiki/File:Falcon_1_Flight_4_launch.jpg) · Public domain（以来源页权利说明为准）；网站副本仅缩放或转换为JPEG。*
+
+[辅助机制图](history/civilization/deep/classic-illustrations/43-spacex.svg)
 
 SpaceX早期以Falcon 1试验技术，经过尝试后于2008年9月实现入轨。NASA任务资料记录2006年商业轨道运输开发支持、2008年底16亿美元12次空间站补给合同。真正的生意是按任务交付，而不只是一次飞行的视觉震撼。
 
@@ -1665,7 +1829,11 @@ SpaceX早期以Falcon 1试验技术，经过尝试后于2008年9月实现入轨�
 
 **经典故事｜1944 · 发霉的发现怎样变成可获得的药**
 
-![微生物与发酵工场](history/civilization/deep/classic-illustrations/pfizer.svg)
+![1944年，美国纽约布鲁克林：辉瑞工厂员工、工业发酵罐与青霉素研究团队，表现把实验室发现变成大规模供应。](history/civilization/deep/scene-images/pfizer-scene.jpg)
+
+*原创历史场景复原｜1944年，美国纽约布鲁克林：辉瑞工厂员工、工业发酵罐与青霉素研究团队，表现把实验室发现变成大规模供应。 生成式原创历史场景插画；非历史照片、非考证肖像，不证明人物同场、图中动作或时代细节。*
+
+[辅助机制图](history/civilization/deep/classic-illustrations/pfizer.svg)
 
 1928年弗莱明观察到青霉素现象，后来研究人员推进其药用研究。战时需求让科研机构、政府和多家制药厂合作提高产量，辉瑞1944年在布鲁克林建设工业青霉素生产设施。要把少量实验样品变成可使用药物，需要发酵、纯化、质控和供应。
 
@@ -1701,7 +1869,11 @@ SpaceX早期以Falcon 1试验技术，经过尝试后于2008年9月实现入轨�
 
 **经典故事｜2004 · Vioxx为什么必须退出市场**
 
-![药品研究与停止标记](history/civilization/deep/classic-illustrations/merck.svg)
+![2004年，药房和药品安全团队：工作人员处理下架产品，研究者核查临床风险资料，表现Vioxx撤市的安全决策；非真实召回现场，图中的曲线不是实际临床数据。](history/civilization/deep/scene-images/merck-scene.jpg)
+
+*原创历史场景复原｜2004年，药房和药品安全团队：工作人员处理下架产品，研究者核查临床风险资料，表现Vioxx撤市的安全决策；非真实召回现场，图中的曲线不是实际临床数据。 生成式原创历史场景插画；非历史照片、非考证肖像，不证明人物同场、图中动作或时代细节。*
+
+[辅助机制图](history/civilization/deep/classic-illustrations/merck.svg)
 
 默沙东2004年公告自愿全球撤回Vioxx（罗非昔布）。公司披露一项长期随机对照临床试验发现，相比安慰剂组，部分心血管事件相对风险增加。它说明上市后的证据同样可能改变药品的收益风险判断，不能为了既有收入忽视新的安全信号。
 
@@ -1737,7 +1909,11 @@ SpaceX早期以Falcon 1试验技术，经过尝试后于2008年9月实现入轨�
 
 **经典故事｜1998 · 找到癌细胞的标志，比给所有人同一种药更重要**
 
-![检测仪与靶点](history/civilization/deep/classic-illustrations/roche.svg)
+![1998年，美国基因泰克及临床环境：病理学家观察样本、研究团队与患者咨询，合成表现HER2靶向治疗与伴随检测。](history/civilization/deep/scene-images/roche-scene.jpg)
+
+*原创历史场景复原｜1998年，美国基因泰克及临床环境：病理学家观察样本、研究团队与患者咨询，合成表现HER2靶向治疗与伴随检测。 生成式原创历史场景插画；非历史照片、非考证肖像，不证明人物同场、图中动作或时代细节。*
+
+[辅助机制图](history/civilization/deep/classic-illustrations/roche.svg)
 
 1998年FDA批准Genentech的Herceptin，同时批准DAKO相关HER2检测。先识别特定分子标志，再选择对应治疗，使检测和治疗形成互补关系。罗氏早期控股Genentech，2009年全资收购；团队边界应分别说明。
 
@@ -1773,7 +1949,11 @@ SpaceX早期以Falcon 1试验技术，经过尝试后于2008年9月实现入轨�
 
 **经典故事｜2001 · 给异常信号踩刹车，改变白血病治疗**
 
-![分子异常与靶点](history/civilization/deep/classic-illustrations/novartis.svg)
+![2001年，跨机构研发与临床环境：分子研究人员、医生、患者和口服药片，表现白血病靶向治疗改变疾病应对方式；分子模型为概念示意，不再现真实诊疗。](history/civilization/deep/scene-images/novartis-scene.jpg)
+
+*原创历史场景复原｜2001年，跨机构研发与临床环境：分子研究人员、医生、患者和口服药片，表现白血病靶向治疗改变疾病应对方式；分子模型为概念示意，不再现真实诊疗。 生成式原创历史场景插画；非历史照片、非考证肖像，不证明人物同场、图中动作或时代细节。*
+
+[辅助机制图](history/civilization/deep/classic-illustrations/novartis.svg)
 
 2001年FDA批准诺华的伊马替尼用于特定慢性髓性白血病患者。研究者从异常分子信号出发，研发抑制相关激酶的药物，让医学从按疾病名称向分子机制更精准地推进。临床试验连接实验设想与治疗决策。
 
@@ -1809,7 +1989,11 @@ SpaceX早期以Falcon 1试验技术，经过尝试后于2008年9月实现入轨�
 
 **经典故事｜1922 · 一项大学发现怎样及时送进医院**
 
-![大学研究与药品生产](history/civilization/deep/classic-illustrations/lilly.svg)
+![1924年礼来员工为胰岛素药瓶贴标签的史料照片，史密森尼资料出处；展现大学研究走向工业供应，不是1922年首次生产现场。](history/civilization/deep/scene-images/lilly-manufacturing-archive.jpg)
+
+*历史档案｜1924年礼来员工为胰岛素药瓶贴标签的史料照片，史密森尼资料出处；展现大学研究走向工业供应，不是1922年首次生产现场。 作者不详，史密森尼公开档案来源 · [档案原图与来源](https://commons.wikimedia.org/wiki/File:Eli_Lilly_Insulin_Labeling_1924.jpg) · Public domain in the U.S.（以来源页权利说明为准）；网站副本仅缩放或转换为JPEG。*
+
+[辅助机制图](history/civilization/deep/classic-illustrations/lilly.svg)
 
 1922年多伦多大学研究团队推进胰岛素临床应用，并与礼来合作解决提纯、大规模生产和质量稳定。FDA历史展览记录当年夏末供给逐步扩大到更多诊所。患者的需要使发现不再停留在论文和少量样品。
 
@@ -1845,7 +2029,11 @@ SpaceX早期以Falcon 1试验技术，经过尝试后于2008年9月实现入轨�
 
 **经典故事｜2021–2024 · 测序平台买下下游公司，为什么又要拆出去**
 
-![测序平台与独立竞争者](history/civilization/deep/classic-illustrations/illumina.svg)
+![2024年，美国加州：DNA测序仪、测序研发人员与下游癌症检测团队的分隔构图，表现因美纳与GRAIL的业务分拆；非某次会议。](history/civilization/deep/scene-images/illumina-scene.jpg)
+
+*原创历史场景复原｜2024年，美国加州：DNA测序仪、测序研发人员与下游癌症检测团队的分隔构图，表现因美纳与GRAIL的业务分拆；非某次会议。 生成式原创历史场景插画；非历史照片、非考证肖像，不证明人物同场、图中动作或时代细节。*
+
+[辅助机制图](history/civilization/deep/classic-illustrations/illumina.svg)
 
 因美纳的测序工具让许多检测企业研发产品。它收购GRAIL后引发竞争监管争议：平台若同时控制下游企业，其他客户能否仍公平获得基础服务？2024年6月因美纳公告完成GRAIL分拆，后者成为独立上市公司。
 
@@ -1881,7 +2069,11 @@ SpaceX早期以Falcon 1试验技术，经过尝试后于2008年9月实现入轨�
 
 **经典故事｜2023 · 基因剪刀走进医院，但不是万能的橡皮擦**
 
-![基因编辑与医院](history/civilization/deep/classic-illustrations/crispr.svg)
+![2023年，研究实验室与临床环境：研究团队、DNA模型、医生及患者，表现基因编辑治疗获批走到生活中；非真实诊疗照片。](history/civilization/deep/scene-images/crispr-scene.jpg)
+
+*原创历史场景复原｜2023年，研究实验室与临床环境：研究团队、DNA模型、医生及患者，表现基因编辑治疗获批走到生活中；非真实诊疗照片。 生成式原创历史场景插画；非历史照片、非考证肖像，不证明人物同场、图中动作或时代细节。*
+
+[辅助机制图](history/civilization/deep/classic-illustrations/crispr.svg)
 
 2023年FDA批准Vertex与CRISPR Therapeutics合作的Casgevy用于符合条件的镰状细胞病患者。它把基因编辑从实验室变为严格限定的临床产品。整个体系涉及患者选择、细胞制造、临床证据、医院能力与随访。
 
@@ -1917,7 +2109,11 @@ SpaceX早期以Falcon 1试验技术，经过尝试后于2008年9月实现入轨�
 
 **经典故事｜2020 · 从肿瘤研究的平台转向新疫苗**
 
-![mRNA平台与临床关卡](history/civilization/deep/classic-illustrations/biontech.svg)
+![2020年，德国美因茨：乌尔·萨欣、厄兹莱姆·图雷奇与研究人员、疫苗瓶及实验设备，表现mRNA平台转向疫苗合作；非真实会面。](history/civilization/deep/scene-images/biontech-scene.jpg)
+
+*原创历史场景复原｜2020年，德国美因茨：乌尔·萨欣、厄兹莱姆·图雷奇与研究人员、疫苗瓶及实验设备，表现mRNA平台转向疫苗合作；非真实会面。 生成式原创历史场景插画；非历史照片、非考证肖像，不证明人物同场、图中动作或时代细节。*
+
+[辅助机制图](history/civilization/deep/classic-illustrations/biontech.svg)
 
 BioNTech曾长期探索mRNA技术与疾病治疗，2020年与辉瑞联合开发新冠候选疫苗。技术平台可以较快产生候选方案，但企业与科研人员还需要试验、生产、运输和持续安全监测，才能让产品进入真实社会。
 
@@ -1953,7 +2149,11 @@ BioNTech曾长期探索mRNA技术与疾病治疗，2020年与辉瑞联合开发�
 
 **经典故事｜1957 · 一场停电为什么推动电池起搏器**
 
-![医院供电与心脏设备](history/civilization/deep/classic-illustrations/medtronic.svg)
+![1957年，美国明尼阿波利斯：停电背景下的医院、厄尔·巴肯、医生与早期矩形外置电池供电起搏器，合成表现停电背景下的安全改进；非植入式装置。](history/civilization/deep/scene-images/medtronic-scene.jpg)
+
+*原创历史场景复原｜1957年，美国明尼阿波利斯：停电背景下的医院、厄尔·巴肯、医生与早期矩形外置电池供电起搏器，合成表现停电背景下的安全改进；非植入式装置。 生成式原创历史场景插画；非历史照片、非考证肖像，不证明人物同场、图中动作或时代细节。*
+
+[辅助机制图](history/civilization/deep/classic-illustrations/medtronic.svg)
 
 美敦力企业史记录1957年停电使外部供电心脏设备暴露风险，工程师厄尔·巴肯与医生合作，在约四周内做出电池供电的起搏设备。医疗产品的可靠性不只是平常工作，而是特殊情况下仍要保护患者。
 
@@ -1989,7 +2189,11 @@ BioNTech曾长期探索mRNA技术与疾病治疗，2020年与辉瑞联合开发�
 
 **经典故事｜2014 · 为什么每间实验室都需要看不见的科研供应链**
 
-![仪器与耗材工作台](history/civilization/deep/classic-illustrations/thermofisher.svg)
+![2014年，生命科学实验室：研究者、自动化分析及测序仪器，概念构图表现并购后科研供应链如何服务不同实验室。](history/civilization/deep/scene-images/thermofisher-scene.jpg)
+
+*原创历史场景复原｜2014年，生命科学实验室：研究者、自动化分析及测序仪器，概念构图表现并购后科研供应链如何服务不同实验室。 生成式原创历史场景插画；非历史照片、非考证肖像，不证明人物同场、图中动作或时代细节。*
+
+[辅助机制图](history/civilization/deep/classic-illustrations/thermofisher.svg)
 
 2014年Life Technologies加入赛默飞体系，后者把实验室设备、试剂耗材和生物技术平台进一步组合。研究者不必为每一种常用工具从零制造，可把时间用于提出问题、实验与验证。
 

@@ -1,11 +1,11 @@
 {
-  "version": "3.5",
+  "version": "3.6",
   "stories": [
     {
       "slug": "60-boulton-watt",
       "name": "博尔顿与瓦特",
       "year": "1775",
-      "title": "满月之夜，发明家遇见制造商",
+      "title": "满月之夜，科学与制造相遇",
       "story": "18世纪英国的制造商、医生与自然研究者在满月附近聚会，便于借月光出行。瓦特掌握独立冷凝器，博尔顿带来工场、人脉与商业组织能力。1775年两人合作，不再只是卖发明，而是让矿主获得可安装、维护的动力设备。",
       "risk": "俱乐部没有正式会议纪要；不能编造某次聚会的对白。蒸汽动力也伴随煤炭污染与劳动条件问题。",
       "question": "科学成果怎样通过分工成为普通人可用的技术？",
@@ -17,7 +17,23 @@
         "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article-abstract/579331392"
       ],
       "decision": "history/civilization/deep/strategy-stories.md#strategy-60-boulton-watt",
-      "extraIllustration": "history/civilization/deep/story-illustrations/lunar-society.jpg"
+      "extraIllustration": "history/civilization/deep/story-illustrations/lunar-society.jpg",
+      "sceneImage": "history/civilization/deep/scene-images/60-boulton-watt-scene.jpg",
+      "sceneKind": "原创历史场景复原",
+      "sceneCaption": "1770年代，英国伯明翰Soho House：瓦特与博尔顿等月光社成员，在满月附近的聚会中讨论改良蒸汽机；桌面模型与工艺器物象征科学与制造的结合。无会议纪要，画面为合成艺术想象。",
+      "sceneSource": "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article-abstract/579331392",
+      "sceneCredit": "本书生成式原创编辑插画",
+      "sceneLicense": "非史料；参见图片来源与许可",
+      "sceneLicenseUrl": "",
+      "archiveImage": {
+        "image": "history/civilization/deep/scene-images/60-boulton-watt-archive.jpg",
+        "caption": "博尔顿在伯明翰的Soho House现址照片；月光社聚会地点之一，不是18世纪照片。",
+        "source": "https://commons.wikimedia.org/wiki/File:Soho_House_(4598811530).jpg",
+        "credit": "Tony Hisgett from Birmingham, UK",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "kind": "历史档案"
+      }
     },
     {
       "slug": "56-standard-oil",
@@ -34,7 +50,14 @@
       "source": [
         "https://www.govinfo.gov/content/pkg/USREPORTS-221/pdf/USREPORTS-221-1.pdf"
       ],
-      "decision": "history/civilization/deep/decisions.md#case-56-standard-oil"
+      "decision": "history/civilization/deep/decisions.md#case-56-standard-oil",
+      "sceneImage": "history/civilization/deep/scene-images/56-standard-oil-archive.jpg",
+      "sceneKind": "历史档案",
+      "sceneCaption": "1904年9月7日乌多·凯普勒发表于《Puck》的历史讽刺画《Next!》，以章鱼象征标准石油市场力量；是当时观点而非客观现场，早于1911年判决。",
+      "sceneSource": "https://commons.wikimedia.org/wiki/File:Standard_oil_octopus_loc_color.jpg",
+      "sceneCredit": "Udo Keppler",
+      "sceneLicense": "Public domain",
+      "sceneLicenseUrl": ""
     },
     {
       "slug": "58-general-electric",
@@ -51,7 +74,23 @@
       "source": [
         "https://npgallery.nps.gov/NRHP/GetAsset/f7b26d18-e744-45e9-9404-3653b8181989/#page=25"
       ],
-      "decision": "history/civilization/deep/journey-decisions.md#story-58-general-electric"
+      "decision": "history/civilization/deep/journey-decisions.md#story-58-general-electric",
+      "sceneImage": "history/civilization/deep/scene-images/58-general-electric-scene.jpg",
+      "sceneKind": "原创历史场景复原",
+      "sceneCaption": "1882年，美国纽约珍珠街：以爱迪生和工程师的艺术形象、早期发电机及街区灯光，表现发电、配电和用户组成的完整电力系统；并非当年的精确肖像。",
+      "sceneSource": "https://npgallery.nps.gov/NRHP/GetAsset/f7b26d18-e744-45e9-9404-3653b8181989/#page=25",
+      "sceneCredit": "本书生成式原创编辑插画",
+      "sceneLicense": "非史料；参见图片来源与许可",
+      "sceneLicenseUrl": "",
+      "archiveImage": {
+        "image": "history/civilization/deep/scene-images/58-general-electric-archive.jpg",
+        "caption": "珍珠街电站历史绘画，档案注明约1882—1890年；并非现场摄影。",
+        "source": "https://commons.wikimedia.org/wiki/File:PearlStreetStation.jpg",
+        "credit": "Earl Morter",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "kind": "历史档案"
+      }
     },
     {
       "slug": "69-westinghouse",
@@ -69,7 +108,16 @@
         "https://americanhistory.si.edu/collections/object/nmah_1281694",
         "https://pubs.usgs.gov/wsp/0025/report.pdf#page=48"
       ],
-      "decision": "history/civilization/deep/strategy-stories.md#strategy-69-westinghouse"
+      "decision": "history/civilization/deep/strategy-stories.md#strategy-69-westinghouse",
+      "sceneImage": "history/civilization/deep/scene-images/69-westinghouse-archive.jpg",
+      "sceneKind": "历史档案",
+      "sceneCaption": "1904年尼亚加拉爱德华·迪恩·亚当斯电厂的西屋交流发电机档案照片，电厂始建于1895年；非1895年首台投运瞬间。",
+      "sceneSource": "https://commons.wikimedia.org/wiki/File:Westinghouse_Generators_at_Niagara_Falls.jpg",
+      "sceneCredit": "Works of the Westinghouse Electric & Manufacturing Company",
+      "sceneLicense": "Public domain",
+      "sceneLicenseUrl": "",
+      "contextImage": "history/civilization/deep/scene-images/69-westinghouse-context.jpg",
+      "contextCaption": "1895年前后，尼亚加拉瀑布与交流发电设备：以西屋和工程团队表现水力、发电机与供电系统的结合；非实际同场记录。"
     },
     {
       "slug": "126-catl",
@@ -86,7 +134,14 @@
       "source": [
         "https://www.catl.com/en/news/665.html"
       ],
-      "decision": "history/civilization/deep/strategy-stories.md#strategy-126-catl"
+      "decision": "history/civilization/deep/strategy-stories.md#strategy-126-catl",
+      "sceneImage": "history/civilization/deep/scene-images/126-catl-scene.jpg",
+      "sceneKind": "原创历史场景复原",
+      "sceneCaption": "2021年，中国：曾毓群与电池研发人员、钠离子电芯及电池包，表现宁德时代探索另一条电池材料路线；并非发布会现场。",
+      "sceneSource": "https://www.catl.com/en/news/665.html",
+      "sceneCredit": "本书生成式原创编辑插画",
+      "sceneLicense": "非史料；参见图片来源与许可",
+      "sceneLicenseUrl": ""
     },
     {
       "slug": "longi",
@@ -103,7 +158,14 @@
       "source": [
         "https://static.longi.com/LON_Gi_Annual_Report_2022_124201bc67.pdf#page=18"
       ],
-      "decision": "history/civilization/deep/strategy-stories.md#strategy-longi"
+      "decision": "history/civilization/deep/strategy-stories.md#strategy-longi",
+      "sceneImage": "history/civilization/deep/scene-images/longi-scene.jpg",
+      "sceneKind": "原创历史场景复原",
+      "sceneCaption": "2010年代中期，中国硅片工厂：工程师、单晶硅棒与切片设备，表现降低材料消耗和制造成本的努力。",
+      "sceneSource": "https://static.longi.com/LON_Gi_Annual_Report_2022_124201bc67.pdf#page=18",
+      "sceneCredit": "本书生成式原创编辑插画",
+      "sceneLicense": "非史料；参见图片来源与许可",
+      "sceneLicenseUrl": ""
     },
     {
       "slug": "80-arkwright",
@@ -120,7 +182,23 @@
       "source": [
         "https://www.derwentvalleymills.org/discover/derwent-valley-mills-history/derwent-valley-mills-key-sites/cromford-mill-complex/"
       ],
-      "decision": "history/civilization/deep/strategy-stories.md#strategy-80-arkwright"
+      "decision": "history/civilization/deep/strategy-stories.md#strategy-80-arkwright",
+      "sceneImage": "history/civilization/deep/scene-images/80-arkwright-scene.jpg",
+      "sceneKind": "原创历史场景复原",
+      "sceneCaption": "1771年，英国德比郡克罗姆福德：阿克赖特、水轮和纺纱机器，把河水的力量转成工厂动力；人物动作及设备布置为复原想象。",
+      "sceneSource": "https://www.derwentvalleymills.org/discover/derwent-valley-mills-history/derwent-valley-mills-key-sites/cromford-mill-complex/",
+      "sceneCredit": "本书生成式原创编辑插画",
+      "sceneLicense": "非史料；参见图片来源与许可",
+      "sceneLicenseUrl": "",
+      "archiveImage": {
+        "image": "history/civilization/deep/scene-images/80-arkwright-archive.jpg",
+        "caption": "2007年拍摄的克罗姆福德19世纪水轮；用于说明地点和水力原理，并非1771年原设备。",
+        "source": "https://commons.wikimedia.org/wiki/File:Cromford_-_water_wheel.jpg",
+        "credit": "Photograph by Mike Peel (www.mikepeel.net).",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "kind": "历史档案"
+      }
     },
     {
       "slug": "64-us-steel",
@@ -137,7 +215,14 @@
       "source": [
         "https://www.ussteel.com/about-us/history"
       ],
-      "decision": "history/civilization/deep/strategy-stories.md#strategy-64-us-steel"
+      "decision": "history/civilization/deep/strategy-stories.md#strategy-64-us-steel",
+      "sceneImage": "history/civilization/deep/scene-images/64-us-steel-scene.jpg",
+      "sceneKind": "原创历史场景复原",
+      "sceneCaption": "1901年，美国：摩根、卡内基与庞大的钢铁工厂，分组合成呈现资本协调和工业生产，非某次真实会面。",
+      "sceneSource": "https://www.ussteel.com/about-us/history",
+      "sceneCredit": "本书生成式原创编辑插画",
+      "sceneLicense": "非史料；参见图片来源与许可",
+      "sceneLicenseUrl": ""
     },
     {
       "slug": "70-basf",
@@ -154,7 +239,23 @@
       "source": [
         "https://www.basf.com/global/en/who-we-are/history/chronology/1902-1924/1913"
       ],
-      "decision": "history/civilization/deep/journey-decisions.md#story-70-basf"
+      "decision": "history/civilization/deep/journey-decisions.md#story-70-basf",
+      "sceneImage": "history/civilization/deep/scene-images/70-basf-scene.jpg",
+      "sceneKind": "原创历史场景复原",
+      "sceneCaption": "1913年，德国奥保：以卡尔·博施、高压大型工业设备与工程团队表现合成氨从实验室到工厂的突破；设备与人物布置为复原想象。",
+      "sceneSource": "https://www.basf.com/global/en/who-we-are/history/chronology/1902-1924/1913",
+      "sceneCredit": "本书生成式原创编辑插画",
+      "sceneLicense": "非史料；参见图片来源与许可",
+      "sceneLicenseUrl": "",
+      "archiveImage": {
+        "image": "history/civilization/deep/scene-images/70-basf-archive.jpg",
+        "caption": "巴斯夫历史资料中的奥保合成氨工厂 I 高压反应器安装照片（档案元数据为1920年，1913年首厂投产）；并非1913年投产当天。",
+        "source": "https://commons.wikimedia.org/wiki/File:Ammoniak-Reaktor_1913_Oppau.jpg",
+        "credit": "BASF Corporate History",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "kind": "历史档案"
+      }
     },
     {
       "slug": "82-john-deere",
@@ -171,7 +272,23 @@
       "source": [
         "https://www-cm-ue.deere.com/en-ca/our-company/explore-john-deere/history-heritage/john-deere"
       ],
-      "decision": "history/civilization/deep/journey-decisions.md#story-82-john-deere"
+      "decision": "history/civilization/deep/journey-decisions.md#story-82-john-deere",
+      "sceneImage": "history/civilization/deep/scene-images/82-john-deere-scene.jpg",
+      "sceneKind": "原创历史场景复原",
+      "sceneCaption": "1837年，美国伊利诺伊州大迪图尔：约翰·迪尔在铁匠铺展示钢犁，农民与粘泥的草原说明他为何改进农具。",
+      "sceneSource": "https://www-cm-ue.deere.com/en-ca/our-company/explore-john-deere/history-heritage/john-deere",
+      "sceneCredit": "本书生成式原创编辑插画",
+      "sceneLicense": "非史料；参见图片来源与许可",
+      "sceneLicenseUrl": "",
+      "archiveImage": {
+        "image": "history/civilization/deep/scene-images/82-john-deere-archive.jpg",
+        "caption": "约1845年的早期约翰迪尔钢犁实物；不是1837年首件原型。",
+        "source": "https://commons.wikimedia.org/wiki/File:Early_John_Deere_plow.jpg",
+        "credit": "Rmhermen",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "kind": "历史档案"
+      }
     },
     {
       "slug": "59-ford",
@@ -188,7 +305,23 @@
       "source": [
         "https://www.thehenryford.org/collections/explore/sets/detail/henry-ford-sociological-department"
       ],
-      "decision": "history/civilization/deep/decisions.md#case-59-ford"
+      "decision": "history/civilization/deep/decisions.md#case-59-ford",
+      "sceneImage": "history/civilization/deep/scene-images/59-ford-scene.jpg",
+      "sceneKind": "原创历史场景复原",
+      "sceneCaption": "1914年，美国密歇根州高地公园：工人到福特工厂寻求工作，工厂与早期汽车表现五美元日薪背后的留工与生产问题。",
+      "sceneSource": "https://www.thehenryford.org/collections/explore/sets/detail/henry-ford-sociological-department",
+      "sceneCredit": "本书生成式原创编辑插画",
+      "sceneLicense": "非史料；参见图片来源与许可",
+      "sceneLicenseUrl": "",
+      "archiveImage": {
+        "image": "history/civilization/deep/scene-images/59-ford-archive.jpg",
+        "caption": "1910—1920年间福特工厂工人下班的美国国家档案馆照片（Commons文件标题称Rouge，馆藏描述为Highland Park）；不是1914年五美元日薪排队现场。",
+        "source": "https://commons.wikimedia.org/wiki/File:Workers_leaving_the_Ford_Rouge_plant_(ca._1910).jpg",
+        "credit": "作者不详（美国档案馆藏，经Commons）",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "kind": "历史档案"
+      }
     },
     {
       "slug": "carrier",
@@ -205,7 +338,14 @@
       "source": [
         "https://www.asme.org/topics-resources/content/global-cooling-the-history-of-air-conditioning"
       ],
-      "decision": "history/civilization/deep/strategy-stories.md#strategy-carrier"
+      "decision": "history/civilization/deep/strategy-stories.md#strategy-carrier",
+      "sceneImage": "history/civilization/deep/scene-images/carrier-scene.jpg",
+      "sceneKind": "原创历史场景复原",
+      "sceneCaption": "1902年，美国纽约布鲁克林印刷厂：开利与印刷工人观察早期空气处理设备、纸卷和潮湿的生产环境。",
+      "sceneSource": "https://www.asme.org/topics-resources/content/global-cooling-the-history-of-air-conditioning",
+      "sceneCredit": "本书生成式原创编辑插画",
+      "sceneLicense": "非史料；参见图片来源与许可",
+      "sceneLicenseUrl": ""
     },
     {
       "slug": "veolia",
@@ -222,7 +362,14 @@
       "source": [
         "https://www.veolia.com/sites/g/files/dvc4206/files/imported-documents/2016/11/2015_Registration_Document_20160405_0.pdf#page=12"
       ],
-      "decision": "history/civilization/deep/strategy-stories.md#strategy-veolia"
+      "decision": "history/civilization/deep/strategy-stories.md#strategy-veolia",
+      "sceneImage": "history/civilization/deep/scene-images/veolia-scene.jpg",
+      "sceneKind": "原创历史场景复原",
+      "sceneCaption": "1853年，法国里昂：市政供水工程人员、河岸、铁制设备与居民取水，表现规模化供水如何改变城市生活。",
+      "sceneSource": "https://www.veolia.com/sites/g/files/dvc4206/files/imported-documents/2016/11/2015_Registration_Document_20160405_0.pdf#page=12",
+      "sceneCredit": "本书生成式原创编辑插画",
+      "sceneLicense": "非史料；参见图片来源与许可",
+      "sceneLicenseUrl": ""
     },
     {
       "slug": "62-siemens",
@@ -239,7 +386,14 @@
       "source": [
         "https://www.siemens.com/lv-lv/company/history-heritage/history-timeline/"
       ],
-      "decision": "history/civilization/deep/strategy-stories.md#strategy-62-siemens"
+      "decision": "history/civilization/deep/strategy-stories.md#strategy-62-siemens",
+      "sceneImage": "history/civilization/deep/scene-images/62-siemens-scene.jpg",
+      "sceneKind": "原创历史场景复原",
+      "sceneCaption": "1849年，德国柏林—法兰克福：西门子及技师在电报站调试早期设备，线路把远方城市联系起来。",
+      "sceneSource": "https://www.siemens.com/lv-lv/company/history-heritage/history-timeline/",
+      "sceneCredit": "本书生成式原创编辑插画",
+      "sceneLicense": "非史料；参见图片来源与许可",
+      "sceneLicenseUrl": ""
     },
     {
       "slug": "84-maersk",
@@ -256,7 +410,23 @@
       "source": [
         "https://www.maersk.com/about/our-history/explore-our-history"
       ],
-      "decision": "history/civilization/deep/journey-decisions.md#story-84-maersk"
+      "decision": "history/civilization/deep/journey-decisions.md#story-84-maersk",
+      "sceneImage": "history/civilization/deep/scene-images/84-maersk-scene.jpg",
+      "sceneKind": "原创历史场景复原",
+      "sceneCaption": "1975年，马士基早期集装箱运输时期：海港、集装箱船、起重机与码头工人表现标准箱如何使陆海联运更顺畅；港口为示意。",
+      "sceneSource": "https://www.maersk.com/about/our-history/explore-our-history",
+      "sceneCredit": "本书生成式原创编辑插画",
+      "sceneLicense": "非史料；参见图片来源与许可",
+      "sceneLicenseUrl": "",
+      "archiveImage": {
+        "image": "history/civilization/deep/scene-images/84-maersk-archive.jpg",
+        "caption": "马士基档案中的1975年建造Adrian Mærsk集装箱船照片（档案元数据为2007年，可能是扫描或发布日期）；不是确定的首航当天影像。",
+        "source": "https://commons.wikimedia.org/wiki/File:Adrian_M%C3%A6rsk_(1975)_(7312764130).jpg",
+        "credit": "Maersk Line",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "kind": "历史档案"
+      }
     },
     {
       "slug": "73-boeing",
@@ -273,7 +443,14 @@
       "source": [
         "https://www.oig.dot.gov/sites/default/files/FAA%20Boeing%20Return%20to%20Service%20Audit%20Announcement_4.20.21.pdf"
       ],
-      "decision": "history/civilization/deep/journey-decisions.md#story-73-boeing"
+      "decision": "history/civilization/deep/journey-decisions.md#story-73-boeing",
+      "sceneImage": "history/civilization/deep/scene-images/73-boeing-archive.jpg",
+      "sceneKind": "历史档案",
+      "sceneCaption": "2019年4月西雅图波音机场停放的737 MAX，实际停飞危机的档案照片。",
+      "sceneSource": "https://commons.wikimedia.org/wiki/File:Boeing_737_MAX_grounded_aircraft_near_Boeing_Field,_April_2019.jpg",
+      "sceneCredit": "SounderBruce",
+      "sceneLicense": "CC BY-SA 4.0",
+      "sceneLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
     },
     {
       "slug": "195-hughes",
@@ -290,7 +467,16 @@
       "source": [
         "https://www.nist.gov/nist-and-nobel/jan-hall/context-discovery-jan-hall"
       ],
-      "decision": "history/civilization/deep/strategy-stories.md#strategy-195-hughes"
+      "decision": "history/civilization/deep/strategy-stories.md#strategy-195-hughes",
+      "sceneImage": "history/civilization/deep/scene-images/195-hughes-archive.jpg",
+      "sceneKind": "历史档案",
+      "sceneCaption": "1960年7月，梅曼在纽约展示新激光器的同期新闻照片；并非5月实验现场。",
+      "sceneSource": "https://commons.wikimedia.org/wiki/File:Theodore_Maiman_1960.jpg",
+      "sceneCredit": "Unknown (Associated Press)",
+      "sceneLicense": "Public domain",
+      "sceneLicenseUrl": "",
+      "contextImage": "history/civilization/deep/scene-images/195-hughes-context.jpg",
+      "contextCaption": "1960年美国加州马里布，以梅曼、红宝石激光器与实验设备呈现从光学实验到新工具的突破；设备布置是艺术想象。"
     },
     {
       "slug": "corning",
@@ -307,7 +493,14 @@
       "source": [
         "https://www.corning.com/optical-communications/worldwide/en/home/products/fiber/optical-fiber-innovation.html"
       ],
-      "decision": "history/civilization/deep/journey-decisions.md#story-corning"
+      "decision": "history/civilization/deep/journey-decisions.md#story-corning",
+      "sceneImage": "history/civilization/deep/scene-images/corning-scene.jpg",
+      "sceneKind": "原创历史场景复原",
+      "sceneCaption": "1970年，美国纽约州康宁：毛雷尔、凯克和舒尔茨等研究者，光纤与测试仪器表现光信号在玻璃中低损耗传播的突破。",
+      "sceneSource": "https://www.corning.com/optical-communications/worldwide/en/home/products/fiber/optical-fiber-innovation.html",
+      "sceneCredit": "本书生成式原创编辑插画",
+      "sceneLicense": "非史料；参见图片来源与许可",
+      "sceneLicenseUrl": ""
     },
     {
       "slug": "trumpf",
@@ -324,7 +517,14 @@
       "source": [
         "https://www.trumpf.com/en_US/company/history/1985-1995/"
       ],
-      "decision": "history/civilization/deep/strategy-stories.md#strategy-trumpf"
+      "decision": "history/civilization/deep/strategy-stories.md#strategy-trumpf",
+      "sceneImage": "history/civilization/deep/scene-images/trumpf-scene.jpg",
+      "sceneKind": "原创历史场景复原",
+      "sceneCaption": "1980年代，德国迪青根：通快工业厂房中的工程师和激光加工设备，表现以光束加工金属的工业选择。",
+      "sceneSource": "https://www.trumpf.com/en_US/company/history/1985-1995/",
+      "sceneCredit": "本书生成式原创编辑插画",
+      "sceneLicense": "非史料；参见图片来源与许可",
+      "sceneLicenseUrl": ""
     },
     {
       "slug": "92-asml",
@@ -341,7 +541,14 @@
       "source": [
         "https://www.asml.com/en/company/about-asml/history"
       ],
-      "decision": "history/civilization/deep/decisions.md#case-92-asml"
+      "decision": "history/civilization/deep/decisions.md#case-92-asml",
+      "sceneImage": "history/civilization/deep/scene-images/92-asml-scene.jpg",
+      "sceneKind": "原创历史场景复原",
+      "sceneCaption": "2010年代初中期，荷兰费尔德霍芬：洁净室内的工程师、EUV光刻设备与晶圆，表现原型走向芯片制造产线的漫长过程。",
+      "sceneSource": "https://www.asml.com/en/company/about-asml/history",
+      "sceneCredit": "本书生成式原创编辑插画",
+      "sceneLicense": "非史料；参见图片来源与许可",
+      "sceneLicenseUrl": ""
     },
     {
       "slug": "57-bell-system",
@@ -358,7 +565,23 @@
       "source": [
         "https://www.loc.gov/item/today-in-history/march-10/"
       ],
-      "decision": "history/civilization/deep/journey-decisions.md#story-57-bell-system"
+      "decision": "history/civilization/deep/journey-decisions.md#story-57-bell-system",
+      "sceneImage": "history/civilization/deep/scene-images/57-bell-system-scene.jpg",
+      "sceneKind": "原创历史场景复原",
+      "sceneCaption": "1876年，美国波士顿：贝尔与沃森在相邻工作空间测试早期电传声装置，电线、实验台与记录本表现声音穿过电路。",
+      "sceneSource": "https://www.loc.gov/item/today-in-history/march-10/",
+      "sceneCredit": "本书生成式原创编辑插画",
+      "sceneLicense": "非史料；参见图片来源与许可",
+      "sceneLicenseUrl": "",
+      "archiveImage": {
+        "image": "history/civilization/deep/scene-images/57-bell-system-archive.jpg",
+        "caption": "贝尔1875—1876年实验记录本第40—41页，记载首次成功的电话实验；是真实历史文献而非人物照片。",
+        "source": "https://commons.wikimedia.org/wiki/File:AGBell_Notebook.jpg",
+        "credit": "Alexander Graham Bell",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "kind": "历史档案"
+      }
     },
     {
       "slug": "95-texas-instruments",
@@ -375,7 +598,14 @@
       "source": [
         "https://www.si.edu/object/nmah_1329686"
       ],
-      "decision": "history/civilization/deep/strategy-stories.md#strategy-95-texas-instruments"
+      "decision": "history/civilization/deep/strategy-stories.md#strategy-95-texas-instruments",
+      "sceneImage": "history/civilization/deep/scene-images/95-texas-instruments-scene.jpg",
+      "sceneKind": "原创历史场景复原",
+      "sceneCaption": "1967年，美国得州达拉斯：基尔比、梅里曼、范塔塞尔等工程师在工作台测试早期掌上电子计算器原型。",
+      "sceneSource": "https://www.si.edu/object/nmah_1329686",
+      "sceneCredit": "本书生成式原创编辑插画",
+      "sceneLicense": "非史料；参见图片来源与许可",
+      "sceneLicenseUrl": ""
     },
     {
       "slug": "96-fairchild",
@@ -392,7 +622,14 @@
       "source": [
         "https://computerhistory.org/blog/fairchild-and-the-fairchildren/"
       ],
-      "decision": "history/civilization/deep/strategy-stories.md#strategy-96-fairchild"
+      "decision": "history/civilization/deep/strategy-stories.md#strategy-96-fairchild",
+      "sceneImage": "history/civilization/deep/scene-images/96-fairchild-scene.jpg",
+      "sceneKind": "原创历史场景复原",
+      "sceneCaption": "1957年，美国加州帕洛阿尔托：以诺伊斯、摩尔等八位工程师为主角，呈现新团队与早期半导体工作台；非原始八人合影。",
+      "sceneSource": "https://computerhistory.org/blog/fairchild-and-the-fairchildren/",
+      "sceneCredit": "本书生成式原创编辑插画",
+      "sceneLicense": "非史料；参见图片来源与许可",
+      "sceneLicenseUrl": ""
     },
     {
       "slug": "66-ibm",
@@ -409,7 +646,23 @@
       "source": [
         "https://www.ibm.com/history/deep-blue"
       ],
-      "decision": "history/civilization/deep/decisions.md#case-66-ibm"
+      "decision": "history/civilization/deep/decisions.md#case-66-ibm",
+      "sceneImage": "history/civilization/deep/scene-images/66-ibm-scene.jpg",
+      "sceneKind": "原创历史场景复原",
+      "sceneCaption": "1997年，美国纽约：卡斯帕罗夫、国际象棋棋盘和深蓝计算机，以艺术复原表现人类棋手与计算系统的较量。",
+      "sceneSource": "https://www.ibm.com/history/deep-blue",
+      "sceneCredit": "本书生成式原创编辑插画",
+      "sceneLicense": "非史料；参见图片来源与许可",
+      "sceneLicenseUrl": "",
+      "archiveImage": {
+        "image": "history/civilization/deep/scene-images/66-ibm-archive.jpg",
+        "caption": "2009年拍摄的IBM Deep Blue电脑系统实物；非1997年比赛现场。",
+        "source": "https://commons.wikimedia.org/wiki/File:IBM_rs6000_SP_-_Deep_Blue.jpg",
+        "credit": "Christina Xu",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "kind": "历史档案"
+      }
     },
     {
       "slug": "08-intel",
@@ -427,7 +680,23 @@
         "https://www.intel.com/content/www/us/en/history/virtual-vault/articles/the-intel-4004.html",
         "https://museum.ipsj.or.jp/en/heritage/Busicom_141-PF.html"
       ],
-      "decision": "history/civilization/deep/journey-decisions.md#story-08-intel"
+      "decision": "history/civilization/deep/journey-decisions.md#story-08-intel",
+      "sceneImage": "history/civilization/deep/scene-images/08-intel-scene.jpg",
+      "sceneKind": "原创历史场景复原",
+      "sceneCaption": "1969—1971年，美国加州圣克拉拉：费德里科·法金、特德·霍夫、斯坦·马佐与日本Busicom合作方面的工程师、计算器与微处理器，合成表现跨国研发合作。",
+      "sceneSource": "https://www.intel.com/content/www/us/en/history/virtual-vault/articles/the-intel-4004.html",
+      "sceneCredit": "本书生成式原创编辑插画",
+      "sceneLicense": "非史料；参见图片来源与许可",
+      "sceneLicenseUrl": "",
+      "archiveImage": {
+        "image": "history/civilization/deep/scene-images/08-intel-archive.jpg",
+        "caption": "2009年实拍Busicom计算器兼容型号电路板的4004及配套芯片，非1971年研发现场。",
+        "source": "https://commons.wikimedia.org/wiki/File:Intel_4004_on_Busicom_calculator_circuit_board.jpg",
+        "credit": "MaltaGC",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "kind": "历史档案"
+      }
     },
     {
       "slug": "102-arm",
@@ -444,7 +713,14 @@
       "source": [
         "https://developer.arm.com/community/arm-community-blogs/b/architectures-and-processors-blog/posts/a-brief-history-of-arm-part-1"
       ],
-      "decision": "history/civilization/deep/strategy-stories.md#strategy-102-arm"
+      "decision": "history/civilization/deep/strategy-stories.md#strategy-102-arm",
+      "sceneImage": "history/civilization/deep/scene-images/102-arm-scene.jpg",
+      "sceneKind": "原创历史场景复原",
+      "sceneCaption": "1990年，英国剑桥：早期Arm团队、RISC处理器与个人计算机，在有限资源下选择设计芯片而非建晶圆厂。",
+      "sceneSource": "https://developer.arm.com/community/arm-community-blogs/b/architectures-and-processors-blog/posts/a-brief-history-of-arm-part-1",
+      "sceneCredit": "本书生成式原创编辑插画",
+      "sceneLicense": "非史料；参见图片来源与许可",
+      "sceneLicenseUrl": ""
     },
     {
       "slug": "93-tsmc",
@@ -461,7 +737,14 @@
       "source": [
         "https://www.tsmc.com/english/aboutTSMC"
       ],
-      "decision": "history/civilization/deep/decisions.md#case-93-tsmc"
+      "decision": "history/civilization/deep/decisions.md#case-93-tsmc",
+      "sceneImage": "history/civilization/deep/scene-images/93-tsmc-scene.jpg",
+      "sceneKind": "原创历史场景复原",
+      "sceneCaption": "1987年，中国台湾新竹：张忠谋与工程人员、晶圆及客户设计图，表现建立独立晶圆代工业务。",
+      "sceneSource": "https://www.tsmc.com/english/aboutTSMC",
+      "sceneCredit": "本书生成式原创编辑插画",
+      "sceneLicense": "非史料；参见图片来源与许可",
+      "sceneLicenseUrl": ""
     },
     {
       "slug": "94-samsung",
@@ -478,7 +761,14 @@
       "source": [
         "https://news.samsungsemiconductor.com/global/about-us/"
       ],
-      "decision": "history/civilization/deep/strategy-stories.md#strategy-94-samsung"
+      "decision": "history/civilization/deep/strategy-stories.md#strategy-94-samsung",
+      "sceneImage": "history/civilization/deep/scene-images/94-samsung-scene.jpg",
+      "sceneKind": "原创历史场景复原",
+      "sceneCaption": "1983年，韩国器兴：三星存储芯片研究人员、早期洁净室与DRAM晶圆，表现从家电向存储器制造跨越。",
+      "sceneSource": "https://news.samsungsemiconductor.com/global/about-us/",
+      "sceneCredit": "本书生成式原创编辑插画",
+      "sceneLicense": "非史料；参见图片来源与许可",
+      "sceneLicenseUrl": ""
     },
     {
       "slug": "03-apple",
@@ -497,7 +787,23 @@
         "https://web.stanford.edu/dept/SUL/sites/mac/primary/docs/pr1.html"
       ],
       "decision": "history/civilization/deep/spotlight-mac-1984.md#story-apple-1984",
-      "extraIllustration": "history/civilization/deep/story-illustrations/mac-1984-editorial.jpg"
+      "extraIllustration": "history/civilization/deep/story-illustrations/mac-1984-editorial.jpg",
+      "sceneImage": "history/civilization/deep/scene-images/03-apple-scene.jpg",
+      "sceneKind": "原创历史场景复原",
+      "sceneCaption": "1984年，美国：以手持大锤的女性运动员、代表集中控制的巨大屏幕与1984年Macintosh为独立的原创视觉隐喻，解释广告与个人电脑的象征意义；非原广告截图、非演员肖像、非原镜头构图。",
+      "sceneSource": "https://www.computerhistory.org/timeline/1984/",
+      "sceneCredit": "本书生成式原创编辑插画",
+      "sceneLicense": "非史料；参见图片来源与许可",
+      "sceneLicenseUrl": "",
+      "archiveImage": {
+        "image": "history/civilization/deep/scene-images/03-apple-archive.jpg",
+        "caption": "1984年款Macintosh 128K在捷克布拉格Apple Museum展出的实物照片；非原广告剧照。",
+        "source": "https://commons.wikimedia.org/wiki/File:Apple_Museum_(Prague)_Macintosh_128K_(1984)_-_1.jpg",
+        "credit": "Benoît Prieur",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "kind": "历史档案"
+      }
     },
     {
       "slug": "10-microsoft",
@@ -515,7 +821,14 @@
         "https://www.justice.gov/archives/atr/technological-innovation-and-monopolization",
         "https://www.justice.gov/atr/case/us-v-microsoft-corporation-licensing"
       ],
-      "decision": "history/civilization/deep/strategy-stories.md#strategy-10-microsoft"
+      "decision": "history/civilization/deep/strategy-stories.md#strategy-10-microsoft",
+      "sceneImage": "history/civilization/deep/scene-images/10-microsoft-scene.jpg",
+      "sceneKind": "原创历史场景复原",
+      "sceneCaption": "1980—1990年代，美国：比尔·盖茨、早期个人电脑与开发团队，合成表现操作系统生态的扩展；后来的竞争与反垄断审查见正文。",
+      "sceneSource": "https://www.justice.gov/archives/atr/technological-innovation-and-monopolization",
+      "sceneCredit": "本书生成式原创编辑插画",
+      "sceneLicense": "非史料；参见图片来源与许可",
+      "sceneLicenseUrl": ""
     },
     {
       "slug": "115-cisco",
@@ -532,7 +845,14 @@
       "source": [
         "https://heritage.cisco.com/1984_founds/"
       ],
-      "decision": "history/civilization/deep/strategy-stories.md#strategy-115-cisco"
+      "decision": "history/civilization/deep/strategy-stories.md#strategy-115-cisco",
+      "sceneImage": "history/civilization/deep/scene-images/115-cisco-scene.jpg",
+      "sceneKind": "原创历史场景复原",
+      "sceneCaption": "1980年代，美国斯坦福大学：伦·博萨克、桑迪·勒纳与早期路由器、不同类型电脑，表现网络互通的需求。",
+      "sceneSource": "https://heritage.cisco.com/1984_founds/",
+      "sceneCredit": "本书生成式原创编辑插画",
+      "sceneLicense": "非史料；参见图片来源与许可",
+      "sceneLicenseUrl": ""
     },
     {
       "slug": "113-huawei",
@@ -549,7 +869,14 @@
       "source": [
         "https://www.huawei.com/ch-en/corporate-information"
       ],
-      "decision": "history/civilization/deep/strategy-stories.md#strategy-113-huawei"
+      "decision": "history/civilization/deep/strategy-stories.md#strategy-113-huawei",
+      "sceneImage": "history/civilization/deep/scene-images/113-huawei-scene.jpg",
+      "sceneKind": "原创历史场景复原",
+      "sceneCaption": "1990年代初，中国小城镇：华为工程人员、电话交换机和运营人员，表现从代理商向自主交换机业务过渡。",
+      "sceneSource": "https://www.huawei.com/ch-en/corporate-information",
+      "sceneCredit": "本书生成式原创编辑插画",
+      "sceneLicense": "非史料；参见图片来源与许可",
+      "sceneLicenseUrl": ""
     },
     {
       "slug": "02-google",
@@ -567,7 +894,14 @@
         "https://about.google/company-info/our-story/",
         "https://courses.cs.duke.edu/common/compsci092/papers/google/pagerank.pdf"
       ],
-      "decision": "history/civilization/deep/journey-decisions.md#story-02-google"
+      "decision": "history/civilization/deep/journey-decisions.md#story-02-google",
+      "sceneImage": "history/civilization/deep/scene-images/02-google-scene.jpg",
+      "sceneKind": "原创历史场景复原",
+      "sceneCaption": "1998年，美国加州斯坦福及硅谷创业时期：拉里·佩奇与谢尔盖·布林、早期电脑及简陋服务器，表现搜索技术走向创业。",
+      "sceneSource": "https://about.google/company-info/our-story/",
+      "sceneCredit": "本书生成式原创编辑插画",
+      "sceneLicense": "非史料；参见图片来源与许可",
+      "sceneLicenseUrl": ""
     },
     {
       "slug": "01-amazon",
@@ -585,7 +919,14 @@
         "https://press.aboutamazon.com/news-releases/news-release-details/amazon-web-services-launches-amazon-s3-simple-storage-service/",
         "https://aws.amazon.com/blogs/aws/amazon_s3/"
       ],
-      "decision": "history/civilization/deep/decisions.md#case-01-amazon"
+      "decision": "history/civilization/deep/decisions.md#case-01-amazon",
+      "sceneImage": "history/civilization/deep/scene-images/01-amazon-scene.jpg",
+      "sceneKind": "原创历史场景复原",
+      "sceneCaption": "2006年，美国西雅图及云计算早期：初创开发者、数据中心服务器与工程人员，合成表现按需租用存储和计算如何改变创业门槛。",
+      "sceneSource": "https://press.aboutamazon.com/news-releases/news-release-details/amazon-web-services-launches-amazon-s3-simple-storage-service/",
+      "sceneCredit": "本书生成式原创编辑插画",
+      "sceneLicense": "非史料；参见图片来源与许可",
+      "sceneLicenseUrl": ""
     },
     {
       "slug": "05-tencent",
@@ -602,7 +943,14 @@
       "source": [
         "https://static.www.tencent.com/storage/uploads/2019/11/09/7ff11f32cb38df8cacc59374c0e94b84.pdf#page=8"
       ],
-      "decision": "history/civilization/deep/strategy-stories.md#strategy-05-tencent"
+      "decision": "history/civilization/deep/strategy-stories.md#strategy-05-tencent",
+      "sceneImage": "history/civilization/deep/scene-images/05-tencent-scene.jpg",
+      "sceneKind": "原创历史场景复原",
+      "sceneCaption": "2015—2016年前后，中国春节：一家人在餐桌上用手机发红包，节日赠礼转成移动支付习惯；为社会场景示意，非某个真实家庭。",
+      "sceneSource": "https://static.www.tencent.com/storage/uploads/2019/11/09/7ff11f32cb38df8cacc59374c0e94b84.pdf#page=8",
+      "sceneCredit": "本书生成式原创编辑插画",
+      "sceneLicense": "非史料；参见图片来源与许可",
+      "sceneLicenseUrl": ""
     },
     {
       "slug": "137-visa",
@@ -619,7 +967,14 @@
       "source": [
         "https://www.federalreservehistory.org/essays/electronic-point-of-sale-payments"
       ],
-      "decision": "history/civilization/deep/strategy-stories.md#strategy-137-visa"
+      "decision": "history/civilization/deep/strategy-stories.md#strategy-137-visa",
+      "sceneImage": "history/civilization/deep/scene-images/137-visa-scene.jpg",
+      "sceneKind": "原创历史场景复原",
+      "sceneCaption": "1970年代，美国零售店：顾客、商户、早期银行卡与纸质签购单，表现同一张卡在不同商户使用的支付网络。",
+      "sceneSource": "https://www.federalreservehistory.org/essays/electronic-point-of-sale-payments",
+      "sceneCredit": "本书生成式原创编辑插画",
+      "sceneLicense": "非史料；参见图片来源与许可",
+      "sceneLicenseUrl": ""
     },
     {
       "slug": "78-jpmorgan",
@@ -636,7 +991,16 @@
       "source": [
         "https://www.federalreservehistory.org/essays/panic-of-1907"
       ],
-      "decision": "history/civilization/deep/strategy-stories.md#strategy-78-jpmorgan"
+      "decision": "history/civilization/deep/strategy-stories.md#strategy-78-jpmorgan",
+      "sceneImage": "history/civilization/deep/scene-images/78-jpmorgan-archive.jpg",
+      "sceneKind": "历史档案",
+      "sceneCaption": "1907年纽约华尔街金融恐慌中的真实人群；非摩根私人协调会议现场。",
+      "sceneSource": "https://commons.wikimedia.org/wiki/File:1907_Panic.png",
+      "sceneCredit": "作者不详，纽约公共图书馆（NYPL）馆藏",
+      "sceneLicense": "Public domain",
+      "sceneLicenseUrl": "",
+      "contextImage": "history/civilization/deep/scene-images/78-jpmorgan-context.jpg",
+      "contextCaption": "1907年纽约金融恐慌：以J. P. 摩根在私人藏书室与银行家协商、窗外华尔街人群表现紧急救助；场景、人物安排与动作是艺术想象，不是该次会议的历史照片。"
     },
     {
       "slug": "51-nvidia",
@@ -653,7 +1017,14 @@
       "source": [
         "https://proceedings.neurips.cc/paper_files/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html"
       ],
-      "decision": "history/civilization/deep/decisions.md#case-51-nvidia"
+      "decision": "history/civilization/deep/decisions.md#case-51-nvidia",
+      "sceneImage": "history/civilization/deep/scene-images/51-nvidia-scene.jpg",
+      "sceneKind": "原创历史场景复原",
+      "sceneCaption": "2012年，加拿大多伦多：以克里热夫斯基、苏茨克维尔、辛顿等研究团队、GPU工作站和图片识别实验为场景，表现游戏显卡走向AI。",
+      "sceneSource": "https://proceedings.neurips.cc/paper_files/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html",
+      "sceneCredit": "本书生成式原创编辑插画",
+      "sceneLicense": "非史料；参见图片来源与许可",
+      "sceneLicenseUrl": ""
     },
     {
       "slug": "52-openai",
@@ -670,7 +1041,14 @@
       "source": [
         "https://openai.com/index/chatgpt/"
       ],
-      "decision": "history/civilization/deep/strategy-stories.md#strategy-52-openai"
+      "decision": "history/civilization/deep/strategy-stories.md#strategy-52-openai",
+      "sceneImage": "history/civilization/deep/scene-images/52-openai-scene.jpg",
+      "sceneKind": "原创历史场景复原",
+      "sceneCaption": "2022年，美国旧金山及公众使用场景：研究人员、数据中心与一位在家询问重力知识的学生，合成表现ChatGPT以自然语言交互向公众开放；屏幕是原创通用聊天界面而非当年的产品截图。",
+      "sceneSource": "https://openai.com/index/chatgpt/",
+      "sceneCredit": "本书生成式原创编辑插画",
+      "sceneLicense": "非史料；参见图片来源与许可",
+      "sceneLicenseUrl": ""
     },
     {
       "slug": "43-spacex",
@@ -687,7 +1065,16 @@
       "source": [
         "https://www.nasa.gov/wp-content/uploads/2018/07/spacex_nasa_crs-7_presskit.pdf#page=25"
       ],
-      "decision": "history/civilization/deep/strategy-stories.md#strategy-43-spacex"
+      "decision": "history/civilization/deep/strategy-stories.md#strategy-43-spacex",
+      "sceneImage": "history/civilization/deep/scene-images/43-spacex-archive.jpg",
+      "sceneKind": "历史档案",
+      "sceneCaption": "2008年9月28日，Falcon 1第四次飞行从Omelek岛发射的SpaceX官方照片。",
+      "sceneSource": "https://commons.wikimedia.org/wiki/File:Falcon_1_Flight_4_launch.jpg",
+      "sceneCredit": "SpaceX",
+      "sceneLicense": "Public domain",
+      "sceneLicenseUrl": "",
+      "contextImage": "history/civilization/deep/scene-images/43-spacex-context.jpg",
+      "contextCaption": "2008年太平洋夸贾林环礁：以早期Falcon 1起飞与工程团队的工作场景表现商业火箭的试验历程；非当日实拍。"
     },
     {
       "slug": "pfizer",
@@ -704,7 +1091,14 @@
       "source": [
         "https://www.americanhistory.si.edu/collections/object/nmah_1912347"
       ],
-      "decision": "history/civilization/deep/decisions.md#case-pfizer"
+      "decision": "history/civilization/deep/decisions.md#case-pfizer",
+      "sceneImage": "history/civilization/deep/scene-images/pfizer-scene.jpg",
+      "sceneKind": "原创历史场景复原",
+      "sceneCaption": "1944年，美国纽约布鲁克林：辉瑞工厂员工、工业发酵罐与青霉素研究团队，表现把实验室发现变成大规模供应。",
+      "sceneSource": "https://www.americanhistory.si.edu/collections/object/nmah_1912347",
+      "sceneCredit": "本书生成式原创编辑插画",
+      "sceneLicense": "非史料；参见图片来源与许可",
+      "sceneLicenseUrl": ""
     },
     {
       "slug": "merck",
@@ -721,7 +1115,14 @@
       "source": [
         "https://www.sec.gov/Archives/edgar/data/64978/000129993304000969/exhibit1.htm"
       ],
-      "decision": "history/civilization/deep/strategy-stories.md#strategy-merck"
+      "decision": "history/civilization/deep/strategy-stories.md#strategy-merck",
+      "sceneImage": "history/civilization/deep/scene-images/merck-scene.jpg",
+      "sceneKind": "原创历史场景复原",
+      "sceneCaption": "2004年，药房和药品安全团队：工作人员处理下架产品，研究者核查临床风险资料，表现Vioxx撤市的安全决策；非真实召回现场，图中的曲线不是实际临床数据。",
+      "sceneSource": "https://www.sec.gov/Archives/edgar/data/64978/000129993304000969/exhibit1.htm",
+      "sceneCredit": "本书生成式原创编辑插画",
+      "sceneLicense": "非史料；参见图片来源与许可",
+      "sceneLicenseUrl": ""
     },
     {
       "slug": "roche",
@@ -738,7 +1139,14 @@
       "source": [
         "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/1998/trasgen092598L.pdf"
       ],
-      "decision": "history/civilization/deep/strategy-stories.md#strategy-roche"
+      "decision": "history/civilization/deep/strategy-stories.md#strategy-roche",
+      "sceneImage": "history/civilization/deep/scene-images/roche-scene.jpg",
+      "sceneKind": "原创历史场景复原",
+      "sceneCaption": "1998年，美国基因泰克及临床环境：病理学家观察样本、研究团队与患者咨询，合成表现HER2靶向治疗与伴随检测。",
+      "sceneSource": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/1998/trasgen092598L.pdf",
+      "sceneCredit": "本书生成式原创编辑插画",
+      "sceneLicense": "非史料；参见图片来源与许可",
+      "sceneLicenseUrl": ""
     },
     {
       "slug": "novartis",
@@ -755,7 +1163,14 @@
       "source": [
         "https://www.accessdata.fda.gov/scripts/opdlisting/oopd/detailedIndex.cfm?cfgridkey=140100"
       ],
-      "decision": "history/civilization/deep/strategy-stories.md#strategy-novartis"
+      "decision": "history/civilization/deep/strategy-stories.md#strategy-novartis",
+      "sceneImage": "history/civilization/deep/scene-images/novartis-scene.jpg",
+      "sceneKind": "原创历史场景复原",
+      "sceneCaption": "2001年，跨机构研发与临床环境：分子研究人员、医生、患者和口服药片，表现白血病靶向治疗改变疾病应对方式；分子模型为概念示意，不再现真实诊疗。",
+      "sceneSource": "https://www.accessdata.fda.gov/scripts/opdlisting/oopd/detailedIndex.cfm?cfgridkey=140100",
+      "sceneCredit": "本书生成式原创编辑插画",
+      "sceneLicense": "非史料；参见图片来源与许可",
+      "sceneLicenseUrl": ""
     },
     {
       "slug": "lilly",
@@ -772,7 +1187,25 @@
       "source": [
         "https://www.fda.gov/about-fda/fda-history-exhibits/100-years-insulin"
       ],
-      "decision": "history/civilization/deep/journey-decisions.md#story-lilly"
+      "decision": "history/civilization/deep/journey-decisions.md#story-lilly",
+      "sceneImage": "history/civilization/deep/scene-images/lilly-manufacturing-archive.jpg",
+      "sceneKind": "历史档案",
+      "sceneCaption": "1924年礼来员工为胰岛素药瓶贴标签的史料照片，史密森尼资料出处；展现大学研究走向工业供应，不是1922年首次生产现场。",
+      "sceneSource": "https://commons.wikimedia.org/wiki/File:Eli_Lilly_Insulin_Labeling_1924.jpg",
+      "sceneCredit": "作者不详，史密森尼公开档案来源",
+      "sceneLicense": "Public domain in the U.S.",
+      "sceneLicenseUrl": "",
+      "archiveImage": {
+        "image": "history/civilization/deep/scene-images/lilly-archive.jpg",
+        "caption": "多伦多胰岛素研究者班廷和贝斯特的档案照片；非1922年礼来生产现场。",
+        "source": "https://commons.wikimedia.org/wiki/File:Banting_and_Best.jpg",
+        "credit": "Library and Archives Canada；作者不详",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "kind": "历史档案"
+      },
+      "contextImage": "history/civilization/deep/scene-images/lilly-scene.jpg",
+      "contextCaption": "1922年，加拿大多伦多胰岛素研究与美国印第安纳波利斯礼来工厂，艺术合成展示大学科研、工业生产与早期胰岛素药瓶；非同一地点或同一天。"
     },
     {
       "slug": "illumina",
@@ -789,7 +1222,14 @@
       "source": [
         "https://www.illumina.com/company/news-center/press-releases/2024/d2e2aec7-563a-4301-9d60-db56ea067bfb.html"
       ],
-      "decision": "history/civilization/deep/strategy-stories.md#strategy-illumina"
+      "decision": "history/civilization/deep/strategy-stories.md#strategy-illumina",
+      "sceneImage": "history/civilization/deep/scene-images/illumina-scene.jpg",
+      "sceneKind": "原创历史场景复原",
+      "sceneCaption": "2024年，美国加州：DNA测序仪、测序研发人员与下游癌症检测团队的分隔构图，表现因美纳与GRAIL的业务分拆；非某次会议。",
+      "sceneSource": "https://www.illumina.com/company/news-center/press-releases/2024/d2e2aec7-563a-4301-9d60-db56ea067bfb.html",
+      "sceneCredit": "本书生成式原创编辑插画",
+      "sceneLicense": "非史料；参见图片来源与许可",
+      "sceneLicenseUrl": ""
     },
     {
       "slug": "crispr",
@@ -806,7 +1246,14 @@
       "source": [
         "https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapies-to-treat-patients-sickle-cell-disease"
       ],
-      "decision": "history/civilization/deep/decisions.md#case-crispr"
+      "decision": "history/civilization/deep/decisions.md#case-crispr",
+      "sceneImage": "history/civilization/deep/scene-images/crispr-scene.jpg",
+      "sceneKind": "原创历史场景复原",
+      "sceneCaption": "2023年，研究实验室与临床环境：研究团队、DNA模型、医生及患者，表现基因编辑治疗获批走到生活中；非真实诊疗照片。",
+      "sceneSource": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapies-to-treat-patients-sickle-cell-disease",
+      "sceneCredit": "本书生成式原创编辑插画",
+      "sceneLicense": "非史料；参见图片来源与许可",
+      "sceneLicenseUrl": ""
     },
     {
       "slug": "biontech",
@@ -823,7 +1270,14 @@
       "source": [
         "https://www.pfizer.com/news/press-release/press-release-detail/pfizer-and-biontech-co-develop-potential-covid-19-vaccine"
       ],
-      "decision": "history/civilization/deep/decisions.md#case-biontech"
+      "decision": "history/civilization/deep/decisions.md#case-biontech",
+      "sceneImage": "history/civilization/deep/scene-images/biontech-scene.jpg",
+      "sceneKind": "原创历史场景复原",
+      "sceneCaption": "2020年，德国美因茨：乌尔·萨欣、厄兹莱姆·图雷奇与研究人员、疫苗瓶及实验设备，表现mRNA平台转向疫苗合作；非真实会面。",
+      "sceneSource": "https://www.pfizer.com/news/press-release/press-release-detail/pfizer-and-biontech-co-develop-potential-covid-19-vaccine",
+      "sceneCredit": "本书生成式原创编辑插画",
+      "sceneLicense": "非史料；参见图片来源与许可",
+      "sceneLicenseUrl": ""
     },
     {
       "slug": "medtronic",
@@ -838,9 +1292,17 @@
       "figure": "history/civilization/deep/classic-illustrations/medtronic.svg",
       "path": "history/civilization/deep/classic-stories.md#classic-medtronic",
       "source": [
-        "https://www.medtronic.com/en-us/our-company/history.html"
+        "https://www.medtronic.com/en-us/our-company/history.html",
+        "https://www.americanhistory.si.edu/collections/object/nmah_1458882"
       ],
-      "decision": "history/civilization/deep/journey-decisions.md#story-medtronic"
+      "decision": "history/civilization/deep/journey-decisions.md#story-medtronic",
+      "sceneImage": "history/civilization/deep/scene-images/medtronic-scene.jpg",
+      "sceneKind": "原创历史场景复原",
+      "sceneCaption": "1957年，美国明尼阿波利斯：停电背景下的医院、厄尔·巴肯、医生与早期矩形外置电池供电起搏器，合成表现停电背景下的安全改进；非植入式装置。",
+      "sceneSource": "https://www.americanhistory.si.edu/collections/object/nmah_1458882",
+      "sceneCredit": "本书生成式原创编辑插画",
+      "sceneLicense": "非史料；参见图片来源与许可",
+      "sceneLicenseUrl": ""
     },
     {
       "slug": "thermofisher",
@@ -857,7 +1319,14 @@
       "source": [
         "https://www.thermofisher.com/us/en/home/global/life-technologies-now-part-of-thermo-fisher-scientific-inc.html"
       ],
-      "decision": "history/civilization/deep/strategy-stories.md#strategy-thermofisher"
+      "decision": "history/civilization/deep/strategy-stories.md#strategy-thermofisher",
+      "sceneImage": "history/civilization/deep/scene-images/thermofisher-scene.jpg",
+      "sceneKind": "原创历史场景复原",
+      "sceneCaption": "2014年，生命科学实验室：研究者、自动化分析及测序仪器，概念构图表现并购后科研供应链如何服务不同实验室。",
+      "sceneSource": "https://www.thermofisher.com/us/en/home/global/life-technologies-now-part-of-thermo-fisher-scientific-inc.html",
+      "sceneCredit": "本书生成式原创编辑插画",
+      "sceneLicense": "非史料；参见图片来源与许可",
+      "sceneLicenseUrl": ""
     }
   ],
   "responsibility": [
@@ -877,7 +1346,14 @@
       "source": [
         "https://www.bfarm.de/EN/BfArM/Organisation/History/_artikel.html",
         "https://www.fda.gov/about-fda/fda-history-exhibits/brief-history-center-drug-evaluation-and-research"
-      ]
+      ],
+      "sceneImage": "history/civilization/deep/scene-images/thalidomide-archive.jpg",
+      "sceneKind": "历史档案",
+      "sceneCaption": "1962年8月凯尔西在白宫接受肯尼迪颁发杰出联邦公务员服务奖的真实FDA档案照片。",
+      "sceneSource": "https://commons.wikimedia.org/wiki/File:FDA_History_-_Dr._Kelsey_and_John_F._Kennedy.jpg",
+      "sceneCredit": "U.S. Food and Drug Administration",
+      "sceneLicense": "Public domain (U.S. federal government)",
+      "sceneLicenseUrl": ""
     },
     {
       "slug": "tylenol",
@@ -895,7 +1371,14 @@
       "source": [
         "https://www.fda.gov/about-fda/fda-history/milestones-us-food-and-drug-law",
         "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/cpg-sec-450500-tamper-resistant-packaging-requirements-certain-over-counter-human-drug-products"
-      ]
+      ],
+      "sceneImage": "history/civilization/deep/scene-images/tylenol-archive.jpg",
+      "sceneKind": "历史档案",
+      "sceneCaption": "1982年强生董事长詹姆斯·伯克手持泰诺产品的历史照片；非召回现场。",
+      "sceneSource": "https://commons.wikimedia.org/wiki/File:James_E._Burke_holding_Tylenol_bottle_in_1982_(cropped).jpg",
+      "sceneCredit": "Suzanne Vlamis",
+      "sceneLicense": "Public domain in the U.S. (Commons: published without notice)",
+      "sceneLicenseUrl": ""
     }
   ]
 }

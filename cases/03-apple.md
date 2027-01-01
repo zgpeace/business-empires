@@ -31,7 +31,15 @@
 
 ## 1984年，为什么要让一个女性向巨型屏幕投锤？
 
-![个人计算与集中控制的对照](../history/civilization/deep/story-illustrations/mac-1984-editorial.jpg)
+![1984年，美国：以手持大锤的女性运动员、代表集中控制的巨大屏幕与1984年Macintosh为独立的原创视觉隐喻，解释广告与个人电脑的象征意义；非原广告截图、非演员肖像、非原镜头构图。](../history/civilization/deep/scene-images/03-apple-scene.jpg)
+
+*原创历史场景复原｜1984年，美国：以手持大锤的女性运动员、代表集中控制的巨大屏幕与1984年Macintosh为独立的原创视觉隐喻，解释广告与个人电脑的象征意义；非原广告截图、非演员肖像、非原镜头构图。*
+
+![1984年款Macintosh 128K在捷克布拉格Apple Museum展出的实物照片；非原广告剧照。](../history/civilization/deep/scene-images/03-apple-archive.jpg)
+
+*档案实物对照｜1984年款Macintosh 128K在捷克布拉格Apple Museum展出的实物照片；非原广告剧照。 Benoît Prieur · [档案原图与来源](https://commons.wikimedia.org/wiki/File:Apple_Museum_(Prague)_Macintosh_128K_(1984)_-_1.jpg) · [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en)；网站副本仅缩放或转换为JPEG。*
+
+[此前的主题插画](../history/civilization/deep/story-illustrations/mac-1984-editorial.jpg)
 
 *原创编辑插画，非历史广告原画面。* 1984年1月22日，超级碗电视广告以奥威尔式“大哥”屏幕作为集权象征。一位女性运动员在画面中奔入，把锤子投向屏幕，屏幕破碎。IBM是当时苹果的重要竞争参照；屏幕并非真实IBM广告牌。两天后Macintosh正式推出，苹果试图让个人电脑不再只是专业用户记忆命令的工具，而是个人可以写作、绘画和创造的工具。但广告影响不等于产品胜利；内存、价格、软件生态仍需验收。[独立长故事：1984年广告与Mac（含档案、数据、反例与图解）](../history/civilization/deep/spotlight-mac-1984.md#story-apple-1984)。
 

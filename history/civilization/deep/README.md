@@ -50,3 +50,8 @@
 
 [五个历史阶段](journey.md) · [50张因果卡](journey-cards.md) · [12个新增案例](journey-decisions.md) · [两张系统图与三个实验](journey-mechanisms.md) · [六项事实指标](journey-impact.md)。[打开可筛选的历史旅程](https://zgpeace.github.io/business-empires/#journey)。
 
+
+
+## V3.6 · 历史故事场景图
+
+[50家企业历史场景图册](classic-stories.md) · [两个安全案例及档案](responsibility.md) · [52张主图及对照史料的来源和许可](../../../credits.md#v36)。主图是档案或明确标注的原创复原，原机制图用于解释因果。

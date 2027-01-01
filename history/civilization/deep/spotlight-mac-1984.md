@@ -4,9 +4,17 @@
 
 ## 1984年：如何让大众理解一台不同的电脑？
 
-![个人计算的两种想象：集中控制与个人创造](story-illustrations/mac-1984-editorial.jpg)
+![1984年，美国：以手持大锤的女性运动员、代表集中控制的巨大屏幕与1984年Macintosh为独立的原创视觉隐喻，解释广告与个人电脑的象征意义；非原广告截图、非演员肖像、非原镜头构图。](scene-images/03-apple-scene.jpg)
 
-*原创编辑插画，非广告截图或历史照片；用机构屏幕与个人工作桌对照表达主题，不复制原广告镜头、演员、声音、标识或构图。*
+*原创历史场景复原｜1984年，美国：以手持大锤的女性运动员、代表集中控制的巨大屏幕与1984年Macintosh为独立的原创视觉隐喻，解释广告与个人电脑的象征意义；非原广告截图、非演员肖像、非原镜头构图。*
+
+![1984年款Macintosh 128K在捷克布拉格Apple Museum展出的实物照片；非原广告剧照。](scene-images/03-apple-archive.jpg)
+
+*档案实物对照｜1984年款Macintosh 128K在捷克布拉格Apple Museum展出的实物照片；非原广告剧照。 Benoît Prieur · [档案原图与来源](https://commons.wikimedia.org/wiki/File:Apple_Museum_(Prague)_Macintosh_128K_(1984)_-_1.jpg) · [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en)；网站副本仅缩放或转换为JPEG。*
+
+[此前的主题插画](story-illustrations/mac-1984-editorial.jpg)
+
+
 
 **故事：** 1984年1月22日，美国超级碗第十八届比赛的电视观众看见一则由雷德利·斯科特执导的广告：许多人坐在巨大屏幕前，穿运动装的女性跑入，把大锤投向正在讲话的屏幕，屏幕破碎。它借用乔治·奥威尔《一九八四》的极权意象，让观众把Macintosh理解成个人摆脱集中控制、自由创造的工具。（屏幕人物是“大哥”式象征，不是标有IBM徽标的真实人物或IBM大楼。）IBM是当时个人电脑竞争的重要参照；广告讲的是品牌对抗，不是对IBM发动真实攻击。[计算机历史博物馆：1984年时间轴与广告档案入口](https://www.computerhistory.org/timeline/1984/) · [滑铁卢大学计算机博物馆：苹果的历史](https://uwaterloo.ca/computer-museum/exhibits/apples-march-future)。原广告有著作权，本书只描述历史并链接档案，不嵌入原片、原声或画面。
 

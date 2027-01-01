@@ -120,6 +120,11 @@ def build_data():
         for c in g["companies"]:
             c["classic"]=classic_by_slug[c["slug"]]
     for item in civilization["classics"]["stories"]+civilization["classics"]["responsibility"]:
+        galleries.append(dict(title=item["name"]+" · "+item["title"],src=item["sceneImage"],path=item["path"].replace(".md",".html"),kind=item["sceneKind"],slug=item["slug"] if item["slug"] in classic_by_slug else ""))
+        if item.get("archiveImage"):
+            galleries.append(dict(title=item["title"]+" · 档案对照",src=item["archiveImage"]["image"],path=item["path"].replace(".md",".html"),kind="历史档案",slug=item["slug"]))
+        if item.get("contextImage"):
+            galleries.append(dict(title=item["title"]+" · 补充场景",src=item["contextImage"],path=item["path"].replace(".md",".html"),kind="原创历史场景复原",slug=item["slug"]))
         galleries.append(dict(title=item["name"]+" · "+item["title"],src=item["figure"],path=item["path"].replace(".md",".html"),kind="经典企业故事图解" if item["slug"] in classic_by_slug else "商业责任与安全",slug=item["slug"] if item["slug"] in classic_by_slug else ""))
         if item.get("illustration"):
             galleries.append(dict(title=item["title"]+" · 原创编辑插画",src=item["illustration"],path=item["path"].replace(".md",".html"),kind="商业责任与安全",slug=""))
@@ -240,7 +245,7 @@ def article(p,out,mdset,assetset):
     quick=""
     if re.fullmatch(r"\d{2,}-[\w-]+",slug) and p.parent.name in {"cases","products","culture","compensation"}:
         quick='<div class="quicklinks">'+''.join(f'<a{" aria-current=\"page\"" if p.parent.name==folder else ""} href="{base}{folder}/{slug}.html">{label}</a>' for folder,label in (("cases","企业故事"),("products","产品成长史"),("culture","员工文化"),("compensation","薪酬与晋升")))+f'<a href="{base}index.html#timeline/{slug}">时间轴</a></div>'
-    page=f'''<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{html.escape(title)} · 图解商业帝国</title><link rel="stylesheet" href="{base}assets/styles.css?v=civilization-classics-20270101"><script src="{base}assets/theme.js?v=civilization-deep-20261231"></script><script defer src="{base}assets/article.js?v=civilization-deep-20261231"></script></head><body>{nav(base)}<main class="article-shell"><div class="article-toolbar"><a href="{base}index.html#companies">← 返回企业图鉴</a><button id="mark-read" data-path="{html.escape(rel)}">标为已读</button><a href="{REPO}{rel}">原始 Markdown ↗</a></div>{quick}<div class="article-layout"><article class="prose">{body}</article>{toc_html}</div></main><footer class="footer">图解商业帝国 · 案例与公开证据 · <a href="{base}index.html">探索全书</a></footer><dialog id="image-dialog"><button aria-label="关闭放大图">关闭</button><img alt=""></dialog></body></html>'''
+    page=f'''<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{html.escape(title)} · 图解商业帝国</title><link rel="stylesheet" href="{base}assets/styles.css?v=civilization-scenes-20270101"><script src="{base}assets/theme.js?v=civilization-deep-20261231"></script><script defer src="{base}assets/article.js?v=civilization-deep-20261231"></script></head><body>{nav(base)}<main class="article-shell"><div class="article-toolbar"><a href="{base}index.html#companies">← 返回企业图鉴</a><button id="mark-read" data-path="{html.escape(rel)}">标为已读</button><a href="{REPO}{rel}">原始 Markdown ↗</a></div>{quick}<div class="article-layout"><article class="prose">{body}</article>{toc_html}</div></main><footer class="footer">图解商业帝国 · 案例与公开证据 · <a href="{base}index.html">探索全书</a></footer><dialog id="image-dialog"><button aria-label="关闭放大图">关闭</button><img alt=""></dialog></body></html>'''
     dest=out/Path(rel).with_suffix(".html")
     dest.parent.mkdir(parents=True,exist_ok=True);dest.write_text(page,encoding="utf-8")
     return rel

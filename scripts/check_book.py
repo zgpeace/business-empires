@@ -476,3 +476,18 @@ for r in all_classics:
         assert f"]({r['path']})" in home and f"]({r['figure']})" in home
 assert home.count("**经典故事｜")==50
 print("PASS: 50 classic company stories, 52 original diagrams and 2 responsibility illustrations, no additional core seats")
+
+# V3.6: each main story must have its own distinct scene and provenance.
+assert len({r["sceneImage"] for r in all_classics})==52
+assert len({(root/r["sceneImage"]).read_bytes() for r in all_classics})==52
+for r in all_classics:
+    assert r["sceneKind"] in ("历史档案","原创历史场景复原") and r["sceneCaption"] and r["sceneCredit"] and r["sceneSource"].startswith("https://") and r["sceneLicense"]
+    pic=root/r["sceneImage"]
+    assert pic.is_file() and pic.suffix==".jpg" and pic.read_bytes()[:2]==b"\xff\xd8" and pic.stat().st_size>10000
+    chapter=(root/r["path"].split("#",1)[0]).read_text()
+    assert f"](scene-images/{pic.name})" in chapter
+    assert f"]({r['sceneImage']})" in home
+    if r.get("archiveImage"):
+        a=r["archiveImage"]
+        assert (root/a["image"]).is_file() and a["source"].startswith("https://") and a["license"] and a["credit"]
+print("PASS: 52 distinct historical scene photographs/artworks with individual provenance")

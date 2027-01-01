@@ -353,3 +353,12 @@ body:has(dialog[open]){overflow:hidden}
 .classic-vignette .classic-risk{border-left:3px solid #a67840;padding-left:10px;color:var(--muted)}
 .responsibility-card{display:flex;flex-direction:column;min-width:0}.responsibility-card .card-pad{padding:16px;flex:1}.responsibility-card h3{font-size:21px;margin:0 0 8px}.responsibility-card .visual-open{border-bottom:1px solid var(--line)}
 @media(max-width:760px){.classic-vignette h4,.responsibility-card h3{font-size:18px}}
+
+/* V3.6: story-first scenes, not icon tiles; preserve entire archival artwork. */
+.classic-vignette .visual-open,.responsibility-card .visual-open,.story-feature .visual-open{aspect-ratio:3/2;padding:0;background:var(--paper);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.classic-vignette .visual-open img,.responsibility-card .visual-open img,.story-feature .visual-open img{display:block;width:100%;height:100%;object-fit:contain}
+.scene-caption{margin:8px 0 14px;padding:0 2px;font-size:13px;color:var(--muted);line-height:1.55}
+.responsibility-card .scene-caption{padding:0 16px;margin:10px 0 0}
+.scene-caption p,.classic-vignette .scene-caption p{font-size:13px;line-height:1.5;margin:5px 0}
+.scene-caption a,.scene-credit{font-size:12px}
+.scene-kind{font-weight:650;color:var(--text)}

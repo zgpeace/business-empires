@@ -51,11 +51,13 @@
 
 ## 02 · Macintosh
 
-<img src="../history/civilization/deep/story-illustrations/mac-1984-editorial.jpg" alt="Macintosh个人计算主题原创插画，非产品照片" width="460">
+![1984年款Macintosh 128K在捷克布拉格Apple Museum展出的实物照片；非原广告剧照。](../history/civilization/deep/scene-images/03-apple-archive.jpg)
+
+*Benoît Prieur · [档案原图与来源](https://commons.wikimedia.org/wiki/File:Apple_Museum_(Prague)_Macintosh_128K_(1984)_-_1.jpg) · [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en)；网站副本仅缩放或转换为JPEG。*
 
 ![Macintosh的图形交互和使用价值](../history/civilization/deep/story-illustrations/03-apple-1984.svg)
 
-*原创产品机制示意图与原创编辑插画，非产品实拍，非广告截图。* [读1984年Mac广告与产品选择](../history/civilization/deep/spotlight-mac-1984.md#story-apple-1984)；[史密森尼真实馆藏介绍](https://www.si.edu/collections/snapshot/apple-classic-macintosh-personal-computer)。
+*上方是1984年款Macintosh馆藏实物照片；下方为原创产品机制示意图，非广告截图。* [读1984年Mac广告与产品选择](../history/civilization/deep/spotlight-mac-1984.md#story-apple-1984)；[史密森尼真实馆藏介绍](https://www.si.edu/collections/snapshot/apple-classic-macintosh-personal-computer)。
 
 **背景与选择：** Lisa 图形界面昂贵；乔布斯团队试图以鼠标、菜单和屏幕图标将个人电脑变成无需背命令的工作工具。
 
