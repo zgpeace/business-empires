@@ -204,3 +204,15 @@ for r in origins["stages"]:
         check_path(a["image"])
         assert any(g["src"]==a["image"] for g in data["galleries"])
 print("PASS: civilization origins chapter, 12 historical cards and supporting archives")
+
+
+edition=data["visualEdition"]
+assert edition["count"]==24 and edition["animations"]==9
+assert len(data["visualUpgrades"])==33
+assert len({r["poster"] for r in data["visualUpgrades"].values()})==24
+assert len({r["animation"] for r in data["visualUpgrades"].values() if r["animation"]})==9
+check_path(edition["cover"]);check_path(edition["index"]);check_path("credits.html#v38")
+for old,r in data["visualUpgrades"].items():
+    check_path(old);check_path(r["poster"])
+    if r["animation"]:check_path(r["animation"])
+print("PASS: V3.8 images, animations, original figures and visual atlas output")

@@ -6,15 +6,21 @@
 
 ## 三张产业生态关系图
 
-![AI 生态图](atlas-ai-ecosystem.svg)
+![一条AI回答背后的产业接力（新版场景图解）](../visuals-v38/ai-chain.jpg)
+
+[原始详图](atlas-ai-ecosystem.svg) · [播放动图 GIF](../visuals-v38/ai-chain.gif)
 
 **谁赚哪一份钱？** 通快出售激光设备，ASML 出售光刻系统与服务，台积电按晶圆与制造服务计费，英伟达出售芯片与平台，云平台出售使用时间和服务，模型企业出售应用、API 或其他服务。它们并非等量分配收入；议价权来自稀缺性、良率、产品差异和竞争。
 
-![医药生态图](atlas-medical-ecosystem.svg)
+![一种创新药如何真正到达患者（新版场景图解）](../visuals-v38/medicine-chain.jpg)
+
+[原始详图](atlas-medical-ecosystem.svg) · [播放动图 GIF](../visuals-v38/medicine-chain.gif)
 
 一款药就像接力赛：实验工具让研究可靠、候选分子须做临床试验、生产必须合格、监管审批后还要面对支付和配送。任一棒掉落，患者不一定拿到治疗。检测、疫苗与编辑技术属于不同产品线路，不是每种药都需要测序。
 
-![实体产业图](atlas-physical-ecosystem.svg)
+![一顿早餐背后的实体产业（新版场景图解）](../visuals-v38/real-chain.jpg)
+
+[原始详图](atlas-physical-ecosystem.svg)
 
 从早餐到日常出行，制冷、电池、发电设备等往往隐藏在服务背后。配套互补不代表上下游存在直接合同。
 
@@ -50,7 +56,7 @@
 
 ## 从电网到AI回答
 
-![从电网到AI回答产业链](chain-ai.svg)
+[新版场景图解](../visuals-v38/ai-chain.jpg) · [原始详图](chain-ai.svg) · [播放动图 GIF](../visuals-v38/ai-chain.gif)
 
 | 能力环节 | 做什么 | 企业案例 |
 | --- | --- | --- |
@@ -62,7 +68,7 @@
 
 ## 从科研到医院
 
-![从科研到医院产业链](chain-medicine.svg)
+[新版场景图解](../visuals-v38/medicine-chain.jpg) · [原始详图](chain-medicine.svg) · [播放动图 GIF](../visuals-v38/medicine-chain.gif)
 
 | 能力环节 | 做什么 | 企业案例 |
 | --- | --- | --- |
@@ -74,7 +80,7 @@
 
 ## 从田间到餐桌与城市
 
-![从田间到餐桌与城市产业链](chain-real.svg)
+[新版场景图解](../visuals-v38/real-chain.jpg) · [原始详图](chain-real.svg)
 
 | 能力环节 | 做什么 | 企业案例 |
 | --- | --- | --- |

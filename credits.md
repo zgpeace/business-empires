@@ -812,3 +812,11 @@
 - 富世华集团（Husqvarna Group） · 专业链锯和X-Cut锯链：[Husqvarna 3120XP专业链锯实物](https://commons.wikimedia.org/wiki/File:Husqvarna_3120XP.jpg)（作者及许可见文件页）
 - 伟尔集团（Weir） · ESCO Ground Engaging Tools：[ESCO挖掘耐磨齿部件现场实物](https://commons.wikimedia.org/wiki/File:ESCO_tooth_system_in_the_field.jpg)（作者及许可见文件页）
 - 福斯（Flowserve） · Durco及工业离心泵：[工业泵叶轮实物（通用示意，未核品牌）](https://commons.wikimedia.org/wiki/File:Pump_Impellers-1.jpg)（作者及许可见文件页）
+
+
+<a id="v38"></a>
+
+## V3.8 · 视觉图谱场景与教学动画
+
+[V3.8 视觉图谱](VISUAL-ATLAS.md) 使用 17 张为本书生成的概念场景，经裁切后组合为 24 张中文图解及 9 张教学 GIF。场景原稿在 [视觉图谱清单](history/civilization/visual-upgrades.json) 中列出；包括蒸汽机、发电、可再生能源、工厂、激光、光纤、晶圆、晶体管、电话、路由器、云、商业、细菌、疫苗、基因组、AI 和现代城市。**原创 AI 辅助插画不是历史照片，也不是特定型号产品的准确工程图。** 图中的历史档案和较早原创复原沿用 [V3.6](#v36) 与 [V3.7](#v37) 所列的原始出处及许可；新图不改变史料的来源、年代、人物或使用限制。旧图保留，用于详细机制和证据核查。动画只示意流程或关联，不声称记录了历史事件。原文均链接到既有证据。渲染脚本：[generate_visuals_v38.py](scripts/generate_visuals_v38.py)。
+

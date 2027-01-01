@@ -2,7 +2,9 @@
 
 [返回精选 50 家首页](../../README.md) · [英伟达](../../cases/51-nvidia.md) · [Google DeepMind](../../cases/54-deepmind.md) · [OpenAI](../../cases/52-openai.md) · [Anthropic](../../cases/53-anthropic.md)
 
-![训练、参数、推理、工具与验收。](lesson-ai.svg)
+![AI怎么学会回答，为什么还要验收？（新版场景图解）](visuals-v38/ai-101.jpg)
+
+[原始详图](lesson-ai.svg) · [播放动图 GIF](visuals-v38/ai-101.gif)
 
 ## 从教一个简单的规则开始
 假设你观察到小明每小时读 2 页：1 小时 2 页，2 小时 4 页，3 小时 6 页。这些是假设的训练样本。一个简单模型先猜每小时 1 页，比较样本后发现误差，继续调整规则，最终学到每小时 2 页。它就能对未见过的 4 小时预测 8 页。

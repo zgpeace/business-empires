@@ -2,7 +2,9 @@
 
 [返回精选 50 家首页](../../README.md) · [思科](../../cases/115-cisco.md) · [华为](../../cases/113-huawei.md) · [亚马逊 AWS](../../cases/01-amazon.md) · [谷歌](../../cases/02-google.md)
 
-![数据包、路由、光纤和开放协议。](lesson-internet.svg)
+![一张照片怎样穿过互联网（新版场景图解）](visuals-v38/internet-101.jpg)
+
+[原始详图](lesson-internet.svg) · [播放动图 GIF](visuals-v38/internet-101.gif)
 
 ## 先想想：寄一幅拼图
 假设你要把拼图寄给朋友，一个大包可能不方便。你可以把拼图拆成几份，每份写好地址和编号，分别寄出，朋友收到后再拼起来。互联网传送信息时也会把数据组织成小块（数据包）；有些应用使用可靠传输机制补发丢失的部分。

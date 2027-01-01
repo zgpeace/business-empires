@@ -6,7 +6,9 @@
 
 商业不是工业革命才诞生的，也不是宗教改革之后才发展起来的。反复出现的难题是**信任、正当收益、资本与风险**。以下十二个转折连起制度、伦理和技术，并保留反例。
 
-![三条商业文明演进路线](history/civilization/origins-map.svg)
+![商业文明的三条历史脉络（新版场景图解）](history/civilization/visuals-v38/origins.jpg)
+
+[原始详图](history/civilization/origins-map.svg)
 
 [完整序章：12个历史故事、真实史料、原创插画与参考来源](BUSINESS-CIVILIZATION.md)
 
@@ -50,7 +52,11 @@
 
 想象你用手机发一张照片：电脑把照片变成数字，集成电路完成计算，光纤通过光传输，互联网把数据送到对方，AI 还能帮助理解照片。这些能力不是凭空出现的，也不是某一家公司独自发明的；它们是一棒接一棒的成果。
 
-![商业文明七种基础能力](history/civilization/overview-v2.svg)
+![七种基础能力：一座城市如何运转（新版场景图解）](history/civilization/visuals-v38/overview.jpg)
+
+[原始详图](history/civilization/overview-v2.svg) · [播放动图 GIF](history/civilization/visuals-v38/overview.gif)
+
+**[新版视觉图谱 V3.8：24 张场景图解 · 9 项动图](VISUAL-ATLAS.md)** — 以场景、技术接力和生活变化为线索；新图与旧的机制详图并存。
 
 **如何读这 50 家：** 选改变基础能力、带动其他产业、让技术普及并长久留下影响的代表。不是市值榜，不是全球唯一的 50 家，也不是预测谁会赢。按主题而非影响力排名，历史企业、企业集团内研究机构和现存公司均明确标识。未来栏是条件性的分析，不是公司承诺。
 
@@ -62,12 +68,14 @@
 
 | 专题 | 中学生版问题 | 图解 |
 | --- | --- | --- |
-| [技术进化图](history/civilization/deep/technology.md) | 从青霉素到基因编辑、从晶体管到 AI | [看图](history/civilization/deep/tech-digital.svg) |
-| [产业链全景图](history/civilization/deep/industry.md) | 一颗芯片、一种药、一顿早餐背后的企业网络 | [看图](history/civilization/deep/chain-ai.svg) |
-| [商业决策故事](history/civilization/deep/decisions.md) | 50家企业面对关键历史选择时做了什么？ | [看图](history/civilization/deep/decision-framework.svg) |
-| [历史影响力图](history/civilization/deep/impact.md) | 从起床到睡觉，企业如何改变生活？ | [看图](history/civilization/deep/impact-map.svg) |
+| [技术进化图](history/civilization/deep/technology.md) | 从青霉素到基因编辑、从晶体管到 AI | [看图 · 新版](history/civilization/visuals-v38/digital-evolution.jpg) · [原图](history/civilization/deep/tech-digital.svg) |
+| [产业链全景图](history/civilization/deep/industry.md) | 一颗芯片、一种药、一顿早餐背后的企业网络 | [看图 · 新版](history/civilization/visuals-v38/ai-chain.jpg) · [原图](history/civilization/deep/chain-ai.svg) |
+| [商业决策故事](history/civilization/deep/decisions.md) | 50家企业面对关键历史选择时做了什么？ | [看图 · 新版](history/civilization/visuals-v38/decisions.jpg) · [原图](history/civilization/deep/decision-framework.svg) |
+| [历史影响力图](history/civilization/deep/impact.md) | 从起床到睡觉，企业如何改变生活？ | [看图 · 新版](history/civilization/visuals-v38/impact.jpg) · [原图](history/civilization/deep/impact-map.svg) |
 
-![三条技术演进路线](history/civilization/deep/preview-technology.svg)
+![技术进化的三条接力线（新版场景图解）](history/civilization/visuals-v38/tech-overview.jpg)
+
+[原始详图](history/civilization/deep/preview-technology.svg)
 
 [全部图解专题](history/civilization/deep/README.md) · [17席最新文化与招聘证据](history/civilization/deep/employees.md)
 
@@ -82,7 +90,9 @@
 | [AI 与手机产业生态](history/civilization/deep/atlas-ai-ecosystem.svg) · [医药生态](history/civilization/deep/atlas-medical-ecosystem.svg) · [实体产业生态](history/civilization/deep/atlas-physical-ecosystem.svg) | 公司分工、相互依赖，区分公开披露与示意关系。 |
 | [真实生活指标](history/civilization/deep/atlas-impact.svg) | 电力、饮水、互联网普及和免疫接种成果及缺口。 |
 
-![生命科学的四条技术路线](history/civilization/deep/atlas-life.svg)
+![抗生素、疫苗、精准治疗、基因编辑（新版场景图解）](history/civilization/visuals-v38/bio-evolution.jpg)
+
+[原始详图](history/civilization/deep/atlas-life.svg)
 
 [十个长篇商业决策案例、50个 SMART 决策实验](history/civilization/deep/decisions.md) · [19条关系证据台账](history/civilization/deep/industry.md) · [影响力指标与小练习](history/civilization/deep/impact.md)。保留全部50席，不把技术发明归于单一企业，不凭示意推定供应合同。
 
@@ -137,13 +147,15 @@
 
 | 第一课 | 要解决的问题 | 动手理解 |
 | --- | --- | --- |
-| [电脑](history/civilization/lesson-computer.md) | 为什么同一台电脑既能算题，又能画画？ | [看图](history/civilization/lesson-computer.svg) · 看懂程序、内存、CPU 和输出。 |
-| [互联网](history/civilization/lesson-internet.md) | 为什么发一张照片不需要租一条专属电话线？ | [看图](history/civilization/lesson-internet.svg) · 数据包、路由、光纤和开放协议。 |
-| [激光](history/civilization/lesson-laser.md) | 一束光为什么既能传消息，又能加工金属？ | [看图](history/civilization/lesson-laser.svg) · 光源、光纤、探测器，以及精密制造。 |
-| [集成电路](history/civilization/lesson-chip.md) | 为什么一颗小芯片能代替很多电子零件？ | [看图](history/civilization/lesson-chip.svg) · 从晶体管、光刻到叠层、良率与封装。 |
-| [人工智能](history/civilization/lesson-ai.md) | 为什么 AI 能回答没见过的问题，却也会犯错？ | [看图](history/civilization/lesson-ai.svg) · 训练、参数、推理、工具与验收。 |
+| [电脑](history/civilization/lesson-computer.md) | 为什么同一台电脑既能算题，又能画画？ | [看图 · 新版](history/civilization/visuals-v38/computer-101.jpg) · [原图](history/civilization/lesson-computer.svg) · 看懂程序、内存、CPU 和输出。 |
+| [互联网](history/civilization/lesson-internet.md) | 为什么发一张照片不需要租一条专属电话线？ | [看图 · 新版](history/civilization/visuals-v38/internet-101.jpg) · [原图](history/civilization/lesson-internet.svg) · 数据包、路由、光纤和开放协议。 |
+| [激光](history/civilization/lesson-laser.md) | 一束光为什么既能传消息，又能加工金属？ | [看图 · 新版](history/civilization/visuals-v38/laser-101.jpg) · [原图](history/civilization/lesson-laser.svg) · 光源、光纤、探测器，以及精密制造。 |
+| [集成电路](history/civilization/lesson-chip.md) | 为什么一颗小芯片能代替很多电子零件？ | [看图 · 新版](history/civilization/visuals-v38/chip-101.jpg) · [原图](history/civilization/lesson-chip.svg) · 从晶体管、光刻到叠层、良率与封装。 |
+| [人工智能](history/civilization/lesson-ai.md) | 为什么 AI 能回答没见过的问题，却也会犯错？ | [看图 · 新版](history/civilization/visuals-v38/ai-101.jpg) · [原图](history/civilization/lesson-ai.svg) · 训练、参数、推理、工具与验收。 |
 
-![从训练到推理、验证的简单例子](history/civilization/lesson-ai.svg)
+![AI怎么学会回答，为什么还要验收？（新版场景图解）](history/civilization/visuals-v38/ai-101.jpg)
+
+[原始详图](history/civilization/lesson-ai.svg) · [播放动图 GIF](history/civilization/visuals-v38/ai-101.gif)
 
 图中每小时 2 页是假设数据，用来解释 AI 从样本学习的基本概念，不是模型真实表现。
 
@@ -187,7 +199,9 @@
 
 让机器获得稳定动力，让电能走进千家万户。
 
-![让机器获得稳定动力，让电能走进千家万户。](history/civilization/v2-energy.svg)
+![从蒸汽机到电网与储能（新版场景图解）](history/civilization/visuals-v38/energy.jpg)
+
+[原始详图](history/civilization/v2-energy.svg)
 
 ### 01. [博尔顿与瓦特](cases/60-boulton-watt.md) · 1775 蒸汽机伙伴关系
 
@@ -433,7 +447,9 @@
 
 把食物、材料、交通、清洁水和冷链做成可持续的系统。
 
-![把食物、材料、交通、清洁水和冷链做成可持续的系统。](history/civilization/v2-foundation.svg)
+![从材料到工厂，再到日常生活（新版场景图解）](history/civilization/visuals-v38/foundation.jpg)
+
+[原始详图](history/civilization/v2-foundation.svg)
 
 ### 07. [阿克莱特纺纱工厂](cases/80-arkwright.md) · 1771 克罗姆福德工厂
 
@@ -849,7 +865,9 @@
 
 光不仅能照明，还能通信、测量、加工芯片。
 
-![光不仅能照明，还能通信、测量、加工芯片。](history/civilization/v2-light.svg)
+![一束光的三种力量（新版场景图解）](history/civilization/visuals-v38/light.jpg)
+
+[原始详图](history/civilization/v2-light.svg)
 
 ### 17. [休斯飞机／休斯研究实验室](cases/195-hughes.md) · 1960 首个可工作的激光器
 
@@ -1017,7 +1035,9 @@ ASML公司历史记录2010年交付EUV原型设备，2013年收购光源企业Cy
 
 从电子元件到芯片、操作系统和个人电脑。
 
-![从电子元件到芯片、操作系统和个人电脑。](history/civilization/v2-compute.svg)
+![从晶体管到人人可用的电脑（新版场景图解）](history/civilization/visuals-v38/compute.jpg)
+
+[原始详图](history/civilization/v2-compute.svg)
 
 ### 21. [贝尔电话体系／贝尔实验室](cases/57-bell-system.md) · 1877 电话公司；1947 晶体管
 
@@ -1433,7 +1453,9 @@ Arm于1990年由Acorn、Apple与VLSI Technology合资创办。Arm技术历史回
 
 信息、商品、钱和服务跨越距离。
 
-![信息、商品、钱和服务跨越距离。](history/civilization/v2-network.svg)
+![信息、商品与资金为什么能跨越距离（新版场景图解）](history/civilization/visuals-v38/network.jpg)
+
+[原始详图](history/civilization/v2-network.svg)
 
 ### 31. [思科](cases/115-cisco.md) · 1984 创立；网络路由器
 
@@ -1723,7 +1745,9 @@ Arm于1990年由Acorn、Apple与VLSI Technology合资创办。Arm技术历史回
 
 把计算力用于学习、推理与工程探索，同时接受安全和成本检验。
 
-![把计算力用于学习、推理与工程探索，同时接受安全和成本检验。](history/civilization/v2-ai.svg)
+![算力推动智能；回收推动航天（新版场景图解）](history/civilization/visuals-v38/ai-engineering.jpg)
+
+[原始详图](history/civilization/v2-ai.svg)
 
 ### 38. [英伟达 NVIDIA](cases/51-nvidia.md) · 1999 GPU；2006 CUDA
 
@@ -1853,7 +1877,9 @@ SpaceX早期以Falcon 1试验技术，经过尝试后于2008年9月实现入轨�
 
 预防、检测、治疗和生物研究让商业文明更重视人的生命与健康。
 
-![预防、检测、治疗和生物研究让商业文明更重视人的生命与健康。](history/civilization/v2-health.svg)
+![科学发现怎样变成患者可用的技术（新版场景图解）](history/civilization/visuals-v38/health.jpg)
+
+[原始详图](history/civilization/v2-health.svg) · [播放动图 GIF](history/civilization/visuals-v38/health.gif)
 
 ### 41. [辉瑞 Pfizer](history/civilization/companies/pfizer.md) · 1940年代青霉素规模化
 

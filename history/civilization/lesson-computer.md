@@ -2,7 +2,9 @@
 
 [返回精选 50 家首页](../../README.md) · [IBM](../../cases/66-ibm.md) · [Intel](../../cases/08-intel.md) · [微软](../../cases/10-microsoft.md) · [苹果](../../cases/03-apple.md)
 
-![看懂程序、内存、CPU 和输出。](lesson-computer.svg)
+![电脑如何把输入变成结果（新版场景图解）](visuals-v38/computer-101.jpg)
+
+[原始详图](lesson-computer.svg) · [播放动图 GIF](visuals-v38/computer-101.gif)
 
 ## 先想想：为什么计算器和电脑不一样？
 计算器也有程序，但用途通常比较固定。通用电脑的关键是：把程序指令和数据存进内存，让处理器读取指令，根据不同程序完成不同任务。就像同一位厨师，换一本菜谱便能做另一道菜。

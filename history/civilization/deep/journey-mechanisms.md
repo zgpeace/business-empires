@@ -4,13 +4,17 @@
 
 ## 生命科学：既能读也要能验证
 
-![生命科学落地流程](journey-life-gates.svg)
+![一种创新药如何真正到达患者（新版场景图解）](../visuals-v38/medicine-chain.jpg)
+
+[原始详图](journey-life-gates.svg) · [播放动图 GIF](../visuals-v38/medicine-chain.gif)
 
 测序读取信息，药物干预疾病机制，疫苗训练免疫系统，编辑改变特定遗传信息。不是从青霉素自然地“演变”成疫苗，再变成基因编辑的单线进化。基础研究和工程是一条线，临床证据及可及性是另一条线。[NHGRI人类基因组计划](https://www.genome.gov/human-genome-project) · [FDA胰岛素历史展览](https://www.fda.gov/about-fda/fda-history-exhibits/100-years-insulin) · [FDA首个获批基因编辑疗法历史公告](https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapies-treat-patients-sickle-cell-disease)。
 
 ## 从晶体管到生成式AI：三层接力
 
-![AI系统机制图](journey-ai-gates.svg)
+![一条AI回答背后的产业接力（新版场景图解）](../visuals-v38/ai-chain.jpg)
+
+[原始详图](journey-ai-gates.svg) · [播放动图 GIF](../visuals-v38/ai-chain.gif)
 
 晶体管是电子元件；集成电路把元件组合成芯片；光刻等工艺用于制造；CPU/GPU等器件执行计算；网络把用户请求送到数据中心；模型推理生成输出；验收才决定答案可用性。三层不是合同关系，也不是所有应用只能使用一种芯片。[电脑历史博物馆晶体管](https://www.computerhistory.org/siliconengine/invention-of-the-point-contact-transistor/) · [CUDA编程指南](https://docs.nvidia.com/cuda/cuda-programming-guide/01-introduction/introduction.html) · [OpenAI 2022研究预览](https://openai.com/index/chatgpt/)。
 

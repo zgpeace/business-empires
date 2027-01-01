@@ -1,0 +1,1044 @@
+{
+  "version": "3.8",
+  "description": "以原创场景和历史档案为视觉材料，重新编排因果关系。旧图原样保留；动画为教学过程示意，非实录。",
+  "cover": "history/civilization/visuals-v38/scenes/hero.jpg",
+  "sceneDir": "history/civilization/visuals-v38/scenes/",
+  "sceneNames": [
+    "steam",
+    "power",
+    "renewables",
+    "factory",
+    "laser",
+    "fiber",
+    "wafer",
+    "transistor",
+    "telephone",
+    "router",
+    "cloud",
+    "commerce",
+    "bacteria",
+    "vaccine",
+    "genome",
+    "ai",
+    "hero"
+  ],
+  "diagrams": [
+    {
+      "id": "overview",
+      "title": "七种基础能力：一座城市如何运转",
+      "subtitle": "从能源和材料，到计算、连接和人的生活；箭头表示示例依赖，不是唯一顺序。",
+      "legacy": [
+        "history/civilization/overview-v2.svg"
+      ],
+      "source": "README.md",
+      "panels": [
+        {
+          "pic": "steam",
+          "title": "动力、电力与新能源",
+          "body": "机器做功，电网输送与储能",
+          "tag": "6家"
+        },
+        {
+          "pic": "factory",
+          "title": "制造、材料与基础设施",
+          "body": "工业、交通、供水与冷链",
+          "tag": "10家"
+        },
+        {
+          "pic": "laser",
+          "title": "激光、光纤与精密制造",
+          "body": "测量、传输与加工",
+          "tag": "4家"
+        },
+        {
+          "pic": "wafer",
+          "title": "电脑与集成电路",
+          "body": "器件、芯片、硬件与软件",
+          "tag": "10家"
+        },
+        {
+          "pic": "router",
+          "title": "互联网、通信与数字交易",
+          "body": "信息、商品、资金跨越距离",
+          "tag": "7家"
+        },
+        {
+          "pic": "ai",
+          "title": "AI与前沿工程",
+          "body": "学习、推理、工程试验",
+          "tag": "3家"
+        },
+        {
+          "pic": "genome",
+          "title": "生命健康与生物技术",
+          "body": "预防、诊断、治疗",
+          "tag": "10家"
+        }
+      ],
+      "note": "七组共50家；光、电、材料、软件相互支撑。AI与航天是该组选取的不同前沿方向，不是单一供应链。",
+      "type": "overview",
+      "poster": "history/civilization/visuals-v38/overview.jpg",
+      "animation": "history/civilization/visuals-v38/overview.gif",
+      "accent": "#276b70"
+    },
+    {
+      "id": "energy",
+      "title": "从蒸汽机到电网与储能",
+      "subtitle": "核心问题：怎样让机器持续做功，让能源更可靠地送到需要它的地方？",
+      "legacy": [
+        "history/civilization/v2-energy.svg"
+      ],
+      "source": "README.md",
+      "panels": [
+        {
+          "pic": "steam",
+          "title": "热能 → 机械动力",
+          "body": "锅炉产生蒸汽；推动活塞与机器。",
+          "tag": "1775年｜瓦特、博尔顿"
+        },
+        {
+          "pic": "power",
+          "title": "发电 → 输电",
+          "body": "机械带动发电机；变压和输电连接用户。",
+          "tag": "GE、西屋；标准石油等能源供应"
+        },
+        {
+          "pic": "renewables",
+          "title": "新能源 → 系统调节",
+          "body": "光伏发电、动力电池与储能；系统需匹配用电需求。",
+          "tag": "隆基绿能、宁德时代"
+        }
+      ],
+      "note": "并非先后必然取代；电网调度、材料、成本、排放与安全都影响实际结果。",
+      "type": "story",
+      "poster": "history/civilization/visuals-v38/energy.jpg",
+      "animation": "",
+      "accent": "#9b572f"
+    },
+    {
+      "id": "foundation",
+      "title": "从材料到工厂，再到日常生活",
+      "subtitle": "钢铁、化学、农业、机械和公共服务，使规模生产可以稳定交付。",
+      "legacy": [
+        "history/civilization/v2-foundation.svg"
+      ],
+      "source": "README.md",
+      "panels": [
+        {
+          "pic": "history:64-us-steel-scene.jpg",
+          "title": "原材料与农业",
+          "body": "钢铁、化肥、农业机械：为生产提供原料与工具。",
+          "tag": "美国钢铁、巴斯夫、约翰迪尔"
+        },
+        {
+          "pic": "factory",
+          "title": "稳定制造",
+          "body": "机械化纺纱、装配线、工业控制、温湿度控制。",
+          "tag": "阿克莱特、福特、西门子、开利"
+        },
+        {
+          "pic": "history:84-maersk-scene.jpg",
+          "title": "运输与城市服务",
+          "body": "集装箱、飞机、供水污水处理：把产品、安全用水送到人身边。",
+          "tag": "马士基、波音、威立雅"
+        }
+      ],
+      "note": "机械化和标准化降低成本；必须一并考虑工人、安全、污染和维护。",
+      "type": "story",
+      "poster": "history/civilization/visuals-v38/foundation.jpg",
+      "animation": "",
+      "accent": "#8e623d"
+    },
+    {
+      "id": "light",
+      "title": "一束光的三种力量",
+      "subtitle": "从可控制的光源，分化到通信、精密制造和芯片光刻。",
+      "legacy": [
+        "history/civilization/v2-light.svg"
+      ],
+      "source": "README.md",
+      "panels": [
+        {
+          "pic": "laser",
+          "title": "产生可控的光",
+          "body": "受激辐射产生有规律的光；光学系统控制光束。",
+          "tag": "休斯研究实验室"
+        },
+        {
+          "pic": "fiber",
+          "title": "传输信息",
+          "body": "光纤引导光信号；接收设备还原信息。",
+          "tag": "康宁"
+        },
+        {
+          "pic": "history:trumpf-scene.jpg",
+          "title": "加工与测量",
+          "body": "聚焦激光切割、焊接或加工材料；EUV则服务芯片光刻。",
+          "tag": "通快、阿斯麦"
+        }
+      ],
+      "note": "光纤通信强调信号传输；激光加工强调能量密度，EUV光刻强调高精度图案。",
+      "type": "branch3",
+      "poster": "history/civilization/visuals-v38/light.jpg",
+      "animation": "",
+      "accent": "#405c8c"
+    },
+    {
+      "id": "compute",
+      "title": "从晶体管到人人可用的电脑",
+      "subtitle": "从基本电子开关到集成和分工，再到好用的软件与终端。",
+      "legacy": [
+        "history/civilization/v2-compute.svg"
+      ],
+      "source": "README.md",
+      "panels": [
+        {
+          "pic": "transistor",
+          "title": "把电信号变得可控",
+          "body": "晶体管可放大或开关；集成电路把多个元件制成整体。",
+          "tag": "贝尔实验室、TI、仙童"
+        },
+        {
+          "pic": "wafer",
+          "title": "设计与制造分工",
+          "body": "处理器、架构、晶圆制造、存储器成为专业环节。",
+          "tag": "英特尔、Arm、台积电、三星"
+        },
+        {
+          "pic": "history:03-apple-scene.jpg",
+          "title": "电脑变成产品",
+          "body": "硬件平台、操作系统与用户界面把算力变成生产力。",
+          "tag": "IBM、苹果、微软"
+        }
+      ],
+      "note": "器件、架构、制造、软件互相影响：不是一家企业单独发明整台电脑。",
+      "type": "story",
+      "poster": "history/civilization/visuals-v38/compute.jpg",
+      "animation": "",
+      "accent": "#35668a"
+    },
+    {
+      "id": "network",
+      "title": "信息、商品与资金为什么能跨越距离",
+      "subtitle": "通信交换、分组网络、数字服务与金融规则，把不同地方的人连接起来。",
+      "legacy": [
+        "history/civilization/v2-network.svg"
+      ],
+      "source": "README.md",
+      "panels": [
+        {
+          "pic": "telephone",
+          "title": "通信前史",
+          "body": "人工接线、电话网络与交换，解决远距离对话。",
+          "tag": "早期电话体系（前史）"
+        },
+        {
+          "pic": "router",
+          "title": "网络连接",
+          "body": "路由器、交换机、移动基站把数据送到设备。",
+          "tag": "思科、华为"
+        },
+        {
+          "pic": "cloud",
+          "title": "平台与算力",
+          "body": "搜索、云计算和即时通信变成按需提供的数字服务。",
+          "tag": "谷歌、亚马逊AWS、腾讯"
+        },
+        {
+          "pic": "commerce",
+          "title": "交易与结算",
+          "body": "订单在线；支付网络、银行、物流等共同完成交易。",
+          "tag": "Visa、摩根大通"
+        }
+      ],
+      "note": "产品分工关系示意，不代表图中企业存在特定已证实合同。数据安全、费用、信用风险仍要验证。",
+      "type": "story",
+      "poster": "history/civilization/visuals-v38/network.jpg",
+      "animation": "",
+      "accent": "#226c79"
+    },
+    {
+      "id": "ai-engineering",
+      "title": "算力推动智能；回收推动航天",
+      "subtitle": "两个不同的前沿方向：广泛可复用的计算能力与可重复使用的工程系统。",
+      "legacy": [
+        "history/civilization/v2-ai.svg"
+      ],
+      "source": "README.md",
+      "panels": [
+        {
+          "pic": "cloud",
+          "title": "并行计算",
+          "body": "GPU让大量计算同时进行；软件生态支持开发。",
+          "tag": "英伟达"
+        },
+        {
+          "pic": "ai",
+          "title": "人工智能应用",
+          "body": "模型通过训练学习，用推理生成回答；必须验证质量。",
+          "tag": "OpenAI"
+        },
+        {
+          "pic": "history:43-spacex-context.jpg",
+          "title": "航天工程（另一路）",
+          "body": "火箭回收维修后可尝试复用，考察可靠性和单次成本。",
+          "tag": "SpaceX"
+        }
+      ],
+      "note": "前两栏是能力依赖示例，航天回收是独立工程方向；并非英伟达→OpenAI→SpaceX的产业链。",
+      "type": "ai-parallel",
+      "poster": "history/civilization/visuals-v38/ai-engineering.jpg",
+      "animation": "",
+      "accent": "#426596"
+    },
+    {
+      "id": "health",
+      "title": "科学发现怎样变成患者可用的技术",
+      "subtitle": "从研究、临床证据、规模化制造到实际医疗使用。",
+      "legacy": [
+        "history/civilization/v2-health.svg"
+      ],
+      "source": "README.md",
+      "panels": [
+        {
+          "pic": "bacteria",
+          "title": "发现与测量",
+          "body": "新药靶点、微生物、测序和仪器提供发现基础。",
+          "tag": "辉瑞、因美纳、赛默飞"
+        },
+        {
+          "pic": "vaccine",
+          "title": "验证与生产",
+          "body": "疫苗、生物药与药物需经证据验证，并保持稳定生产。",
+          "tag": "默沙东、罗氏、诺华、礼来、BioNTech"
+        },
+        {
+          "pic": "genome",
+          "title": "患者获得治疗",
+          "body": "基因编辑、精准治疗与医疗器械按适应证使用并监测。",
+          "tag": "CRISPR Therapeutics、美敦力"
+        }
+      ],
+      "note": "不同疾病与技术适用的研究、试验和监管路径不同；制造成功不保证临床获益。",
+      "type": "story",
+      "poster": "history/civilization/visuals-v38/health.jpg",
+      "animation": "history/civilization/visuals-v38/health.gif",
+      "accent": "#36765e"
+    },
+    {
+      "id": "computer-101",
+      "title": "电脑如何把输入变成结果",
+      "subtitle": "以编写一份文档为例：输入数据和指令，CPU执行，并和内存交换信息，再输出结果。",
+      "legacy": [
+        "history/civilization/lesson-computer.svg"
+      ],
+      "source": "history/civilization/lesson-computer.md",
+      "panels": [
+        {
+          "pic": "commerce",
+          "title": "输入",
+          "body": "键盘、鼠标或触屏把指令与数据交给程序。",
+          "tag": "用户操作"
+        },
+        {
+          "pic": "transistor",
+          "title": "处理：CPU ↔ 内存",
+          "body": "CPU执行指令，读取和写入内存。",
+          "tag": "运算与暂存"
+        },
+        {
+          "pic": "history:10-microsoft-scene.jpg",
+          "title": "输出",
+          "body": "软件和显示设备共同呈现结果；储存设备可保存文件。",
+          "tag": "屏幕、文件"
+        }
+      ],
+      "note": "CPU与内存反复交换数据；图中三步是一个简化的程序执行循环。",
+      "type": "story",
+      "poster": "history/civilization/visuals-v38/computer-101.jpg",
+      "animation": "history/civilization/visuals-v38/computer-101.gif",
+      "accent": "#315f86"
+    },
+    {
+      "id": "internet-101",
+      "title": "一张照片怎样穿过互联网",
+      "subtitle": "把大信息拆成数据分组，让路由器分段转发，接收端按协议恢复。",
+      "legacy": [
+        "history/civilization/lesson-internet.svg"
+      ],
+      "source": "history/civilization/lesson-internet.md",
+      "panels": [
+        {
+          "pic": "commerce",
+          "title": "发送端",
+          "body": "照片被拆为数据分组。",
+          "tag": "发送侧"
+        },
+        {
+          "pic": "router",
+          "title": "中间网络",
+          "body": "路由器依据转发表选择下一跳。",
+          "tag": "多条相连的链路"
+        },
+        {
+          "pic": "ai",
+          "title": "接收端",
+          "body": "使用可靠传输协议时可按序恢复字节流。",
+          "tag": "接收侧"
+        }
+      ],
+      "note": "不同协议行为不同；两条路只是课堂示意，真实分组未必走不同路径，也不总会按原顺序到达。",
+      "type": "packet",
+      "poster": "history/civilization/visuals-v38/internet-101.jpg",
+      "animation": "history/civilization/visuals-v38/internet-101.gif",
+      "accent": "#136f8b"
+    },
+    {
+      "id": "laser-101",
+      "title": "同一类光，解决两种不同的问题",
+      "subtitle": "激光可以提供可控制的光源；通信利用信号，制造利用聚焦的能量。",
+      "legacy": [
+        "history/civilization/lesson-laser.svg"
+      ],
+      "source": "history/civilization/lesson-laser.md",
+      "panels": [
+        {
+          "pic": "laser",
+          "title": "激光光源",
+          "body": "光学系统形成并控制光束。",
+          "tag": "光源"
+        },
+        {
+          "pic": "fiber",
+          "title": "通信：调制→光纤→探测",
+          "body": "信息编码在光信号中，接收端转换为电信号。",
+          "tag": "低损耗传输"
+        },
+        {
+          "pic": "history:trumpf-scene.jpg",
+          "title": "加工：聚焦→吸收→材料变化",
+          "body": "把高功率光束聚焦，材料吸收能量，引起切割或焊接。",
+          "tag": "局部加工"
+        }
+      ],
+      "note": "不同用途使用不同光源、波长、功率与光学设备；图中两条路线不代表同一台设备同时工作。",
+      "type": "laser",
+      "poster": "history/civilization/visuals-v38/laser-101.jpg",
+      "animation": "history/civilization/visuals-v38/laser-101.gif",
+      "accent": "#9a4b30"
+    },
+    {
+      "id": "chip-101",
+      "title": "一片硅怎样变成可工作的芯片",
+      "subtitle": "芯片不是一次印出来：设计、图案转移、材料加工与测试是反复配合的过程。",
+      "legacy": [
+        "history/civilization/lesson-chip.svg"
+      ],
+      "source": "history/civilization/lesson-chip.md",
+      "panels": [
+        {
+          "pic": "history:102-arm-scene.jpg",
+          "title": "设计电路",
+          "body": "描述逻辑、布局布线，经过验证。",
+          "tag": "设计规则"
+        },
+        {
+          "pic": "wafer",
+          "title": "光刻图案",
+          "body": "在涂胶晶圆上曝光显影，形成待加工图案。",
+          "tag": "光刻设备、材料"
+        },
+        {
+          "pic": "history:93-tsmc-scene.jpg",
+          "title": "刻蚀/沉积并重复",
+          "body": "按工艺形成多层所需结构；过程还含其他关键步骤。",
+          "tag": "晶圆制造"
+        },
+        {
+          "pic": "transistor",
+          "title": "测试、切割与封装",
+          "body": "筛出合格裸片，封装并电测后进入系统。",
+          "tag": "良率与可靠性"
+        }
+      ],
+      "note": "不同芯片工艺步骤和顺序有差异；省略离子注入、清洗、互连等复杂加工。",
+      "type": "story",
+      "poster": "history/civilization/visuals-v38/chip-101.jpg",
+      "animation": "history/civilization/visuals-v38/chip-101.gif",
+      "accent": "#42678d"
+    },
+    {
+      "id": "ai-101",
+      "title": "AI怎么学会回答，为什么还要验收？",
+      "subtitle": "训练形成模型参数；部署后用已有参数推理，回答需要独立验证。",
+      "legacy": [
+        "history/civilization/lesson-ai.svg"
+      ],
+      "source": "history/civilization/lesson-ai.md",
+      "panels": [
+        {
+          "pic": "cloud",
+          "title": "训练",
+          "body": "用数据、算力和优化算法调整参数。",
+          "tag": "离线训练"
+        },
+        {
+          "pic": "ai",
+          "title": "推理",
+          "body": "输入提示，按模型计算产生输出。",
+          "tag": "使用模型"
+        },
+        {
+          "pic": "history:52-openai-scene.jpg",
+          "title": "验证与使用",
+          "body": "查证答案、执行测试，必要时调用工具或请人复核。",
+          "tag": "人类验收"
+        }
+      ],
+      "note": "不是每次对话都立即训练模型；反馈可用于后续评估、数据收集和改进。",
+      "type": "story",
+      "poster": "history/civilization/visuals-v38/ai-101.jpg",
+      "animation": "history/civilization/visuals-v38/ai-101.gif",
+      "accent": "#4f6296"
+    },
+    {
+      "id": "digital-evolution",
+      "title": "从晶体管到人工智能",
+      "subtitle": "四个能力层级接力：器件 → 芯片 → 电脑与网络 → 智能应用。",
+      "legacy": [
+        "history/civilization/deep/tech-digital.svg",
+        "history/civilization/deep/atlas-digital.svg"
+      ],
+      "source": "history/civilization/deep/technology.md",
+      "panels": [
+        {
+          "pic": "history:57-bell-system-scene.jpg",
+          "title": "1947｜电子开关",
+          "body": "晶体管控制电信号，体积和能耗下降成为可能。",
+          "tag": "贝尔实验室"
+        },
+        {
+          "pic": "history:95-texas-instruments-scene.jpg",
+          "title": "1958—1959｜集成电路",
+          "body": "把多个元件集成，随后制造工艺逐渐规模化。",
+          "tag": "TI、仙童"
+        },
+        {
+          "pic": "history:03-apple-scene.jpg",
+          "title": "个人电脑与互联网",
+          "body": "处理器、操作系统、网络设施让计算连接更多人。",
+          "tag": "IBM、Intel、苹果、微软、网络企业"
+        },
+        {
+          "pic": "ai",
+          "title": "21世纪｜AI系统",
+          "body": "硬件、云、数据、算法和应用共同创造新工具。",
+          "tag": "英伟达、AWS、OpenAI等"
+        }
+      ],
+      "note": "时间为代表性节点，不表示其他发明缺失；基础研究、标准、公共投入和供应链同样关键。",
+      "type": "story",
+      "poster": "history/civilization/visuals-v38/digital-evolution.jpg",
+      "animation": "",
+      "accent": "#385b86"
+    },
+    {
+      "id": "bio-evolution",
+      "title": "抗生素、疫苗、精准治疗、基因编辑",
+      "subtitle": "生命科学是多条并行路线，分别解决感染、预防、诊疗与基因功能等问题。",
+      "legacy": [
+        "history/civilization/deep/tech-bio.svg",
+        "history/civilization/deep/atlas-life.svg"
+      ],
+      "source": "history/civilization/deep/technology.md",
+      "panels": [
+        {
+          "pic": "bacteria",
+          "title": "感染治疗",
+          "body": "抗生素作用于细菌；青霉素促进现代抗感染治疗。",
+          "tag": "辉瑞等"
+        },
+        {
+          "pic": "vaccine",
+          "title": "免疫预防",
+          "body": "疫苗训练免疫系统识别目标；不同平台机制不同。",
+          "tag": "默沙东、BioNTech"
+        },
+        {
+          "pic": "genome",
+          "title": "检测与靶向",
+          "body": "测序、诊断与特定靶点药物帮助识别和治疗患者。",
+          "tag": "因美纳、罗氏、诺华等"
+        },
+        {
+          "pic": "history:crispr-scene.jpg",
+          "title": "基因与细胞疗法",
+          "body": "针对特定疾病处理细胞或遗传信息，经临床验证后使用。",
+          "tag": "CRISPR Therapeutics等"
+        }
+      ],
+      "note": "疫苗早于青霉素出现；四条路线不是时间上的单线替代。每个技术均有适应证、安全性和可及性约束。",
+      "type": "branches",
+      "poster": "history/civilization/visuals-v38/bio-evolution.jpg",
+      "animation": "",
+      "accent": "#31735e"
+    },
+    {
+      "id": "material-evolution",
+      "title": "工业化如何把能力变成日常服务",
+      "subtitle": "机械动力、能源网络、规模制造、运输系统并行演化。",
+      "legacy": [
+        "history/civilization/deep/tech-material.svg"
+      ],
+      "source": "history/civilization/deep/technology.md",
+      "panels": [
+        {
+          "pic": "steam",
+          "title": "机械化",
+          "body": "动力带动工厂，生产部分摆脱人力限制。",
+          "tag": "瓦特、阿克莱特"
+        },
+        {
+          "pic": "power",
+          "title": "电气化",
+          "body": "发电、输配电和电器系统为工业与家庭供能。",
+          "tag": "GE、西屋、西门子"
+        },
+        {
+          "pic": "factory",
+          "title": "规模制造",
+          "body": "材料、设备、装配与工艺管理协同扩大产量。",
+          "tag": "美国钢铁、福特、巴斯夫"
+        },
+        {
+          "pic": "history:84-maersk-scene.jpg",
+          "title": "网络化交付",
+          "body": "运输、集装箱、航空、公共服务形成持续交付系统。",
+          "tag": "马士基、波音、威立雅"
+        }
+      ],
+      "note": "不是绝对时间顺序。生产效率需要可持续能源、劳动权益和安全制度支持。",
+      "type": "story",
+      "poster": "history/civilization/visuals-v38/material-evolution.jpg",
+      "animation": "",
+      "accent": "#92613e"
+    },
+    {
+      "id": "ai-chain",
+      "title": "一条AI回答背后的产业接力",
+      "subtitle": "从设计与设备、晶圆制造到算力和应用，不同企业负责不同能力。",
+      "legacy": [
+        "history/civilization/deep/chain-ai.svg",
+        "history/civilization/deep/atlas-ai-ecosystem.svg",
+        "history/civilization/deep/journey-ai-gates.svg"
+      ],
+      "source": "history/civilization/deep/industry.md",
+      "panels": [
+        {
+          "pic": "laser",
+          "title": "设计、设备与材料",
+          "body": "IP、EDA、光刻、材料等决定能否制造复杂芯片。",
+          "tag": "Arm、ASML等"
+        },
+        {
+          "pic": "wafer",
+          "title": "晶圆与存储制造",
+          "body": "晶圆代工、封装、内存和测试组成硬件基础。",
+          "tag": "台积电、三星等"
+        },
+        {
+          "pic": "cloud",
+          "title": "计算与网络",
+          "body": "GPU、服务器、云设施与高速网络提供运算。",
+          "tag": "英伟达、AWS、思科等"
+        },
+        {
+          "pic": "ai",
+          "title": "模型、应用与验收",
+          "body": "训练和推理提供服务，用测试与人工检查结果。",
+          "tag": "OpenAI及其他开发者"
+        }
+      ],
+      "note": "仅示例能力依赖，非供应商合同或唯一链路；电力、冷却、人才与软件同样构成瓶颈。",
+      "type": "story",
+      "poster": "history/civilization/visuals-v38/ai-chain.jpg",
+      "animation": "history/civilization/visuals-v38/ai-chain.gif",
+      "accent": "#406789"
+    },
+    {
+      "id": "medicine-chain",
+      "title": "一种创新药如何真正到达患者",
+      "subtitle": "科研不是产品：发现、研究验证、制造交付、临床监测都可能成为关卡。",
+      "legacy": [
+        "history/civilization/deep/chain-medicine.svg",
+        "history/civilization/deep/atlas-medical-ecosystem.svg",
+        "history/civilization/deep/journey-life-gates.svg"
+      ],
+      "source": "history/civilization/deep/industry.md",
+      "panels": [
+        {
+          "pic": "bacteria",
+          "title": "发现与研究工具",
+          "body": "实验、测量、靶点或候选药物。",
+          "tag": "赛默飞等"
+        },
+        {
+          "pic": "genome",
+          "title": "分层与临床验证",
+          "body": "诊断、试验研究、适应证和效益风险。",
+          "tag": "罗氏、诺华等"
+        },
+        {
+          "pic": "vaccine",
+          "title": "稳定生产",
+          "body": "工艺放大、质量控制和冷链要求。",
+          "tag": "辉瑞、BioNTech等"
+        },
+        {
+          "pic": "history:medtronic-scene.jpg",
+          "title": "临床使用与监测",
+          "body": "医疗体系、医生、患者与监管共同参与。",
+          "tag": "服务者及器械企业"
+        }
+      ],
+      "note": "每个关卡都有失败可能；并非所有药物都依赖基因检测或冷链。图中公司是能力示例。",
+      "type": "story",
+      "poster": "history/civilization/visuals-v38/medicine-chain.jpg",
+      "animation": "history/civilization/visuals-v38/medicine-chain.gif",
+      "accent": "#427962"
+    },
+    {
+      "id": "real-chain",
+      "title": "一顿早餐背后的实体产业",
+      "subtitle": "从农业、食品加工到运输、冷链与门店，任何系统失效都可能影响交付。",
+      "legacy": [
+        "history/civilization/deep/chain-real.svg",
+        "history/civilization/deep/atlas-physical-ecosystem.svg"
+      ],
+      "source": "history/civilization/deep/industry.md",
+      "panels": [
+        {
+          "pic": "history:82-john-deere-archive.jpg",
+          "title": "农田与投入品",
+          "body": "农机、肥料、用水和能源支持农产品生产。",
+          "tag": "约翰迪尔、巴斯夫等"
+        },
+        {
+          "pic": "factory",
+          "title": "加工与温控",
+          "body": "加工设备、卫生、制冷或保鲜保持产品质量。",
+          "tag": "开利及制造商"
+        },
+        {
+          "pic": "history:84-maersk-scene.jpg",
+          "title": "物流与供水",
+          "body": "仓储、车辆、道路、港口和公共服务。",
+          "tag": "马士基、威立雅等"
+        },
+        {
+          "pic": "commerce",
+          "title": "消费者",
+          "body": "门店、配送和支付完成交易，也要保证食品安全。",
+          "tag": "商户、支付与物流"
+        }
+      ],
+      "note": "教学示例不等于具体早餐品牌的供应商清单。当地农产品未必需要海运。",
+      "type": "story",
+      "poster": "history/civilization/visuals-v38/real-chain.jpg",
+      "animation": "",
+      "accent": "#90613c"
+    },
+    {
+      "id": "decisions",
+      "title": "一次有价值的商业决策怎样形成？",
+      "subtitle": "用瓦特与博尔顿的合作作为示例：技术问题不能只靠想法解决。",
+      "legacy": [
+        "history/civilization/deep/decision-framework.svg",
+        "history/civilization/deep/preview-decisions.svg"
+      ],
+      "source": "history/civilization/deep/decisions.md",
+      "panels": [
+        {
+          "pic": "history:60-boulton-watt-scene.jpg",
+          "title": "发现难题",
+          "body": "蒸汽机耗煤与制造难题；想法需要资金和制造能力。",
+          "tag": "背景与选择"
+        },
+        {
+          "pic": "steam",
+          "title": "验证方案",
+          "body": "改进、测试、制造精度与维修能力，逐步解决问题。",
+          "tag": "试验与迭代"
+        },
+        {
+          "pic": "factory",
+          "title": "形成产品",
+          "body": "组织生产、安装、销售与合同，才有规模。",
+          "tag": "商业化"
+        },
+        {
+          "pic": "power",
+          "title": "核查影响和代价",
+          "body": "性能、成本与使用效果；同时考察污染、风险和劳动。",
+          "tag": "证据与反例"
+        }
+      ],
+      "note": "示例是编辑归纳，不等于历史人物使用了现代SMART术语；成功不可照搬，需用具体目标和证据检验。",
+      "type": "story",
+      "poster": "history/civilization/visuals-v38/decisions.jpg",
+      "animation": "",
+      "accent": "#946239"
+    },
+    {
+      "id": "impact",
+      "title": "商业文明如何改变普通人的一天？",
+      "subtitle": "从居住、出行、工作与交流，到健康，用生活场景观察真实影响。",
+      "legacy": [
+        "history/civilization/deep/impact-map.svg",
+        "history/civilization/deep/preview-impact.svg"
+      ],
+      "source": "history/civilization/deep/impact.md",
+      "panels": [
+        {
+          "pic": "renewables",
+          "title": "居住与能源",
+          "body": "电网、供水、暖通带来稳定居住条件。",
+          "tag": "可及性、能耗"
+        },
+        {
+          "pic": "factory",
+          "title": "出行与物资",
+          "body": "机器、材料与运输扩大有形商品供应。",
+          "tag": "安全、环境代价"
+        },
+        {
+          "pic": "commerce",
+          "title": "沟通与工作",
+          "body": "电脑、互联网、支付、AI改变获取信息与服务的方式。",
+          "tag": "隐私、数字鸿沟"
+        },
+        {
+          "pic": "genome",
+          "title": "照护与健康",
+          "body": "药品、疫苗、诊断和器械支持健康管理。",
+          "tag": "证据、安全、负担"
+        }
+      ],
+      "note": "本图为生活机制示意，不将寿命、GDP或其他社会指标提升归因给单一公司。真实数据另阅原图与出处。",
+      "type": "branches",
+      "poster": "history/civilization/visuals-v38/impact.jpg",
+      "animation": "",
+      "accent": "#47715d"
+    },
+    {
+      "id": "origins",
+      "title": "商业文明的三条历史脉络",
+      "subtitle": "信用与规则、财富伦理、资本与生产：不同地域与制度互相影响。",
+      "legacy": [
+        "history/civilization/origins-map.svg"
+      ],
+      "source": "BUSINESS-CIVILIZATION.md",
+      "panels": [
+        {
+          "pic": "origins:mesopotamia-scene.jpg",
+          "title": "泥板与契约",
+          "body": "远距离贸易记录承诺。",
+          "tag": "约公元前2000年"
+        },
+        {
+          "pic": "origins:accounting-scene.jpg",
+          "title": "复式记账",
+          "body": "记录资本、库存和收益。",
+          "tag": "1494年"
+        },
+        {
+          "pic": "origins:public-market-archive.jpg",
+          "title": "披露与监管",
+          "body": "市场信息可核查。",
+          "tag": "1908照片；1933—34年制度"
+        },
+        {
+          "pic": "origins:christian-scene.jpg",
+          "title": "公正与慈善",
+          "body": "问收益如何取得。",
+          "tag": "13世纪"
+        },
+        {
+          "pic": "origins:reformation-scene.jpg",
+          "title": "职业与责任",
+          "body": "职业伦理的多种解释。",
+          "tag": "1517年后"
+        },
+        {
+          "pic": "origins:franklin-scene.jpg",
+          "title": "勤勉与信用",
+          "body": "日常经营伦理走向大众。",
+          "tag": "1733—1758年"
+        },
+        {
+          "pic": "origins:voc-scene.jpg",
+          "title": "长期股权",
+          "body": "共同承担长期经营风险。",
+          "tag": "1602年"
+        },
+        {
+          "pic": "history:60-boulton-watt-scene.jpg",
+          "title": "工业体系",
+          "body": "科学、工程和资金协调。",
+          "tag": "1775年后"
+        },
+        {
+          "pic": "origins:venture-scene.jpg",
+          "title": "风险资本",
+          "body": "为不确定创新提供权益资金。",
+          "tag": "1946年后"
+        }
+      ],
+      "note": "三条路线重叠；不是由宗教改革单线导致资本主义，殖民、泡沫、劳动和制度反例见序章。",
+      "type": "lanes",
+      "poster": "history/civilization/visuals-v38/origins.jpg",
+      "animation": "",
+      "accent": "#715d43"
+    },
+    {
+      "id": "tech-overview",
+      "title": "技术进化的三条接力线",
+      "subtitle": "三条技术路线并行且交叉：工业能源、数字计算、生命科学。",
+      "legacy": [
+        "history/civilization/deep/preview-technology.svg"
+      ],
+      "source": "history/civilization/deep/technology.md",
+      "panels": [
+        {
+          "pic": "steam",
+          "title": "蒸汽动力",
+          "body": "机械做功",
+          "tag": "工业与能源"
+        },
+        {
+          "pic": "power",
+          "title": "电气化",
+          "body": "高效分配能量",
+          "tag": "工业与能源"
+        },
+        {
+          "pic": "renewables",
+          "title": "电池与新能源",
+          "body": "系统调节",
+          "tag": "工业与能源"
+        },
+        {
+          "pic": "transistor",
+          "title": "晶体管",
+          "body": "开关与放大",
+          "tag": "数字计算"
+        },
+        {
+          "pic": "wafer",
+          "title": "集成电路",
+          "body": "器件规模化",
+          "tag": "数字计算"
+        },
+        {
+          "pic": "ai",
+          "title": "网络与AI",
+          "body": "计算、信息、应用",
+          "tag": "数字计算"
+        },
+        {
+          "pic": "bacteria",
+          "title": "抗感染",
+          "body": "治疗感染",
+          "tag": "生命健康"
+        },
+        {
+          "pic": "vaccine",
+          "title": "预防与治疗",
+          "body": "多条并行路径",
+          "tag": "生命健康"
+        },
+        {
+          "pic": "genome",
+          "title": "测序、细胞与基因",
+          "body": "针对特定问题",
+          "tag": "生命健康"
+        }
+      ],
+      "note": "生命周期与具体时代不同，不代表疫苗晚于抗生素出现。图中路线展示能力和主题，不是唯一因果、绝对年代。",
+      "type": "lanes",
+      "poster": "history/civilization/visuals-v38/tech-overview.jpg",
+      "animation": "",
+      "accent": "#39717a"
+    },
+    {
+      "id": "industry-overview",
+      "title": "三条产业链，一种共同规律",
+      "subtitle": "每种产品都依赖上游能力、工程与验证，以及最终交付。",
+      "legacy": [
+        "history/civilization/deep/preview-industry.svg"
+      ],
+      "source": "history/civilization/deep/industry.md",
+      "panels": [
+        {
+          "pic": "laser",
+          "title": "设计与设备",
+          "body": "精确制造能力",
+          "tag": "芯片与AI"
+        },
+        {
+          "pic": "wafer",
+          "title": "晶圆与硬件",
+          "body": "计算基础",
+          "tag": "芯片与AI"
+        },
+        {
+          "pic": "ai",
+          "title": "模型与应用",
+          "body": "真实使用验证",
+          "tag": "芯片与AI"
+        },
+        {
+          "pic": "bacteria",
+          "title": "药物发现",
+          "body": "候选与研究",
+          "tag": "医疗"
+        },
+        {
+          "pic": "vaccine",
+          "title": "临床证据与生产",
+          "body": "有效且稳定",
+          "tag": "医疗"
+        },
+        {
+          "pic": "genome",
+          "title": "患者服务",
+          "body": "诊疗与监测",
+          "tag": "医疗"
+        },
+        {
+          "pic": "history:82-john-deere-archive.jpg",
+          "title": "农业与材料",
+          "body": "原料和设备",
+          "tag": "早餐与实体"
+        },
+        {
+          "pic": "factory",
+          "title": "加工与冷链",
+          "body": "稳定质量",
+          "tag": "早餐与实体"
+        },
+        {
+          "pic": "commerce",
+          "title": "物流与交易",
+          "body": "来到消费者身边",
+          "tag": "早餐与实体"
+        }
+      ],
+      "note": "每条链可能有不同瓶颈；能力关系不等于已查证的商业合同。",
+      "type": "lanes",
+      "poster": "history/civilization/visuals-v38/industry-overview.jpg",
+      "animation": "",
+      "accent": "#4a756b"
+    }
+  ]
+}

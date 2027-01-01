@@ -521,3 +521,23 @@ for r in origins["stages"]:
         assert (root/a["image"]).is_file() and a["license"] and a["credit"] and a["source"].startswith("https://")
         assert f"]({a['image']})" in chapter and a["source"] in (root/"credits.md").read_text()
 print("PASS: 12 historical origin stories with scenes, archival provenance, source links and opposing evidence")
+
+
+visuals=json.loads((root/"history/civilization/visual-upgrades.json").read_text())
+vrows=visuals["diagrams"]
+assert len(vrows)==24 and len({r["id"] for r in vrows})==24
+assert len({old for r in vrows for old in r["legacy"]})==33
+assert sum(bool(r["animation"]) for r in vrows)==9
+assert len(set(visuals["sceneNames"]))==17
+for name in visuals["sceneNames"]:
+    assert (root/(visuals["sceneDir"]+name+".jpg")).read_bytes().startswith(b"\xff\xd8")
+atlas=(root/"VISUAL-ATLAS.md").read_text()
+for r in vrows:
+    assert (root/r["poster"]).read_bytes().startswith(b"\xff\xd8") and r["poster"] in atlas
+    assert (root/r["source"]).is_file()
+    for old in r["legacy"]:assert (root/old).is_file()
+    if r["animation"]:
+        frames=(root/r["animation"]).read_bytes()
+        assert frames.startswith(b"GIF8") and frames.count(b"\x21\xf9\x04")>=18
+assert "VISUAL-ATLAS.md" in (root/"README.md").read_text()
+print("PASS: V3.8 24 rich diagrams, 33 original aliases, 9 animated GIFs, 17 source scenes")
