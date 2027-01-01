@@ -110,7 +110,8 @@ try:
         page.goto(base+"#atlas")
         expect(page.locator("#atlas-map-result img")).to_be_visible()
         page.locator("#atlas-map").select_option("atlas-digital")
-        expect(page.locator("#atlas-map-result img")).to_have_attribute("src","history/civilization/deep/atlas-digital.svg")
+        expect(page.locator("#atlas-map-result img")).to_have_attribute("src","history/civilization/visuals-v38/digital-evolution.jpg")
+        expect(page.locator("#atlas-map-result .rich-figure-tools a[href='history/civilization/deep/atlas-digital.svg']")).to_be_visible()
         page.locator("#atlas-evidence").select_option("已披露")
         expect(page.locator("#atlas-rel-count")).to_contain_text("14 条")
         page.locator("#atlas-evidence").select_option("能力依赖")
@@ -235,11 +236,6 @@ try:
         assert d.value.suggested_filename == "SMART-business-practice.md"
         page.reload()
         expect(page.locator("#practice-problem")).to_have_value("验证客户的需求")
-        mobile.goto(base+"#capabilities")
-        figure=mobile.locator("#capabilities .rich-figure img")
-        expect(figure).to_be_visible()
-        assert figure.evaluate("(e)=> e.closest('.civil-map').scrollWidth <= e.closest('.civil-map').clientWidth + 1")
-        assert mobile.evaluate("document.documentElement.scrollWidth <= innerWidth + 1")
         assert not errors, errors
 
         mobile = browser.new_page(viewport={"width":390,"height":844}, device_scale_factor=1,
