@@ -2,7 +2,7 @@
 
 **写作初心：让每个人发挥所长，让更多人的生活变得更好。** 商业的分工、交换和创新可能创造共同价值，也必须检验污染、健康安全、劳动与公平竞争等代价。不是市值榜，而是人类如何拥有更好的生活。
 
-[交互式网页](https://zgpeace.github.io/business-empires/) · [完整序章：五千年商业文明](BUSINESS-CIVILIZATION.md) · [写作序言与反例](PREFACE.md) · [货币演化](BUSINESS-CIVILIZATION.md#money-evolution)
+[交互式网页](https://zgpeace.github.io/business-empires/) · [完整序章：五千年商业文明](BUSINESS-CIVILIZATION.md) · [写作序言与反例](PREFACE.md) · [货币演化](BUSINESS-CIVILIZATION.md#money-evolution) · [全书图解与统一视觉规范](VISUAL-STYLE.md)
 
 ![商业文明的历史脉络](history/civilization/visuals-v38/origins.jpg)
 

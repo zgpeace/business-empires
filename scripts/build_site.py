@@ -10,6 +10,7 @@ import argparse, csv, hashlib, html, json, os, re, shutil, subprocess
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from urllib.parse import urlsplit, unquote
+from apple_diagrams import eligible as styled_diagram, normalize_svg, VERSION as VISUAL_SYSTEM
 
 ROOT = Path(__file__).resolve().parents[1]
 REPO = "https://github.com/zgpeace/business-empires/blob/main/"
@@ -241,18 +242,18 @@ def render_mermaid(text,rel,out):
                 else:attrs.append("style=dashed")
             if label or dashed:attrs.append("label="+q(label or dashed))
             edges.append(q(a)+" -> "+q(b)+" ["+",".join(attrs)+"];")
-        dot=['digraph G {','graph [rankdir='+direction+', bgcolor="transparent", pad="0.15", nodesep="0.4", ranksep="0.55"];',
-            'node [shape=box, style="rounded,filled", fillcolor="#edf5ef", color="#83a79a", fontcolor="#162c38", fontname="Noto Sans CJK SC", fontsize=12, margin="0.18,0.12"];',
-            'edge [color="#176d5e", fontcolor="#345b53", fontname="Noto Sans CJK SC", fontsize=10, arrowsize=0.8];']
+        dot=['digraph G {','graph [rankdir='+direction+', bgcolor="#f5f5f7", pad="0.22", nodesep="0.4", ranksep="0.55"];',
+            'node [shape=box, style="rounded,filled", fillcolor="#ffffff", color="#d2d2d7", fontcolor="#1d1d1f", fontname="Noto Sans CJK SC", fontsize=12, margin="0.18,0.12"];',
+            'edge [color="#0066cc", fontcolor="#515154", fontname="Noto Sans CJK SC", fontsize=10, arrowsize=0.8];']
         for ident,(label,decision) in nodes.items():
-            dot.append(q(ident)+' [label='+q(label)+(', shape=diamond, fillcolor="#fff1db"' if decision else '')+'];')
+            dot.append(q(ident)+' [label='+q(label)+(', shape=diamond, fillcolor="#eaf3ff", color="#0066cc"' if decision else '')+'];')
         dot.extend(edges);dot.append('}')
         # Hash the source, so generated graphs are deterministic and concurrent builds safe.
         path="assets/diagrams/"+hashlib.sha256(code.encode()).hexdigest()[:20]+".svg"
         dest=out/path
         dest.parent.mkdir(parents=True,exist_ok=True)
         svg=subprocess.run(["dot","-Tsvg"],input="\n".join(dot),text=True,capture_output=True,check=True).stdout
-        dest.write_text(svg,encoding="utf-8")
+        dest.write_text(normalize_svg(svg,path),encoding="utf-8")
         base="../"*len(Path(rel).parent.parts)
         return '\n<figure class="rendered-flowchart"><img src="'+base+path+'" alt="原文流程图；详细关系请查看下方源码"><figcaption>原文流程图 · 点击图片放大</figcaption><details><summary>查看原始 Mermaid 源码</summary><pre>'+html.escape(code)+'</pre></details></figure>\n'
     return re.sub(r'^```mermaid\s*\n(.*?)\n```\s*$',render,text,flags=re.M|re.S)
@@ -276,7 +277,7 @@ def article(p,out,mdset,assetset):
     quick=""
     if re.fullmatch(r"\d{2,}-[\w-]+",slug) and p.parent.name in {"cases","products","culture","compensation"}:
         quick='<div class="quicklinks">'+''.join(f'<a{" aria-current=\"page\"" if p.parent.name==folder else ""} href="{base}{folder}/{slug}.html">{label}</a>' for folder,label in (("cases","企业故事"),("products","产品成长史"),("culture","员工文化"),("compensation","薪酬与晋升")))+f'<a href="{base}index.html#timeline/{slug}">时间轴</a></div>'
-    page=f'''<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{html.escape(title)} · 图解商业帝国</title><link rel="stylesheet" href="{base}assets/styles.css?v=civilization-visual-v39-20270101"><script src="{base}assets/theme.js?v=civilization-deep-20261231"></script><script defer src="{base}assets/article.js?v=civilization-deep-20261231"></script></head><body>{nav(base)}<main class="article-shell"><div class="article-toolbar"><a href="{base}index.html#companies">← 返回企业图鉴</a><button id="mark-read" data-path="{html.escape(rel)}">标为已读</button><a href="{REPO}{rel}">原始 Markdown ↗</a></div>{quick}<div class="article-layout"><article class="prose">{body}</article>{toc_html}</div></main><footer class="footer">图解商业帝国 · 案例与公开证据 · <a href="{base}index.html">探索全书</a></footer><dialog id="image-dialog"><button aria-label="关闭放大图">关闭</button><img alt=""></dialog></body></html>'''
+    page=f'''<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{html.escape(title)} · 图解商业帝国</title><link rel="stylesheet" href="{base}assets/styles.css?v=apple-editorial-v47-20270101"><script src="{base}assets/theme.js?v=apple-editorial-v47-20270101"></script><script defer src="{base}assets/article.js?v=apple-editorial-v47-20270101"></script></head><body>{nav(base)}<main class="article-shell"><div class="article-toolbar"><a href="{base}index.html#companies">← 返回企业图鉴</a><button id="mark-read" data-path="{html.escape(rel)}">标为已读</button><a href="{REPO}{rel}">原始 Markdown ↗</a></div>{quick}<div class="article-layout"><article class="prose">{body}</article>{toc_html}</div></main><footer class="footer">图解商业帝国 · 案例与公开证据 · <a href="{base}index.html">探索全书</a></footer><dialog id="image-dialog"><button aria-label="关闭放大图">关闭</button><img alt=""></dialog></body></html>'''
     dest=out/Path(rel).with_suffix(".html")
     dest.parent.mkdir(parents=True,exist_ok=True);dest.write_text(page,encoding="utf-8")
     return rel
@@ -304,8 +305,14 @@ def main():
     assets.append(ROOT/"history/civilization/impact-ranking.json")
     mdset={p.relative_to(ROOT).as_posix() for p in files}
     assetset={p.relative_to(ROOT).as_posix() for p in assets}
+    styled=0
     for p in assets:
-        dest=out/p.relative_to(ROOT);dest.parent.mkdir(parents=True,exist_ok=True);shutil.copyfile(p,dest)
+        rel=p.relative_to(ROOT);dest=out/rel;dest.parent.mkdir(parents=True,exist_ok=True)
+        if styled_diagram(rel):
+            dest.write_text(normalize_svg(p.read_text(encoding="utf-8"),rel),encoding="utf-8")
+            styled+=1
+        else:shutil.copyfile(p,dest)
+    print(f"{VISUAL_SYSTEM}: {styled} vector diagrams; photo and logo files copied unchanged")
     with ThreadPoolExecutor(max_workers=4) as pool: list(pool.map(lambda p:article(p,out,mdset,assetset),files))
     if not args.partial:
         assert len(data["companies"])>=55 and len(data["products"])>=335

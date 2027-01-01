@@ -655,3 +655,15 @@ for row in edition["spotlights"]:
     assert f'<a name="{anchor}"></a>' in (root/f).read_text()
 assert "AlphaFold 3" in front
 print("PASS: AI frontier spotlight, 63 unique featured, OpenAI score unchanged, 28 recommendations")
+
+# V4.7: design-system marker on all source diagrams, photos and logos excluded.
+from apple_diagrams import eligible, VERSION, normalize_svg
+vectors=[p for p in root.rglob("*.svg") if eligible(p.relative_to(root))]
+assert len(vectors)>=1691,len(vectors)
+for p in vectors:
+    source=p.read_text(encoding="utf-8")
+    assert f'data-visual-system="{VERSION}"' in source,p
+    assert normalize_svg(source,p.relative_to(root))==source,p
+assert "VISUAL-STYLE.md" in front
+assert (root/"VISUAL-STYLE.md").is_file()
+print(f"PASS: {len(vectors)} repository vector diagrams in the shared visual system")

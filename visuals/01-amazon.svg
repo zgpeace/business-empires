@@ -1,34 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 890" width="960" height="890" role="img" aria-labelledby="title desc" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><title id="title">为什么让别人也卖货？</title><desc id="desc">2000 年 Marketplace｜零售飞轮。同一商品页：更多卖家的报价；选择更多：顾客更容易买到；订单更密：同一区域配送更密集；成本有机会降低：能支持价格与速度。你的订单可能归别人，但顾客可能更常回来。 检验：新增订单能否覆盖被替代的自营利润？</desc><defs><marker id="arr" viewBox="0 0 10 10" refX="8.7" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#1D5A78"/></marker><marker id="arrStart" viewBox="0 0 10 10" refX="1.3" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M10 0 0 5 10 10z" fill="#1D5A78"/></marker></defs>
-<rect x="1" y="1" width="958" height="888" rx="24" fill="#F8FAF8" stroke="#D3DFDC" stroke-width="2"/>
-<rect x="30" y="29" width="7" height="104" rx="3" fill="#1D5A78" stroke="none" stroke-width="2"/>
-<text x="54" y="71" font-size="40" fill="#162D38" font-weight="760" text-anchor="start">为什么让别人也卖货？</text>
-<text x="55" y="112" font-size="23" fill="#1D5A78" font-weight="650" text-anchor="start">2000 年 Marketplace｜零售飞轮</text>
-<rect x="60" y="150" width="366" height="205" rx="19" fill="#E7F2F6" stroke="#1D5A78" stroke-width="2"/>
-<rect x="205" y="168" width="76" height="76" rx="18" fill="#FFFFFF" stroke="none" stroke-width="2"/>
-<g transform="translate(215 178) scale(0.875)" fill="none" stroke="#1D5A78" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"><path d="M8 12h20q4 0 4 5v37q-4-5-10-5H8zM56 12H36q-4 0-4 5v37q4-5 10-5h14z"/><path d="M14 22h10m-10 8h10m16-8h10m-10 8h10"/></g>
-<text x="243" y="281" font-size="29" fill="#162D38" font-weight="720" text-anchor="middle">同一商品页</text>
-<text x="243" y="315" font-size="25" fill="#465D67" font-weight="460" text-anchor="middle">更多卖家的报价</text>
-<rect x="534" y="150" width="366" height="205" rx="19" fill="#FFFFFF" stroke="#B6C7C9" stroke-width="2"/>
-<rect x="679" y="168" width="76" height="76" rx="18" fill="#E7F2F6" stroke="none" stroke-width="2"/>
-<g transform="translate(689 178) scale(0.875)" fill="none" stroke="#1D5A78" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"><path d="M6 9h7l7 32h32l7-24H16M22 48h29"/><circle cx="24" cy="54" r="4"/><circle cx="49" cy="54" r="4"/></g>
-<text x="717" y="281" font-size="29" fill="#162D38" font-weight="720" text-anchor="middle">选择更多</text>
-<text x="717" y="315" font-size="25" fill="#465D67" font-weight="460" text-anchor="middle">顾客更容易买到</text>
-<rect x="534" y="417" width="366" height="205" rx="19" fill="#FFFFFF" stroke="#B6C7C9" stroke-width="2"/>
-<rect x="679" y="435" width="76" height="76" rx="18" fill="#E7F2F6" stroke="none" stroke-width="2"/>
-<g transform="translate(689 445) scale(0.875)" fill="none" stroke="#1D5A78" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"><path d="M7 19 32 6l25 13v28L32 60 7 47zM7 19l25 13 25-13M32 32v28M19 12l25 13v12"/></g>
-<text x="717" y="548" font-size="29" fill="#162D38" font-weight="720" text-anchor="middle">订单更密</text>
-<text x="717" y="582" font-size="25" fill="#465D67" font-weight="460" text-anchor="middle">同一区域配送更密集</text>
-<rect x="60" y="417" width="366" height="205" rx="19" fill="#E7F2F6" stroke="#1D5A78" stroke-width="2"/>
-<rect x="205" y="435" width="76" height="76" rx="18" fill="#FFFFFF" stroke="none" stroke-width="2"/>
-<g transform="translate(215 445) scale(0.875)" fill="none" stroke="#1D5A78" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"><circle cx="32" cy="32" r="25"/><path d="M40 19H28q-8 0-8 7t8 7h8q8 0 8 7t-8 7H24M32 12v40"/></g>
-<text x="243" y="548" font-size="29" fill="#162D38" font-weight="720" text-anchor="middle">成本有机会降低</text>
-<text x="243" y="582" font-size="25" fill="#465D67" font-weight="460" text-anchor="middle">能支持价格与速度</text>
-<path d="M434 253 L524 253" fill="none" stroke="#1D5A78" stroke-width="4.5" stroke-linecap="round" marker-end="url(#arr)"/>
-<path d="M717 363 L717 409" fill="none" stroke="#1D5A78" stroke-width="4.5" stroke-linecap="round" marker-end="url(#arr)"/>
-<path d="M527 520 L436 520" fill="none" stroke="#1D5A78" stroke-width="4.5" stroke-linecap="round" marker-end="url(#arr)"/>
-<path d="M243 409 L243 363" fill="none" stroke="#1D5A78" stroke-width="4.5" stroke-linecap="round" marker-end="url(#arr)"/>
-<rect x="29" y="687" width="902" height="174" rx="18" fill="#163C46" stroke="none" stroke-width="2"/>
-<rect x="48" y="706" width="5" height="31" rx="2" fill="#D77C3F" stroke="none" stroke-width="2"/>
-<text x="66" y="736" font-size="29" fill="#FFFFFF" font-weight="680" text-anchor="start">你的订单可能归别人，但顾客可能更常回来。</text>
-<text x="66" y="776" font-size="23" fill="#D8E9E5" font-weight="450" text-anchor="start">检验：新增订单能否覆盖被替代的自营利润？</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 890" width="960" height="890" role="img" aria-labelledby="title desc" font-family="-apple-system, BlinkMacSystemFont, Helvetica Neue, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" data-visual-system="apple-editorial-v47"><title id="title">为什么让别人也卖货？</title><desc id="desc">2000 年 Marketplace｜零售飞轮。同一商品页：更多卖家的报价；选择更多：顾客更容易买到；订单更密：同一区域配送更密集；成本有机会降低：能支持价格与速度。你的订单可能归别人，但顾客可能更常回来。 检验：新增订单能否覆盖被替代的自营利润？</desc><defs><marker id="arr" viewBox="0 0 10 10" refX="8.7" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#0066cc"/></marker><marker id="arrStart" viewBox="0 0 10 10" refX="1.3" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M10 0 0 5 10 10z" fill="#0066cc"/></marker></defs>
+<rect x="1" y="1" width="958" height="888" rx="24" fill="#f5f5f7" stroke="#d2d2d7" stroke-width="2"/>
+<rect x="30" y="29" width="7" height="104" rx="3" fill="#0066cc" stroke="none" stroke-width="2"/>
+<text x="54" y="71" font-size="40" fill="#1d1d1f" font-weight="760" text-anchor="start">为什么让别人也卖货？</text>
+<text x="55" y="112" font-size="23" fill="#0066cc" font-weight="650" text-anchor="start">2000 年 Marketplace｜零售飞轮</text>
+<rect x="60" y="150" width="366" height="205" rx="19" fill="#eaf3ff" stroke="#0066cc" stroke-width="2"/>
+<rect x="205" y="168" width="76" height="76" rx="18" fill="#ffffff" stroke="none" stroke-width="2"/>
+<g transform="translate(215 178) scale(0.875)" fill="none" stroke="#0066cc" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"><path d="M8 12h20q4 0 4 5v37q-4-5-10-5H8zM56 12H36q-4 0-4 5v37q4-5 10-5h14z"/><path d="M14 22h10m-10 8h10m16-8h10m-10 8h10"/></g>
+<text x="243" y="281" font-size="29" fill="#1d1d1f" font-weight="720" text-anchor="middle">同一商品页</text>
+<text x="243" y="315" font-size="25" fill="#515154" font-weight="460" text-anchor="middle">更多卖家的报价</text>
+<rect x="534" y="150" width="366" height="205" rx="19" fill="#ffffff" stroke="#d2d2d7" stroke-width="2"/>
+<rect x="679" y="168" width="76" height="76" rx="18" fill="#eaf3ff" stroke="none" stroke-width="2"/>
+<g transform="translate(689 178) scale(0.875)" fill="none" stroke="#0066cc" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"><path d="M6 9h7l7 32h32l7-24H16M22 48h29"/><circle cx="24" cy="54" r="4"/><circle cx="49" cy="54" r="4"/></g>
+<text x="717" y="281" font-size="29" fill="#1d1d1f" font-weight="720" text-anchor="middle">选择更多</text>
+<text x="717" y="315" font-size="25" fill="#515154" font-weight="460" text-anchor="middle">顾客更容易买到</text>
+<rect x="534" y="417" width="366" height="205" rx="19" fill="#ffffff" stroke="#d2d2d7" stroke-width="2"/>
+<rect x="679" y="435" width="76" height="76" rx="18" fill="#eaf3ff" stroke="none" stroke-width="2"/>
+<g transform="translate(689 445) scale(0.875)" fill="none" stroke="#0066cc" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"><path d="M7 19 32 6l25 13v28L32 60 7 47zM7 19l25 13 25-13M32 32v28M19 12l25 13v12"/></g>
+<text x="717" y="548" font-size="29" fill="#1d1d1f" font-weight="720" text-anchor="middle">订单更密</text>
+<text x="717" y="582" font-size="25" fill="#515154" font-weight="460" text-anchor="middle">同一区域配送更密集</text>
+<rect x="60" y="417" width="366" height="205" rx="19" fill="#eaf3ff" stroke="#0066cc" stroke-width="2"/>
+<rect x="205" y="435" width="76" height="76" rx="18" fill="#ffffff" stroke="none" stroke-width="2"/>
+<g transform="translate(215 445) scale(0.875)" fill="none" stroke="#0066cc" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"><circle cx="32" cy="32" r="25"/><path d="M40 19H28q-8 0-8 7t8 7h8q8 0 8 7t-8 7H24M32 12v40"/></g>
+<text x="243" y="548" font-size="29" fill="#1d1d1f" font-weight="720" text-anchor="middle">成本有机会降低</text>
+<text x="243" y="582" font-size="25" fill="#515154" font-weight="460" text-anchor="middle">能支持价格与速度</text>
+<path d="M434 253 L524 253" fill="none" stroke="#0066cc" stroke-width="4.5" stroke-linecap="round" marker-end="url(#arr)"/>
+<path d="M717 363 L717 409" fill="none" stroke="#0066cc" stroke-width="4.5" stroke-linecap="round" marker-end="url(#arr)"/>
+<path d="M527 520 L436 520" fill="none" stroke="#0066cc" stroke-width="4.5" stroke-linecap="round" marker-end="url(#arr)"/>
+<path d="M243 409 L243 363" fill="none" stroke="#0066cc" stroke-width="4.5" stroke-linecap="round" marker-end="url(#arr)"/>
+<rect x="29" y="687" width="902" height="174" rx="18" fill="#ffffff" stroke="none" stroke-width="2"/>
+<rect x="48" y="706" width="5" height="31" rx="2" fill="#0066cc" stroke="none" stroke-width="2"/>
+<text x="66" y="736" font-size="29" fill="#1d1d1f" font-weight="680" text-anchor="start">你的订单可能归别人，但顾客可能更常回来。</text>
+<text x="66" y="776" font-size="23" fill="#515154" font-weight="450" text-anchor="start">检验：新增订单能否覆盖被替代的自营利润？</text>
 </svg>

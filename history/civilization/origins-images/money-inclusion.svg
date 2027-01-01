@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1600 850" width="1600" height="850" role="img" aria-labelledby="title desc" font-family="-apple-system, BlinkMacSystemFont, Helvetica Neue, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" data-visual-system="apple-editorial-v47"><title id="title">更多人拥有金融账户</title><desc id="desc">2011年51%，2021年74%，2024年79%，提高28个百分点；仍有约21%无此类账户。来源：世界银行 Global Findex 2025。</desc>
+<rect x="0" y="0" width="1600" height="850" rx="0" fill="#f5f5f7" stroke="none" stroke-width="1"/>
+<text x="62" y="81" font-size="49" fill="#1d1d1f" font-weight="700" text-anchor="start">更多人拥有金融账户</text>
+<text x="64" y="129" font-size="27" fill="#6e6e73" font-weight="400" text-anchor="start">全球成年人｜银行、类似金融机构或移动货币账户拥有率</text>
+<rect x="60" y="168" width="425" height="540" rx="24" fill="#ffffff" stroke="none" stroke-width="1"/>
+<rect x="509" y="168" width="1031" height="540" rx="24" fill="#ffffff" stroke="none" stroke-width="1"/>
+<text x="96" y="224" font-size="28" fill="#6e6e73" font-weight="600" text-anchor="start">2024 年</text>
+<text x="94" y="356" font-size="116" fill="#0066cc" font-weight="700" text-anchor="start">79%</text>
+<text x="99" y="406" font-size="29" fill="#1d1d1f" font-weight="600" text-anchor="start">全球成年人拥有账户</text>
+<line x1="96" y1="454" x2="448" y2="454" stroke="#d2d2d7" stroke-width="2" stroke-linecap="round"/>
+<text x="96" y="513" font-size="64" fill="#1d1d1f" font-weight="700" text-anchor="start">+28</text>
+<text x="255" y="512" font-size="28" fill="#515154" font-weight="500" text-anchor="start">个百分点</text>
+<text x="99" y="551" font-size="25" fill="#6e6e73" font-weight="400" text-anchor="start">与 2011 年相比</text>
+<text x="98" y="635" font-size="29" fill="#515154" font-weight="600" text-anchor="start">仍约 21% 没有账户</text>
+<text x="551" y="225" font-size="32" fill="#1d1d1f" font-weight="600" text-anchor="start">拥有率变化</text>
+<text x="1496" y="225" font-size="23" fill="#6e6e73" font-weight="400" text-anchor="end">单位：%</text>
+<line x1="630" y1="634.0" x2="1492" y2="634.0" stroke="#d2d2d7" stroke-width="2" stroke-linecap="round"/>
+<text x="612" y="641.0" font-size="22" fill="#6e6e73" font-weight="400" text-anchor="end">0</text>
+<line x1="630" y1="544.0" x2="1492" y2="544.0" stroke="#e8e8ed" stroke-width="2" stroke-linecap="round"/>
+<text x="612" y="551.0" font-size="22" fill="#6e6e73" font-weight="400" text-anchor="end">25</text>
+<line x1="630" y1="454.0" x2="1492" y2="454.0" stroke="#e8e8ed" stroke-width="2" stroke-linecap="round"/>
+<text x="612" y="461.0" font-size="22" fill="#6e6e73" font-weight="400" text-anchor="end">50</text>
+<line x1="630" y1="364.0" x2="1492" y2="364.0" stroke="#e8e8ed" stroke-width="2" stroke-linecap="round"/>
+<text x="612" y="371.0" font-size="22" fill="#6e6e73" font-weight="400" text-anchor="end">75</text>
+<line x1="630" y1="274.0" x2="1492" y2="274.0" stroke="#e8e8ed" stroke-width="2" stroke-linecap="round"/>
+<text x="612" y="281.0" font-size="22" fill="#6e6e73" font-weight="400" text-anchor="end">100</text>
+<rect x="687" y="450.4" width="166" height="183.60000000000002" rx="9" fill="#aec9e9" stroke="none" stroke-width="1"/>
+<text x="770" y="436.4" font-size="39" fill="#1d1d1f" font-weight="700" text-anchor="middle">51%</text>
+<text x="770" y="678" font-size="27" fill="#515154" font-weight="600" text-anchor="middle">2011</text>
+<rect x="967" y="367.6" width="166" height="266.4" rx="9" fill="#83b1e9" stroke="none" stroke-width="1"/>
+<text x="1050" y="353.6" font-size="39" fill="#1d1d1f" font-weight="700" text-anchor="middle">74%</text>
+<text x="1050" y="678" font-size="27" fill="#515154" font-weight="600" text-anchor="middle">2021</text>
+<rect x="1247" y="349.6" width="166" height="284.4" rx="9" fill="#0066cc" stroke="none" stroke-width="1"/>
+<text x="1330" y="335.6" font-size="39" fill="#1d1d1f" font-weight="700" text-anchor="middle">79%</text>
+<text x="1330" y="678" font-size="27" fill="#515154" font-weight="600" text-anchor="middle">2024</text>
+<text x="64" y="784" font-size="22" fill="#6e6e73" font-weight="400" text-anchor="start">来源：世界银行 Global Findex 2025（调查年份 2011、2021、2024）。</text>
+<text x="64" y="816" font-size="22" fill="#6e6e73" font-weight="400" text-anchor="start">账户拥有率不等于数字支付使用率或财富水平；此图使用零基线。</text></svg>

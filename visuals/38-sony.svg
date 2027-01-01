@@ -1,31 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 890" width="960" height="890" role="img" aria-labelledby="title desc" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><title id="title">游戏机为何还要能放 DVD？</title><desc id="desc">2000 年 PlayStation 2｜家庭共同预算。只买游戏机：主要满足玩家 ， 争取一笔预算；游戏机＋DVD：也能播放电影 ， 家人共同受益；兼容旧盘：既有软件不必全丢 ， 降低换机成本。更多功能值得做的前提，是它争取到原本不同的预算。 检验：DVD 功能带来的购买转化与硬件成本。</desc><defs><marker id="arr" viewBox="0 0 10 10" refX="8.7" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#905438"/></marker><marker id="arrStart" viewBox="0 0 10 10" refX="1.3" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M10 0 0 5 10 10z" fill="#905438"/></marker></defs>
-<rect x="1" y="1" width="958" height="888" rx="24" fill="#F8FAF8" stroke="#D3DFDC" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 890" width="960" height="890" role="img" aria-labelledby="title desc" font-family="-apple-system, BlinkMacSystemFont, Helvetica Neue, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" data-visual-system="apple-editorial-v47"><title id="title">游戏机为何还要能放 DVD？</title><desc id="desc">2000 年 PlayStation 2｜家庭共同预算。只买游戏机：主要满足玩家 ， 争取一笔预算；游戏机＋DVD：也能播放电影 ， 家人共同受益；兼容旧盘：既有软件不必全丢 ， 降低换机成本。更多功能值得做的前提，是它争取到原本不同的预算。 检验：DVD 功能带来的购买转化与硬件成本。</desc><defs><marker id="arr" viewBox="0 0 10 10" refX="8.7" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#905438"/></marker><marker id="arrStart" viewBox="0 0 10 10" refX="1.3" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M10 0 0 5 10 10z" fill="#905438"/></marker></defs>
+<rect x="1" y="1" width="958" height="888" rx="24" fill="#f5f5f7" stroke="#d2d2d7" stroke-width="2"/>
 <rect x="30" y="29" width="7" height="104" rx="3" fill="#905438" stroke="none" stroke-width="2"/>
-<text x="54" y="71" font-size="40" fill="#162D38" font-weight="760" text-anchor="start">游戏机为何还要能放 DVD？</text>
-<text x="55" y="112" font-size="23" fill="#905438" font-weight="650" text-anchor="start">2000 年 PlayStation 2｜家庭共同预算</text>
-<rect x="44" y="167" width="405" height="266" rx="19" fill="#FFFFFF" stroke="#B6C7C9" stroke-width="2"/>
-<rect x="208.5" y="185" width="76" height="76" rx="18" fill="#F7EFE6" stroke="none" stroke-width="2"/>
+<text x="54" y="71" font-size="40" fill="#1d1d1f" font-weight="760" text-anchor="start">游戏机为何还要能放 DVD？</text>
+<text x="55" y="112" font-size="23" fill="#844d33" font-weight="650" text-anchor="start">2000 年 PlayStation 2｜家庭共同预算</text>
+<rect x="44" y="167" width="405" height="266" rx="19" fill="#ffffff" stroke="#d2d2d7" stroke-width="2"/>
+<rect x="208.5" y="185" width="76" height="76" rx="18" fill="#e8e8ed" stroke="none" stroke-width="2"/>
 <g transform="translate(218.5 195) scale(0.875)" fill="none" stroke="#905438" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"><path d="M21 15h22c12 0 16 10 17 24 1 14-8 17-15 7l-5-6H24l-5 6C12 56 3 53 4 39c1-14 5-24 17-24zM14 28h14m-7-7v14"/><circle cx="43" cy="27" r="2"/><circle cx="51" cy="33" r="2"/></g>
-<text x="246.5" y="298" font-size="29" fill="#162D38" font-weight="720" text-anchor="middle">只买游戏机</text>
-<text x="246.5" y="332" font-size="25" fill="#465D67" font-weight="460" text-anchor="middle">主要满足玩家</text>
-<text x="246.5" y="361" font-size="25" fill="#465D67" font-weight="460" text-anchor="middle">争取一笔预算</text>
-<rect x="511" y="167" width="405" height="266" rx="19" fill="#F7EFE6" stroke="#905438" stroke-width="2"/>
-<rect x="675.5" y="185" width="76" height="76" rx="18" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<text x="246.5" y="298" font-size="29" fill="#1d1d1f" font-weight="720" text-anchor="middle">只买游戏机</text>
+<text x="246.5" y="332" font-size="25" fill="#515154" font-weight="460" text-anchor="middle">主要满足玩家</text>
+<text x="246.5" y="361" font-size="25" fill="#515154" font-weight="460" text-anchor="middle">争取一笔预算</text>
+<rect x="511" y="167" width="405" height="266" rx="19" fill="#e8e8ed" stroke="#905438" stroke-width="2"/>
+<rect x="675.5" y="185" width="76" height="76" rx="18" fill="#ffffff" stroke="none" stroke-width="2"/>
 <g transform="translate(685.5 195) scale(0.875)" fill="none" stroke="#905438" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"><circle cx="32" cy="32" r="25"/><circle cx="32" cy="32" r="5"/><path d="M32 14a18 18 0 0 1 18 18M32 50a18 18 0 0 1-18-18"/></g>
-<text x="713.5" y="298" font-size="29" fill="#162D38" font-weight="720" text-anchor="middle">游戏机＋DVD</text>
-<text x="713.5" y="332" font-size="25" fill="#465D67" font-weight="460" text-anchor="middle">也能播放电影</text>
-<text x="713.5" y="361" font-size="25" fill="#465D67" font-weight="460" text-anchor="middle">家人共同受益</text>
+<text x="713.5" y="298" font-size="29" fill="#1d1d1f" font-weight="720" text-anchor="middle">游戏机＋DVD</text>
+<text x="713.5" y="332" font-size="25" fill="#515154" font-weight="460" text-anchor="middle">也能播放电影</text>
+<text x="713.5" y="361" font-size="25" fill="#515154" font-weight="460" text-anchor="middle">家人共同受益</text>
 <path d="M456 298 L503 298" fill="none" stroke="#905438" stroke-width="4.5" stroke-linecap="round" marker-end="url(#arr)"/>
 <path d="M246 436 V464 H480 V482" fill="none" stroke="#905438" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
 <path d="M714 436 V464 H480 V482" fill="none" stroke="#905438" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
-<rect x="102" y="489" width="756" height="132" rx="19" fill="#F7EFE6" stroke="#905438" stroke-width="2"/>
-<rect x="122" y="518" width="74" height="74" rx="15" fill="#FFFFFF" stroke="none" stroke-width="2"/>
+<rect x="102" y="489" width="756" height="132" rx="19" fill="#e8e8ed" stroke="#905438" stroke-width="2"/>
+<rect x="122" y="518" width="74" height="74" rx="15" fill="#ffffff" stroke="none" stroke-width="2"/>
 <g transform="translate(132 528) scale(0.84375)" fill="none" stroke="#905438" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"><path d="M52 26A21 21 0 0 0 15 15l-5 9M9 9v15h15M12 38a21 21 0 0 0 37 11l5-9M55 55V40H40"/></g>
-<text x="217" y="532.5" font-size="29" fill="#162D38" font-weight="700" text-anchor="start">兼容旧盘</text>
-<text x="217" y="570.5" font-size="26" fill="#465D67" font-weight="450" text-anchor="start">既有软件不必全丢</text>
-<text x="217" y="601.5" font-size="26" fill="#465D67" font-weight="450" text-anchor="start">降低换机成本</text>
-<rect x="29" y="687" width="902" height="174" rx="18" fill="#163C46" stroke="none" stroke-width="2"/>
-<rect x="48" y="706" width="5" height="31" rx="2" fill="#286F74" stroke="none" stroke-width="2"/>
-<text x="66" y="736" font-size="29" fill="#FFFFFF" font-weight="680" text-anchor="start">更多功能值得做的前提，是它争取到原本不同的预算。</text>
-<text x="66" y="776" font-size="23" fill="#D8E9E5" font-weight="450" text-anchor="start">检验：DVD 功能带来的购买转化与硬件成本。</text>
+<text x="217" y="532.5" font-size="29" fill="#1d1d1f" font-weight="700" text-anchor="start">兼容旧盘</text>
+<text x="217" y="570.5" font-size="26" fill="#515154" font-weight="450" text-anchor="start">既有软件不必全丢</text>
+<text x="217" y="601.5" font-size="26" fill="#515154" font-weight="450" text-anchor="start">降低换机成本</text>
+<rect x="29" y="687" width="902" height="174" rx="18" fill="#ffffff" stroke="none" stroke-width="2"/>
+<rect x="48" y="706" width="5" height="31" rx="2" fill="#286f74" stroke="none" stroke-width="2"/>
+<text x="66" y="736" font-size="29" fill="#1d1d1f" font-weight="680" text-anchor="start">更多功能值得做的前提，是它争取到原本不同的预算。</text>
+<text x="66" y="776" font-size="23" fill="#515154" font-weight="450" text-anchor="start">检验：DVD 功能带来的购买转化与硬件成本。</text>
 </svg>

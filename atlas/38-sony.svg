@@ -1,47 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="730" viewBox="0 0 1160 730" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>索尼 · 消费电子与游戏发行</title>
-<rect x="0" y="0" width="1160" height="730" fill="#f6f3e9" rx="0"/>
-<rect x="0" y="0" width="1160" height="163" fill="#102f39" rx="0"/>
-<path transform="translate(47 32)" d="M3 12h42v28H3Z M20 20l11 6-11 6Z M14 3l10 9L34 3" fill="none" stroke="#ffd07a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="114" y="65" fill="#fffdf6" font-size="42" font-weight="700">索尼</text>
-<text x="114" y="119" fill="#a8dbd0" font-size="27" font-weight="500">消费电子与游戏发行</text>
-<text x="830" y="64" fill="#ffd07a" font-size="23" font-weight="600">图解商业帝国   /   38</text>
-<text x="830" y="119" fill="#fffdf6" font-size="28" font-weight="600">内容与游戏</text>
-<rect x="0" y="163" width="1160" height="92" fill="#f8e6bf" rx="0"/>
-<text x="48" y="220" fill="#7a4418" font-size="25" font-weight="700">市场缺口</text>
-<text x="211" y="221" fill="#102f39" font-size="30" font-weight="650">家庭未必愿意买游戏机，却正想添一台影碟机</text>
-<rect x="195" y="309" width="4" height="352" fill="#715395" rx="0"/>
-<circle cx="197" cy="309" r="15" fill="#715395"/>
-<circle cx="197" cy="309" r="7" fill="#fffdf6"/>
-<text x="36" y="318" fill="#715395" font-size="25" font-weight="700">1946</text>
-<text x="243" y="319" fill="#102f39" font-size="29" font-weight="700">井深大与盛田昭夫创业</text>
-<text x="656" y="319" fill="#715395" font-size="31" font-weight="600">→</text>
-<text x="709" y="318" fill="#455e65" font-size="27" font-weight="500">从战后东京的电子设备起步</text>
-<rect x="239" y="353" width="870" height="1" fill="#cccfc6" rx="0"/>
-<circle cx="197" cy="397" r="15" fill="#715395"/>
-<circle cx="197" cy="397" r="7" fill="#fffdf6"/>
-<text x="36" y="406" fill="#715395" font-size="25" font-weight="700">1979</text>
-<text x="243" y="407" fill="#102f39" font-size="29" font-weight="700">随身听上市</text>
-<text x="656" y="407" fill="#715395" font-size="31" font-weight="600">→</text>
-<text x="709" y="406" fill="#455e65" font-size="27" font-weight="500">让音乐离开客厅</text>
-<rect x="239" y="441" width="870" height="1" fill="#cccfc6" rx="0"/>
-<circle cx="197" cy="485" r="15" fill="#715395"/>
-<circle cx="197" cy="485" r="7" fill="#fffdf6"/>
-<text x="36" y="494" fill="#715395" font-size="25" font-weight="700">1994</text>
-<text x="243" y="495" fill="#102f39" font-size="29" font-weight="700">推出PlayStation</text>
-<text x="656" y="495" fill="#715395" font-size="31" font-weight="600">→</text>
-<text x="709" y="494" fill="#455e65" font-size="27" font-weight="500">联合开发者争夺家庭屏幕</text>
-<rect x="239" y="529" width="870" height="1" fill="#cccfc6" rx="0"/>
-<circle cx="197" cy="573" r="15" fill="#715395"/>
-<circle cx="197" cy="573" r="7" fill="#fffdf6"/>
-<text x="36" y="582" fill="#715395" font-size="25" font-weight="700">2000</text>
-<text x="243" y="583" fill="#102f39" font-size="29" font-weight="700">PS2支持播放DVD</text>
-<text x="656" y="583" fill="#715395" font-size="31" font-weight="600">→</text>
-<text x="709" y="582" fill="#455e65" font-size="27" font-weight="500">让家长也多了购买理由</text>
-<rect x="239" y="617" width="870" height="1" fill="#cccfc6" rx="0"/>
-<circle cx="197" cy="661" r="15" fill="#715395"/>
-<text x="36" y="670" fill="#715395" font-size="25" font-weight="700">2026</text>
-<text x="243" y="671" fill="#102f39" font-size="29" font-weight="700">游戏与网络服务增长</text>
-<text x="656" y="671" fill="#715395" font-size="31" font-weight="600">→</text>
-<text x="709" y="670" fill="#455e65" font-size="27" font-weight="500">软件贡献需分口径</text>
-<rect x="0" y="720" width="1160" height="10" fill="#715395" rx="0"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="730" viewBox="0 0 1160 730" font-family="-apple-system, BlinkMacSystemFont, Helvetica Neue, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" data-visual-system="apple-editorial-v47"><title>索尼 · 消费电子与游戏发行</title>
+<rect x="0" y="0" width="1160" height="730" fill="#f5f5f7" rx="0"/>
+<rect x="0" y="0" width="1160" height="163" fill="#ffffff" rx="0"/>
+<path transform="translate(47 32)" d="M3 12h42v28H3Z M20 20l11 6-11 6Z M14 3l10 9L34 3" fill="none" stroke="#0066cc" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="114" y="65" fill="#1d1d1f" font-size="42" font-weight="700">索尼</text>
+<text x="114" y="119" fill="#6e6e73" font-size="27" font-weight="500">消费电子与游戏发行</text>
+<text x="830" y="64" fill="#0066cc" font-size="23" font-weight="600">图解商业帝国   /   38</text>
+<text x="830" y="119" fill="#1d1d1f" font-size="28" font-weight="600">内容与游戏</text>
+<rect x="0" y="163" width="1160" height="92" fill="#eaf3ff" rx="0"/>
+<text x="48" y="220" fill="#0066cc" font-size="25" font-weight="700">市场缺口</text>
+<text x="211" y="221" fill="#1d1d1f" font-size="30" font-weight="650">家庭未必愿意买游戏机，却正想添一台影碟机</text>
+<rect x="195" y="309" width="4" height="352" fill="#0066cc" rx="0"/>
+<circle cx="197" cy="309" r="15" fill="#0066cc"/>
+<circle cx="197" cy="309" r="7" fill="#ffffff"/>
+<text x="36" y="318" fill="#0066cc" font-size="25" font-weight="700">1946</text>
+<text x="243" y="319" fill="#1d1d1f" font-size="29" font-weight="700">井深大与盛田昭夫创业</text>
+<text x="656" y="319" fill="#0066cc" font-size="31" font-weight="600">→</text>
+<text x="709" y="318" fill="#515154" font-size="27" font-weight="500">从战后东京的电子设备起步</text>
+<rect x="239" y="353" width="870" height="1" fill="#d2d2d7" rx="0"/>
+<circle cx="197" cy="397" r="15" fill="#0066cc"/>
+<circle cx="197" cy="397" r="7" fill="#ffffff"/>
+<text x="36" y="406" fill="#0066cc" font-size="25" font-weight="700">1979</text>
+<text x="243" y="407" fill="#1d1d1f" font-size="29" font-weight="700">随身听上市</text>
+<text x="656" y="407" fill="#0066cc" font-size="31" font-weight="600">→</text>
+<text x="709" y="406" fill="#515154" font-size="27" font-weight="500">让音乐离开客厅</text>
+<rect x="239" y="441" width="870" height="1" fill="#d2d2d7" rx="0"/>
+<circle cx="197" cy="485" r="15" fill="#0066cc"/>
+<circle cx="197" cy="485" r="7" fill="#ffffff"/>
+<text x="36" y="494" fill="#0066cc" font-size="25" font-weight="700">1994</text>
+<text x="243" y="495" fill="#1d1d1f" font-size="29" font-weight="700">推出PlayStation</text>
+<text x="656" y="495" fill="#0066cc" font-size="31" font-weight="600">→</text>
+<text x="709" y="494" fill="#515154" font-size="27" font-weight="500">联合开发者争夺家庭屏幕</text>
+<rect x="239" y="529" width="870" height="1" fill="#d2d2d7" rx="0"/>
+<circle cx="197" cy="573" r="15" fill="#0066cc"/>
+<circle cx="197" cy="573" r="7" fill="#ffffff"/>
+<text x="36" y="582" fill="#0066cc" font-size="25" font-weight="700">2000</text>
+<text x="243" y="583" fill="#1d1d1f" font-size="29" font-weight="700">PS2支持播放DVD</text>
+<text x="656" y="583" fill="#0066cc" font-size="31" font-weight="600">→</text>
+<text x="709" y="582" fill="#515154" font-size="27" font-weight="500">让家长也多了购买理由</text>
+<rect x="239" y="617" width="870" height="1" fill="#d2d2d7" rx="0"/>
+<circle cx="197" cy="661" r="15" fill="#0066cc"/>
+<text x="36" y="670" fill="#0066cc" font-size="25" font-weight="700">2026</text>
+<text x="243" y="671" fill="#1d1d1f" font-size="29" font-weight="700">游戏与网络服务增长</text>
+<text x="656" y="671" fill="#0066cc" font-size="31" font-weight="600">→</text>
+<text x="709" y="670" fill="#515154" font-size="27" font-weight="500">软件贡献需分口径</text>
+<rect x="0" y="720" width="1160" height="10" fill="#f5f5f7" rx="0"/>
 </svg>

@@ -8,13 +8,13 @@ from pathlib import Path
 from xml.sax.saxutils import escape
 from concurrent.futures import ThreadPoolExecutor
 import argparse, json, os, subprocess, tempfile, unicodedata, math
+from apple_diagrams import normalize_svg, palette, PAPER, INK, MUTED, LINE, FONT, BLUE
 
 ROOT=Path(__file__).resolve().parents[1]
 MANIFEST=ROOT/'history/civilization/visual-upgrades.json'
 VBASE='history/civilization/visuals-v38/'
 W=1440
-BG='#f7f6f2'; INK='#132b3a'; MUTED='#3f5861'; LINE='#bdc9c9'; GOLD='#ba6a3a'
-FONT='Noto Sans CJK SC, sans-serif'
+BG=PAPER; GOLD='#a86100'
 def path(pic):
     if pic.startswith('history:'): return ROOT/'history/civilization/deep/scene-images'/pic.split(':',1)[1]
     if pic.startswith('origins:'): return ROOT/'history/civilization/origins-images'/pic.split(':',1)[1]
@@ -34,8 +34,8 @@ def wrap(s,maxunits):
     return lines or ['']
 class SVG:
     def __init__(self,h,accent,title,desc):
-        self.h=h;self.accent=accent;self.parts=[f'<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="{W}" height="{h}" viewBox="0 0 {W} {h}" role="img"><title>{escape(title)}</title><desc>{escape(desc)}</desc>'];self.idx=0
-        self.rect(0,0,W,h,BG);self.rect(0,0,15,h,accent)
+        self.h=h;self.accent=palette(accent);self.parts=[f'<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="{W}" height="{h}" viewBox="0 0 {W} {h}" role="img"><title>{escape(title)}</title><desc>{escape(desc)}</desc>'];self.idx=0
+        self.rect(0,0,W,h,BG)
     def rect(self,x,y,w,h,fill='none',stroke='none',sw=1,r=0):
         self.parts.append(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{r}" fill="{fill}" stroke="{stroke}" stroke-width="{sw}"/>')
     def line(self,x,y,x2,y2,color=LINE,width=3,dash=None):
@@ -58,7 +58,7 @@ class SVG:
         if not p.is_file(): raise FileNotFoundError(p)
         self.idx+=1; ident='clip'+str(self.idx)
         self.parts.append(f'<defs><clipPath id="{ident}"><rect x="{x}" y="{y}" width="{w}" height="{h}" rx="13"/></clipPath></defs>')
-        self.rect(x,y,w,h,'#e9e9e2',r=13)
+        self.rect(x,y,w,h,'#e8e8ed',r=13)
         self.parts.append(f'<image x="{x}" y="{y}" width="{w}" height="{h}" xlink:href="{p.resolve().as_uri()}" preserveAspectRatio="xMidYMid {"meet" if contain else "slice"}" clip-path="url(#{ident})"/>')
     def arrow(self,x,y,x2,y2,c=None,width=4):
         c=c or self.accent; self.line(x,y,x2,y2,c,width)
@@ -184,10 +184,10 @@ def render_laser(d):
     s.footer(d);return s.done(),h,{'routes':routes}
 
 def raster(svg,d,tmp):
-    src=tmp/(d['id']+'.svg');png=tmp/(d['id']+'.png');src.write_text(svg)
+    src=tmp/(d['id']+'.svg');png=tmp/(d['id']+'.png');src.write_text(normalize_svg(svg))
     subprocess.run(['inkscape',str(src),'--export-area-page','--export-type=png','--export-filename='+str(png)],check=True,stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
     output=ROOT/d['poster'];output.parent.mkdir(parents=True,exist_ok=True)
-    subprocess.run(['magick',str(png),'-background',BG,'-alpha','remove','-alpha','off','-strip','-sampling-factor','4:2:0','-quality','84',str(output)],check=True)
+    subprocess.run(['magick',str(png),'-background',BG,'-alpha','remove','-alpha','off','-strip','-sampling-factor','4:2:0','-quality','86',str(output)],check=True)
     return png
 def point_on(poly,t):
     t=max(0,min(1,t));lens=[math.dist(a,b) for a,b in zip(poly,poly[1:])];length=sum(lens);dist=t*length
@@ -200,8 +200,8 @@ def animation(d,png,h,target,tmp):
     # 28+ frames; static visual stays visible, only active regions and data move.
     base=tmp/'gif-base.png'; width=960; scale=width/W
     subprocess.run(['magick',str(png),'-resize',str(width)+'x','-strip',str(base)],check=True)
-    palette=tmp/'palette.png'
-    subprocess.run(['magick',str(base),'+dither','-colors','176','-unique-colors',str(palette)],check=True)
+    palette_file=tmp/'palette.png'
+    subprocess.run(['magick',str(base),'+dither','-colors','176','-unique-colors',str(palette_file)],check=True)
     frames=[];N=28;shape_targets=target if isinstance(target,list) else []
     for k in range(N):
         overlay=[]
@@ -215,19 +215,19 @@ def animation(d,png,h,target,tmp):
                 for j in range(2 if d['type']=='packet' else 1):
                     t=(k/(N-1)*1.20 - .17*i - .14*j)
                     if 0<=t<=1:
-                        x,y=point_on(poly,t);circ(x,y,11 if d['type']=='packet' else 9,['#28a4bd','#d89547'][i])
+                        x,y=point_on(poly,t);circ(x,y,11 if d['type']=='packet' else 9,['#0066cc','#a86100'][i])
         else:
             n=len(shape_targets);i=min(n-1,int(k*n/N));x,y,w,hh=shape_targets[i]
             # Saturated highlight and moving orange marker on active stage; avoid flashes.
             a=(x-4)*scale;b=(y-4)*scale;c=(x+w+4)*scale;e=(y+hh+4)*scale
-            overlay.append(f"fill none stroke '{d['accent']}' stroke-width 5 roundrectangle {a:.2f},{b:.2f} {c:.2f},{e:.2f} 7,7")
-            circ(x+min(w-12,12+(w-24)*(k*n/N-i)),y+hh-10,8,'#d88a45')
+            overlay.append(f"fill none stroke '{palette(d['accent'])}' stroke-width 5 roundrectangle {a:.2f},{b:.2f} {c:.2f},{e:.2f} 7,7")
+            circ(x+min(w-12,12+(w-24)*(k*n/N-i)),y+hh-10,8,'#0066cc')
         fp=tmp/f'f{k:03d}.gif'
         cmd=['magick',str(base)]
         if overlay:cmd+=['-draw',' '.join(overlay)]
         # Quantize via PNG frames first to keep a shared final palette.
         # A shared palette keeps unchanged photo pixels identical between frames.
-        subprocess.run(cmd+['+dither','-remap',str(palette),'-strip',str(fp)],check=True,stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL);frames.append(fp)
+        subprocess.run(cmd+['+dither','-remap',str(palette_file),'-strip',str(fp)],check=True,stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL);frames.append(fp)
     args=['magick','-delay','18']+[str(x) for x in frames[:-1]]+['-delay','90',str(frames[-1]),'-loop','0','-layers','Optimize',str(ROOT/d['animation'])]
     subprocess.run(args,check=True,stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
 def generate(d):

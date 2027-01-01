@@ -264,3 +264,16 @@ for row in edition["spotlights"]:
     check_path(row["originPath"].replace(".md",".html"))
 check_path("credits.html#v46")
 print("PASS: AI frontier story anchors and image, consistent distinct featured and score counts")
+
+# V4.7: source and published SVGs share one style; generated Mermaid too.
+from apple_diagrams import eligible, VERSION
+vector=[p for p in OUT.rglob("*.svg") if eligible(p.relative_to(OUT))]
+assert len(vector)>=1691,len(vector)
+assert all(f'data-visual-system="{VERSION}"' in p.read_text(encoding="utf-8") for p in vector)
+generated=list((OUT/"assets/diagrams").glob("*.svg"))
+assert all(f'data-visual-system="{VERSION}"' in p.read_text(encoding="utf-8") for p in generated)
+for f in ("money-inclusion","war-trade-evidence","money-mechanism","money-evolution","civilization-resilience"):
+    check_path(f"history/civilization/origins-images/{f}.jpg")
+    check_path(f"history/civilization/origins-images/{f}.svg")
+check_path("VISUAL-STYLE.html")
+print(f"PASS: Apple-inspired editorial visual system: {len(vector)} vector diagrams, {len(generated)} generated flowcharts; five new source masters")

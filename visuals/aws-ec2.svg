@@ -1,31 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 890" width="960" height="890" role="img" aria-labelledby="title desc" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><title id="title">EC2：先租机器，而不先买机器</title><desc id="desc">2006 年8月｜可按需调用计算实例。自己购机：先按预计峰值采购 ， 闲下来仍占用资本；按需使用 EC2：创建、调整或关闭实例 ， 按适用计费方式付款；选择计算规格：2006 年一种实例、一个区域 ， 2026 年超过1200种实例、39区域。把难以撤回的硬件采购，变成可以调整的容量决策。 验证：相同负载下的成本、P95延迟、可靠性和恢复能力。</desc><defs><marker id="arr" viewBox="0 0 10 10" refX="8.7" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#1D5A78"/></marker><marker id="arrStart" viewBox="0 0 10 10" refX="1.3" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M10 0 0 5 10 10z" fill="#1D5A78"/></marker></defs>
-<rect x="1" y="1" width="958" height="888" rx="24" fill="#F8FAF8" stroke="#D3DFDC" stroke-width="2"/>
-<rect x="30" y="29" width="7" height="104" rx="3" fill="#1D5A78" stroke="none" stroke-width="2"/>
-<text x="54" y="71" font-size="40" fill="#162D38" font-weight="760" text-anchor="start">EC2：先租机器，而不先买机器</text>
-<text x="55" y="112" font-size="23" fill="#1D5A78" font-weight="650" text-anchor="start">2006 年8月｜可按需调用计算实例</text>
-<rect x="44" y="167" width="405" height="266" rx="19" fill="#FFFFFF" stroke="#B6C7C9" stroke-width="2"/>
-<rect x="208.5" y="185" width="76" height="76" rx="18" fill="#E7F2F6" stroke="none" stroke-width="2"/>
-<g transform="translate(218.5 195) scale(0.875)" fill="none" stroke="#1D5A78" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"><rect x="6" y="8" width="52" height="20" rx="4"/><rect x="6" y="36" width="52" height="20" rx="4"/><circle cx="14" cy="18" r="2"/><circle cx="14" cy="46" r="2"/><path d="M25 18h25M25 46h25"/></g>
-<text x="246.5" y="298" font-size="29" fill="#162D38" font-weight="720" text-anchor="middle">自己购机</text>
-<text x="246.5" y="332" font-size="25" fill="#465D67" font-weight="460" text-anchor="middle">先按预计峰值采购</text>
-<text x="246.5" y="361" font-size="25" fill="#465D67" font-weight="460" text-anchor="middle">闲下来仍占用资本</text>
-<rect x="511" y="167" width="405" height="266" rx="19" fill="#E7F2F6" stroke="#1D5A78" stroke-width="2"/>
-<rect x="675.5" y="185" width="76" height="76" rx="18" fill="#FFFFFF" stroke="none" stroke-width="2"/>
-<g transform="translate(685.5 195) scale(0.875)" fill="none" stroke="#1D5A78" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"><path d="M16 49a13 13 0 0 1-2-26 19 19 0 0 1 36 5 11 11 0 1 1 1 21z"/><path d="M32 22v18m-7-7 7 7 7-7"/></g>
-<text x="713.5" y="298" font-size="29" fill="#162D38" font-weight="720" text-anchor="middle">按需使用 EC2</text>
-<text x="713.5" y="332" font-size="25" fill="#465D67" font-weight="460" text-anchor="middle">创建、调整或关闭实例</text>
-<text x="713.5" y="361" font-size="25" fill="#465D67" font-weight="460" text-anchor="middle">按适用计费方式付款</text>
-<path d="M456 298 L503 298" fill="none" stroke="#1D5A78" stroke-width="4.5" stroke-linecap="round" marker-end="url(#arr)"/>
-<path d="M246 436 V464 H480 V482" fill="none" stroke="#1D5A78" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M714 436 V464 H480 V482" fill="none" stroke="#1D5A78" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
-<rect x="102" y="489" width="756" height="132" rx="19" fill="#E7F2F6" stroke="#1D5A78" stroke-width="2"/>
-<rect x="122" y="518" width="74" height="74" rx="15" fill="#FFFFFF" stroke="none" stroke-width="2"/>
-<g transform="translate(132 528) scale(0.84375)" fill="none" stroke="#1D5A78" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"><rect x="15" y="15" width="34" height="34" rx="4"/><rect x="24" y="24" width="16" height="16" rx="2"/><path d="M21 5v10m11-10v10m11-10v10M21 49v10m11-10v10m11-10v10M5 21h10m-10 11h10m-10 11h10M49 21h10m-10 11h10m-10 11h10"/></g>
-<text x="217" y="532.5" font-size="29" fill="#162D38" font-weight="700" text-anchor="start">选择计算规格</text>
-<text x="217" y="570.5" font-size="26" fill="#465D67" font-weight="450" text-anchor="start">2006 年一种实例、一个区域</text>
-<text x="217" y="601.5" font-size="26" fill="#465D67" font-weight="450" text-anchor="start">2026 年超过1200种实例、39区域</text>
-<rect x="29" y="687" width="902" height="174" rx="18" fill="#163C46" stroke="none" stroke-width="2"/>
-<rect x="48" y="706" width="5" height="31" rx="2" fill="#D77C3F" stroke="none" stroke-width="2"/>
-<text x="66" y="736" font-size="29" fill="#FFFFFF" font-weight="680" text-anchor="start">把难以撤回的硬件采购，变成可以调整的容量决策。</text>
-<text x="66" y="776" font-size="23" fill="#D8E9E5" font-weight="450" text-anchor="start">验证：相同负载下的成本、P95延迟、可靠性和恢复能力。</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 890" width="960" height="890" role="img" aria-labelledby="title desc" font-family="-apple-system, BlinkMacSystemFont, Helvetica Neue, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" data-visual-system="apple-editorial-v47"><title id="title">EC2：先租机器，而不先买机器</title><desc id="desc">2006 年8月｜可按需调用计算实例。自己购机：先按预计峰值采购 ， 闲下来仍占用资本；按需使用 EC2：创建、调整或关闭实例 ， 按适用计费方式付款；选择计算规格：2006 年一种实例、一个区域 ， 2026 年超过1200种实例、39区域。把难以撤回的硬件采购，变成可以调整的容量决策。 验证：相同负载下的成本、P95延迟、可靠性和恢复能力。</desc><defs><marker id="arr" viewBox="0 0 10 10" refX="8.7" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#0066cc"/></marker><marker id="arrStart" viewBox="0 0 10 10" refX="1.3" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M10 0 0 5 10 10z" fill="#0066cc"/></marker></defs>
+<rect x="1" y="1" width="958" height="888" rx="24" fill="#f5f5f7" stroke="#d2d2d7" stroke-width="2"/>
+<rect x="30" y="29" width="7" height="104" rx="3" fill="#0066cc" stroke="none" stroke-width="2"/>
+<text x="54" y="71" font-size="40" fill="#1d1d1f" font-weight="760" text-anchor="start">EC2：先租机器，而不先买机器</text>
+<text x="55" y="112" font-size="23" fill="#0066cc" font-weight="650" text-anchor="start">2006 年8月｜可按需调用计算实例</text>
+<rect x="44" y="167" width="405" height="266" rx="19" fill="#ffffff" stroke="#d2d2d7" stroke-width="2"/>
+<rect x="208.5" y="185" width="76" height="76" rx="18" fill="#eaf3ff" stroke="none" stroke-width="2"/>
+<g transform="translate(218.5 195) scale(0.875)" fill="none" stroke="#0066cc" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"><rect x="6" y="8" width="52" height="20" rx="4"/><rect x="6" y="36" width="52" height="20" rx="4"/><circle cx="14" cy="18" r="2"/><circle cx="14" cy="46" r="2"/><path d="M25 18h25M25 46h25"/></g>
+<text x="246.5" y="298" font-size="29" fill="#1d1d1f" font-weight="720" text-anchor="middle">自己购机</text>
+<text x="246.5" y="332" font-size="25" fill="#515154" font-weight="460" text-anchor="middle">先按预计峰值采购</text>
+<text x="246.5" y="361" font-size="25" fill="#515154" font-weight="460" text-anchor="middle">闲下来仍占用资本</text>
+<rect x="511" y="167" width="405" height="266" rx="19" fill="#eaf3ff" stroke="#0066cc" stroke-width="2"/>
+<rect x="675.5" y="185" width="76" height="76" rx="18" fill="#ffffff" stroke="none" stroke-width="2"/>
+<g transform="translate(685.5 195) scale(0.875)" fill="none" stroke="#0066cc" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"><path d="M16 49a13 13 0 0 1-2-26 19 19 0 0 1 36 5 11 11 0 1 1 1 21z"/><path d="M32 22v18m-7-7 7 7 7-7"/></g>
+<text x="713.5" y="298" font-size="29" fill="#1d1d1f" font-weight="720" text-anchor="middle">按需使用 EC2</text>
+<text x="713.5" y="332" font-size="25" fill="#515154" font-weight="460" text-anchor="middle">创建、调整或关闭实例</text>
+<text x="713.5" y="361" font-size="25" fill="#515154" font-weight="460" text-anchor="middle">按适用计费方式付款</text>
+<path d="M456 298 L503 298" fill="none" stroke="#0066cc" stroke-width="4.5" stroke-linecap="round" marker-end="url(#arr)"/>
+<path d="M246 436 V464 H480 V482" fill="none" stroke="#0066cc" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M714 436 V464 H480 V482" fill="none" stroke="#0066cc" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<rect x="102" y="489" width="756" height="132" rx="19" fill="#eaf3ff" stroke="#0066cc" stroke-width="2"/>
+<rect x="122" y="518" width="74" height="74" rx="15" fill="#ffffff" stroke="none" stroke-width="2"/>
+<g transform="translate(132 528) scale(0.84375)" fill="none" stroke="#0066cc" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"><rect x="15" y="15" width="34" height="34" rx="4"/><rect x="24" y="24" width="16" height="16" rx="2"/><path d="M21 5v10m11-10v10m11-10v10M21 49v10m11-10v10m11-10v10M5 21h10m-10 11h10m-10 11h10M49 21h10m-10 11h10m-10 11h10"/></g>
+<text x="217" y="532.5" font-size="29" fill="#1d1d1f" font-weight="700" text-anchor="start">选择计算规格</text>
+<text x="217" y="570.5" font-size="26" fill="#515154" font-weight="450" text-anchor="start">2006 年一种实例、一个区域</text>
+<text x="217" y="601.5" font-size="26" fill="#515154" font-weight="450" text-anchor="start">2026 年超过1200种实例、39区域</text>
+<rect x="29" y="687" width="902" height="174" rx="18" fill="#ffffff" stroke="none" stroke-width="2"/>
+<rect x="48" y="706" width="5" height="31" rx="2" fill="#0066cc" stroke="none" stroke-width="2"/>
+<text x="66" y="736" font-size="29" fill="#1d1d1f" font-weight="680" text-anchor="start">把难以撤回的硬件采购，变成可以调整的容量决策。</text>
+<text x="66" y="776" font-size="23" fill="#515154" font-weight="450" text-anchor="start">验证：相同负载下的成本、P95延迟、可靠性和恢复能力。</text>
 </svg>

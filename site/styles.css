@@ -428,7 +428,7 @@ body:has(dialog[open]){overflow:hidden}
 /* V4.4 ranked core reading: data-first, original dossier preserved below. */
 #impact-ranking{scroll-margin-top:95px}.rank-intro{display:flex;flex-direction:column;gap:14px}
 .rank-weights{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.rank-weights>div{display:flex;align-items:center;gap:9px;line-height:1.35}
-.rank-key{height:12px;width:12px;flex:none;border-radius:3px}.rank-0{background:#205d9c}.rank-1{background:#259d9a}.rank-2{background:#d29334}.rank-3{background:#8763b8}.rank-4{background:#45833f}.rank-5{background:#cd726e}
+.rank-key{height:12px;width:12px;flex:none;border-radius:3px}.rank-0{background:#0066cc}.rank-1{background:#087f83}.rank-2{background:#a86100}.rank-3{background:#7453b7}.rank-4{background:#287946}.rank-5{background:#bd4349}
 .rank-chart summary,.research-archive>summary{cursor:pointer;font-weight:700;padding:12px 0}.rank-chart img{width:100%;max-height:none;object-fit:contain}
 .rank-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 .rank-row{border:1px solid var(--line);background:var(--panel);border-radius:16px;padding:16px;overflow-wrap:anywhere}.rank-row-top{display:flex;gap:12px;align-items:center}
@@ -457,3 +457,16 @@ body:has(dialog[open]){overflow:hidden}
 .recommendation-list li{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;padding:15px 8px;border-bottom:1px solid var(--line,#ddd)}.recommendation-list li>div{flex:1;min-width:0}.recommendation-list li .small{margin-left:10px}.recommendation-list p{margin:5px 0;font-size:.91rem;line-height:1.6}.recommend-score{white-space:nowrap;font-size:.86rem}
 @media(max-width:1000px){.selected-category-nav{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:650px){.selected-category-nav{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.selected-category{padding:12px}.selected-grid{grid-template-columns:1fr}.selected-family{scroll-margin-top:76px}.recommendation-list li{flex-direction:column;gap:4px}.recommendation-list li .small{display:block;margin-left:0}.selected-card>.visual-open img{aspect-ratio:3/2}}
+
+/* V4.7 · Apple-inspired editorial figures. Charts use a neutral reading
+   surface in light and dark mode; source photos and logos keep their colors. */
+.visual-open{background:#f5f5f7;border-radius:16px}
+.visual-open:hover{background:#e8e8ed}
+.visual-open img[src$=".svg"],.visual-open img[src*="/visuals-v38/"],.visual-open img[src*="/visuals-v39/"],.origin-map .visual-open img{border-radius:12px}
+.night .visual-open:has(img[src$=".svg"]),.night .origin-map .visual-open{background:#f5f5f7}
+.prose figure.rendered-flowchart{background:#f5f5f7;border:1px solid var(--line);border-radius:18px;padding:14px;color:#1d1d1f;overflow:hidden}
+.prose figure.rendered-flowchart img{max-width:100%;height:auto;object-fit:contain}
+.prose figure.rendered-flowchart figcaption{color:#515154}
+.prose figure.rendered-flowchart details{color:#515154}
+.prose img[src$=".svg"]:not([src*="/logos/"]),.prose img[src*="/origins-images/money-inclusion"],.prose img[src*="/origins-images/war-trade-evidence"]{border-radius:12px}
+@media(max-width:560px){.prose figure.rendered-flowchart{padding:8px}.origin-map .visual-open{padding:0}.origin-map .visual-open img{display:block;max-width:100%;height:auto;object-fit:contain}}

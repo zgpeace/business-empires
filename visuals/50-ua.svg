@@ -1,31 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 890" width="960" height="890" role="img" aria-labelledby="title desc" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><title id="title">运动品牌增长慢了，先看哪张表？</title><desc id="desc">服装、鞋类和赞助｜增速与增量。贴身运动衣：从排汗和贴身需求 ， 切入运动场景；扩展到鞋类：新类别有新对手 ， 顾客未必自动迁移；按品类看账：分别看收入增量 ， 毛利、存货和增长率。百分比很好看时，也要问这个品类实际增加了多少收入。 检验：品类利润和库存是否支持继续扩张？</desc><defs><marker id="arr" viewBox="0 0 10 10" refX="8.7" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#8B493A"/></marker><marker id="arrStart" viewBox="0 0 10 10" refX="1.3" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M10 0 0 5 10 10z" fill="#8B493A"/></marker></defs>
-<rect x="1" y="1" width="958" height="888" rx="24" fill="#F8FAF8" stroke="#D3DFDC" stroke-width="2"/>
-<rect x="30" y="29" width="7" height="104" rx="3" fill="#8B493A" stroke="none" stroke-width="2"/>
-<text x="54" y="71" font-size="40" fill="#162D38" font-weight="760" text-anchor="start">运动品牌增长慢了，先看哪张表？</text>
-<text x="55" y="112" font-size="23" fill="#8B493A" font-weight="650" text-anchor="start">服装、鞋类和赞助｜增速与增量</text>
-<rect x="44" y="167" width="405" height="266" rx="19" fill="#FFFFFF" stroke="#B6C7C9" stroke-width="2"/>
-<rect x="208.5" y="185" width="76" height="76" rx="18" fill="#FAEBE5" stroke="none" stroke-width="2"/>
-<g transform="translate(218.5 195) scale(0.875)" fill="none" stroke="#8B493A" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"><path d="m20 7 12 6 12-6 15 12-10 14-7-5v30H22V28l-7 5L5 19zM20 7q12 19 24 0"/></g>
-<text x="246.5" y="298" font-size="29" fill="#162D38" font-weight="720" text-anchor="middle">贴身运动衣</text>
-<text x="246.5" y="332" font-size="25" fill="#465D67" font-weight="460" text-anchor="middle">从排汗和贴身需求</text>
-<text x="246.5" y="361" font-size="25" fill="#465D67" font-weight="460" text-anchor="middle">切入运动场景</text>
-<rect x="511" y="167" width="405" height="266" rx="19" fill="#FAEBE5" stroke="#8B493A" stroke-width="2"/>
-<rect x="675.5" y="185" width="76" height="76" rx="18" fill="#FFFFFF" stroke="none" stroke-width="2"/>
-<g transform="translate(685.5 195) scale(0.875)" fill="none" stroke="#8B493A" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"><path d="M8 9 17 8l12 23 9 7 13 4q8 3 8 11H5v-8l4-9zM5 53h54M22 27l10-4m-7 12 10-4m-4 11 10-4"/></g>
-<text x="713.5" y="298" font-size="29" fill="#162D38" font-weight="720" text-anchor="middle">扩展到鞋类</text>
-<text x="713.5" y="332" font-size="25" fill="#465D67" font-weight="460" text-anchor="middle">新类别有新对手</text>
-<text x="713.5" y="361" font-size="25" fill="#465D67" font-weight="460" text-anchor="middle">顾客未必自动迁移</text>
-<path d="M456 298 L503 298" fill="none" stroke="#8B493A" stroke-width="4.5" stroke-linecap="round" marker-end="url(#arr)"/>
-<path d="M246 436 V464 H480 V482" fill="none" stroke="#8B493A" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M714 436 V464 H480 V482" fill="none" stroke="#8B493A" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
-<rect x="102" y="489" width="756" height="132" rx="19" fill="#FAEBE5" stroke="#8B493A" stroke-width="2"/>
-<rect x="122" y="518" width="74" height="74" rx="15" fill="#FFFFFF" stroke="none" stroke-width="2"/>
-<g transform="translate(132 528) scale(0.84375)" fill="none" stroke="#8B493A" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"><path d="M8 7v49h50M16 45l13-14 10 8 16-24M46 15h9v9"/><path d="M16 51v5m15-5v5m15-5v5"/></g>
-<text x="217" y="532.5" font-size="29" fill="#162D38" font-weight="700" text-anchor="start">按品类看账</text>
-<text x="217" y="570.5" font-size="26" fill="#465D67" font-weight="450" text-anchor="start">分别看收入增量</text>
-<text x="217" y="601.5" font-size="26" fill="#465D67" font-weight="450" text-anchor="start">毛利、存货和增长率</text>
-<rect x="29" y="687" width="902" height="174" rx="18" fill="#163C46" stroke="none" stroke-width="2"/>
-<rect x="48" y="706" width="5" height="31" rx="2" fill="#35776D" stroke="none" stroke-width="2"/>
-<text x="66" y="736" font-size="29" fill="#FFFFFF" font-weight="680" text-anchor="start">百分比很好看时，也要问这个品类实际增加了多少收入。</text>
-<text x="66" y="776" font-size="23" fill="#D8E9E5" font-weight="450" text-anchor="start">检验：品类利润和库存是否支持继续扩张？</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 890" width="960" height="890" role="img" aria-labelledby="title desc" font-family="-apple-system, BlinkMacSystemFont, Helvetica Neue, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" data-visual-system="apple-editorial-v47"><title id="title">运动品牌增长慢了，先看哪张表？</title><desc id="desc">服装、鞋类和赞助｜增速与增量。贴身运动衣：从排汗和贴身需求 ， 切入运动场景；扩展到鞋类：新类别有新对手 ， 顾客未必自动迁移；按品类看账：分别看收入增量 ， 毛利、存货和增长率。百分比很好看时，也要问这个品类实际增加了多少收入。 检验：品类利润和库存是否支持继续扩张？</desc><defs><marker id="arr" viewBox="0 0 10 10" refX="8.7" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#8e4737"/></marker><marker id="arrStart" viewBox="0 0 10 10" refX="1.3" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M10 0 0 5 10 10z" fill="#8e4737"/></marker></defs>
+<rect x="1" y="1" width="958" height="888" rx="24" fill="#f5f5f7" stroke="#d2d2d7" stroke-width="2"/>
+<rect x="30" y="29" width="7" height="104" rx="3" fill="#8e4737" stroke="none" stroke-width="2"/>
+<text x="54" y="71" font-size="40" fill="#1d1d1f" font-weight="760" text-anchor="start">运动品牌增长慢了，先看哪张表？</text>
+<text x="55" y="112" font-size="23" fill="#834334" font-weight="650" text-anchor="start">服装、鞋类和赞助｜增速与增量</text>
+<rect x="44" y="167" width="405" height="266" rx="19" fill="#ffffff" stroke="#d2d2d7" stroke-width="2"/>
+<rect x="208.5" y="185" width="76" height="76" rx="18" fill="#e8e8ed" stroke="none" stroke-width="2"/>
+<g transform="translate(218.5 195) scale(0.875)" fill="none" stroke="#8e4737" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"><path d="m20 7 12 6 12-6 15 12-10 14-7-5v30H22V28l-7 5L5 19zM20 7q12 19 24 0"/></g>
+<text x="246.5" y="298" font-size="29" fill="#1d1d1f" font-weight="720" text-anchor="middle">贴身运动衣</text>
+<text x="246.5" y="332" font-size="25" fill="#515154" font-weight="460" text-anchor="middle">从排汗和贴身需求</text>
+<text x="246.5" y="361" font-size="25" fill="#515154" font-weight="460" text-anchor="middle">切入运动场景</text>
+<rect x="511" y="167" width="405" height="266" rx="19" fill="#e8e8ed" stroke="#8e4737" stroke-width="2"/>
+<rect x="675.5" y="185" width="76" height="76" rx="18" fill="#ffffff" stroke="none" stroke-width="2"/>
+<g transform="translate(685.5 195) scale(0.875)" fill="none" stroke="#8e4737" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"><path d="M8 9 17 8l12 23 9 7 13 4q8 3 8 11H5v-8l4-9zM5 53h54M22 27l10-4m-7 12 10-4m-4 11 10-4"/></g>
+<text x="713.5" y="298" font-size="29" fill="#1d1d1f" font-weight="720" text-anchor="middle">扩展到鞋类</text>
+<text x="713.5" y="332" font-size="25" fill="#515154" font-weight="460" text-anchor="middle">新类别有新对手</text>
+<text x="713.5" y="361" font-size="25" fill="#515154" font-weight="460" text-anchor="middle">顾客未必自动迁移</text>
+<path d="M456 298 L503 298" fill="none" stroke="#8e4737" stroke-width="4.5" stroke-linecap="round" marker-end="url(#arr)"/>
+<path d="M246 436 V464 H480 V482" fill="none" stroke="#8e4737" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M714 436 V464 H480 V482" fill="none" stroke="#8e4737" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<rect x="102" y="489" width="756" height="132" rx="19" fill="#e8e8ed" stroke="#8e4737" stroke-width="2"/>
+<rect x="122" y="518" width="74" height="74" rx="15" fill="#ffffff" stroke="none" stroke-width="2"/>
+<g transform="translate(132 528) scale(0.84375)" fill="none" stroke="#8e4737" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"><path d="M8 7v49h50M16 45l13-14 10 8 16-24M46 15h9v9"/><path d="M16 51v5m15-5v5m15-5v5"/></g>
+<text x="217" y="532.5" font-size="29" fill="#1d1d1f" font-weight="700" text-anchor="start">按品类看账</text>
+<text x="217" y="570.5" font-size="26" fill="#515154" font-weight="450" text-anchor="start">分别看收入增量</text>
+<text x="217" y="601.5" font-size="26" fill="#515154" font-weight="450" text-anchor="start">毛利、存货和增长率</text>
+<rect x="29" y="687" width="902" height="174" rx="18" fill="#ffffff" stroke="none" stroke-width="2"/>
+<rect x="48" y="706" width="5" height="31" rx="2" fill="#307c70" stroke="none" stroke-width="2"/>
+<text x="66" y="736" font-size="29" fill="#1d1d1f" font-weight="680" text-anchor="start">百分比很好看时，也要问这个品类实际增加了多少收入。</text>
+<text x="66" y="776" font-size="23" fill="#515154" font-weight="450" text-anchor="start">检验：品类利润和库存是否支持继续扩张？</text>
 </svg>

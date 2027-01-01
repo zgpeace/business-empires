@@ -1,30 +1,30 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 890" width="960" height="890" role="img" aria-labelledby="title desc" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><title id="title">为什么鞋底来自一台早餐模具？</title><desc id="desc">华夫饼鞋底｜观察、试验、产品。运动员问题：新跑道需要抓地 ， 还要兼顾轻量；教练试验：用方格纹路 ， 反复观察和调整；跑鞋产品：让运动员穿着验证 ， 有效才推广。好点子不是从商标开始，而从真实使用中的麻烦开始。 检验：抓地、重量和耐久是否在实际运动中改善？</desc><defs><marker id="arr" viewBox="0 0 10 10" refX="8.7" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#35664F"/></marker><marker id="arrStart" viewBox="0 0 10 10" refX="1.3" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M10 0 0 5 10 10z" fill="#35664F"/></marker></defs>
-<rect x="1" y="1" width="958" height="888" rx="24" fill="#F8FAF8" stroke="#D3DFDC" stroke-width="2"/>
-<rect x="30" y="29" width="7" height="104" rx="3" fill="#35664F" stroke="none" stroke-width="2"/>
-<text x="54" y="71" font-size="40" fill="#162D38" font-weight="760" text-anchor="start">为什么鞋底来自一台早餐模具？</text>
-<text x="55" y="112" font-size="23" fill="#35664F" font-weight="650" text-anchor="start">华夫饼鞋底｜观察、试验、产品</text>
-<rect x="46" y="153" width="868" height="130" rx="19" fill="#FFFFFF" stroke="#B6C7C9" stroke-width="2"/>
-<rect x="66" y="181" width="74" height="74" rx="15" fill="#E5F2E9" stroke="none" stroke-width="2"/>
-<g transform="translate(76 191) scale(0.84375)" fill="none" stroke="#35664F" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"><path d="M8 9 17 8l12 23 9 7 13 4q8 3 8 11H5v-8l4-9zM5 53h54M22 27l10-4m-7 12 10-4m-4 11 10-4"/></g>
-<text x="161" y="195.5" font-size="29" fill="#162D38" font-weight="700" text-anchor="start">运动员问题</text>
-<text x="161" y="233.5" font-size="26" fill="#465D67" font-weight="450" text-anchor="start">新跑道需要抓地</text>
-<text x="161" y="264.5" font-size="26" fill="#465D67" font-weight="450" text-anchor="start">还要兼顾轻量</text>
-<rect x="46" y="324" width="868" height="130" rx="19" fill="#E5F2E9" stroke="#35664F" stroke-width="2"/>
-<rect x="66" y="352" width="74" height="74" rx="15" fill="#FFFFFF" stroke="none" stroke-width="2"/>
-<g transform="translate(76 362) scale(0.84375)" fill="none" stroke="#35664F" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"><rect x="8" y="8" width="20" height="20" rx="3"/><rect x="36" y="8" width="20" height="20" rx="3"/><rect x="8" y="36" width="20" height="20" rx="3"/><rect x="36" y="36" width="20" height="20" rx="3"/></g>
-<text x="161" y="366.5" font-size="29" fill="#162D38" font-weight="700" text-anchor="start">教练试验</text>
-<text x="161" y="404.5" font-size="26" fill="#465D67" font-weight="450" text-anchor="start">用方格纹路</text>
-<text x="161" y="435.5" font-size="26" fill="#465D67" font-weight="450" text-anchor="start">反复观察和调整</text>
-<rect x="46" y="495" width="868" height="130" rx="19" fill="#FFFFFF" stroke="#B6C7C9" stroke-width="2"/>
-<rect x="66" y="523" width="74" height="74" rx="15" fill="#E5F2E9" stroke="none" stroke-width="2"/>
-<g transform="translate(76 533) scale(0.84375)" fill="none" stroke="#35664F" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"><path d="M8 9 17 8l12 23 9 7 13 4q8 3 8 11H5v-8l4-9zM5 53h54M22 27l10-4m-7 12 10-4m-4 11 10-4"/></g>
-<text x="161" y="537.5" font-size="29" fill="#162D38" font-weight="700" text-anchor="start">跑鞋产品</text>
-<text x="161" y="575.5" font-size="26" fill="#465D67" font-weight="450" text-anchor="start">让运动员穿着验证</text>
-<text x="161" y="606.5" font-size="26" fill="#465D67" font-weight="450" text-anchor="start">有效才推广</text>
-<path d="M480 288 L480 316" fill="none" stroke="#35664F" stroke-width="4.5" stroke-linecap="round" marker-end="url(#arr)"/>
-<path d="M480 459 L480 487" fill="none" stroke="#35664F" stroke-width="4.5" stroke-linecap="round" marker-end="url(#arr)"/>
-<rect x="29" y="687" width="902" height="174" rx="18" fill="#163C46" stroke="none" stroke-width="2"/>
-<rect x="48" y="706" width="5" height="31" rx="2" fill="#BD642B" stroke="none" stroke-width="2"/>
-<text x="66" y="736" font-size="29" fill="#FFFFFF" font-weight="680" text-anchor="start">好点子不是从商标开始，而从真实使用中的麻烦开始。</text>
-<text x="66" y="776" font-size="23" fill="#D8E9E5" font-weight="450" text-anchor="start">检验：抓地、重量和耐久是否在实际运动中改善？</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 890" width="960" height="890" role="img" aria-labelledby="title desc" font-family="-apple-system, BlinkMacSystemFont, Helvetica Neue, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" data-visual-system="apple-editorial-v47"><title id="title">为什么鞋底来自一台早餐模具？</title><desc id="desc">华夫饼鞋底｜观察、试验、产品。运动员问题：新跑道需要抓地 ， 还要兼顾轻量；教练试验：用方格纹路 ， 反复观察和调整；跑鞋产品：让运动员穿着验证 ， 有效才推广。好点子不是从商标开始，而从真实使用中的麻烦开始。 检验：抓地、重量和耐久是否在实际运动中改善？</desc><defs><marker id="arr" viewBox="0 0 10 10" refX="8.7" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#2b7050"/></marker><marker id="arrStart" viewBox="0 0 10 10" refX="1.3" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M10 0 0 5 10 10z" fill="#2b7050"/></marker></defs>
+<rect x="1" y="1" width="958" height="888" rx="24" fill="#f5f5f7" stroke="#d2d2d7" stroke-width="2"/>
+<rect x="30" y="29" width="7" height="104" rx="3" fill="#2b7050" stroke="none" stroke-width="2"/>
+<text x="54" y="71" font-size="40" fill="#1d1d1f" font-weight="760" text-anchor="start">为什么鞋底来自一台早餐模具？</text>
+<text x="55" y="112" font-size="23" fill="#2c6f50" font-weight="650" text-anchor="start">华夫饼鞋底｜观察、试验、产品</text>
+<rect x="46" y="153" width="868" height="130" rx="19" fill="#ffffff" stroke="#d2d2d7" stroke-width="2"/>
+<rect x="66" y="181" width="74" height="74" rx="15" fill="#e8e8ed" stroke="none" stroke-width="2"/>
+<g transform="translate(76 191) scale(0.84375)" fill="none" stroke="#2b7050" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"><path d="M8 9 17 8l12 23 9 7 13 4q8 3 8 11H5v-8l4-9zM5 53h54M22 27l10-4m-7 12 10-4m-4 11 10-4"/></g>
+<text x="161" y="195.5" font-size="29" fill="#1d1d1f" font-weight="700" text-anchor="start">运动员问题</text>
+<text x="161" y="233.5" font-size="26" fill="#515154" font-weight="450" text-anchor="start">新跑道需要抓地</text>
+<text x="161" y="264.5" font-size="26" fill="#515154" font-weight="450" text-anchor="start">还要兼顾轻量</text>
+<rect x="46" y="324" width="868" height="130" rx="19" fill="#e8e8ed" stroke="#2b7050" stroke-width="2"/>
+<rect x="66" y="352" width="74" height="74" rx="15" fill="#ffffff" stroke="none" stroke-width="2"/>
+<g transform="translate(76 362) scale(0.84375)" fill="none" stroke="#2b7050" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"><rect x="8" y="8" width="20" height="20" rx="3"/><rect x="36" y="8" width="20" height="20" rx="3"/><rect x="8" y="36" width="20" height="20" rx="3"/><rect x="36" y="36" width="20" height="20" rx="3"/></g>
+<text x="161" y="366.5" font-size="29" fill="#1d1d1f" font-weight="700" text-anchor="start">教练试验</text>
+<text x="161" y="404.5" font-size="26" fill="#515154" font-weight="450" text-anchor="start">用方格纹路</text>
+<text x="161" y="435.5" font-size="26" fill="#515154" font-weight="450" text-anchor="start">反复观察和调整</text>
+<rect x="46" y="495" width="868" height="130" rx="19" fill="#ffffff" stroke="#d2d2d7" stroke-width="2"/>
+<rect x="66" y="523" width="74" height="74" rx="15" fill="#e8e8ed" stroke="none" stroke-width="2"/>
+<g transform="translate(76 533) scale(0.84375)" fill="none" stroke="#2b7050" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"><path d="M8 9 17 8l12 23 9 7 13 4q8 3 8 11H5v-8l4-9zM5 53h54M22 27l10-4m-7 12 10-4m-4 11 10-4"/></g>
+<text x="161" y="537.5" font-size="29" fill="#1d1d1f" font-weight="700" text-anchor="start">跑鞋产品</text>
+<text x="161" y="575.5" font-size="26" fill="#515154" font-weight="450" text-anchor="start">让运动员穿着验证</text>
+<text x="161" y="606.5" font-size="26" fill="#515154" font-weight="450" text-anchor="start">有效才推广</text>
+<path d="M480 288 L480 316" fill="none" stroke="#2b7050" stroke-width="4.5" stroke-linecap="round" marker-end="url(#arr)"/>
+<path d="M480 459 L480 487" fill="none" stroke="#2b7050" stroke-width="4.5" stroke-linecap="round" marker-end="url(#arr)"/>
+<rect x="29" y="687" width="902" height="174" rx="18" fill="#ffffff" stroke="none" stroke-width="2"/>
+<rect x="48" y="706" width="5" height="31" rx="2" fill="#bd642b" stroke="none" stroke-width="2"/>
+<text x="66" y="736" font-size="29" fill="#1d1d1f" font-weight="680" text-anchor="start">好点子不是从商标开始，而从真实使用中的麻烦开始。</text>
+<text x="66" y="776" font-size="23" fill="#515154" font-weight="450" text-anchor="start">检验：抓地、重量和耐久是否在实际运动中改善？</text>
 </svg>

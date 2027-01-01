@@ -248,5 +248,5 @@ $("#image-motion").addEventListener("click",e=>toggleMotion(e.currentTarget,$("#
 $("#close-image").addEventListener("click",()=>$("#image-dialog").close());
 $("#image-dialog").addEventListener("close",()=>$("#enlarged-image").removeAttribute("src"));
 window.addEventListener("hashchange",()=>{if(book)route()});
-fetch("assets/book.json?v=civilization-ai-v46-20270101").then(r=>{if(!r.ok)throw Error("data unavailable");return r.json()}).then(b=>{book=b;companies=Object.fromEntries(b.companies.map(c=>[c.slug,c]));route()}).catch(e=>{console.error(e);el.innerHTML='<div class="panel"><h1>资料未加载</h1><p>请通过网页服务器打开本站，或直接查看完整原书。</p><a href="README.html">原书目录</a> · <a href="https://github.com/zgpeace/business-empires">GitHub</a></div>'});
+fetch("assets/book.json?v=apple-editorial-v47-20270101").then(r=>{if(!r.ok)throw Error("data unavailable");return r.json()}).then(b=>{book=b;companies=Object.fromEntries(b.companies.map(c=>[c.slug,c]));route()}).catch(e=>{console.error(e);el.innerHTML='<div class="panel"><h1>资料未加载</h1><p>请通过网页服务器打开本站，或直接查看完整原书。</p><a href="README.html">原书目录</a> · <a href="https://github.com/zgpeace/business-empires">GitHub</a></div>'});
 

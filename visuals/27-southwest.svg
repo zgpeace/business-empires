@@ -1,31 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 890" width="960" height="890" role="img" aria-labelledby="title desc" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif"><title id="title">少一架飞机，怎么保住原班次？</title><desc id="desc">1972 年｜十分钟过站的起点。四架飞机：旧班表 ， 固定资产压力；三架飞机：出售一架 ， 重新组织地面工作；更快周转：缩短机场停留 ， 尽量维护航班。不是让飞机飞得更快，而是在地面减少等待。 检验：节省时间能否保持安全、服务和可靠性？</desc><defs><marker id="arr" viewBox="0 0 10 10" refX="8.7" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#5B537A"/></marker><marker id="arrStart" viewBox="0 0 10 10" refX="1.3" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M10 0 0 5 10 10z" fill="#5B537A"/></marker></defs>
-<rect x="1" y="1" width="958" height="888" rx="24" fill="#F8FAF8" stroke="#D3DFDC" stroke-width="2"/>
-<rect x="30" y="29" width="7" height="104" rx="3" fill="#5B537A" stroke="none" stroke-width="2"/>
-<text x="54" y="71" font-size="40" fill="#162D38" font-weight="760" text-anchor="start">少一架飞机，怎么保住原班次？</text>
-<text x="55" y="112" font-size="23" fill="#5B537A" font-weight="650" text-anchor="start">1972 年｜十分钟过站的起点</text>
-<rect x="44" y="167" width="405" height="266" rx="19" fill="#FFFFFF" stroke="#B6C7C9" stroke-width="2"/>
-<rect x="208.5" y="185" width="76" height="76" rx="18" fill="#F0EDF6" stroke="none" stroke-width="2"/>
-<g transform="translate(218.5 195) scale(0.875)" fill="none" stroke="#5B537A" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"><path d="M32 5c5 0 7 7 7 20l19 13v7l-19-7v9l8 8v4l-15-5-15 5v-4l8-8v-9L6 45v-7l19-13c0-13 2-20 7-20z"/></g>
-<text x="246.5" y="298" font-size="29" fill="#162D38" font-weight="720" text-anchor="middle">四架飞机</text>
-<text x="246.5" y="332" font-size="25" fill="#465D67" font-weight="460" text-anchor="middle">旧班表</text>
-<text x="246.5" y="361" font-size="25" fill="#465D67" font-weight="460" text-anchor="middle">固定资产压力</text>
-<rect x="511" y="167" width="405" height="266" rx="19" fill="#F0EDF6" stroke="#5B537A" stroke-width="2"/>
-<rect x="675.5" y="185" width="76" height="76" rx="18" fill="#FFFFFF" stroke="none" stroke-width="2"/>
-<g transform="translate(685.5 195) scale(0.875)" fill="none" stroke="#5B537A" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"><path d="M32 5c5 0 7 7 7 20l19 13v7l-19-7v9l8 8v4l-15-5-15 5v-4l8-8v-9L6 45v-7l19-13c0-13 2-20 7-20z"/></g>
-<text x="713.5" y="298" font-size="29" fill="#162D38" font-weight="720" text-anchor="middle">三架飞机</text>
-<text x="713.5" y="332" font-size="25" fill="#465D67" font-weight="460" text-anchor="middle">出售一架</text>
-<text x="713.5" y="361" font-size="25" fill="#465D67" font-weight="460" text-anchor="middle">重新组织地面工作</text>
-<path d="M456 298 L503 298" fill="none" stroke="#5B537A" stroke-width="4.5" stroke-linecap="round" marker-end="url(#arr)"/>
-<path d="M246 436 V464 H480 V482" fill="none" stroke="#5B537A" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M714 436 V464 H480 V482" fill="none" stroke="#5B537A" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
-<rect x="102" y="489" width="756" height="132" rx="19" fill="#F0EDF6" stroke="#5B537A" stroke-width="2"/>
-<rect x="122" y="518" width="74" height="74" rx="15" fill="#FFFFFF" stroke="none" stroke-width="2"/>
-<g transform="translate(132 528) scale(0.84375)" fill="none" stroke="#5B537A" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"><circle cx="32" cy="32" r="25"/><path d="M32 17v15l12 8M32 8v4m24 20h-4M32 56v-4M8 32h4"/></g>
-<text x="217" y="532.5" font-size="29" fill="#162D38" font-weight="700" text-anchor="start">更快周转</text>
-<text x="217" y="570.5" font-size="26" fill="#465D67" font-weight="450" text-anchor="start">缩短机场停留</text>
-<text x="217" y="601.5" font-size="26" fill="#465D67" font-weight="450" text-anchor="start">尽量维护航班</text>
-<rect x="29" y="687" width="902" height="174" rx="18" fill="#163C46" stroke="none" stroke-width="2"/>
-<rect x="48" y="706" width="5" height="31" rx="2" fill="#C98541" stroke="none" stroke-width="2"/>
-<text x="66" y="736" font-size="29" fill="#FFFFFF" font-weight="680" text-anchor="start">不是让飞机飞得更快，而是在地面减少等待。</text>
-<text x="66" y="776" font-size="23" fill="#D8E9E5" font-weight="450" text-anchor="start">检验：节省时间能否保持安全、服务和可靠性？</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 890" width="960" height="890" role="img" aria-labelledby="title desc" font-family="-apple-system, BlinkMacSystemFont, Helvetica Neue, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" data-visual-system="apple-editorial-v47"><title id="title">少一架飞机，怎么保住原班次？</title><desc id="desc">1972 年｜十分钟过站的起点。四架飞机：旧班表 ， 固定资产压力；三架飞机：出售一架 ， 重新组织地面工作；更快周转：缩短机场停留 ， 尽量维护航班。不是让飞机飞得更快，而是在地面减少等待。 检验：节省时间能否保持安全、服务和可靠性？</desc><defs><marker id="arr" viewBox="0 0 10 10" refX="8.7" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M0 0 10 5 0 10z" fill="#6e6e73"/></marker><marker id="arrStart" viewBox="0 0 10 10" refX="1.3" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto"><path d="M10 0 0 5 10 10z" fill="#6e6e73"/></marker></defs>
+<rect x="1" y="1" width="958" height="888" rx="24" fill="#f5f5f7" stroke="#d2d2d7" stroke-width="2"/>
+<rect x="30" y="29" width="7" height="104" rx="3" fill="#6e6e73" stroke="none" stroke-width="2"/>
+<text x="54" y="71" font-size="40" fill="#1d1d1f" font-weight="760" text-anchor="start">少一架飞机，怎么保住原班次？</text>
+<text x="55" y="112" font-size="23" fill="#6e6e73" font-weight="650" text-anchor="start">1972 年｜十分钟过站的起点</text>
+<rect x="44" y="167" width="405" height="266" rx="19" fill="#ffffff" stroke="#d2d2d7" stroke-width="2"/>
+<rect x="208.5" y="185" width="76" height="76" rx="18" fill="#e8e8ed" stroke="none" stroke-width="2"/>
+<g transform="translate(218.5 195) scale(0.875)" fill="none" stroke="#6e6e73" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"><path d="M32 5c5 0 7 7 7 20l19 13v7l-19-7v9l8 8v4l-15-5-15 5v-4l8-8v-9L6 45v-7l19-13c0-13 2-20 7-20z"/></g>
+<text x="246.5" y="298" font-size="29" fill="#1d1d1f" font-weight="720" text-anchor="middle">四架飞机</text>
+<text x="246.5" y="332" font-size="25" fill="#515154" font-weight="460" text-anchor="middle">旧班表</text>
+<text x="246.5" y="361" font-size="25" fill="#515154" font-weight="460" text-anchor="middle">固定资产压力</text>
+<rect x="511" y="167" width="405" height="266" rx="19" fill="#e8e8ed" stroke="#6e6e73" stroke-width="2"/>
+<rect x="675.5" y="185" width="76" height="76" rx="18" fill="#ffffff" stroke="none" stroke-width="2"/>
+<g transform="translate(685.5 195) scale(0.875)" fill="none" stroke="#6e6e73" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"><path d="M32 5c5 0 7 7 7 20l19 13v7l-19-7v9l8 8v4l-15-5-15 5v-4l8-8v-9L6 45v-7l19-13c0-13 2-20 7-20z"/></g>
+<text x="713.5" y="298" font-size="29" fill="#1d1d1f" font-weight="720" text-anchor="middle">三架飞机</text>
+<text x="713.5" y="332" font-size="25" fill="#515154" font-weight="460" text-anchor="middle">出售一架</text>
+<text x="713.5" y="361" font-size="25" fill="#515154" font-weight="460" text-anchor="middle">重新组织地面工作</text>
+<path d="M456 298 L503 298" fill="none" stroke="#6e6e73" stroke-width="4.5" stroke-linecap="round" marker-end="url(#arr)"/>
+<path d="M246 436 V464 H480 V482" fill="none" stroke="#6e6e73" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M714 436 V464 H480 V482" fill="none" stroke="#6e6e73" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arr)"/>
+<rect x="102" y="489" width="756" height="132" rx="19" fill="#e8e8ed" stroke="#6e6e73" stroke-width="2"/>
+<rect x="122" y="518" width="74" height="74" rx="15" fill="#ffffff" stroke="none" stroke-width="2"/>
+<g transform="translate(132 528) scale(0.84375)" fill="none" stroke="#6e6e73" stroke-width="2.7" stroke-linejoin="round" stroke-linecap="round"><circle cx="32" cy="32" r="25"/><path d="M32 17v15l12 8M32 8v4m24 20h-4M32 56v-4M8 32h4"/></g>
+<text x="217" y="532.5" font-size="29" fill="#1d1d1f" font-weight="700" text-anchor="start">更快周转</text>
+<text x="217" y="570.5" font-size="26" fill="#515154" font-weight="450" text-anchor="start">缩短机场停留</text>
+<text x="217" y="601.5" font-size="26" fill="#515154" font-weight="450" text-anchor="start">尽量维护航班</text>
+<rect x="29" y="687" width="902" height="174" rx="18" fill="#ffffff" stroke="none" stroke-width="2"/>
+<rect x="48" y="706" width="5" height="31" rx="2" fill="#935e2a" stroke="none" stroke-width="2"/>
+<text x="66" y="736" font-size="29" fill="#1d1d1f" font-weight="680" text-anchor="start">不是让飞机飞得更快，而是在地面减少等待。</text>
+<text x="66" y="776" font-size="23" fill="#515154" font-weight="450" text-anchor="start">检验：节省时间能否保持安全、服务和可靠性？</text>
 </svg>

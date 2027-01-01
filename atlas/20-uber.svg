@@ -1,47 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="730" viewBox="0 0 1160 730" font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"><title>Uber · 城市出行供需调度</title>
-<rect x="0" y="0" width="1160" height="730" fill="#f6f3e9" rx="0"/>
-<rect x="0" y="0" width="1160" height="163" fill="#102f39" rx="0"/>
-<path transform="translate(47 32)" d="M3 10h26v24H3Z M29 19h9l7 9v6H29 M16 37a5 5 0 1 1-10 0 5 5 0 1 1 10 0 M42 37a5 5 0 1 1-10 0 5 5 0 1 1 10 0" fill="none" stroke="#ffd07a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="114" y="65" fill="#fffdf6" font-size="42" font-weight="700">Uber</text>
-<text x="114" y="119" fill="#a8dbd0" font-size="27" font-weight="500">城市出行供需调度</text>
-<text x="830" y="64" fill="#ffd07a" font-size="23" font-weight="600">图解商业帝国   /   20</text>
-<text x="830" y="119" fill="#fffdf6" font-size="28" font-weight="600">出行与交付</text>
-<rect x="0" y="163" width="1160" height="92" fill="#f8e6bf" rx="0"/>
-<text x="48" y="220" fill="#7a4418" font-size="25" font-weight="700">市场缺口</text>
-<text x="211" y="221" fill="#102f39" font-size="30" font-weight="650">空车和乘客只隔几条街，双方却看不见对方</text>
-<rect x="195" y="309" width="4" height="352" fill="#287349" rx="0"/>
-<circle cx="197" cy="309" r="15" fill="#287349"/>
-<circle cx="197" cy="309" r="7" fill="#fffdf6"/>
-<text x="36" y="318" fill="#287349" font-size="25" font-weight="700">2009</text>
-<text x="243" y="319" fill="#102f39" font-size="29" font-weight="700">坎普和卡兰尼克创业</text>
-<text x="656" y="319" fill="#287349" font-size="31" font-weight="600">→</text>
-<text x="709" y="318" fill="#455e65" font-size="27" font-weight="500">从高端叫车起步</text>
-<rect x="239" y="353" width="870" height="1" fill="#cccfc6" rx="0"/>
-<circle cx="197" cy="397" r="15" fill="#287349"/>
-<circle cx="197" cy="397" r="7" fill="#fffdf6"/>
-<text x="36" y="406" fill="#287349" font-size="25" font-weight="700">手机叫车</text>
-<text x="243" y="407" fill="#102f39" font-size="29" font-weight="700">定位连接司机和乘客</text>
-<text x="656" y="407" fill="#287349" font-size="31" font-weight="600">→</text>
-<text x="709" y="406" fill="#455e65" font-size="27" font-weight="500">把支付也放进应用</text>
-<rect x="239" y="441" width="870" height="1" fill="#cccfc6" rx="0"/>
-<circle cx="197" cy="485" r="15" fill="#287349"/>
-<circle cx="197" cy="485" r="7" fill="#fffdf6"/>
-<text x="36" y="494" fill="#287349" font-size="25" font-weight="700">供需高峰</text>
-<text x="243" y="495" fill="#102f39" font-size="29" font-weight="700">用动态价格调整供需</text>
-<text x="656" y="495" fill="#287349" font-size="31" font-weight="600">→</text>
-<text x="709" y="494" fill="#455e65" font-size="27" font-weight="500">涨价可能同时赶走乘客</text>
-<rect x="239" y="529" width="870" height="1" fill="#cccfc6" rx="0"/>
-<circle cx="197" cy="573" r="15" fill="#287349"/>
-<circle cx="197" cy="573" r="7" fill="#fffdf6"/>
-<text x="36" y="582" fill="#287349" font-size="25" font-weight="700">扩城之后</text>
-<text x="243" y="583" fill="#102f39" font-size="29" font-weight="700">本地规则和供给不同</text>
-<text x="656" y="583" fill="#287349" font-size="31" font-weight="600">→</text>
-<text x="709" y="582" fill="#455e65" font-size="27" font-weight="500">每个城市要重新组织车源</text>
-<rect x="239" y="617" width="870" height="1" fill="#cccfc6" rx="0"/>
-<circle cx="197" cy="661" r="15" fill="#287349"/>
-<text x="36" y="670" fill="#287349" font-size="25" font-weight="700">2026</text>
-<text x="243" y="671" fill="#102f39" font-size="29" font-weight="700">出行配送增长</text>
-<text x="656" y="671" fill="#287349" font-size="31" font-weight="600">→</text>
-<text x="709" y="670" fill="#455e65" font-size="27" font-weight="500">总成交额不等于收入</text>
-<rect x="0" y="720" width="1160" height="10" fill="#287349" rx="0"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="730" viewBox="0 0 1160 730" font-family="-apple-system, BlinkMacSystemFont, Helvetica Neue, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" data-visual-system="apple-editorial-v47"><title>Uber · 城市出行供需调度</title>
+<rect x="0" y="0" width="1160" height="730" fill="#f5f5f7" rx="0"/>
+<rect x="0" y="0" width="1160" height="163" fill="#ffffff" rx="0"/>
+<path transform="translate(47 32)" d="M3 10h26v24H3Z M29 19h9l7 9v6H29 M16 37a5 5 0 1 1-10 0 5 5 0 1 1 10 0 M42 37a5 5 0 1 1-10 0 5 5 0 1 1 10 0" fill="none" stroke="#0066cc" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="114" y="65" fill="#1d1d1f" font-size="42" font-weight="700">Uber</text>
+<text x="114" y="119" fill="#6e6e73" font-size="27" font-weight="500">城市出行供需调度</text>
+<text x="830" y="64" fill="#0066cc" font-size="23" font-weight="600">图解商业帝国   /   20</text>
+<text x="830" y="119" fill="#1d1d1f" font-size="28" font-weight="600">出行与交付</text>
+<rect x="0" y="163" width="1160" height="92" fill="#eaf3ff" rx="0"/>
+<text x="48" y="220" fill="#0066cc" font-size="25" font-weight="700">市场缺口</text>
+<text x="211" y="221" fill="#1d1d1f" font-size="30" font-weight="650">空车和乘客只隔几条街，双方却看不见对方</text>
+<rect x="195" y="309" width="4" height="352" fill="#0066cc" rx="0"/>
+<circle cx="197" cy="309" r="15" fill="#0066cc"/>
+<circle cx="197" cy="309" r="7" fill="#ffffff"/>
+<text x="36" y="318" fill="#0066cc" font-size="25" font-weight="700">2009</text>
+<text x="243" y="319" fill="#1d1d1f" font-size="29" font-weight="700">坎普和卡兰尼克创业</text>
+<text x="656" y="319" fill="#0066cc" font-size="31" font-weight="600">→</text>
+<text x="709" y="318" fill="#515154" font-size="27" font-weight="500">从高端叫车起步</text>
+<rect x="239" y="353" width="870" height="1" fill="#d2d2d7" rx="0"/>
+<circle cx="197" cy="397" r="15" fill="#0066cc"/>
+<circle cx="197" cy="397" r="7" fill="#ffffff"/>
+<text x="36" y="406" fill="#0066cc" font-size="25" font-weight="700">手机叫车</text>
+<text x="243" y="407" fill="#1d1d1f" font-size="29" font-weight="700">定位连接司机和乘客</text>
+<text x="656" y="407" fill="#0066cc" font-size="31" font-weight="600">→</text>
+<text x="709" y="406" fill="#515154" font-size="27" font-weight="500">把支付也放进应用</text>
+<rect x="239" y="441" width="870" height="1" fill="#d2d2d7" rx="0"/>
+<circle cx="197" cy="485" r="15" fill="#0066cc"/>
+<circle cx="197" cy="485" r="7" fill="#ffffff"/>
+<text x="36" y="494" fill="#0066cc" font-size="25" font-weight="700">供需高峰</text>
+<text x="243" y="495" fill="#1d1d1f" font-size="29" font-weight="700">用动态价格调整供需</text>
+<text x="656" y="495" fill="#0066cc" font-size="31" font-weight="600">→</text>
+<text x="709" y="494" fill="#515154" font-size="27" font-weight="500">涨价可能同时赶走乘客</text>
+<rect x="239" y="529" width="870" height="1" fill="#d2d2d7" rx="0"/>
+<circle cx="197" cy="573" r="15" fill="#0066cc"/>
+<circle cx="197" cy="573" r="7" fill="#ffffff"/>
+<text x="36" y="582" fill="#0066cc" font-size="25" font-weight="700">扩城之后</text>
+<text x="243" y="583" fill="#1d1d1f" font-size="29" font-weight="700">本地规则和供给不同</text>
+<text x="656" y="583" fill="#0066cc" font-size="31" font-weight="600">→</text>
+<text x="709" y="582" fill="#515154" font-size="27" font-weight="500">每个城市要重新组织车源</text>
+<rect x="239" y="617" width="870" height="1" fill="#d2d2d7" rx="0"/>
+<circle cx="197" cy="661" r="15" fill="#0066cc"/>
+<text x="36" y="670" fill="#0066cc" font-size="25" font-weight="700">2026</text>
+<text x="243" y="671" fill="#1d1d1f" font-size="29" font-weight="700">出行配送增长</text>
+<text x="656" y="671" fill="#0066cc" font-size="31" font-weight="600">→</text>
+<text x="709" y="670" fill="#515154" font-size="27" font-weight="500">总成交额不等于收入</text>
+<rect x="0" y="720" width="1160" height="10" fill="#f5f5f7" rx="0"/>
 </svg>

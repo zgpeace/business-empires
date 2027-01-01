@@ -83,10 +83,10 @@ def japan(d):
     for i,(label,y1,v1,y2,v2) in enumerate(values):
         x=48+i*(pw+gap); y=658;barx=x+87;barw=pw-185
         s.text(x,y,label,28,INK,True)
-        for j,(year,v,col) in enumerate([(y1,v1,'#afbec0'),(y2,v2,'#23796b')]):
+        for j,(year,v,col) in enumerate([(y1,v1,'#a5bddb'),(y2,v2,'#0066cc')]):
             yy=y+30+j*55
             s.text(x,yy+26,year,22,MUTED,j==1)
-            s.rect(barx,yy,barw,30,'#e3e8e5',r=5)
+            s.rect(barx,yy,barw,30,'#e8e8ed',r=5)
             s.rect(barx,yy,barw*v/100,30,col,r=5)
             s.text(x+pw-2,yy+26,f'{v:.1f}%',24,INK,j==1,'end')
     s.line(48,827,W-48,827,LINE,2)
@@ -95,13 +95,13 @@ def japan(d):
     s.text(48,1281,'日常出行与医疗服务 · 原创时代场景',20,MUTED)
     x=606; 
     s.text(x,933,'实际人均GDP',26,INK,True)
-    s.text(x,1003,'100',49,'#385d77',True);s.arrow(x+155,987,x+253,987,'#385d77',4)
-    s.text(x+286,1003,'147.4',49,'#257668',True);s.text(x+520,998,'+47.4%',33,'#257668',True)
+    s.text(x,1003,'100',49,'#515154',True);s.arrow(x+155,987,x+253,987,'#515154',4)
+    s.text(x+286,1003,'147.4',49,'#0066cc',True);s.text(x+520,998,'+47.4%',33,'#0066cc',True)
     s.text(x,1039,'1980=100（不变价人均产出指数，并非家庭收入）',22,MUTED)
     s.line(x,1063,W-48,1063,LINE,2)
     s.text(x,1108,'婴儿死亡率（每千名活产婴儿）',26,INK,True)
-    s.text(x,1178,'7.4',49,'#385d77',True);s.arrow(x+155,1162,x+253,1162,'#385d77',4)
-    s.text(x+286,1178,'4.6',49,'#257668',True);s.text(x+520,1173,'−37.8%',33,'#257668',True)
+    s.text(x,1178,'7.4',49,'#515154',True);s.arrow(x+155,1162,x+253,1162,'#515154',4)
+    s.text(x+286,1178,'4.6',49,'#0066cc',True);s.text(x+520,1173,'−37.8%',33,'#0066cc',True)
     s.para(x,1220,'医疗、公共卫生、安全监管和社会保障也创造健康。相关变化不是企业收入的单独因果证明。',W-48-x,23,MUTED,lh=28,maxlines=3)
     foot(s,d);return s.done(),h,[]
 def generate(d):
