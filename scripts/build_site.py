@@ -97,7 +97,7 @@ def build_data():
     for c in sorted(companies.values(),key=lambda x:int(x["slug"].split("-",1)[0])):
         galleries.append(dict(title=c["title"],src=c["diagram"],path=f"cases/{c['slug']}.html#图解开场",kind="企业机制",slug=c["slug"]))
     for p in products:
-        if p["diagram"]:
+        if p["diagram"] and not p["diagram"].startswith("history/civilization/deep/story-illustrations/"):
             galleries.append(dict(title=p["company"]+" · "+p["name"],src=p["diagram"],path=p["article"],kind="产品决策",slug=p["slug"]))
     for t in topics:
         for f in t["figures"]:
