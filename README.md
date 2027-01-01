@@ -221,7 +221,7 @@
 
 [创始人和人物故事](history/civilization/founders.md) · [52个历史决策故事](history/civilization/deep/strategy-atlas.md) · [四大文明图谱](history/civilization/deep/README.md) · [责任案例：反例和安全](history/civilization/deep/responsibility.md)
 
-[产品故事](products/README.md) · [文化及员工发展](culture/README.md) · [薪酬与晋升](compensation/README.md) · [SMART练习](frameworks/README.md) · [视觉图册](VISUAL-ATLAS.md) · [图源](credits.md)
+[产品故事](products/README.md) · [文化及员工发展](culture/README.md) · [薪酬与晋升](compensation/README.md) · [SMART练习](frameworks/README.md) · [跨企业比较](comparisons/README.md) · [视觉图册](VISUAL-ATLAS.md) · [图源](credits.md)
 
 ## 四、商业文明影响力排名与理由（全部91个）
 
