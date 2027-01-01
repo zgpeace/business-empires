@@ -1,5 +1,22 @@
 # 图片来源与许可
 
+<a id="v41"></a>
+
+## V4.1 · 商业文明的成长、断裂与重建
+
+五幅新增场景均为本书生成的 AI 辅助原创编辑插画，不是历史照片、考古现场或具体事件的写实记录。人物、建筑与运输器具以时代环境作示意；不能据图推断具体行动、真实身份与服装等细节。古埃及浮雕、古亚述泥板及相关学术研究以序章列出的档案原页核验，未将未确认许可的网页图像复制到仓库。
+
+- [古埃及：为什么女法老要把没药树运回家？](history/civilization/origins-images/egypt-scene.jpg)：哈特谢普苏特时代的埃及贸易物资与船运示意：书吏清点香料、木材和没药树，背景为底比斯一带。艺术复原，并非真实归港地点或具体仪式。
+- [青铜时代的停摆：港口消失，青铜从哪里来？](history/civilization/origins-images/bronze-scene.jpg)：受破坏的东地中海古代港口与停滞的商贸场景：闲置货船、空陶罐、寻找账目的人。乌加里特式概念复原，非遗址实景或具体袭击记录。
+- [罗马之后：普通人为什么可能买不到从前的好陶器？](history/civilization/origins-images/rome-scene.jpg)：晚期古代西部地中海的原创生活场景：昔日巨大基础设施旁仍有小规模市场、陶器与修补的船只。非某次罗马城事件的写实记录。
+- [第一次世界大战：一张全球商业网如何被撕裂？](history/civilization/origins-images/ww1-scene.jpg)：一战期间欧洲工业港的原创概念场景：商人查看账本、妇女参与生产，库存减少，远洋运输受阻。并非档案摄影或特定城市事件。
+- [第二次世界大战：为什么和平之后还要重建商业规则？](history/civilization/origins-images/ww2-scene.jpg)：1945—1948年欧洲战后民间重建的原创复原：工人修缮街道与生产设施，救援物资到达；非某一城市档案，不描绘战斗。
+
+- [商业文明的成长、断裂与重建](history/civilization/origins-images/civilization-resilience.jpg)：五幅原创场景与编辑机制文字组成的教学图解；事件并非单一因果顺序。
+- [战争与贸易证据](history/civilization/origins-images/war-trade-evidence.jpg)：依据 [IMF 2009](https://www.elibrary.imf.org/view/journals/024/2009/001/article-A005-en.xml) 和 [IMF 历史资料](https://www.elibrary.imf.org/display/book/9781451955255/ch001.xml) 重新绘制的两张不同口径数据图。指数计算为100×(1−63%)=37；不是世界贸易实际数量指数。
+
+[返回商业文明序章](BUSINESS-CIVILIZATION.md)。
+
 <a id="v37"></a>
 
 ## V3.7 · 商业文明序章｜2027-01-01

@@ -118,6 +118,8 @@ def build_data():
     civilization["origins"]=json.loads(read("history/civilization/origins.json"))
     origins=civilization["origins"]
     galleries.append(dict(title="四千年商业文明：三条演进路线",src=origins["map"],path="BUSINESS-CIVILIZATION.html",kind="商业文明序章",slug=""))
+    galleries.append(dict(title="商业文明的成长、断裂与重建",src=origins["resilienceMap"],path="BUSINESS-CIVILIZATION.html",kind="商业文明序章",slug=""))
+    galleries.append(dict(title="战争与战间期贸易证据",src=origins["tradeChart"],path="BUSINESS-CIVILIZATION.html#origin-ww1",kind="商业文明序章",slug=""))
     for r in origins["stages"]:
         path=r["path"].replace(".md",".html")
         if "/deep/scene-images/" not in r["image"]:

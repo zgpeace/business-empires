@@ -2,19 +2,24 @@
 
 **写作初心：让每个人发挥所长，让更多人的生活变得更好。** 在学习企业之前，先追问：商业如何成为跨越文明的合作方式？财富的道德地位如何变化？人类怎样一起承担创新风险？
 
-## 序章｜从泥板账本到风险投资：四千年的商业文明
+## 序章｜四千年商业文明：从泥板账本到战争、重建与风险投资
 
-商业不是工业革命才诞生的，也不是宗教改革之后才发展起来的。反复出现的难题是**信任、正当收益、资本与风险**。以下十二个转折连起制度、伦理和技术，并保留反例。
+商业不是工业革命才诞生的，也不是宗教改革之后才发展起来的。反复出现的难题是**信任、正当收益、资本与风险**。以下17个转折连起制度、伦理、技术与和平；同时讲清商业文明如何倒退和重建。
 
 ![商业文明的三条历史脉络（新版场景图解）](history/civilization/visuals-v38/origins.jpg)
 
 [原始详图](history/civilization/origins-map.svg)
 
-[完整序章：12个历史故事、真实史料、原创插画与参考来源](BUSINESS-CIVILIZATION.md)
+[完整序章：17个历史故事、真实史料、原创插画与参考来源](BUSINESS-CIVILIZATION.md)
+
+![繁荣、断裂、重建：新增历史主线](history/civilization/origins-images/civilization-resilience.jpg)
 
 | 历史场景 | 为什么重要 |
 | --- | --- |
 | ![古亚述商人、书吏在贸易站清点货物、书写泥板，驴队准备启程。](history/civilization/origins-images/mesopotamia-scene.jpg) | **约公元前2000—1800年 · [商队出发前，先在泥板上记账](BUSINESS-CIVILIZATION.md#origin-mesopotamia)** · 陌生人隔着千里做生意，靠的不只是信任，还有账本、借贷、契约和可追索的承诺。 *（原创历史场景复原）* |
+| ![哈特谢普苏特时代的埃及贸易物资与船运示意：书吏清点香料、木材和没药树，背景为底比斯一带。艺术复原，并非真实归港地点或具体仪式。](history/civilization/origins-images/egypt-scene.jpg) | **约公元前15世纪 · [古埃及：为什么女法老要把没药树运回家？](BUSINESS-CIVILIZATION.md#origin-egypt)** · 尼罗河农业、谷物仓储、船只与书吏把资源连成网络；哈特谢普苏特组织远行，取得埃及难以自产的货物。 *（原创历史场景复原）* |
+| ![受破坏的东地中海古代港口与停滞的商贸场景：闲置货船、空陶罐、寻找账目的人。乌加里特式概念复原，非遗址实景或具体袭击记录。](history/civilization/origins-images/bronze-scene.jpg) | **约公元前1200年 · [青铜时代的停摆：港口消失，青铜从哪里来？](BUSINESS-CIVILIZATION.md#origin-bronze)** · 青铜依赖铜与锡，港口、商路、政治秩序中断会让互相依赖的生产网络一起失灵；不是一场入侵能解释全部崩溃。 *（原创历史场景复原）* |
+| ![晚期古代西部地中海的原创生活场景：昔日巨大基础设施旁仍有小规模市场、陶器与修补的船只。非某次罗马城事件的写实记录。](history/civilization/origins-images/rome-scene.jpg) | **公元5—6世纪 · [罗马之后：普通人为什么可能买不到从前的好陶器？](BUSINESS-CIVILIZATION.md#origin-rome)** · 战争与政治碎片化使部分西欧地区的货币、远途商品和专业生产萎缩；东罗马与其他地区延续，历史并非全面倒退。 *（原创历史场景复原）* |
 | ![宋元泉州港的示意复原：海船、瓷器、商人、搬运工，来自不同地方的人在清点货物。](history/civilization/origins-images/quanzhou-scene.jpg) | **古代至中世纪；泉州10—14世纪 · [海洋账本：从丝路到宋元泉州](BUSINESS-CIVILIZATION.md#origin-quanzhou)** · 道路、港口、不同信仰的商人和分担风险的契约，将地方市场连成跨文明网络。 *（原创历史场景复原）* |
 | ![中世纪学者与商人讨论账本和交易的示意复原；不代表某场有记录的真实会面。](history/civilization/origins-images/christian-scene.jpg) | **约13世纪（更早已有基督教传统） · [赚钱是罪吗？中世纪的伦理难题](BUSINESS-CIVILIZATION.md#origin-christian)** · 基督教传统警惕贪婪、强调慈善；但并不一概反对劳动、财产与合理利润。 *（原创历史场景复原）* |
 | ![方济各会修士卢卡·帕乔利与威尼斯商人查看双栏账簿的原创示意；城市远景并非1494年建筑复原。](history/civilization/origins-images/accounting-scene.jpg) | **1494年（更早已有实践） · [修士帕乔利，把商人的账写成教科书](BUSINESS-CIVILIZATION.md#origin-accounting)** · 复式记账让经营状况更可计算；天主教社会本身就是商业制度创新的参与者。 *（原创历史场景复原）* |
@@ -24,13 +29,17 @@
 | ![印刷商本杰明·富兰克林向学徒展示年鉴，窗外是18世纪费城；原创编辑复原，并非一次已记录对话。](history/civilization/origins-images/franklin-scene.jpg) | **1733—1758年 · [富兰克林：勤勉、节俭与财富的正当性](BUSINESS-CIVILIZATION.md#origin-franklin)** · 实用商业伦理走进大众阅读：珍惜时间、保持信用、勤奋、节制、积累；赚钱并非道德勋章。 *（原创历史场景复原）* |
 | ![月光社与伯明翰科学工业网络的原创复原，瓦特与博尔顿的故事；不主张两人在这场虚构画面首次会面。](history/civilization/deep/scene-images/60-boulton-watt-scene.jpg) | **1775年以后；1830年铁路 · [发明变成产业：科学家、制造商与工厂](BUSINESS-CIVILIZATION.md#origin-industry)** · 斯密用分工解释生产率增长；瓦特与博尔顿把科学、资本和制造变成可靠产品，规模化降低成本。 *（原创历史场景复原）* |
 | ![1908年出版的纽约证券交易所交易大厅历史图片；并非1792年协议签署或1929年崩盘当天。](history/civilization/origins-images/public-market-archive.jpg) | **1792—1934年（延续至今） · [公开证券市场：让资金与企业相遇，也给它加护栏](BUSINESS-CIVILIZATION.md#origin-public-market)** · 证券交易从交易规则到披露监管；买卖老股并不是公司融资，公开发行才直接筹集新资本。 *（历史档案）* |
+| ![一战期间欧洲工业港的原创概念场景：商人查看账本、妇女参与生产，库存减少，远洋运输受阻。并非档案摄影或特定城市事件。](history/civilization/origins-images/ww1-scene.jpg) | **1914—1918年；延伸至1930年代 · [第一次世界大战：一张全球商业网如何被撕裂？](BUSINESS-CIVILIZATION.md#origin-ww1)** · 航运、跨境支付和资本流动受阻，战后复苏又遇到大萧条及保护主义：全球贸易占GDP的比重从1914年约22%降至1929年约16%。 *（原创历史场景复原）* |
+| ![1945—1948年欧洲战后民间重建的原创复原：工人修缮街道与生产设施，救援物资到达；非某一城市档案，不描绘战斗。](history/civilization/origins-images/ww2-scene.jpg) | **1939—1945年；1944—1948年重建制度 · [第二次世界大战：为什么和平之后还要重建商业规则？](BUSINESS-CIVILIZATION.md#origin-ww2)** · 战争毁坏生产和生活，1944年44国筹划国际货币合作，随后世界银行、GATT与重建援助帮助恢复支付、信用及贸易。 *（原创历史场景复原）* |
 | ![乔治·多里奥与工程师讨论早期电子计算设备、研发计划的原创历史场景；不声称重现某次真实会议。](history/civilization/origins-images/venture-scene.jpg) | **1946年；1957年DEC · [风险投资：给尚未证明自己的人一次机会](BUSINESS-CIVILIZATION.md#origin-venture)** · 风险资本以可能失去投资的方式支持高不确定性创新，除了钱还提供长期组织帮助。 *（原创历史场景复原）* |
 | ![2022年旧金山及公众使用场景的合成复原：研究人员、数据中心与在家询问知识的学生；通用聊天界面，不是产品截图。](history/civilization/deep/scene-images/52-openai-scene.jpg) | **21世纪至今 · [从服务器到人工智能：资本、技术与人类问题再次相遇](BUSINESS-CIVILIZATION.md#origin-modern)** · 计算、网络、芯片、科学研究、风险资本和公共制度组装成新的生产能力。 *（原创编辑插画）* |
 
 
-**三个历史提醒：** 1602年荷兰东印度公司的股票市场早于富兰克林；富兰克林写的是《穷理查年鉴》，芒格的《穷查理宝典》是另一部著作。基督教并非一概反对财富，宗教改革与资本主义的关联是有争议的历史解释，不能忽略其他文明的贸易、法律与教育。详见序章的来源和反例。
+**历史提醒：** 1602年荷兰东印度公司的股票市场早于富兰克林；富兰克林写的是《穷理查年鉴》，芒格的《穷查理宝典》是另一部著作。基督教并非一概反对财富，宗教改革与资本主义的关联是有争议的历史解释，不能忽略其他文明的贸易、法律与教育。战争可以真正毁掉文明积累，但“野蛮人”不是一种固定的族群本性；罗马和青铜时代的衰退原因复杂，地区结果不一。详见序章的来源和反例。
 
-[继续阅读序章](BUSINESS-CIVILIZATION.md) · [插画及历史档案图源](credits.md#v37)
+![两次世界大战之间：贸易联系受到冲击，注意两种独立的统计口径](history/civilization/origins-images/war-trade-evidence.jpg)
+
+[继续阅读序章](BUSINESS-CIVILIZATION.md) · [新插画图源](credits.md#v41) · [原有插画及历史档案图源](credits.md#v37)
 
 ## 写在最前面｜商业是最好的善良吗？
 

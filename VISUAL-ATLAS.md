@@ -490,3 +490,11 @@ CPU与内存反复交换数据；图中三步是一个简化的程序执行循�
 每条链可能有不同瓶颈；能力关系不等于已查证的商业合同。
 
 [阅读原文和证据](history/civilization/deep/industry.md) · [原始详图 1](history/civilization/deep/preview-industry.svg)
+
+## V4.1 · 商业文明也会倒退
+
+![历史主线：建设、断裂与重建](history/civilization/origins-images/civilization-resilience.jpg)
+
+![贸易数据：各自口径](history/civilization/origins-images/war-trade-evidence.jpg)
+
+这组额外序章图解独立于原45张 V3.8–V3.9 视觉图谱。见[完整历史故事](BUSINESS-CIVILIZATION.md)及[图源](credits.md#v41)。
