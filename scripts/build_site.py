@@ -155,6 +155,8 @@ def build_data():
     current=civilization["currentOverview"]
     galleries.append(dict(title="雅虎早期全球受众与浏览量（2000–2001）",src="history/civilization/yahoo-evidence.svg",path=current["path"].replace(".md",".html")+"#current-yahoo",kind="企业经营数据",slug="yahoo"))
     portfolio=civilization["portfolio"]
+    ranking=civilization["ranking"]
+    galleries.append(dict(title="41个核心研究对象六维影响评分",src=ranking["diagram"],path=ranking["path"].replace(".md",".html"),kind="文明影响力评分",slug=""))
     for key,title in (("poster","现代商业文明城市全景"),("diagram","十类能力与精选对象数量"),("metricsDiagram","十类产业最新经营证据")):
         galleries.append(dict(title=title,src=portfolio[key],path=current["path"].replace(".md",".html"),kind="企业经营数据",slug=""))
     for lesson in civilization["lessons"]:
@@ -190,14 +192,17 @@ def build_data():
                     models=len(datasets["models"]),career=len(datasets["career"])))
 
 def nav(base):
-    return f'<header class="topbar"><div class="navwrap"><a class="brand" href="{base}index.html"><span class="brandmark">图</span> 图解商业帝国</a><nav aria-label="主导航"><a href="{base}index.html#origins">商业文明序章</a><a href="{base}index.html#home">精选研究</a><a href="{base}index.html#companies">企业档案</a><a href="{base}index.html#products">产品</a><a href="{base}index.html#gallery">图解</a><a href="{base}index.html#timeline">时间轴</a><a href="{base}index.html#topics">专题</a><a href="{base}index.html#journey">历史旅程</a><a href="{base}index.html#decisions">决策故事</a><a href="{base}index.html#data">数据</a><a href="{base}index.html#practice">练习</a></nav><div class="header-tools"><a class="home-link" href="https://zgpeace.github.io/" aria-label="返回 zgpeace 首页">总站</a><a class="github" href="https://github.com/zgpeace/business-empires">GitHub ↗</a><button class="theme-toggle" id="theme" type="button" aria-label="切换深色模式">☾</button></div></div></header>'
+    return f'<header class="topbar"><div class="navwrap"><a class="brand" href="{base}index.html"><span class="brandmark">图</span> 图解商业帝国</a><nav aria-label="主导航"><a href="{base}index.html#origins">商业文明序章</a><a href="{base}index.html#home">核心41</a><a href="{base}index.html#companies">企业档案</a><a href="{base}index.html#products">产品</a><a href="{base}index.html#gallery">图解</a><a href="{base}index.html#timeline">时间轴</a><a href="{base}index.html#topics">专题</a><a href="{base}index.html#journey">历史旅程</a><a href="{base}index.html#decisions">决策故事</a><a href="{base}index.html#data">数据</a><a href="{base}index.html#practice">练习</a></nav><div class="header-tools"><a class="home-link" href="https://zgpeace.github.io/" aria-label="返回 zgpeace 首页">总站</a><a class="github" href="https://github.com/zgpeace/business-empires">GitHub ↗</a><button class="theme-toggle" id="theme" type="button" aria-label="切换深色模式">☾</button></div></div></header>'
 
 def rewrite_link(href,rel,mdset,assetset):
     split=urlsplit(html.unescape(href))
     if split.scheme or href.startswith(("//","#")) or not split.path: return href
     resolved=os.path.normpath(str(Path(rel).parent / unquote(split.path))).replace(os.sep,"/")
     if resolved in mdset:
-        return html.escape(split.path[:-3]+".html"+("?" + split.query if split.query else "")+("#"+split.fragment if split.fragment else ""),quote=True)
+        target = split.path[:-3]+".html"
+        if resolved == "README.md" and split.fragment and rel != "README.md":
+            target = target.removesuffix("README.html")+"README-RESEARCH-ARCHIVE.html"
+        return html.escape(target+("?" + split.query if split.query else "")+("#"+split.fragment if split.fragment else ""),quote=True)
     if resolved in assetset or resolved=="index.html": return href
     if resolved.startswith("../"): return href
     # Original public repo remains the source for unsupported/noncopied file types.
@@ -290,6 +295,7 @@ def main():
         files.extend(p for p in directory.rglob("*.md") if p.is_file())
         assets.extend(p for p in directory.rglob("*") if p.is_file() and p.suffix.lower() in ASSETS)
     assets.append(ROOT/"history/civilization/portfolio-audit.json")
+    assets.append(ROOT/"history/civilization/impact-ranking.json")
     mdset={p.relative_to(ROOT).as_posix() for p in files}
     assetset={p.relative_to(ROOT).as_posix() for p in assets}
     for p in assets:

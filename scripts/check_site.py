@@ -231,3 +231,13 @@ for old,r in data["visualUpgrades"].items():
     check_path(old);check_path(r["poster"])
     if r["animation"]:check_path(r["animation"])
 print("PASS: V3.8 and V3.9 images, animations, original figures and visual atlas output")
+
+ranking=data["civilization"]["ranking"]
+assert ranking["count"]==91 and ranking["coreCount"]==41 and len(ranking["rows"])==91
+for k in ("diagram","data","csv"): check_path(ranking[k])
+check_path("README-RESEARCH-ARCHIVE.html")
+for r in ranking["rows"]:
+    check_path(r["detailPath"].replace(".md",".html"))
+    check_path(r["path"].replace(".md",".html"))
+    check_path(r["currentPath"].replace(".md",".html"))
+print("PASS: ranked 91 evidence profiles, downloadable scores and core reading routes")

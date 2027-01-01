@@ -1,0 +1,4615 @@
+{
+  "checked": "2027-01-01",
+  "count": 91,
+  "coreCount": 41,
+  "threshold": 88,
+  "stableCount": 35,
+  "weights": [
+    {
+      "id": "depth",
+      "title": "影响深度",
+      "weight": 25,
+      "meaning": "改变生产/健康/信息/交易的底层能力，而非仅改良产品"
+    },
+    {
+      "id": "breadth",
+      "title": "影响广度",
+      "weight": 20,
+      "meaning": "跨行业、地区和人群受益范围，含间接基础设施效应"
+    },
+    {
+      "id": "duration",
+      "title": "已验证持续性",
+      "weight": 25,
+      "meaning": "能力被使用、复制并跨代延续的时间；不预支未来"
+    },
+    {
+      "id": "commercial",
+      "title": "产业化与普及",
+      "weight": 15,
+      "meaning": "从原型到稳定交付、成本改善、实际使用的证据"
+    },
+    {
+      "id": "attribution",
+      "title": "差异与独立归因",
+      "weight": 10,
+      "meaning": "区分该组织的实际贡献和同行、公共科学/政府的共同成果"
+    },
+    {
+      "id": "benefit",
+      "title": "可证实生活改善及代价",
+      "weight": 5,
+      "meaning": "已证明的社会益处与限制；不是测量货币净福利"
+    }
+  ],
+  "tiers": {
+    "核心": 41,
+    "重要对照": 28,
+    "专题/长期观察": 22
+  },
+  "scenarios": [
+    {
+      "id": "baseline",
+      "title": "基准：深度与长期并重",
+      "weights": [
+        25,
+        20,
+        25,
+        15,
+        10,
+        5
+      ],
+      "coreCount": 41,
+      "overlap": 41,
+      "new": [],
+      "out": []
+    },
+    {
+      "id": "reach",
+      "title": "提高实际覆盖和产业化",
+      "weights": [
+        25,
+        25,
+        15,
+        20,
+        10,
+        5
+      ],
+      "coreCount": 44,
+      "overlap": 38,
+      "new": [
+        "103-qualcomm",
+        "113-huawei",
+        "115-cisco",
+        "116-oracle",
+        "117-sap",
+        "94-samsung"
+      ],
+      "out": [
+        "176-alcoa",
+        "73-boeing",
+        "medtronic"
+      ]
+    },
+    {
+      "id": "time",
+      "title": "更重长期影响",
+      "weights": [
+        25,
+        15,
+        35,
+        10,
+        10,
+        5
+      ],
+      "coreCount": 42,
+      "overlap": 38,
+      "new": [
+        "161-rca",
+        "162-ncr",
+        "72-kodak",
+        "74-nestle"
+      ],
+      "out": [
+        "102-arm",
+        "51-nvidia",
+        "roche"
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "slug": "57-bell-system",
+      "name": "贝尔电话体系／贝尔实验室",
+      "family": "compute",
+      "familyLabel": "芯片、电脑与企业软件",
+      "score": 99,
+      "ratings": {
+        "depth": 5,
+        "breadth": 5,
+        "duration": 5,
+        "commercial": 5,
+        "attribution": 5,
+        "benefit": 4
+      },
+      "contributions": {
+        "depth": 25,
+        "breadth": 20,
+        "duration": 25,
+        "commercial": 15,
+        "attribution": 10,
+        "benefit": 4
+      },
+      "pivot": "1877/1947",
+      "reason": "贝尔体系把远距离语音变成公共通信网络，1947年贝尔实验室的晶体管又使电子开关摆脱大型真空管约束；两条能力分别延伸到电话、芯片、电脑、互联网与AI。",
+      "counterexample": "电话和半导体不是贝尔一家发明的；晶体管的材料、集成与量产由后来企业接力。原受监管垄断也有竞争代价，不能将现代AT&T或整个电子产业的经营成果算给原体系。",
+      "confidence": "历史及实际部署证据较充分；公司独立归因仍有限",
+      "source": "https://www.computerhistory.org/siliconengine/invention-of-the-point-contact-transistor/",
+      "extraSources": [],
+      "path": "cases/57-bell-system.md",
+      "diagram": "visuals/57-bell-system.svg",
+      "currentPath": "history/civilization/current-business.md#current-57-bell-system",
+      "core": true,
+      "previousLayer": "原50深研",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 1,
+      "rank": 1,
+      "tier": "核心",
+      "detailPath": "history/civilization/impact-ranking.md#impact-57-bell-system",
+      "scenarioScores": {
+        "baseline": 99,
+        "reach": 99,
+        "time": 99
+      },
+      "stable": true,
+      "range": [
+        99,
+        99
+      ]
+    },
+    {
+      "slug": "59-ford",
+      "name": "福特",
+      "family": "foundation",
+      "familyLabel": "材料、工程与制造",
+      "score": 98,
+      "ratings": {
+        "depth": 5,
+        "breadth": 5,
+        "duration": 5,
+        "commercial": 5,
+        "attribution": 5,
+        "benefit": 3
+      },
+      "contributions": {
+        "depth": 25,
+        "breadth": 20,
+        "duration": 25,
+        "commercial": 15,
+        "attribution": 10,
+        "benefit": 3
+      },
+      "pivot": "1913",
+      "reason": "将可互换零件、移动装配线和细分劳动整合为大规模生产系统；亨利福特博物馆记载Model T制造时间由约12.5工时减至约1.5工时。低价汽车普及，方法进入家电、机械等行业。",
+      "counterexample": "借鉴此前其他产业的流水生产；单调劳动、汽车排放与道路外部性不能忽略。丰田代表柔性生产的下一阶段，不能混称一家公司发明全部制造。",
+      "confidence": "历史及实际部署证据较充分；公司独立归因仍有限",
+      "source": "https://www.thehenryford.org/collections/explore/articles/the-henry-fords-ingersoll-milling-machine-and-mass-production-at-highland-park",
+      "extraSources": [],
+      "path": "cases/59-ford.md",
+      "diagram": "visuals/59-ford.svg",
+      "currentPath": "history/civilization/current-business.md#current-59-ford",
+      "core": true,
+      "previousLayer": "原50深研",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 2,
+      "rank": 2,
+      "tier": "核心",
+      "detailPath": "history/civilization/impact-ranking.md#impact-59-ford",
+      "scenarioScores": {
+        "baseline": 98,
+        "reach": 98,
+        "time": 98
+      },
+      "stable": true,
+      "range": [
+        98,
+        98
+      ]
+    },
+    {
+      "slug": "60-boulton-watt",
+      "name": "博尔顿与瓦特",
+      "family": "energy",
+      "familyLabel": "能源与动力",
+      "score": 98,
+      "ratings": {
+        "depth": 5,
+        "breadth": 5,
+        "duration": 5,
+        "commercial": 5,
+        "attribution": 5,
+        "benefit": 3
+      },
+      "contributions": {
+        "depth": 25,
+        "breadth": 20,
+        "duration": 25,
+        "commercial": 15,
+        "attribution": 10,
+        "benefit": 3
+      },
+      "pivot": "1775",
+      "reason": "把改良蒸汽机、资本、机器制造和节煤商业合同组合，让矿井、工厂的可持续动力不必完全依赖水流、人畜；蒸汽动力的组织范式跨行业延续两个多世纪。",
+      "counterexample": "纽科门等此前已有蒸汽机，瓦特并非从零发明蒸汽动力；煤炭污染、矿工负担与早期工厂制度构成真实代价。",
+      "confidence": "历史及实际部署证据较充分；公司独立归因仍有限",
+      "source": "https://collection.sciencemuseumgroup.org.uk/people/cp1232/boulton-watt-company",
+      "extraSources": [],
+      "path": "cases/60-boulton-watt.md",
+      "diagram": "visuals/60-boulton-watt.svg",
+      "currentPath": "history/civilization/current-business.md#current-60-boulton-watt",
+      "core": true,
+      "previousLayer": "原50深研",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 3,
+      "rank": 2,
+      "tier": "核心",
+      "detailPath": "history/civilization/impact-ranking.md#impact-60-boulton-watt",
+      "scenarioScores": {
+        "baseline": 98,
+        "reach": 98,
+        "time": 98
+      },
+      "stable": true,
+      "range": [
+        98,
+        98
+      ]
+    },
+    {
+      "slug": "70-basf",
+      "name": "巴斯夫",
+      "family": "foundation",
+      "familyLabel": "材料、工程与制造",
+      "score": 98,
+      "ratings": {
+        "depth": 5,
+        "breadth": 5,
+        "duration": 5,
+        "commercial": 5,
+        "attribution": 5,
+        "benefit": 3
+      },
+      "contributions": {
+        "depth": 25,
+        "breadth": 20,
+        "duration": 25,
+        "commercial": 15,
+        "attribution": 10,
+        "benefit": 3
+      },
+      "pivot": "1913",
+      "reason": "将哈伯实验室合成氨方法经博施团队转为高压工业生产，带动化肥和高压化工产业。食物供给改善不仅影响化工客户，而且改变农业人口承载、生活与制造材料。",
+      "counterexample": "化肥不是食品产量增长唯一原因；氮污染、温室气体和化学工业军事用途是反例，不能因技术重要而忽略。",
+      "confidence": "历史及实际部署证据较充分；公司独立归因仍有限",
+      "source": "https://www.basf.com/global/en/who-we-are/history/chronology/1902-1924/1913",
+      "extraSources": [],
+      "path": "cases/70-basf.md",
+      "diagram": "visuals/70-basf.svg",
+      "currentPath": "history/civilization/current-business.md#current-70-basf",
+      "core": true,
+      "previousLayer": "原50深研",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 4,
+      "rank": 2,
+      "tier": "核心",
+      "detailPath": "history/civilization/impact-ranking.md#impact-70-basf",
+      "scenarioScores": {
+        "baseline": 98,
+        "reach": 98,
+        "time": 98
+      },
+      "stable": true,
+      "range": [
+        98,
+        98
+      ]
+    },
+    {
+      "slug": "08-intel",
+      "name": "英特尔",
+      "family": "compute",
+      "familyLabel": "芯片、电脑与企业软件",
+      "score": 97,
+      "ratings": {
+        "depth": 5,
+        "breadth": 5,
+        "duration": 5,
+        "commercial": 5,
+        "attribution": 4,
+        "benefit": 4
+      },
+      "contributions": {
+        "depth": 25,
+        "breadth": 20,
+        "duration": 25,
+        "commercial": 15,
+        "attribution": 8,
+        "benefit": 4
+      },
+      "pivot": "1971/1978",
+      "reason": "4004及后续x86把处理器构成高度可复制的芯片，带来可普及计算设备和软件兼容生态；PC和服务器的应用使制造、教育、金融皆获益。",
+      "counterexample": "微处理器有多个同期发展路线，4004是早期商用单芯片产品而非唯一无争议发明；Arm、代工厂与竞争者提供替代，制造领先性也会变化。",
+      "confidence": "历史及实际部署证据较充分；公司独立归因仍有限",
+      "source": "https://www.intel.com/content/www/us/en/history/virtual-vault/articles/intels-founding.html",
+      "extraSources": [],
+      "path": "cases/08-intel.md",
+      "diagram": "visuals/08-intel.svg",
+      "currentPath": "history/civilization/current-business.md#current-08-intel",
+      "core": true,
+      "previousLayer": "原50深研",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 5,
+      "rank": 5,
+      "tier": "核心",
+      "detailPath": "history/civilization/impact-ranking.md#impact-08-intel",
+      "scenarioScores": {
+        "baseline": 97,
+        "reach": 97,
+        "time": 97
+      },
+      "stable": true,
+      "range": [
+        97,
+        97
+      ]
+    },
+    {
+      "slug": "66-ibm",
+      "name": "IBM",
+      "family": "compute",
+      "familyLabel": "芯片、电脑与企业软件",
+      "score": 97,
+      "ratings": {
+        "depth": 5,
+        "breadth": 5,
+        "duration": 5,
+        "commercial": 5,
+        "attribution": 4,
+        "benefit": 4
+      },
+      "contributions": {
+        "depth": 25,
+        "breadth": 20,
+        "duration": 25,
+        "commercial": 15,
+        "attribution": 8,
+        "benefit": 4
+      },
+      "pivot": "1964",
+      "reason": "兼容的System/360让电脑成为可升级且软件可复用的平台，金融、政府与大型企业无需每次更换机器重写所有程序，企业IT与平台生态沿此增长。",
+      "counterexample": "早期计算机与兼容性思想存在多条源流；公司曾在PC时代失去部分主导权。历史模型的影响不等于今天IBM市占率。",
+      "confidence": "历史及实际部署证据较充分；公司独立归因仍有限",
+      "source": "https://www.ibm.com/history/system-360",
+      "extraSources": [],
+      "path": "cases/66-ibm.md",
+      "diagram": "visuals/66-ibm.svg",
+      "currentPath": "history/civilization/current-business.md#current-66-ibm",
+      "core": true,
+      "previousLayer": "原50深研",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 6,
+      "rank": 5,
+      "tier": "核心",
+      "detailPath": "history/civilization/impact-ranking.md#impact-66-ibm",
+      "scenarioScores": {
+        "baseline": 97,
+        "reach": 97,
+        "time": 97
+      },
+      "stable": true,
+      "range": [
+        97,
+        97
+      ]
+    },
+    {
+      "slug": "pfizer",
+      "name": "辉瑞 Pfizer",
+      "family": "health",
+      "familyLabel": "医疗与生命科学",
+      "score": 97,
+      "ratings": {
+        "depth": 5,
+        "breadth": 5,
+        "duration": 5,
+        "commercial": 5,
+        "attribution": 4,
+        "benefit": 4
+      },
+      "contributions": {
+        "depth": 25,
+        "breadth": 20,
+        "duration": 25,
+        "commercial": 15,
+        "attribution": 8,
+        "benefit": 4
+      },
+      "pivot": "1944",
+      "reason": "将既有发酵工艺应用于青霉素深罐量产，把实验室药物转成可实际治疗的供给；感染死亡风险下降与现代手术等在抗生素时代得到重要支持。ACS独立记录辉瑞的工业化贡献。",
+      "counterexample": "青霉素发现由弗莱明等完成，临床研发、政府组织、其他厂商同样重要；抗生素耐药、医保可及性和价格并非自动解决。",
+      "confidence": "历史及实际部署证据较充分；公司独立归因仍有限",
+      "source": "https://www.acs.org/education/whatischemistry/landmarks/penicillin.html",
+      "extraSources": [],
+      "path": "history/civilization/companies/pfizer.md",
+      "diagram": "history/civilization/companies/pfizer.svg",
+      "currentPath": "history/civilization/current-business.md#current-pfizer",
+      "core": true,
+      "previousLayer": "原50深研",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 7,
+      "rank": 5,
+      "tier": "核心",
+      "detailPath": "history/civilization/impact-ranking.md#impact-pfizer",
+      "scenarioScores": {
+        "baseline": 97,
+        "reach": 97,
+        "time": 97
+      },
+      "stable": true,
+      "range": [
+        97,
+        97
+      ]
+    },
+    {
+      "slug": "58-general-electric",
+      "name": "通用电气 GE",
+      "family": "energy",
+      "familyLabel": "能源与动力",
+      "score": 96,
+      "ratings": {
+        "depth": 5,
+        "breadth": 5,
+        "duration": 5,
+        "commercial": 5,
+        "attribution": 4,
+        "benefit": 3
+      },
+      "contributions": {
+        "depth": 25,
+        "breadth": 20,
+        "duration": 25,
+        "commercial": 15,
+        "attribution": 8,
+        "benefit": 3
+      },
+      "pivot": "1892",
+      "reason": "发电、设备、灯具和配电的成套商业化让机器与家庭共同接入电力，电气化是制冷、通信、计算与医疗的前提；其工程组织影响持续超过百年。",
+      "counterexample": "电的发现、发电机与电网是众多科学家、政府、公用事业的集体成果；GE历史集团的医疗航空电力各有后继，不能混算。",
+      "confidence": "历史及实际部署证据较充分；公司独立归因仍有限",
+      "source": "https://www.ge.com/history-ge",
+      "extraSources": [],
+      "path": "cases/58-general-electric.md",
+      "diagram": "visuals/58-general-electric.svg",
+      "currentPath": "history/civilization/current-business.md#current-58-general-electric",
+      "core": true,
+      "previousLayer": "原50深研",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 8,
+      "rank": 8,
+      "tier": "核心",
+      "detailPath": "history/civilization/impact-ranking.md#impact-58-general-electric",
+      "scenarioScores": {
+        "baseline": 96,
+        "reach": 96,
+        "time": 96
+      },
+      "stable": true,
+      "range": [
+        96,
+        96
+      ]
+    },
+    {
+      "slug": "69-westinghouse",
+      "name": "西屋电气 / 西屋技术传承",
+      "family": "energy",
+      "familyLabel": "能源与动力",
+      "score": 96,
+      "ratings": {
+        "depth": 5,
+        "breadth": 5,
+        "duration": 5,
+        "commercial": 5,
+        "attribution": 4,
+        "benefit": 3
+      },
+      "contributions": {
+        "depth": 25,
+        "breadth": 20,
+        "duration": 25,
+        "commercial": 15,
+        "attribution": 8,
+        "benefit": 3
+      },
+      "pivot": "1886",
+      "reason": "交流输配电及变压器技术助电能跨距离输送，电网打破工厂与动力源必须邻近的限制；现代电力基础设施长期遵循这些工程原理。",
+      "counterexample": "特斯拉、费兰蒂等不同工程师与厂商共同推进交流系统；GE也不可完全替代其历史角色，同一电气化成果不能重复归因。",
+      "confidence": "历史及实际部署证据较充分；公司独立归因仍有限",
+      "source": "https://westinghousenuclear.com/about/history",
+      "extraSources": [],
+      "path": "cases/69-westinghouse.md",
+      "diagram": "visuals/69-westinghouse.svg",
+      "currentPath": "history/civilization/current-business.md#current-69-westinghouse",
+      "core": true,
+      "previousLayer": "原50深研",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 9,
+      "rank": 8,
+      "tier": "核心",
+      "detailPath": "history/civilization/impact-ranking.md#impact-69-westinghouse",
+      "scenarioScores": {
+        "baseline": 96,
+        "reach": 96,
+        "time": 96
+      },
+      "stable": true,
+      "range": [
+        96,
+        96
+      ]
+    },
+    {
+      "slug": "96-fairchild",
+      "name": "仙童半导体",
+      "family": "compute",
+      "familyLabel": "芯片、电脑与企业软件",
+      "score": 96,
+      "ratings": {
+        "depth": 5,
+        "breadth": 5,
+        "duration": 5,
+        "commercial": 4,
+        "attribution": 5,
+        "benefit": 4
+      },
+      "contributions": {
+        "depth": 25,
+        "breadth": 20,
+        "duration": 25,
+        "commercial": 12,
+        "attribution": 10,
+        "benefit": 4
+      },
+      "pivot": "1959/1960",
+      "reason": "Hoerni的平面工艺与Noyce的单片集成方案把复杂电路的连接和制造变为可重复工艺，开启现代晶圆产业；人才外溢也推动硅谷半导体生态。",
+      "counterexample": "不是第一位想到集成电路；德州仪器、Bell、设备厂家同样重要。公司本身最终被并购不减损历史工艺影响。",
+      "confidence": "历史及实际部署证据较充分；公司独立归因仍有限",
+      "source": "https://www.computerhistory.org/siliconengine/invention-of-the-planar-manufacturing-process/",
+      "extraSources": [
+        {
+          "label": "单片集成电路史",
+          "url": "https://www.computerhistory.org/siliconengine/practical-monolithic-integrated-circuit-concept-patented/"
+        }
+      ],
+      "path": "cases/96-fairchild.md",
+      "diagram": "visuals/96-fairchild.svg",
+      "currentPath": "history/civilization/current-business.md#current-96-fairchild",
+      "core": true,
+      "previousLayer": "原50深研",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 10,
+      "rank": 8,
+      "tier": "核心",
+      "detailPath": "history/civilization/impact-ranking.md#impact-96-fairchild",
+      "scenarioScores": {
+        "baseline": 96,
+        "reach": 95,
+        "time": 97
+      },
+      "stable": true,
+      "range": [
+        95,
+        97
+      ]
+    },
+    {
+      "slug": "56-standard-oil",
+      "name": "标准石油",
+      "family": "energy",
+      "familyLabel": "能源与动力",
+      "score": 95,
+      "ratings": {
+        "depth": 5,
+        "breadth": 5,
+        "duration": 5,
+        "commercial": 5,
+        "attribution": 4,
+        "benefit": 2
+      },
+      "contributions": {
+        "depth": 25,
+        "breadth": 20,
+        "duration": 25,
+        "commercial": 15,
+        "attribution": 8,
+        "benefit": 2
+      },
+      "pivot": "1870/1911",
+      "reason": "标准化炼油、运输、销售和规模供应让石油产品进入家庭照明与工业，后续石油经济影响交通、合成材料与全球贸易；其拆分塑造反垄断讨论。",
+      "counterexample": "早期原油开采或炼油并非一家发明；市场封锁和垄断争议、污染与气候成本降低社会受益评分，石油依赖不是未来永久合理。",
+      "confidence": "历史及实际部署证据较充分；公司独立归因仍有限",
+      "source": "https://rockarch.org/resources/about-the-rockefellers/john-d-rockefeller-sr/",
+      "extraSources": [],
+      "path": "cases/56-standard-oil.md",
+      "diagram": "visuals/56-standard-oil.svg",
+      "currentPath": "history/civilization/current-business.md#current-56-standard-oil",
+      "core": true,
+      "previousLayer": "原50深研",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 11,
+      "rank": 11,
+      "tier": "核心",
+      "detailPath": "history/civilization/impact-ranking.md#impact-56-standard-oil",
+      "scenarioScores": {
+        "baseline": 95,
+        "reach": 95,
+        "time": 95
+      },
+      "stable": true,
+      "range": [
+        95,
+        95
+      ]
+    },
+    {
+      "slug": "veolia",
+      "name": "威立雅 Veolia",
+      "family": "foundation",
+      "familyLabel": "材料、工程与制造",
+      "score": 95,
+      "ratings": {
+        "depth": 5,
+        "breadth": 5,
+        "duration": 5,
+        "commercial": 5,
+        "attribution": 3,
+        "benefit": 4
+      },
+      "contributions": {
+        "depth": 25,
+        "breadth": 20,
+        "duration": 25,
+        "commercial": 15,
+        "attribution": 6,
+        "benefit": 4
+      },
+      "pivot": "1853",
+      "reason": "长期供水、处理污水与废弃物，使城市供给和卫生可持续运行；水处理同时支持工业、农业、医院等全部实体系统。健康效益超越消费便利。",
+      "counterexample": "公共卫生改善依赖政府基础设施、管制、工程和医学共同作用；私营水务的价格、垄断及服务质量需要独立审计，因此不把全球供水成果归给单一企业。",
+      "confidence": "历史及实际部署证据较充分；公司独立归因仍有限",
+      "source": "https://www.veolia.com/sites/g/files/dvc4206/files/imported-documents/2016/11/2015_Registration_Document_20160405_0.pdf#page=12",
+      "extraSources": [],
+      "path": "history/civilization/companies/veolia.md",
+      "diagram": "history/civilization/companies/veolia.svg",
+      "currentPath": "history/civilization/current-business.md#current-veolia",
+      "core": true,
+      "previousLayer": "原50深研",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 12,
+      "rank": 11,
+      "tier": "核心",
+      "detailPath": "history/civilization/impact-ranking.md#impact-veolia",
+      "scenarioScores": {
+        "baseline": 95,
+        "reach": 95,
+        "time": 95
+      },
+      "stable": true,
+      "range": [
+        95,
+        95
+      ]
+    },
+    {
+      "slug": "64-us-steel",
+      "name": "卡内基钢铁／美国钢铁",
+      "family": "foundation",
+      "familyLabel": "材料、工程与制造",
+      "score": 94,
+      "ratings": {
+        "depth": 5,
+        "breadth": 5,
+        "duration": 5,
+        "commercial": 5,
+        "attribution": 3,
+        "benefit": 3
+      },
+      "contributions": {
+        "depth": 25,
+        "breadth": 20,
+        "duration": 25,
+        "commercial": 15,
+        "attribution": 6,
+        "benefit": 3
+      },
+      "pivot": "1901/此前卡内基钢铁",
+      "reason": "将矿石、运输、炼钢及资本规模化整合，降低稳定大量供应钢的约束，使铁路、桥梁、楼宇、机械能够系统建设；钢材影响远超钢厂本身。",
+      "counterexample": "贝塞麦、平炉等工艺来自多方，欧洲和其他美国钢企也推动普及；卡内基与US Steel是谱系而非同一时段主体，劳动冲突和排放必须计入。",
+      "confidence": "历史及实际部署证据较充分；公司独立归因仍有限",
+      "source": "https://www.ussteel.com/about-us/history",
+      "extraSources": [],
+      "path": "cases/64-us-steel.md",
+      "diagram": "visuals/64-us-steel.svg",
+      "currentPath": "history/civilization/current-business.md#current-64-us-steel",
+      "core": true,
+      "previousLayer": "原50深研",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 13,
+      "rank": 13,
+      "tier": "核心",
+      "detailPath": "history/civilization/impact-ranking.md#impact-64-us-steel",
+      "scenarioScores": {
+        "baseline": 94,
+        "reach": 94,
+        "time": 94
+      },
+      "stable": true,
+      "range": [
+        94,
+        94
+      ]
+    },
+    {
+      "slug": "95-texas-instruments",
+      "name": "德州仪器 TI",
+      "family": "compute",
+      "familyLabel": "芯片、电脑与企业软件",
+      "score": 94,
+      "ratings": {
+        "depth": 5,
+        "breadth": 5,
+        "duration": 5,
+        "commercial": 4,
+        "attribution": 4,
+        "benefit": 4
+      },
+      "contributions": {
+        "depth": 25,
+        "breadth": 20,
+        "duration": 25,
+        "commercial": 12,
+        "attribution": 8,
+        "benefit": 4
+      },
+      "pivot": "1958",
+      "reason": "基尔比的集成电路验证多个电子元件可以集成于一块半导体材料，后来模拟、电源与嵌入式芯片把计算控制带入车辆、工厂和日用品。",
+      "counterexample": "规模制造的单片硅工艺要与仙童平面工艺区分，TI没有单独创造整个IC产业；不同芯片功能也不能一概相加。",
+      "confidence": "历史及实际部署证据较充分；公司独立归因仍有限",
+      "source": "https://www.computerhistory.org/siliconengine/timeline/",
+      "extraSources": [],
+      "path": "cases/95-texas-instruments.md",
+      "diagram": "visuals/95-texas-instruments.svg",
+      "currentPath": "history/civilization/current-business.md#current-95-texas-instruments",
+      "core": true,
+      "previousLayer": "原50深研",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 14,
+      "rank": 13,
+      "tier": "核心",
+      "detailPath": "history/civilization/impact-ranking.md#impact-95-texas-instruments",
+      "scenarioScores": {
+        "baseline": 94,
+        "reach": 93,
+        "time": 95
+      },
+      "stable": true,
+      "range": [
+        93,
+        95
+      ]
+    },
+    {
+      "slug": "corning",
+      "name": "康宁 Corning",
+      "family": "light",
+      "familyLabel": "光学与精密技术",
+      "score": 94,
+      "ratings": {
+        "depth": 5,
+        "breadth": 5,
+        "duration": 5,
+        "commercial": 4,
+        "attribution": 4,
+        "benefit": 4
+      },
+      "contributions": {
+        "depth": 25,
+        "breadth": 20,
+        "duration": 25,
+        "commercial": 12,
+        "attribution": 8,
+        "benefit": 4
+      },
+      "pivot": "1970",
+      "reason": "康宁团队低损耗光纤让光信号远距离传输可行，随后高速骨干网、海底光缆和数据中心都在此技术家族上扩张；信息传输成本改变许多行业。",
+      "counterexample": "高锟的理论、激光器、光通信系统、运营商与国际标准不可缺；光纤产业不是单一品牌的收入。",
+      "confidence": "历史及实际部署证据较充分；公司独立归因仍有限",
+      "source": "https://www.corning.com/emea/en/markets/Optical-Communications-Market/streamlined-connectivity/timeline-1970.html",
+      "extraSources": [],
+      "path": "history/civilization/corning.md",
+      "diagram": "history/civilization/corning.svg",
+      "currentPath": "history/civilization/current-business.md#current-corning",
+      "core": true,
+      "previousLayer": "原50深研",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 15,
+      "rank": 13,
+      "tier": "核心",
+      "detailPath": "history/civilization/impact-ranking.md#impact-corning",
+      "scenarioScores": {
+        "baseline": 94,
+        "reach": 93,
+        "time": 95
+      },
+      "stable": true,
+      "range": [
+        93,
+        95
+      ]
+    },
+    {
+      "slug": "92-asml",
+      "name": "阿斯麦 ASML",
+      "family": "light",
+      "familyLabel": "光学与精密技术",
+      "score": 94,
+      "ratings": {
+        "depth": 5,
+        "breadth": 5,
+        "duration": 4,
+        "commercial": 5,
+        "attribution": 5,
+        "benefit": 4
+      },
+      "contributions": {
+        "depth": 25,
+        "breadth": 20,
+        "duration": 20,
+        "commercial": 15,
+        "attribution": 10,
+        "benefit": 4
+      },
+      "pivot": "1984/先进光刻量产",
+      "reason": "通过长期联合研发，将极难制造的DUV、EUV光刻设备变为芯片工厂可部署的工具，晶圆微细加工、算力和电子终端依赖该阶段的产业能力。",
+      "counterexample": "ASML并不单独造出芯片，蔡司光学、通快光源、晶圆厂及研究机构共同参与；EUV普及时间短于整个光刻平台，不能预支未来垄断。",
+      "confidence": "历史及实际部署证据较充分；公司独立归因仍有限",
+      "source": "https://www.asml.com/en/technology/lithography-principles/light-and-lasers",
+      "extraSources": [],
+      "path": "cases/92-asml.md",
+      "diagram": "visuals/92-asml.svg",
+      "currentPath": "history/civilization/current-business.md#current-92-asml",
+      "core": true,
+      "previousLayer": "原50深研",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 16,
+      "rank": 13,
+      "tier": "核心",
+      "detailPath": "history/civilization/impact-ranking.md#impact-92-asml",
+      "scenarioScores": {
+        "baseline": 94,
+        "reach": 96,
+        "time": 92
+      },
+      "stable": true,
+      "range": [
+        92,
+        96
+      ]
+    },
+    {
+      "slug": "93-tsmc",
+      "name": "台积电 TSMC",
+      "family": "compute",
+      "familyLabel": "芯片、电脑与企业软件",
+      "score": 94,
+      "ratings": {
+        "depth": 5,
+        "breadth": 5,
+        "duration": 4,
+        "commercial": 5,
+        "attribution": 5,
+        "benefit": 4
+      },
+      "contributions": {
+        "depth": 25,
+        "breadth": 20,
+        "duration": 20,
+        "commercial": 15,
+        "attribution": 10,
+        "benefit": 4
+      },
+      "pivot": "1987",
+      "reason": "独立晶圆代工拆分设计和制造，大幅降低芯片设计企业自建高资本工厂的门槛；手机、通信、AI和汽车共享制造、工艺与封装能力。",
+      "counterexample": "代工模式需要公共研究、人才、ASML设备以及设计客户共同支撑，产业集中与地缘、资源消耗存在系统风险。",
+      "confidence": "历史及实际部署证据较充分；公司独立归因仍有限",
+      "source": "https://computerhistory.org/profile/fellow-morris-chang/",
+      "extraSources": [],
+      "path": "cases/93-tsmc.md",
+      "diagram": "visuals/93-tsmc.svg",
+      "currentPath": "history/civilization/current-business.md#current-93-tsmc",
+      "core": true,
+      "previousLayer": "原50深研",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 17,
+      "rank": 13,
+      "tier": "核心",
+      "detailPath": "history/civilization/impact-ranking.md#impact-93-tsmc",
+      "scenarioScores": {
+        "baseline": 94,
+        "reach": 96,
+        "time": 92
+      },
+      "stable": true,
+      "range": [
+        92,
+        96
+      ]
+    },
+    {
+      "slug": "195-hughes",
+      "name": "休斯飞机／休斯研究实验室",
+      "family": "light",
+      "familyLabel": "光学与精密技术",
+      "score": 93,
+      "ratings": {
+        "depth": 5,
+        "breadth": 5,
+        "duration": 5,
+        "commercial": 3,
+        "attribution": 5,
+        "benefit": 4
+      },
+      "contributions": {
+        "depth": 25,
+        "breadth": 20,
+        "duration": 25,
+        "commercial": 9,
+        "attribution": 10,
+        "benefit": 4
+      },
+      "pivot": "1960",
+      "reason": "梅曼在休斯实验室做出可工作的激光器，证明集中、相干光的工程可行性；后世从测距、外科、光刻到光通信大量使用激光。",
+      "counterexample": "休斯原主体并未商品化所有激光用途；理论来自更多学者，通快和ASML等另有应用贡献。高科学影响不能直接当作商业部署规模。",
+      "confidence": "历史及实际部署证据较充分；公司独立归因仍有限",
+      "source": "https://www.hrl.com/about/laser",
+      "extraSources": [],
+      "path": "cases/195-hughes.md",
+      "diagram": "visuals/195-hughes.svg",
+      "currentPath": "history/civilization/current-business.md#current-195-hughes",
+      "core": true,
+      "previousLayer": "原50深研",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 18,
+      "rank": 18,
+      "tier": "核心",
+      "detailPath": "history/civilization/impact-ranking.md#impact-195-hughes",
+      "scenarioScores": {
+        "baseline": 93,
+        "reach": 91,
+        "time": 95
+      },
+      "stable": true,
+      "range": [
+        91,
+        95
+      ]
+    },
+    {
+      "slug": "lilly",
+      "name": "礼来 Eli Lilly",
+      "family": "health",
+      "familyLabel": "医疗与生命科学",
+      "score": 93,
+      "ratings": {
+        "depth": 5,
+        "breadth": 4,
+        "duration": 5,
+        "commercial": 5,
+        "attribution": 4,
+        "benefit": 4
+      },
+      "contributions": {
+        "depth": 25,
+        "breadth": 16,
+        "duration": 25,
+        "commercial": 15,
+        "attribution": 8,
+        "benefit": 4
+      },
+      "pivot": "1923",
+      "reason": "与胰岛素发现团队合作放大生产，改变糖尿病治疗的可及性；百年药物工业持续开发慢病、代谢及生物药，使科学疗效能够成为可交付产品。",
+      "counterexample": "发现者为多伦多研究团队，不应归功于礼来独创；胰岛素和新药定价、供应及长期治疗负担限制净影响。",
+      "confidence": "历史及实际部署证据较充分；公司独立归因仍有限",
+      "source": "https://investor.lilly.com/news-releases/news-release-details/lilly-celebrates-125-years",
+      "extraSources": [],
+      "path": "history/civilization/companies/lilly.md",
+      "diagram": "history/civilization/companies/lilly.svg",
+      "currentPath": "history/civilization/current-business.md#current-lilly",
+      "core": true,
+      "previousLayer": "原50深研",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 19,
+      "rank": 18,
+      "tier": "核心",
+      "detailPath": "history/civilization/impact-ranking.md#impact-lilly",
+      "scenarioScores": {
+        "baseline": 93,
+        "reach": 92,
+        "time": 94
+      },
+      "stable": true,
+      "range": [
+        92,
+        94
+      ]
+    },
+    {
+      "slug": "merck",
+      "name": "默沙东 Merck & Co.",
+      "family": "health",
+      "familyLabel": "医疗与生命科学",
+      "score": 93,
+      "ratings": {
+        "depth": 5,
+        "breadth": 4,
+        "duration": 5,
+        "commercial": 5,
+        "attribution": 4,
+        "benefit": 4
+      },
+      "contributions": {
+        "depth": 25,
+        "breadth": 16,
+        "duration": 25,
+        "commercial": 15,
+        "attribution": 8,
+        "benefit": 4
+      },
+      "pivot": "20世纪疫苗研发",
+      "reason": "多种疫苗在临床、制造和分发中走向广泛使用，其后肿瘤免疫治疗打开新的生物医学路线。长期降低疾病负担的意义高于单项药品营收。",
+      "counterexample": "WHO估计过去50年全球免疫接种避免约1.54亿死亡，属于公共卫生及多厂商共同结果，不是默沙东单独救活的人数；专利、价格和准入仍重要。",
+      "confidence": "历史及实际部署证据较充分；公司独立归因仍有限",
+      "source": "https://www.merck.com/company-overview/history/",
+      "extraSources": [
+        {
+          "label": "WHO全球免疫研究（共同成果）",
+          "url": "https://www.who.int/news/item/24-04-2024-global-immunization-efforts-have-saved-at-least-154-million-lives-over-the-past-50-years"
+        }
+      ],
+      "path": "history/civilization/companies/merck.md",
+      "diagram": "history/civilization/companies/merck.svg",
+      "currentPath": "history/civilization/current-business.md#current-merck",
+      "core": true,
+      "previousLayer": "原50深研",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 20,
+      "rank": 18,
+      "tier": "核心",
+      "detailPath": "history/civilization/impact-ranking.md#impact-merck",
+      "scenarioScores": {
+        "baseline": 93,
+        "reach": 92,
+        "time": 94
+      },
+      "stable": true,
+      "range": [
+        92,
+        94
+      ]
+    },
+    {
+      "slug": "67-toyota",
+      "name": "丰田 Toyota",
+      "family": "foundation",
+      "familyLabel": "材料、工程与制造",
+      "score": 93,
+      "ratings": {
+        "depth": 4,
+        "breadth": 5,
+        "duration": 5,
+        "commercial": 5,
+        "attribution": 5,
+        "benefit": 3
+      },
+      "contributions": {
+        "depth": 20,
+        "breadth": 20,
+        "duration": 25,
+        "commercial": 15,
+        "attribution": 10,
+        "benefit": 3
+      },
+      "pivot": "1950年代",
+      "reason": "TPS用拉动、准时制与发现缺陷即停止生产，打破只有超长流水才能低成本制造的假设；精益方法后来进入制造、医疗和服务。",
+      "counterexample": "精益不能简单等同于压低库存，供应中断时需要缓冲；效率不必然等于员工福祉。与福特相比生产组织是独立贡献。",
+      "confidence": "历史及实际部署证据较充分；公司独立归因仍有限",
+      "source": "https://www.toyota-global.com/company/history_of_toyota/75years/data/automotive_business/production/system/change.html",
+      "extraSources": [],
+      "path": "cases/67-toyota.md",
+      "diagram": "visuals/67-toyota.svg",
+      "currentPath": "history/civilization/current-business.md#current-67-toyota",
+      "core": true,
+      "previousLayer": "原41补充",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 21,
+      "rank": 18,
+      "tier": "核心",
+      "detailPath": "history/civilization/impact-ranking.md#impact-67-toyota",
+      "scenarioScores": {
+        "baseline": 93,
+        "reach": 93,
+        "time": 93
+      },
+      "stable": true,
+      "range": [
+        93,
+        93
+      ]
+    },
+    {
+      "slug": "01-amazon",
+      "name": "亚马逊／AWS",
+      "family": "network",
+      "familyLabel": "互联与数字平台",
+      "score": 93,
+      "ratings": {
+        "depth": 5,
+        "breadth": 5,
+        "duration": 4,
+        "commercial": 5,
+        "attribution": 5,
+        "benefit": 3
+      },
+      "contributions": {
+        "depth": 25,
+        "breadth": 20,
+        "duration": 20,
+        "commercial": 15,
+        "attribution": 10,
+        "benefit": 3
+      },
+      "pivot": "1995/2006",
+      "reason": "电商、履约及卖家平台降低跨距离购买成本，AWS按需租用计算资源使创业者不必先建服务器机房；S3、EC2、Lambda分别改变存储、算力和部署。",
+      "counterexample": "云计算不是Amazon独创，微软、Google等提供替代；劳工条件、平台议价、锁定与能耗削弱净社会收益，不将云客户所有成果归给AWS。",
+      "confidence": "历史及实际部署证据较充分；公司独立归因仍有限",
+      "source": "https://aws.amazon.com/about-aws/our-origins/",
+      "extraSources": [
+        {
+          "label": "S3发布当时公告",
+          "url": "https://aws.amazon.com/blogs/aws/amazon_s3/"
+        }
+      ],
+      "path": "cases/01-amazon.md",
+      "diagram": "visuals/01-amazon.svg",
+      "currentPath": "history/civilization/current-business.md#current-01-amazon",
+      "core": true,
+      "previousLayer": "原50深研",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 22,
+      "rank": 18,
+      "tier": "核心",
+      "detailPath": "history/civilization/impact-ranking.md#impact-01-amazon",
+      "scenarioScores": {
+        "baseline": 93,
+        "reach": 95,
+        "time": 91
+      },
+      "stable": true,
+      "range": [
+        91,
+        95
+      ]
+    },
+    {
+      "slug": "10-microsoft",
+      "name": "微软",
+      "family": "compute",
+      "familyLabel": "芯片、电脑与企业软件",
+      "score": 93,
+      "ratings": {
+        "depth": 5,
+        "breadth": 5,
+        "duration": 4,
+        "commercial": 5,
+        "attribution": 5,
+        "benefit": 3
+      },
+      "contributions": {
+        "depth": 25,
+        "breadth": 20,
+        "duration": 20,
+        "commercial": 15,
+        "attribution": 10,
+        "benefit": 3
+      },
+      "pivot": "1980年代",
+      "reason": "通过MS-DOS、Windows、Office形成软硬件兼容生态和办公文件习惯，使许多非专业人员及企业能够使用电脑，支持软件分工与办公生产力。",
+      "counterexample": "PC普及要与IBM开放配件、Intel CPU以及Apple等并读；捆绑、竞争案件和平台锁定降低净收益，但不能否定标准化的长期价值。",
+      "confidence": "历史及实际部署证据较充分；公司独立归因仍有限",
+      "source": "https://news.microsoft.com/about/",
+      "extraSources": [],
+      "path": "cases/10-microsoft.md",
+      "diagram": "visuals/10-microsoft.svg",
+      "currentPath": "history/civilization/current-business.md#current-10-microsoft",
+      "core": true,
+      "previousLayer": "原50深研",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 23,
+      "rank": 18,
+      "tier": "核心",
+      "detailPath": "history/civilization/impact-ranking.md#impact-10-microsoft",
+      "scenarioScores": {
+        "baseline": 93,
+        "reach": 95,
+        "time": 91
+      },
+      "stable": true,
+      "range": [
+        91,
+        95
+      ]
+    },
+    {
+      "slug": "80-arkwright",
+      "name": "阿克莱特纺纱工厂",
+      "family": "foundation",
+      "familyLabel": "材料、工程与制造",
+      "score": 92,
+      "ratings": {
+        "depth": 5,
+        "breadth": 5,
+        "duration": 5,
+        "commercial": 4,
+        "attribution": 4,
+        "benefit": 2
+      },
+      "contributions": {
+        "depth": 25,
+        "breadth": 20,
+        "duration": 25,
+        "commercial": 12,
+        "attribution": 8,
+        "benefit": 2
+      },
+      "pivot": "1771",
+      "reason": "克罗姆福德纺纱厂把动力机械、生产空间、工人组织和资本连接为可复制工厂，改变家庭手工业和全球供应；这种组织模式比某台纺机更长久。",
+      "counterexample": "纺织机械由多位发明者贡献，早期工厂童工、长工时与控制劳动不能因提高产量而美化。",
+      "confidence": "历史及实际部署证据较充分；公司独立归因仍有限",
+      "source": "https://www.derwentvalleymills.org/discover/derwent-valley-mills-history/derwent-valley-mills-key-figures/key-figures-richard-arkwright-1732-92/",
+      "extraSources": [],
+      "path": "cases/80-arkwright.md",
+      "diagram": "visuals/80-arkwright.svg",
+      "currentPath": "history/civilization/current-business.md#current-80-arkwright",
+      "core": true,
+      "previousLayer": "原50深研",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 24,
+      "rank": 24,
+      "tier": "核心",
+      "detailPath": "history/civilization/impact-ranking.md#impact-80-arkwright",
+      "scenarioScores": {
+        "baseline": 92,
+        "reach": 91,
+        "time": 93
+      },
+      "stable": true,
+      "range": [
+        91,
+        93
+      ]
+    },
+    {
+      "slug": "137-visa",
+      "name": "Visa",
+      "family": "finance",
+      "familyLabel": "金融、风险与资本",
+      "score": 92,
+      "ratings": {
+        "depth": 4,
+        "breadth": 5,
+        "duration": 5,
+        "commercial": 5,
+        "attribution": 4,
+        "benefit": 4
+      },
+      "contributions": {
+        "depth": 20,
+        "breadth": 20,
+        "duration": 25,
+        "commercial": 15,
+        "attribution": 8,
+        "benefit": 4
+      },
+      "pivot": "1958/1970年代",
+      "reason": "跨发卡行、收单机构和商户的一套支付规则让消费者随处付账，全球贸易、电商、旅游和远程购买得到交易基础设施。",
+      "counterexample": "支付信用由发卡行承担，Mastercard等具替代性；手续费、欺诈、金融排斥和隐私问题需要监管。",
+      "confidence": "历史及实际部署证据较充分；公司独立归因仍有限",
+      "source": "https://www.deewhock.com/biography",
+      "extraSources": [],
+      "path": "cases/137-visa.md",
+      "diagram": "visuals/137-visa.svg",
+      "currentPath": "history/civilization/current-business.md#current-137-visa",
+      "core": true,
+      "previousLayer": "原50深研",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 25,
+      "rank": 24,
+      "tier": "核心",
+      "detailPath": "history/civilization/impact-ranking.md#impact-137-visa",
+      "scenarioScores": {
+        "baseline": 92,
+        "reach": 92,
+        "time": 92
+      },
+      "stable": true,
+      "range": [
+        92,
+        92
+      ]
+    },
+    {
+      "slug": "62-siemens",
+      "name": "西门子",
+      "family": "foundation",
+      "familyLabel": "材料、工程与制造",
+      "score": 92,
+      "ratings": {
+        "depth": 4,
+        "breadth": 5,
+        "duration": 5,
+        "commercial": 5,
+        "attribution": 4,
+        "benefit": 4
+      },
+      "contributions": {
+        "depth": 20,
+        "breadth": 20,
+        "duration": 25,
+        "commercial": 15,
+        "attribution": 8,
+        "benefit": 4
+      },
+      "pivot": "1847/20世纪",
+      "reason": "从电报扩展到电网、铁路、工业控制与自动化，使复杂设备可测量、可协调；技术跨行业运行，长时段受益不是某一款终端。",
+      "counterexample": "许多工程能力与GE、ABB、发那科等重合；西门子贡献在系统整合和规模推广，不是电气、自动化唯一发明人。",
+      "confidence": "历史及实际部署证据较充分；公司独立归因仍有限",
+      "source": "https://www.siemens.com/en-us/company/history-heritage/personalities/",
+      "extraSources": [],
+      "path": "cases/62-siemens.md",
+      "diagram": "visuals/62-siemens.svg",
+      "currentPath": "history/civilization/current-business.md#current-62-siemens",
+      "core": true,
+      "previousLayer": "原50深研",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 26,
+      "rank": 24,
+      "tier": "核心",
+      "detailPath": "history/civilization/impact-ranking.md#impact-62-siemens",
+      "scenarioScores": {
+        "baseline": 92,
+        "reach": 92,
+        "time": 92
+      },
+      "stable": true,
+      "range": [
+        92,
+        92
+      ]
+    },
+    {
+      "slug": "82-john-deere",
+      "name": "约翰迪尔",
+      "family": "foundation",
+      "familyLabel": "材料、工程与制造",
+      "score": 92,
+      "ratings": {
+        "depth": 4,
+        "breadth": 5,
+        "duration": 5,
+        "commercial": 5,
+        "attribution": 4,
+        "benefit": 4
+      },
+      "contributions": {
+        "depth": 20,
+        "breadth": 20,
+        "duration": 25,
+        "commercial": 15,
+        "attribution": 8,
+        "benefit": 4
+      },
+      "pivot": "1837及后续农机",
+      "reason": "由钢犁到拖拉机、收割机和精准农业，农民能以更少人力完成更多作业，食物供应与城市化因农业生产力释放受益；已有百年以上实践。",
+      "counterexample": "产量还依赖种子、肥料、灌溉、道路和制度，农机不是唯一因素；维修权和设备费用制约小农分享收益。",
+      "confidence": "历史及实际部署证据较充分；公司独立归因仍有限",
+      "source": "https://www.deere.com/en-us/our-company/explore-john-deere/history-heritage",
+      "extraSources": [],
+      "path": "cases/82-john-deere.md",
+      "diagram": "visuals/82-john-deere.svg",
+      "currentPath": "history/civilization/current-business.md#current-82-john-deere",
+      "core": true,
+      "previousLayer": "原50深研",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 27,
+      "rank": 24,
+      "tier": "核心",
+      "detailPath": "history/civilization/impact-ranking.md#impact-82-john-deere",
+      "scenarioScores": {
+        "baseline": 92,
+        "reach": 92,
+        "time": 92
+      },
+      "stable": true,
+      "range": [
+        92,
+        92
+      ]
+    },
+    {
+      "slug": "carrier",
+      "name": "开利 Carrier",
+      "family": "foundation",
+      "familyLabel": "材料、工程与制造",
+      "score": 92,
+      "ratings": {
+        "depth": 4,
+        "breadth": 5,
+        "duration": 5,
+        "commercial": 5,
+        "attribution": 4,
+        "benefit": 4
+      },
+      "contributions": {
+        "depth": 20,
+        "breadth": 20,
+        "duration": 25,
+        "commercial": 15,
+        "attribution": 8,
+        "benefit": 4
+      },
+      "pivot": "1902",
+      "reason": "现代温湿控制把工厂质量、建筑舒适、医疗卫生、食品冷链和数据中心环境连成通用工程能力，持续影响多个大类行业。",
+      "counterexample": "制冷和空调非同一发明、也有其他早期发明者；电力需求、制冷剂影响和城市热效应是广泛采用的成本。",
+      "confidence": "历史及实际部署证据较充分；公司独立归因仍有限",
+      "source": "https://www.carrier.com/carrieruniversity/en/us/about-carrier/willis-carrier/",
+      "extraSources": [],
+      "path": "history/civilization/companies/carrier.md",
+      "diagram": "history/civilization/companies/carrier.svg",
+      "currentPath": "history/civilization/current-business.md#current-carrier",
+      "core": true,
+      "previousLayer": "原50深研",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 28,
+      "rank": 24,
+      "tier": "核心",
+      "detailPath": "history/civilization/impact-ranking.md#impact-carrier",
+      "scenarioScores": {
+        "baseline": 92,
+        "reach": 92,
+        "time": 92
+      },
+      "stable": true,
+      "range": [
+        92,
+        92
+      ]
+    },
+    {
+      "slug": "32-walmart",
+      "name": "沃尔玛 Walmart",
+      "family": "commerce",
+      "familyLabel": "消费与流通",
+      "score": 91,
+      "ratings": {
+        "depth": 4,
+        "breadth": 5,
+        "duration": 5,
+        "commercial": 5,
+        "attribution": 4,
+        "benefit": 3
+      },
+      "contributions": {
+        "depth": 20,
+        "breadth": 20,
+        "duration": 25,
+        "commercial": 15,
+        "attribution": 8,
+        "benefit": 3
+      },
+      "pivot": "1962/1970年代配送",
+      "reason": "以配送中心、采购规模、库存系统和日常低价扩大普通家庭获得商品的机会，零售物流而非制造发明是其直接贡献。",
+      "counterexample": "低价可能由供应商议价与劳工承压支撑；其他零售网络也可实现配送。线上消费的后续阶段由不同平台完成。",
+      "confidence": "历史及实际部署证据较充分；公司独立归因仍有限",
+      "source": "https://corporate.walmart.com/about/history",
+      "extraSources": [],
+      "path": "cases/32-walmart.md",
+      "diagram": "visuals/32-walmart.svg",
+      "currentPath": "history/civilization/current-business.md#current-32-walmart",
+      "core": true,
+      "previousLayer": "原41补充",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 29,
+      "rank": 29,
+      "tier": "核心",
+      "detailPath": "history/civilization/impact-ranking.md#impact-32-walmart",
+      "scenarioScores": {
+        "baseline": 91,
+        "reach": 91,
+        "time": 91
+      },
+      "stable": true,
+      "range": [
+        91,
+        91
+      ]
+    },
+    {
+      "slug": "61-dupont",
+      "name": "杜邦 DuPont",
+      "family": "foundation",
+      "familyLabel": "材料、工程与制造",
+      "score": 91,
+      "ratings": {
+        "depth": 4,
+        "breadth": 5,
+        "duration": 5,
+        "commercial": 5,
+        "attribution": 4,
+        "benefit": 3
+      },
+      "contributions": {
+        "depth": 20,
+        "breadth": 20,
+        "duration": 25,
+        "commercial": 15,
+        "attribution": 8,
+        "benefit": 3
+      },
+      "pivot": "1930年代尼龙",
+      "reason": "工业实验室将分子设计与量产连接，使耐用纤维、功能材料进入衣物、工业与防护，材料科学的商业方法跨行业长存。",
+      "counterexample": "现代杜邦拆分多次，历史尼龙等不能全部计入现集团；某些化学品环境及健康问题制约社会收益。",
+      "confidence": "历史及实际部署证据较充分；公司独立归因仍有限",
+      "source": "https://sirismm.si.edu/EADpdfs/NMAH.AC.0007.pdf",
+      "extraSources": [],
+      "path": "cases/61-dupont.md",
+      "diagram": "visuals/61-dupont.svg",
+      "currentPath": "history/civilization/current-business.md#current-61-dupont",
+      "core": true,
+      "previousLayer": "原41补充",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 30,
+      "rank": 29,
+      "tier": "核心",
+      "detailPath": "history/civilization/impact-ranking.md#impact-61-dupont",
+      "scenarioScores": {
+        "baseline": 91,
+        "reach": 91,
+        "time": 91
+      },
+      "stable": true,
+      "range": [
+        91,
+        91
+      ]
+    },
+    {
+      "slug": "02-google",
+      "name": "谷歌",
+      "family": "network",
+      "familyLabel": "互联与数字平台",
+      "score": 91,
+      "ratings": {
+        "depth": 5,
+        "breadth": 5,
+        "duration": 4,
+        "commercial": 5,
+        "attribution": 4,
+        "benefit": 3
+      },
+      "contributions": {
+        "depth": 25,
+        "breadth": 20,
+        "duration": 20,
+        "commercial": 15,
+        "attribution": 8,
+        "benefit": 3
+      },
+      "pivot": "1998",
+      "reason": "依靠网页链接分析、索引及搜索广告将海量信息转化为可发现、有商业回报的服务；Android、浏览器、地图和Transformer研究进一步支持数字经济。",
+      "counterexample": "早期搜索和广告模式有多家先驱；Transformer源自Google研究但现代AI由多方实现，广告垄断、个人信息和信息偏差亦是代价。",
+      "confidence": "历史及实际部署证据较充分；公司独立归因仍有限",
+      "source": "https://arxiv.org/abs/1706.03762",
+      "extraSources": [],
+      "path": "cases/02-google.md",
+      "diagram": "visuals/02-google.svg",
+      "currentPath": "history/civilization/current-business.md#current-02-google",
+      "core": true,
+      "previousLayer": "原50深研",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 31,
+      "rank": 29,
+      "tier": "核心",
+      "detailPath": "history/civilization/impact-ranking.md#impact-02-google",
+      "scenarioScores": {
+        "baseline": 91,
+        "reach": 93,
+        "time": 89
+      },
+      "stable": true,
+      "range": [
+        89,
+        93
+      ]
+    },
+    {
+      "slug": "03-apple",
+      "name": "苹果",
+      "family": "compute",
+      "familyLabel": "芯片、电脑与企业软件",
+      "score": 91,
+      "ratings": {
+        "depth": 5,
+        "breadth": 5,
+        "duration": 4,
+        "commercial": 5,
+        "attribution": 4,
+        "benefit": 3
+      },
+      "contributions": {
+        "depth": 25,
+        "breadth": 20,
+        "duration": 20,
+        "commercial": 15,
+        "attribution": 8,
+        "benefit": 3
+      },
+      "pivot": "1977/2007",
+      "reason": "将个人电脑和后来的智能手机做成面向普通人的产品，把触控、互联网、相机、应用店等集成到常用入口，带来信息、导航、交易和创作方式变化。",
+      "counterexample": "苹果不是PC或智能手机的第一发明者，Android及其他制造商共同普及；生态控制、维修与价格问题说明用户体验收益不自动等于全部社会收益。",
+      "confidence": "历史及实际部署证据较充分；公司独立归因仍有限",
+      "source": "https://www.apple.com/newsroom/2007/01/09Apple-Reinvents-the-Phone-with-iPhone/",
+      "extraSources": [
+        {
+          "label": "iPhone发布十周年",
+          "url": "https://www.apple.com/newsroom/2017/01/iphone-at-ten-the-revolution-continues.html"
+        }
+      ],
+      "path": "cases/03-apple.md",
+      "diagram": "visuals/03-apple.svg",
+      "currentPath": "history/civilization/current-business.md#current-03-apple",
+      "core": true,
+      "previousLayer": "原50深研",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 32,
+      "rank": 29,
+      "tier": "核心",
+      "detailPath": "history/civilization/impact-ranking.md#impact-03-apple",
+      "scenarioScores": {
+        "baseline": 91,
+        "reach": 93,
+        "time": 89
+      },
+      "stable": true,
+      "range": [
+        89,
+        93
+      ]
+    },
+    {
+      "slug": "84-maersk",
+      "name": "马士基",
+      "family": "foundation",
+      "familyLabel": "材料、工程与制造",
+      "score": 90,
+      "ratings": {
+        "depth": 4,
+        "breadth": 5,
+        "duration": 5,
+        "commercial": 5,
+        "attribution": 3,
+        "benefit": 4
+      },
+      "contributions": {
+        "depth": 20,
+        "breadth": 20,
+        "duration": 25,
+        "commercial": 15,
+        "attribution": 6,
+        "benefit": 4
+      },
+      "pivot": "1970年代集装箱网络",
+      "reason": "采用标准箱及全球航运网络降低货物跨船、港口、铁路和公路交接成本，让异地生产供应链成为常见组织方式；影响商品种类和价格。",
+      "counterexample": "集装箱先驱Malcom McLean、标准组织、港口资本及其他船商共同创造生态，马士基是规模普及的重要代表而非发明者。",
+      "confidence": "历史及实际部署证据较充分；公司独立归因仍有限",
+      "source": "https://www.maersk.com/about/our-history/explore-our-history",
+      "extraSources": [],
+      "path": "cases/84-maersk.md",
+      "diagram": "visuals/84-maersk.svg",
+      "currentPath": "history/civilization/current-business.md#current-84-maersk",
+      "core": true,
+      "previousLayer": "原50深研",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 33,
+      "rank": 33,
+      "tier": "核心",
+      "detailPath": "history/civilization/impact-ranking.md#impact-84-maersk",
+      "scenarioScores": {
+        "baseline": 90,
+        "reach": 90,
+        "time": 90
+      },
+      "stable": true,
+      "range": [
+        90,
+        90
+      ]
+    },
+    {
+      "slug": "224-otis",
+      "name": "奥的斯 Otis",
+      "family": "foundation",
+      "familyLabel": "材料、工程与制造",
+      "score": 90,
+      "ratings": {
+        "depth": 4,
+        "breadth": 4,
+        "duration": 5,
+        "commercial": 5,
+        "attribution": 5,
+        "benefit": 4
+      },
+      "contributions": {
+        "depth": 20,
+        "breadth": 16,
+        "duration": 25,
+        "commercial": 15,
+        "attribution": 10,
+        "benefit": 4
+      },
+      "pivot": "1850年代",
+      "reason": "安全升降技术并以安装维保网络规模化，使高层住宅和办公楼的垂直移动成为现实，城市土地利用和无障碍出行获得长期能力。",
+      "counterexample": "承重和安全还依赖结构工程、电机、法规与消防；KONE、Schindler等可提供现代替代。影响偏向建成环境而非全产业。",
+      "confidence": "历史及实际部署证据较充分；公司独立归因仍有限",
+      "source": "https://www.otis.com/en/company/about-us/history",
+      "extraSources": [],
+      "path": "cases/224-otis.md",
+      "diagram": "visuals/224-otis.svg",
+      "currentPath": "history/civilization/current-business.md#current-224-otis",
+      "core": true,
+      "previousLayer": "原41补充",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 34,
+      "rank": 33,
+      "tier": "核心",
+      "detailPath": "history/civilization/impact-ranking.md#impact-224-otis",
+      "scenarioScores": {
+        "baseline": 90,
+        "reach": 89,
+        "time": 91
+      },
+      "stable": true,
+      "range": [
+        89,
+        91
+      ]
+    },
+    {
+      "slug": "102-arm",
+      "name": "Arm",
+      "family": "compute",
+      "familyLabel": "芯片、电脑与企业软件",
+      "score": 89,
+      "ratings": {
+        "depth": 4,
+        "breadth": 5,
+        "duration": 4,
+        "commercial": 5,
+        "attribution": 5,
+        "benefit": 4
+      },
+      "contributions": {
+        "depth": 20,
+        "breadth": 20,
+        "duration": 20,
+        "commercial": 15,
+        "attribution": 10,
+        "benefit": 4
+      },
+      "pivot": "1990",
+      "reason": "低功耗指令集及授权使各家芯片设计商共享处理器架构而不必从零设计CPU，手机和嵌入式设备的大规模使用证明该商业分工的作用。",
+      "counterexample": "Arm并不制造所有使用其架构的芯片，设计商、代工厂和操作系统是实际商品化伙伴；RISC-V提供不同开放路径。",
+      "confidence": "历史及实际部署证据较充分；公司独立归因仍有限",
+      "source": "https://newsroom.arm.com/blog/arm-official-history",
+      "extraSources": [],
+      "path": "cases/102-arm.md",
+      "diagram": "visuals/102-arm.svg",
+      "currentPath": "history/civilization/current-business.md#current-102-arm",
+      "core": true,
+      "previousLayer": "原50深研",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 35,
+      "rank": 35,
+      "tier": "核心",
+      "detailPath": "history/civilization/impact-ranking.md#impact-102-arm",
+      "scenarioScores": {
+        "baseline": 89,
+        "reach": 91,
+        "time": 87
+      },
+      "stable": false,
+      "range": [
+        87,
+        91
+      ]
+    },
+    {
+      "slug": "51-nvidia",
+      "name": "英伟达 NVIDIA",
+      "family": "ai",
+      "familyLabel": "AI与前沿工程",
+      "score": 89,
+      "ratings": {
+        "depth": 5,
+        "breadth": 5,
+        "duration": 3,
+        "commercial": 5,
+        "attribution": 5,
+        "benefit": 4
+      },
+      "contributions": {
+        "depth": 25,
+        "breadth": 20,
+        "duration": 15,
+        "commercial": 15,
+        "attribution": 10,
+        "benefit": 4
+      },
+      "pivot": "1999/2006",
+      "reason": "GPU并行计算、CUDA程序接口和连接体系把并行能力转化为研究者与开发者可复用的计算平台，现代图形、科学计算和AI训练广泛采用。",
+      "counterexample": "CUDA已验证的跨行业影响约20年，AI爆发更短；算力也有AMD、TPU等替代，系统能耗和锁定风险尚未解决，不把未来所有AI成果归NVIDIA。",
+      "confidence": "已有部署证据；长期影响仍需观察",
+      "source": "https://docs.nvidia.com/cuda/cuda-programming-guide/01-introduction/introduction.html",
+      "extraSources": [],
+      "path": "cases/51-nvidia.md",
+      "diagram": "visuals/51-nvidia.svg",
+      "currentPath": "history/civilization/current-business.md#current-51-nvidia",
+      "core": true,
+      "previousLayer": "原50深研",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 36,
+      "rank": 35,
+      "tier": "核心",
+      "detailPath": "history/civilization/impact-ranking.md#impact-51-nvidia",
+      "scenarioScores": {
+        "baseline": 89,
+        "reach": 93,
+        "time": 85
+      },
+      "stable": false,
+      "range": [
+        85,
+        93
+      ]
+    },
+    {
+      "slug": "78-jpmorgan",
+      "name": "摩根大通",
+      "family": "finance",
+      "familyLabel": "金融、风险与资本",
+      "score": 88,
+      "ratings": {
+        "depth": 4,
+        "breadth": 5,
+        "duration": 5,
+        "commercial": 5,
+        "attribution": 3,
+        "benefit": 2
+      },
+      "contributions": {
+        "depth": 20,
+        "breadth": 20,
+        "duration": 25,
+        "commercial": 15,
+        "attribution": 6,
+        "benefit": 2
+      },
+      "pivot": "19世纪银行谱系",
+      "reason": "组织工业和铁路融资、商业信贷、全球支付及资本市场，帮助企业跨时间配置大量资本；这一能力在工业革命后多个技术浪潮中重复出现。",
+      "counterexample": "现代集团由多家银行合并，不是股份制、信贷或银行的发明者；高杠杆、危机及集中性意味着金融规模不等于社会净值。",
+      "confidence": "历史及实际部署证据较充分；公司独立归因仍有限",
+      "source": "https://www.jpmorganchase.com/about/our-history",
+      "extraSources": [],
+      "path": "cases/78-jpmorgan.md",
+      "diagram": "visuals/78-jpmorgan.svg",
+      "currentPath": "history/civilization/current-business.md#current-78-jpmorgan",
+      "core": true,
+      "previousLayer": "原50深研",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 37,
+      "rank": 37,
+      "tier": "核心",
+      "detailPath": "history/civilization/impact-ranking.md#impact-78-jpmorgan",
+      "scenarioScores": {
+        "baseline": 88,
+        "reach": 88,
+        "time": 88
+      },
+      "stable": true,
+      "range": [
+        88,
+        88
+      ]
+    },
+    {
+      "slug": "176-alcoa",
+      "name": "美国铝业 Alcoa",
+      "family": "foundation",
+      "familyLabel": "材料、工程与制造",
+      "score": 88,
+      "ratings": {
+        "depth": 4,
+        "breadth": 4,
+        "duration": 5,
+        "commercial": 5,
+        "attribution": 4,
+        "benefit": 4
+      },
+      "contributions": {
+        "depth": 20,
+        "breadth": 16,
+        "duration": 25,
+        "commercial": 15,
+        "attribution": 8,
+        "benefit": 4
+      },
+      "pivot": "1880年代电解铝",
+      "reason": "参与把昂贵铝金属变为工业规模供应，轻质导电材料支持飞机、包装、建筑和电缆，与钢的耐重结构功能互补。",
+      "counterexample": "Hall与Héroult独立开发电解路径，全球铝供应由众多厂商发展；高耗电、矿山废弃物和碳成本不可回避。",
+      "confidence": "历史及实际部署证据较充分；公司独立归因仍有限",
+      "source": "https://www.alcoa.com/global/en/who-we-are/history/",
+      "extraSources": [],
+      "path": "cases/176-alcoa.md",
+      "diagram": "visuals/176-alcoa.svg",
+      "currentPath": "history/civilization/current-business.md#current-176-alcoa",
+      "core": true,
+      "previousLayer": "原41补充",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 38,
+      "rank": 37,
+      "tier": "核心",
+      "detailPath": "history/civilization/impact-ranking.md#impact-176-alcoa",
+      "scenarioScores": {
+        "baseline": 88,
+        "reach": 87,
+        "time": 89
+      },
+      "stable": false,
+      "range": [
+        87,
+        89
+      ]
+    },
+    {
+      "slug": "73-boeing",
+      "name": "波音",
+      "family": "foundation",
+      "familyLabel": "材料、工程与制造",
+      "score": 88,
+      "ratings": {
+        "depth": 4,
+        "breadth": 4,
+        "duration": 5,
+        "commercial": 5,
+        "attribution": 4,
+        "benefit": 4
+      },
+      "contributions": {
+        "depth": 20,
+        "breadth": 16,
+        "duration": 25,
+        "commercial": 15,
+        "attribution": 8,
+        "benefit": 4
+      },
+      "pivot": "1958",
+      "reason": "707及后续大型飞机把商用高速洲际运输变成可重复的工程和运营供给，跨境商务、旅游、国际物流与高端制造因此受益。",
+      "counterexample": "早期商用喷气机还有Comet等，Airbus、发动机商、航空公司与空管共同贡献；可靠性及安全事故必须独立记录。",
+      "confidence": "历史及实际部署证据较充分；公司独立归因仍有限",
+      "source": "https://www.boeing.com/content/dam/boeing/boeingdotcom/history-biography/pdf/william-e-boeing-biography.pdf",
+      "extraSources": [],
+      "path": "cases/73-boeing.md",
+      "diagram": "visuals/73-boeing.svg",
+      "currentPath": "history/civilization/current-business.md#current-73-boeing",
+      "core": true,
+      "previousLayer": "原50深研",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 39,
+      "rank": 37,
+      "tier": "核心",
+      "detailPath": "history/civilization/impact-ranking.md#impact-73-boeing",
+      "scenarioScores": {
+        "baseline": 88,
+        "reach": 87,
+        "time": 89
+      },
+      "stable": false,
+      "range": [
+        87,
+        89
+      ]
+    },
+    {
+      "slug": "medtronic",
+      "name": "美敦力 Medtronic",
+      "family": "health",
+      "familyLabel": "医疗与生命科学",
+      "score": 88,
+      "ratings": {
+        "depth": 4,
+        "breadth": 4,
+        "duration": 5,
+        "commercial": 5,
+        "attribution": 4,
+        "benefit": 4
+      },
+      "contributions": {
+        "depth": 20,
+        "breadth": 16,
+        "duration": 25,
+        "commercial": 15,
+        "attribution": 8,
+        "benefit": 4
+      },
+      "pivot": "1957",
+      "reason": "电池起搏器和后续医疗器械帮助维持或替代部分身体功能，推动植入电子、安全工程与医院长期监管服务的标准化；历经数十年验证。",
+      "counterexample": "起搏器并非一家独创，其他器械和临床团队同样关键；适用人群较整个公共卫生系统窄，故广度不等于疫苗。",
+      "confidence": "历史及实际部署证据较充分；公司独立归因仍有限",
+      "source": "https://www.mnhs.org/mnopedia/search/index/group/medtronic",
+      "extraSources": [],
+      "path": "history/civilization/companies/medtronic.md",
+      "diagram": "history/civilization/companies/medtronic.svg",
+      "currentPath": "history/civilization/current-business.md#current-medtronic",
+      "core": true,
+      "previousLayer": "原50深研",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 40,
+      "rank": 37,
+      "tier": "核心",
+      "detailPath": "history/civilization/impact-ranking.md#impact-medtronic",
+      "scenarioScores": {
+        "baseline": 88,
+        "reach": 87,
+        "time": 89
+      },
+      "stable": false,
+      "range": [
+        87,
+        89
+      ]
+    },
+    {
+      "slug": "roche",
+      "name": "罗氏 Roche（含Genentech）",
+      "family": "health",
+      "familyLabel": "医疗与生命科学",
+      "score": 88,
+      "ratings": {
+        "depth": 5,
+        "breadth": 4,
+        "duration": 4,
+        "commercial": 5,
+        "attribution": 4,
+        "benefit": 4
+      },
+      "contributions": {
+        "depth": 25,
+        "breadth": 16,
+        "duration": 20,
+        "commercial": 15,
+        "attribution": 8,
+        "benefit": 4
+      },
+      "pivot": "1976/1998",
+      "reason": "将分子诊断与靶向治疗相结合，Genentech的重组DNA及HER2领域成果表明可选择适合部分患者的药物，而非对所有人使用同一方案。",
+      "counterexample": "精准治疗适用于经检测符合指征的病人，并非所有癌症已治愈；1976的独立Genentech成果不可倒算为当时罗氏内部成果，成本和准入仍限制普及。",
+      "confidence": "历史及实际部署证据较充分；公司独立归因仍有限",
+      "source": "https://www.roche.com/about/history",
+      "extraSources": [],
+      "path": "history/civilization/companies/roche.md",
+      "diagram": "history/civilization/companies/roche.svg",
+      "currentPath": "history/civilization/current-business.md#current-roche",
+      "core": true,
+      "previousLayer": "原50深研",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 41,
+      "rank": 37,
+      "tier": "核心",
+      "detailPath": "history/civilization/impact-ranking.md#impact-roche",
+      "scenarioScores": {
+        "baseline": 88,
+        "reach": 89,
+        "time": 87
+      },
+      "stable": false,
+      "range": [
+        87,
+        89
+      ]
+    },
+    {
+      "slug": "161-rca",
+      "name": "美国无线电公司 RCA",
+      "family": "media",
+      "familyLabel": "媒体与文化娱乐",
+      "score": 87,
+      "ratings": {
+        "depth": 4,
+        "breadth": 4,
+        "duration": 5,
+        "commercial": 5,
+        "attribution": 4,
+        "benefit": 3
+      },
+      "contributions": {
+        "depth": 20,
+        "breadth": 16,
+        "duration": 25,
+        "commercial": 15,
+        "attribution": 8,
+        "benefit": 3
+      },
+      "pivot": "1920年代/彩电",
+      "reason": "把收音终端、无线电广播内容与电视产业化联系，让新闻娱乐迅速进入家庭，广告资助免费节目为后续互联网提供可比较的历史范式。",
+      "counterexample": "广播、彩电由众多科研机构、制造商、内容商及监管共同建设；原RCA已并入其他主体，不能将当代品牌收入认作原集团。",
+      "confidence": "历史及实际部署证据较充分；公司独立归因仍有限",
+      "source": "https://www.rca.com/pages/our-legacy",
+      "extraSources": [],
+      "path": "cases/161-rca.md",
+      "diagram": "visuals/161-rca.svg",
+      "currentPath": "history/civilization/current-business.md#current-161-rca",
+      "core": false,
+      "previousLayer": "原41补充",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 42,
+      "rank": 42,
+      "tier": "重要对照",
+      "detailPath": "history/civilization/impact-ranking.md#impact-161-rca",
+      "scenarioScores": {
+        "baseline": 87,
+        "reach": 86,
+        "time": 88
+      },
+      "stable": false,
+      "range": [
+        86,
+        88
+      ]
+    },
+    {
+      "slug": "162-ncr",
+      "name": "NCR 国民收银机公司",
+      "family": "finance",
+      "familyLabel": "金融、风险与资本",
+      "score": 87,
+      "ratings": {
+        "depth": 4,
+        "breadth": 4,
+        "duration": 5,
+        "commercial": 5,
+        "attribution": 4,
+        "benefit": 3
+      },
+      "contributions": {
+        "depth": 20,
+        "breadth": 16,
+        "duration": 25,
+        "commercial": 15,
+        "attribution": 8,
+        "benefit": 3
+      },
+      "pivot": "1880年代/1960—70年代",
+      "reason": "收银机、商业会计设备、ATM使付款、记账和自助现金服务在实体商业中标准化，降低人工交易处理成本。",
+      "counterexample": "机械收银机有早期发明者，ATM由多家开发，NCR后续分拆主体不能混算；电子支付后来部分替代现金终端。",
+      "confidence": "历史及实际部署证据较充分；公司独立归因仍有限",
+      "source": "https://www.computerhistory.org/brochures/m-p/national-cash-register-company-ncr/",
+      "extraSources": [],
+      "path": "cases/162-ncr.md",
+      "diagram": "visuals/162-ncr.svg",
+      "currentPath": "history/civilization/current-business.md#current-162-ncr",
+      "core": false,
+      "previousLayer": "原41补充",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 43,
+      "rank": 42,
+      "tier": "重要对照",
+      "detailPath": "history/civilization/impact-ranking.md#impact-162-ncr",
+      "scenarioScores": {
+        "baseline": 87,
+        "reach": 86,
+        "time": 88
+      },
+      "stable": false,
+      "range": [
+        86,
+        88
+      ]
+    },
+    {
+      "slug": "72-kodak",
+      "name": "伊士曼柯达 Kodak",
+      "family": "light",
+      "familyLabel": "光学与精密技术",
+      "score": 87,
+      "ratings": {
+        "depth": 4,
+        "breadth": 4,
+        "duration": 5,
+        "commercial": 5,
+        "attribution": 4,
+        "benefit": 3
+      },
+      "contributions": {
+        "depth": 20,
+        "breadth": 16,
+        "duration": 25,
+        "commercial": 15,
+        "attribution": 8,
+        "benefit": 3
+      },
+      "pivot": "1888/1900",
+      "reason": "简化摄影、低门槛相机和胶片冲洗形成大众图像记录方式，从家庭记忆扩展到新闻和科研；数字相机原型与后来转型困境提供经典反例。",
+      "counterexample": "基础光学、化学与数字影像由多方推进，消费相机功能后来被手机替代；并非柯达发明所有摄影技术。",
+      "confidence": "历史及实际部署证据较充分；公司独立归因仍有限",
+      "source": "https://www.kodak.com/en/company/page/photography-history/",
+      "extraSources": [],
+      "path": "cases/72-kodak.md",
+      "diagram": "visuals/72-kodak.svg",
+      "currentPath": "history/civilization/current-business.md#current-72-kodak",
+      "core": false,
+      "previousLayer": "原41补充",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 44,
+      "rank": 42,
+      "tier": "重要对照",
+      "detailPath": "history/civilization/impact-ranking.md#impact-72-kodak",
+      "scenarioScores": {
+        "baseline": 87,
+        "reach": 86,
+        "time": 88
+      },
+      "stable": false,
+      "range": [
+        86,
+        88
+      ]
+    },
+    {
+      "slug": "74-nestle",
+      "name": "雀巢 Nestlé",
+      "family": "commerce",
+      "familyLabel": "消费与流通",
+      "score": 87,
+      "ratings": {
+        "depth": 4,
+        "breadth": 4,
+        "duration": 5,
+        "commercial": 5,
+        "attribution": 4,
+        "benefit": 3
+      },
+      "contributions": {
+        "depth": 20,
+        "breadth": 16,
+        "duration": 25,
+        "commercial": 15,
+        "attribution": 8,
+        "benefit": 3
+      },
+      "pivot": "1860年代",
+      "reason": "从食品加工、保藏和稳定供应到全球品牌分销，推动工业食品规模化及便捷营养产品，进入家庭日常和大量农产品供应链。",
+      "counterexample": "食品安全、母乳代用品营销争议、营养质量与水资源利用必须进入完整叙事；其他食品企业也能代表多种产品。",
+      "confidence": "历史及实际部署证据较充分；公司独立归因仍有限",
+      "source": "https://www.nestle.com/sites/default/files/2022-12/nestle-company-history-timeline.pdf",
+      "extraSources": [],
+      "path": "cases/74-nestle.md",
+      "diagram": "visuals/74-nestle.svg",
+      "currentPath": "history/civilization/current-business.md#current-74-nestle",
+      "core": false,
+      "previousLayer": "原41补充",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 45,
+      "rank": 42,
+      "tier": "重要对照",
+      "detailPath": "history/civilization/impact-ranking.md#impact-74-nestle",
+      "scenarioScores": {
+        "baseline": 87,
+        "reach": 86,
+        "time": 88
+      },
+      "stable": false,
+      "range": [
+        86,
+        88
+      ]
+    },
+    {
+      "slug": "103-qualcomm",
+      "name": "高通 Qualcomm",
+      "family": "compute",
+      "familyLabel": "芯片、电脑与企业软件",
+      "score": 87,
+      "ratings": {
+        "depth": 4,
+        "breadth": 5,
+        "duration": 4,
+        "commercial": 5,
+        "attribution": 4,
+        "benefit": 4
+      },
+      "contributions": {
+        "depth": 20,
+        "breadth": 20,
+        "duration": 20,
+        "commercial": 15,
+        "attribution": 8,
+        "benefit": 4
+      },
+      "pivot": "1985/1990年代",
+      "reason": "将数字移动通信、标准许可和芯片商品化结合，手机厂可采购成熟通信系统，全球移动网络与设备因此共同发展。",
+      "counterexample": "CDMA只是多种制式之一，标准必要专利由多家贡献；授权条件与竞争监管影响净价值。不是发明了整个智能手机。",
+      "confidence": "历史及实际部署证据较充分；公司独立归因仍有限",
+      "source": "https://www.qualcomm.com/content/dam/qcomm-martech/dm-assets/documents/Commonalities_CDMA2000_WCDMA_wp.pdf#page=8",
+      "extraSources": [],
+      "path": "cases/103-qualcomm.md",
+      "diagram": "visuals/103-qualcomm.svg",
+      "currentPath": "history/civilization/current-business.md#current-103-qualcomm",
+      "core": false,
+      "previousLayer": "原41补充",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 46,
+      "rank": 42,
+      "tier": "重要对照",
+      "detailPath": "history/civilization/impact-ranking.md#impact-103-qualcomm",
+      "scenarioScores": {
+        "baseline": 87,
+        "reach": 89,
+        "time": 85
+      },
+      "stable": false,
+      "range": [
+        85,
+        89
+      ]
+    },
+    {
+      "slug": "115-cisco",
+      "name": "思科",
+      "family": "network",
+      "familyLabel": "互联与数字平台",
+      "score": 87,
+      "ratings": {
+        "depth": 4,
+        "breadth": 5,
+        "duration": 4,
+        "commercial": 5,
+        "attribution": 4,
+        "benefit": 4
+      },
+      "contributions": {
+        "depth": 20,
+        "breadth": 20,
+        "duration": 20,
+        "commercial": 15,
+        "attribution": 8,
+        "benefit": 4
+      },
+      "pivot": "1980年代",
+      "reason": "将路由器、交换设备和网络管理系统化商业推广，帮助企业、校园及运营商连接不同计算机，互联网协议成为可部署的商业基础设施。",
+      "counterexample": "ARPANET、TCP/IP、标准组织及其他设备供应商在互联网发展同等关键；比较的贡献是市场普及，而非协议发明。",
+      "confidence": "历史及实际部署证据较充分；公司独立归因仍有限",
+      "source": "https://heritage.cisco.com/1984_roots/",
+      "extraSources": [],
+      "path": "cases/115-cisco.md",
+      "diagram": "visuals/115-cisco.svg",
+      "currentPath": "history/civilization/current-business.md#current-115-cisco",
+      "core": false,
+      "previousLayer": "原50深研",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 47,
+      "rank": 42,
+      "tier": "重要对照",
+      "detailPath": "history/civilization/impact-ranking.md#impact-115-cisco",
+      "scenarioScores": {
+        "baseline": 87,
+        "reach": 89,
+        "time": 85
+      },
+      "stable": false,
+      "range": [
+        85,
+        89
+      ]
+    },
+    {
+      "slug": "117-sap",
+      "name": "思爱普 SAP",
+      "family": "compute",
+      "familyLabel": "芯片、电脑与企业软件",
+      "score": 87,
+      "ratings": {
+        "depth": 4,
+        "breadth": 5,
+        "duration": 4,
+        "commercial": 5,
+        "attribution": 4,
+        "benefit": 4
+      },
+      "contributions": {
+        "depth": 20,
+        "breadth": 20,
+        "duration": 20,
+        "commercial": 15,
+        "attribution": 8,
+        "benefit": 4
+      },
+      "pivot": "1972",
+      "reason": "ERP把订单、采购、库存、财务与生产合并于可执行流程，帮助不同部门共享业务事件与账本；企业数字化较单纯存储更进一层。",
+      "counterexample": "企业管理方式、数据库和咨询供应商共同奠基，Oracle、Microsoft等竞争方案可替代；ERP实施不当可能增加成本。",
+      "confidence": "历史及实际部署证据较充分；公司独立归因仍有限",
+      "source": "https://www.sap.com/about/company/history.html",
+      "extraSources": [],
+      "path": "cases/117-sap.md",
+      "diagram": "visuals/117-sap.svg",
+      "currentPath": "history/civilization/current-business.md#current-117-sap",
+      "core": false,
+      "previousLayer": "原41补充",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 48,
+      "rank": 42,
+      "tier": "重要对照",
+      "detailPath": "history/civilization/impact-ranking.md#impact-117-sap",
+      "scenarioScores": {
+        "baseline": 87,
+        "reach": 89,
+        "time": 85
+      },
+      "stable": false,
+      "range": [
+        85,
+        89
+      ]
+    },
+    {
+      "slug": "201-fanuc",
+      "name": "发那科 FANUC",
+      "family": "foundation",
+      "familyLabel": "材料、工程与制造",
+      "score": 86,
+      "ratings": {
+        "depth": 4,
+        "breadth": 4,
+        "duration": 5,
+        "commercial": 5,
+        "attribution": 3,
+        "benefit": 4
+      },
+      "contributions": {
+        "depth": 20,
+        "breadth": 16,
+        "duration": 25,
+        "commercial": 15,
+        "attribution": 6,
+        "benefit": 4
+      },
+      "pivot": "1950年代/1970年代",
+      "reason": "通过CNC、伺服和工业机器人把加工动作数字化并反复执行，让汽车、电子、精密机加工可以规模化自动化生产。",
+      "counterexample": "工业机器人和数控技术由多个国家研究与企业商业化，西门子、ABB等有替代。自动化既改善危险工作环境，也可能改变岗位结构。",
+      "confidence": "历史及实际部署证据较充分；公司独立归因仍有限",
+      "source": "https://www.fanuc.co.jp/en/profile/history/",
+      "extraSources": [],
+      "path": "cases/201-fanuc.md",
+      "diagram": "visuals/201-fanuc.svg",
+      "currentPath": "history/civilization/current-business.md#current-201-fanuc",
+      "core": false,
+      "previousLayer": "原41补充",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 49,
+      "rank": 49,
+      "tier": "重要对照",
+      "detailPath": "history/civilization/impact-ranking.md#impact-201-fanuc",
+      "scenarioScores": {
+        "baseline": 86,
+        "reach": 85,
+        "time": 87
+      },
+      "stable": false,
+      "range": [
+        85,
+        87
+      ]
+    },
+    {
+      "slug": "113-huawei",
+      "name": "华为",
+      "family": "network",
+      "familyLabel": "互联与数字平台",
+      "score": 86,
+      "ratings": {
+        "depth": 4,
+        "breadth": 5,
+        "duration": 4,
+        "commercial": 5,
+        "attribution": 4,
+        "benefit": 3
+      },
+      "contributions": {
+        "depth": 20,
+        "breadth": 20,
+        "duration": 20,
+        "commercial": 15,
+        "attribution": 8,
+        "benefit": 3
+      },
+      "pivot": "1987/1990年代",
+      "reason": "从交换机扩展至光网、移动基站及终端，参与低成本大规模通信建设，把远程联络与数字服务送到更多人和企业；跨行业影响来自网络普及。",
+      "counterexample": "通信标准、射频与终端生态来自全球多方；国际网络安全、供应链、隐私和监管问题不能由用户规模反证。",
+      "confidence": "历史及实际部署证据较充分；公司独立归因仍有限",
+      "source": "https://www.huawei.com/en/executives/board-of-directors/ren-zhengfei",
+      "extraSources": [],
+      "path": "cases/113-huawei.md",
+      "diagram": "visuals/113-huawei.svg",
+      "currentPath": "history/civilization/current-business.md#current-113-huawei",
+      "core": false,
+      "previousLayer": "原50深研",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 50,
+      "rank": 49,
+      "tier": "重要对照",
+      "detailPath": "history/civilization/impact-ranking.md#impact-113-huawei",
+      "scenarioScores": {
+        "baseline": 86,
+        "reach": 88,
+        "time": 84
+      },
+      "stable": false,
+      "range": [
+        84,
+        88
+      ]
+    },
+    {
+      "slug": "116-oracle",
+      "name": "甲骨文 Oracle",
+      "family": "compute",
+      "familyLabel": "芯片、电脑与企业软件",
+      "score": 86,
+      "ratings": {
+        "depth": 4,
+        "breadth": 5,
+        "duration": 4,
+        "commercial": 5,
+        "attribution": 4,
+        "benefit": 3
+      },
+      "contributions": {
+        "depth": 20,
+        "breadth": 20,
+        "duration": 20,
+        "commercial": 15,
+        "attribution": 8,
+        "benefit": 3
+      },
+      "pivot": "1977/1979",
+      "reason": "将SQL关系数据库转为可持续部署维护的商业平台，使订单、库存、金融交易和公共记录能一致管理；数据底层长期跨行业。",
+      "counterexample": "关系模型来源IBM研究，开源数据库及云数据库具替代性；Oracle的重要性是商业普及而非独立发明所有数据库。",
+      "confidence": "历史及实际部署证据较充分；公司独立归因仍有限",
+      "source": "https://www.oracle.com/corporate/",
+      "extraSources": [],
+      "path": "cases/116-oracle.md",
+      "diagram": "visuals/116-oracle.svg",
+      "currentPath": "history/civilization/current-business.md#current-116-oracle",
+      "core": false,
+      "previousLayer": "原41补充",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 51,
+      "rank": 49,
+      "tier": "重要对照",
+      "detailPath": "history/civilization/impact-ranking.md#impact-116-oracle",
+      "scenarioScores": {
+        "baseline": 86,
+        "reach": 88,
+        "time": 84
+      },
+      "stable": false,
+      "range": [
+        84,
+        88
+      ]
+    },
+    {
+      "slug": "94-samsung",
+      "name": "三星电子",
+      "family": "compute",
+      "familyLabel": "芯片、电脑与企业软件",
+      "score": 86,
+      "ratings": {
+        "depth": 4,
+        "breadth": 5,
+        "duration": 4,
+        "commercial": 5,
+        "attribution": 4,
+        "benefit": 3
+      },
+      "contributions": {
+        "depth": 20,
+        "breadth": 20,
+        "duration": 20,
+        "commercial": 15,
+        "attribution": 8,
+        "benefit": 3
+      },
+      "pivot": "1980年代",
+      "reason": "将存储芯片、显示技术和消费终端推进大规模制造，改善设备存储容量与显示质量；高强度固定投资使多种数字设备得到可靠零部件供给。",
+      "counterexample": "DRAM、NAND与显示技术各有别的发明与生产者；三星代表量产体系而非独有基础发明，产业周期、劳动与电子废物仍重要。",
+      "confidence": "历史及实际部署证据较充分；公司独立归因仍有限",
+      "source": "https://news.samsung.com/global/the-history-of-samsung-electronics-1-paving-a-new-path-19681970",
+      "extraSources": [],
+      "path": "cases/94-samsung.md",
+      "diagram": "visuals/94-samsung.svg",
+      "currentPath": "history/civilization/current-business.md#current-94-samsung",
+      "core": false,
+      "previousLayer": "原50深研",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 52,
+      "rank": 49,
+      "tier": "重要对照",
+      "detailPath": "history/civilization/impact-ranking.md#impact-94-samsung",
+      "scenarioScores": {
+        "baseline": 86,
+        "reach": 88,
+        "time": 84
+      },
+      "stable": false,
+      "range": [
+        84,
+        88
+      ]
+    },
+    {
+      "slug": "63-pennsylvania-railroad",
+      "name": "宾夕法尼亚铁路 Pennsylvania Railroad",
+      "family": "foundation",
+      "familyLabel": "材料、工程与制造",
+      "score": 84,
+      "ratings": {
+        "depth": 4,
+        "breadth": 4,
+        "duration": 5,
+        "commercial": 4,
+        "attribution": 4,
+        "benefit": 3
+      },
+      "contributions": {
+        "depth": 20,
+        "breadth": 16,
+        "duration": 25,
+        "commercial": 12,
+        "attribution": 8,
+        "benefit": 3
+      },
+      "pivot": "1846/19世纪",
+      "reason": "建立跨地区铁路运营网络和大规模时刻、组织管理，降低陆上货运和客运成本，促进全国市场、城市和工业联系，持续超过百年。",
+      "counterexample": "铁路技术与网络从英国等多地发展，PRR不是唯一代表；铁路固定成本、垄断与重组失败说明组织能力并不保证公司长存。",
+      "confidence": "历史及实际部署证据较充分；公司独立归因仍有限",
+      "source": "https://www.pa.gov/agencies/phmc/pa-state-archives/research-online/research-guides/pennsylvania-rr-co-manuscript-group-286",
+      "extraSources": [],
+      "path": "cases/63-pennsylvania-railroad.md",
+      "diagram": "visuals/63-pennsylvania-railroad.svg",
+      "currentPath": "history/civilization/current-business.md#current-63-pennsylvania-railroad",
+      "core": false,
+      "previousLayer": "原41补充",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 53,
+      "rank": 53,
+      "tier": "重要对照",
+      "detailPath": "history/civilization/impact-ranking.md#impact-63-pennsylvania-railroad",
+      "scenarioScores": {
+        "baseline": 84,
+        "reach": 82,
+        "time": 86
+      },
+      "stable": false,
+      "range": [
+        82,
+        86
+      ]
+    },
+    {
+      "slug": "98-xerox",
+      "name": "施乐 Xerox",
+      "family": "compute",
+      "familyLabel": "芯片、电脑与企业软件",
+      "score": 84,
+      "ratings": {
+        "depth": 4,
+        "breadth": 4,
+        "duration": 5,
+        "commercial": 4,
+        "attribution": 4,
+        "benefit": 3
+      },
+      "contributions": {
+        "depth": 20,
+        "breadth": 16,
+        "duration": 25,
+        "commercial": 12,
+        "attribution": 8,
+        "benefit": 3
+      },
+      "pivot": "1959/1970年代",
+      "reason": "普通纸复印把文件低成本复制变成办公室基础能力，PARC研究推动图形界面、网络与个人计算的思想；商业复印和研究技术可区分。",
+      "counterexample": "PARC许多成果由其他厂商规模商品化，公司没充分捕获新价值。既不能套苹果普及贡献给施乐，也不能把未兑现原型全当经济结果。",
+      "confidence": "历史及实际部署证据较充分；公司独立归因仍有限",
+      "source": "https://www.si.edu/object/xerox-914-plain-paper-copier%3Anmah_1085916",
+      "extraSources": [
+        {
+          "label": "PARC/Alto博物馆档案",
+          "url": "https://computerhistory.org/press-releases/xerox-alto/"
+        }
+      ],
+      "path": "cases/98-xerox.md",
+      "diagram": "visuals/98-xerox.svg",
+      "currentPath": "history/civilization/current-business.md#current-98-xerox",
+      "core": false,
+      "previousLayer": "原41补充",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 54,
+      "rank": 53,
+      "tier": "重要对照",
+      "detailPath": "history/civilization/impact-ranking.md#impact-98-xerox",
+      "scenarioScores": {
+        "baseline": 84,
+        "reach": 82,
+        "time": 86
+      },
+      "stable": false,
+      "range": [
+        82,
+        86
+      ]
+    },
+    {
+      "slug": "16-disney",
+      "name": "迪士尼 Disney",
+      "family": "media",
+      "familyLabel": "媒体与文化娱乐",
+      "score": 83,
+      "ratings": {
+        "depth": 3,
+        "breadth": 4,
+        "duration": 5,
+        "commercial": 5,
+        "attribution": 4,
+        "benefit": 4
+      },
+      "contributions": {
+        "depth": 15,
+        "breadth": 16,
+        "duration": 25,
+        "commercial": 15,
+        "attribution": 8,
+        "benefit": 4
+      },
+      "pivot": "1923/1955",
+      "reason": "动画、电影、角色授权、电视和主题乐园形成跨媒介内容体验，故事IP可延伸几十年并推动全球文化产业的商业组织。",
+      "counterexample": "创作、发行、制作和旅行行业共同贡献；IP垄断、文化传播差异和可及性问题须区分。不是像电网那样的普适技术底层。",
+      "confidence": "历史及实际部署证据较充分；公司独立归因仍有限",
+      "source": "https://d23.com/disney-history/",
+      "extraSources": [],
+      "path": "cases/16-disney.md",
+      "diagram": "visuals/16-disney.svg",
+      "currentPath": "history/civilization/current-business.md#current-16-disney",
+      "core": false,
+      "previousLayer": "原41补充",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 55,
+      "rank": 55,
+      "tier": "重要对照",
+      "detailPath": "history/civilization/impact-ranking.md#impact-16-disney",
+      "scenarioScores": {
+        "baseline": 83,
+        "reach": 82,
+        "time": 84
+      },
+      "stable": false,
+      "range": [
+        82,
+        84
+      ]
+    },
+    {
+      "slug": "34-pg",
+      "name": "宝洁 Procter & Gamble",
+      "family": "commerce",
+      "familyLabel": "消费与流通",
+      "score": 83,
+      "ratings": {
+        "depth": 3,
+        "breadth": 4,
+        "duration": 5,
+        "commercial": 5,
+        "attribution": 4,
+        "benefit": 4
+      },
+      "contributions": {
+        "depth": 15,
+        "breadth": 16,
+        "duration": 25,
+        "commercial": 15,
+        "attribution": 8,
+        "benefit": 4
+      },
+      "pivot": "19世纪/20世纪",
+      "reason": "消费品研究、配方实验、品牌与分销把洗衣、卫生、个人护理等产品稳定提供给家庭，改善日常生活并塑造现代消费品商业组织。",
+      "counterexample": "日化和卫生改善也依赖公共卫生、水电及竞争品牌；一次性包装、广告及消费外部性须看证据，不因为知名品牌给予基础设施同等分。",
+      "confidence": "历史及实际部署证据较充分；公司独立归因仍有限",
+      "source": "https://us.pg.com/innovation/",
+      "extraSources": [],
+      "path": "cases/34-pg.md",
+      "diagram": "visuals/34-pg.svg",
+      "currentPath": "history/civilization/current-business.md#current-34-pg",
+      "core": false,
+      "previousLayer": "原41补充",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 56,
+      "rank": 55,
+      "tier": "重要对照",
+      "detailPath": "history/civilization/impact-ranking.md#impact-34-pg",
+      "scenarioScores": {
+        "baseline": 83,
+        "reach": 82,
+        "time": 84
+      },
+      "stable": false,
+      "range": [
+        82,
+        84
+      ]
+    },
+    {
+      "slug": "37-nintendo",
+      "name": "任天堂 Nintendo",
+      "family": "media",
+      "familyLabel": "媒体与文化娱乐",
+      "score": 83,
+      "ratings": {
+        "depth": 3,
+        "breadth": 4,
+        "duration": 5,
+        "commercial": 5,
+        "attribution": 4,
+        "benefit": 4
+      },
+      "contributions": {
+        "depth": 15,
+        "breadth": 16,
+        "duration": 25,
+        "commercial": 15,
+        "attribution": 8,
+        "benefit": 4
+      },
+      "pivot": "1980年代游戏主机，1970年代早期电子游戏",
+      "reason": "协调主机、玩法、软件IP和开发者渠道，家用互动娱乐长期获得独特文化产品形态，扩大游戏产业与创作者职业。",
+      "counterexample": "其跨行业基础和疾病、能源等相比有限，游戏行业多方共同创新；重点讲互动设计和IP，不把娱乐时间等同于生产率。",
+      "confidence": "历史及实际部署证据较充分；公司独立归因仍有限",
+      "source": "https://www.nintendo.com/us/about/",
+      "extraSources": [],
+      "path": "cases/37-nintendo.md",
+      "diagram": "visuals/37-nintendo.svg",
+      "currentPath": "history/civilization/current-business.md#current-37-nintendo",
+      "core": false,
+      "previousLayer": "原41补充",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 57,
+      "rank": 55,
+      "tier": "重要对照",
+      "detailPath": "history/civilization/impact-ranking.md#impact-37-nintendo",
+      "scenarioScores": {
+        "baseline": 83,
+        "reach": 82,
+        "time": 84
+      },
+      "stable": false,
+      "range": [
+        82,
+        84
+      ]
+    },
+    {
+      "slug": "illumina",
+      "name": "因美纳 Illumina",
+      "family": "health",
+      "familyLabel": "医疗与生命科学",
+      "score": 83,
+      "ratings": {
+        "depth": 5,
+        "breadth": 4,
+        "duration": 3,
+        "commercial": 5,
+        "attribution": 4,
+        "benefit": 4
+      },
+      "contributions": {
+        "depth": 25,
+        "breadth": 16,
+        "duration": 15,
+        "commercial": 15,
+        "attribution": 8,
+        "benefit": 4
+      },
+      "pivot": "2007",
+      "reason": "将并行基因测序、试剂与分析商品化，使生物研究和某些诊断从逐段读取进步至大规模读取，NHGRI长期成本曲线提供行业级量化观察。",
+      "counterexample": "成本下降属多家公司、公共研究与工艺迭代共同结果；并非所有疾病都获得临床效益，解释、隐私和基因数据歧视是现实限制。",
+      "confidence": "已有部署证据；长期影响仍需观察",
+      "source": "https://www.genome.gov/about-genomics/fact-sheets/DNA-Sequencing-Costs-Data",
+      "extraSources": [],
+      "path": "history/civilization/companies/illumina.md",
+      "diagram": "history/civilization/companies/illumina.svg",
+      "currentPath": "history/civilization/current-business.md#current-illumina",
+      "core": false,
+      "previousLayer": "原50深研",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 58,
+      "rank": 55,
+      "tier": "重要对照",
+      "detailPath": "history/civilization/impact-ranking.md#impact-illumina",
+      "scenarioScores": {
+        "baseline": 83,
+        "reach": 86,
+        "time": 80
+      },
+      "stable": false,
+      "range": [
+        80,
+        86
+      ]
+    },
+    {
+      "slug": "novartis",
+      "name": "诺华 Novartis",
+      "family": "health",
+      "familyLabel": "医疗与生命科学",
+      "score": 83,
+      "ratings": {
+        "depth": 5,
+        "breadth": 4,
+        "duration": 3,
+        "commercial": 5,
+        "attribution": 4,
+        "benefit": 4
+      },
+      "contributions": {
+        "depth": 25,
+        "breadth": 16,
+        "duration": 15,
+        "commercial": 15,
+        "attribution": 8,
+        "benefit": 4
+      },
+      "pivot": "2001/2017",
+      "reason": "Gleevec及CAR-T疗法的产业化代表对特定癌症靶点和细胞疗法的新治疗路径，改变部分过去难治疾病的选择，拉动临床研究与药物制造。",
+      "counterexample": "疗法针对特定疾病与病人，不能等同于攻克癌症；长期细胞治疗交付、高成本及其他机构科研贡献需要分别考察。",
+      "confidence": "已有部署证据；长期影响仍需观察",
+      "source": "https://www.novartis.com/uk-en/about/who-we-are/company-history",
+      "extraSources": [],
+      "path": "history/civilization/companies/novartis.md",
+      "diagram": "history/civilization/companies/novartis.svg",
+      "currentPath": "history/civilization/current-business.md#current-novartis",
+      "core": false,
+      "previousLayer": "原50深研",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 59,
+      "rank": 55,
+      "tier": "重要对照",
+      "detailPath": "history/civilization/impact-ranking.md#impact-novartis",
+      "scenarioScores": {
+        "baseline": 83,
+        "reach": 86,
+        "time": 80
+      },
+      "stable": false,
+      "range": [
+        80,
+        86
+      ]
+    },
+    {
+      "slug": "12-mcdonalds",
+      "name": "麦当劳 McDonald’s",
+      "family": "commerce",
+      "familyLabel": "消费与流通",
+      "score": 82,
+      "ratings": {
+        "depth": 3,
+        "breadth": 4,
+        "duration": 5,
+        "commercial": 5,
+        "attribution": 4,
+        "benefit": 3
+      },
+      "contributions": {
+        "depth": 15,
+        "breadth": 16,
+        "duration": 25,
+        "commercial": 15,
+        "attribution": 8,
+        "benefit": 3
+      },
+      "pivot": "1955",
+      "reason": "标准化菜单、原料、门店流程、培训和特许合同将一家店的方法复制到多地，使餐饮选择和价格可预测，也影响连锁服务组织。",
+      "counterexample": "餐饮普及不是全部生活福祉，营养、薪资与加盟风险分配需分别评价；该模式对跨行业生产基础的影响较有限。",
+      "confidence": "历史及实际部署证据较充分；公司独立归因仍有限",
+      "source": "https://corporate.mcdonalds.com/corpmcd/our-company/who-we-are/our-history.html",
+      "extraSources": [],
+      "path": "cases/12-mcdonalds.md",
+      "diagram": "visuals/12-mcdonalds.svg",
+      "currentPath": "history/civilization/current-business.md#current-12-mcdonalds",
+      "core": false,
+      "previousLayer": "原41补充",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 60,
+      "rank": 60,
+      "tier": "重要对照",
+      "detailPath": "history/civilization/impact-ranking.md#impact-12-mcdonalds",
+      "scenarioScores": {
+        "baseline": 82,
+        "reach": 81,
+        "time": 83
+      },
+      "stable": false,
+      "range": [
+        81,
+        83
+      ]
+    },
+    {
+      "slug": "118-adobe",
+      "name": "奥多比 Adobe",
+      "family": "compute",
+      "familyLabel": "芯片、电脑与企业软件",
+      "score": 82,
+      "ratings": {
+        "depth": 4,
+        "breadth": 4,
+        "duration": 4,
+        "commercial": 5,
+        "attribution": 4,
+        "benefit": 3
+      },
+      "contributions": {
+        "depth": 20,
+        "breadth": 16,
+        "duration": 20,
+        "commercial": 15,
+        "attribution": 8,
+        "benefit": 3
+      },
+      "pivot": "1982/1993",
+      "reason": "PostScript、PDF和数字创意软件推动跨设备排版、可移植文档与数字内容编辑，将印刷和创作流程商品化为通行工具。",
+      "counterexample": "PDF后成为国际标准，浏览器及开源、其他设计软件提供替代；创作受益广泛但不是所有产业运行所必需，订阅与版权治理尚有代价。",
+      "confidence": "历史及实际部署证据较充分；公司独立归因仍有限",
+      "source": "https://www.adobe.com/about-adobe.html",
+      "extraSources": [],
+      "path": "cases/118-adobe.md",
+      "diagram": "visuals/118-adobe.svg",
+      "currentPath": "history/civilization/current-business.md#current-118-adobe",
+      "core": false,
+      "previousLayer": "原41补充",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 61,
+      "rank": 60,
+      "tier": "重要对照",
+      "detailPath": "history/civilization/impact-ranking.md#impact-118-adobe",
+      "scenarioScores": {
+        "baseline": 82,
+        "reach": 83,
+        "time": 81
+      },
+      "stable": false,
+      "range": [
+        81,
+        83
+      ]
+    },
+    {
+      "slug": "trumpf",
+      "name": "通快 TRUMPF",
+      "family": "light",
+      "familyLabel": "光学与精密技术",
+      "score": 82,
+      "ratings": {
+        "depth": 4,
+        "breadth": 4,
+        "duration": 4,
+        "commercial": 5,
+        "attribution": 4,
+        "benefit": 3
+      },
+      "contributions": {
+        "depth": 20,
+        "breadth": 16,
+        "duration": 20,
+        "commercial": 15,
+        "attribution": 8,
+        "benefit": 3
+      },
+      "pivot": "1985",
+      "reason": "把激光器与数控加工装备量产并服务工业，使切割、焊接等从机械接触向精密非接触加工扩展，同时参与先进芯片光源供应。",
+      "counterexample": "激光器发明不属于通快，ASML、机床产业和众多激光供应商共同把系统投入使用；其直接覆盖主要在先进制造。",
+      "confidence": "历史及实际部署证据较充分；公司独立归因仍有限",
+      "source": "https://www.trumpf.com/en_US/company/history/1985-1995/",
+      "extraSources": [],
+      "path": "history/civilization/trumpf.md",
+      "diagram": "history/civilization/trumpf.svg",
+      "currentPath": "history/civilization/current-business.md#current-trumpf",
+      "core": false,
+      "previousLayer": "原50深研",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 62,
+      "rank": 60,
+      "tier": "重要对照",
+      "detailPath": "history/civilization/impact-ranking.md#impact-trumpf",
+      "scenarioScores": {
+        "baseline": 82,
+        "reach": 83,
+        "time": 81
+      },
+      "stable": false,
+      "range": [
+        81,
+        83
+      ]
+    },
+    {
+      "slug": "185-aig",
+      "name": "美国国际集团 AIG",
+      "family": "finance",
+      "familyLabel": "金融、风险与资本",
+      "score": 81,
+      "ratings": {
+        "depth": 4,
+        "breadth": 4,
+        "duration": 5,
+        "commercial": 4,
+        "attribution": 3,
+        "benefit": 2
+      },
+      "contributions": {
+        "depth": 20,
+        "breadth": 16,
+        "duration": 25,
+        "commercial": 12,
+        "attribution": 6,
+        "benefit": 2
+      },
+      "pivot": "1919/20世纪",
+      "reason": "跨国承保、再保险和风险工程使企业可以将特定经营风险转移并继续投资，而非每次自己承受巨额损失，全球商业与贸易由此获益。",
+      "counterexample": "保险机制早于AIG，其他承保商同样有能力；2008年金融产品风险和公共救助是重要反例，不能以签单保费代表社会收益。",
+      "confidence": "历史及实际部署证据较充分；公司独立归因仍有限",
+      "source": "https://www.aig.com/about-us/history/timeline",
+      "extraSources": [
+        {
+          "label": "纽约联储：AIG危机",
+          "url": "https://www.newyorkfed.org/aboutthefed/aig"
+        }
+      ],
+      "path": "cases/185-aig.md",
+      "diagram": "visuals/185-aig.svg",
+      "currentPath": "history/civilization/current-business.md#current-185-aig",
+      "core": false,
+      "previousLayer": "原41补充",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 63,
+      "rank": 63,
+      "tier": "重要对照",
+      "detailPath": "history/civilization/impact-ranking.md#impact-185-aig",
+      "scenarioScores": {
+        "baseline": 81,
+        "reach": 79,
+        "time": 83
+      },
+      "stable": false,
+      "range": [
+        79,
+        83
+      ]
+    },
+    {
+      "slug": "188-caterpillar",
+      "name": "卡特彼勒 Caterpillar",
+      "family": "foundation",
+      "familyLabel": "材料、工程与制造",
+      "score": 81,
+      "ratings": {
+        "depth": 3,
+        "breadth": 4,
+        "duration": 5,
+        "commercial": 5,
+        "attribution": 3,
+        "benefit": 4
+      },
+      "contributions": {
+        "depth": 15,
+        "breadth": 16,
+        "duration": 25,
+        "commercial": 15,
+        "attribution": 6,
+        "benefit": 4
+      },
+      "pivot": "1925/1930年代",
+      "reason": "履带机械、柴油动力和配件维保使大型道路、矿山、工程施工能持续作业；工程机械替代重体力并支撑基础设施建设。",
+      "counterexample": "机器和零部件非卡特彼勒独创，Komatsu等可替代；采矿与大型建设产生生态代价，独立贡献主要是整机和服务体系。",
+      "confidence": "历史及实际部署证据较充分；公司独立归因仍有限",
+      "source": "https://www.caterpillar.com/en/company/about-caterpillar/history.html",
+      "extraSources": [],
+      "path": "cases/188-caterpillar.md",
+      "diagram": "visuals/188-caterpillar.svg",
+      "currentPath": "history/civilization/current-business.md#current-188-caterpillar",
+      "core": false,
+      "previousLayer": "原41补充",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 64,
+      "rank": 63,
+      "tier": "重要对照",
+      "detailPath": "history/civilization/impact-ranking.md#impact-188-caterpillar",
+      "scenarioScores": {
+        "baseline": 81,
+        "reach": 80,
+        "time": 82
+      },
+      "stable": false,
+      "range": [
+        80,
+        82
+      ]
+    },
+    {
+      "slug": "210-parker-hannifin",
+      "name": "派克汉尼汾 Parker Hannifin",
+      "family": "foundation",
+      "familyLabel": "材料、工程与制造",
+      "score": 81,
+      "ratings": {
+        "depth": 3,
+        "breadth": 4,
+        "duration": 5,
+        "commercial": 5,
+        "attribution": 3,
+        "benefit": 4
+      },
+      "contributions": {
+        "depth": 15,
+        "breadth": 16,
+        "duration": 25,
+        "commercial": 15,
+        "attribution": 6,
+        "benefit": 4
+      },
+      "pivot": "1917/20世纪",
+      "reason": "液压、密封、管路与运动控制的规模制造将复杂动力系统模块化，使工程机械、航空与工厂能够稳定传递力和流体。",
+      "counterexample": "液压原理早于公司，许多零部件企业有类似能力；价值主要来自工业子系统而不是整体能源或交通革命。",
+      "confidence": "历史及实际部署证据较充分；公司独立归因仍有限",
+      "source": "https://case.edu/ech/articles/p/parker-hannifin-corp",
+      "extraSources": [],
+      "path": "cases/210-parker-hannifin.md",
+      "diagram": "visuals/210-parker-hannifin.svg",
+      "currentPath": "history/civilization/current-business.md#current-210-parker-hannifin",
+      "core": false,
+      "previousLayer": "原41补充",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 65,
+      "rank": 63,
+      "tier": "重要对照",
+      "detailPath": "history/civilization/impact-ranking.md#impact-210-parker-hannifin",
+      "scenarioScores": {
+        "baseline": 81,
+        "reach": 80,
+        "time": 82
+      },
+      "stable": false,
+      "range": [
+        80,
+        82
+      ]
+    },
+    {
+      "slug": "221-atlas-copco",
+      "name": "阿特拉斯·科普柯 Atlas Copco",
+      "family": "foundation",
+      "familyLabel": "材料、工程与制造",
+      "score": 81,
+      "ratings": {
+        "depth": 3,
+        "breadth": 4,
+        "duration": 5,
+        "commercial": 5,
+        "attribution": 3,
+        "benefit": 4
+      },
+      "contributions": {
+        "depth": 15,
+        "breadth": 16,
+        "duration": 25,
+        "commercial": 15,
+        "attribution": 6,
+        "benefit": 4
+      },
+      "pivot": "19世纪后期/20世纪",
+      "reason": "长期工业压缩机与真空服务使气动设备、工艺制造、半导体和精密环境获得稳定公用工程，支持多个行业的连续运行。",
+      "counterexample": "压缩空气与真空技术并非单一厂商发明，多家设备供应商可提供类似服务；工程依赖的重要性与独家归因须区分，能耗是现实代价。",
+      "confidence": "历史及实际部署证据较充分；公司独立归因仍有限",
+      "source": "https://www.atlascopco.com/en-us/about-atlas-copco/our-history",
+      "extraSources": [],
+      "path": "cases/221-atlas-copco.md",
+      "diagram": "visuals/221-atlas-copco.svg",
+      "currentPath": "history/civilization/current-business.md#current-221-atlas-copco",
+      "core": false,
+      "previousLayer": "原41补充",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 66,
+      "rank": 63,
+      "tier": "重要对照",
+      "detailPath": "history/civilization/impact-ranking.md#impact-221-atlas-copco",
+      "scenarioScores": {
+        "baseline": 81,
+        "reach": 80,
+        "time": 82
+      },
+      "stable": false,
+      "range": [
+        80,
+        82
+      ]
+    },
+    {
+      "slug": "222-skf",
+      "name": "斯凯孚 SKF",
+      "family": "foundation",
+      "familyLabel": "材料、工程与制造",
+      "score": 81,
+      "ratings": {
+        "depth": 3,
+        "breadth": 4,
+        "duration": 5,
+        "commercial": 5,
+        "attribution": 3,
+        "benefit": 4
+      },
+      "contributions": {
+        "depth": 15,
+        "breadth": 16,
+        "duration": 25,
+        "commercial": 15,
+        "attribution": 6,
+        "benefit": 4
+      },
+      "pivot": "1907",
+      "reason": "可量产的滚动轴承降低机械旋转摩擦、磨损与维护频率，影响工厂、电机、车辆与能源装置，是长期工业运行的隐形基础。",
+      "counterexample": "轴承概念与其他制造商早于SKF，商业贡献是工程改进与规模可靠供给。工程深度相比通用电网或芯片较专门，基础件不等于全部整机影响。",
+      "confidence": "历史及实际部署证据较充分；公司独立归因仍有限",
+      "source": "https://www.skf.com/group/organisation/about-skf/history-timeline",
+      "extraSources": [],
+      "path": "cases/222-skf.md",
+      "diagram": "visuals/222-skf.svg",
+      "currentPath": "history/civilization/current-business.md#current-222-skf",
+      "core": false,
+      "previousLayer": "原41补充",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 67,
+      "rank": 63,
+      "tier": "重要对照",
+      "detailPath": "history/civilization/impact-ranking.md#impact-222-skf",
+      "scenarioScores": {
+        "baseline": 81,
+        "reach": 80,
+        "time": 82
+      },
+      "stable": false,
+      "range": [
+        80,
+        82
+      ]
+    },
+    {
+      "slug": "231-alfa-laval",
+      "name": "阿法拉伐 Alfa Laval",
+      "family": "foundation",
+      "familyLabel": "材料、工程与制造",
+      "score": 81,
+      "ratings": {
+        "depth": 3,
+        "breadth": 4,
+        "duration": 5,
+        "commercial": 5,
+        "attribution": 3,
+        "benefit": 4
+      },
+      "contributions": {
+        "depth": 15,
+        "breadth": 16,
+        "duration": 25,
+        "commercial": 15,
+        "attribution": 6,
+        "benefit": 4
+      },
+      "pivot": "1880年代",
+      "reason": "将离心分离和换热装备规模化，支持乳品处理、船舶、工业流体、能源回收及食品供应，是长期工业过程底座。",
+      "counterexample": "发明及产业范围有其他厂商，技术用于系统的一环，不能因全行业需要过程设备就将全部价值计入公司。",
+      "confidence": "历史及实际部署证据较充分；公司独立归因仍有限",
+      "source": "https://www.alfalaval.com/about-us/history-of-alfa-laval/",
+      "extraSources": [],
+      "path": "cases/231-alfa-laval.md",
+      "diagram": "visuals/231-alfa-laval.svg",
+      "currentPath": "history/civilization/current-business.md#current-231-alfa-laval",
+      "core": false,
+      "previousLayer": "原41补充",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 68,
+      "rank": 63,
+      "tier": "重要对照",
+      "detailPath": "history/civilization/impact-ranking.md#impact-231-alfa-laval",
+      "scenarioScores": {
+        "baseline": 81,
+        "reach": 80,
+        "time": 82
+      },
+      "stable": false,
+      "range": [
+        80,
+        82
+      ]
+    },
+    {
+      "slug": "thermofisher",
+      "name": "赛默飞 Thermo Fisher",
+      "family": "health",
+      "familyLabel": "医疗与生命科学",
+      "score": 80,
+      "ratings": {
+        "depth": 4,
+        "breadth": 4,
+        "duration": 4,
+        "commercial": 5,
+        "attribution": 3,
+        "benefit": 3
+      },
+      "contributions": {
+        "depth": 20,
+        "breadth": 16,
+        "duration": 20,
+        "commercial": 15,
+        "attribution": 6,
+        "benefit": 3
+      },
+      "pivot": "2006/之前实验室谱系",
+      "reason": "把仪器、试剂、样本处理、供应链及临床制造服务整合为实验室平台，降低科学研究与制药生产的组织摩擦；科研基础设施影响广泛但较间接。",
+      "counterexample": "主要是长期整合与商业交付，众多仪器/试剂厂有不同发明；不能把客户所有科研产出计为Thermo Fisher自己的发明。",
+      "confidence": "历史及实际部署证据较充分；公司独立归因仍有限",
+      "source": "https://ir.thermofisher.com/investors/news-events/news/news-details/2006/Thermo-Electron-and-Fisher-Scientific-to-Combine-in-Industry-Transforming-Transaction-2006-5-8/default.aspx",
+      "extraSources": [],
+      "path": "history/civilization/companies/thermofisher.md",
+      "diagram": "history/civilization/companies/thermofisher.svg",
+      "currentPath": "history/civilization/current-business.md#current-thermofisher",
+      "core": false,
+      "previousLayer": "原50深研",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 69,
+      "rank": 69,
+      "tier": "重要对照",
+      "detailPath": "history/civilization/impact-ranking.md#impact-thermofisher",
+      "scenarioScores": {
+        "baseline": 80,
+        "reach": 81,
+        "time": 79
+      },
+      "stable": false,
+      "range": [
+        79,
+        81
+      ]
+    },
+    {
+      "slug": "168-hd-hyundai-heavy-industries",
+      "name": "现代重工 HD Hyundai Heavy Industries",
+      "family": "foundation",
+      "familyLabel": "材料、工程与制造",
+      "score": 79,
+      "ratings": {
+        "depth": 3,
+        "breadth": 4,
+        "duration": 5,
+        "commercial": 4,
+        "attribution": 4,
+        "benefit": 3
+      },
+      "contributions": {
+        "depth": 15,
+        "breadth": 16,
+        "duration": 25,
+        "commercial": 12,
+        "attribution": 8,
+        "benefit": 3
+      },
+      "pivot": "1970年代",
+      "reason": "大型船舶分段制造、总装、船舶动力和船厂工程规模化，使远洋货运获得物理运力，帮助国际物流形成可靠供应。",
+      "counterexample": "造船史远早于现代重工，日本及其他船厂长期竞争；贸易成本下降并不全归造船企业，安全与排放要独立看。",
+      "confidence": "历史及实际部署证据较充分；公司独立归因仍有限",
+      "source": "https://hd-hhi.com/en/business/shipbuilding",
+      "extraSources": [],
+      "path": "cases/168-hd-hyundai-heavy-industries.md",
+      "diagram": "visuals/168-hd-hyundai-heavy-industries.svg",
+      "currentPath": "history/civilization/current-business.md#current-168-hd-hyundai-heavy-industries",
+      "core": false,
+      "previousLayer": "原41补充",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 70,
+      "rank": 70,
+      "tier": "专题/长期观察",
+      "detailPath": "history/civilization/impact-ranking.md#impact-168-hd-hyundai-heavy-industries",
+      "scenarioScores": {
+        "baseline": 79,
+        "reach": 77,
+        "time": 81
+      },
+      "stable": false,
+      "range": [
+        77,
+        81
+      ]
+    },
+    {
+      "slug": "27-southwest",
+      "name": "西南航空 Southwest Airlines",
+      "family": "commerce",
+      "familyLabel": "消费与流通",
+      "score": 79,
+      "ratings": {
+        "depth": 3,
+        "breadth": 4,
+        "duration": 5,
+        "commercial": 4,
+        "attribution": 4,
+        "benefit": 3
+      },
+      "contributions": {
+        "depth": 15,
+        "breadth": 16,
+        "duration": 25,
+        "commercial": 12,
+        "attribution": 8,
+        "benefit": 3
+      },
+      "pivot": "1971",
+      "reason": "通过机队、短途运营与周转管理降低部分大众飞行成本，推动低成本航空模式被其他公司采用；历史长于近年移动平台。",
+      "counterexample": "客运效率依赖波音等整机、机场与监管，欧洲及其他地区亦有独立模式；气候影响和服务成本需同时考虑。",
+      "confidence": "历史及实际部署证据较充分；公司独立归因仍有限",
+      "source": "https://history.southwest.com/our-stories/a-turning-point-the-birth-of-the-10-minute-turn/",
+      "extraSources": [],
+      "path": "cases/27-southwest.md",
+      "diagram": "visuals/27-southwest.svg",
+      "currentPath": "history/civilization/current-business.md#current-27-southwest",
+      "core": false,
+      "previousLayer": "原41补充",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 71,
+      "rank": 70,
+      "tier": "专题/长期观察",
+      "detailPath": "history/civilization/impact-ranking.md#impact-27-southwest",
+      "scenarioScores": {
+        "baseline": 79,
+        "reach": 77,
+        "time": 81
+      },
+      "stable": false,
+      "range": [
+        77,
+        81
+      ]
+    },
+    {
+      "slug": "39-berkshire",
+      "name": "伯克希尔·哈撒韦 Berkshire Hathaway",
+      "family": "finance",
+      "familyLabel": "金融、风险与资本",
+      "score": 79,
+      "ratings": {
+        "depth": 3,
+        "breadth": 4,
+        "duration": 5,
+        "commercial": 4,
+        "attribution": 4,
+        "benefit": 3
+      },
+      "contributions": {
+        "depth": 15,
+        "breadth": 16,
+        "duration": 25,
+        "commercial": 12,
+        "attribution": 8,
+        "benefit": 3
+      },
+      "pivot": "1960年代",
+      "reason": "使用保险浮存金与留存收益长期配置资本，收购后让业务保持运营，为企业治理与投资纪律提供可学习案例。",
+      "counterexample": "是有影响的资本配置组织方式，不是保险或投资的创始者；回报不能证明对社会的因果贡献，体量、股价不进入本评分。",
+      "confidence": "历史及实际部署证据较充分；公司独立归因仍有限",
+      "source": "https://www.berkshirehathaway.com/letters/1985.html",
+      "extraSources": [],
+      "path": "cases/39-berkshire.md",
+      "diagram": "visuals/39-berkshire.svg",
+      "currentPath": "history/civilization/current-business.md#current-39-berkshire",
+      "core": false,
+      "previousLayer": "原41补充",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 72,
+      "rank": 70,
+      "tier": "专题/长期观察",
+      "detailPath": "history/civilization/impact-ranking.md#impact-39-berkshire",
+      "scenarioScores": {
+        "baseline": 79,
+        "reach": 77,
+        "time": 81
+      },
+      "stable": false,
+      "range": [
+        77,
+        81
+      ]
+    },
+    {
+      "slug": "209-smc",
+      "name": "SMC",
+      "family": "foundation",
+      "familyLabel": "材料、工程与制造",
+      "score": 78,
+      "ratings": {
+        "depth": 3,
+        "breadth": 4,
+        "duration": 5,
+        "commercial": 4,
+        "attribution": 3,
+        "benefit": 4
+      },
+      "contributions": {
+        "depth": 15,
+        "breadth": 16,
+        "duration": 25,
+        "commercial": 12,
+        "attribution": 6,
+        "benefit": 4
+      },
+      "pivot": "1959",
+      "reason": "标准气缸、电磁阀与空气处理部件支持可重复的工厂动作和设备集成，加快低成本气动自动化部署。",
+      "counterexample": "压缩空气及气动原理早已存在，Festo或液压、电伺服可按任务替代；能效与微漏、维护需求约束适用范围。",
+      "confidence": "历史及实际部署证据较充分；公司独立归因仍有限",
+      "source": "https://www.smcworld.com/corporate/about/corp.html",
+      "extraSources": [],
+      "path": "cases/209-smc.md",
+      "diagram": "visuals/209-smc.svg",
+      "currentPath": "history/civilization/current-business.md#current-209-smc",
+      "core": false,
+      "previousLayer": "原41补充",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 73,
+      "rank": 73,
+      "tier": "专题/长期观察",
+      "detailPath": "history/civilization/impact-ranking.md#impact-209-smc",
+      "scenarioScores": {
+        "baseline": 78,
+        "reach": 76,
+        "time": 80
+      },
+      "stable": false,
+      "range": [
+        76,
+        80
+      ]
+    },
+    {
+      "slug": "04-facebook",
+      "name": "Meta（Facebook）",
+      "family": "network",
+      "familyLabel": "互联与数字平台",
+      "score": 77,
+      "ratings": {
+        "depth": 3,
+        "breadth": 4,
+        "duration": 4,
+        "commercial": 5,
+        "attribution": 4,
+        "benefit": 3
+      },
+      "contributions": {
+        "depth": 15,
+        "breadth": 16,
+        "duration": 20,
+        "commercial": 15,
+        "attribution": 8,
+        "benefit": 3
+      },
+      "pivot": "2004/2006",
+      "reason": "将现实关系网络、用户内容和定向广告组合，使普通人跨距离社交、创作者分发及小商户触达受众；长期商业范式可与门户、搜索比较。",
+      "counterexample": "社会互动和广告改变也伴随隐私、错误信息和注意力问题，平台用户数不直接等于公共福祉；社交网络不是Meta独创。",
+      "confidence": "历史及实际部署证据较充分；公司独立归因仍有限",
+      "source": "https://www.meta.com/about/company-info/",
+      "extraSources": [],
+      "path": "cases/04-facebook.md",
+      "diagram": "visuals/04-facebook.svg",
+      "currentPath": "history/civilization/current-business.md#current-04-facebook",
+      "core": false,
+      "previousLayer": "原41补充",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 74,
+      "rank": 74,
+      "tier": "专题/长期观察",
+      "detailPath": "history/civilization/impact-ranking.md#impact-04-facebook",
+      "scenarioScores": {
+        "baseline": 77,
+        "reach": 78,
+        "time": 76
+      },
+      "stable": false,
+      "range": [
+        76,
+        78
+      ]
+    },
+    {
+      "slug": "24-fedex",
+      "name": "联邦快递 FedEx",
+      "family": "commerce",
+      "familyLabel": "消费与流通",
+      "score": 77,
+      "ratings": {
+        "depth": 3,
+        "breadth": 4,
+        "duration": 4,
+        "commercial": 5,
+        "attribution": 4,
+        "benefit": 3
+      },
+      "contributions": {
+        "depth": 15,
+        "breadth": 16,
+        "duration": 20,
+        "commercial": 15,
+        "attribution": 8,
+        "benefit": 3
+      },
+      "pivot": "1973",
+      "reason": "以枢纽辐射调度实现隔夜时限交付，将小件远程运输的速度和可预测性提升，支撑电商、备件、商务文件及服务业。",
+      "counterexample": "邮政、UPS等有对应路径，时限网的航运排放和固定成本不可忽视；独立能力具价值但运输环节已由铁路、马士基和其他物流代表。",
+      "confidence": "历史及实际部署证据较充分；公司独立归因仍有限",
+      "source": "https://investors.fedex.com/company-overview/financial-timeline/default.aspx",
+      "extraSources": [],
+      "path": "cases/24-fedex.md",
+      "diagram": "visuals/24-fedex.svg",
+      "currentPath": "history/civilization/current-business.md#current-24-fedex",
+      "core": false,
+      "previousLayer": "原41补充",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 75,
+      "rank": 74,
+      "tier": "专题/长期观察",
+      "detailPath": "history/civilization/impact-ranking.md#impact-24-fedex",
+      "scenarioScores": {
+        "baseline": 77,
+        "reach": 78,
+        "time": 76
+      },
+      "stable": false,
+      "range": [
+        76,
+        78
+      ]
+    },
+    {
+      "slug": "yahoo",
+      "name": "雅虎 Yahoo!",
+      "family": "network",
+      "familyLabel": "互联与数字平台",
+      "score": 77,
+      "ratings": {
+        "depth": 3,
+        "breadth": 4,
+        "duration": 4,
+        "commercial": 5,
+        "attribution": 4,
+        "benefit": 3
+      },
+      "contributions": {
+        "depth": 15,
+        "breadth": 16,
+        "duration": 20,
+        "commercial": 15,
+        "attribution": 8,
+        "benefit": 3
+      },
+      "pivot": "1994",
+      "reason": "目录导航、免费新闻邮箱与广告的互补收入机制使普通人较易进入早期互联网，把注意力聚合转为可经营平台；影响后续搜索与社交商业模式。",
+      "counterexample": "免费广告媒体早有广播报刊，网络广告也不是雅虎一家公司发明；Google的搜索匹配和Meta社交关系属独立改进，雅虎不能全部代表它们。历史作用稳定，技术深度低于光纤或搜索算法。",
+      "confidence": "历史及实际部署证据较充分；公司独立归因仍有限",
+      "source": "https://www.sec.gov/Archives/edgar/data/1011006/000091205799005431/0000912057-99-005431-d2.html",
+      "extraSources": [],
+      "path": "history/civilization/companies/yahoo.md",
+      "diagram": "history/civilization/companies/yahoo.svg",
+      "currentPath": "history/civilization/current-business.md#current-yahoo",
+      "core": false,
+      "previousLayer": "原50深研",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 76,
+      "rank": 74,
+      "tier": "专题/长期观察",
+      "detailPath": "history/civilization/impact-ranking.md#impact-yahoo",
+      "scenarioScores": {
+        "baseline": 77,
+        "reach": 78,
+        "time": 76
+      },
+      "stable": false,
+      "range": [
+        76,
+        78
+      ]
+    },
+    {
+      "slug": "126-catl",
+      "name": "宁德时代",
+      "family": "energy",
+      "familyLabel": "能源与动力",
+      "score": 77,
+      "ratings": {
+        "depth": 4,
+        "breadth": 4,
+        "duration": 3,
+        "commercial": 5,
+        "attribution": 4,
+        "benefit": 3
+      },
+      "contributions": {
+        "depth": 20,
+        "breadth": 16,
+        "duration": 15,
+        "commercial": 15,
+        "attribution": 8,
+        "benefit": 3
+      },
+      "pivot": "2011",
+      "reason": "把动力电芯、电池包和管理系统大规模生产，用于电动车及储能，在全球交通和电网能源结构发生变化的过程中提供核心硬件。",
+      "counterexample": "锂离子技术化学研究和早期商业化来自其他机构企业，LG、比亚迪、松下等替代；资源开采、循环寿命与回收的长期证据仍有限。",
+      "confidence": "前沿或时间较短；长期影响不确定",
+      "source": "https://www.catl.com/en/uploads/1/file/public/202505/20250512071033_9of2dqw816.pdf#page=174",
+      "extraSources": [],
+      "path": "cases/126-catl.md",
+      "diagram": "visuals/126-catl.svg",
+      "currentPath": "history/civilization/current-business.md#current-126-catl",
+      "core": false,
+      "previousLayer": "原50深研",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 77,
+      "rank": 74,
+      "tier": "专题/长期观察",
+      "detailPath": "history/civilization/impact-ranking.md#impact-126-catl",
+      "scenarioScores": {
+        "baseline": 77,
+        "reach": 80,
+        "time": 74
+      },
+      "stable": false,
+      "range": [
+        74,
+        80
+      ]
+    },
+    {
+      "slug": "42-tesla",
+      "name": "特斯拉 Tesla",
+      "family": "foundation",
+      "familyLabel": "材料、工程与制造",
+      "score": 77,
+      "ratings": {
+        "depth": 4,
+        "breadth": 4,
+        "duration": 3,
+        "commercial": 5,
+        "attribution": 4,
+        "benefit": 3
+      },
+      "contributions": {
+        "depth": 20,
+        "breadth": 16,
+        "duration": 15,
+        "commercial": 15,
+        "attribution": 8,
+        "benefit": 3
+      },
+      "pivot": "2008/2012",
+      "reason": "从高价车型走向更大规模电动车、软件升级和充电网络，证明电动车有面向大众的整车与服务结合路径，推动传统车企转型。",
+      "counterexample": "早期电动车、锂电池、公共补贴和其他车企均贡献普及；安全、充电与制造质量须实证，电动车远期环境收益随电网、寿命而变。",
+      "confidence": "前沿或时间较短；长期影响不确定",
+      "source": "https://www.tesla.com/es_mx/secret-master-plan",
+      "extraSources": [],
+      "path": "cases/42-tesla.md",
+      "diagram": "visuals/42-tesla.svg",
+      "currentPath": "history/civilization/current-business.md#current-42-tesla",
+      "core": false,
+      "previousLayer": "原41补充",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 78,
+      "rank": 74,
+      "tier": "专题/长期观察",
+      "detailPath": "history/civilization/impact-ranking.md#impact-42-tesla",
+      "scenarioScores": {
+        "baseline": 77,
+        "reach": 80,
+        "time": 74
+      },
+      "stable": false,
+      "range": [
+        74,
+        80
+      ]
+    },
+    {
+      "slug": "longi",
+      "name": "隆基绿能 LONGi",
+      "family": "energy",
+      "familyLabel": "能源与动力",
+      "score": 77,
+      "ratings": {
+        "depth": 4,
+        "breadth": 4,
+        "duration": 3,
+        "commercial": 5,
+        "attribution": 4,
+        "benefit": 3
+      },
+      "contributions": {
+        "depth": 20,
+        "breadth": 16,
+        "duration": 15,
+        "commercial": 15,
+        "attribution": 8,
+        "benefit": 3
+      },
+      "pivot": "2000年代/2010年代",
+      "reason": "以单晶硅片和组件产业化推动光伏产品成本下降与效率路线竞争，使太阳能更易部署；关系到发电供给而非单一消费品。",
+      "counterexample": "光伏降本是科研、政策、供应链和多家制造商共同结果；弃光、回收、储能和发电系统成本未必随组件同幅下降，低价竞争也影响可持续经营。",
+      "confidence": "前沿或时间较短；长期影响不确定",
+      "source": "https://www.longi.com/en/development/",
+      "extraSources": [],
+      "path": "history/civilization/companies/longi.md",
+      "diagram": "history/civilization/companies/longi.svg",
+      "currentPath": "history/civilization/current-business.md#current-longi",
+      "core": false,
+      "previousLayer": "原50深研",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 79,
+      "rank": 74,
+      "tier": "专题/长期观察",
+      "detailPath": "history/civilization/impact-ranking.md#impact-longi",
+      "scenarioScores": {
+        "baseline": 77,
+        "reach": 80,
+        "time": 74
+      },
+      "stable": false,
+      "range": [
+        74,
+        80
+      ]
+    },
+    {
+      "slug": "207-keyence",
+      "name": "基恩士 KEYENCE",
+      "family": "light",
+      "familyLabel": "光学与精密技术",
+      "score": 76,
+      "ratings": {
+        "depth": 3,
+        "breadth": 4,
+        "duration": 4,
+        "commercial": 5,
+        "attribution": 3,
+        "benefit": 4
+      },
+      "contributions": {
+        "depth": 15,
+        "breadth": 16,
+        "duration": 20,
+        "commercial": 15,
+        "attribution": 6,
+        "benefit": 4
+      },
+      "pivot": "1974/1980年代",
+      "reason": "把光学传感、机器视觉与测量系统面向各种生产现场商品化，让工厂能识别缺陷并反馈，而不是只能按程序运行。",
+      "counterexample": "与工业测量、光学及自动化先驱共同构成生态，其他工业视觉厂可替代；应用范围主要在工程制造，长期影响跨几十年。",
+      "confidence": "历史及实际部署证据较充分；公司独立归因仍有限",
+      "source": "https://www.keyence.com/about-us/",
+      "extraSources": [],
+      "path": "cases/207-keyence.md",
+      "diagram": "visuals/207-keyence.svg",
+      "currentPath": "history/civilization/current-business.md#current-207-keyence",
+      "core": false,
+      "previousLayer": "原41补充",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 80,
+      "rank": 80,
+      "tier": "专题/长期观察",
+      "detailPath": "history/civilization/impact-ranking.md#impact-207-keyence",
+      "scenarioScores": {
+        "baseline": 76,
+        "reach": 77,
+        "time": 75
+      },
+      "stable": false,
+      "range": [
+        75,
+        77
+      ]
+    },
+    {
+      "slug": "19-yc",
+      "name": "Y Combinator 创业加速器",
+      "family": "finance",
+      "familyLabel": "金融、风险与资本",
+      "score": 74,
+      "ratings": {
+        "depth": 4,
+        "breadth": 4,
+        "duration": 3,
+        "commercial": 4,
+        "attribution": 4,
+        "benefit": 3
+      },
+      "contributions": {
+        "depth": 20,
+        "breadth": 16,
+        "duration": 15,
+        "commercial": 12,
+        "attribution": 8,
+        "benefit": 3
+      },
+      "pivot": "2005",
+      "reason": "批次投资、SAFE、导师和融资网络降低部分早期创业组织成本，使小团队可以验证需求并连接资本；模式被许多加速器复制。",
+      "counterexample": "风险投资早于YC数十年；名企选择偏差使孵化器效果难以归因，绝大部分创业仍面临失败。不能用投资组合估值作文明影响。",
+      "confidence": "前沿或时间较短；长期影响不确定",
+      "source": "https://www.ycombinator.com/deal/",
+      "extraSources": [],
+      "path": "cases/19-yc.md",
+      "diagram": "visuals/19-yc.svg",
+      "currentPath": "history/civilization/current-business.md#current-19-yc",
+      "core": false,
+      "previousLayer": "原41补充",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 81,
+      "rank": 81,
+      "tier": "专题/长期观察",
+      "detailPath": "history/civilization/impact-ranking.md#impact-19-yc",
+      "scenarioScores": {
+        "baseline": 74,
+        "reach": 76,
+        "time": 72
+      },
+      "stable": false,
+      "range": [
+        72,
+        76
+      ]
+    },
+    {
+      "slug": "43-spacex",
+      "name": "SpaceX",
+      "family": "ai",
+      "familyLabel": "AI与前沿工程",
+      "score": 74,
+      "ratings": {
+        "depth": 4,
+        "breadth": 4,
+        "duration": 3,
+        "commercial": 4,
+        "attribution": 4,
+        "benefit": 3
+      },
+      "contributions": {
+        "depth": 20,
+        "breadth": 16,
+        "duration": 15,
+        "commercial": 12,
+        "attribution": 8,
+        "benefit": 3
+      },
+      "pivot": "2010/2015",
+      "reason": "复用火箭一级并逐步高频商业发射，改变昂贵部件一次性消耗的成本结构；卫星发射、科研、通信与物流获得新的工程可能。",
+      "counterexample": "NASA项目、政府采购、其他工程传统和监管至关重要；产业受益范围还不像电与通信网络，卫星轨道环境及市场集中须考虑。",
+      "confidence": "前沿或时间较短；长期影响不确定",
+      "source": "https://www.nasa.gov/news-release/first-contracted-spacex-resupply-mission-launches-with-nasa-cargo-to-space-station/",
+      "extraSources": [],
+      "path": "cases/43-spacex.md",
+      "diagram": "visuals/43-spacex.svg",
+      "currentPath": "history/civilization/current-business.md#current-43-spacex",
+      "core": false,
+      "previousLayer": "原50深研",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 82,
+      "rank": 81,
+      "tier": "专题/长期观察",
+      "detailPath": "history/civilization/impact-ranking.md#impact-43-spacex",
+      "scenarioScores": {
+        "baseline": 74,
+        "reach": 76,
+        "time": 72
+      },
+      "stable": false,
+      "range": [
+        72,
+        76
+      ]
+    },
+    {
+      "slug": "52-openai",
+      "name": "OpenAI",
+      "family": "ai",
+      "familyLabel": "AI与前沿工程",
+      "score": 73,
+      "ratings": {
+        "depth": 4,
+        "breadth": 5,
+        "duration": 2,
+        "commercial": 4,
+        "attribution": 4,
+        "benefit": 3
+      },
+      "contributions": {
+        "depth": 20,
+        "breadth": 20,
+        "duration": 10,
+        "commercial": 12,
+        "attribution": 8,
+        "benefit": 3
+      },
+      "pivot": "2022",
+      "reason": "把语言模型作为通用聊天和API产品，让普通人与程序员能直接使用生成式AI；开发工作流、写作和知识服务已出现新用法。",
+      "counterexample": "模型研究并非一家独有，Google Transformer、GPU和公开研究是前提；2022年以来时间短，可靠性、劳动力影响、隐私和能耗尚未有长期证据，不能按假设中的AGI评分。",
+      "confidence": "前沿或时间较短；长期影响不确定",
+      "source": "https://openai.com/index/chatgpt/",
+      "extraSources": [],
+      "path": "cases/52-openai.md",
+      "diagram": "visuals/52-openai.svg",
+      "currentPath": "history/civilization/current-business.md#current-52-openai",
+      "core": false,
+      "previousLayer": "原50深研",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 83,
+      "rank": 83,
+      "tier": "专题/长期观察",
+      "detailPath": "history/civilization/impact-ranking.md#impact-52-openai",
+      "scenarioScores": {
+        "baseline": 73,
+        "reach": 78,
+        "time": 68
+      },
+      "stable": false,
+      "range": [
+        68,
+        78
+      ]
+    },
+    {
+      "slug": "biontech",
+      "name": "BioNTech",
+      "family": "health",
+      "familyLabel": "医疗与生命科学",
+      "score": 73,
+      "ratings": {
+        "depth": 4,
+        "breadth": 4,
+        "duration": 2,
+        "commercial": 5,
+        "attribution": 4,
+        "benefit": 4
+      },
+      "contributions": {
+        "depth": 20,
+        "breadth": 16,
+        "duration": 10,
+        "commercial": 15,
+        "attribution": 8,
+        "benefit": 4
+      },
+      "pivot": "2020",
+      "reason": "与辉瑞把mRNA疫苗从研发转为大规模疫情接种，验证了可快速调整候选序列的药物开发方式，形成新的生产与监管经验。",
+      "counterexample": "基础mRNA研究由多位科学家与公共机构完成，Moderna亦有重要成果；疫苗使用情况与未来肿瘤管线必须区分，现有关键能力尚未经过一代人验证。",
+      "confidence": "前沿或时间较短；长期影响不确定",
+      "source": "https://www.biontech.com/int/en/home/about/history.html",
+      "extraSources": [],
+      "path": "history/civilization/companies/biontech.md",
+      "diagram": "history/civilization/companies/biontech.svg",
+      "currentPath": "history/civilization/current-business.md#current-biontech",
+      "core": false,
+      "previousLayer": "原50深研",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 84,
+      "rank": 83,
+      "tier": "专题/长期观察",
+      "detailPath": "history/civilization/impact-ranking.md#impact-biontech",
+      "scenarioScores": {
+        "baseline": 73,
+        "reach": 78,
+        "time": 68
+      },
+      "stable": false,
+      "range": [
+        68,
+        78
+      ]
+    },
+    {
+      "slug": "05-tencent",
+      "name": "腾讯 Tencent",
+      "family": "network",
+      "familyLabel": "互联与数字平台",
+      "score": 72,
+      "ratings": {
+        "depth": 3,
+        "breadth": 4,
+        "duration": 3,
+        "commercial": 5,
+        "attribution": 4,
+        "benefit": 3
+      },
+      "contributions": {
+        "depth": 15,
+        "breadth": 16,
+        "duration": 15,
+        "commercial": 15,
+        "attribution": 8,
+        "benefit": 3
+      },
+      "pivot": "1998/2011",
+      "reason": "把即时通信、微信支付、小程序及游戏发行合为移动入口，中国日常支付、社交和数字服务减少多个App之间的操作摩擦。",
+      "counterexample": "主要集中在特定地域生态，同类支付、社交、游戏公司各有竞争；游戏与平台变现规模不是基础技术原创的证据。有独立故事但不必取代雅虎或整个支付史。",
+      "confidence": "前沿或时间较短；长期影响不确定",
+      "source": "https://www.tencent.com/who-we-are/",
+      "extraSources": [],
+      "path": "cases/05-tencent.md",
+      "diagram": "visuals/05-tencent.svg",
+      "currentPath": "history/civilization/current-business.md#current-05-tencent",
+      "core": false,
+      "previousLayer": "原41补充",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 85,
+      "rank": 85,
+      "tier": "专题/长期观察",
+      "detailPath": "history/civilization/impact-ranking.md#impact-05-tencent",
+      "scenarioScores": {
+        "baseline": 72,
+        "reach": 75,
+        "time": 69
+      },
+      "stable": false,
+      "range": [
+        69,
+        75
+      ]
+    },
+    {
+      "slug": "18-netflix",
+      "name": "奈飞 Netflix",
+      "family": "media",
+      "familyLabel": "媒体与文化娱乐",
+      "score": 72,
+      "ratings": {
+        "depth": 3,
+        "breadth": 4,
+        "duration": 3,
+        "commercial": 5,
+        "attribution": 4,
+        "benefit": 3
+      },
+      "contributions": {
+        "depth": 15,
+        "breadth": 16,
+        "duration": 15,
+        "commercial": 15,
+        "attribution": 8,
+        "benefit": 3
+      },
+      "pivot": "2007",
+      "reason": "将DVD租赁推进按需流媒体订阅，互联网内容播放与视频制作合作改变家庭观看和发行模式，并带动流媒体服务范式。",
+      "counterexample": "流媒体依赖光纤、CDN与设备，网络直播早有其他探索；订阅平台可替代，内容支出、劳动和长期文化价值无法由观看数量推导。",
+      "confidence": "前沿或时间较短；长期影响不确定",
+      "source": "https://about.netflix.com/en/news/thanks-for-watching",
+      "extraSources": [],
+      "path": "cases/18-netflix.md",
+      "diagram": "visuals/18-netflix.svg",
+      "currentPath": "history/civilization/current-business.md#current-18-netflix",
+      "core": false,
+      "previousLayer": "原41补充",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 86,
+      "rank": 85,
+      "tier": "专题/长期观察",
+      "detailPath": "history/civilization/impact-ranking.md#impact-18-netflix",
+      "scenarioScores": {
+        "baseline": 72,
+        "reach": 75,
+        "time": 69
+      },
+      "stable": false,
+      "range": [
+        69,
+        75
+      ]
+    },
+    {
+      "slug": "131-stripe",
+      "name": "Stripe",
+      "family": "finance",
+      "familyLabel": "金融、风险与资本",
+      "score": 69,
+      "ratings": {
+        "depth": 3,
+        "breadth": 4,
+        "duration": 3,
+        "commercial": 4,
+        "attribution": 4,
+        "benefit": 3
+      },
+      "contributions": {
+        "depth": 15,
+        "breadth": 16,
+        "duration": 15,
+        "commercial": 12,
+        "attribution": 8,
+        "benefit": 3
+      },
+      "pivot": "2011",
+      "reason": "开发者支付API、订阅及平台分账减少新商户接入支付的开发与运营成本，线上创业和跨地区交易变得更易交付。",
+      "counterexample": "并非卡网络或银行体系发明者，Visa、PayPal等可提供相关能力；交易额不等于收入，历史时间尚短。",
+      "confidence": "前沿或时间较短；长期影响不确定",
+      "source": "https://stripe.com/annual-updates/2025",
+      "extraSources": [],
+      "path": "cases/131-stripe.md",
+      "diagram": "visuals/131-stripe.svg",
+      "currentPath": "history/civilization/current-business.md#current-131-stripe",
+      "core": false,
+      "previousLayer": "原41补充",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 87,
+      "rank": 87,
+      "tier": "专题/长期观察",
+      "detailPath": "history/civilization/impact-ranking.md#impact-131-stripe",
+      "scenarioScores": {
+        "baseline": 69,
+        "reach": 71,
+        "time": 67
+      },
+      "stable": false,
+      "range": [
+        67,
+        71
+      ]
+    },
+    {
+      "slug": "20-uber",
+      "name": "优步 Uber",
+      "family": "commerce",
+      "familyLabel": "消费与流通",
+      "score": 68,
+      "ratings": {
+        "depth": 3,
+        "breadth": 4,
+        "duration": 3,
+        "commercial": 4,
+        "attribution": 4,
+        "benefit": 2
+      },
+      "contributions": {
+        "depth": 15,
+        "breadth": 16,
+        "duration": 15,
+        "commercial": 12,
+        "attribution": 8,
+        "benefit": 2
+      },
+      "pivot": "2009",
+      "reason": "把分散司机与乘客通过智能手机、定位及即时匹配连接，消费者可以按需出行，并演示平台调度的组织效率。",
+      "counterexample": "并非交通或定位发明，司机权益、城市拥堵、监管和补贴成本影响社会价值；在线调度可由区域平台替代，经过时间较短。",
+      "confidence": "前沿或时间较短；长期影响不确定",
+      "source": "https://www.uber.com/us/en/newsroom/ubers-founding/",
+      "extraSources": [],
+      "path": "cases/20-uber.md",
+      "diagram": "visuals/20-uber.svg",
+      "currentPath": "history/civilization/current-business.md#current-20-uber",
+      "core": false,
+      "previousLayer": "原41补充",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 88,
+      "rank": 88,
+      "tier": "专题/长期观察",
+      "detailPath": "history/civilization/impact-ranking.md#impact-20-uber",
+      "scenarioScores": {
+        "baseline": 68,
+        "reach": 70,
+        "time": 66
+      },
+      "stable": false,
+      "range": [
+        66,
+        70
+      ]
+    },
+    {
+      "slug": "22-airbnb",
+      "name": "爱彼迎 Airbnb",
+      "family": "commerce",
+      "familyLabel": "消费与流通",
+      "score": 68,
+      "ratings": {
+        "depth": 3,
+        "breadth": 4,
+        "duration": 3,
+        "commercial": 4,
+        "attribution": 4,
+        "benefit": 2
+      },
+      "contributions": {
+        "depth": 15,
+        "breadth": 16,
+        "duration": 15,
+        "commercial": 12,
+        "attribution": 8,
+        "benefit": 2
+      },
+      "pivot": "2008",
+      "reason": "用评价、支付和保障规则使陌生人短期使用闲置住宿资源，将部分非酒店资产纳入旅游供给，形成可复用的信任机制。",
+      "counterexample": "评价不能解决所有安全风险，住房供给与社区外部性因城市而异；住宿平台可替代，不能把房东成交额作公共净收益。",
+      "confidence": "前沿或时间较短；长期影响不确定",
+      "source": "https://www.ycombinator.com/companies/airbnb",
+      "extraSources": [],
+      "path": "cases/22-airbnb.md",
+      "diagram": "visuals/22-airbnb.svg",
+      "currentPath": "history/civilization/current-business.md#current-22-airbnb",
+      "core": false,
+      "previousLayer": "原41补充",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 89,
+      "rank": 88,
+      "tier": "专题/长期观察",
+      "detailPath": "history/civilization/impact-ranking.md#impact-22-airbnb",
+      "scenarioScores": {
+        "baseline": 68,
+        "reach": 70,
+        "time": 66
+      },
+      "stable": false,
+      "range": [
+        66,
+        70
+      ]
+    },
+    {
+      "slug": "128-bytedance",
+      "name": "字节跳动 ByteDance",
+      "family": "network",
+      "familyLabel": "互联与数字平台",
+      "score": 64,
+      "ratings": {
+        "depth": 3,
+        "breadth": 4,
+        "duration": 2,
+        "commercial": 4,
+        "attribution": 4,
+        "benefit": 3
+      },
+      "contributions": {
+        "depth": 15,
+        "breadth": 16,
+        "duration": 10,
+        "commercial": 12,
+        "attribution": 8,
+        "benefit": 3
+      },
+      "pivot": "2012/2016",
+      "reason": "以兴趣推荐和短视频创作分发降低内容到达陌生人的门槛，创作者、广告和商家形成新的触达路径。",
+      "counterexample": "现代个性化推荐长期由多方发展，短视频模式的全球长时社会效果仍未知；隐私、时间占用及信息治理不应以观看时长证明净收益。",
+      "confidence": "前沿或时间较短；长期影响不确定",
+      "source": "https://www.bytedance.com/about?locale=en",
+      "extraSources": [],
+      "path": "cases/128-bytedance.md",
+      "diagram": "visuals/128-bytedance.svg",
+      "currentPath": "history/civilization/current-business.md#current-128-bytedance",
+      "core": false,
+      "previousLayer": "原41补充",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 90,
+      "rank": 90,
+      "tier": "专题/长期观察",
+      "detailPath": "history/civilization/impact-ranking.md#impact-128-bytedance",
+      "scenarioScores": {
+        "baseline": 64,
+        "reach": 68,
+        "time": 60
+      },
+      "stable": false,
+      "range": [
+        60,
+        68
+      ]
+    },
+    {
+      "slug": "crispr",
+      "name": "CRISPR Therapeutics",
+      "family": "health",
+      "familyLabel": "医疗与生命科学",
+      "score": 54,
+      "ratings": {
+        "depth": 4,
+        "breadth": 3,
+        "duration": 1,
+        "commercial": 2,
+        "attribution": 4,
+        "benefit": 3
+      },
+      "contributions": {
+        "depth": 20,
+        "breadth": 12,
+        "duration": 5,
+        "commercial": 6,
+        "attribution": 8,
+        "benefit": 3
+      },
+      "pivot": "2023",
+      "reason": "FDA批准Casgevy证明基因编辑可以作为特定病种的治疗商品进入监管与临床体系，潜在改变治疗遗传病的方法，值得作为前沿时间节点研究。",
+      "counterexample": "实际批准与大规模普及不同，编辑技术来自学术团队且Casgevy由Vertex合作；截至当前3年左右经验短，临床中心、长期安全与价格是限制。不把未来治愈人数计为历史成就。",
+      "confidence": "前沿或时间较短；长期影响不确定",
+      "source": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapies-treat-patients-sickle-cell-disease",
+      "extraSources": [],
+      "path": "history/civilization/companies/crispr.md",
+      "diagram": "history/civilization/companies/crispr.svg",
+      "currentPath": "history/civilization/current-business.md#current-crispr",
+      "core": false,
+      "previousLayer": "原50深研",
+      "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
+      "order": 91,
+      "rank": 91,
+      "tier": "专题/长期观察",
+      "detailPath": "history/civilization/impact-ranking.md#impact-crispr",
+      "scenarioScores": {
+        "baseline": 54,
+        "reach": 57,
+        "time": 51
+      },
+      "stable": false,
+      "range": [
+        51,
+        57
+      ]
+    }
+  ],
+  "path": "history/civilization/impact-ranking.md",
+  "data": "history/civilization/impact-ranking.json",
+  "csv": "history/civilization/impact-ranking.csv",
+  "diagram": "history/civilization/portfolio/impact-ranking.svg"
+}

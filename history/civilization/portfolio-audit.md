@@ -300,3 +300,8 @@
 | [赛默飞 Thermo Fisher](../../history/civilization/companies/thermofisher.md) | 原深研 | [赛默飞 Thermo Fisher](../../history/civilization/companies/thermofisher.md) | 科研人员不仅需要理论，也需要可重复的测量、试剂、制造和服务能力。 |
 
 数据及研究状态可在 [JSON](portfolio-audit.json) 逐案查验。本表按照文稿现有编号与精选编号外档案统计。
+
+
+## V4.4 核心阅读再筛选
+
+本表记录的是91个候选研究对象的遴选来源，不代表首页仍把91个并列作为核心。六维评分把其中41个列为核心阅读，50个列为对照或观察。[完整91项排名、理由、反例与复算](impact-ranking.md)。

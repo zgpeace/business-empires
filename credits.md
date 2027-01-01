@@ -883,3 +883,8 @@
 - [现代经济全景](history/civilization/portfolio/panorama.jpg)：本项目AI原创编辑插画，非实际城市、公司厂区、产品照片；无外部照片复制。
 - [十类能力图](history/civilization/portfolio/ecosystem.svg)：原创编辑图解，91为逐项审计的实际精选数；箭头为教学依赖，非合同关系。
 - [经营证据图](history/civilization/portfolio/metrics.svg)：原创图表，十项来自企业财报或公告，分别保留单位与期间；[对应原始链接](history/civilization/current-business.md)。
+
+
+## V4.4 文明影响力排名（2027-01-01）
+
+- [六维评分图](history/civilization/portfolio/impact-ranking.svg)：原创图表，取自[91项定性评分及可复算数据](history/civilization/impact-ranking.md)，非实测GDP、生命价值或市值。

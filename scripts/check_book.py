@@ -285,7 +285,8 @@ print(f"Verified {len(framework_docs)} business models, {len(framework_figures)}
 import json
 curated = json.loads((root / "history/civilization50.json").read_text())
 selected = [c for g in curated["groups"] for c in g["companies"]]
-home = (root / "README.md").read_text()
+home = (root / "README-RESEARCH-ARCHIVE.md").read_text()
+front = (root / "README.md").read_text()
 assert len(selected) == len({c["slug"] for c in selected}) == 50
 assert len(re.findall(r"^### \d{2}\. \[", home, re.M)) == 50
 for c in selected:
@@ -599,3 +600,24 @@ assert "japan-life.jpg" in pre and "cooperation.jpg" in pre and "99.1%" in pre a
 assert "japan-life.jpg" in home and "cooperation.jpg" in home
 assert len(re.findall(r"^### \d{2}\. \[",home,re.M))==50
 print("PASS: V3.9 21 rich diagrams, 12 original scene assets, 3 animated GIFs, revised Japan evidence and original 50 companies")
+
+# Ranked reading edition: all 91 records retained, only the evidence-backed core featured.
+ranking=curated["ranking"]
+ranks=ranking["rows"]
+assert len(ranks)==len({r["slug"] for r in ranks})==ranking["count"]==91
+assert {r["slug"] for r in ranks}=={r["slug"] for r in selected+extensions}
+assert sum(r["core"] for r in ranks)==ranking["coreCount"]==41
+assert sum(r["stable"] for r in ranks)==ranking["stableCount"]==35
+assert [r["score"] for r in ranks]==sorted((r["score"] for r in ranks),reverse=True)
+assert sum(r["score"]>=88 for r in ranks)==ranking["coreCount"]
+for i,r in enumerate(ranks):
+    assert r["score"]==sum(r["contributions"].values())==sum(r["ratings"][m["id"]]*m["weight"]//5 for m in ranking["weights"])
+    assert r["rank"]==(i+1 if not i or ranks[i-1]["score"]!=r["score"] else ranks[i-1]["rank"])
+    assert r["reason"] and r["counterexample"] and r["source"].startswith("https://")
+    f,anchor=r["detailPath"].split("#")
+    assert f'<a name="{anchor}"></a>' in (root/f).read_text()
+    if r["core"]: assert f"]({r['path']})" in front
+assert "41个核心研究对象" in front and "README-RESEARCH-ARCHIVE.md" in front
+assert (root/ranking["csv"]).is_file() and (root/ranking["data"]).is_file()
+ElementTree.parse(root/ranking["diagram"])
+print("PASS: 91 ranked evidence profiles; 41 core and 35 robust across weights; legacy research preserved")
