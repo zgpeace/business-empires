@@ -491,3 +491,13 @@ for r in all_classics:
         a=r["archiveImage"]
         assert (root/a["image"]).is_file() and a["source"].startswith("https://") and a["license"] and a["credit"]
 print("PASS: 52 distinct historical scene photographs/artworks with individual provenance")
+# Prevent a distinct supporting illustration from being referenced under the wrong filename.
+for r in all_classics:
+    chapter=(root/r["path"].split("#",1)[0]).read_text()
+    if r.get("archiveImage"):
+        pic=root/r["archiveImage"]["image"]
+        assert pic.is_file() and f"](scene-images/{pic.name})" in chapter
+    if r.get("contextImage"):
+        pic=root/r["contextImage"]
+        assert pic.is_file() and r.get("contextCaption") and f"](scene-images/{pic.name})" in chapter
+print("PASS: archival and context image filenames match their story sections")
