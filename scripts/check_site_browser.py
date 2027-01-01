@@ -40,6 +40,7 @@ try:
         expect(page.locator(".hero a[href='PREFACE.html']")).to_be_visible()
         expect(page.locator(".civil-card")).to_have_count(50)
         expect(page.locator(".lesson-card")).to_have_count(5)
+        expect(page.locator(".story-feature")).to_have_count(2)
         expect(page.locator(".deep-topic-card")).to_have_count(4)
         page.goto(base+"#journey")
         expect(page.locator("#journey-count")).to_contain_text("50 / 50")
