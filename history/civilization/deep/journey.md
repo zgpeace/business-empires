@@ -1,6 +1,6 @@
 # 图解现代商业文明史 · 五个历史章节
 
-**V3.3 延伸：** [50席长案例图谱](strategy-atlas.md) · [29个新增长案例](strategy-stories.md) · [互动版](https://zgpeace.github.io/business-empires/#decisions)。原50席不变，51篇历史决策长案例覆盖50家。
+**V3.3 延伸：** [50席长案例图谱](strategy-atlas.md) · [29个新增长案例](strategy-stories.md) · [互动版](https://zgpeace.github.io/business-empires/#decisions)。原50席不变，52篇历史决策长案例覆盖50家（IBM、苹果各有两个节点），[每篇独立图解](strategy-atlas.md)。
 
 [返回四大专题](README.md) · [交互历史旅程](https://zgpeace.github.io/business-empires/#journey) · [50张文明因果卡](journey-cards.md) · [12个商业决策深化故事](journey-decisions.md) · [两张系统机制图与瓶颈实验](journey-mechanisms.md) · [历史社会影响证据](journey-impact.md)
 

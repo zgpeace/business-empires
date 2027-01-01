@@ -51,9 +51,11 @@
 
 ## 02 · Macintosh
 
-<img src="https://geekerhertz.com/images/601410b026b16.jpg" alt="Macintosh 产品／服务的视觉参考" width="460">
+<img src="../history/civilization/deep/story-illustrations/mac-1984-editorial.jpg" alt="Macintosh个人计算主题原创插画，非产品照片" width="460">
 
-*产品／服务视觉参考（展示版本、实物型号或界面可能晚于首发；亦可能为历史广告、工作现场或服务场景）。[图片出处：Rewinding To The 1984 Apple Macintosh](https://geekerhertz.com/article/rewinding-to-the-1984-apple-macintosh)；原图及商标权利归原权利人。*
+![Macintosh的图形交互和使用价值](../history/civilization/deep/story-illustrations/03-apple-1984.svg)
+
+*原创产品机制示意图与原创编辑插画，非产品实拍，非广告截图。* [读1984年Mac广告与产品选择](../history/civilization/deep/spotlight-mac-1984.md#story-apple-1984)；[史密森尼真实馆藏介绍](https://www.si.edu/collections/snapshot/apple-classic-macintosh-personal-computer)。
 
 **背景与选择：** Lisa 图形界面昂贵；乔布斯团队试图以鼠标、菜单和屏幕图标将个人电脑变成无需背命令的工作工具。
 

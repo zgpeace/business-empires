@@ -77,7 +77,7 @@ def build_data():
             name=clean(h.group(1))
             background=re.search(r"\*\*背景与选择：\*\*\s*([^\n]+)",section)
             key=re.search(r"\*\*关键数据：\*\*\s*([^\n]+)",section)
-            diagram=re.search(r"!\[[^\]]+\]\(\.\./((?:product-visuals|visuals)/[^)]+\.svg)\)",section)
+            diagram=re.search(r"!\[[^\]]+\]\(\.\./((?:product-visuals|visuals|history/civilization/deep/story-illustrations)/[^)]+\.svg)\)",section)
             products.append(dict(slug=slug, anchor=anchor, name=name, company=c["name"],
                 category=c["category"], background=clean(background.group(1)) if background else "",
                 evidence=clean(key.group(1)) if key else "", diagram=diagram.group(1) if diagram else "",
@@ -137,6 +137,13 @@ def build_data():
         galleries.append(dict(title=g["title"],src=g["src"],path=g["path"].replace(".md",".html"),kind="现代商业文明历史旅程",slug=""))
     for g in civilization["strategy"]["figures"]:
         galleries.append(dict(title=g["title"],src=g["src"],path=g["path"].replace(".md",".html"),kind="商业决策长案例",slug=""))
+    for r in civilization["strategy"]["cases"]:
+        for g in [r,*r["relatedStories"]]:
+            galleries.append(dict(title=g["figureTitle"],src=g["figure"],path=g["path"].replace(".md",".html"),kind="独立历史故事图解",slug=r["slug"]))
+            if g.get("illustration"):
+                galleries.append(dict(title=g["figureTitle"]+" · 原创编辑插画",src=g["illustration"],path=g["path"].replace(".md",".html"),kind="历史故事插画",slug=r["slug"]))
+    for name,title in (("value-cooperation.svg","交易与社会价值"),("japan-wellbeing.svg","日本增长与预期寿命")):
+        galleries.append(dict(title=title,src="history/civilization/deep/story-illustrations/"+name,path="PREFACE.html",kind="写作初心与证据",slug=""))
     datasets={key:dataset(p) for key,p in (
         ("industry","comparisons/data.csv"),("models","frameworks/data.csv"),
         ("pay","compensation/data.csv"),("career","compensation/career-metrics.csv"))}
@@ -223,7 +230,7 @@ def article(p,out,mdset,assetset):
     quick=""
     if re.fullmatch(r"\d{2,}-[\w-]+",slug) and p.parent.name in {"cases","products","culture","compensation"}:
         quick='<div class="quicklinks">'+''.join(f'<a{" aria-current=\"page\"" if p.parent.name==folder else ""} href="{base}{folder}/{slug}.html">{label}</a>' for folder,label in (("cases","企业故事"),("products","产品成长史"),("culture","员工文化"),("compensation","薪酬与晋升")))+f'<a href="{base}index.html#timeline/{slug}">时间轴</a></div>'
-    page=f'''<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{html.escape(title)} · 图解商业帝国</title><link rel="stylesheet" href="{base}assets/styles.css?v=civilization-strategy-20261231"><script src="{base}assets/theme.js?v=civilization-deep-20261231"></script><script defer src="{base}assets/article.js?v=civilization-deep-20261231"></script></head><body>{nav(base)}<main class="article-shell"><div class="article-toolbar"><a href="{base}index.html#companies">← 返回企业图鉴</a><button id="mark-read" data-path="{html.escape(rel)}">标为已读</button><a href="{REPO}{rel}">原始 Markdown ↗</a></div>{quick}<div class="article-layout"><article class="prose">{body}</article>{toc_html}</div></main><footer class="footer">图解商业帝国 · 案例与公开证据 · <a href="{base}index.html">探索全书</a></footer><dialog id="image-dialog"><button aria-label="关闭放大图">关闭</button><img alt=""></dialog></body></html>'''
+    page=f'''<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{html.escape(title)} · 图解商业帝国</title><link rel="stylesheet" href="{base}assets/styles.css?v=civilization-stories-20270101"><script src="{base}assets/theme.js?v=civilization-deep-20261231"></script><script defer src="{base}assets/article.js?v=civilization-deep-20261231"></script></head><body>{nav(base)}<main class="article-shell"><div class="article-toolbar"><a href="{base}index.html#companies">← 返回企业图鉴</a><button id="mark-read" data-path="{html.escape(rel)}">标为已读</button><a href="{REPO}{rel}">原始 Markdown ↗</a></div>{quick}<div class="article-layout"><article class="prose">{body}</article>{toc_html}</div></main><footer class="footer">图解商业帝国 · 案例与公开证据 · <a href="{base}index.html">探索全书</a></footer><dialog id="image-dialog"><button aria-label="关闭放大图">关闭</button><img alt=""></dialog></body></html>'''
     dest=out/Path(rel).with_suffix(".html")
     dest.parent.mkdir(parents=True,exist_ok=True);dest.write_text(page,encoding="utf-8")
     return rel

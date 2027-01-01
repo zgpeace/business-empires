@@ -161,4 +161,15 @@ for r in strategy["cases"]:
 for g in strategy["figures"]:
     check_path(g["src"])
     assert any(x["src"]==g["src"] for x in data["galleries"])
-print("PASS: 50 main and 51 total long-decision article anchors and 3 new gallery figures")
+story_figures=set()
+for r in strategy["cases"]:
+    for item in [r,*r["relatedStories"]]:
+        check_path(item["figure"])
+        assert any(x["src"]==item["figure"] and x["path"]==item["path"].replace(".md",".html") for x in data["galleries"])
+        story_figures.add(item["figure"])
+        if item.get("illustration"):check_path(item["illustration"])
+assert len(story_figures)==52
+check_path("PREFACE.html")
+for name in ("value-cooperation.svg","japan-wellbeing.svg"):
+    check_path("history/civilization/deep/story-illustrations/"+name)
+print("PASS: all 52 long decisions have individual gallery figures; preface and editorial illustrations ready")

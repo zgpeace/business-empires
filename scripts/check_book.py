@@ -103,7 +103,7 @@ for p in articles:
         assert f"](../products/{p.name}#{anchor})" in p.read_text(), (p, anchor)
         for label in ("**背景与选择：**", "**成长故事：**", "**关键数据：**", "**竞争对手与验证：**", "**参阅资料：**"):
             assert story.count(label) == 1, (p, anchor, label)
-        assert ('<img src="https://' in story) or ('```mermaid' in story) or ("原创产品机制示意图" in story and f"](../product-visuals/{p.stem}-{anchor}.svg)" in story), (p, anchor)
+        assert ('<img src="https://' in story) or ('```mermaid' in story) or ("原创产品机制示意图" in story and f"](../product-visuals/{p.stem}-{anchor}.svg)" in story) or (p.stem=="03-apple" and anchor=="p02" and "原创产品机制示意图" in story and "](../history/civilization/deep/story-illustrations/03-apple-1984.svg)" in story), (p, anchor)
         if '<img src="https://' in story:
             assert "图片出处：" in story, (p, anchor)
             dossier_images += 1
@@ -413,11 +413,11 @@ for r in journey["relations"]:
 assert home.count("[文明因果卡](history/civilization/deep/journey-cards.md#journey-")==50
 
 
-# V3.3: terminal coverage is one main long case per curated company, 51 total with IBM's second case.
+# V3.4: 50 main cases and two extra nodes, each with a dedicated figure.
 strategy=json.loads((root/"history/civilization/deep/strategy-atlas.json").read_text())
 assert len(strategy["cases"])==50 and {r["slug"] for r in strategy["cases"]}==slugs
 assert sum(r["edition"]=="V3.3 新篇" for r in strategy["cases"])==29
-assert sum(len(r["relatedStories"]) for r in strategy["cases"])==1
+assert sum(len(r["relatedStories"]) for r in strategy["cases"])==2
 assert len(strategy["patterns"])==5 and sum(p["count"] for p in strategy["patterns"])==50
 assert all(p["count"]==sum(r["pattern"]==p["id"] for r in strategy["cases"]) for p in strategy["patterns"])
 for r in strategy["cases"]:
@@ -433,4 +433,23 @@ for g in strategy["figures"]:
     assert node.get("viewBox") and node.find("s:title",ns) is not None and node.find("s:desc",ns) is not None
     assert (root/g["path"]).is_file()
 assert home.count("[长篇决策](history/civilization/deep/strategy-atlas.md#index-")==50
-print("PASS: all 50 curated companies have 51 independent long decision cases, 29 new, five decision types, 3 diagrams")
+story_figures=set()
+for r in strategy["cases"]:
+    for item in [r,*r["relatedStories"]]:
+        path,anchor=item["path"].split("#",1)
+        body=(root/path).read_text().split(f'<a name="{anchor}"></a>',1)[1].split('<a name="',1)[0]
+        figure=root/item["figure"]
+        assert figure.is_file() and f"](story-illustrations/{figure.name})" in body, item["path"]
+        node=ElementTree.parse(figure).getroot()
+        assert node.get("viewBox") and node.find("s:title",ns) is not None and node.find("s:desc",ns) is not None
+        story_figures.add(figure)
+        if item.get("illustration"):
+            pic=root/item["illustration"]
+            assert pic.is_file() and f"](story-illustrations/{pic.name})" in body
+assert len(story_figures)==52
+assert home.index("写在最前面") < home.index("中学生也能读懂")
+assert "PREFACE.md" in home and (root/"PREFACE.md").is_file()
+for name in ("value-cooperation.svg","japan-wellbeing.svg"):
+    assert name in (root/"PREFACE.md").read_text()
+    assert (root/"history/civilization/deep/story-illustrations"/name).is_file()
+print("PASS: 50 curated companies, 52 independent long decisions with 52 distinct diagrams, preface and 2 editorial illustrations")

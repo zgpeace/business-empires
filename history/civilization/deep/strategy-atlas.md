@@ -2,7 +2,7 @@
 
 [互动版](https://zgpeace.github.io/business-empires/#decisions) · [29个新增长篇案例](strategy-stories.md) · [回到首页](../../../README.md)
 
-所有50家核心企业都有独立长案例入口：前10篇、再12篇、本轮29篇，合计51篇。IBM有1964年兼容架构和1981年PC生态两个节点。按主案例的主要难题分入五类；分类是编辑视角，不是唯一解释或成功排名。
+所有50家核心企业都有独立长案例入口：前10篇、再12篇、V3.3新增29篇、V3.4新增苹果1984年广告与Mac，合计52篇；每篇配一张独立的原创机制图。IBM有1964年兼容架构和1981年PC生态两个节点，苹果有1984年Mac和2008年App Store两个节点。按主案例的主要难题分入五类；分类是编辑视角，不是唯一解释或成功排名。
 
 ![五种决策问题](strategy-patterns.svg)
 
@@ -107,7 +107,7 @@
 | <a name="index-51-nvidia"></a>英伟达 NVIDIA · 2006 | [2006 英伟达｜把为游戏设计的芯片变为通用算力](decisions.md#case-51-nvidia) |
 | <a name="index-thermofisher"></a>赛默飞 Thermo Fisher · 2006 | [为什么实验室工具也可以成为基础设施？](strategy-stories.md#strategy-thermofisher) |
 | <a name="index-illumina"></a>因美纳 Illumina · 2007 | [买下一种新测序技术，为什么不够？](strategy-stories.md#strategy-illumina) |
-| <a name="index-03-apple"></a>苹果 · 2008 | [一部手机，为什么要邀请别人来开发软件？](strategy-stories.md#strategy-03-apple) |
+| <a name="index-03-apple"></a>苹果 · 2008 | [一部手机，为什么要邀请别人来开发软件？](strategy-stories.md#strategy-03-apple) · [1984年Mac广告与产品选择](spotlight-mac-1984.md#story-apple-1984) |
 | <a name="index-05-tencent"></a>腾讯 · 2011 | [有QQ，为什么还要做手机通信新入口？](strategy-stories.md#strategy-05-tencent) |
 
 ### 选择组织与边界 · 8席

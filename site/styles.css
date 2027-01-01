@@ -341,3 +341,5 @@ body:has(dialog[open]){overflow:hidden}
 @media(min-width:761px) and (max-width:1100px){.navwrap nav{overflow-x:auto;justify-content:flex-start;scrollbar-width:thin}}
 @media(max-width:900px){.strategy-types{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:560px){.strategy-types{grid-template-columns:repeat(2,minmax(0,1fr))}.strategy-figures .panel:first-child{grid-column:auto}.strategy-type{padding:12px}}
+
+.strategy-card > .visual-open,.strategy-related > .visual-open{margin:10px 0 6px}.strategy-related{border-top:1px solid var(--line, #d3dbe3);padding-top:15px;margin-top:12px}.strategy-related h4{margin:0 0 6px}

@@ -1,5 +1,5 @@
 {
-  "version": "3.3",
+  "version": "3.4",
   "patterns": [
     {
       "id": "proof",
@@ -102,19 +102,24 @@
       "pattern": "scale",
       "title": "蒸汽机改好了，为什么还需要一个商人？",
       "person": "詹姆斯·瓦特、马修·博尔顿，发明人及合伙人",
-      "problem": "矿井排水耗费燃料，瓦特有改良设计却仍需工场、资本、熟练工人、客户信任和维护网络。",
+      "problem": "矿井排水耗费燃料。伯明翰月光社的跨学科网络连接制造业、医学、化学和工程；瓦特还需要工场、资本、安装与维护。",
       "alternative": "只向零散客户出售图纸或单件机器，节省固定投入，但难以保证安装质量和扩大市场。",
       "choice": "1775年结成合伙并获得专利延长期，先把抽水机送进矿井，后将动力拓展到旋转式工厂设备。博尔顿的制造与组织能力使瓦特设计成为可使用的完整服务。",
-      "evidence": "科学博物馆记录1775年合作、25年专利延长期以及1782年双作用旋转动力机专利。",
+      "evidence": "科学博物馆记录1775年合作、25年专利延长期以及1782年双作用旋转动力机专利。 月光社约1765—1800年活动，未留下正式会议纪要，不能把某项发明归因于某一次聚会。",
       "impact": "工厂不再只能依赖水流位置；但煤耗、专利限制和安全风险也随动力使用而来。",
       "test": "按同等工作量比较每小时燃煤、停机和安装维护成本；若客户节省不能覆盖设备总成本，暂缓扩张。",
       "peer": "80-arkwright",
       "sources": [
-        "https://collection.sciencemuseumgroup.org.uk/people/ap24713/boulton-matthew"
+        "https://collection.sciencemuseumgroup.org.uk/people/ap24713/boulton-matthew",
+        "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article-abstract/579331392",
+        "https://blog.sciencemuseum.org.uk/james-watt-and-the-separate-condenser/"
       ],
       "path": "history/civilization/deep/strategy-stories.md#strategy-60-boulton-watt",
       "edition": "V3.3 新篇",
-      "relatedStories": []
+      "relatedStories": [],
+      "figure": "history/civilization/deep/story-illustrations/60-boulton-watt.svg",
+      "figureTitle": "博尔顿与瓦特｜1775 历史决策",
+      "illustration": "history/civilization/deep/story-illustrations/lunar-society.jpg"
     },
     {
       "slug": "56-standard-oil",
@@ -135,7 +140,9 @@
       ],
       "path": "history/civilization/deep/decisions.md#case-56-standard-oil",
       "edition": "前两轮",
-      "relatedStories": []
+      "relatedStories": [],
+      "figure": "history/civilization/deep/story-illustrations/56-standard-oil.svg",
+      "figureTitle": "标准石油｜1911 历史决策"
     },
     {
       "slug": "58-general-electric",
@@ -156,7 +163,9 @@
       ],
       "path": "history/civilization/deep/journey-decisions.md#story-58-general-electric",
       "edition": "前两轮",
-      "relatedStories": []
+      "relatedStories": [],
+      "figure": "history/civilization/deep/story-illustrations/58-general-electric.svg",
+      "figureTitle": "通用电气 GE｜2024 历史决策"
     },
     {
       "slug": "69-westinghouse",
@@ -177,7 +186,9 @@
       ],
       "path": "history/civilization/deep/strategy-stories.md#strategy-69-westinghouse",
       "edition": "V3.3 新篇",
-      "relatedStories": []
+      "relatedStories": [],
+      "figure": "history/civilization/deep/story-illustrations/69-westinghouse.svg",
+      "figureTitle": "西屋电气 / 西屋技术传承｜1895 历史决策"
     },
     {
       "slug": "126-catl",
@@ -198,7 +209,9 @@
       ],
       "path": "history/civilization/deep/strategy-stories.md#strategy-126-catl",
       "edition": "V3.3 新篇",
-      "relatedStories": []
+      "relatedStories": [],
+      "figure": "history/civilization/deep/story-illustrations/126-catl.svg",
+      "figureTitle": "宁德时代｜2019 历史决策"
     },
     {
       "slug": "longi",
@@ -220,7 +233,9 @@
       ],
       "path": "history/civilization/deep/strategy-stories.md#strategy-longi",
       "edition": "V3.3 新篇",
-      "relatedStories": []
+      "relatedStories": [],
+      "figure": "history/civilization/deep/story-illustrations/longi.svg",
+      "figureTitle": "隆基绿能 LONGi｜2006 历史决策"
     },
     {
       "slug": "80-arkwright",
@@ -242,7 +257,9 @@
       ],
       "path": "history/civilization/deep/strategy-stories.md#strategy-80-arkwright",
       "edition": "V3.3 新篇",
-      "relatedStories": []
+      "relatedStories": [],
+      "figure": "history/civilization/deep/story-illustrations/80-arkwright.svg",
+      "figureTitle": "阿克莱特纺纱工厂｜1771 历史决策"
     },
     {
       "slug": "64-us-steel",
@@ -263,7 +280,9 @@
       ],
       "path": "history/civilization/deep/strategy-stories.md#strategy-64-us-steel",
       "edition": "V3.3 新篇",
-      "relatedStories": []
+      "relatedStories": [],
+      "figure": "history/civilization/deep/story-illustrations/64-us-steel.svg",
+      "figureTitle": "卡内基钢铁／美国钢铁｜1901 历史决策"
     },
     {
       "slug": "70-basf",
@@ -284,7 +303,9 @@
       ],
       "path": "history/civilization/deep/journey-decisions.md#story-70-basf",
       "edition": "前两轮",
-      "relatedStories": []
+      "relatedStories": [],
+      "figure": "history/civilization/deep/story-illustrations/70-basf.svg",
+      "figureTitle": "巴斯夫｜1913 历史决策"
     },
     {
       "slug": "82-john-deere",
@@ -305,7 +326,9 @@
       ],
       "path": "history/civilization/deep/journey-decisions.md#story-82-john-deere",
       "edition": "前两轮",
-      "relatedStories": []
+      "relatedStories": [],
+      "figure": "history/civilization/deep/story-illustrations/82-john-deere.svg",
+      "figureTitle": "约翰迪尔｜1837 历史决策"
     },
     {
       "slug": "59-ford",
@@ -326,7 +349,9 @@
       ],
       "path": "history/civilization/deep/decisions.md#case-59-ford",
       "edition": "前两轮",
-      "relatedStories": []
+      "relatedStories": [],
+      "figure": "history/civilization/deep/story-illustrations/59-ford.svg",
+      "figureTitle": "福特｜1913 历史决策"
     },
     {
       "slug": "carrier",
@@ -347,7 +372,9 @@
       ],
       "path": "history/civilization/deep/strategy-stories.md#strategy-carrier",
       "edition": "V3.3 新篇",
-      "relatedStories": []
+      "relatedStories": [],
+      "figure": "history/civilization/deep/story-illustrations/carrier.svg",
+      "figureTitle": "开利 Carrier｜1902 历史决策"
     },
     {
       "slug": "veolia",
@@ -368,7 +395,9 @@
       ],
       "path": "history/civilization/deep/strategy-stories.md#strategy-veolia",
       "edition": "V3.3 新篇",
-      "relatedStories": []
+      "relatedStories": [],
+      "figure": "history/civilization/deep/story-illustrations/veolia.svg",
+      "figureTitle": "威立雅 Veolia｜1853 历史决策"
     },
     {
       "slug": "62-siemens",
@@ -389,7 +418,9 @@
       ],
       "path": "history/civilization/deep/strategy-stories.md#strategy-62-siemens",
       "edition": "V3.3 新篇",
-      "relatedStories": []
+      "relatedStories": [],
+      "figure": "history/civilization/deep/story-illustrations/62-siemens.svg",
+      "figureTitle": "西门子｜1848 历史决策"
     },
     {
       "slug": "84-maersk",
@@ -410,7 +441,9 @@
       ],
       "path": "history/civilization/deep/journey-decisions.md#story-84-maersk",
       "edition": "前两轮",
-      "relatedStories": []
+      "relatedStories": [],
+      "figure": "history/civilization/deep/story-illustrations/84-maersk.svg",
+      "figureTitle": "马士基｜1975 历史决策"
     },
     {
       "slug": "73-boeing",
@@ -431,7 +464,9 @@
       ],
       "path": "history/civilization/deep/journey-decisions.md#story-73-boeing",
       "edition": "前两轮",
-      "relatedStories": []
+      "relatedStories": [],
+      "figure": "history/civilization/deep/story-illustrations/73-boeing.svg",
+      "figureTitle": "波音｜2019 历史决策"
     },
     {
       "slug": "195-hughes",
@@ -453,7 +488,9 @@
       ],
       "path": "history/civilization/deep/strategy-stories.md#strategy-195-hughes",
       "edition": "V3.3 新篇",
-      "relatedStories": []
+      "relatedStories": [],
+      "figure": "history/civilization/deep/story-illustrations/195-hughes.svg",
+      "figureTitle": "休斯飞机／休斯研究实验室｜1960 历史决策"
     },
     {
       "slug": "corning",
@@ -474,7 +511,9 @@
       ],
       "path": "history/civilization/deep/journey-decisions.md#story-corning",
       "edition": "前两轮",
-      "relatedStories": []
+      "relatedStories": [],
+      "figure": "history/civilization/deep/story-illustrations/corning.svg",
+      "figureTitle": "康宁 Corning｜1970 历史决策"
     },
     {
       "slug": "trumpf",
@@ -495,7 +534,9 @@
       ],
       "path": "history/civilization/deep/strategy-stories.md#strategy-trumpf",
       "edition": "V3.3 新篇",
-      "relatedStories": []
+      "relatedStories": [],
+      "figure": "history/civilization/deep/story-illustrations/trumpf.svg",
+      "figureTitle": "通快 TRUMPF｜1985 历史决策"
     },
     {
       "slug": "92-asml",
@@ -516,7 +557,9 @@
       ],
       "path": "history/civilization/deep/decisions.md#case-92-asml",
       "edition": "前两轮",
-      "relatedStories": []
+      "relatedStories": [],
+      "figure": "history/civilization/deep/story-illustrations/92-asml.svg",
+      "figureTitle": "阿斯麦 ASML｜1990s–2010s 历史决策"
     },
     {
       "slug": "57-bell-system",
@@ -537,7 +580,9 @@
       ],
       "path": "history/civilization/deep/journey-decisions.md#story-57-bell-system",
       "edition": "前两轮",
-      "relatedStories": []
+      "relatedStories": [],
+      "figure": "history/civilization/deep/story-illustrations/57-bell-system.svg",
+      "figureTitle": "贝尔电话体系／贝尔实验室｜1947 历史决策"
     },
     {
       "slug": "95-texas-instruments",
@@ -559,7 +604,9 @@
       ],
       "path": "history/civilization/deep/strategy-stories.md#strategy-95-texas-instruments",
       "edition": "V3.3 新篇",
-      "relatedStories": []
+      "relatedStories": [],
+      "figure": "history/civilization/deep/story-illustrations/95-texas-instruments.svg",
+      "figureTitle": "德州仪器 TI｜1958 历史决策"
     },
     {
       "slug": "96-fairchild",
@@ -581,7 +628,9 @@
       ],
       "path": "history/civilization/deep/strategy-stories.md#strategy-96-fairchild",
       "edition": "V3.3 新篇",
-      "relatedStories": []
+      "relatedStories": [],
+      "figure": "history/civilization/deep/story-illustrations/96-fairchild.svg",
+      "figureTitle": "仙童半导体｜1959 历史决策"
     },
     {
       "slug": "66-ibm",
@@ -605,9 +654,13 @@
       "relatedStories": [
         {
           "title": "1981：开放架构扩大市场，价值也可能流向别人",
-          "path": "history/civilization/deep/journey-decisions.md#story-66-ibm"
+          "path": "history/civilization/deep/journey-decisions.md#story-66-ibm",
+          "figure": "history/civilization/deep/story-illustrations/66-ibm-pc.svg",
+          "figureTitle": "IBM｜1981开放架构"
         }
-      ]
+      ],
+      "figure": "history/civilization/deep/story-illustrations/66-ibm.svg",
+      "figureTitle": "IBM｜1964 历史决策"
     },
     {
       "slug": "08-intel",
@@ -628,7 +681,9 @@
       ],
       "path": "history/civilization/deep/journey-decisions.md#story-08-intel",
       "edition": "前两轮",
-      "relatedStories": []
+      "relatedStories": [],
+      "figure": "history/civilization/deep/story-illustrations/08-intel.svg",
+      "figureTitle": "英特尔｜1985 历史决策"
     },
     {
       "slug": "102-arm",
@@ -649,7 +704,9 @@
       ],
       "path": "history/civilization/deep/strategy-stories.md#strategy-102-arm",
       "edition": "V3.3 新篇",
-      "relatedStories": []
+      "relatedStories": [],
+      "figure": "history/civilization/deep/story-illustrations/102-arm.svg",
+      "figureTitle": "Arm｜1990 历史决策"
     },
     {
       "slug": "93-tsmc",
@@ -670,7 +727,9 @@
       ],
       "path": "history/civilization/deep/decisions.md#case-93-tsmc",
       "edition": "前两轮",
-      "relatedStories": []
+      "relatedStories": [],
+      "figure": "history/civilization/deep/story-illustrations/93-tsmc.svg",
+      "figureTitle": "台积电 TSMC｜1987 历史决策"
     },
     {
       "slug": "94-samsung",
@@ -691,7 +750,9 @@
       ],
       "path": "history/civilization/deep/strategy-stories.md#strategy-94-samsung",
       "edition": "V3.3 新篇",
-      "relatedStories": []
+      "relatedStories": [],
+      "figure": "history/civilization/deep/story-illustrations/94-samsung.svg",
+      "figureTitle": "三星电子｜1983 历史决策"
     },
     {
       "slug": "03-apple",
@@ -713,7 +774,17 @@
       ],
       "path": "history/civilization/deep/strategy-stories.md#strategy-03-apple",
       "edition": "V3.3 新篇",
-      "relatedStories": []
+      "relatedStories": [
+        {
+          "title": "1984：Mac广告如何把个人计算讲给大众",
+          "path": "history/civilization/deep/spotlight-mac-1984.md#story-apple-1984",
+          "figure": "history/civilization/deep/story-illustrations/03-apple-1984.svg",
+          "figureTitle": "Macintosh｜1984图形交互与真实应用",
+          "illustration": "history/civilization/deep/story-illustrations/mac-1984-editorial.jpg"
+        }
+      ],
+      "figure": "history/civilization/deep/story-illustrations/03-apple.svg",
+      "figureTitle": "苹果｜2008 历史决策"
     },
     {
       "slug": "10-microsoft",
@@ -734,7 +805,9 @@
       ],
       "path": "history/civilization/deep/strategy-stories.md#strategy-10-microsoft",
       "edition": "V3.3 新篇",
-      "relatedStories": []
+      "relatedStories": [],
+      "figure": "history/civilization/deep/story-illustrations/10-microsoft.svg",
+      "figureTitle": "微软｜1981 历史决策"
     },
     {
       "slug": "115-cisco",
@@ -755,7 +828,9 @@
       ],
       "path": "history/civilization/deep/strategy-stories.md#strategy-115-cisco",
       "edition": "V3.3 新篇",
-      "relatedStories": []
+      "relatedStories": [],
+      "figure": "history/civilization/deep/story-illustrations/115-cisco.svg",
+      "figureTitle": "思科｜1984 历史决策"
     },
     {
       "slug": "113-huawei",
@@ -776,7 +851,9 @@
       ],
       "path": "history/civilization/deep/strategy-stories.md#strategy-113-huawei",
       "edition": "V3.3 新篇",
-      "relatedStories": []
+      "relatedStories": [],
+      "figure": "history/civilization/deep/story-illustrations/113-huawei.svg",
+      "figureTitle": "华为｜1992 历史决策"
     },
     {
       "slug": "02-google",
@@ -797,7 +874,9 @@
       ],
       "path": "history/civilization/deep/journey-decisions.md#story-02-google",
       "edition": "前两轮",
-      "relatedStories": []
+      "relatedStories": [],
+      "figure": "history/civilization/deep/story-illustrations/02-google.svg",
+      "figureTitle": "谷歌｜1998 历史决策"
     },
     {
       "slug": "01-amazon",
@@ -818,7 +897,9 @@
       ],
       "path": "history/civilization/deep/decisions.md#case-01-amazon",
       "edition": "前两轮",
-      "relatedStories": []
+      "relatedStories": [],
+      "figure": "history/civilization/deep/story-illustrations/01-amazon.svg",
+      "figureTitle": "亚马逊／AWS｜2006 历史决策"
     },
     {
       "slug": "05-tencent",
@@ -840,7 +921,9 @@
       ],
       "path": "history/civilization/deep/strategy-stories.md#strategy-05-tencent",
       "edition": "V3.3 新篇",
-      "relatedStories": []
+      "relatedStories": [],
+      "figure": "history/civilization/deep/story-illustrations/05-tencent.svg",
+      "figureTitle": "腾讯｜2011 历史决策"
     },
     {
       "slug": "137-visa",
@@ -861,7 +944,9 @@
       ],
       "path": "history/civilization/deep/strategy-stories.md#strategy-137-visa",
       "edition": "V3.3 新篇",
-      "relatedStories": []
+      "relatedStories": [],
+      "figure": "history/civilization/deep/story-illustrations/137-visa.svg",
+      "figureTitle": "Visa｜1970 历史决策"
     },
     {
       "slug": "78-jpmorgan",
@@ -883,7 +968,9 @@
       ],
       "path": "history/civilization/deep/strategy-stories.md#strategy-78-jpmorgan",
       "edition": "V3.3 新篇",
-      "relatedStories": []
+      "relatedStories": [],
+      "figure": "history/civilization/deep/story-illustrations/78-jpmorgan.svg",
+      "figureTitle": "摩根大通｜2008 历史决策"
     },
     {
       "slug": "51-nvidia",
@@ -904,7 +991,9 @@
       ],
       "path": "history/civilization/deep/decisions.md#case-51-nvidia",
       "edition": "前两轮",
-      "relatedStories": []
+      "relatedStories": [],
+      "figure": "history/civilization/deep/story-illustrations/51-nvidia.svg",
+      "figureTitle": "英伟达 NVIDIA｜2006 历史决策"
     },
     {
       "slug": "52-openai",
@@ -925,7 +1014,9 @@
       ],
       "path": "history/civilization/deep/strategy-stories.md#strategy-52-openai",
       "edition": "V3.3 新篇",
-      "relatedStories": []
+      "relatedStories": [],
+      "figure": "history/civilization/deep/story-illustrations/52-openai.svg",
+      "figureTitle": "OpenAI｜2022 历史决策"
     },
     {
       "slug": "43-spacex",
@@ -947,7 +1038,9 @@
       ],
       "path": "history/civilization/deep/strategy-stories.md#strategy-43-spacex",
       "edition": "V3.3 新篇",
-      "relatedStories": []
+      "relatedStories": [],
+      "figure": "history/civilization/deep/story-illustrations/43-spacex.svg",
+      "figureTitle": "SpaceX｜2012 历史决策"
     },
     {
       "slug": "pfizer",
@@ -968,7 +1061,9 @@
       ],
       "path": "history/civilization/deep/decisions.md#case-pfizer",
       "edition": "前两轮",
-      "relatedStories": []
+      "relatedStories": [],
+      "figure": "history/civilization/deep/story-illustrations/pfizer.svg",
+      "figureTitle": "辉瑞 Pfizer｜1944 历史决策"
     },
     {
       "slug": "merck",
@@ -990,7 +1085,9 @@
       ],
       "path": "history/civilization/deep/strategy-stories.md#strategy-merck",
       "edition": "V3.3 新篇",
-      "relatedStories": []
+      "relatedStories": [],
+      "figure": "history/civilization/deep/story-illustrations/merck.svg",
+      "figureTitle": "默沙东 Merck & Co.｜2006 历史决策"
     },
     {
       "slug": "roche",
@@ -1013,7 +1110,9 @@
       ],
       "path": "history/civilization/deep/strategy-stories.md#strategy-roche",
       "edition": "V3.3 新篇",
-      "relatedStories": []
+      "relatedStories": [],
+      "figure": "history/civilization/deep/story-illustrations/roche.svg",
+      "figureTitle": "罗氏 Roche（含Genentech）｜1998 历史决策"
     },
     {
       "slug": "novartis",
@@ -1035,7 +1134,9 @@
       ],
       "path": "history/civilization/deep/strategy-stories.md#strategy-novartis",
       "edition": "V3.3 新篇",
-      "relatedStories": []
+      "relatedStories": [],
+      "figure": "history/civilization/deep/story-illustrations/novartis.svg",
+      "figureTitle": "诺华 Novartis｜2001 历史决策"
     },
     {
       "slug": "lilly",
@@ -1056,7 +1157,9 @@
       ],
       "path": "history/civilization/deep/journey-decisions.md#story-lilly",
       "edition": "前两轮",
-      "relatedStories": []
+      "relatedStories": [],
+      "figure": "history/civilization/deep/story-illustrations/lilly.svg",
+      "figureTitle": "礼来 Eli Lilly｜1922 历史决策"
     },
     {
       "slug": "illumina",
@@ -1078,7 +1181,9 @@
       ],
       "path": "history/civilization/deep/strategy-stories.md#strategy-illumina",
       "edition": "V3.3 新篇",
-      "relatedStories": []
+      "relatedStories": [],
+      "figure": "history/civilization/deep/story-illustrations/illumina.svg",
+      "figureTitle": "因美纳 Illumina｜2007 历史决策"
     },
     {
       "slug": "crispr",
@@ -1099,7 +1204,9 @@
       ],
       "path": "history/civilization/deep/decisions.md#case-crispr",
       "edition": "前两轮",
-      "relatedStories": []
+      "relatedStories": [],
+      "figure": "history/civilization/deep/story-illustrations/crispr.svg",
+      "figureTitle": "CRISPR Therapeutics｜2023 历史决策"
     },
     {
       "slug": "biontech",
@@ -1120,7 +1227,9 @@
       ],
       "path": "history/civilization/deep/decisions.md#case-biontech",
       "edition": "前两轮",
-      "relatedStories": []
+      "relatedStories": [],
+      "figure": "history/civilization/deep/story-illustrations/biontech.svg",
+      "figureTitle": "BioNTech｜2020 历史决策"
     },
     {
       "slug": "medtronic",
@@ -1141,7 +1250,9 @@
       ],
       "path": "history/civilization/deep/journey-decisions.md#story-medtronic",
       "edition": "前两轮",
-      "relatedStories": []
+      "relatedStories": [],
+      "figure": "history/civilization/deep/story-illustrations/medtronic.svg",
+      "figureTitle": "美敦力 Medtronic｜1957 历史决策"
     },
     {
       "slug": "thermofisher",
@@ -1163,7 +1274,9 @@
       ],
       "path": "history/civilization/deep/strategy-stories.md#strategy-thermofisher",
       "edition": "V3.3 新篇",
-      "relatedStories": []
+      "relatedStories": [],
+      "figure": "history/civilization/deep/story-illustrations/thermofisher.svg",
+      "figureTitle": "赛默飞 Thermo Fisher｜2006 历史决策"
     }
   ]
 }

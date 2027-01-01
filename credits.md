@@ -2,6 +2,15 @@
 
 [回到首页](README.md)
 
+## V3.4 核心故事图解与序言
+
+[52篇独立决策故事](history/civilization/deep/strategy-atlas.md)配有52张本书原创矢量机制图；[序言](PREFACE.md)两张原创图使用注明的教学假设和OECD/WHO公开数据。新图内容为原创表达，不复制第三方图表样式。
+
+- [月光社插画](history/civilization/deep/story-illustrations/lunar-society.jpg)：生成式原创历史题材插画，非史实照片、非考证肖像，不能作为历史证据引用。
+- [个人计算插画](history/civilization/deep/story-illustrations/mac-1984-editorial.jpg)：生成式原创编辑插画，非1984苹果广告截图或原画面复刻；原广告、音乐与演员影像由其权利人享有权利，本书仅链接档案和描述历史。Macintosh产品章此轮移除此前未核实许可的外链产品图，替换为原创内容。
+- 历史事实的可核实证据见故事正文；全仓历史外链图片未在本轮逐项重新审计。对许可未确认的资料，仅应使用档案链接而非复制原图。
+
+
 [六大模型图解](frameworks/README.md)中的18张机制、数据和教学图为本书原创，资料来源及真实/假设边界见对应模型。
 
 [跨企业对照图解](comparisons/README.md)新增的19张机制、数据及教学示意图均为本书原创，真实数据图在对应正文标注出处。
