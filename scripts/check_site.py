@@ -192,12 +192,14 @@ for r in classic["stories"]+classic["responsibility"]:
 print("PASS: new scene images and source metadata in all 52 story cards")
 
 origins=data["civilization"]["origins"]
-assert len(origins["stages"])==17
+assert len(origins["stages"])==23
 check_path("BUSINESS-CIVILIZATION.html")
 check_path(origins["map"])
 check_path("credits.html#v37")
 check_path("credits.html#v41")
-for field in ("resilienceMap","tradeChart"):
+check_path("credits.html#v42")
+check_path("BUSINESS-CIVILIZATION.html#money-evolution")
+for field in ("resilienceMap","tradeChart","moneyMap","moneyMechanism","moneyInclusion"):
     check_path(origins[field])
     assert any(g["src"]==origins[field] for g in data["galleries"])
 for r in origins["stages"]:
@@ -207,7 +209,7 @@ for r in origins["stages"]:
     for a in r["archives"]:
         check_path(a["image"])
         assert any(g["src"]==a["image"] for g in data["galleries"])
-print("PASS: civilization origins chapter, 17 historical cards and supporting archives")
+print("PASS: civilization origins chapter, 23 historical cards and supporting archives")
 
 
 edition=data["visualEdition"]

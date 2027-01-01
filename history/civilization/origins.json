@@ -1,9 +1,40 @@
 {
   "title": "商业文明如何成长、倒退与重建？",
-  "intro": "从美索不达米亚、古埃及的账簿与贸易，到青铜时代和西罗马的网络断裂，两次世界大战及战后重建，再到现代公司：17个故事让我们看见合作如何创造价值、战争如何毁掉价值，和平和制度如何让商业再次繁荣。",
+  "intro": "从约五千年前的泥板记账、古埃及贸易、标准化铸币、北宋交子，到战争与重建、银行信用、法币、数字支付和人工智能：23个历史故事，理解合作、货币与制度怎样让商业繁荣，也怎样在危机中倒退。",
   "map": "history/civilization/origins-map.svg",
   "path": "BUSINESS-CIVILIZATION.md",
   "stages": [
+    {
+      "id": "money-account",
+      "year": "约公元前3100—2900年",
+      "title": "铸币出现之前：一筐大麦怎样变成可以计算的财富？",
+      "place": "美索不达米亚南部（古乌鲁克一带）",
+      "summary": "谷物记录和称量的贵金属表明，人类很早就需要共同计量、记债与支付；铸币之前已经有复杂商业。",
+      "caption": "乌鲁克时代的泥板书吏与粮仓：农民交付大麦，管理者用容器计量并记账。原创历史复原，泥板符号不作为古文字证据。",
+      "story": "假如一个农民有大麦，想买陶器，陶工却想要羊毛，就要多跑几趟。共同认可的价格单位让交换更方便：陶器、羊毛和大麦可以分别标价，信用还允许今天交货、明天偿还。大都会艺术博物馆藏约公元前3100—2900年的两河流域泥板，可能记录大麦与小麦的交付分配：这是早期文字用于记录经济活动的实物证据。后来古亚述商人的银贷、称量贵金属、封印与还款收据说明，在铸币出现之前，人已经可以用价值单位写下债务、结算交易。",
+      "decision": "选择易计量、可分割、易保存、广为接受的标的，或用可信记录约定未来偿还。以一袋大麦作示例：它可食用、可计量，但会腐坏；银便于保存和计价，但需称量验纯。实际社会常同时使用多种货物、账目与支付办法。 除大麦和金银外，贝壳等也曾在不同社会充当货币；是否有效，取决于可获得性、分割性与共同接受程度。",
+      "impact": "货币的核心功能包括交易媒介、计价单位、价值储藏；债务还需要约定未来付款的标准。它把一次交换拆成出售和购买两个过程，使专业分工和远距离商业扩大。",
+      "risk": "物物交换的例子是解释摩擦的教学模型，不是人类货币必然起源于某种纯粹物物交换社会的考古证明。粮食分配泥板只证明早期经济记账，不证明大麦在当地每笔交易都是通用货币。货币形态没有可证实的唯一发明者或全球统一顺序。",
+      "sources": [
+        [
+          "IMF：货币与三个核心功能",
+          "https://www.imf.org/en/publications/fandd/issues/series/back-to-basics/money"
+        ],
+        [
+          "大都会艺术博物馆：约前3100—2900年谷物分配泥板",
+          "https://www.metmuseum.org/art/collection/search/327384"
+        ],
+        [
+          "大都会艺术博物馆：银贷清偿收据",
+          "https://www.metmuseum.org/art/collection/search/325857"
+        ]
+      ],
+      "path": "BUSINESS-CIVILIZATION.md#origin-money-account",
+      "image": "history/civilization/origins-images/money-account-scene.jpg",
+      "kind": "原创历史场景复原",
+      "imageSource": "credits.md#v42",
+      "archives": []
+    },
     {
       "id": "mesopotamia",
       "year": "约公元前2000—1800年",
@@ -107,6 +138,41 @@
       "archives": []
     },
     {
+      "id": "money-coin",
+      "year": "约公元前7—6世纪",
+      "title": "铸币：为什么不必在每次交易时验金属？",
+      "place": "小亚细亚吕底亚与中国河南官庄（并列发展）",
+      "summary": "金属货币的标准化降低称量与验真成本；吕底亚金银合金币和中国早期布币是两条独立观察线索。",
+      "caption": "并列的历史艺术场景：左为小亚细亚商人检验早期金银合金币，右为河南东周铸造作坊制作空首布；不暗示两地商人实际会面。",
+      "story": "一名远途商人收到大小不一的金属块，每次都要称重，还担心其中掺杂低价金属。在小亚细亚吕底亚，约前7世纪末出现带印记的天然金银合金 electrum 币；准确的发明年代仍有争议。几乎同期，在中国河南荥阳官庄，一处东周青铜铸造遗址出土用于标准化空首布的铸模。2021年发表于 Antiquity 的研究通过放射性碳测年，将铸币活动估计在公元前640—550年之间，是该研究所称目前已知最早且年代得到可靠测定的铸币场之一。币的形态与制造办法不同，却面对同一类交易成本问题。",
+      "decision": "把金属按标准尺寸、重量、成色或认可的面额制成钱币，并由共同承认的发行权威给予标识。人们不必每次都从头核验全部属性，但仍需辨别伪币、重量和信用。各地可能发展不同钱币制度。",
+      "impact": "标准化让市场价格更容易比较，小额零售、工资、税收和远距离采购更可组织。公元前221年秦统一后，方孔圆形的半两铜钱逐渐成为通行的小额货币形式，是国家标准化货币的另一条线索，并非货币出现的起点。",
+      "risk": "不能根据一个最早已知铸币遗址就断言全球货币发源于某一国家。金属的内在价值、发行权与市场接受程度也并非总一致；削减成色、重量或发行失衡会损害信任，铸币仍非万能。",
+      "sources": [
+        [
+          "大都会艺术博物馆：Sardis 与吕底亚早期钱币",
+          "https://www.metmuseum.org/zh/essays/sardis"
+        ],
+        [
+          "Antiquity（2021）：中国官庄铸币遗址的碳测年",
+          "https://doi.org/10.15184/aqy.2021.94"
+        ],
+        [
+          "IMF：货币的历史形态与交易功能",
+          "https://www.imf.org/en/publications/fandd/issues/series/back-to-basics/money"
+        ],
+        [
+          "Heritage Science（2021）：秦至元中国铜钱的研究",
+          "https://www.nature.com/articles/s40494-021-00530-3"
+        ]
+      ],
+      "path": "BUSINESS-CIVILIZATION.md#origin-money-coin",
+      "image": "history/civilization/origins-images/money-coin-scene.jpg",
+      "kind": "原创历史场景复原",
+      "imageSource": "credits.md#v42",
+      "archives": []
+    },
+    {
       "id": "rome",
       "year": "公元5—6世纪",
       "title": "罗马之后：普通人为什么可能买不到从前的好陶器？",
@@ -176,6 +242,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
         }
       ]
+    },
+    {
+      "id": "money-paper",
+      "year": "北宋初年；1023—1024年",
+      "title": "北宋交子：为什么商人不再背着沉重的铁钱出门？",
+      "place": "四川成都（益州）",
+      "summary": "商人寄存现钱并使用可兑付的交子，1023年设立益州交子务、1024年发行官交子，纸币成为商业制度创新。",
+      "caption": "原创北宋成都商铺场景：搬运成串铁钱的商人与柜台书吏交换纸质交子凭证。票面为艺术示意，不复制特定历史纸币。",
+      "story": "成都商人若带着大量铁钱远行，不仅沉重，还要花钱运输并承担丢失风险。北宋初年出现交子铺户，为商人保管现钱并提供凭证。相互信任的交易者开始接受这些凭证，随后形成标准化发行与兑换。1023年设置益州交子务，1024年官交子发行，是中国及世界官方纸币史上的重要节点。不同资料对政府纸币最早时间的概括存在差异（部分博物馆综述使用较晚年代）；本书采用中国国家博物馆与中国货币史研究所列的1023设务、1024发行，并区分私人交子、官方交子与全国或后世纸币制度。",
+      "decision": "把笨重钱币留在可信的兑换体系中，携带轻便凭证或纸币；同时必须有可信发行人、可识别票面、兑换或受偿规则以及约束供应的制度。唐代飞钱主要是汇兑凭证，不应直接等同于日常流通纸币。",
+      "impact": "纸币让携带与支付更方便，帮助大额交易和跨地域商业。它的价值不再由纸张本身决定，而依赖人们接受的支付和信用制度。",
+      "risk": "私营发行人可能无法足额兑付；官方纸币也可能因财政压力、供给失衡或信任丧失而贬值。交子并非现代银行存款或今日法币的完全等同物；方便不等于风险消失。",
+      "sources": [
+        [
+          "中国国家博物馆：北宋交子历史",
+          "https://en.chnmuseum.cn/Portals/0/web/exhibition/exhibitions/161120Chines-Epic/"
+        ],
+        [
+          "何平：传统中国纸币的发展路径（2024）",
+          "https://www.nopss.gov.cn/n1/2024/0122/c219544-40163919.html"
+        ],
+        [
+          "英国央行：货币形态的历史变化",
+          "https://www.bankofengland.co.uk/explainers/how-has-money-changed-over-time"
+        ]
+      ],
+      "path": "BUSINESS-CIVILIZATION.md#origin-money-paper",
+      "image": "history/civilization/origins-images/money-paper-scene.jpg",
+      "kind": "原创历史场景复原",
+      "imageSource": "credits.md#v42",
+      "archives": []
     },
     {
       "id": "christian",
@@ -340,6 +437,45 @@
           "licenseUrl": ""
         }
       ]
+    },
+    {
+      "id": "money-bank",
+      "year": "1661年瑞典；1694年英国",
+      "title": "银行券：把“信用”变成可以流通的支付工具",
+      "place": "瑞典斯德哥尔摩与英国伦敦",
+      "summary": "1661年Stockholms Banco发行欧洲早期银行券；过多发行引发信用危机。1694年英国央行创立，存款收据随后演进为银行券。",
+      "caption": "17世纪末伦敦金商银行的原创艺术场景：商人将钱币交给柜台，书吏登记账簿并递交付款承诺；非1694年真实交易。",
+      "story": "16—18世纪，白银也继续扮演重要角色：1565—1815年马尼拉大帆船贸易以美洲白银交换中国丝绸、瓷器等商品，连接太平洋两岸，体现实物货币、纸质信用和全球商业可以同时发展。重金属兑换与保管并不容易。1661年瑞典 Stockholms Banco 的创始人 Johan Palmstruch 推出信用券，在欧洲成为纸币史的重要转折；信用券还可以通过放贷发行，而不完全依赖事先存入的钱币。短期看，纸张轻便，交易十分顺畅；但银行发行过多、无法及时还给想兑回金属的客户，出现危机并失败。1668年瑞典央行前身成立。伦敦的金商也保管客户钱币、开具可以兑现的收据，1694年英格兰银行成立后开具类似凭证。该行博物馆藏有1697年一张承诺支付22英镑的早期票据。",
+      "decision": "用银行对持有人作出的可转让付款承诺，代替亲自搬运黄金。同时，银行可利用信用支持贸易与生产。必须面对期限错配：客户可能随时提款，但贷款通常不能马上收回。建立资本、流动性、审慎监管及可靠的支付规则，是后来金融制度的重要学习。",
+      "impact": "存款、信用与支付结合，使企业可以用贷款或汇票预先组织采购、生产、工资和销售；银行发展让商业所需的资金安排更高效。银行券与现代存款仍需区分发行人和债权关系。",
+      "risk": "瑞典早期银行失败是真实反例，说明受欢迎的支付创新也会崩溃。贷款并非无风险；现代银行仍可能因损失、挤兑或流动性不足而陷入困境。银行不是有多少储户现金就机械地贷出多少，也不是可以无限创造财富。 跨洋白银贸易还处在殖民权力体系之中，交易规模并不等于收益均等或所有参与者自愿。",
+      "sources": [
+        [
+          "瑞典央行：1661年欧洲首批银行券与银行失败",
+          "https://www.riksbank.se/en-gb/about-the-riksbank/history/historical-timeline/1600-1699/first-banknotes-in-europe/"
+        ],
+        [
+          "瑞典央行：1668年央行成立",
+          "https://www.riksbank.se/en-gb/about-the-riksbank/history/historical-timeline/1600-1699/sveriges-riksbank-is-founded"
+        ],
+        [
+          "英格兰银行博物馆：1697年早期票据",
+          "https://www.bankofengland.co.uk/museum/online-collections/blog/our-earliest-bank-of-england-note"
+        ],
+        [
+          "英格兰银行：现代经济的货币创造",
+          "https://www.bankofengland.co.uk/quarterly-bulletin/2014/q1/money-creation-in-the-modern-economy"
+        ],
+        [
+          "大都会艺术博物馆：1565—1815年马尼拉大帆船贸易",
+          "https://www.metmuseum.org/essays/the-manila-galleon-trade-1565-1815"
+        ]
+      ],
+      "path": "BUSINESS-CIVILIZATION.md#origin-money-bank",
+      "image": "history/civilization/origins-images/money-bank-scene.jpg",
+      "kind": "原创历史场景复原",
+      "imageSource": "credits.md#v42",
+      "archives": []
     },
     {
       "id": "bubble",
@@ -579,6 +715,80 @@
       "archives": []
     },
     {
+      "id": "money-fiat",
+      "year": "19世纪—1971年及以后",
+      "title": "黄金与法币：1971年之后，为什么一张美元仍能购物？",
+      "place": "英国、美国与国际货币体系",
+      "summary": "从金本位到1944年布雷顿森林体系，再到1971年美元停止向外国官方持有者兑换黄金，货币信用转向制度与政策。",
+      "caption": "20世纪70年代国际结算场景的原创概念画：银行职员、纸币、金条与汇率账簿并置；不是尼克松讲话或实际交易记录。",
+      "story": "金属兑换曾使银行券的价值与黄金建立制度性联系。英国在1931年退出金本位。二战尚未结束，1944年布雷顿森林会议设计新的国际货币安排：其他货币与美元建立固定但可调整的汇率关系，而美元对外国官方持有者按每盎司35美元兑换黄金。随着国际失衡和兑换压力增加，1971年美国暂停这项黄金兑换，随后固定汇率体系逐步瓦解。现代多数国家的纸币与银行存款以法定货币单位计量，不能要求发行者按固定比率兑换黄金，却仍能支付商品、缴税与结算债务。",
+      "decision": "金本位试图以黄金兑换约束货币信用，但危机时可能限制政策空间。法币制度允许货币供应及政策对经济变化作出反应，却要求公众信任发行、财政与货币治理、法律及价格稳定。货币的实际购买力取决于可获取的商品和服务，不是纸面数字。",
+      "impact": "现代央行承担维持货币及支付系统稳定的职责（具体法定目标因国家而异），商业银行以本国货币单位提供存款与信用。可调整的货币制度为企业定价、融资和结算提供不同机制，也需要监督和信誉。",
+      "risk": "法币并不保证永远购买到相同数量的商品。1923年德国恶性通胀期间一些地方每天发工资，商家频繁提价，货币失去正常的交易和储藏功能；战争债务、财政困境、货币供给扩大及供给约束共同造成危机。黄金约束下同样发生过通缩、银行危机和金融波动，不能把任何一种制度当成绝对优越。",
+      "sources": [
+        [
+          "英格兰银行：英国1931年结束金本位",
+          "https://www.bankofengland.co.uk/freedom-of-information/2016/25-february-2016"
+        ],
+        [
+          "美联储历史：1971年美元停止黄金兑换",
+          "https://www.federalreservehistory.org/essays/gold-convertibility-ends"
+        ],
+        [
+          "德国央行：1923年通胀历史教训",
+          "https://www.bundesbank.de/en/tasks/topics/inflation-lessons-learnt-from-history-666006"
+        ],
+        [
+          "英格兰银行：什么是货币",
+          "https://www.bankofengland.co.uk/explainers/what-is-money"
+        ]
+      ],
+      "path": "BUSINESS-CIVILIZATION.md#origin-money-fiat",
+      "image": "history/civilization/origins-images/money-fiat-scene.jpg",
+      "kind": "原创历史场景复原",
+      "imageSource": "credits.md#v42",
+      "archives": []
+    },
+    {
+      "id": "money-digital",
+      "year": "20世纪后半叶—21世纪",
+      "title": "电子支付、数字货币：手机里那笔钱到底在哪里？",
+      "place": "全球银行与支付系统",
+      "summary": "银行存款多以电子记录存在；银行卡、手机支付移动资金，而CBDC、加密资产与稳定币的发行人及风险不同。",
+      "caption": "现代商场早餐摊的原创场景：顾客用手机、银行卡或现金支付，商家通过支付终端接受款项；界面为抽象示意。",
+      "story": "今天你买10元早餐，可以交10元现金，也可以用银行卡或手机付款。若使用银行存款，系统通常先验证付款，再通过相关清算与结算安排减少你的余额、增加商户余额或形成待结算权利。钱不是从手机里物理飞出去；手机与银行卡往往是支付指令的工具，底层资金可能是银行存款或其他受监管支付账户余额。现代商业银行贷款还会同时形成相应银行存款，而不只是把别人的现钞借给你。",
+      "decision": "通过联网账户、可信身份、支付指令、清算与结算降低交易摩擦；同时确保授权、防欺诈、隐私、安全、系统韧性及现金可及性。2025年世界银行 Global Findex 调查报告显示，2024年全球约79%的成年人有银行或类似机构账户或移动货币账户，2011年约51%，2021年约74%；这是账户拥有率而非数字支付使用率。",
+      "impact": "电子支付让跨地交易、小额收款、电商和平台商业更便捷。2009年比特币出现，探索分布式记录与转移资产；稳定币试图盯住参考资产，而央行数字货币（CBDC）是央行负债的数字形式。这几者不是同一概念，也不代表现金或普通存款必然消失。",
+      "risk": "电子化并不保证人人能使用金融服务，还存在网络故障、账户冻结、诈骗和隐私成本。比特币等加密资产的价格波动使它们不一定具有稳定计价和购买力功能；稳定币存在储备、赎回、脱锚及监管风险。BIS 2024年调查中93家受访央行的85家（91%）在探索零售或批发CBDC，探索不等于发行、普及或所有国家认可同一种方案。",
+      "sources": [
+        [
+          "英格兰银行：商业银行如何创造存款",
+          "https://www.bankofengland.co.uk/quarterly-bulletin/2014/q1/money-creation-in-the-modern-economy"
+        ],
+        [
+          "世界银行 Global Findex 2025：账户拥有率",
+          "https://blogs.worldbank.org/en/allaboutfinance/digital-technology-is-unlocking-financial-inclusion"
+        ],
+        [
+          "BIS：2024年央行数字货币调查（2025发布）",
+          "https://www.bis.org/publications/paper-159-advancing-tandem-results-2024-bis-survey-central-bank-digital-currencies-and-crypto"
+        ],
+        [
+          "BIS：稳定币的机制与局限",
+          "https://www.bis.org/publications/aer-2025/next-generation-monetary-financial-system"
+        ],
+        [
+          "IMF：比特币等加密资产的基础概念",
+          "https://www.imf.org/en/publications/fandd/issues/2018/06/what-are-cryptocurrencies-like-bitcoin-basics"
+        ]
+      ],
+      "path": "BUSINESS-CIVILIZATION.md#origin-money-digital",
+      "image": "history/civilization/origins-images/money-digital-scene.jpg",
+      "kind": "原创历史场景复原",
+      "imageSource": "credits.md#v42",
+      "archives": []
+    },
+    {
       "id": "modern",
       "year": "21世纪至今",
       "title": "从服务器到人工智能：资本、技术与人类问题再次相遇",
@@ -611,5 +821,8 @@
     }
   ],
   "resilienceMap": "history/civilization/origins-images/civilization-resilience.jpg",
-  "tradeChart": "history/civilization/origins-images/war-trade-evidence.jpg"
+  "tradeChart": "history/civilization/origins-images/war-trade-evidence.jpg",
+  "moneyMap": "history/civilization/origins-images/money-evolution.jpg",
+  "moneyMechanism": "history/civilization/origins-images/money-mechanism.jpg",
+  "moneyInclusion": "history/civilization/origins-images/money-inclusion.jpg"
 }

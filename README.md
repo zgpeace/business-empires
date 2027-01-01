@@ -2,29 +2,43 @@
 
 **写作初心：让每个人发挥所长，让更多人的生活变得更好。** 在学习企业之前，先追问：商业如何成为跨越文明的合作方式？财富的道德地位如何变化？人类怎样一起承担创新风险？
 
-## 序章｜四千年商业文明：从泥板账本到战争、重建与风险投资
+## 序章｜五千年商业文明：从泥板、货币到战争、重建与风险投资
 
-商业不是工业革命才诞生的，也不是宗教改革之后才发展起来的。反复出现的难题是**信任、正当收益、资本与风险**。以下17个转折连起制度、伦理、技术与和平；同时讲清商业文明如何倒退和重建。
+商业不是工业革命才诞生的，也不是宗教改革之后才发展起来的。反复出现的难题是**信任、正当收益、资本与风险**。以下23个转折连起制度、货币、伦理、技术与和平；同时讲清商业文明如何倒退和重建。
 
 ![商业文明的三条历史脉络（新版场景图解）](history/civilization/visuals-v38/origins.jpg)
 
 [原始详图](history/civilization/origins-map.svg)
 
-[完整序章：17个历史故事、真实史料、原创插画与参考来源](BUSINESS-CIVILIZATION.md)
+[完整序章：23个历史故事、真实史料、原创插画与参考来源](BUSINESS-CIVILIZATION.md)
 
 ![繁荣、断裂、重建：新增历史主线](history/civilization/origins-images/civilization-resilience.jpg)
 
+### 货币演化｜五千年如何让交易更容易？
+
+![从泥板到数字支付的六个代表性转折](history/civilization/origins-images/money-evolution.jpg)
+
+货币并非财富本身。它使不同技能的人可以为彼此提供服务，不必恰巧在同一时间互相需要对方的东西。古代记账、铸币、宋代交子、银行信用、法币和数字支付解决的核心问题分别是**计量、交易、携带、融资、信任和结算**；不同制度长期并存，也可能发生危机。
+
+![看懂银行存款和电子支付：10元早餐、100元贷款的机制（简化示例）](history/civilization/origins-images/money-mechanism.jpg)
+
+[阅读货币演化主线、机制和史料](BUSINESS-CIVILIZATION.md#money-evolution) · [六个故事和图片来源](credits.md#v42)
+
 | 历史场景 | 为什么重要 |
 | --- | --- |
+| ![乌鲁克时代的泥板书吏与粮仓：农民交付大麦，管理者用容器计量并记账。原创历史复原，泥板符号不作为古文字证据。](history/civilization/origins-images/money-account-scene.jpg) | **约公元前3100—2900年 · [铸币出现之前：一筐大麦怎样变成可以计算的财富？](BUSINESS-CIVILIZATION.md#origin-money-account)** · 谷物记录和称量的贵金属表明，人类很早就需要共同计量、记债与支付；铸币之前已经有复杂商业。 *（原创历史场景复原）* |
 | ![古亚述商人、书吏在贸易站清点货物、书写泥板，驴队准备启程。](history/civilization/origins-images/mesopotamia-scene.jpg) | **约公元前2000—1800年 · [商队出发前，先在泥板上记账](BUSINESS-CIVILIZATION.md#origin-mesopotamia)** · 陌生人隔着千里做生意，靠的不只是信任，还有账本、借贷、契约和可追索的承诺。 *（原创历史场景复原）* |
 | ![哈特谢普苏特时代的埃及贸易物资与船运示意：书吏清点香料、木材和没药树，背景为底比斯一带。艺术复原，并非真实归港地点或具体仪式。](history/civilization/origins-images/egypt-scene.jpg) | **约公元前15世纪 · [古埃及：为什么女法老要把没药树运回家？](BUSINESS-CIVILIZATION.md#origin-egypt)** · 尼罗河农业、谷物仓储、船只与书吏把资源连成网络；哈特谢普苏特组织远行，取得埃及难以自产的货物。 *（原创历史场景复原）* |
 | ![受破坏的东地中海古代港口与停滞的商贸场景：闲置货船、空陶罐、寻找账目的人。乌加里特式概念复原，非遗址实景或具体袭击记录。](history/civilization/origins-images/bronze-scene.jpg) | **约公元前1200年 · [青铜时代的停摆：港口消失，青铜从哪里来？](BUSINESS-CIVILIZATION.md#origin-bronze)** · 青铜依赖铜与锡，港口、商路、政治秩序中断会让互相依赖的生产网络一起失灵；不是一场入侵能解释全部崩溃。 *（原创历史场景复原）* |
+| ![并列的历史艺术场景：左为小亚细亚商人检验早期金银合金币，右为河南东周铸造作坊制作空首布；不暗示两地商人实际会面。](history/civilization/origins-images/money-coin-scene.jpg) | **约公元前7—6世纪 · [铸币：为什么不必在每次交易时验金属？](BUSINESS-CIVILIZATION.md#origin-money-coin)** · 金属货币的标准化降低称量与验真成本；吕底亚金银合金币和中国早期布币是两条独立观察线索。 *（原创历史场景复原）* |
 | ![晚期古代西部地中海的原创生活场景：昔日巨大基础设施旁仍有小规模市场、陶器与修补的船只。非某次罗马城事件的写实记录。](history/civilization/origins-images/rome-scene.jpg) | **公元5—6世纪 · [罗马之后：普通人为什么可能买不到从前的好陶器？](BUSINESS-CIVILIZATION.md#origin-rome)** · 战争与政治碎片化使部分西欧地区的货币、远途商品和专业生产萎缩；东罗马与其他地区延续，历史并非全面倒退。 *（原创历史场景复原）* |
 | ![宋元泉州港的示意复原：海船、瓷器、商人、搬运工，来自不同地方的人在清点货物。](history/civilization/origins-images/quanzhou-scene.jpg) | **古代至中世纪；泉州10—14世纪 · [海洋账本：从丝路到宋元泉州](BUSINESS-CIVILIZATION.md#origin-quanzhou)** · 道路、港口、不同信仰的商人和分担风险的契约，将地方市场连成跨文明网络。 *（原创历史场景复原）* |
+| ![原创北宋成都商铺场景：搬运成串铁钱的商人与柜台书吏交换纸质交子凭证。票面为艺术示意，不复制特定历史纸币。](history/civilization/origins-images/money-paper-scene.jpg) | **北宋初年；1023—1024年 · [北宋交子：为什么商人不再背着沉重的铁钱出门？](BUSINESS-CIVILIZATION.md#origin-money-paper)** · 商人寄存现钱并使用可兑付的交子，1023年设立益州交子务、1024年发行官交子，纸币成为商业制度创新。 *（原创历史场景复原）* |
 | ![中世纪学者与商人讨论账本和交易的示意复原；不代表某场有记录的真实会面。](history/civilization/origins-images/christian-scene.jpg) | **约13世纪（更早已有基督教传统） · [赚钱是罪吗？中世纪的伦理难题](BUSINESS-CIVILIZATION.md#origin-christian)** · 基督教传统警惕贪婪、强调慈善；但并不一概反对劳动、财产与合理利润。 *（原创历史场景复原）* |
 | ![方济各会修士卢卡·帕乔利与威尼斯商人查看双栏账簿的原创示意；城市远景并非1494年建筑复原。](history/civilization/origins-images/accounting-scene.jpg) | **1494年（更早已有实践） · [修士帕乔利，把商人的账写成教科书](BUSINESS-CIVILIZATION.md#origin-accounting)** · 复式记账让经营状况更可计算；天主教社会本身就是商业制度创新的参与者。 *（原创历史场景复原）* |
 | ![马丁·路德与印刷工、读者在16世纪印刷作坊的原创示意，突出思想传播而非虚构钉门瞬间。](history/civilization/origins-images/reformation-scene.jpg) | **1517年以后 · [宗教改革：日常工作也是一种召唤](BUSINESS-CIVILIZATION.md#origin-reformation)** · 某些新教传统重新理解日常职业、纪律与节制；经济影响存在多种解释，不是发财即蒙神祝福。 *（原创历史场景复原）* |
 | ![阿姆斯特丹以商船、货物、认购记录与投资者表现1602年联合出资的原创历史场景；非具体签约照片。](history/civilization/origins-images/voc-scene.jpg) | **1602年起 · [一艘远洋船太贵，那就大家一起出钱](BUSINESS-CIVILIZATION.md#origin-voc)** · 荷兰东印度公司将长期汇集资本与可交易股权结合；股东可以退出而公司仍能经营。 *（原创历史场景复原）* |
+| ![17世纪末伦敦金商银行的原创艺术场景：商人将钱币交给柜台，书吏登记账簿并递交付款承诺；非1694年真实交易。](history/civilization/origins-images/money-bank-scene.jpg) | **1661年瑞典；1694年英国 · [银行券：把“信用”变成可以流通的支付工具](BUSINESS-CIVILIZATION.md#origin-money-bank)** · 1661年Stockholms Banco发行欧洲早期银行券；过多发行引发信用危机。1694年英国央行创立，存款收据随后演进为银行券。 *（原创历史场景复原）* |
 | ![1721年威廉·荷加斯《南海计划》讽刺版画，回应1720年南海泡沫；含寓意性夸张，不是交易现场照片。](history/civilization/origins-images/bubble-archive.jpg) | **1720年 · [南海泡沫：如果财富只靠下一位买家](BUSINESS-CIVILIZATION.md#origin-bubble)** · 股票市场可以筹资，也可能因乐观预期、信息不透明和投机形成泡沫。 *（历史档案）* |
 | ![印刷商本杰明·富兰克林向学徒展示年鉴，窗外是18世纪费城；原创编辑复原，并非一次已记录对话。](history/civilization/origins-images/franklin-scene.jpg) | **1733—1758年 · [富兰克林：勤勉、节俭与财富的正当性](BUSINESS-CIVILIZATION.md#origin-franklin)** · 实用商业伦理走进大众阅读：珍惜时间、保持信用、勤奋、节制、积累；赚钱并非道德勋章。 *（原创历史场景复原）* |
 | ![月光社与伯明翰科学工业网络的原创复原，瓦特与博尔顿的故事；不主张两人在这场虚构画面首次会面。](history/civilization/deep/scene-images/60-boulton-watt-scene.jpg) | **1775年以后；1830年铁路 · [发明变成产业：科学家、制造商与工厂](BUSINESS-CIVILIZATION.md#origin-industry)** · 斯密用分工解释生产率增长；瓦特与博尔顿把科学、资本和制造变成可靠产品，规模化降低成本。 *（原创历史场景复原）* |
@@ -32,6 +46,8 @@
 | ![一战期间欧洲工业港的原创概念场景：商人查看账本、妇女参与生产，库存减少，远洋运输受阻。并非档案摄影或特定城市事件。](history/civilization/origins-images/ww1-scene.jpg) | **1914—1918年；延伸至1930年代 · [第一次世界大战：一张全球商业网如何被撕裂？](BUSINESS-CIVILIZATION.md#origin-ww1)** · 航运、跨境支付和资本流动受阻，战后复苏又遇到大萧条及保护主义：全球贸易占GDP的比重从1914年约22%降至1929年约16%。 *（原创历史场景复原）* |
 | ![1945—1948年欧洲战后民间重建的原创复原：工人修缮街道与生产设施，救援物资到达；非某一城市档案，不描绘战斗。](history/civilization/origins-images/ww2-scene.jpg) | **1939—1945年；1944—1948年重建制度 · [第二次世界大战：为什么和平之后还要重建商业规则？](BUSINESS-CIVILIZATION.md#origin-ww2)** · 战争毁坏生产和生活，1944年44国筹划国际货币合作，随后世界银行、GATT与重建援助帮助恢复支付、信用及贸易。 *（原创历史场景复原）* |
 | ![乔治·多里奥与工程师讨论早期电子计算设备、研发计划的原创历史场景；不声称重现某次真实会议。](history/civilization/origins-images/venture-scene.jpg) | **1946年；1957年DEC · [风险投资：给尚未证明自己的人一次机会](BUSINESS-CIVILIZATION.md#origin-venture)** · 风险资本以可能失去投资的方式支持高不确定性创新，除了钱还提供长期组织帮助。 *（原创历史场景复原）* |
+| ![20世纪70年代国际结算场景的原创概念画：银行职员、纸币、金条与汇率账簿并置；不是尼克松讲话或实际交易记录。](history/civilization/origins-images/money-fiat-scene.jpg) | **19世纪—1971年及以后 · [黄金与法币：1971年之后，为什么一张美元仍能购物？](BUSINESS-CIVILIZATION.md#origin-money-fiat)** · 从金本位到1944年布雷顿森林体系，再到1971年美元停止向外国官方持有者兑换黄金，货币信用转向制度与政策。 *（原创历史场景复原）* |
+| ![现代商场早餐摊的原创场景：顾客用手机、银行卡或现金支付，商家通过支付终端接受款项；界面为抽象示意。](history/civilization/origins-images/money-digital-scene.jpg) | **20世纪后半叶—21世纪 · [电子支付、数字货币：手机里那笔钱到底在哪里？](BUSINESS-CIVILIZATION.md#origin-money-digital)** · 银行存款多以电子记录存在；银行卡、手机支付移动资金，而CBDC、加密资产与稳定币的发行人及风险不同。 *（原创历史场景复原）* |
 | ![2022年旧金山及公众使用场景的合成复原：研究人员、数据中心与在家询问知识的学生；通用聊天界面，不是产品截图。](history/civilization/deep/scene-images/52-openai-scene.jpg) | **21世纪至今 · [从服务器到人工智能：资本、技术与人类问题再次相遇](BUSINESS-CIVILIZATION.md#origin-modern)** · 计算、网络、芯片、科学研究、风险资本和公共制度组装成新的生产能力。 *（原创编辑插画）* |
 
 
@@ -39,7 +55,9 @@
 
 ![两次世界大战之间：贸易联系受到冲击，注意两种独立的统计口径](history/civilization/origins-images/war-trade-evidence.jpg)
 
-[继续阅读序章](BUSINESS-CIVILIZATION.md) · [新插画图源](credits.md#v41) · [原有插画及历史档案图源](credits.md#v37)
+![账户拥有率指标：2011年51%、2021年74%、2024年79%](history/civilization/origins-images/money-inclusion.jpg)
+
+[继续阅读序章](BUSINESS-CIVILIZATION.md) · [货币插画图源](credits.md#v42) · [战争与重建插画图源](credits.md#v41) · [原有插画及历史档案图源](credits.md#v37)
 
 ## 写在最前面｜商业是最好的善良吗？
 

@@ -498,3 +498,13 @@ CPU与内存反复交换数据；图中三步是一个简化的程序执行循�
 ![贸易数据：各自口径](history/civilization/origins-images/war-trade-evidence.jpg)
 
 这组额外序章图解独立于原45张 V3.8–V3.9 视觉图谱。见[完整历史故事](BUSINESS-CIVILIZATION.md)及[图源](credits.md#v41)。
+
+## V4.2 · 货币五千年
+
+![货币从记账到数字支付](history/civilization/origins-images/money-evolution.jpg)
+
+![一笔早餐支付和贷款时的货币机制](history/civilization/origins-images/money-mechanism.jpg)
+
+![全球成年人账户拥有率](history/civilization/origins-images/money-inclusion.jpg)
+
+这组额外序章图解独立于原45张 V3.8–V3.9 视觉图谱。见[六个货币故事](BUSINESS-CIVILIZATION.md#money-evolution)及[图源、证据与口径](credits.md#v42)。

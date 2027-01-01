@@ -1,5 +1,24 @@
 # 图片来源与许可
 
+<a id="v42"></a>
+
+## V4.2 · 货币五千年｜原创历史场景与机制图
+
+以下六张图是为本书生成的AI辅助原创编辑插画，并非历史照片、确切出土实物或真实交易。图中的古文字、票据、钱币、建筑和手机界面只是历史环境示意，不作为考古鉴定、真实货币版式或产品准确性证据。史实以序章链接的官方博物馆、中央银行、国际组织等来源核验。未复制权利不明确的档案图片；原始实物可点击证据中的馆藏页查看。
+
+- [铸币出现之前：一筐大麦怎样变成可以计算的财富？](history/civilization/origins-images/money-account-scene.jpg)：乌鲁克时代的泥板书吏与粮仓：农民交付大麦，管理者用容器计量并记账。原创历史复原，泥板符号不作为古文字证据。
+- [铸币：为什么不必在每次交易时验金属？](history/civilization/origins-images/money-coin-scene.jpg)：并列的历史艺术场景：左为小亚细亚商人检验早期金银合金币，右为河南东周铸造作坊制作空首布；不暗示两地商人实际会面。
+- [北宋交子：为什么商人不再背着沉重的铁钱出门？](history/civilization/origins-images/money-paper-scene.jpg)：原创北宋成都商铺场景：搬运成串铁钱的商人与柜台书吏交换纸质交子凭证。票面为艺术示意，不复制特定历史纸币。
+- [银行券：把“信用”变成可以流通的支付工具](history/civilization/origins-images/money-bank-scene.jpg)：17世纪末伦敦金商银行的原创艺术场景：商人将钱币交给柜台，书吏登记账簿并递交付款承诺；非1694年真实交易。
+- [黄金与法币：1971年之后，为什么一张美元仍能购物？](history/civilization/origins-images/money-fiat-scene.jpg)：20世纪70年代国际结算场景的原创概念画：银行职员、纸币、金条与汇率账簿并置；不是尼克松讲话或实际交易记录。
+- [电子支付、数字货币：手机里那笔钱到底在哪里？](history/civilization/origins-images/money-digital-scene.jpg)：现代商场早餐摊的原创场景：顾客用手机、银行卡或现金支付，商家通过支付终端接受款项；界面为抽象示意。
+
+- [货币演化图](history/civilization/origins-images/money-evolution.jpg)：六幅原创场景与年代标注，参考各故事所列证据；非全球单线历史。
+- [货币机制图](history/civilization/origins-images/money-mechanism.jpg)：自拟10元早餐与100元贷款教学示例，参考[英格兰银行的货币创造说明](https://www.bankofengland.co.uk/quarterly-bulletin/2014/q1/money-creation-in-the-modern-economy)。忽略手续费、结算延迟和跨行清算，贷款的对应债务不能遗漏。
+- [全球成年人账户拥有率](history/civilization/origins-images/money-inclusion.jpg)：依据[世界银行 Global Findex 2025](https://blogs.worldbank.org/en/allaboutfinance/digital-technology-is-unlocking-financial-inclusion)，2011年51%、2021年74%、2024年79%；并非数字支付使用率。
+
+[回到货币演化主线](BUSINESS-CIVILIZATION.md#money-evolution)。
+
 <a id="v41"></a>
 
 ## V4.1 · 商业文明的成长、断裂与重建

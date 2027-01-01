@@ -120,6 +120,8 @@ def build_data():
     galleries.append(dict(title="四千年商业文明：三条演进路线",src=origins["map"],path="BUSINESS-CIVILIZATION.html",kind="商业文明序章",slug=""))
     galleries.append(dict(title="商业文明的成长、断裂与重建",src=origins["resilienceMap"],path="BUSINESS-CIVILIZATION.html",kind="商业文明序章",slug=""))
     galleries.append(dict(title="战争与战间期贸易证据",src=origins["tradeChart"],path="BUSINESS-CIVILIZATION.html#origin-ww1",kind="商业文明序章",slug=""))
+    for field, title, anchor in (("moneyMap","货币五千年","#money-evolution"),("moneyMechanism","货币与支付的机制","#money-evolution"),("moneyInclusion","全球成年人账户拥有率","#origin-money-digital")):
+        galleries.append(dict(title=title,src=origins[field],path="BUSINESS-CIVILIZATION.html"+anchor,kind="商业文明序章",slug=""))
     for r in origins["stages"]:
         path=r["path"].replace(".md",".html")
         if "/deep/scene-images/" not in r["image"]:

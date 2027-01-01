@@ -504,12 +504,12 @@ for r in all_classics:
         assert pic.is_file() and r.get("contextCaption") and f"](scene-images/{pic.name})" in chapter
 print("PASS: archival and context image filenames match their story sections")
 
-# V3.7: 17 independent historical stories, explicit provenance and opening placement.
+# V3.7: 23 independent historical stories, explicit provenance and opening placement.
 origins=json.loads((root/"history/civilization/origins.json").read_text())
 chapter=(root/"BUSINESS-CIVILIZATION.md").read_text()
 assert home.index("## 序章｜") < home.index("## 写在最前面")
-assert len(origins["stages"])==len({r["id"] for r in origins["stages"]})==17
-assert len({r["image"] for r in origins["stages"]})==17
+assert len(origins["stages"])==len({r["id"] for r in origins["stages"]})==23
+assert len({r["image"] for r in origins["stages"]})==23
 assert (root/origins["map"]).is_file()
 node=ElementTree.parse(root/origins["map"]).getroot()
 assert node.get("viewBox") and node.find("s:title",ns) is not None and node.find("s:desc",ns) is not None
@@ -523,11 +523,13 @@ for r in origins["stages"]:
         assert (root/a["image"]).is_file() and a["license"] and a["credit"] and a["source"].startswith("https://")
         assert f"]({a['image']})" in chapter and a["source"] in (root/"credits.md").read_text()
 assert {"egypt","bronze","rome","ww1","ww2"} <= {r["id"] for r in origins["stages"]}
-for field in ("resilienceMap","tradeChart"):
+for field in ("resilienceMap","tradeChart","moneyMap","moneyMechanism","moneyInclusion"):
     assert (root/origins[field]).is_file() and f"]({origins[field]})" in chapter and f"]({origins[field]})" in home
 assert "1932年37" in chapter and "非实际贸易量" in chapter and "44国" in chapter
 assert "野蛮人" in chapter and "东罗马" in chapter
-print("PASS: 17 historical origin stories with scenes, archival provenance, source links and opposing evidence")
+assert {"money-account","money-coin","money-paper","money-bank","money-fiat","money-digital"} <= {r["id"] for r in origins["stages"]}
+assert '<a id="money-evolution"></a>' in chapter and "1023" in chapter and "1971" in chapter and "账户拥有率" in chapter
+print("PASS: 23 historical origin stories with scenes, archival provenance, source links and opposing evidence")
 
 
 visuals=json.loads((root/"history/civilization/visual-upgrades.json").read_text())
