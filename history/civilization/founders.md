@@ -1,6 +1,8 @@
 # 50家公司的创始人与关键人物
 
-![从经历到产业影响](founders-paths-v2.svg)
+![跨领域的能力，为什么比一个天才更重要？（新版场景图解）](visuals-v39/founder-partnerships.jpg)
+
+[原始详图](founders-paths-v2.svg)
 
 [新版50家首页](../../README.md) · [全部50份人物简历与故事](founders-v2.md)
 

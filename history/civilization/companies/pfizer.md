@@ -2,7 +2,9 @@
 
 [新版50家首页](../../../README.md) · [完整产品故事](pfizer-products.md) · [创始人档案](../founders-v2.md#bio-pfizer) · [经营对照](../current-business.md#current-pfizer)
 
-![企业改变生活的机制](pfizer.svg)
+![辉瑞：一瓶难以获得的实验样品，怎样成为可供应的药？（新版场景图解）](../visuals-v39/pfizer-mechanism.jpg)
+
+[原始详图](pfizer.svg)
 
 ## 一、背景：以前为什么做不到？
 

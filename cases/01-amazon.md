@@ -4,7 +4,9 @@
 
 ## 图解开场
 
-![为什么让别人也卖货？——你的订单可能归别人，但顾客可能更常回来。](../visuals/01-amazon.svg)
+![亚马逊：为什么让别人的商品，也出现在自己的网站？（新版场景图解）](../history/civilization/visuals-v39/amazon-marketplace.jpg)
+
+[原始详图](../visuals/01-amazon.svg)
 
 - **读图重点：** 你的订单可能归别人，但顾客可能更常回来。
 - **带着问题读故事：** 新增订单能否覆盖被替代的自营利润？
@@ -138,7 +140,9 @@ flowchart TD
 
 贾西在 [2023 年股东信](https://www.aboutamazon.com/news/company-news/amazon-ceo-andy-jassy-2023-letter-to-shareholders)中回顾了团队早年的讨论。零售网站内部许多团队都要解决存储、计算等相似问题。每支团队动手做自己的功能之前，先得花时间准备底层设施。要让不同业务都能拿来用，负责基础设施的人就要克制替客户做决定的冲动，把服务拆成用途足够广、接口足够清楚的基本部件。
 
-![一张照片，读懂AWS S3、EC2和Lambda的职责](../visuals/aws-three.svg)
+![AWS：没有一间自己的机房，也能创建网络产品（新版场景图解）](../history/civilization/visuals-v39/aws-mechanism.jpg)
+
+[原始详图](../visuals/aws-three.svg) · [播放 GIF](../history/civilization/visuals-v39/aws-mechanism.gif)
 
 *实际架构取决于工作负载与权限；图中是说明“存在哪里”与“在哪里运行”的示意。分别阅读 [S3](../products/01-amazon.md#p05)、[EC2](../products/01-amazon.md#p06)、[Lambda](../products/01-amazon.md#p08)。*
 

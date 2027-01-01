@@ -4,7 +4,9 @@
 
 ## 图解开场
 
-![蒸汽机为什么不只是一项发明？](../visuals/60-boulton-watt.svg)
+![瓦特：为什么一台更省煤的机器，能改变工厂？（新版场景图解）](../history/civilization/visuals-v39/watt-mechanism.jpg)
+
+[原始详图](../visuals/60-boulton-watt.svg)
 
 - **读图重点：** 改进蒸汽机、现场安装、专利商业化与专门制造相结合；为机器化工厂提供更灵活的动力。
 - **带着问题读故事：** 蒸汽机为什么不只是一项发明？

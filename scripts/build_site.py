@@ -172,8 +172,10 @@ def build_data():
         ("industry","comparisons/data.csv"),("models","frameworks/data.csv"),
         ("pay","compensation/data.csv"),("career","compensation/career-metrics.csv"))}
     visual_edition=json.loads(read("history/civilization/visual-upgrades.json"))
-    visual_upgrades={old:{k:r[k] for k in ("id","poster","animation","title","subtitle","note")} for r in visual_edition["diagrams"] for old in r["legacy"]}
-    return dict(visualUpgrades=visual_upgrades,visualEdition=dict(cover=visual_edition["cover"],index="VISUAL-ATLAS.html",count=len(visual_edition["diagrams"]),animations=sum(bool(r["animation"]) for r in visual_edition["diagrams"])),civilization=civilization,companies=sorted(companies.values(),key=lambda x:int(x["slug"].split("-",1)[0])),products=products,
+    visual_edition_v39=json.loads(read("history/civilization/visual-upgrades-v39.json"))
+    visual_rows=visual_edition["diagrams"]+visual_edition_v39["diagrams"]
+    visual_upgrades={old:{**{k:r[k] for k in ("id","poster","animation","title","subtitle","note")},"credit":"credits.html#"+("v39" if r in visual_edition_v39["diagrams"] else "v38")} for r in visual_rows for old in r["legacy"]}
+    return dict(visualUpgrades=visual_upgrades,visualEdition=dict(cover=visual_edition["cover"],index="VISUAL-ATLAS.html",count=len(visual_rows),animations=sum(bool(r["animation"]) for r in visual_rows)),civilization=civilization,companies=sorted(companies.values(),key=lambda x:int(x["slug"].split("-",1)[0])),products=products,
                 topics=topics, galleries=galleries, datasets=datasets,
                 categories=list(CATEGORIES.values()), stats=dict(companies=len(companies),
                     products=len(products),figures=len(galleries),topics=len(topics),
@@ -256,7 +258,7 @@ def article(p,out,mdset,assetset):
     quick=""
     if re.fullmatch(r"\d{2,}-[\w-]+",slug) and p.parent.name in {"cases","products","culture","compensation"}:
         quick='<div class="quicklinks">'+''.join(f'<a{" aria-current=\"page\"" if p.parent.name==folder else ""} href="{base}{folder}/{slug}.html">{label}</a>' for folder,label in (("cases","企业故事"),("products","产品成长史"),("culture","员工文化"),("compensation","薪酬与晋升")))+f'<a href="{base}index.html#timeline/{slug}">时间轴</a></div>'
-    page=f'''<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{html.escape(title)} · 图解商业帝国</title><link rel="stylesheet" href="{base}assets/styles.css?v=civilization-visual-v38-20270101"><script src="{base}assets/theme.js?v=civilization-deep-20261231"></script><script defer src="{base}assets/article.js?v=civilization-deep-20261231"></script></head><body>{nav(base)}<main class="article-shell"><div class="article-toolbar"><a href="{base}index.html#companies">← 返回企业图鉴</a><button id="mark-read" data-path="{html.escape(rel)}">标为已读</button><a href="{REPO}{rel}">原始 Markdown ↗</a></div>{quick}<div class="article-layout"><article class="prose">{body}</article>{toc_html}</div></main><footer class="footer">图解商业帝国 · 案例与公开证据 · <a href="{base}index.html">探索全书</a></footer><dialog id="image-dialog"><button aria-label="关闭放大图">关闭</button><img alt=""></dialog></body></html>'''
+    page=f'''<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{html.escape(title)} · 图解商业帝国</title><link rel="stylesheet" href="{base}assets/styles.css?v=civilization-visual-v39-20270101"><script src="{base}assets/theme.js?v=civilization-deep-20261231"></script><script defer src="{base}assets/article.js?v=civilization-deep-20261231"></script></head><body>{nav(base)}<main class="article-shell"><div class="article-toolbar"><a href="{base}index.html#companies">← 返回企业图鉴</a><button id="mark-read" data-path="{html.escape(rel)}">标为已读</button><a href="{REPO}{rel}">原始 Markdown ↗</a></div>{quick}<div class="article-layout"><article class="prose">{body}</article>{toc_html}</div></main><footer class="footer">图解商业帝国 · 案例与公开证据 · <a href="{base}index.html">探索全书</a></footer><dialog id="image-dialog"><button aria-label="关闭放大图">关闭</button><img alt=""></dialog></body></html>'''
     dest=out/Path(rel).with_suffix(".html")
     dest.parent.mkdir(parents=True,exist_ok=True);dest.write_text(page,encoding="utf-8")
     return rel

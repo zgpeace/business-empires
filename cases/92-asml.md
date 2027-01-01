@@ -6,7 +6,9 @@
 
 [半导体产业链分工图：设计、IP、制造与设备](../visuals/semiconductor-value-chain.svg)
 
-![一台机器为何需要整个产业链共同研发？](../visuals/92-asml.svg)
+![ASML：如何把更细的电路图案印到晶圆上？（新版场景图解）](../history/civilization/visuals-v39/asml-mechanism.jpg)
+
+[原始详图](../visuals/92-asml.svg)
 
 - **读图重点：** 把曝光、精密定位、光源、光学和软件组织成可重复量产的系统；并非单一镜头或专利决定壁垒。
 - **带着问题读故事：** 一台机器为何需要整个产业链共同研发？

@@ -36,13 +36,19 @@
 
 **写作初心：让每个人发挥所长，让更多人的生活变得更好。** 我相信商业可以成为一种非常有力量、可以持续的善良。你用工资买早餐，面包师用收入支持家庭；科学家、工程师、工人和企业把新技术变成陌生人也能使用的产品。这就是分工与交换的意义。
 
-![自愿交易创造价值，也必须扣除社会代价](history/civilization/deep/story-illustrations/value-cooperation.svg)
+![一块面包，怎样让陌生人互相帮助？（新版场景图解）](history/civilization/visuals-v39/cooperation.jpg)
+
+[原始详图](history/civilization/deep/story-illustrations/value-cooperation.svg) · [播放 GIF](history/civilization/visuals-v39/cooperation.gif)
 
 但赚钱不必然等于善良，增长也不等同于福祉。公平、自愿、真实的交易与创新更可能创造共同价值；垄断、污染、危险劳动和泡沫可能让社会付出更大代价。公共科学、法治与基础设施也是商业的必要条件。
 
-日本1980—1990年实际人均GDP平均每年增长4.1%，出生时预期寿命从76.1岁升至78.9岁。流传的“92%的日本女性拥有LV”无法得到全国性证据支持：JETRO转述的是2002年东京年轻女性特定调查的94% LV商品、92% Gucci商品。不能把它当作1980年代全国统计。经济繁荣、生活质量和分配需要分别验证。
+### 日本：曾经昂贵的便利，成为千家万户的日常
 
-![日本真实人均GDP增长与预期寿命](history/civilization/deep/story-illustrations/japan-wellbeing.svg)
+1957年，日本家庭电冰箱、洗衣机普及率分别仅2.8%和20%；1980年已达99.1%和98.8%，彩电普及率也由1970年的26.3%升至98.2%。1980—1990年实际人均GDP累计增长约47.4%，同期每千名活产婴儿死亡人数从7.4降至4.6。用家庭真正获得的便利、实际产出和生命健康来看繁荣，比使用奢侈品消费故事更直观。公共医疗、卫生、教育、保障、治理同样重要，不能仅用增长解释全部社会变化。原始证据见[序言生活指标与统计口径](PREFACE.md#日本故事当昂贵的便利成为普通家庭的日常)。
+
+![日本家庭从手洗衣物到家电普及：商业如何进入普通人的生活](history/civilization/visuals-v39/japan-life.jpg)
+
+[旧版GDP与寿命图（历史统计口径）](history/civilization/deep/story-illustrations/japan-wellbeing.svg) · [完整数据出处](PREFACE.md)
 
 [阅读完整序言：写书目的、第一性原理、日本案例与反例（含原始资料链接）](PREFACE.md)
 
@@ -56,7 +62,7 @@
 
 [原始详图](history/civilization/overview-v2.svg) · [播放动图 GIF](history/civilization/visuals-v38/overview.gif)
 
-**[新版视觉图谱 V3.8：24 张场景图解 · 9 项动图](VISUAL-ATLAS.md)** — 以场景、技术接力和生活变化为线索；新图与旧的机制详图并存。
+**[新版视觉图谱 V3.9：45 张场景图解 · 12 项动图](VISUAL-ATLAS.md)** — 以场景、技术接力和生活变化为线索；新图与旧的机制详图并存。
 
 **如何读这 50 家：** 选改变基础能力、带动其他产业、让技术普及并长久留下影响的代表。不是市值榜，不是全球唯一的 50 家，也不是预测谁会赢。按主题而非影响力排名，历史企业、企业集团内研究机构和现存公司均明确标识。未来栏是条件性的分析，不是公司承诺。
 
@@ -100,7 +106,9 @@
 
 [打开互动历史旅程](https://zgpeace.github.io/business-empires/#journey) · [五章时间轴](history/civilization/deep/journey.md) · [50张文明因果卡](history/civilization/deep/journey-cards.md)
 
-![第一轮数字化革命](history/civilization/deep/journey-electronics.svg)
+![1946–1986｜从电子器件到跨洲网络（新版场景图解）](history/civilization/visuals-v39/era-electronics.jpg)
+
+[原始详图](history/civilization/deep/journey-electronics.svg)
 
 不按市值或成立年份排列：用每家公司一个关键转折事件作为阅读锚点，依次理解当时难题、已有技术、关键决策、产业分工、生活改变和未解决的代价。50席恰好覆盖一次，企业的其他历史贡献仍保留在完整个案中。
 
@@ -112,7 +120,9 @@
 
 [打开互动决策图谱](https://zgpeace.github.io/business-empires/#decisions) · [50席长案例索引](history/civilization/deep/strategy-atlas.md) · [29个新增独立案例](history/civilization/deep/strategy-stories.md)
 
-![五种反复出现的商业决策](history/civilization/deep/strategy-patterns.svg)
+![五种选择，决定一项发明能否成为产业（新版场景图解）](history/civilization/visuals-v39/decision-patterns.jpg)
+
+[原始详图](history/civilization/deep/strategy-patterns.svg)
 
 至此52篇长案例覆盖原50家（IBM、苹果分别有两个历史节点；每篇均有独立图解），用历史约束、教学备选、实际选择、证据、生活影响、SMART 验收与刹车复盘。五类是编辑的主案例分类，不是企业排名；从企业故事中学习何时验证、扩大、开放合作、重组或暂停。
 
@@ -181,7 +191,9 @@
 
 ## 50 家公司的创始人与关键人物
 
-![从早期技能到商业成果的路径](history/civilization/founders-paths-v2.svg)
+![跨领域的能力，为什么比一个天才更重要？（新版场景图解）](history/civilization/visuals-v39/founder-partnerships.jpg)
+
+[原始详图](history/civilization/founders-paths-v2.svg)
 
 [人物档案总览：50 家创始团队、简历、创业故事与名言](history/civilization/founders.md)。每个企业条目新增英文名称、成立信息和人物故事。对于合并、合资或研究机构，把组织创办者、关键发明者、早期投资人与后来经营者分别标明。15 家收录可查证的引语、公司口号或组织声明；其他条目保留明确标注的编辑启示，不编造名人原话。
 
@@ -241,7 +253,9 @@
 
 **最近核实的经营节点：** 原合伙已结束；不把现代动力公司收入算作其收入。 [来源](https://collection.sciencemuseumgroup.org.uk/objects/co50950/model-boulton-and-watt-condensing-engine-c-1800) · [经营资料](history/civilization/current-business.md#current-60-boulton-watt)
 
-[关键商业决策](history/civilization/deep/decisions.md#decision-60-boulton-watt) · [文明因果卡](history/civilization/deep/journey-cards.md#journey-60-boulton-watt) · [长篇决策](history/civilization/deep/strategy-atlas.md#index-60-boulton-watt) · [看企业图解](visuals/60-boulton-watt.svg) · [完整故事](cases/60-boulton-watt.md) · [重量级产品](products/60-boulton-watt.md) · [员工文化](culture/60-boulton-watt.md) · [中美薪酬与晋升](compensation/60-boulton-watt.md)
+[关键商业决策](history/civilization/deep/decisions.md#decision-60-boulton-watt) · [文明因果卡](history/civilization/deep/journey-cards.md#journey-60-boulton-watt) · [长篇决策](history/civilization/deep/strategy-atlas.md#index-60-boulton-watt) · [新版产品机制图](history/civilization/visuals-v39/watt-mechanism.jpg) · [原始企业图](visuals/60-boulton-watt.svg) · [完整故事](cases/60-boulton-watt.md) · [重量级产品](products/60-boulton-watt.md) · [员工文化](culture/60-boulton-watt.md) · [中美薪酬与晋升](compensation/60-boulton-watt.md)
+
+![瓦特：为什么一台更省煤的机器，能改变工厂？](history/civilization/visuals-v39/watt-mechanism.jpg)
 
 ### 02. [标准石油](cases/56-standard-oil.md) · 1870 创立；1911 拆分
 
@@ -655,7 +669,9 @@
 
 **最近核实的经营节点：** 2026 Q3财报；2025美国F-Series销量828,832辆，不代表集团所有汽车。 [来源](https://www.shareholder.ford.com/events/event-details/2026/Ford-Motor-Company-Third-Quarter-2026-Earnings/default.aspx) · [经营资料](history/civilization/current-business.md#current-59-ford)
 
-[关键商业决策](history/civilization/deep/decisions.md#decision-59-ford) · [文明因果卡](history/civilization/deep/journey-cards.md#journey-59-ford) · [长篇决策](history/civilization/deep/strategy-atlas.md#index-59-ford) · [看企业图解](visuals/59-ford.svg) · [完整故事](cases/59-ford.md) · [重量级产品](products/59-ford.md) · [员工文化](culture/59-ford.md) · [中美薪酬与晋升](compensation/59-ford.md)
+[关键商业决策](history/civilization/deep/decisions.md#decision-59-ford) · [文明因果卡](history/civilization/deep/journey-cards.md#journey-59-ford) · [长篇决策](history/civilization/deep/strategy-atlas.md#index-59-ford) · [新版产品机制图](history/civilization/visuals-v39/ford-mechanism.jpg) · [原始企业图](visuals/59-ford.svg) · [完整故事](cases/59-ford.md) · [重量级产品](products/59-ford.md) · [员工文化](culture/59-ford.md) · [中美薪酬与晋升](compensation/59-ford.md)
+
+![福特：汽车不再由一群人从头造到尾](history/civilization/visuals-v39/ford-mechanism.jpg)
 
 ### 12. [开利 Carrier](history/civilization/companies/carrier.md) · 1902 现代空气调节
 
@@ -1029,7 +1045,9 @@ ASML公司历史记录2010年交付EUV原型设备，2013年收购光源企业Cy
 
 **最近核实的经营节点：** 2026 Q3净销售117亿欧元，毛利率57.5%。 [来源](https://www.investor.asml.com/news-releases/news-release-details/asml-reports-eu11.7-billion-total-net-sales-and-eu5.0-billion-net-income-q3-2026) · [经营资料](history/civilization/current-business.md#current-92-asml)
 
-[关键商业决策](history/civilization/deep/decisions.md#decision-92-asml) · [文明因果卡](history/civilization/deep/journey-cards.md#journey-92-asml) · [长篇决策](history/civilization/deep/strategy-atlas.md#index-92-asml) · [看企业图解](visuals/92-asml.svg) · [完整故事](cases/92-asml.md) · [重量级产品](products/92-asml.md) · [员工文化](culture/92-asml.md) · [中美薪酬与晋升](compensation/92-asml.md)
+[关键商业决策](history/civilization/deep/decisions.md#decision-92-asml) · [文明因果卡](history/civilization/deep/journey-cards.md#journey-92-asml) · [长篇决策](history/civilization/deep/strategy-atlas.md#index-92-asml) · [新版产品机制图](history/civilization/visuals-v39/asml-mechanism.jpg) · [原始企业图](visuals/92-asml.svg) · [完整故事](cases/92-asml.md) · [重量级产品](products/92-asml.md) · [员工文化](culture/92-asml.md) · [中美薪酬与晋升](compensation/92-asml.md)
+
+![ASML：如何把更细的电路图案印到晶圆上？](history/civilization/visuals-v39/asml-mechanism.jpg)
 
 ## 04 电脑与集成电路
 
@@ -1323,7 +1341,9 @@ Arm于1990年由Acorn、Apple与VLSI Technology合资创办。Arm技术历史回
 
 **最近核实的经营节点：** 2026 Q3合并营收1.49424万亿新台币。 [来源](https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/526b65af7305df2dde6b9ece6812b1fdf1e49f9b/3Q26%20EarningsRelease.pdf#page=1) · [经营资料](history/civilization/current-business.md#current-93-tsmc)
 
-[关键商业决策](history/civilization/deep/decisions.md#decision-93-tsmc) · [文明因果卡](history/civilization/deep/journey-cards.md#journey-93-tsmc) · [长篇决策](history/civilization/deep/strategy-atlas.md#index-93-tsmc) · [看企业图解](visuals/93-tsmc.svg) · [完整故事](cases/93-tsmc.md) · [重量级产品](products/93-tsmc.md) · [员工文化](culture/93-tsmc.md) · [中美薪酬与晋升](compensation/93-tsmc.md)
+[关键商业决策](history/civilization/deep/decisions.md#decision-93-tsmc) · [文明因果卡](history/civilization/deep/journey-cards.md#journey-93-tsmc) · [长篇决策](history/civilization/deep/strategy-atlas.md#index-93-tsmc) · [新版产品机制图](history/civilization/visuals-v39/tsmc-mechanism.jpg) · [原始企业图](visuals/93-tsmc.svg) · [完整故事](cases/93-tsmc.md) · [重量级产品](products/93-tsmc.md) · [员工文化](culture/93-tsmc.md) · [中美薪酬与晋升](compensation/93-tsmc.md)
+
+![台积电：设计公司为什么不必自己造一座工厂？](history/civilization/visuals-v39/tsmc-mechanism.jpg)
 
 ### 28. [三星电子](cases/94-samsung.md) · 1980年代 存储芯片；后发展显示
 
@@ -1405,7 +1425,9 @@ Arm于1990年由Acorn、Apple与VLSI Technology合资创办。Arm技术历史回
 
 **最近核实的经营节点：** FY2026 Q4总收入1144.77亿美元，iPhone 575.83亿约50.3%，服务315.73亿约27.6%。 [来源](https://www.apple.com/newsroom/pdfs/fy2026q4/FY26_Q4_Consolidated_Financial_Statements.pdf#page=1) · [经营资料](history/civilization/current-business.md#current-03-apple)
 
-[关键商业决策](history/civilization/deep/decisions.md#decision-03-apple) · [文明因果卡](history/civilization/deep/journey-cards.md#journey-03-apple) · [长篇决策](history/civilization/deep/strategy-atlas.md#index-03-apple) · [看企业图解](visuals/03-apple.svg) · [完整故事](cases/03-apple.md) · [重量级产品](products/03-apple.md) · [员工文化](culture/03-apple.md) · [中美薪酬与晋升](compensation/03-apple.md)
+[关键商业决策](history/civilization/deep/decisions.md#decision-03-apple) · [文明因果卡](history/civilization/deep/journey-cards.md#journey-03-apple) · [长篇决策](history/civilization/deep/strategy-atlas.md#index-03-apple) · [新版产品机制图](history/civilization/visuals-v39/apple-mechanism.jpg) · [原始企业图](visuals/03-apple.svg) · [完整故事](cases/03-apple.md) · [重量级产品](products/03-apple.md) · [员工文化](culture/03-apple.md) · [中美薪酬与晋升](compensation/03-apple.md)
+
+![苹果：把计算能力，变成普通人愿意使用的工具](history/civilization/visuals-v39/apple-mechanism.jpg)
 
 ### 30. [微软](cases/10-microsoft.md) · 1980年代 MS-DOS；Windows
 
@@ -1619,7 +1641,13 @@ Arm于1990年由Acorn、Apple与VLSI Technology合资创办。Arm技术历史回
 
 **最近核实的经营节点：** 2026 Q3集团销售2019亿美元；AWS销售460亿（22.8%），营业利润178亿（集团281亿的约63.3%）。 [来源](https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/) · [经营资料](history/civilization/current-business.md#current-01-amazon)
 
-[关键商业决策](history/civilization/deep/decisions.md#decision-01-amazon) · [文明因果卡](history/civilization/deep/journey-cards.md#journey-01-amazon) · [长篇决策](history/civilization/deep/strategy-atlas.md#index-01-amazon) · [看企业图解](visuals/01-amazon.svg) · [完整故事](cases/01-amazon.md) · [重量级产品](products/01-amazon.md) · [员工文化](culture/01-amazon.md) · [中美薪酬与晋升](compensation/01-amazon.md)
+[关键商业决策](history/civilization/deep/decisions.md#decision-01-amazon) · [文明因果卡](history/civilization/deep/journey-cards.md#journey-01-amazon) · [长篇决策](history/civilization/deep/strategy-atlas.md#index-01-amazon) · [新版产品机制图](history/civilization/visuals-v39/amazon-marketplace.jpg) · [原始企业图](visuals/01-amazon.svg) · [完整故事](cases/01-amazon.md) · [重量级产品](products/01-amazon.md) · [员工文化](culture/01-amazon.md) · [中美薪酬与晋升](compensation/01-amazon.md)
+
+![亚马逊：为什么让别人的商品，也出现在自己的网站？](history/civilization/visuals-v39/amazon-marketplace.jpg)
+
+![AWS 的三种基础服务](history/civilization/visuals-v39/aws-mechanism.jpg)
+
+[原始AWS详图](visuals/aws-three.svg) · [播放 AWS 服务动图](history/civilization/visuals-v39/aws-mechanism.gif)
 
 ### 35. [腾讯](cases/05-tencent.md) · 1999 QQ；2011 微信
 
@@ -1919,7 +1947,9 @@ SpaceX早期以Falcon 1试验技术，经过尝试后于2008年9月实现入轨�
 
 **最近核实的经营节点：** 2026 Q3营收166亿美元；新上市及收购产品贡献38亿美元，按运营口径增长32%。 [来源](https://www.pfizer.com/news/articles/pfizer_s_third_quarter_results_reflect_confidence_and_momentum) · [经营资料](history/civilization/current-business.md#current-pfizer)
 
-[关键商业决策](history/civilization/deep/decisions.md#decision-pfizer) · [文明因果卡](history/civilization/deep/journey-cards.md#journey-pfizer) · [长篇决策](history/civilization/deep/strategy-atlas.md#index-pfizer) · [看企业图解](history/civilization/companies/pfizer.svg) · [完整故事](history/civilization/companies/pfizer.md) · [重量级产品](history/civilization/companies/pfizer-products.md) · [员工文化](history/civilization/companies/pfizer.md#culture) · [中美薪酬与晋升](history/civilization/companies/pfizer.md#pay)
+[关键商业决策](history/civilization/deep/decisions.md#decision-pfizer) · [文明因果卡](history/civilization/deep/journey-cards.md#journey-pfizer) · [长篇决策](history/civilization/deep/strategy-atlas.md#index-pfizer) · [新版产品机制图](history/civilization/visuals-v39/pfizer-mechanism.jpg) · [原始企业图](history/civilization/companies/pfizer.svg) · [完整故事](history/civilization/companies/pfizer.md) · [重量级产品](history/civilization/companies/pfizer-products.md) · [员工文化](history/civilization/companies/pfizer.md#culture) · [中美薪酬与晋升](history/civilization/companies/pfizer.md#pay)
+
+![辉瑞：一瓶难以获得的实验样品，怎样成为可供应的药？](history/civilization/visuals-v39/pfizer-mechanism.jpg)
 
 ### 42. [默沙东 Merck & Co.](history/civilization/companies/merck.md) · 从化学品走向疫苗及创新药
 

@@ -4,9 +4,11 @@
 
 我想写一本中学生也能看懂的书，不是因为我崇拜大公司或富豪，而是因为我相信商业可以成为一种非常有力量、可以持续的善良。一个人不可能同时擅长种小麦、造汽车、研发药物、铺设光纤和设计电脑。可是，每个人发挥自己的优势，按照共同的规则合作，人与人就能互相帮助，即使他们从未见过面。
 
-早晨，你买面包，面包师的工作给了你早餐；你付的钱又支持了他的生活。科学家发现一种新方法，工程师把它变成可靠的工具，企业把它做成千万人买得起的产品。**商业的意义不只是赚钱，而是把解决别人的问题变成可以反复发生的事。**
+早晨，你买面包，面包师的工作给了你早餐；你付的钱又支持了他的生活。科学家发现一种新方法，工程师把它变成可靠的工具，企业把它做成千万人买得起的产品。**商业的意义不只是赚钱，而是把解决别人的问题变成可以反复发生的事，让原本少数人享有的能力和便利逐渐成为普通人的生活条件。**
 
-![自愿交易与社会净价值：教学例子，不是真实公司数据](history/civilization/deep/story-illustrations/value-cooperation.svg)
+![一块面包，怎样让陌生人互相帮助？（新版场景图解）](history/civilization/visuals-v39/cooperation.jpg)
+
+[原始详图](history/civilization/deep/story-illustrations/value-cooperation.svg) · [播放 GIF](history/civilization/visuals-v39/cooperation.gif)
 
 ## 从第一性原理出发：为什么交易可能让双方变好？
 
@@ -14,16 +16,43 @@
 
 这也让我们理解：自愿交易、分工、竞争、创新和长期信任为什么可以产生合作。亚当·斯密用屠夫、酿酒师、面包师之间的交换解释人的自利怎样服务别人 ([《国富论》相关出处](https://oll.libertyfund.org/quotes/adam-smith-butcher-brewer-baker))。但单有逐利动机不能保证善良；公开信息、公平竞争、劳动者权利、产权与契约、安全监测及公共制度同样不可或缺。
 
-## 日本故事：经济繁荣能带来什么？
+## 日本故事：当昂贵的便利成为普通家庭的日常
 
-作者最初用日本1980年代的繁荣和奢侈品消费来说明生活改善。这里将原时间表述“1980～1900”理解为1980—1990年。日本确有高速增长的背景，但需要把统计证据与流行故事分开。
+想象1950年代的一个日本家庭。衣服要手洗，购买的食材不容易久存，家庭娱乐和出行选择都有限。到了1960—70年代，工厂、供应商、工程师、工人和零售商把过去昂贵的设备大批量制造、分发；生产率改善、居民收入和基础设施建设共同扩大了家庭的消费选择。到1980年，冰箱、洗衣机、彩电已接近普及。
 
-![日本实际人均GDP年均增长率与出生时预期寿命，来源与口径见图](history/civilization/deep/story-illustrations/japan-wellbeing.svg)
+**这比某个奢侈品品牌的市场渗透率更能说明繁荣的含义：越来越多普通家庭获得了保存食物、减轻家务、接收信息的能力。** 这不是说每一个家庭都富裕，也不是说拥有家电自动等于幸福。
 
-- **经济：** 1980—1990年日本实际人均GDP平均每年增长4.1%；1990—2000年为0.9%，2000—2010年为0.7%。[OECD/WHO 2016，表B.5（IMF WEO 2016年1月数据）](https://www.oecd.org/content/dam/oecd/en/publications/reports/2016/11/health-at-a-glance-asia-pacific-2016_g1g6fb01/health_glance_ap-2016-en.pdf#page=111)。
-- **人的生活：** OECD 2003年资料显示，日本总人口出生时预期寿命在1980年为76.1岁、1990年78.9岁、2000年81.2岁。[OECD《Health at a Glance 2003》](https://www.oecd.org/content/dam/oecd/en/publications/reports/2003/10/health-at-a-glance-2003_g1gh3894/health_glance-2003-en.pdf#page=84)。这反映生活与健康的一方面；不是GDP增长单独造成的效果。
-- **为什么不能写“92%的日本女性拥有LV”？** JETRO的一份法语零售研究转述2002年东京20岁女性调查：约94%拥有Louis Vuitton商品、92%拥有Gucci商品。原始问卷、样本规模和代表性未找到，且“商品”未必是包。另有2007年报道转述2003年东京20多岁女性调查，口径有差异。它不能推到全国所有女性，更不能倒推为1980年代的统计。[JETRO资料第6页](https://www.jetro.go.jp/ext_images/france/documentation/en-ligne/pdf/commercedetail.pdf#page=6) · [2007年报道](https://www.japantimes.co.jp/life/2007/02/06/lifestyle/french-luxury-lobby-captain-mulls-japans-brand-fixation/)。
-- **反例：** 1989—1990年前后日本股票与土地价格泡沫见顶并随后下跌；富裕感不能保证资产价格永远上涨。[日本银行研究](https://www.imes.boj.or.jp/research/papers/english/me20-3-2.pdf#page=4)。更早的水俣病由工厂排放中的甲基汞造成：企业收入和产量不能扣除身体受到的伤害，正说明必须有监管和责任制度。[日本环境省](https://www.env.go.jp/en/chemi/hs/minamata2002/summary.html)。
+![日本：从家务劳动到家电普及，再到实际产出与健康改善](history/civilization/visuals-v39/japan-life.jpg)
+
+[旧版GDP与寿命图（历史统计口径）](history/civilization/deep/story-illustrations/japan-wellbeing.svg) · [图片与数据出处](credits.md#v39)
+
+| 日本生活变化（选定年份） | 较早 | 较晚 |
+| --- | ---: | ---: |
+| 家庭电冰箱普及率 | 1957年 2.8% | 1980年 99.1% |
+| 家庭电洗衣机普及率 | 1957年 20.0% | 1980年 98.8% |
+| 家庭彩电普及率 | 1970年 26.3% | 1980年 98.2% |
+| 家庭乘用车普及率 | 1970年 22.1% | 1980年 57.2% |
+| 实际人均GDP（1980=100） | 1980年 100 | 1990年 147.4 |
+| 婴儿死亡率（每千名活产） | 1980年 7.4 | 1990年 4.6 |
+
+**可核验来源与口径：**
+
+- 耐用品历史数值来自庆应义塾大学《三田商学研究》表6（转引安场1989年表6-6，原资料为《国民生活统计》各年版）。[原表](https://koara.lib.keio.ac.jp/xoonips/modules/xoonips/download.php/AN00234698-20051200-0165.pdf?file_id=191#page=13)。日本厚生劳动省2011年劳动经济白皮书图2-(1)-7，依据内阁府《消费动向调查》，也指出1970年代初部分耐用品普及率已达约90%，调查为不含单身世带的一般世带。[官方报告](https://www.mhlw.go.jp/wp/hakusyo/roudou/11/dl/02-1.pdf#page=9)。不同统计样本可能略有差异；不把家庭普及率当作全国个人拥有率。
+- [世界银行WDI实际人均GDP（FRED）](https://fred.stlouisfed.org/data/NYGDPPCAPKDJPN)：1980年19614.29、1990年28904.77（该系列不变价美元）；后者除以前者得到147.4，十年累计实际人均产出约增长47.4%，并非家庭收入增长率或财富分配证明。
+- [世界银行WDI婴儿死亡率（FRED）](https://fred.stlouisfed.org/data/SPDYNIMRTINJPN)：1980年7.4、1990年4.6，约下降37.8%。日本政府强调经济增长带来收入改善，同时全民医疗保险、养老金等社会保障制度也发挥作用。[日本厚生劳动省历史回顾](https://www.mhlw.go.jp/www1/english/wp_5/vol1/p1c1s1.html)。
+
+### 反例：增长是手段，不是唯一终点
+
+日本的战后化工和重工业增长也伴随水俣病等严重污染问题，后来才逐步强化治理。1989—1990年前后的资产泡沫和随后的调整也说明，资产价格上升不等于生产率持续提高。[日本环境省](https://www.env.go.jp/en/chemi/hs/minamata2002/ch1.html) · [日本银行研究](https://www.imes.boj.or.jp/research/papers/english/me20-3-2.pdf#page=4)。
+
+因此，商业活动如果让可靠产品更便宜、更好用，带来更多有尊严的工作和更可及的服务，它就有机会成为长期的共同善；如果效率以污染、伤害、垄断或无法持续的泡沫为代价，就需要新的技术、制度和责任来纠正。健康改善不是商业活动独立造成的因果结果。
+
+<details>
+<summary>关于早期“日本女性奢侈品拥有率”的资料口径（非主要论据）</summary>
+
+JETRO的法语零售研究转述2002年东京20岁女性调查：约94%拥有Louis Vuitton商品、92%拥有Gucci商品，原始问卷及抽样代表性未核实，不能视为1980年代全日本女性拥有率。本书因此不再以它证明全民生活水平改善。[JETRO资料第6页](https://www.jetro.go.jp/ext_images/france/documentation/en-ligne/pdf/commercedetail.pdf#page=6)。
+
+</details>
 
 ## 经济发展是好选择，但怎么判断“好”？
 

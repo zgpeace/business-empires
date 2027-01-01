@@ -207,12 +207,12 @@ print("PASS: civilization origins chapter, 12 historical cards and supporting ar
 
 
 edition=data["visualEdition"]
-assert edition["count"]==24 and edition["animations"]==9
-assert len(data["visualUpgrades"])==33
-assert len({r["poster"] for r in data["visualUpgrades"].values()})==24
-assert len({r["animation"] for r in data["visualUpgrades"].values() if r["animation"]})==9
-check_path(edition["cover"]);check_path(edition["index"]);check_path("credits.html#v38")
+assert edition["count"]==45 and edition["animations"]==12
+assert len(data["visualUpgrades"])==54
+assert len({r["poster"] for r in data["visualUpgrades"].values()})==45
+assert len({r["animation"] for r in data["visualUpgrades"].values() if r["animation"]})==12
+check_path(edition["cover"]);check_path(edition["index"]);check_path("credits.html#v38");check_path("credits.html#v39");check_path("VISUAL-ATLAS.html#visual-v39")
 for old,r in data["visualUpgrades"].items():
     check_path(old);check_path(r["poster"])
     if r["animation"]:check_path(r["animation"])
-print("PASS: V3.8 images, animations, original figures and visual atlas output")
+print("PASS: V3.8 and V3.9 images, animations, original figures and visual atlas output")

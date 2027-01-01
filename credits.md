@@ -820,3 +820,13 @@
 
 [V3.8 视觉图谱](VISUAL-ATLAS.md) 使用 17 张为本书生成的概念场景，经裁切后组合为 24 张中文图解及 9 张教学 GIF。场景原稿在 [视觉图谱清单](history/civilization/visual-upgrades.json) 中列出；包括蒸汽机、发电、可再生能源、工厂、激光、光纤、晶圆、晶体管、电话、路由器、云、商业、细菌、疫苗、基因组、AI 和现代城市。**原创 AI 辅助插画不是历史照片，也不是特定型号产品的准确工程图。** 图中的历史档案和较早原创复原沿用 [V3.6](#v36) 与 [V3.7](#v37) 所列的原始出处及许可；新图不改变史料的来源、年代、人物或使用限制。旧图保留，用于详细机制和证据核查。动画只示意流程或关联，不声称记录了历史事件。原文均链接到既有证据。渲染脚本：[generate_visuals_v38.py](scripts/generate_visuals_v38.py)。
 
+
+
+<a id="v39"></a>
+
+## V3.9 · 生活改善、商业机制与历史证据的图解
+
+[视觉图谱 V3.9](VISUAL-ATLAS.md#visual-v39) 新增21张图解与3张教学 GIF，使用12张新生成原创场景图、V3.8已标注的技术场景、以及V3.5/V3.6已授权或注明来源的历史照片和原创复原。新场景包含1950–1990年代日本家庭、家电工厂与住宅街道，种麦、烘焙、购买面包、设备再投资，1913年前后汽车装配、2007年前后手机交互、在线卖家与药房安全包装。**这些原创新图均为编辑插画，不是事件现场照片、真实家庭、特定药品或设备的实拍。** 历史照片未改变年代和来源；图中的真实档案沿用[V3.6](#v36)与此前条目所列的署名、版权及许可，旧图均保留。动图为教学阶段高亮，不等同于真实历史影音。资产和渲染脚本见[清单](history/civilization/visual-upgrades-v39.json)与[脚本](scripts/generate_visuals_v39.py)。
+
+日本生活指标：家电及乘用车历史普及率参考[《三田商学研究》表6](https://koara.lib.keio.ac.jp/xoonips/modules/xoonips/download.php/AN00234698-20051200-0165.pdf?file_id=191#page=13)与[厚生劳动省劳动经济白皮书图2-(1)-7](https://www.mhlw.go.jp/wp/hakusyo/roudou/11/dl/02-1.pdf#page=9)；实际人均GDP与婴儿死亡率参考世界银行 WDI 经 FRED 发布的[GDP系列](https://fred.stlouisfed.org/data/NYGDPPCAPKDJPN)及[婴儿死亡率系列](https://fred.stlouisfed.org/data/SPDYNIMRTINJPN)。图表是作者根据这些统计重绘，来源与口径见[序言](PREFACE.md)。医疗、公共卫生、制度和污染等反例不省略。
+

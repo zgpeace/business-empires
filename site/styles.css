@@ -390,3 +390,17 @@ body:has(dialog[open]){overflow:hidden}
 .motion-toggle[aria-pressed=true],#image-motion[aria-pressed=true]{background:#1764ac;color:#fff;border-color:#1764ac}
 #image-dialog [hidden]{display:none!important}
 @media(max-width:720px){.civil-map,.civil-hero .hero-figure{overflow-x:hidden}.rich-figure-tools{font-size:12px;gap:8px 12px}}
+
+/* V3.9: long-format editorial diagrams receive full-width reading space. */
+#book-preface{scroll-margin-top:96px}
+.preface-visuals{display:grid;gap:24px;grid-template-columns:minmax(0,1fr)}
+.preface-visuals .panel{margin:0;min-width:0}
+.preface-visuals .panel h3{margin-bottom:10px}
+.preface-visuals .panel p{margin:0 0 14px;color:var(--muted)}
+.founder-overview:has(.rich-figure){grid-template-columns:minmax(0,1fr)}
+.legacy-mechanism{border:1px solid var(--line);border-radius:12px;padding:9px 13px;color:var(--muted)}
+.legacy-mechanism summary{cursor:pointer;font-size:13px;font-weight:600}
+.legacy-mechanism[open] summary{margin-bottom:9px}
+.civil-figure .rich-figure .visual-open,.responsibility-card .rich-figure .visual-open{aspect-ratio:auto;height:auto;max-height:none;border:0}
+.civil-figure .rich-figure .visual-open img,.responsibility-card .rich-figure .visual-open img{height:auto;max-height:none;object-fit:contain}
+.responsibility-card .rich-figure {margin:12px 0}

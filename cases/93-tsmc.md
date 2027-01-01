@@ -6,7 +6,9 @@
 
 [半导体产业链分工图：设计、IP、制造与设备](../visuals/semiconductor-value-chain.svg)
 
-![没有自有消费芯片，怎样成为众多芯片设计商的工厂？](../visuals/93-tsmc.svg)
+![台积电：设计公司为什么不必自己造一座工厂？（新版场景图解）](../history/civilization/visuals-v39/tsmc-mechanism.jpg)
+
+[原始详图](../visuals/93-tsmc.svg)
 
 - **读图重点：** 将设计企业不愿独自承担的重资产制造集中，复用工艺平台和客户生态；工艺节点、良率、产能和封装配套共同决定价值。
 - **带着问题读故事：** 没有自有消费芯片，怎样成为众多芯片设计商的工厂？

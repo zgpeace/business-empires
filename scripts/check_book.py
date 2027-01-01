@@ -541,3 +541,25 @@ for r in vrows:
         assert frames.startswith(b"GIF8") and frames.count(b"\x21\xf9\x04")>=18
 assert "VISUAL-ATLAS.md" in (root/"README.md").read_text()
 print("PASS: V3.8 24 rich diagrams, 33 original aliases, 9 animated GIFs, 17 source scenes")
+
+
+visuals39=json.loads((root/"history/civilization/visual-upgrades-v39.json").read_text())
+vr39=visuals39["diagrams"]
+assert len(vr39)==21 and len({r["id"] for r in vr39})==21
+assert len({old for r in vr39 for old in r["legacy"]})==21
+assert not ({old for r in vrows for old in r["legacy"]} & {old for r in vr39 for old in r["legacy"]})
+assert sum(bool(r["animation"]) for r in vr39)==3
+assert len(set(visuals39["sceneNames"]))==12
+for name in visuals39["sceneNames"]:assert (root/(visuals39["sceneDir"]+name+".jpg")).read_bytes().startswith(b"\xff\xd8")
+for r in vr39:
+    assert (root/r["poster"]).read_bytes().startswith(b"\xff\xd8") and r["poster"] in atlas
+    assert (root/r["source"].split("#")[0]).is_file()
+    for old in r["legacy"]:assert (root/old).is_file()
+    if r["animation"]:
+        frames=(root/r["animation"]).read_bytes()
+        assert frames.startswith(b"GIF8") and frames.count(b"\x21\xf9\x04")==28
+pre=(root/"PREFACE.md").read_text()
+assert "japan-life.jpg" in pre and "cooperation.jpg" in pre and "99.1%" in pre and "147.4" in pre
+assert "japan-life.jpg" in home and "cooperation.jpg" in home
+assert len(re.findall(r"^### \d{2}\. \[",home,re.M))==50
+print("PASS: V3.9 21 rich diagrams, 12 original scene assets, 3 animated GIFs, revised Japan evidence and original 50 companies")

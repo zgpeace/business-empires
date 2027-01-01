@@ -1,14 +1,230 @@
-# 图解商业帝国｜视觉图谱 V3.8
+# 图解商业帝国｜视觉图谱 V3.9
 
 [返回首页](README.md) · [商业文明序章](BUSINESS-CIVILIZATION.md) · [图片来源与许可](credits.md#v38)
 
-从真实世界的问题出发，看机器、材料、信息和医学如何彼此接力。24 张重制的场景图解替代首页与专题中 33 个旧图入口；9 项动画演示信息传递、制造步骤和瓶颈。原创插画用于说明技术和场景，并不冒充照片；历史档案沿用原图出处。箭头表示机制或示例依赖，不意味着唯一历史路线或已证实供应合同。
+从真实世界的问题出发，看企业怎样创造能力、价值和更好的生活。V3.8 的24张图解、9项动图保留；V3.9 新增21张精细图解、3项动图。共45张图解、12项动图，覆盖54个旧图入口。原创插画用于说明技术和场景，并不冒充照片；历史档案沿用原图出处。箭头表示机制或示例依赖，不意味着唯一历史路线或已证实供应合同。
 
 ![从蒸汽到数据中心：一座现代城市的技术生态](history/civilization/visuals-v38/scenes/hero.jpg)
 
 静态图适合快速阅读；选择 GIF 链接看动画，浏览器版可随时播放、停止与放大。
 
-## 九项动画速览
+<a id="visual-v39"></a>
+
+## V3.9｜商业如何改变人的生活
+
+本阶段先重做写作初心、日本生活水平、五个历史章节、创业决策、安全责任与代表产品的机制；不是统一把所有信息塞进同一种流程框。
+
+### 一块面包，怎样让陌生人互相帮助？
+
+分工使人发挥所长；自愿交易给双方价值，收入又可能转成新的技能与设备。
+
+![一块面包，怎样让陌生人互相帮助？](history/civilization/visuals-v39/cooperation.jpg)
+
+前提：自愿、公平、真实质量；若伤害员工或污染环境，就应计入代价。算式与反例见序言。
+
+[原文、故事与证据](PREFACE.md) · [原始详图](history/civilization/deep/story-illustrations/value-cooperation.svg) · [播放 GIF](history/civilization/visuals-v39/cooperation.gif)
+
+### 日本：曾经昂贵的便利，进入千家万户
+
+1957–1990｜从手洗衣物到家电普及，再到更高的实际产出与更好的健康。
+
+![日本：曾经昂贵的便利，进入千家万户](history/civilization/visuals-v39/japan-life.jpg)
+
+家庭耐用品：庆应义塾大学《三田商学研究》表6（国民生活统计）；GDP与婴儿死亡率：世界银行 WDI（FRED）。普及率非全国个人拥有率。
+
+[原文、故事与证据](PREFACE.md) · [原始详图](history/civilization/deep/story-illustrations/japan-wellbeing.svg)
+
+### 1771–1869｜机器、动力与公共设施
+
+把人力作业、机械和服务组织成更大的生产系统。
+
+![1771–1869｜机器、动力与公共设施](history/civilization/visuals-v39/era-mechanize.jpg)
+
+代表性历史节点，非唯一因果路线；本章全部企业锚点与原图保留。图片来源与历史局限见各故事。
+
+[原文、故事与证据](history/civilization/deep/journey.md) · [原始详图](history/civilization/deep/journey-mechanize.svg)
+
+### 1870–1945｜规模生产改变生活
+
+炼油、供电、装配和药品制造把产品推向更多用户；规模也可能集中风险。
+
+![1870–1945｜规模生产改变生活](history/civilization/visuals-v39/era-mass.jpg)
+
+代表性历史节点，非唯一因果路线；本章全部企业锚点与原图保留。图片来源与历史局限见各故事。
+
+[原文、故事与证据](history/civilization/deep/journey.md) · [原始详图](history/civilization/deep/journey-mass.svg)
+
+### 1946–1986｜从电子器件到跨洲网络
+
+通信、计算、光学和物流相互补充，信息与实物走得更远。
+
+![1946–1986｜从电子器件到跨洲网络](history/civilization/visuals-v39/era-electronics.jpg)
+
+代表性历史节点，非唯一因果路线；本章全部企业锚点与原图保留。图片来源与历史局限见各故事。
+
+[原文、故事与证据](history/civilization/deep/journey.md) · [原始详图](history/civilization/deep/journey-electronics.svg)
+
+### 1987–2009｜从单机产品到共享平台
+
+制造、处理器设计、云服务器和手机生态降低组织使用技术的门槛。
+
+![1987–2009｜从单机产品到共享平台](history/civilization/visuals-v39/era-network.jpg)
+
+代表性历史节点，非唯一因果路线；本章全部企业锚点与原图保留。图片来源与历史局限见各故事。
+
+[原文、故事与证据](history/civilization/deep/journey.md) · [原始详图](history/civilization/deep/journey-network.svg)
+
+### 2010–2026｜智能化、生命科学与新能源
+
+数据、能源和生命科学正在并行发展，并非一种技术取代另一种。
+
+![2010–2026｜智能化、生命科学与新能源](history/civilization/visuals-v39/era-lifeai.jpg)
+
+代表性历史节点，非唯一因果路线；本章全部企业锚点与原图保留。图片来源与历史局限见各故事。
+
+[原文、故事与证据](history/civilization/deep/journey.md) · [原始详图](history/civilization/deep/journey-lifeai.svg)
+
+### 五种选择，决定一项发明能否成为产业
+
+50家企业不是一套成功公式：同一问题，企业面临不同约束。
+
+![五种选择，决定一项发明能否成为产业](history/civilization/visuals-v39/decision-patterns.jpg)
+
+数量为书中50席主案例分类，不是现实企业的统计分布；5类可以重叠。
+
+[原文、故事与证据](history/civilization/deep/strategy-atlas.md) · [原始详图](history/civilization/deep/strategy-patterns.svg)
+
+### 一颗芯片，需要怎样的商业协作？
+
+用典型角色解释芯片如何从原理走向量产，再进入产品；不是逐一供应合同。
+
+![一颗芯片，需要怎样的商业协作？](history/civilization/visuals-v39/chip-ecosystem.jpg)
+
+不同公司不是一条唯一的供应链，原型、设计、工艺、设备、制造与软件多年并行。
+
+[原文、故事与证据](history/civilization/deep/strategy-atlas.md) · [原始详图](history/civilization/deep/strategy-chip.svg)
+
+### 一项好发明，为什么还不能直接卖给所有人？
+
+从能做出来到能放心交付：创业要把每个验证关卡变成可以检查的证据。
+
+![一项好发明，为什么还不能直接卖给所有人？](history/civilization/visuals-v39/evidence-gates.jpg)
+
+这是跨行业的教学关卡，临床、工厂和产品监管各有专门制度，任何一关失败都可以回退。
+
+[原文、故事与证据](history/civilization/deep/strategy-atlas.md) · [原始详图](history/civilization/deep/strategy-gates.svg) · [播放 GIF](history/civilization/visuals-v39/evidence-gates.gif)
+
+### 跨领域的能力，为什么比一个天才更重要？
+
+从科学与工场，到资本、制造和生态：创业通常是许多人协作的历史。
+
+![跨领域的能力，为什么比一个天才更重要？](history/civilization/visuals-v39/founder-partnerships.jpg)
+
+图中为原有历史材料或原创场景，不是人物精确肖像；合伙人、员工、公共科学及制度共同参与。
+
+[原文、故事与证据](history/civilization/founders.md) · [原始详图](history/civilization/founders-paths-v2.svg)
+
+### 反应停：如果证据不足，为什么必须按下暂停键？
+
+1957–1962｜错误不是商业发展的必要代价；独立审评和上市后监督能改变制度。
+
+![反应停：如果证据不足，为什么必须按下暂停键？](history/civilization/visuals-v39/safety-review.jpg)
+
+尊重受害者，不用灾难作为视觉噱头；非医疗建议，具体监管历史见正文。
+
+[原文、故事与证据](history/civilization/deep/responsibility.md#thalidomide) · [原始详图](history/civilization/deep/classic-illustrations/thalidomide.svg)
+
+### 泰诺：从一场信任危机到可察觉的包装安全
+
+1982–1983｜先停下不安全的销售，再用召回、验证、制度建立更可靠的交付。
+
+![泰诺：从一场信任危机到可察觉的包装安全](history/civilization/visuals-v39/safety-recall.jpg)
+
+不展示犯罪过程；责任主体区分见正文。商业信任必须靠安全措施及持续验证。
+
+[原文、故事与证据](history/civilization/deep/responsibility.md#tylenol) · [原始详图](history/civilization/deep/classic-illustrations/tylenol.svg)
+
+### 瓦特：为什么一台更省煤的机器，能改变工厂？
+
+独立冷凝器减少反复加热蒸汽缸的能量浪费，商业伙伴让技术可以安装、维护及扩张。
+
+![瓦特：为什么一台更省煤的机器，能改变工厂？](history/civilization/visuals-v39/watt-mechanism.jpg)
+
+本图为技术及场景示意，非精确机型剖面；蒸汽推动工业化也伴随劳动与环境成本。
+
+[原文、故事与证据](cases/60-boulton-watt.md) · [原始详图](visuals/60-boulton-watt.svg)
+
+### 福特：汽车不再由一群人从头造到尾
+
+移动装配线将工序、零件和人员组织起来，提高产量，也改变工人的一天。
+
+![福特：汽车不再由一群人从头造到尾](history/civilization/visuals-v39/ford-mechanism.jpg)
+
+产量增长与低价、工作条件不可混为一谈，历史数据与工资政策见原文。
+
+[原文、故事与证据](cases/59-ford.md) · [原始详图](visuals/59-ford.svg)
+
+### 苹果：把计算能力，变成普通人愿意使用的工具
+
+Mac 的图形界面、iPhone 的触屏与应用生态：不只是卖一台硬件。
+
+![苹果：把计算能力，变成普通人愿意使用的工具](history/civilization/visuals-v39/apple-mechanism.jpg)
+
+图形界面并非苹果独自发明；App Store 生态也面临规则、竞争与隐私问题。
+
+[原文、故事与证据](cases/03-apple.md) · [原始详图](visuals/03-apple.svg)
+
+### AWS：没有一间自己的机房，也能创建网络产品
+
+三个关键服务解决储存、计算和按事件运行程序的问题；开发者可以按需组合。
+
+![AWS：没有一间自己的机房，也能创建网络产品](history/civilization/visuals-v39/aws-mechanism.jpg)
+
+三项服务并非必须串行; 图片为云计算场景示意而非AWS产品截图，服务成本、安全与锁定仍须评估。
+
+[原文、故事与证据](cases/01-amazon.md) · [原始详图](visuals/aws-three.svg) · [播放 GIF](history/civilization/visuals-v39/aws-mechanism.gif)
+
+### ASML：如何把更细的电路图案印到晶圆上？
+
+EUV把激光、锡滴、反射光学、掩模与晶圆精密控制结合；这是一套复杂制造系统。
+
+![ASML：如何把更细的电路图案印到晶圆上？](history/civilization/visuals-v39/asml-mechanism.jpg)
+
+非设备精确剖面，EUV只是诸多半导体工艺之一；供应商与客户共同推进量产。
+
+[原文、故事与证据](cases/92-asml.md) · [原始详图](visuals/92-asml.svg)
+
+### 台积电：设计公司为什么不必自己造一座工厂？
+
+把昂贵且复杂的制造能力作为专业服务，帮助众多设计团队专注于设计与产品。
+
+![台积电：设计公司为什么不必自己造一座工厂？](history/civilization/visuals-v39/tsmc-mechanism.jpg)
+
+代工、设计、设备、封装各有不同企业；所示为能力依赖，不代表具体采购合同。
+
+[原文、故事与证据](cases/93-tsmc.md) · [原始详图](visuals/93-tsmc.svg)
+
+### 辉瑞：一瓶难以获得的实验样品，怎样成为可供应的药？
+
+1940年代青霉素工业化的关键不是重新发明青霉素，而是稳定提高发酵与质量制造能力。
+
+![辉瑞：一瓶难以获得的实验样品，怎样成为可供应的药？](history/civilization/visuals-v39/pfizer-mechanism.jpg)
+
+不把青霉素发现归于辉瑞，也不把全行业成果归给一家企业；抗菌耐药及可及性仍重要。
+
+[原文、故事与证据](history/civilization/companies/pfizer.md) · [原始详图](history/civilization/companies/pfizer.svg)
+
+### 亚马逊：为什么让别人的商品，也出现在自己的网站？
+
+从自营零售到第三方市场：商品更多、买家更多，再吸引更多卖家。增长也可能带来平台治理挑战。
+
+![亚马逊：为什么让别人的商品，也出现在自己的网站？](history/civilization/visuals-v39/amazon-marketplace.jpg)
+
+3%和58%为亚马逊2018年致股东信的第三方实物商品销售额占比，非平台营收；费用、竞争与规则仍须检查。
+
+[原文、故事与证据](cases/01-amazon.md) · [原始详图](visuals/01-amazon.svg)
+
+## V3.8 图谱与九项动画速览
 
 - [七种基础能力：一座城市如何运转（GIF）](history/civilization/visuals-v38/overview.gif)
 - [科学发现怎样变成患者可用的技术（GIF）](history/civilization/visuals-v38/health.gif)
