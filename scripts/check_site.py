@@ -173,3 +173,14 @@ check_path("PREFACE.html")
 for name in ("value-cooperation.svg","japan-wellbeing.svg"):
     check_path("history/civilization/deep/story-illustrations/"+name)
 print("PASS: all 52 long decisions have individual gallery figures; preface and editorial illustrations ready")
+
+classic=data["civilization"]["classics"]
+assert len(classic["stories"])==50 and len(classic["responsibility"])==2
+assert {c["slug"] for g in data["civilization"]["groups"] for c in g["companies"]}=={r["slug"] for r in classic["stories"]}
+for g in data["civilization"]["groups"]:
+    for c in g["companies"]:assert c["classic"]["slug"]==c["slug"]
+for r in classic["stories"]+classic["responsibility"]:
+    check_path(r["path"].replace(".md",".html"));check_path(r["figure"])
+    assert any(g["src"]==r["figure"] and g["path"]==r["path"].replace(".md",".html") for g in data["galleries"])
+    if r.get("illustration"):check_path(r["illustration"])
+print("PASS: all 50 classic story cards, gallery and 2 product safety stories")

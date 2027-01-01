@@ -117,6 +117,22 @@
 
 图中每小时 2 页是假设数据，用来解释 AI 从样本学习的基本概念，不是模型真实表现。
 
+## V3.5 · 50家企业的经典故事图册
+
+从瀑布发电到日本计算器订单，从世界棋王遇上深蓝到春节红包，每一家首页企业都有一个可记住的人物、关键事件和独立配图。这些故事也写技术的不足、劳动条件、竞争失败、药品伤害等证据与代价。
+
+[50家企业的经典故事图册（每家独立图解与资料）](history/civilization/deep/classic-stories.md)
+
+### 商业责任与安全：两次真实历史事件（附录，不增加核心席位）
+
+| 沙利度胺：安全审评不能让位于销量 | 泰诺：消费者安全优先于短期销售 |
+|---|---|
+| ![药品安全审评者读档案：原创艺术想象](history/civilization/deep/classic-illustrations/thalidomide.jpg) | ![药师主动撤回产品：原创艺术想象](history/civilization/deep/classic-illustrations/tylenol.jpg) |
+| [反应停事件、凯尔西与1962年药品监管改革](history/civilization/deep/responsibility.md#thalidomide) | [1982年强生大规模召回与防拆封制度](history/civilization/deep/responsibility.md#tylenol) |
+| 关注受影响儿童与家庭、充分试验和独立审查。 | 关注及时报告、追溯、召回、重新验收。防拆封能降低风险，不能保证绝不再发生。 |
+
+再读四个核心企业的反例：[标准石油拆分](history/civilization/deep/classic-stories.md#classic-56-standard-oil) · [福特高薪与劳动条件](history/civilization/deep/classic-stories.md#classic-59-ford) · [默沙东Vioxx撤市](history/civilization/deep/classic-stories.md#classic-merck) · [波音安全审查](history/civilization/deep/classic-stories.md#classic-73-boeing)。
+
 ## 50 家公司的创始人与关键人物
 
 ![从早期技能到商业成果的路径](history/civilization/founders-paths-v2.svg)
@@ -140,6 +156,16 @@
 ![让机器获得稳定动力，让电能走进千家万户。](history/civilization/v2-energy.svg)
 
 ### 01. [博尔顿与瓦特](cases/60-boulton-watt.md) · 1775 蒸汽机伙伴关系
+
+**经典故事｜1775 · 满月之夜，发明家遇见制造商**
+
+![满月下的跨学科聚会](history/civilization/deep/classic-illustrations/60-boulton-watt.svg)
+
+18世纪英国的制造商、医生与自然研究者在满月附近聚会，便于借月光出行。瓦特掌握独立冷凝器，博尔顿带来工场、人脉与商业组织能力。1775年两人合作，不再只是卖发明，而是让矿主获得可安装、维护的动力设备。
+
+**另一面：** 俱乐部没有正式会议纪要；不能编造某次聚会的对白。蒸汽动力也伴随煤炭污染与劳动条件问题。
+
+[故事详情、证据与讨论题](history/civilization/deep/classic-stories.md#classic-60-boulton-watt)
 
 **英文名：** Boulton & Watt　·　**成立：** 1775，英国伯明翰；合伙企业
 
@@ -167,6 +193,16 @@
 
 ### 02. [标准石油](cases/56-standard-oil.md) · 1870 创立；1911 拆分
 
+**经典故事｜1911 · 洛克菲勒的帝国为什么被拆开**
+
+![炼油厂与法院](history/civilization/deep/classic-illustrations/56-standard-oil.svg)
+
+标准石油把炼油、运输和销售组织成大型网络，规模降低部分成本，但市场力量也能用于排挤对手。1911年美国最高法院判决这种组合不合理限制贸易，并要求拆分。曾推动石油产品标准化的组织，最终也成为竞争制度的著名警示。
+
+**另一面：** 低价、效率与市场份额不是垄断行为的免责理由；不把拆分后的行业所有成果归因于拆分。
+
+[故事详情、证据与讨论题](history/civilization/deep/classic-stories.md#classic-56-standard-oil)
+
 **英文名：** Standard Oil Company　·　**成立：** 1870，美国俄亥俄州克利夫兰；1911 依法拆分
 
 **创始人及关键人物：** 约翰·D·洛克菲勒 John D. Rockefeller（1839–1937）；William Rockefeller、Henry Flagler、Samuel Andrews、Stephen Harkness、Oliver B. Jennings（共同组建者）
@@ -192,6 +228,16 @@
 [关键商业决策](history/civilization/deep/decisions.md#decision-56-standard-oil) · [文明因果卡](history/civilization/deep/journey-cards.md#journey-56-standard-oil) · [长篇决策](history/civilization/deep/strategy-atlas.md#index-56-standard-oil) · [看企业图解](visuals/56-standard-oil.svg) · [完整故事](cases/56-standard-oil.md) · [重量级产品](products/56-standard-oil.md) · [员工文化](culture/56-standard-oil.md) · [中美薪酬与晋升](compensation/56-standard-oil.md)
 
 ### 03. [通用电气 GE](cases/58-general-electric.md) · 1892 合并成立
+
+**经典故事｜1882–1892 · 一盏电灯，不是一门完整生意**
+
+![街区发电与灯泡](history/civilization/deep/classic-illustrations/58-general-electric.svg)
+
+爱迪生的灯泡要真正走进夜晚的街区，必须同时有发电机、线路、计量和用户。1882年珍珠街电站运行，电从实验室走进城市；1892年爱迪生通用电气与汤姆森-休斯顿合并，形成GE。值得记住的是系统商业化，而不是单一灯泡发明。
+
+**另一面：** 爱迪生并非独自发明电灯；交流电路线、公共基础设施和竞争者共同塑造电气时代。GE后来多元扩张也不能保证协同。
+
+[故事详情、证据与讨论题](history/civilization/deep/classic-stories.md#classic-58-general-electric)
 
 **英文名：** General Electric Company (GE)　·　**成立：** 1892，美国；Edison General Electric 与 Thomson-Houston 合并
 
@@ -219,6 +265,16 @@
 
 ### 04. [西屋电气 / 西屋技术传承](cases/69-westinghouse.md) · 1886 交流电系统
 
+**经典故事｜1895–1896 · 瀑布的力量，怎样走进另一座城市**
+
+![尼亚加拉发电与输电](history/civilization/deep/classic-illustrations/69-westinghouse.svg)
+
+尼亚加拉瀑布日夜奔流。1895年西屋制造的交流发电机投入使用，次年输电线路把电力送到布法罗。企业与工程团队解决的不只是大发电机，而是把自然动力转换成可远距离输送、客户能使用的电。
+
+**另一面：** 不能把交流电归于单一英雄，特斯拉等发明者、发电企业、工程师和制度均参与；水电工程仍有生态代价。
+
+[故事详情、证据与讨论题](history/civilization/deep/classic-stories.md#classic-69-westinghouse)
+
 **英文名：** Westinghouse Electric Corporation / Westinghouse Electric Company　·　**成立：** 1886，美国匹兹堡；历史电气集团与当代核电公司须区分
 
 **创始人及关键人物：** 乔治·威斯汀豪斯 George Westinghouse（1846–1914）
@@ -245,6 +301,16 @@
 
 ### 05. [宁德时代](cases/126-catl.md) · 2011 动力电池产业化
 
+**经典故事｜2021 · 锂电之外，曾毓群为什么还要研究钠**
+
+![两种电池材料](history/civilization/deep/classic-illustrations/126-catl.svg)
+
+2021年宁德时代推出首代钠离子电池及混合电池包方案。已经形成锂电能力的企业仍然探索另一条技术路线，因为电池供应、成本、低温性能和适配场景各有约束；将新材料能力与系统集成结合，可能为更多场景提供选择。
+
+**另一面：** 发布会参数不等于规模出货、寿命与成本真实领先，更不能保证取代锂电；需要长期实测和回收数据。
+
+[故事详情、证据与讨论题](history/civilization/deep/classic-stories.md#classic-126-catl)
+
 **英文名：** Contemporary Amperex Technology Co., Limited (CATL)　·　**成立：** 2011，中国福建宁德
 
 **创始人及关键人物：** 曾毓群 Robin Zeng；早期动力电池团队
@@ -270,6 +336,16 @@
 [关键商业决策](history/civilization/deep/decisions.md#decision-126-catl) · [文明因果卡](history/civilization/deep/journey-cards.md#journey-126-catl) · [长篇决策](history/civilization/deep/strategy-atlas.md#index-126-catl) · [看企业图解](visuals/126-catl.svg) · [完整故事](cases/126-catl.md) · [重量级产品](products/126-catl.md) · [员工文化](culture/126-catl.md) · [中美薪酬与晋升](compensation/126-catl.md)
 
 ### 06. [隆基绿能 LONGi](history/civilization/companies/longi.md) · 单晶硅片规模化到光伏组件
+
+**经典故事｜2006–2015 · 一块硅片为什么越切越薄**
+
+![硅棒与金刚线](history/civilization/deep/classic-illustrations/longi.svg)
+
+隆基早期选择单晶硅，后来企业年报记录2015年规模采用金刚线切割。光伏发电不只靠光电原理：硅片成本受材料的利用率、切割损耗、加工速度和成品率影响。把昂贵材料做得更省，才能让单晶路线扩大应用。
+
+**另一面：** 设备改进不自动消除光伏周期、供应链环境影响或电网消纳约束。所述为公司历史口径。
+
+[故事详情、证据与讨论题](history/civilization/deep/classic-stories.md#classic-longi)
 
 **英文名：** LONGi Green Energy Technology Co., Ltd.　·　**成立：** 2000，中国西安（前身西安新盟）
 
@@ -303,6 +379,16 @@
 
 ### 07. [阿克莱特纺纱工厂](cases/80-arkwright.md) · 1771 克罗姆福德工厂
 
+**经典故事｜1771 · 一条河改变了纺纱工人的一天**
+
+![水力驱动与机器纺纱](history/civilization/deep/classic-illustrations/80-arkwright.svg)
+
+阿克莱特的水力纺纱工厂沿稳定水源布局，把纺纱设备与一批工人的工作放在同一工场。曾经分散在家庭里的工作开始按机器、班次和质量标准组织。工厂是一次生产组织创新，不只是更大的房子。
+
+**另一面：** 机器化可能增加供给和降低价格，也可能带来长工时、童工和工厂纪律；劳动者并非生产机器。
+
+[故事详情、证据与讨论题](history/civilization/deep/classic-stories.md#classic-80-arkwright)
+
 **英文名：** Richard Arkwright's Cromford Mill / Factory System　·　**成立：** 1771，英国克罗姆福德；历史工厂体系
 
 **创始人及关键人物：** 理查德·阿克莱特 Richard Arkwright（1732–1792）；合作伙伴 Jedediah Strutt、Samuel Need 等
@@ -328,6 +414,16 @@
 [关键商业决策](history/civilization/deep/decisions.md#decision-80-arkwright) · [文明因果卡](history/civilization/deep/journey-cards.md#journey-80-arkwright) · [长篇决策](history/civilization/deep/strategy-atlas.md#index-80-arkwright) · [看企业图解](visuals/80-arkwright.svg) · [完整故事](cases/80-arkwright.md) · [重量级产品](products/80-arkwright.md) · [员工文化](culture/80-arkwright.md) · [中美薪酬与晋升](compensation/80-arkwright.md)
 
 ### 08. [卡内基钢铁／美国钢铁](cases/64-us-steel.md) · 1901 美国钢铁成立
+
+**经典故事｜1901 · 卡内基的钢铁厂与摩根的资本整合**
+
+![钢梁与企业合并](history/civilization/deep/classic-illustrations/64-us-steel.svg)
+
+钢铁是建设桥梁、建筑、铁路的重要材料。1901年以卡内基钢铁等企业为基础，摩根等组织美国钢铁公司。巨大的冶炼与采购体系把许多生产环节置于共同资本组织下，也把工人、供应商与经济周期风险集中。
+
+**另一面：** 合并规模不能证明效率永久提升；竞争、劳动保障、钢厂污染及经济周期需要单独检验。
+
+[故事详情、证据与讨论题](history/civilization/deep/classic-stories.md#classic-64-us-steel)
 
 **英文名：** Carnegie Steel Company / United States Steel Corporation　·　**成立：** 1892 卡内基钢铁；1901 美国钢铁成立于美国
 
@@ -357,6 +453,16 @@
 
 ### 09. [巴斯夫](cases/70-basf.md) · 1913 工业合成氨
 
+**经典故事｜1913 · 一项化学发现如何变成农田里的肥料**
+
+![高压化工厂与麦田](history/civilization/deep/classic-illustrations/70-basf.svg)
+
+哈伯的实验室固氮路线能够合成氨，博施与巴斯夫团队面对另一道题：材料、反应器、稳定生产与安全要在工业规模下成立。1913年Oppau工厂投产，让氮肥供应逐渐不再只依赖天然来源。科学公式变成产线，是商业文明的重要一跃。
+
+**另一面：** 肥料有粮食增产价值，也会带来过量施用、排放等代价；工艺安全与环境治理是扩产的前提。
+
+[故事详情、证据与讨论题](history/civilization/deep/classic-stories.md#classic-70-basf)
+
 **英文名：** BASF SE　·　**成立：** 1865，德国曼海姆创立，后在路德维希港生产
 
 **创始人及关键人物：** 弗里德里希·恩格尔霍恩 Friedrich Engelhorn；August与Carl Clemm等早期合作者
@@ -382,6 +488,16 @@
 [关键商业决策](history/civilization/deep/decisions.md#decision-70-basf) · [文明因果卡](history/civilization/deep/journey-cards.md#journey-70-basf) · [长篇决策](history/civilization/deep/strategy-atlas.md#index-70-basf) · [看企业图解](visuals/70-basf.svg) · [完整故事](cases/70-basf.md) · [重量级产品](products/70-basf.md) · [员工文化](culture/70-basf.md) · [中美薪酬与晋升](compensation/70-basf.md)
 
 ### 10. [约翰迪尔](cases/82-john-deere.md) · 1837 钢犁
+
+**经典故事｜1837 · 泥土粘住了犁，铁匠看见机会**
+
+![农田与光滑钢犁](history/civilization/deep/classic-illustrations/82-john-deere.svg)
+
+约翰·迪尔在美国中西部观察到当地粘土会黏住旧式犁，农民需要反复清理。1837年，他开发了具有商业成功的钢犁，改变材料和表面，使土更易脱离。产品的起点不是办公室新概念，而是在土地上观察劳动中的浪费。
+
+**另一面：** 公司故事不能证明所有土质都适合这种犁；机械化还可能带来购置债务和土壤侵蚀。
+
+[故事详情、证据与讨论题](history/civilization/deep/classic-stories.md#classic-82-john-deere)
 
 **英文名：** Deere & Company (John Deere)　·　**成立：** 1837，美国伊利诺伊州格兰德迪图尔的农具事业
 
@@ -411,6 +527,16 @@
 
 ### 11. [福特](cases/59-ford.md) · 1913 移动装配线
 
+**经典故事｜1914 · 五美元日薪背后的流水线难题**
+
+![工厂和工人薪包](history/civilization/deep/classic-illustrations/59-ford.svg)
+
+流水线提升效率，却也带来高度重复的工作。亨利福特博物馆记载，1913年底劳动流动率达到380%，1914年福特宣布符合条件的工人可获得每天5美元、8小时工作，相比此前9小时2.34美元显著改善。提高报酬是对人员流失和生产稳定性的商业回应。
+
+**另一面：** 福利并非无条件：福特的社会部门对工人私生活进行侵入式调查；高工资不自动等于尊重。
+
+[故事详情、证据与讨论题](history/civilization/deep/classic-stories.md#classic-59-ford)
+
 **英文名：** Ford Motor Company　·　**成立：** 1903，美国密歇根州底特律
 
 **创始人及关键人物：** 亨利·福特 Henry Ford（1863–1947）；亚历山大·马尔科姆森 Alexander Malcomson 等创办期投资伙伴
@@ -439,6 +565,16 @@
 
 ### 12. [开利 Carrier](history/civilization/companies/carrier.md) · 1902 现代空气调节
 
+**经典故事｜1902 · 第一台现代空调为什么先拯救印刷厂**
+
+![纸张变形与湿度控制](history/civilization/deep/classic-illustrations/carrier.svg)
+
+布鲁克林印刷厂遇到空气湿度引起纸张尺寸变化、套色不准的问题。威利斯·开利设计空气处理系统以控制湿度。它的早期商业价值不是让客厅舒服，而是让工业产品质量稳定；随后空调拓展到建筑与生活。
+
+**另一面：** 制冷可改善舒适和生产，却产生能源与制冷剂环境成本。评价应包括单位功能能耗。
+
+[故事详情、证据与讨论题](history/civilization/deep/classic-stories.md#classic-carrier)
+
 **英文名：** Carrier Global Corporation　·　**成立：** 1915，美国；现代主体2020独立上市
 
 **创始人及关键人物：** Willis Haviland Carrier（1876–1950，工程师）；创业合作工程团队
@@ -465,6 +601,16 @@
 
 ### 13. [威立雅 Veolia](history/civilization/companies/veolia.md) · 1853 公共供水服务
 
+**经典故事｜1853 · 一座城市怎样把水送进日常生活**
+
+![水源净化与城市管网](history/civilization/deep/classic-illustrations/veolia.svg)
+
+1853年威立雅前身获得里昂供水项目。城市供水不是送一桶水那么简单，需要长期维护水源、处理设施与管网，并提供稳定服务。这使企业、城市政府、收费机制与公共监管形成长期关系。
+
+**另一面：** 供水是基本公共服务，不能只看利润；可负担性、水质、漏损与弱势群体服务必须可核验。
+
+[故事详情、证据与讨论题](history/civilization/deep/classic-stories.md#classic-veolia)
+
 **英文名：** Veolia Environnement S.A.　·　**成立：** 1853，法国；前身Compagnie Générale des Eaux
 
 **创始人及关键人物：** 1853法国特许供水企业的设立者与市政合作伙伴；非单人发明净水技术，创办个人资料未核实
@@ -490,6 +636,16 @@
 [关键商业决策](history/civilization/deep/decisions.md#decision-veolia) · [文明因果卡](history/civilization/deep/journey-cards.md#journey-veolia) · [长篇决策](history/civilization/deep/strategy-atlas.md#index-veolia) · [看企业图解](history/civilization/companies/veolia.svg) · [完整故事](history/civilization/companies/veolia.md) · [重量级产品](history/civilization/companies/veolia-products.md) · [员工文化](history/civilization/companies/veolia.md#culture) · [中美薪酬与晋升](history/civilization/companies/veolia.md#pay)
 
 ### 14. [西门子](cases/62-siemens.md) · 1847 电报；后扩张电气
+
+**经典故事｜1849 · 一条670公里的线路改变信息速度**
+
+![电报终端与跨城线路](history/civilization/deep/classic-illustrations/62-siemens.svg)
+
+在消息主要靠人和交通工具传递的年代，西门子团队承接跨城电报系统。公司历史记载1849年柏林至法兰克福约670公里线路投入使用。卖一台电报机不够，电缆、施工、供电、终端与长期维护必须一起运作。
+
+**另一面：** 线路长度并不等于消息传递的时间；互通标准、公平接入和保密也会形成新问题。
+
+[故事详情、证据与讨论题](history/civilization/deep/classic-stories.md#classic-62-siemens)
 
 **英文名：** Siemens AG (Telegraphen-Bauanstalt von Siemens & Halske)　·　**成立：** 1847，德国柏林
 
@@ -519,6 +675,16 @@
 
 ### 15. [马士基](cases/84-maersk.md) · 1904 创立；后全球集装箱运输
 
+**经典故事｜1975 · 为什么一只标准箱比一艘更大的船重要**
+
+![集装箱和港口联运](history/civilization/deep/classic-illustrations/84-maersk.svg)
+
+马士基企业史记录1975年首条完全集装箱化航线启航，ADRIAN MAERSK装载385个集装箱。箱子的意义在于货物可以在船、港口、卡车之间整体转移，不必每段重新搬运散件。公司要改变的是系统和接口，不只是船舶尺寸。
+
+**另一面：** 这不是世界上第一艘集装箱船。标准化也需要港口投资，可能改变码头工人的职业与全球供应链依赖。
+
+[故事详情、证据与讨论题](history/civilization/deep/classic-stories.md#classic-84-maersk)
+
 **英文名：** A.P. Moller – Maersk A/S　·　**成立：** 1904，丹麦斯文堡
 
 **创始人及关键人物：** Arnold Peter Møller（1876–1965）与父亲 Peter Mærsk Møller（1836–1927，船长）；后续 Mærsk Mc-Kinney Møller
@@ -546,6 +712,16 @@
 [关键商业决策](history/civilization/deep/decisions.md#decision-84-maersk) · [文明因果卡](history/civilization/deep/journey-cards.md#journey-84-maersk) · [长篇决策](history/civilization/deep/strategy-atlas.md#index-84-maersk) · [看企业图解](visuals/84-maersk.svg) · [完整故事](cases/84-maersk.md) · [重量级产品](products/84-maersk.md) · [员工文化](culture/84-maersk.md) · [中美薪酬与晋升](compensation/84-maersk.md)
 
 ### 16. [波音](cases/73-boeing.md) · 1958 707 商用喷气机进入服务
+
+**经典故事｜2019–2020 · 飞机停飞，比准时交货更重要**
+
+![飞机与安全核查](history/civilization/deep/classic-illustrations/73-boeing.svg)
+
+737 MAX安全危机造成严重后果，航空监管者开展停飞、调查以及复飞审查。美国交通部监察机构的审计公告记载FAA在2020年解除停飞指令。飞机的性能、成本和交付速度必须经过独立安全验证，不能仅靠企业自己的保证。
+
+**另一面：** 复飞许可不是对过去问题的否定，也不意味所有后续安全风险被消除。事故责任需以调查和监管结论为准。
+
+[故事详情、证据与讨论题](history/civilization/deep/classic-stories.md#classic-73-boeing)
 
 **英文名：** The Boeing Company　·　**成立：** 1916，美国西雅图；初名 Pacific Aero Products Co.
 
@@ -579,6 +755,16 @@
 
 ### 17. [休斯飞机／休斯研究实验室](cases/195-hughes.md) · 1960 首个可工作的激光器
 
+**经典故事｜1960 · 一颗红宝石让光成为新工具**
+
+![红宝石与光束](history/civilization/deep/classic-illustrations/195-hughes.svg)
+
+1960年梅曼在休斯研究实验室展示可工作的红宝石激光器。当时激光不仅是一种更亮的灯，关键是能从受激过程获得有特定性质的光。此后科研、加工、信息传输等领域发展出不同激光路线。
+
+**另一面：** 不能把后来所有激光应用归因于梅曼或一家实验室；早期晶体遗存的确切身份亦有不确定。
+
+[故事详情、证据与讨论题](history/civilization/deep/classic-stories.md#classic-195-hughes)
+
 **英文名：** Hughes Aircraft Company / Hughes Research Laboratories　·　**成立：** 1932，美国；飞机事业；实验室研究是后续阶段
 
 **创始人及关键人物：** 霍华德·休斯 Howard Hughes（1905–1976，飞机事业创办者）；西奥多·梅曼 Theodore H. Maiman（1927–2007，激光发明者，不是公司创始人）
@@ -607,6 +793,16 @@
 
 ### 18. [康宁 Corning](history/civilization/corning.md) · 1970 低损耗光纤
 
+**经典故事｜1970 · 让一束光在玻璃里走得更远**
+
+![玻璃纤维和信号](history/civilization/deep/classic-illustrations/corning.svg)
+
+光可以传递信息，却会在材料中逐渐损失。康宁团队在1970年取得低损耗光纤突破：公司史记载约16—17 dB，低于当时约20 dB目标。通过材料纯度和制造控制，人们才可逐步搭建远距离光通信。
+
+**另一面：** 数字为当时实验口径，不是现代每公里网络指标；更广泛的光网还需光源、放大、布线和协议。
+
+[故事详情、证据与讨论题](history/civilization/deep/classic-stories.md#classic-corning)
+
 **英文名：** Corning Incorporated　·　**成立：** 1851，美国麻萨诸塞州事业起点；1868 迁往纽约州康宁
 
 **创始人及关键人物：** 阿莫里·霍顿 Amory Houghton Sr.（1813–1882，玻璃事业奠基人）；霍顿家族；Robert Maurer、Donald Keck、Peter Schultz（低损耗光纤研究团队）
@@ -633,6 +829,16 @@
 
 ### 19. [通快 TRUMPF](history/civilization/trumpf.md) · 1985 自研 CO₂ 激光器
 
+**经典故事｜1985 · 光束为什么成为一把不接触工件的刀**
+
+![金属加工与激光源](history/civilization/deep/classic-illustrations/trumpf.svg)
+
+机床企业通快曾依赖外部激光源，1985年推出首台自研CO₂激光器，官方历史记载功率约1 kW。它将光源、工件运动和工艺控制整合进设备，使客户能够把光当作制造工具。
+
+**另一面：** 自研不是万能，功率不是唯一质量指标；需比较精度、维护、安全和每件合格产品成本。
+
+[故事详情、证据与讨论题](history/civilization/deep/classic-stories.md#classic-trumpf)
+
 **英文名：** TRUMPF SE + Co. KG　·　**成立：** 1923，德国斯图加特
 
 **创始人及关键人物：** 克里斯蒂安·通快 Christian Trumpf 与两位合作伙伴（收购 Julius Geiger 机械工场）；Berthold Leibinger（后续关键工程与经营领导者）
@@ -658,6 +864,16 @@
 [关键商业决策](history/civilization/deep/decisions.md#decision-trumpf) · [文明因果卡](history/civilization/deep/journey-cards.md#journey-trumpf) · [长篇决策](history/civilization/deep/strategy-atlas.md#index-trumpf) · [看企业图解](history/civilization/trumpf.svg) · [完整故事](history/civilization/trumpf.md)
 
 ### 20. [阿斯麦 ASML](cases/92-asml.md) · 1984 创立；EUV 进入量产
+
+**经典故事｜2010–2016 · 一台原型机为什么走了多年才进入产线**
+
+![光刻光路与晶圆](history/civilization/deep/classic-illustrations/92-asml.svg)
+
+ASML公司历史记录2010年交付EUV原型设备，2013年收购光源企业Cymer，2016年开始取得生产准备系统批量订单。只有光源还不够，精密光学、真空、控制、供应商和客户工艺必须同时满足要求。
+
+**另一面：** 单一机器并不自行制造芯片；商业量产门槛包含产能、可用率、良率、设备维护以及供应依赖。
+
+[故事详情、证据与讨论题](history/civilization/deep/classic-stories.md#classic-92-asml)
 
 **英文名：** ASML Holding N.V. (ASM Lithography)　·　**成立：** 1984，荷兰埃因霍温
 
@@ -691,6 +907,16 @@
 
 ### 21. [贝尔电话体系／贝尔实验室](cases/57-bell-system.md) · 1877 电话公司；1947 晶体管
 
+**经典故事｜1876 · 贝尔的第一句话为什么能穿过电线**
+
+![早期电话与听筒](history/civilization/deep/classic-illustrations/57-bell-system.svg)
+
+1876年3月10日，贝尔在实验中向助手托马斯·沃森发出可辨认的讲话，国会图书馆保存他的实验笔记。电话从传输信号迈向传递人声；1877年电话公司成立，之后交换网和长途线路让一对设备形成社会通信能力。
+
+**另一面：** 发明优先权存在多人贡献与争议；电话网络的集中经营也催生普遍服务和竞争制度。
+
+[故事详情、证据与讨论题](history/civilization/deep/classic-stories.md#classic-57-bell-system)
+
 **英文名：** Bell Telephone Company / American Telephone and Telegraph Company (AT&T) / Bell Labs　·　**成立：** 1877 贝尔电话公司；1885 AT&T；1925 贝尔实验室，美国
 
 **创始人及关键人物：** 亚历山大·格雷厄姆·贝尔 Alexander Graham Bell（1847–1922）；Gardiner Greene Hubbard、Thomas Sanders、Thomas Watson（资助与技术伙伴）；贝尔实验室为后续组织
@@ -717,6 +943,16 @@
 
 ### 22. [德州仪器 TI](cases/95-texas-instruments.md) · 1958 基尔比集成电路
 
+**经典故事｜1967 · 把计算器装进手里**
+
+![小型计算器与芯片](history/civilization/deep/classic-illustrations/95-texas-instruments.svg)
+
+1958年基尔比等人的集成电路实验留下了新的制造思路。到1967年，德州仪器Cal Tech手持计算器原型用集成电路把计算从大机箱向便携设备推进；后来与合作伙伴推出商业产品。技术的意义，是让曾经昂贵的计算变成可以随身获得的能力。
+
+**另一面：** 早期原型并非今天的小型显示计算器；不同芯片技术及企业共同推进大规模制造。
+
+[故事详情、证据与讨论题](history/civilization/deep/classic-stories.md#classic-95-texas-instruments)
+
 **英文名：** Texas Instruments Incorporated (TI), formerly Geophysical Service Inc.　·　**成立：** 1930 前身，1951 更名；美国得克萨斯州
 
 **创始人及关键人物：** Eugene McDermott、J. Clarence Karcher（GSI 早期）；Cecil Green、J. Erik Jonsson、Patrick Haggerty 等发展团队；Jack Kilby（IC 发明者，1958 年入职）
@@ -742,6 +978,16 @@
 [关键商业决策](history/civilization/deep/decisions.md#decision-95-texas-instruments) · [文明因果卡](history/civilization/deep/journey-cards.md#journey-95-texas-instruments) · [长篇决策](history/civilization/deep/strategy-atlas.md#index-95-texas-instruments) · [看企业图解](visuals/95-texas-instruments.svg) · [完整故事](cases/95-texas-instruments.md) · [重量级产品](products/95-texas-instruments.md) · [员工文化](culture/95-texas-instruments.md) · [中美薪酬与晋升](compensation/95-texas-instruments.md)
 
 ### 23. [仙童半导体](cases/96-fairchild.md) · 1959 平面工艺与单片集成电路方案
+
+**经典故事｜1957 · 八个人离开实验室，硅谷为何开始分枝**
+
+![实验人员与芯片家族](history/civilization/deep/classic-illustrations/96-fairchild.svg)
+
+1957年，八名研究工程师离开肖克利半导体实验室，在资金支持下建立仙童半导体。1959年的平面工艺使硅器件更适合重复制造。后来诺伊斯与摩尔等再创立英特尔，人才、技术和资本的流动形成企业谱系。
+
+**另一面：** 不是离职团队必然成功，仙童自身也经历人才流失、组织变化；没有神化创始者或虚构当时对白。
+
+[故事详情、证据与讨论题](history/civilization/deep/classic-stories.md#classic-96-fairchild)
 
 **英文名：** Fairchild Semiconductor　·　**成立：** 1957，美国加利福尼亚州
 
@@ -771,6 +1017,16 @@
 
 ### 24. [IBM](cases/66-ibm.md) · 1964 System/360
 
+**经典故事｜1997 · 当世界棋王遇到深蓝**
+
+![国际象棋与并行计算](history/civilization/deep/classic-illustrations/66-ibm.svg)
+
+1997年IBM深蓝击败当时的国际象棋世界冠军卡斯帕罗夫。它借助并行计算、高速搜索及棋类知识来择优，IBM记载可评估约每秒两亿个棋局位置。机器能在清晰规则下完成极高水平任务，推动了公众理解计算能力的边界。
+
+**另一面：** 棋类胜利不等于机器拥有普遍理解与智慧；任务定义、训练与验证场景非常重要。
+
+[故事详情、证据与讨论题](history/civilization/deep/classic-stories.md#classic-66-ibm)
+
 **英文名：** International Business Machines Corporation (IBM), formerly Computing-Tabulating-Recording Company　·　**成立：** 1911 企业合并；1924 改称 IBM，美国
 
 **创始人及关键人物：** Charles Ranlett Flint（1850–1934，组织合并）；Thomas J. Watson Sr.（1874–1956，1914 年加入的关键经营者）
@@ -798,6 +1054,16 @@
 [关键商业决策](history/civilization/deep/decisions.md#decision-66-ibm) · [文明因果卡](history/civilization/deep/journey-cards.md#journey-66-ibm) · [长篇决策](history/civilization/deep/strategy-atlas.md#index-66-ibm) · [看企业图解](visuals/66-ibm.svg) · [完整故事](cases/66-ibm.md) · [重量级产品](products/66-ibm.md) · [员工文化](culture/66-ibm.md) · [中美薪酬与晋升](compensation/66-ibm.md)
 
 ### 25. [英特尔](cases/08-intel.md) · 1971 4004；1978 8086
+
+**经典故事｜1969–1971 · 日本计算器订单怎样催生微处理器**
+
+![计算器和可编程芯片](history/civilization/deep/classic-illustrations/08-intel.svg)
+
+1969年日本Busicom向年轻的英特尔订购计算器芯片。霍夫、费金、马佐尔及Busicom的岛正利等参与开发可编程处理器，1971年4004用于计算器，英特尔随后取得面向其他客户销售的权利。计算能力从专用硬件逐渐走向可编程产品。
+
+**另一面：** 不能说英特尔单独发明所有微处理器技术，也不能用4004成功倒推其每一代芯片战略都正确。
+
+[故事详情、证据与讨论题](history/civilization/deep/classic-stories.md#classic-08-intel)
 
 **英文名：** Intel Corporation (Integrated Electronics)　·　**成立：** 1968，美国加州
 
@@ -827,6 +1093,16 @@
 
 ### 26. [Arm](cases/102-arm.md) · 1990 公司成立；低功耗指令集
 
+**经典故事｜1990 · 12名工程师为什么不从建晶圆厂开始**
+
+![芯片蓝图和合作设计](history/civilization/deep/classic-illustrations/102-arm.svg)
+
+Arm于1990年由Acorn、Apple与VLSI Technology合资创办。Arm技术历史回顾记载早期12名工程师。团队核心资产是低功耗处理器架构设计与伙伴授权，而不是自己拥有全部制造设备；由此逐渐形成芯片设计生态。
+
+**另一面：** 有合作伙伴并不保证授权模式没有冲突；收入、技术控制与生态开放之间需要治理。
+
+[故事详情、证据与讨论题](history/civilization/deep/classic-stories.md#classic-102-arm)
+
 **英文名：** Arm Holdings plc (Advanced RISC Machines)　·　**成立：** 1990，英国剑桥
 
 **创始人及关键人物：** Acorn Computers、Apple、VLSI Technology（合资创办）；Robin Saxby（首任CEO）；Sophie Wilson、Steve Furber（前期 ARM 架构工程师）
@@ -852,6 +1128,16 @@
 [关键商业决策](history/civilization/deep/decisions.md#decision-102-arm) · [文明因果卡](history/civilization/deep/journey-cards.md#journey-102-arm) · [长篇决策](history/civilization/deep/strategy-atlas.md#index-102-arm) · [看企业图解](visuals/102-arm.svg) · [完整故事](cases/102-arm.md) · [重量级产品](products/102-arm.md) · [员工文化](culture/102-arm.md) · [中美薪酬与晋升](compensation/102-arm.md)
 
 ### 27. [台积电 TSMC](cases/93-tsmc.md) · 1987 专业晶圆代工
+
+**经典故事｜1987 · 张忠谋为何承诺不做客户的芯片对手**
+
+![设计图纸与晶圆代工](history/civilization/deep/classic-illustrations/93-tsmc.svg)
+
+1987年台积电创立时，芯片设计制造通常由同一企业承担。张忠谋选择专注制造服务，把设计企业从自建晶圆厂的巨大资本约束中释放一部分。公司与客户共同提升工艺及良率，形成长期分工。
+
+**另一面：** 集中制造也可能产生供应和地缘风险；并非所有设计都由台积电生产，工艺与成本须按产品验证。
+
+[故事详情、证据与讨论题](history/civilization/deep/classic-stories.md#classic-93-tsmc)
 
 **英文名：** Taiwan Semiconductor Manufacturing Company Limited (TSMC)　·　**成立：** 1987，中国台湾新竹
 
@@ -879,6 +1165,16 @@
 
 ### 28. [三星电子](cases/94-samsung.md) · 1980年代 存储芯片；后发展显示
 
+**经典故事｜1983 · 一个家电企业为什么敢闯入存储芯片**
+
+![存储芯片与制造厂](history/civilization/deep/classic-illustrations/94-samsung.svg)
+
+三星官方历史记载了1983年首款64Kb DRAM。进入存储芯片不是把电视机生产线换个牌子，而是投入高精度工艺、工程人才、资本与反复的良率提升。即使市场已有技术领先者，也需要选择可持续的学习路线。
+
+**另一面：** 技术进入不等于立即盈利；存储产业价格周期性强，投资、良率、能耗与库存风险并存。
+
+[故事详情、证据与讨论题](history/civilization/deep/classic-stories.md#classic-94-samsung)
+
 **英文名：** Samsung Electronics Co., Ltd.　·　**成立：** 1969，韩国；三星集团创立于1938年
 
 **创始人及关键人物：** 李秉喆 Lee Byung-chul（1910–1987，三星集团创办人、电子业务创建领导者）；三星电子成立团队与技术伙伴
@@ -904,6 +1200,16 @@
 [关键商业决策](history/civilization/deep/decisions.md#decision-94-samsung) · [文明因果卡](history/civilization/deep/journey-cards.md#journey-94-samsung) · [长篇决策](history/civilization/deep/strategy-atlas.md#index-94-samsung) · [看企业图解](visuals/94-samsung.svg) · [完整故事](cases/94-samsung.md) · [重量级产品](products/94-samsung.md) · [员工文化](culture/94-samsung.md) · [中美薪酬与晋升](compensation/94-samsung.md)
 
 ### 29. [苹果](cases/03-apple.md) · 1977 Apple II；2007 iPhone
+
+**经典故事｜1984 · 一把锤子砸开的个人电脑想象**
+
+![个人计算与巨型屏幕象征](history/civilization/deep/classic-illustrations/03-apple.svg)
+
+1984年超级碗广告里，一位女性将大锤投向象征集权的大屏幕。苹果用它表达个人计算和自由创造，随后推出Macintosh，首发价2495美元、内存128KB。图形界面和鼠标把复杂操作变得直观，广告必须经真实软件和采购需求检验。
+
+**另一面：** 广告并非对IBM真实屏幕的攻击，也未直接击败IBM兼容机；不复制受保护的广告原画面。
+
+[故事详情、证据与讨论题](history/civilization/deep/classic-stories.md#classic-03-apple)
 
 **英文名：** Apple Inc. (Apple Computer Company)　·　**成立：** 1976，美国加州
 
@@ -932,6 +1238,16 @@
 [关键商业决策](history/civilization/deep/decisions.md#decision-03-apple) · [文明因果卡](history/civilization/deep/journey-cards.md#journey-03-apple) · [长篇决策](history/civilization/deep/strategy-atlas.md#index-03-apple) · [看企业图解](visuals/03-apple.svg) · [完整故事](cases/03-apple.md) · [重量级产品](products/03-apple.md) · [员工文化](culture/03-apple.md) · [中美薪酬与晋升](compensation/03-apple.md)
 
 ### 30. [微软](cases/10-microsoft.md) · 1980年代 MS-DOS；Windows
+
+**经典故事｜1981–1990年代 · Windows生态的成功也带来了反垄断审查**
+
+![电脑软件与公平竞争](history/civilization/deep/classic-illustrations/10-microsoft.svg)
+
+1981年IBM PC选择微软MS-DOS。非独家授权让软件可随不同厂商的兼容机销售，软件生态逐渐扩大。进入1990年代，微软的部分许可行为受到美国司法部审查，显示平台从扩大市场到限制竞争之间存在边界。
+
+**另一面：** 不能把所有兼容机成功归于微软；企业强大不证明每个合同都公平，法律事实与商业分析分别呈现。
+
+[故事详情、证据与讨论题](history/civilization/deep/classic-stories.md#classic-10-microsoft)
 
 **英文名：** Microsoft Corporation　·　**成立：** 1975，美国新墨西哥州阿尔伯克基
 
@@ -967,6 +1283,16 @@
 
 ### 31. [思科](cases/115-cisco.md) · 1984 创立；网络路由器
 
+**经典故事｜1984 · 不能对话的两个网络让夫妻团队看到市场**
+
+![两张网络与路由设备](history/civilization/deep/classic-illustrations/115-cisco.svg)
+
+思科公司历史记录1984年由莱昂纳德·波萨克与桑迪·勒纳创立。大学计算机网络中存在不同协议和互通障碍，团队商业化多协议路由能力。路由器的价值不只是运算速度，而是帮助不同机器找到彼此。
+
+**另一面：** 最初的科研网络软件与机构贡献不能被抹去；尽管路由互通，网络仍有可靠性和安全治理要求。
+
+[故事详情、证据与讨论题](history/civilization/deep/classic-stories.md#classic-115-cisco)
+
 **英文名：** Cisco Systems, Inc.　·　**成立：** 1984，美国加州
 
 **创始人及关键人物：** 伦纳德·博萨克 Leonard Bosack、桑迪·勒纳 Sandy Lerner
@@ -993,6 +1319,16 @@
 
 ### 32. [华为](cases/113-huawei.md) · 1987 创立；交换机到移动通信
 
+**经典故事｜1987–1995 · 从代理商到自己设计农村交换机**
+
+![村镇通信与交换机](history/civilization/deep/classic-illustrations/113-huawei.svg)
+
+华为公司时间线记载1987年以代理交换设备起步，1990年开始自主PBX研发，1992年推出农村数字交换方案C&C08，1995年销售约15亿元、主要来自农村市场。较小场景给企业机会了解客户、建立研发和服务能力。
+
+**另一面：** 具体首发时间采用企业史口径；后续增长还取决于研发、客户、全球供应链、合规与通信安全。
+
+[故事详情、证据与讨论题](history/civilization/deep/classic-stories.md#classic-113-huawei)
+
 **英文名：** Huawei Technologies Co., Ltd.　·　**成立：** 1987，中国深圳
 
 **创始人及关键人物：** 任正非 Ren Zhengfei（1944–，主要创办人）；早期创业团队
@@ -1018,6 +1354,16 @@
 [关键商业决策](history/civilization/deep/decisions.md#decision-113-huawei) · [文明因果卡](history/civilization/deep/journey-cards.md#journey-113-huawei) · [长篇决策](history/civilization/deep/strategy-atlas.md#index-113-huawei) · [看企业图解](visuals/113-huawei.svg) · [完整故事](cases/113-huawei.md) · [重量级产品](products/113-huawei.md) · [员工文化](culture/113-huawei.md) · [中美薪酬与晋升](compensation/113-huawei.md)
 
 ### 33. [谷歌](cases/02-google.md) · 1998 搜索；2017 Transformer 论文
+
+**经典故事｜1998 · 斯坦福宿舍里的搜索引擎和第一张支票**
+
+![网页链接与查询框](history/civilization/deep/classic-illustrations/02-google.svg)
+
+拉里·佩奇与谢尔盖·布林在斯坦福研究用网页链接评价页面重要性的搜索引擎。Google公司历史记载1998年安迪·贝托尔斯海姆提供10万美元支票；论文中的原型数据库包含至少2400万网页。研究成果需要服务器、资金和产品化。
+
+**另一面：** 搜索排名不是绝对真理，广告、数据隐私与平台影响力必须治理；第一张投资支票不是后来成功的唯一原因。
+
+[故事详情、证据与讨论题](history/civilization/deep/classic-stories.md#classic-02-google)
 
 **英文名：** Google LLC (Alphabet Inc. 旗下)　·　**成立：** 1998，美国加州
 
@@ -1047,6 +1393,16 @@
 
 ### 34. [亚马逊／AWS](cases/01-amazon.md) · 1995 网上书店；2006 S3、EC2
 
+**经典故事｜2006 · 15美分，让小公司不必先买硬盘**
+
+![创业者与共享存储](history/civilization/deep/classic-illustrations/01-amazon.svg)
+
+2006年3月AWS推出S3。首发公告及AWS博客记录每GB每月15美分的存储费用，开发者可以按需存取数据；随后EC2提供按需计算。把大企业内部资源抽象成服务，使创业者不必把全部资金先投入机房。
+
+**另一面：** 首发历史价格不是当前报价；云也有故障、迁移、锁定和费用不可预测风险。
+
+[故事详情、证据与讨论题](history/civilization/deep/classic-stories.md#classic-01-amazon)
+
 **英文名：** Amazon.com, Inc. / Amazon Web Services (AWS)　·　**成立：** 1994，美国华盛顿州区域；1995 网站上线
 
 **创始人及关键人物：** 杰夫·贝索斯 Jeff Bezos（1964–）；早期团队；Andy Jassy（AWS 后续关键领导者）
@@ -1075,6 +1431,16 @@
 
 ### 35. [腾讯](cases/05-tencent.md) · 1999 QQ；2011 微信
 
+**经典故事｜2014–2016 · 一只春节红包怎样改变支付习惯**
+
+![手机红包与商户支付](history/civilization/deep/classic-illustrations/05-tencent.svg)
+
+春节红包是一种熟悉的社交礼仪。微信把礼仪移到手机上，使发红包、收红包成为支付入口；腾讯2015年报披露2016春节假期六天交换超过320亿个微信红包。腾讯由社交扩展到支付、服务和游戏生态，但游戏仍是集团重要收入支柱。
+
+**另一面：** 红包数量并非唯一用户数或支付利润；数字支付仍须防诈骗、保护隐私，游戏注意消费和未成年人保护。
+
+[故事详情、证据与讨论题](history/civilization/deep/classic-stories.md#classic-05-tencent)
+
 **英文名：** Tencent Holdings Limited　·　**成立：** 1998，中国深圳
 
 **创始人及关键人物：** 马化腾 Pony Ma、张志东 Tony Zhang、许晨晔 Daniel Xu、陈一丹 Charles Chen、曾李青 Jason Zeng
@@ -1101,6 +1467,16 @@
 
 ### 36. [Visa](cases/137-visa.md) · 1958 BankAmericard；后来 Visa 网络
 
+**经典故事｜1970年代 · 同一张卡为什么能在不同商店使用**
+
+![银行卡与跨行网络](history/civilization/deep/classic-illustrations/137-visa.svg)
+
+银行卡若只能在自己开户银行和少数商户使用，便利性非常有限。银行通过共同网络、清算规则和商户接入形成更大支付体系，Visa的组织演进是代表。消费者付款时，发卡行、收单行和网络分别完成工作。
+
+**另一面：** Visa通常不是发卡贷款的银行，不把全部刷卡金额计作收入；费用、隐私、争议处理和竞争同样重要。
+
+[故事详情、证据与讨论题](history/civilization/deep/classic-stories.md#classic-137-visa)
+
 **英文名：** Visa Inc. (BankAmericard network heritage)　·　**成立：** 1958 BankAmericard；1970 联盟组织；1976 Visa 品牌；美国
 
 **创始人及关键人物：** Bank of America 发起早期卡项目；迪伊·霍克 Dee Hock（1929–2022，联盟组织创办领导者）
@@ -1126,6 +1502,16 @@
 [关键商业决策](history/civilization/deep/decisions.md#decision-137-visa) · [文明因果卡](history/civilization/deep/journey-cards.md#journey-137-visa) · [长篇决策](history/civilization/deep/strategy-atlas.md#index-137-visa) · [看企业图解](visuals/137-visa.svg) · [完整故事](cases/137-visa.md) · [重量级产品](products/137-visa.md) · [员工文化](culture/137-visa.md) · [中美薪酬与晋升](compensation/137-visa.md)
 
 ### 37. [摩根大通](cases/78-jpmorgan.md) · 2000 现代金融集团合并
+
+**经典故事｜1907–1913 · 银行恐慌为什么不能永远靠一位银行家**
+
+![银行挤兑与公共制度](history/civilization/deep/classic-illustrations/78-jpmorgan.svg)
+
+1907年金融恐慌时，美国缺少现代中央银行机制。J. P. Morgan及其他金融人士和公共机构参与协调危机应对。美联储历史研究指出该危机推动金融改革，1913年联邦储备体系成立。私人金融协调能救急，但不能成为公共稳定的唯一制度。
+
+**另一面：** 市场救助涉及公平、利益冲突和道德风险；不把解决危机完全归于摩根一个人。
+
+[故事详情、证据与讨论题](history/civilization/deep/classic-stories.md#classic-78-jpmorgan)
 
 **英文名：** JPMorgan Chase & Co.　·　**成立：** 2000，J.P. Morgan与Chase合并；企业传承可追溯1799
 
@@ -1159,6 +1545,16 @@
 
 ### 38. [英伟达 NVIDIA](cases/51-nvidia.md) · 1999 GPU；2006 CUDA
 
+**经典故事｜2012 · 游戏显卡为什么帮助机器识别照片**
+
+![图像识别与图形芯片](history/civilization/deep/classic-illustrations/51-nvidia.svg)
+
+2012年Alex Krizhevsky、Ilya Sutskever、Geoffrey Hinton发表深度卷积网络研究，使用高效GPU实现训练，ImageNet实验误差大幅改善。游戏图形擅长并行计算，经过算法和软件生态推进，GPU成为科研及AI的重要计算工具。
+
+**另一面：** 论文成功属于研究者和多方技术共同努力，不能归于英伟达一家公司；训练数据、算力成本与模型风险仍须验收。
+
+[故事详情、证据与讨论题](history/civilization/deep/classic-stories.md#classic-51-nvidia)
+
 **英文名：** NVIDIA Corporation　·　**成立：** 1993，美国加州
 
 **创始人及关键人物：** 黄仁勋 Jensen Huang（1963–）、Chris Malachowsky、Curtis Priem
@@ -1187,6 +1583,16 @@
 
 ### 39. [OpenAI](cases/52-openai.md) · 2015 创立；2022 ChatGPT
 
+**经典故事｜2022 · ChatGPT为什么先让公众对话**
+
+![研究模型与聊天界面](history/civilization/deep/classic-illustrations/52-openai.svg)
+
+2022年11月30日，OpenAI发布ChatGPT研究预览，让原本主要由技术人士测试的语言模型变成公众可以通过自然语言交互的产品。用户可从写作、提问和代码中发现用途；反馈也暴露模型自信地答错等限制。
+
+**另一面：** 受欢迎不代表回答可靠。公司公告明确列出错误与偏差等局限；涉及重要决定需要独立核验、安全与隐私边界。
+
+[故事详情、证据与讨论题](history/civilization/deep/classic-stories.md#classic-52-openai)
+
 **英文名：** OpenAI　·　**成立：** 2015，美国旧金山；最初为非营利 AI 研究组织
 
 **创始人及关键人物：** Sam Altman、Elon Musk（成立时联合主席）；Greg Brockman（初任 CTO）、Ilya Sutskever（研究总监）；Trevor Blackwell、Vicki Cheung、Andrej Karpathy、Durk Kingma、John Schulman、Pamela Vagata、Wojciech Zaremba（公告所列其他创办成员）
@@ -1214,6 +1620,16 @@
 [关键商业决策](history/civilization/deep/decisions.md#decision-52-openai) · [文明因果卡](history/civilization/deep/journey-cards.md#journey-52-openai) · [长篇决策](history/civilization/deep/strategy-atlas.md#index-52-openai) · [看企业图解](visuals/52-openai.svg) · [完整故事](cases/52-openai.md) · [重量级产品](products/52-openai.md) · [员工文化](culture/52-openai.md) · [中美薪酬与晋升](compensation/52-openai.md)
 
 ### 40. [SpaceX](cases/43-spacex.md) · 2010 Falcon 9；2015 一级回收
+
+**经典故事｜2006–2008 · Falcon 1从试验走到入轨**
+
+![火箭与地球轨道](history/civilization/deep/classic-illustrations/43-spacex.svg)
+
+SpaceX早期以Falcon 1试验技术，经过尝试后于2008年9月实现入轨。NASA任务资料记录2006年商业轨道运输开发支持、2008年底16亿美元12次空间站补给合同。真正的生意是按任务交付，而不只是一次飞行的视觉震撼。
+
+**另一面：** 商业航天依赖政府采购、监管与安全验证；试验成功不等于所有后续任务可承担同样风险。
+
+[故事详情、证据与讨论题](history/civilization/deep/classic-stories.md#classic-43-spacex)
 
 **英文名：** Space Exploration Technologies Corp. (SpaceX)　·　**成立：** 2002，美国加州
 
@@ -1247,6 +1663,16 @@
 
 ### 41. [辉瑞 Pfizer](history/civilization/companies/pfizer.md) · 1940年代青霉素规模化
 
+**经典故事｜1944 · 发霉的发现怎样变成可获得的药**
+
+![微生物与发酵工场](history/civilization/deep/classic-illustrations/pfizer.svg)
+
+1928年弗莱明观察到青霉素现象，后来研究人员推进其药用研究。战时需求让科研机构、政府和多家制药厂合作提高产量，辉瑞1944年在布鲁克林建设工业青霉素生产设施。要把少量实验样品变成可使用药物，需要发酵、纯化、质控和供应。
+
+**另一面：** 不能把青霉素发现归于辉瑞；有效抗生素也需要合理使用与监测耐药，不提供个体医疗建议。
+
+[故事详情、证据与讨论题](history/civilization/deep/classic-stories.md#classic-pfizer)
+
 **英文名：** Pfizer Inc.　·　**成立：** 1849，美国纽约布鲁克林
 
 **创始人及关键人物：** 查尔斯·辉瑞 Charles Pfizer（化学方向）；查尔斯·厄哈特 Charles Erhart（糖果制造技术、表兄弟）
@@ -1272,6 +1698,16 @@
 [关键商业决策](history/civilization/deep/decisions.md#decision-pfizer) · [文明因果卡](history/civilization/deep/journey-cards.md#journey-pfizer) · [长篇决策](history/civilization/deep/strategy-atlas.md#index-pfizer) · [看企业图解](history/civilization/companies/pfizer.svg) · [完整故事](history/civilization/companies/pfizer.md) · [重量级产品](history/civilization/companies/pfizer-products.md) · [员工文化](history/civilization/companies/pfizer.md#culture) · [中美薪酬与晋升](history/civilization/companies/pfizer.md#pay)
 
 ### 42. [默沙东 Merck & Co.](history/civilization/companies/merck.md) · 从化学品走向疫苗及创新药
+
+**经典故事｜2004 · Vioxx为什么必须退出市场**
+
+![药品研究与停止标记](history/civilization/deep/classic-illustrations/merck.svg)
+
+默沙东2004年公告自愿全球撤回Vioxx（罗非昔布）。公司披露一项长期随机对照临床试验发现，相比安慰剂组，部分心血管事件相对风险增加。它说明上市后的证据同样可能改变药品的收益风险判断，不能为了既有收入忽视新的安全信号。
+
+**另一面：** 撤市不能抹去已经造成的伤害，也不证明早期所有监督已妥当。药物的安全分析必须依据具体人群及证据，不给用药建议。
+
+[故事详情、证据与讨论题](history/civilization/deep/classic-stories.md#classic-merck)
 
 **英文名：** Merck & Co., Inc.（美国；国际商号MSD）　·　**成立：** 1891，美国纽约
 
@@ -1299,6 +1735,16 @@
 
 ### 43. [罗氏 Roche（含Genentech）](history/civilization/companies/roche.md) · 1976 重组DNA商业化；1998 Herceptin
 
+**经典故事｜1998 · 找到癌细胞的标志，比给所有人同一种药更重要**
+
+![检测仪与靶点](history/civilization/deep/classic-illustrations/roche.svg)
+
+1998年FDA批准Genentech的Herceptin，同时批准DAKO相关HER2检测。先识别特定分子标志，再选择对应治疗，使检测和治疗形成互补关系。罗氏早期控股Genentech，2009年全资收购；团队边界应分别说明。
+
+**另一面：** 不是所有癌症患者都适用这种靶向治疗，也有副作用和耐药；不能把相关诊断与科学发现归于罗氏独自完成。
+
+[故事详情、证据与讨论题](history/civilization/deep/classic-stories.md#classic-roche)
+
 **英文名：** Roche Holding AG；Genentech 是旗下公司　·　**成立：** 1896，瑞士巴塞尔
 
 **创始人及关键人物：** Fritz Hoffmann-La Roche；Genentech 创办人 Robert Swanson、Herbert Boyer（1976）
@@ -1324,6 +1770,16 @@
 [关键商业决策](history/civilization/deep/decisions.md#decision-roche) · [文明因果卡](history/civilization/deep/journey-cards.md#journey-roche) · [长篇决策](history/civilization/deep/strategy-atlas.md#index-roche) · [看企业图解](history/civilization/companies/roche.svg) · [完整故事](history/civilization/companies/roche.md) · [重量级产品](history/civilization/companies/roche-products.md) · [员工文化](history/civilization/companies/roche.md#culture) · [中美薪酬与晋升](history/civilization/companies/roche.md#pay)
 
 ### 44. [诺华 Novartis](history/civilization/companies/novartis.md) · 2001 Gleevec；2017 Kymriah
+
+**经典故事｜2001 · 给异常信号踩刹车，改变白血病治疗**
+
+![分子异常与靶点](history/civilization/deep/classic-illustrations/novartis.svg)
+
+2001年FDA批准诺华的伊马替尼用于特定慢性髓性白血病患者。研究者从异常分子信号出发，研发抑制相关激酶的药物，让医学从按疾病名称向分子机制更精准地推进。临床试验连接实验设想与治疗决策。
+
+**另一面：** 初始批准适应证有限；疗效、安全、耐药和价格可及性仍需纳入，不能说药物治愈所有患者。
+
+[故事详情、证据与讨论题](history/civilization/deep/classic-stories.md#classic-novartis)
 
 **英文名：** Novartis AG　·　**成立：** 1996，瑞士巴塞尔；Ciba-Geigy与Sandoz合并
 
@@ -1351,6 +1807,16 @@
 
 ### 45. [礼来 Eli Lilly](history/civilization/companies/lilly.md) · 1923 胰岛素商业供给
 
+**经典故事｜1922 · 一项大学发现怎样及时送进医院**
+
+![大学研究与药品生产](history/civilization/deep/classic-illustrations/lilly.svg)
+
+1922年多伦多大学研究团队推进胰岛素临床应用，并与礼来合作解决提纯、大规模生产和质量稳定。FDA历史展览记录当年夏末供给逐步扩大到更多诊所。患者的需要使发现不再停留在论文和少量样品。
+
+**另一面：** 不是礼来独自发现胰岛素；药物发明、生产、可获得性和价格公平是不同问题。
+
+[故事详情、证据与讨论题](history/civilization/deep/classic-stories.md#classic-lilly)
+
 **英文名：** Eli Lilly and Company　·　**成立：** 1876，美国印第安纳波利斯
 
 **创始人及关键人物：** Eli Lilly（1838–1898，药剂师、内战退伍军人）
@@ -1376,6 +1842,16 @@
 [关键商业决策](history/civilization/deep/decisions.md#decision-lilly) · [文明因果卡](history/civilization/deep/journey-cards.md#journey-lilly) · [长篇决策](history/civilization/deep/strategy-atlas.md#index-lilly) · [看企业图解](history/civilization/companies/lilly.svg) · [完整故事](history/civilization/companies/lilly.md) · [重量级产品](history/civilization/companies/lilly-products.md) · [员工文化](history/civilization/companies/lilly.md#culture) · [中美薪酬与晋升](history/civilization/companies/lilly.md#pay)
 
 ### 46. [因美纳 Illumina](history/civilization/companies/illumina.md) · 2007 测序平台商业化
+
+**经典故事｜2021–2024 · 测序平台买下下游公司，为什么又要拆出去**
+
+![测序平台与独立竞争者](history/civilization/deep/classic-illustrations/illumina.svg)
+
+因美纳的测序工具让许多检测企业研发产品。它收购GRAIL后引发竞争监管争议：平台若同时控制下游企业，其他客户能否仍公平获得基础服务？2024年6月因美纳公告完成GRAIL分拆，后者成为独立上市公司。
+
+**另一面：** 创新并购的技术理由不自动消除排除竞争风险；早癌检测仍需明确用途、临床有效性及监管证据。
+
+[故事详情、证据与讨论题](history/civilization/deep/classic-stories.md#classic-illumina)
 
 **英文名：** Illumina, Inc.　·　**成立：** 1998，美国圣迭戈
 
@@ -1403,6 +1879,16 @@
 
 ### 47. [CRISPR Therapeutics](history/civilization/companies/crispr.md) · 2023 Casgevy 首次FDA批准
 
+**经典故事｜2023 · 基因剪刀走进医院，但不是万能的橡皮擦**
+
+![基因编辑与医院](history/civilization/deep/classic-illustrations/crispr.svg)
+
+2023年FDA批准Vertex与CRISPR Therapeutics合作的Casgevy用于符合条件的镰状细胞病患者。它把基因编辑从实验室变为严格限定的临床产品。整个体系涉及患者选择、细胞制造、临床证据、医院能力与随访。
+
+**另一面：** 基因编辑不是一次剪切就治疗所有疾病，不是可自助操作的技术；适应证、长期风险和高成本限制必须判断。
+
+[故事详情、证据与讨论题](history/civilization/deep/classic-stories.md#classic-crispr)
+
 **英文名：** CRISPR Therapeutics AG　·　**成立：** 2013，瑞士创业谱系；美国研发业务（公司自2013成立）
 
 **创始人及关键人物：** Emmanuelle Charpentier（微生物学家）；Rodger Novak（医生及生物科技创业者）；Shaun Foy（投资及经营）
@@ -1428,6 +1914,16 @@
 [关键商业决策](history/civilization/deep/decisions.md#decision-crispr) · [文明因果卡](history/civilization/deep/journey-cards.md#journey-crispr) · [长篇决策](history/civilization/deep/strategy-atlas.md#index-crispr) · [看企业图解](history/civilization/companies/crispr.svg) · [完整故事](history/civilization/companies/crispr.md) · [重量级产品](history/civilization/companies/crispr-products.md) · [员工文化](history/civilization/companies/crispr.md#culture) · [中美薪酬与晋升](history/civilization/companies/crispr.md#pay)
 
 ### 48. [BioNTech](history/civilization/companies/biontech.md) · 2020-21 mRNA疫苗
+
+**经典故事｜2020 · 从肿瘤研究的平台转向新疫苗**
+
+![mRNA平台与临床关卡](history/civilization/deep/classic-illustrations/biontech.svg)
+
+BioNTech曾长期探索mRNA技术与疾病治疗，2020年与辉瑞联合开发新冠候选疫苗。技术平台可以较快产生候选方案，但企业与科研人员还需要试验、生产、运输和持续安全监测，才能让产品进入真实社会。
+
+**另一面：** 设计速度不等于安全有效；不同人群、变异和适应证的证据必须分别评估，不把单次成功泛化所有疾病。
+
+[故事详情、证据与讨论题](history/civilization/deep/classic-stories.md#classic-biontech)
 
 **英文名：** BioNTech SE　·　**成立：** 2008，德国美因茨
 
@@ -1455,6 +1951,16 @@
 
 ### 49. [美敦力 Medtronic](history/civilization/companies/medtronic.md) · 1957 电池供电起搏器
 
+**经典故事｜1957 · 一场停电为什么推动电池起搏器**
+
+![医院供电与心脏设备](history/civilization/deep/classic-illustrations/medtronic.svg)
+
+美敦力企业史记录1957年停电使外部供电心脏设备暴露风险，工程师厄尔·巴肯与医生合作，在约四周内做出电池供电的起搏设备。医疗产品的可靠性不只是平常工作，而是特殊情况下仍要保护患者。
+
+**另一面：** 原型完成时间不等于上市时间；今天的医疗器械需要系统临床与安全验证，不能凭故事自行制作或使用。
+
+[故事详情、证据与讨论题](history/civilization/deep/classic-stories.md#classic-medtronic)
+
 **英文名：** Medtronic plc　·　**成立：** 1949，美国明尼阿波利斯（历史起点）
 
 **创始人及关键人物：** Earl Bakken（电子工程师）；Palmer Hermundslie（共同创办者）；心外科医生 Walton Lillehei（早期合作）
@@ -1480,6 +1986,16 @@
 [关键商业决策](history/civilization/deep/decisions.md#decision-medtronic) · [文明因果卡](history/civilization/deep/journey-cards.md#journey-medtronic) · [长篇决策](history/civilization/deep/strategy-atlas.md#index-medtronic) · [看企业图解](history/civilization/companies/medtronic.svg) · [完整故事](history/civilization/companies/medtronic.md) · [重量级产品](history/civilization/companies/medtronic-products.md) · [员工文化](history/civilization/companies/medtronic.md#culture) · [中美薪酬与晋升](history/civilization/companies/medtronic.md#pay)
 
 ### 50. [赛默飞 Thermo Fisher](history/civilization/companies/thermofisher.md) · 2006 科研仪器与耗材平台
+
+**经典故事｜2014 · 为什么每间实验室都需要看不见的科研供应链**
+
+![仪器与耗材工作台](history/civilization/deep/classic-illustrations/thermofisher.svg)
+
+2014年Life Technologies加入赛默飞体系，后者把实验室设备、试剂耗材和生物技术平台进一步组合。研究者不必为每一种常用工具从零制造，可把时间用于提出问题、实验与验证。
+
+**另一面：** 设备丰富不代表每次实验可信；校准、批次一致、方法适用性、数据重现和供应依赖仍需评估。
+
+[故事详情、证据与讨论题](history/civilization/deep/classic-stories.md#classic-thermofisher)
 
 **英文名：** Thermo Fisher Scientific Inc.　·　**成立：** 2006，美国；Thermo Electron与Fisher Scientific合并
 

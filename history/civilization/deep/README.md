@@ -1,5 +1,7 @@
 # 商业文明图解地图 · 深度阅读
 
+**V3.5 经典故事：** [50家企业经典故事图册](classic-stories.md) · [反应停与泰诺：商业责任与安全](responsibility.md)。新增52张原创图解及2张原创事件插画，核心50席不变。
+
 **V3.3 延伸：** [50席长案例图谱](strategy-atlas.md) · [29个新增长案例](strategy-stories.md) · [互动版](https://zgpeace.github.io/business-empires/#decisions)。原50席不变，52篇历史决策长案例覆盖50家（IBM、苹果各有两个节点），[每篇独立图解](strategy-atlas.md)。
 
 [回到新版50家](../../../README.md)

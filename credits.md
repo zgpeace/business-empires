@@ -2,6 +2,15 @@
 
 [回到首页](README.md)
 
+## V3.5 经典故事与责任专题
+
+[50家企业经典故事图册](history/civilization/deep/classic-stories.md)和[药品责任专题](history/civilization/deep/responsibility.md)的52张原创矢量场景图说明历史对象、制度与事件，不代表历史实拍或第三方原始图表。文中数据对应各自公开证据。
+
+- [反应停：审评人员的艺术想象](history/civilization/deep/classic-illustrations/thalidomide.jpg)：生成式原创插画，匿名人物而非真实肖像；不含史料照片。
+- [泰诺召回：药师与安全人员撤回产品的艺术想象](history/civilization/deep/classic-illustrations/tylenol.jpg)：生成式原创插画，非历史照片、品牌包装或作案过程的复刻。
+- 两篇附录中引用的史料、监管文件和报道只提供出处链接。原来的月光社与Mac插画在图册中再次出现，沿用此前的版权与说明。全仓早期外部图片许可尚未在此轮逐项审计。
+
+
 ## V3.4 核心故事图解与序言
 
 [52篇独立决策故事](history/civilization/deep/strategy-atlas.md)配有52张本书原创矢量机制图；[序言](PREFACE.md)两张原创图使用注明的教学假设和OECD/WHO公开数据。新图内容为原创表达，不复制第三方图表样式。

@@ -453,3 +453,26 @@ for name in ("value-cooperation.svg","japan-wellbeing.svg"):
     assert name in (root/"PREFACE.md").read_text()
     assert (root/"history/civilization/deep/story-illustrations"/name).is_file()
 print("PASS: 50 curated companies, 52 independent long decisions with 52 distinct diagrams, preface and 2 editorial illustrations")
+
+# V3.5: exactly 50 core vignettes, one unique new diagram each and two external responsibility stories.
+classic=json.loads((root/"history/civilization/deep/classic-stories.json").read_text())
+assert len(classic["stories"])==50 and {r["slug"] for r in classic["stories"]}==slugs
+assert len(classic["responsibility"])==2 and not ({r["slug"] for r in classic["responsibility"]}&slugs)
+all_classics=classic["stories"]+classic["responsibility"]
+assert len({r["figure"] for r in all_classics})==52
+for r in all_classics:
+    assert all(r[k] for k in ("title","story","risk","question","datum","source"))
+    assert all(u.startswith("https://") for u in r["source"])
+    path,anchor=r["path"].split("#",1)
+    chapter=(root/path).read_text()
+    assert f'<a name="{anchor}"></a>' in chapter
+    section=chapter.split(f'<a name="{anchor}"></a>',1)[1].split('<a name="',1)[0]
+    assert f"](classic-illustrations/{Path(r['figure']).name})" in section
+    node=ElementTree.parse(root/r["figure"]).getroot()
+    assert node.find("s:title",ns) is not None and node.find("s:desc",ns) is not None and node.get("viewBox")
+    if r.get("illustration"):
+        assert (root/r["illustration"]).is_file() and f"](classic-illustrations/{Path(r['illustration']).name})" in section
+    else:
+        assert f"]({r['path']})" in home and f"]({r['figure']})" in home
+assert home.count("**经典故事｜")==50
+print("PASS: 50 classic company stories, 52 original diagrams and 2 responsibility illustrations, no additional core seats")

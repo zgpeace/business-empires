@@ -345,3 +345,11 @@ body:has(dialog[open]){overflow:hidden}
 .strategy-card > .visual-open,.strategy-related > .visual-open{margin:10px 0 6px}.strategy-related{border-top:1px solid var(--line, #d3dbe3);padding-top:15px;margin-top:12px}.strategy-related h4{margin:0 0 6px}
 
 .story-feature{display:flex;flex-direction:column;min-width:0}.story-feature .card-pad{padding:14px 16px 18px;flex:1}.story-feature h3{font-size:21px;margin:0 0 8px}.story-feature .visual-open{border-bottom:1px solid var(--line);padding:4px}
+
+.classic-vignette{margin:18px 0;padding:15px 0 19px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);min-width:0}
+.classic-vignette h4{font-size:21px;line-height:1.35;margin:6px 0 12px}
+.classic-vignette .visual-open{width:100%;border-radius:12px}
+.classic-vignette p{font-size:15px;line-height:1.65;margin:12px 0}
+.classic-vignette .classic-risk{border-left:3px solid #a67840;padding-left:10px;color:var(--muted)}
+.responsibility-card{display:flex;flex-direction:column;min-width:0}.responsibility-card .card-pad{padding:16px;flex:1}.responsibility-card h3{font-size:21px;margin:0 0 8px}.responsibility-card .visual-open{border-bottom:1px solid var(--line)}
+@media(max-width:760px){.classic-vignette h4,.responsibility-card h3{font-size:18px}}

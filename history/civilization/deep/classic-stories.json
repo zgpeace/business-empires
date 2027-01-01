@@ -1,0 +1,901 @@
+{
+  "version": "3.5",
+  "stories": [
+    {
+      "slug": "60-boulton-watt",
+      "name": "博尔顿与瓦特",
+      "year": "1775",
+      "title": "满月之夜，发明家遇见制造商",
+      "story": "18世纪英国的制造商、医生与自然研究者在满月附近聚会，便于借月光出行。瓦特掌握独立冷凝器，博尔顿带来工场、人脉与商业组织能力。1775年两人合作，不再只是卖发明，而是让矿主获得可安装、维护的动力设备。",
+      "risk": "俱乐部没有正式会议纪要；不能编造某次聚会的对白。蒸汽动力也伴随煤炭污染与劳动条件问题。",
+      "question": "科学成果怎样通过分工成为普通人可用的技术？",
+      "datum": "伯明翰月光社",
+      "scene": "满月下的跨学科聚会",
+      "figure": "history/civilization/deep/classic-illustrations/60-boulton-watt.svg",
+      "path": "history/civilization/deep/classic-stories.md#classic-60-boulton-watt",
+      "source": [
+        "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article-abstract/579331392"
+      ],
+      "decision": "history/civilization/deep/strategy-stories.md#strategy-60-boulton-watt",
+      "extraIllustration": "history/civilization/deep/story-illustrations/lunar-society.jpg"
+    },
+    {
+      "slug": "56-standard-oil",
+      "name": "标准石油",
+      "year": "1911",
+      "title": "洛克菲勒的帝国为什么被拆开",
+      "story": "标准石油把炼油、运输和销售组织成大型网络，规模降低部分成本，但市场力量也能用于排挤对手。1911年美国最高法院判决这种组合不合理限制贸易，并要求拆分。曾推动石油产品标准化的组织，最终也成为竞争制度的著名警示。",
+      "risk": "低价、效率与市场份额不是垄断行为的免责理由；不把拆分后的行业所有成果归因于拆分。",
+      "question": "如果一种商业方式让客户暂时受益，却让新对手无法进入，长期会如何？",
+      "datum": "最高法院 1911",
+      "scene": "炼油厂与法院",
+      "figure": "history/civilization/deep/classic-illustrations/56-standard-oil.svg",
+      "path": "history/civilization/deep/classic-stories.md#classic-56-standard-oil",
+      "source": [
+        "https://www.govinfo.gov/content/pkg/USREPORTS-221/pdf/USREPORTS-221-1.pdf"
+      ],
+      "decision": "history/civilization/deep/decisions.md#case-56-standard-oil"
+    },
+    {
+      "slug": "58-general-electric",
+      "name": "通用电气 GE",
+      "year": "1882–1892",
+      "title": "一盏电灯，不是一门完整生意",
+      "story": "爱迪生的灯泡要真正走进夜晚的街区，必须同时有发电机、线路、计量和用户。1882年珍珠街电站运行，电从实验室走进城市；1892年爱迪生通用电气与汤姆森-休斯顿合并，形成GE。值得记住的是系统商业化，而不是单一灯泡发明。",
+      "risk": "爱迪生并非独自发明电灯；交流电路线、公共基础设施和竞争者共同塑造电气时代。GE后来多元扩张也不能保证协同。",
+      "question": "一项发明缺少哪一个配套环节就无法被普通人使用？",
+      "datum": "珍珠街电站 1882",
+      "scene": "街区发电与灯泡",
+      "figure": "history/civilization/deep/classic-illustrations/58-general-electric.svg",
+      "path": "history/civilization/deep/classic-stories.md#classic-58-general-electric",
+      "source": [
+        "https://npgallery.nps.gov/NRHP/GetAsset/f7b26d18-e744-45e9-9404-3653b8181989/#page=25"
+      ],
+      "decision": "history/civilization/deep/journey-decisions.md#story-58-general-electric"
+    },
+    {
+      "slug": "69-westinghouse",
+      "name": "西屋电气 / 西屋技术传承",
+      "year": "1895–1896",
+      "title": "瀑布的力量，怎样走进另一座城市",
+      "story": "尼亚加拉瀑布日夜奔流。1895年西屋制造的交流发电机投入使用，次年输电线路把电力送到布法罗。企业与工程团队解决的不只是大发电机，而是把自然动力转换成可远距离输送、客户能使用的电。",
+      "risk": "不能把交流电归于单一英雄，特斯拉等发明者、发电企业、工程师和制度均参与；水电工程仍有生态代价。",
+      "question": "为什么发电机发出电，却还不等于工厂能用电？",
+      "datum": "5000 马力级发电机",
+      "scene": "尼亚加拉发电与输电",
+      "figure": "history/civilization/deep/classic-illustrations/69-westinghouse.svg",
+      "path": "history/civilization/deep/classic-stories.md#classic-69-westinghouse",
+      "source": [
+        "https://americanhistory.si.edu/collections/object/nmah_1281694",
+        "https://pubs.usgs.gov/wsp/0025/report.pdf#page=48"
+      ],
+      "decision": "history/civilization/deep/strategy-stories.md#strategy-69-westinghouse"
+    },
+    {
+      "slug": "126-catl",
+      "name": "宁德时代",
+      "year": "2021",
+      "title": "锂电之外，曾毓群为什么还要研究钠",
+      "story": "2021年宁德时代推出首代钠离子电池及混合电池包方案。已经形成锂电能力的企业仍然探索另一条技术路线，因为电池供应、成本、低温性能和适配场景各有约束；将新材料能力与系统集成结合，可能为更多场景提供选择。",
+      "risk": "发布会参数不等于规模出货、寿命与成本真实领先，更不能保证取代锂电；需要长期实测和回收数据。",
+      "question": "当一种技术很成功时，为什么仍应投入替代方案？",
+      "datum": "首代钠离子电池发布",
+      "scene": "两种电池材料",
+      "figure": "history/civilization/deep/classic-illustrations/126-catl.svg",
+      "path": "history/civilization/deep/classic-stories.md#classic-126-catl",
+      "source": [
+        "https://www.catl.com/en/news/665.html"
+      ],
+      "decision": "history/civilization/deep/strategy-stories.md#strategy-126-catl"
+    },
+    {
+      "slug": "longi",
+      "name": "隆基绿能 LONGi",
+      "year": "2006–2015",
+      "title": "一块硅片为什么越切越薄",
+      "story": "隆基早期选择单晶硅，后来企业年报记录2015年规模采用金刚线切割。光伏发电不只靠光电原理：硅片成本受材料的利用率、切割损耗、加工速度和成品率影响。把昂贵材料做得更省，才能让单晶路线扩大应用。",
+      "risk": "设备改进不自动消除光伏周期、供应链环境影响或电网消纳约束。所述为公司历史口径。",
+      "question": "比较每瓦真实成本，而不仅仅比较某块电池转换效率。",
+      "datum": "2015 规模采用金刚线",
+      "scene": "硅棒与金刚线",
+      "figure": "history/civilization/deep/classic-illustrations/longi.svg",
+      "path": "history/civilization/deep/classic-stories.md#classic-longi",
+      "source": [
+        "https://static.longi.com/LON_Gi_Annual_Report_2022_124201bc67.pdf#page=18"
+      ],
+      "decision": "history/civilization/deep/strategy-stories.md#strategy-longi"
+    },
+    {
+      "slug": "80-arkwright",
+      "name": "阿克莱特纺纱工厂",
+      "year": "1771",
+      "title": "一条河改变了纺纱工人的一天",
+      "story": "阿克莱特的水力纺纱工厂沿稳定水源布局，把纺纱设备与一批工人的工作放在同一工场。曾经分散在家庭里的工作开始按机器、班次和质量标准组织。工厂是一次生产组织创新，不只是更大的房子。",
+      "risk": "机器化可能增加供给和降低价格，也可能带来长工时、童工和工厂纪律；劳动者并非生产机器。",
+      "question": "产量上升是否意味着每一位工人的生活都变好了？",
+      "datum": "克罗姆福德工厂",
+      "scene": "水力驱动与机器纺纱",
+      "figure": "history/civilization/deep/classic-illustrations/80-arkwright.svg",
+      "path": "history/civilization/deep/classic-stories.md#classic-80-arkwright",
+      "source": [
+        "https://www.derwentvalleymills.org/discover/derwent-valley-mills-history/derwent-valley-mills-key-sites/cromford-mill-complex/"
+      ],
+      "decision": "history/civilization/deep/strategy-stories.md#strategy-80-arkwright"
+    },
+    {
+      "slug": "64-us-steel",
+      "name": "卡内基钢铁／美国钢铁",
+      "year": "1901",
+      "title": "卡内基的钢铁厂与摩根的资本整合",
+      "story": "钢铁是建设桥梁、建筑、铁路的重要材料。1901年以卡内基钢铁等企业为基础，摩根等组织美国钢铁公司。巨大的冶炼与采购体系把许多生产环节置于共同资本组织下，也把工人、供应商与经济周期风险集中。",
+      "risk": "合并规模不能证明效率永久提升；竞争、劳动保障、钢厂污染及经济周期需要单独检验。",
+      "question": "何时组合多家工厂能产生规模收益，何时会产生管理与集中风险？",
+      "datum": "美国钢铁组建",
+      "scene": "钢梁与企业合并",
+      "figure": "history/civilization/deep/classic-illustrations/64-us-steel.svg",
+      "path": "history/civilization/deep/classic-stories.md#classic-64-us-steel",
+      "source": [
+        "https://www.ussteel.com/about-us/history"
+      ],
+      "decision": "history/civilization/deep/strategy-stories.md#strategy-64-us-steel"
+    },
+    {
+      "slug": "70-basf",
+      "name": "巴斯夫",
+      "year": "1913",
+      "title": "一项化学发现如何变成农田里的肥料",
+      "story": "哈伯的实验室固氮路线能够合成氨，博施与巴斯夫团队面对另一道题：材料、反应器、稳定生产与安全要在工业规模下成立。1913年Oppau工厂投产，让氮肥供应逐渐不再只依赖天然来源。科学公式变成产线，是商业文明的重要一跃。",
+      "risk": "肥料有粮食增产价值，也会带来过量施用、排放等代价；工艺安全与环境治理是扩产的前提。",
+      "question": "把实验室中成功一次的事复制成百万次，还差什么？",
+      "datum": "Oppau 首座工厂",
+      "scene": "高压化工厂与麦田",
+      "figure": "history/civilization/deep/classic-illustrations/70-basf.svg",
+      "path": "history/civilization/deep/classic-stories.md#classic-70-basf",
+      "source": [
+        "https://www.basf.com/global/en/who-we-are/history/chronology/1902-1924/1913"
+      ],
+      "decision": "history/civilization/deep/journey-decisions.md#story-70-basf"
+    },
+    {
+      "slug": "82-john-deere",
+      "name": "约翰迪尔",
+      "year": "1837",
+      "title": "泥土粘住了犁，铁匠看见机会",
+      "story": "约翰·迪尔在美国中西部观察到当地粘土会黏住旧式犁，农民需要反复清理。1837年，他开发了具有商业成功的钢犁，改变材料和表面，使土更易脱离。产品的起点不是办公室新概念，而是在土地上观察劳动中的浪费。",
+      "risk": "公司故事不能证明所有土质都适合这种犁；机械化还可能带来购置债务和土壤侵蚀。",
+      "question": "你是否真正观察过客户使用现有工具的麻烦？",
+      "datum": "自清洁钢犁",
+      "scene": "农田与光滑钢犁",
+      "figure": "history/civilization/deep/classic-illustrations/82-john-deere.svg",
+      "path": "history/civilization/deep/classic-stories.md#classic-82-john-deere",
+      "source": [
+        "https://www-cm-ue.deere.com/en-ca/our-company/explore-john-deere/history-heritage/john-deere"
+      ],
+      "decision": "history/civilization/deep/journey-decisions.md#story-82-john-deere"
+    },
+    {
+      "slug": "59-ford",
+      "name": "福特",
+      "year": "1914",
+      "title": "五美元日薪背后的流水线难题",
+      "story": "流水线提升效率，却也带来高度重复的工作。亨利福特博物馆记载，1913年底劳动流动率达到380%，1914年福特宣布符合条件的工人可获得每天5美元、8小时工作，相比此前9小时2.34美元显著改善。提高报酬是对人员流失和生产稳定性的商业回应。",
+      "risk": "福利并非无条件：福特的社会部门对工人私生活进行侵入式调查；高工资不自动等于尊重。",
+      "question": "工资、尊严、劳动强度和生产效率怎样一起衡量？",
+      "datum": "5 美元／8小时",
+      "scene": "工厂和工人薪包",
+      "figure": "history/civilization/deep/classic-illustrations/59-ford.svg",
+      "path": "history/civilization/deep/classic-stories.md#classic-59-ford",
+      "source": [
+        "https://www.thehenryford.org/collections/explore/sets/detail/henry-ford-sociological-department"
+      ],
+      "decision": "history/civilization/deep/decisions.md#case-59-ford"
+    },
+    {
+      "slug": "carrier",
+      "name": "开利 Carrier",
+      "year": "1902",
+      "title": "第一台现代空调为什么先拯救印刷厂",
+      "story": "布鲁克林印刷厂遇到空气湿度引起纸张尺寸变化、套色不准的问题。威利斯·开利设计空气处理系统以控制湿度。它的早期商业价值不是让客厅舒服，而是让工业产品质量稳定；随后空调拓展到建筑与生活。",
+      "risk": "制冷可改善舒适和生产，却产生能源与制冷剂环境成本。评价应包括单位功能能耗。",
+      "question": "为什么先解决一个工业痛点，比先追逐巨大消费市场更可行？",
+      "datum": "1902 布鲁克林",
+      "scene": "纸张变形与湿度控制",
+      "figure": "history/civilization/deep/classic-illustrations/carrier.svg",
+      "path": "history/civilization/deep/classic-stories.md#classic-carrier",
+      "source": [
+        "https://www.asme.org/topics-resources/content/global-cooling-the-history-of-air-conditioning"
+      ],
+      "decision": "history/civilization/deep/strategy-stories.md#strategy-carrier"
+    },
+    {
+      "slug": "veolia",
+      "name": "威立雅 Veolia",
+      "year": "1853",
+      "title": "一座城市怎样把水送进日常生活",
+      "story": "1853年威立雅前身获得里昂供水项目。城市供水不是送一桶水那么简单，需要长期维护水源、处理设施与管网，并提供稳定服务。这使企业、城市政府、收费机制与公共监管形成长期关系。",
+      "risk": "供水是基本公共服务，不能只看利润；可负担性、水质、漏损与弱势群体服务必须可核验。",
+      "question": "为什么城市给一家企业特许经营时，还要保留公共监督？",
+      "datum": "里昂供水特许",
+      "scene": "水源净化与城市管网",
+      "figure": "history/civilization/deep/classic-illustrations/veolia.svg",
+      "path": "history/civilization/deep/classic-stories.md#classic-veolia",
+      "source": [
+        "https://www.veolia.com/sites/g/files/dvc4206/files/imported-documents/2016/11/2015_Registration_Document_20160405_0.pdf#page=12"
+      ],
+      "decision": "history/civilization/deep/strategy-stories.md#strategy-veolia"
+    },
+    {
+      "slug": "62-siemens",
+      "name": "西门子",
+      "year": "1849",
+      "title": "一条670公里的线路改变信息速度",
+      "story": "在消息主要靠人和交通工具传递的年代，西门子团队承接跨城电报系统。公司历史记载1849年柏林至法兰克福约670公里线路投入使用。卖一台电报机不够，电缆、施工、供电、终端与长期维护必须一起运作。",
+      "risk": "线路长度并不等于消息传递的时间；互通标准、公平接入和保密也会形成新问题。",
+      "question": "单一设备什么时候应该变成网络系统？",
+      "datum": "约670公里线长",
+      "scene": "电报终端与跨城线路",
+      "figure": "history/civilization/deep/classic-illustrations/62-siemens.svg",
+      "path": "history/civilization/deep/classic-stories.md#classic-62-siemens",
+      "source": [
+        "https://www.siemens.com/lv-lv/company/history-heritage/history-timeline/"
+      ],
+      "decision": "history/civilization/deep/strategy-stories.md#strategy-62-siemens"
+    },
+    {
+      "slug": "84-maersk",
+      "name": "马士基",
+      "year": "1975",
+      "title": "为什么一只标准箱比一艘更大的船重要",
+      "story": "马士基企业史记录1975年首条完全集装箱化航线启航，ADRIAN MAERSK装载385个集装箱。箱子的意义在于货物可以在船、港口、卡车之间整体转移，不必每段重新搬运散件。公司要改变的是系统和接口，不只是船舶尺寸。",
+      "risk": "这不是世界上第一艘集装箱船。标准化也需要港口投资，可能改变码头工人的职业与全球供应链依赖。",
+      "question": "在全链条中找哪一个重复动作最值得取消？",
+      "datum": "首条完全箱化航线",
+      "scene": "集装箱和港口联运",
+      "figure": "history/civilization/deep/classic-illustrations/84-maersk.svg",
+      "path": "history/civilization/deep/classic-stories.md#classic-84-maersk",
+      "source": [
+        "https://www.maersk.com/about/our-history/explore-our-history"
+      ],
+      "decision": "history/civilization/deep/journey-decisions.md#story-84-maersk"
+    },
+    {
+      "slug": "73-boeing",
+      "name": "波音",
+      "year": "2019–2020",
+      "title": "飞机停飞，比准时交货更重要",
+      "story": "737 MAX安全危机造成严重后果，航空监管者开展停飞、调查以及复飞审查。美国交通部监察机构的审计公告记载FAA在2020年解除停飞指令。飞机的性能、成本和交付速度必须经过独立安全验证，不能仅靠企业自己的保证。",
+      "risk": "复飞许可不是对过去问题的否定，也不意味所有后续安全风险被消除。事故责任需以调查和监管结论为准。",
+      "question": "当工程证据和交货时间冲突，谁能独立地叫停？",
+      "datum": "停飞与复飞审查",
+      "scene": "飞机与安全核查",
+      "figure": "history/civilization/deep/classic-illustrations/73-boeing.svg",
+      "path": "history/civilization/deep/classic-stories.md#classic-73-boeing",
+      "source": [
+        "https://www.oig.dot.gov/sites/default/files/FAA%20Boeing%20Return%20to%20Service%20Audit%20Announcement_4.20.21.pdf"
+      ],
+      "decision": "history/civilization/deep/journey-decisions.md#story-73-boeing"
+    },
+    {
+      "slug": "195-hughes",
+      "name": "休斯飞机／休斯研究实验室",
+      "year": "1960",
+      "title": "一颗红宝石让光成为新工具",
+      "story": "1960年梅曼在休斯研究实验室展示可工作的红宝石激光器。当时激光不仅是一种更亮的灯，关键是能从受激过程获得有特定性质的光。此后科研、加工、信息传输等领域发展出不同激光路线。",
+      "risk": "不能把后来所有激光应用归因于梅曼或一家实验室；早期晶体遗存的确切身份亦有不确定。",
+      "question": "为什么基础研究价值不能只靠第一个发明时的收入衡量？",
+      "datum": "首台工作激光",
+      "scene": "红宝石与光束",
+      "figure": "history/civilization/deep/classic-illustrations/195-hughes.svg",
+      "path": "history/civilization/deep/classic-stories.md#classic-195-hughes",
+      "source": [
+        "https://www.nist.gov/nist-and-nobel/jan-hall/context-discovery-jan-hall"
+      ],
+      "decision": "history/civilization/deep/strategy-stories.md#strategy-195-hughes"
+    },
+    {
+      "slug": "corning",
+      "name": "康宁 Corning",
+      "year": "1970",
+      "title": "让一束光在玻璃里走得更远",
+      "story": "光可以传递信息，却会在材料中逐渐损失。康宁团队在1970年取得低损耗光纤突破：公司史记载约16—17 dB，低于当时约20 dB目标。通过材料纯度和制造控制，人们才可逐步搭建远距离光通信。",
+      "risk": "数字为当时实验口径，不是现代每公里网络指标；更广泛的光网还需光源、放大、布线和协议。",
+      "question": "为什么一个看起来不起眼的材料指标会决定整个产业？",
+      "datum": "低于当时20 dB目标",
+      "scene": "玻璃纤维和信号",
+      "figure": "history/civilization/deep/classic-illustrations/corning.svg",
+      "path": "history/civilization/deep/classic-stories.md#classic-corning",
+      "source": [
+        "https://www.corning.com/optical-communications/worldwide/en/home/products/fiber/optical-fiber-innovation.html"
+      ],
+      "decision": "history/civilization/deep/journey-decisions.md#story-corning"
+    },
+    {
+      "slug": "trumpf",
+      "name": "通快 TRUMPF",
+      "year": "1985",
+      "title": "光束为什么成为一把不接触工件的刀",
+      "story": "机床企业通快曾依赖外部激光源，1985年推出首台自研CO₂激光器，官方历史记载功率约1 kW。它将光源、工件运动和工艺控制整合进设备，使客户能够把光当作制造工具。",
+      "risk": "自研不是万能，功率不是唯一质量指标；需比较精度、维护、安全和每件合格产品成本。",
+      "question": "设备厂何时应该把核心部件纳入自研，何时应该合作？",
+      "datum": "自研约1 kW CO₂激光",
+      "scene": "金属加工与激光源",
+      "figure": "history/civilization/deep/classic-illustrations/trumpf.svg",
+      "path": "history/civilization/deep/classic-stories.md#classic-trumpf",
+      "source": [
+        "https://www.trumpf.com/en_US/company/history/1985-1995/"
+      ],
+      "decision": "history/civilization/deep/strategy-stories.md#strategy-trumpf"
+    },
+    {
+      "slug": "92-asml",
+      "name": "阿斯麦 ASML",
+      "year": "2010–2016",
+      "title": "一台原型机为什么走了多年才进入产线",
+      "story": "ASML公司历史记录2010年交付EUV原型设备，2013年收购光源企业Cymer，2016年开始取得生产准备系统批量订单。只有光源还不够，精密光学、真空、控制、供应商和客户工艺必须同时满足要求。",
+      "risk": "单一机器并不自行制造芯片；商业量产门槛包含产能、可用率、良率、设备维护以及供应依赖。",
+      "question": "巨大技术投入何时应该继续，何时要设置明确停止条件？",
+      "datum": "2010 原型／2016 量产准备",
+      "scene": "光刻光路与晶圆",
+      "figure": "history/civilization/deep/classic-illustrations/92-asml.svg",
+      "path": "history/civilization/deep/classic-stories.md#classic-92-asml",
+      "source": [
+        "https://www.asml.com/en/company/about-asml/history"
+      ],
+      "decision": "history/civilization/deep/decisions.md#case-92-asml"
+    },
+    {
+      "slug": "57-bell-system",
+      "name": "贝尔电话体系／贝尔实验室",
+      "year": "1876",
+      "title": "贝尔的第一句话为什么能穿过电线",
+      "story": "1876年3月10日，贝尔在实验中向助手托马斯·沃森发出可辨认的讲话，国会图书馆保存他的实验笔记。电话从传输信号迈向传递人声；1877年电话公司成立，之后交换网和长途线路让一对设备形成社会通信能力。",
+      "risk": "发明优先权存在多人贡献与争议；电话网络的集中经营也催生普遍服务和竞争制度。",
+      "question": "从两个人通话到千万人互通，需要哪些新的组织工作？",
+      "datum": "1876 成功通话实验",
+      "scene": "早期电话与听筒",
+      "figure": "history/civilization/deep/classic-illustrations/57-bell-system.svg",
+      "path": "history/civilization/deep/classic-stories.md#classic-57-bell-system",
+      "source": [
+        "https://www.loc.gov/item/today-in-history/march-10/"
+      ],
+      "decision": "history/civilization/deep/journey-decisions.md#story-57-bell-system"
+    },
+    {
+      "slug": "95-texas-instruments",
+      "name": "德州仪器 TI",
+      "year": "1967",
+      "title": "把计算器装进手里",
+      "story": "1958年基尔比等人的集成电路实验留下了新的制造思路。到1967年，德州仪器Cal Tech手持计算器原型用集成电路把计算从大机箱向便携设备推进；后来与合作伙伴推出商业产品。技术的意义，是让曾经昂贵的计算变成可以随身获得的能力。",
+      "risk": "早期原型并非今天的小型显示计算器；不同芯片技术及企业共同推进大规模制造。",
+      "question": "能否用一件普通产品证明基础芯片的价值？",
+      "datum": "1967 Cal Tech 原型",
+      "scene": "小型计算器与芯片",
+      "figure": "history/civilization/deep/classic-illustrations/95-texas-instruments.svg",
+      "path": "history/civilization/deep/classic-stories.md#classic-95-texas-instruments",
+      "source": [
+        "https://www.si.edu/object/nmah_1329686"
+      ],
+      "decision": "history/civilization/deep/strategy-stories.md#strategy-95-texas-instruments"
+    },
+    {
+      "slug": "96-fairchild",
+      "name": "仙童半导体",
+      "year": "1957",
+      "title": "八个人离开实验室，硅谷为何开始分枝",
+      "story": "1957年，八名研究工程师离开肖克利半导体实验室，在资金支持下建立仙童半导体。1959年的平面工艺使硅器件更适合重复制造。后来诺伊斯与摩尔等再创立英特尔，人才、技术和资本的流动形成企业谱系。",
+      "risk": "不是离职团队必然成功，仙童自身也经历人才流失、组织变化；没有神化创始者或虚构当时对白。",
+      "question": "公司怎样给优秀人才创造发挥空间，又保持负责任的技术合作？",
+      "datum": "8 位共同创办者",
+      "scene": "实验人员与芯片家族",
+      "figure": "history/civilization/deep/classic-illustrations/96-fairchild.svg",
+      "path": "history/civilization/deep/classic-stories.md#classic-96-fairchild",
+      "source": [
+        "https://computerhistory.org/blog/fairchild-and-the-fairchildren/"
+      ],
+      "decision": "history/civilization/deep/strategy-stories.md#strategy-96-fairchild"
+    },
+    {
+      "slug": "66-ibm",
+      "name": "IBM",
+      "year": "1997",
+      "title": "当世界棋王遇到深蓝",
+      "story": "1997年IBM深蓝击败当时的国际象棋世界冠军卡斯帕罗夫。它借助并行计算、高速搜索及棋类知识来择优，IBM记载可评估约每秒两亿个棋局位置。机器能在清晰规则下完成极高水平任务，推动了公众理解计算能力的边界。",
+      "risk": "棋类胜利不等于机器拥有普遍理解与智慧；任务定义、训练与验证场景非常重要。",
+      "question": "为什么一台赢棋的电脑未必能处理真实家庭或医疗中的所有问题？",
+      "datum": "六局比赛",
+      "scene": "国际象棋与并行计算",
+      "figure": "history/civilization/deep/classic-illustrations/66-ibm.svg",
+      "path": "history/civilization/deep/classic-stories.md#classic-66-ibm",
+      "source": [
+        "https://www.ibm.com/history/deep-blue"
+      ],
+      "decision": "history/civilization/deep/decisions.md#case-66-ibm"
+    },
+    {
+      "slug": "08-intel",
+      "name": "英特尔",
+      "year": "1969–1971",
+      "title": "日本计算器订单怎样催生微处理器",
+      "story": "1969年日本Busicom向年轻的英特尔订购计算器芯片。霍夫、费金、马佐尔及Busicom的岛正利等参与开发可编程处理器，1971年4004用于计算器，英特尔随后取得面向其他客户销售的权利。计算能力从专用硬件逐渐走向可编程产品。",
+      "risk": "不能说英特尔单独发明所有微处理器技术，也不能用4004成功倒推其每一代芯片战略都正确。",
+      "question": "把一个客户的专用需求抽象成通用产品，会带来什么机会？",
+      "datum": "4004 商业推出",
+      "scene": "计算器和可编程芯片",
+      "figure": "history/civilization/deep/classic-illustrations/08-intel.svg",
+      "path": "history/civilization/deep/classic-stories.md#classic-08-intel",
+      "source": [
+        "https://www.intel.com/content/www/us/en/history/virtual-vault/articles/the-intel-4004.html",
+        "https://museum.ipsj.or.jp/en/heritage/Busicom_141-PF.html"
+      ],
+      "decision": "history/civilization/deep/journey-decisions.md#story-08-intel"
+    },
+    {
+      "slug": "102-arm",
+      "name": "Arm",
+      "year": "1990",
+      "title": "12名工程师为什么不从建晶圆厂开始",
+      "story": "Arm于1990年由Acorn、Apple与VLSI Technology合资创办。Arm技术历史回顾记载早期12名工程师。团队核心资产是低功耗处理器架构设计与伙伴授权，而不是自己拥有全部制造设备；由此逐渐形成芯片设计生态。",
+      "risk": "有合作伙伴并不保证授权模式没有冲突；收入、技术控制与生态开放之间需要治理。",
+      "question": "当资金有限时，应该掌握哪些核心能力并让别人完成其他环节？",
+      "datum": "三方合资",
+      "scene": "芯片蓝图和合作设计",
+      "figure": "history/civilization/deep/classic-illustrations/102-arm.svg",
+      "path": "history/civilization/deep/classic-stories.md#classic-102-arm",
+      "source": [
+        "https://developer.arm.com/community/arm-community-blogs/b/architectures-and-processors-blog/posts/a-brief-history-of-arm-part-1"
+      ],
+      "decision": "history/civilization/deep/strategy-stories.md#strategy-102-arm"
+    },
+    {
+      "slug": "93-tsmc",
+      "name": "台积电 TSMC",
+      "year": "1987",
+      "title": "张忠谋为何承诺不做客户的芯片对手",
+      "story": "1987年台积电创立时，芯片设计制造通常由同一企业承担。张忠谋选择专注制造服务，把设计企业从自建晶圆厂的巨大资本约束中释放一部分。公司与客户共同提升工艺及良率，形成长期分工。",
+      "risk": "集中制造也可能产生供应和地缘风险；并非所有设计都由台积电生产，工艺与成本须按产品验证。",
+      "question": "一家企业能否通过不与客户竞争，获得更大的信任市场？",
+      "datum": "纯晶圆代工",
+      "scene": "设计图纸与晶圆代工",
+      "figure": "history/civilization/deep/classic-illustrations/93-tsmc.svg",
+      "path": "history/civilization/deep/classic-stories.md#classic-93-tsmc",
+      "source": [
+        "https://www.tsmc.com/english/aboutTSMC"
+      ],
+      "decision": "history/civilization/deep/decisions.md#case-93-tsmc"
+    },
+    {
+      "slug": "94-samsung",
+      "name": "三星电子",
+      "year": "1983",
+      "title": "一个家电企业为什么敢闯入存储芯片",
+      "story": "三星官方历史记载了1983年首款64Kb DRAM。进入存储芯片不是把电视机生产线换个牌子，而是投入高精度工艺、工程人才、资本与反复的良率提升。即使市场已有技术领先者，也需要选择可持续的学习路线。",
+      "risk": "技术进入不等于立即盈利；存储产业价格周期性强，投资、良率、能耗与库存风险并存。",
+      "question": "什么时候敢于长期投入，什么时候应该停止扩张？",
+      "datum": "64 Kb DRAM",
+      "scene": "存储芯片与制造厂",
+      "figure": "history/civilization/deep/classic-illustrations/94-samsung.svg",
+      "path": "history/civilization/deep/classic-stories.md#classic-94-samsung",
+      "source": [
+        "https://news.samsungsemiconductor.com/global/about-us/"
+      ],
+      "decision": "history/civilization/deep/strategy-stories.md#strategy-94-samsung"
+    },
+    {
+      "slug": "03-apple",
+      "name": "苹果",
+      "year": "1984",
+      "title": "一把锤子砸开的个人电脑想象",
+      "story": "1984年超级碗广告里，一位女性将大锤投向象征集权的大屏幕。苹果用它表达个人计算和自由创造，随后推出Macintosh，首发价2495美元、内存128KB。图形界面和鼠标把复杂操作变得直观，广告必须经真实软件和采购需求检验。",
+      "risk": "广告并非对IBM真实屏幕的攻击，也未直接击败IBM兼容机；不复制受保护的广告原画面。",
+      "question": "怎样用故事表达产品价值，同时接受客户体验的验收？",
+      "datum": "Macintosh 2495美元",
+      "scene": "个人计算与巨型屏幕象征",
+      "figure": "history/civilization/deep/classic-illustrations/03-apple.svg",
+      "path": "history/civilization/deep/classic-stories.md#classic-03-apple",
+      "source": [
+        "https://www.computerhistory.org/timeline/1984/",
+        "https://web.stanford.edu/dept/SUL/sites/mac/primary/docs/pr1.html"
+      ],
+      "decision": "history/civilization/deep/spotlight-mac-1984.md#story-apple-1984",
+      "extraIllustration": "history/civilization/deep/story-illustrations/mac-1984-editorial.jpg"
+    },
+    {
+      "slug": "10-microsoft",
+      "name": "微软",
+      "year": "1981–1990年代",
+      "title": "Windows生态的成功也带来了反垄断审查",
+      "story": "1981年IBM PC选择微软MS-DOS。非独家授权让软件可随不同厂商的兼容机销售，软件生态逐渐扩大。进入1990年代，微软的部分许可行为受到美国司法部审查，显示平台从扩大市场到限制竞争之间存在边界。",
+      "risk": "不能把所有兼容机成功归于微软；企业强大不证明每个合同都公平，法律事实与商业分析分别呈现。",
+      "question": "开放兼容能形成生态，什么样的规则却会变成进入障碍？",
+      "datum": "非独家软件授权",
+      "scene": "电脑软件与公平竞争",
+      "figure": "history/civilization/deep/classic-illustrations/10-microsoft.svg",
+      "path": "history/civilization/deep/classic-stories.md#classic-10-microsoft",
+      "source": [
+        "https://www.justice.gov/archives/atr/technological-innovation-and-monopolization",
+        "https://www.justice.gov/atr/case/us-v-microsoft-corporation-licensing"
+      ],
+      "decision": "history/civilization/deep/strategy-stories.md#strategy-10-microsoft"
+    },
+    {
+      "slug": "115-cisco",
+      "name": "思科",
+      "year": "1984",
+      "title": "不能对话的两个网络让夫妻团队看到市场",
+      "story": "思科公司历史记录1984年由莱昂纳德·波萨克与桑迪·勒纳创立。大学计算机网络中存在不同协议和互通障碍，团队商业化多协议路由能力。路由器的价值不只是运算速度，而是帮助不同机器找到彼此。",
+      "risk": "最初的科研网络软件与机构贡献不能被抹去；尽管路由互通，网络仍有可靠性和安全治理要求。",
+      "question": "解决两套旧系统不能连接的问题，是否比完全替换它们更有价值？",
+      "datum": "多协议路由",
+      "scene": "两张网络与路由设备",
+      "figure": "history/civilization/deep/classic-illustrations/115-cisco.svg",
+      "path": "history/civilization/deep/classic-stories.md#classic-115-cisco",
+      "source": [
+        "https://heritage.cisco.com/1984_founds/"
+      ],
+      "decision": "history/civilization/deep/strategy-stories.md#strategy-115-cisco"
+    },
+    {
+      "slug": "113-huawei",
+      "name": "华为",
+      "year": "1987–1995",
+      "title": "从代理商到自己设计农村交换机",
+      "story": "华为公司时间线记载1987年以代理交换设备起步，1990年开始自主PBX研发，1992年推出农村数字交换方案C&C08，1995年销售约15亿元、主要来自农村市场。较小场景给企业机会了解客户、建立研发和服务能力。",
+      "risk": "具体首发时间采用企业史口径；后续增长还取决于研发、客户、全球供应链、合规与通信安全。",
+      "question": "先做没人愿意充分服务的客户，是否能积累核心能力？",
+      "datum": "1995销售约15亿元",
+      "scene": "村镇通信与交换机",
+      "figure": "history/civilization/deep/classic-illustrations/113-huawei.svg",
+      "path": "history/civilization/deep/classic-stories.md#classic-113-huawei",
+      "source": [
+        "https://www.huawei.com/ch-en/corporate-information"
+      ],
+      "decision": "history/civilization/deep/strategy-stories.md#strategy-113-huawei"
+    },
+    {
+      "slug": "02-google",
+      "name": "谷歌",
+      "year": "1998",
+      "title": "斯坦福宿舍里的搜索引擎和第一张支票",
+      "story": "拉里·佩奇与谢尔盖·布林在斯坦福研究用网页链接评价页面重要性的搜索引擎。Google公司历史记载1998年安迪·贝托尔斯海姆提供10万美元支票；论文中的原型数据库包含至少2400万网页。研究成果需要服务器、资金和产品化。",
+      "risk": "搜索排名不是绝对真理，广告、数据隐私与平台影响力必须治理；第一张投资支票不是后来成功的唯一原因。",
+      "question": "为什么真实搜索效果比网页总数更接近用户价值？",
+      "datum": "10万美元早期支票",
+      "scene": "网页链接与查询框",
+      "figure": "history/civilization/deep/classic-illustrations/02-google.svg",
+      "path": "history/civilization/deep/classic-stories.md#classic-02-google",
+      "source": [
+        "https://about.google/company-info/our-story/",
+        "https://courses.cs.duke.edu/common/compsci092/papers/google/pagerank.pdf"
+      ],
+      "decision": "history/civilization/deep/journey-decisions.md#story-02-google"
+    },
+    {
+      "slug": "01-amazon",
+      "name": "亚马逊／AWS",
+      "year": "2006",
+      "title": "15美分，让小公司不必先买硬盘",
+      "story": "2006年3月AWS推出S3。首发公告及AWS博客记录每GB每月15美分的存储费用，开发者可以按需存取数据；随后EC2提供按需计算。把大企业内部资源抽象成服务，使创业者不必把全部资金先投入机房。",
+      "risk": "首发历史价格不是当前报价；云也有故障、迁移、锁定和费用不可预测风险。",
+      "question": "如果需求可能变化，按需购买何时比拥有全部设备更合理？",
+      "datum": "S3 首发每GB·月$0.15",
+      "scene": "创业者与共享存储",
+      "figure": "history/civilization/deep/classic-illustrations/01-amazon.svg",
+      "path": "history/civilization/deep/classic-stories.md#classic-01-amazon",
+      "source": [
+        "https://press.aboutamazon.com/news-releases/news-release-details/amazon-web-services-launches-amazon-s3-simple-storage-service/",
+        "https://aws.amazon.com/blogs/aws/amazon_s3/"
+      ],
+      "decision": "history/civilization/deep/decisions.md#case-01-amazon"
+    },
+    {
+      "slug": "05-tencent",
+      "name": "腾讯",
+      "year": "2014–2016",
+      "title": "一只春节红包怎样改变支付习惯",
+      "story": "春节红包是一种熟悉的社交礼仪。微信把礼仪移到手机上，使发红包、收红包成为支付入口；腾讯2015年报披露2016春节假期六天交换超过320亿个微信红包。腾讯由社交扩展到支付、服务和游戏生态，但游戏仍是集团重要收入支柱。",
+      "risk": "红包数量并非唯一用户数或支付利润；数字支付仍须防诈骗、保护隐私，游戏注意消费和未成年人保护。",
+      "question": "怎样把新技术藏进人已经习惯的行为，而不是要求用户先学一门课？",
+      "datum": "2016春节6天逾320亿个",
+      "scene": "手机红包与商户支付",
+      "figure": "history/civilization/deep/classic-illustrations/05-tencent.svg",
+      "path": "history/civilization/deep/classic-stories.md#classic-05-tencent",
+      "source": [
+        "https://static.www.tencent.com/storage/uploads/2019/11/09/7ff11f32cb38df8cacc59374c0e94b84.pdf#page=8"
+      ],
+      "decision": "history/civilization/deep/strategy-stories.md#strategy-05-tencent"
+    },
+    {
+      "slug": "137-visa",
+      "name": "Visa",
+      "year": "1970年代",
+      "title": "同一张卡为什么能在不同商店使用",
+      "story": "银行卡若只能在自己开户银行和少数商户使用，便利性非常有限。银行通过共同网络、清算规则和商户接入形成更大支付体系，Visa的组织演进是代表。消费者付款时，发卡行、收单行和网络分别完成工作。",
+      "risk": "Visa通常不是发卡贷款的银行，不把全部刷卡金额计作收入；费用、隐私、争议处理和竞争同样重要。",
+      "question": "支付网络越大越方便，又如何避免对商户收取不合理费用？",
+      "datum": "支付网络与银行分工",
+      "scene": "银行卡与跨行网络",
+      "figure": "history/civilization/deep/classic-illustrations/137-visa.svg",
+      "path": "history/civilization/deep/classic-stories.md#classic-137-visa",
+      "source": [
+        "https://www.federalreservehistory.org/essays/electronic-point-of-sale-payments"
+      ],
+      "decision": "history/civilization/deep/strategy-stories.md#strategy-137-visa"
+    },
+    {
+      "slug": "78-jpmorgan",
+      "name": "摩根大通",
+      "year": "1907–1913",
+      "title": "银行恐慌为什么不能永远靠一位银行家",
+      "story": "1907年金融恐慌时，美国缺少现代中央银行机制。J. P. Morgan及其他金融人士和公共机构参与协调危机应对。美联储历史研究指出该危机推动金融改革，1913年联邦储备体系成立。私人金融协调能救急，但不能成为公共稳定的唯一制度。",
+      "risk": "市场救助涉及公平、利益冲突和道德风险；不把解决危机完全归于摩根一个人。",
+      "question": "当金融安全涉及所有储户时，谁有权决定救助规则？",
+      "datum": "1907危机与央行建立",
+      "scene": "银行挤兑与公共制度",
+      "figure": "history/civilization/deep/classic-illustrations/78-jpmorgan.svg",
+      "path": "history/civilization/deep/classic-stories.md#classic-78-jpmorgan",
+      "source": [
+        "https://www.federalreservehistory.org/essays/panic-of-1907"
+      ],
+      "decision": "history/civilization/deep/strategy-stories.md#strategy-78-jpmorgan"
+    },
+    {
+      "slug": "51-nvidia",
+      "name": "英伟达 NVIDIA",
+      "year": "2012",
+      "title": "游戏显卡为什么帮助机器识别照片",
+      "story": "2012年Alex Krizhevsky、Ilya Sutskever、Geoffrey Hinton发表深度卷积网络研究，使用高效GPU实现训练，ImageNet实验误差大幅改善。游戏图形擅长并行计算，经过算法和软件生态推进，GPU成为科研及AI的重要计算工具。",
+      "risk": "论文成功属于研究者和多方技术共同努力，不能归于英伟达一家公司；训练数据、算力成本与模型风险仍须验收。",
+      "question": "为何把本来用于娱乐的通用技术交给科学研究，可能打开新产业？",
+      "datum": "AlexNet 论文",
+      "scene": "图像识别与图形芯片",
+      "figure": "history/civilization/deep/classic-illustrations/51-nvidia.svg",
+      "path": "history/civilization/deep/classic-stories.md#classic-51-nvidia",
+      "source": [
+        "https://proceedings.neurips.cc/paper_files/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html"
+      ],
+      "decision": "history/civilization/deep/decisions.md#case-51-nvidia"
+    },
+    {
+      "slug": "52-openai",
+      "name": "OpenAI",
+      "year": "2022",
+      "title": "ChatGPT为什么先让公众对话",
+      "story": "2022年11月30日，OpenAI发布ChatGPT研究预览，让原本主要由技术人士测试的语言模型变成公众可以通过自然语言交互的产品。用户可从写作、提问和代码中发现用途；反馈也暴露模型自信地答错等限制。",
+      "risk": "受欢迎不代表回答可靠。公司公告明确列出错误与偏差等局限；涉及重要决定需要独立核验、安全与隐私边界。",
+      "question": "AI产品什么时候应自动行动，什么时候必须停下来请人复核？",
+      "datum": "研究预览发布",
+      "scene": "研究模型与聊天界面",
+      "figure": "history/civilization/deep/classic-illustrations/52-openai.svg",
+      "path": "history/civilization/deep/classic-stories.md#classic-52-openai",
+      "source": [
+        "https://openai.com/index/chatgpt/"
+      ],
+      "decision": "history/civilization/deep/strategy-stories.md#strategy-52-openai"
+    },
+    {
+      "slug": "43-spacex",
+      "name": "SpaceX",
+      "year": "2006–2008",
+      "title": "Falcon 1从试验走到入轨",
+      "story": "SpaceX早期以Falcon 1试验技术，经过尝试后于2008年9月实现入轨。NASA任务资料记录2006年商业轨道运输开发支持、2008年底16亿美元12次空间站补给合同。真正的生意是按任务交付，而不只是一次飞行的视觉震撼。",
+      "risk": "商业航天依赖政府采购、监管与安全验证；试验成功不等于所有后续任务可承担同样风险。",
+      "question": "怎样让早期技术风险随阶段证据逐步降低？",
+      "datum": "2008年首次入轨",
+      "scene": "火箭与地球轨道",
+      "figure": "history/civilization/deep/classic-illustrations/43-spacex.svg",
+      "path": "history/civilization/deep/classic-stories.md#classic-43-spacex",
+      "source": [
+        "https://www.nasa.gov/wp-content/uploads/2018/07/spacex_nasa_crs-7_presskit.pdf#page=25"
+      ],
+      "decision": "history/civilization/deep/strategy-stories.md#strategy-43-spacex"
+    },
+    {
+      "slug": "pfizer",
+      "name": "辉瑞 Pfizer",
+      "year": "1944",
+      "title": "发霉的发现怎样变成可获得的药",
+      "story": "1928年弗莱明观察到青霉素现象，后来研究人员推进其药用研究。战时需求让科研机构、政府和多家制药厂合作提高产量，辉瑞1944年在布鲁克林建设工业青霉素生产设施。要把少量实验样品变成可使用药物，需要发酵、纯化、质控和供应。",
+      "risk": "不能把青霉素发现归于辉瑞；有效抗生素也需要合理使用与监测耐药，不提供个体医疗建议。",
+      "question": "科学家发现药物后，为什么还需要工程师、监管与制造企业？",
+      "datum": "青霉素产线",
+      "scene": "微生物与发酵工场",
+      "figure": "history/civilization/deep/classic-illustrations/pfizer.svg",
+      "path": "history/civilization/deep/classic-stories.md#classic-pfizer",
+      "source": [
+        "https://www.americanhistory.si.edu/collections/object/nmah_1912347"
+      ],
+      "decision": "history/civilization/deep/decisions.md#case-pfizer"
+    },
+    {
+      "slug": "merck",
+      "name": "默沙东 Merck & Co.",
+      "year": "2004",
+      "title": "Vioxx为什么必须退出市场",
+      "story": "默沙东2004年公告自愿全球撤回Vioxx（罗非昔布）。公司披露一项长期随机对照临床试验发现，相比安慰剂组，部分心血管事件相对风险增加。它说明上市后的证据同样可能改变药品的收益风险判断，不能为了既有收入忽视新的安全信号。",
+      "risk": "撤市不能抹去已经造成的伤害，也不证明早期所有监督已妥当。药物的安全分析必须依据具体人群及证据，不给用药建议。",
+      "question": "如果新证据否定了原来产品的安全假设，企业什么时候应暂停销售？",
+      "datum": "2004全球主动撤市",
+      "scene": "药品研究与停止标记",
+      "figure": "history/civilization/deep/classic-illustrations/merck.svg",
+      "path": "history/civilization/deep/classic-stories.md#classic-merck",
+      "source": [
+        "https://www.sec.gov/Archives/edgar/data/64978/000129993304000969/exhibit1.htm"
+      ],
+      "decision": "history/civilization/deep/strategy-stories.md#strategy-merck"
+    },
+    {
+      "slug": "roche",
+      "name": "罗氏 Roche（含Genentech）",
+      "year": "1998",
+      "title": "找到癌细胞的标志，比给所有人同一种药更重要",
+      "story": "1998年FDA批准Genentech的Herceptin，同时批准DAKO相关HER2检测。先识别特定分子标志，再选择对应治疗，使检测和治疗形成互补关系。罗氏早期控股Genentech，2009年全资收购；团队边界应分别说明。",
+      "risk": "不是所有癌症患者都适用这种靶向治疗，也有副作用和耐药；不能把相关诊断与科学发现归于罗氏独自完成。",
+      "question": "为什么一个准确的检测结果本身也是商业价值和患者安全的组成部分？",
+      "datum": "Herceptin 获批",
+      "scene": "检测仪与靶点",
+      "figure": "history/civilization/deep/classic-illustrations/roche.svg",
+      "path": "history/civilization/deep/classic-stories.md#classic-roche",
+      "source": [
+        "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/1998/trasgen092598L.pdf"
+      ],
+      "decision": "history/civilization/deep/strategy-stories.md#strategy-roche"
+    },
+    {
+      "slug": "novartis",
+      "name": "诺华 Novartis",
+      "year": "2001",
+      "title": "给异常信号踩刹车，改变白血病治疗",
+      "story": "2001年FDA批准诺华的伊马替尼用于特定慢性髓性白血病患者。研究者从异常分子信号出发，研发抑制相关激酶的药物，让医学从按疾病名称向分子机制更精准地推进。临床试验连接实验设想与治疗决策。",
+      "risk": "初始批准适应证有限；疗效、安全、耐药和价格可及性仍需纳入，不能说药物治愈所有患者。",
+      "question": "如果知道病因机制，为什么还必须用临床结果检验治疗设想？",
+      "datum": "伊马替尼首项批准",
+      "scene": "分子异常与靶点",
+      "figure": "history/civilization/deep/classic-illustrations/novartis.svg",
+      "path": "history/civilization/deep/classic-stories.md#classic-novartis",
+      "source": [
+        "https://www.accessdata.fda.gov/scripts/opdlisting/oopd/detailedIndex.cfm?cfgridkey=140100"
+      ],
+      "decision": "history/civilization/deep/strategy-stories.md#strategy-novartis"
+    },
+    {
+      "slug": "lilly",
+      "name": "礼来 Eli Lilly",
+      "year": "1922",
+      "title": "一项大学发现怎样及时送进医院",
+      "story": "1922年多伦多大学研究团队推进胰岛素临床应用，并与礼来合作解决提纯、大规模生产和质量稳定。FDA历史展览记录当年夏末供给逐步扩大到更多诊所。患者的需要使发现不再停留在论文和少量样品。",
+      "risk": "不是礼来独自发现胰岛素；药物发明、生产、可获得性和价格公平是不同问题。",
+      "question": "技术能救治患者时，如何让有需求的人也买得到？",
+      "datum": "多方协作的胰岛素",
+      "scene": "大学研究与药品生产",
+      "figure": "history/civilization/deep/classic-illustrations/lilly.svg",
+      "path": "history/civilization/deep/classic-stories.md#classic-lilly",
+      "source": [
+        "https://www.fda.gov/about-fda/fda-history-exhibits/100-years-insulin"
+      ],
+      "decision": "history/civilization/deep/journey-decisions.md#story-lilly"
+    },
+    {
+      "slug": "illumina",
+      "name": "因美纳 Illumina",
+      "year": "2021–2024",
+      "title": "测序平台买下下游公司，为什么又要拆出去",
+      "story": "因美纳的测序工具让许多检测企业研发产品。它收购GRAIL后引发竞争监管争议：平台若同时控制下游企业，其他客户能否仍公平获得基础服务？2024年6月因美纳公告完成GRAIL分拆，后者成为独立上市公司。",
+      "risk": "创新并购的技术理由不自动消除排除竞争风险；早癌检测仍需明确用途、临床有效性及监管证据。",
+      "question": "基础平台何时可以向下游扩张，何时应该保持中立？",
+      "datum": "2024 GRAIL 分拆",
+      "scene": "测序平台与独立竞争者",
+      "figure": "history/civilization/deep/classic-illustrations/illumina.svg",
+      "path": "history/civilization/deep/classic-stories.md#classic-illumina",
+      "source": [
+        "https://www.illumina.com/company/news-center/press-releases/2024/d2e2aec7-563a-4301-9d60-db56ea067bfb.html"
+      ],
+      "decision": "history/civilization/deep/strategy-stories.md#strategy-illumina"
+    },
+    {
+      "slug": "crispr",
+      "name": "CRISPR Therapeutics",
+      "year": "2023",
+      "title": "基因剪刀走进医院，但不是万能的橡皮擦",
+      "story": "2023年FDA批准Vertex与CRISPR Therapeutics合作的Casgevy用于符合条件的镰状细胞病患者。它把基因编辑从实验室变为严格限定的临床产品。整个体系涉及患者选择、细胞制造、临床证据、医院能力与随访。",
+      "risk": "基因编辑不是一次剪切就治疗所有疾病，不是可自助操作的技术；适应证、长期风险和高成本限制必须判断。",
+      "question": "从能编辑一个基因到真正让患者获益，中间还需要什么？",
+      "datum": "美国首个此类疗法",
+      "scene": "基因编辑与医院",
+      "figure": "history/civilization/deep/classic-illustrations/crispr.svg",
+      "path": "history/civilization/deep/classic-stories.md#classic-crispr",
+      "source": [
+        "https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapies-to-treat-patients-sickle-cell-disease"
+      ],
+      "decision": "history/civilization/deep/decisions.md#case-crispr"
+    },
+    {
+      "slug": "biontech",
+      "name": "BioNTech",
+      "year": "2020",
+      "title": "从肿瘤研究的平台转向新疫苗",
+      "story": "BioNTech曾长期探索mRNA技术与疾病治疗，2020年与辉瑞联合开发新冠候选疫苗。技术平台可以较快产生候选方案，但企业与科研人员还需要试验、生产、运输和持续安全监测，才能让产品进入真实社会。",
+      "risk": "设计速度不等于安全有效；不同人群、变异和适应证的证据必须分别评估，不把单次成功泛化所有疾病。",
+      "question": "什么叫可复用的技术平台？如何避免把它当作免验收的捷径？",
+      "datum": "2020 联合开发",
+      "scene": "mRNA平台与临床关卡",
+      "figure": "history/civilization/deep/classic-illustrations/biontech.svg",
+      "path": "history/civilization/deep/classic-stories.md#classic-biontech",
+      "source": [
+        "https://www.pfizer.com/news/press-release/press-release-detail/pfizer-and-biontech-co-develop-potential-covid-19-vaccine"
+      ],
+      "decision": "history/civilization/deep/decisions.md#case-biontech"
+    },
+    {
+      "slug": "medtronic",
+      "name": "美敦力 Medtronic",
+      "year": "1957",
+      "title": "一场停电为什么推动电池起搏器",
+      "story": "美敦力企业史记录1957年停电使外部供电心脏设备暴露风险，工程师厄尔·巴肯与医生合作，在约四周内做出电池供电的起搏设备。医疗产品的可靠性不只是平常工作，而是特殊情况下仍要保护患者。",
+      "risk": "原型完成时间不等于上市时间；今天的医疗器械需要系统临床与安全验证，不能凭故事自行制作或使用。",
+      "question": "当电力、网络或其他依赖失去时，你的产品是否有安全退路？",
+      "datum": "电池供电原型",
+      "scene": "医院供电与心脏设备",
+      "figure": "history/civilization/deep/classic-illustrations/medtronic.svg",
+      "path": "history/civilization/deep/classic-stories.md#classic-medtronic",
+      "source": [
+        "https://www.medtronic.com/en-us/our-company/history.html"
+      ],
+      "decision": "history/civilization/deep/journey-decisions.md#story-medtronic"
+    },
+    {
+      "slug": "thermofisher",
+      "name": "赛默飞 Thermo Fisher",
+      "year": "2014",
+      "title": "为什么每间实验室都需要看不见的科研供应链",
+      "story": "2014年Life Technologies加入赛默飞体系，后者把实验室设备、试剂耗材和生物技术平台进一步组合。研究者不必为每一种常用工具从零制造，可把时间用于提出问题、实验与验证。",
+      "risk": "设备丰富不代表每次实验可信；校准、批次一致、方法适用性、数据重现和供应依赖仍需评估。",
+      "question": "如果把其他人重复做的准备工作变成可靠的工具，你创造了什么价值？",
+      "datum": "Life Technologies并入",
+      "scene": "仪器与耗材工作台",
+      "figure": "history/civilization/deep/classic-illustrations/thermofisher.svg",
+      "path": "history/civilization/deep/classic-stories.md#classic-thermofisher",
+      "source": [
+        "https://www.thermofisher.com/us/en/home/global/life-technologies-now-part-of-thermo-fisher-scientific-inc.html"
+      ],
+      "decision": "history/civilization/deep/strategy-stories.md#strategy-thermofisher"
+    }
+  ],
+  "responsibility": [
+    {
+      "slug": "thalidomide",
+      "name": "格兰泰 Grünenthal／FDA",
+      "year": "1957–1962",
+      "title": "反应停悲剧：一位审评员选择不签字",
+      "story": "沙利度胺曾被用于缓解孕吐，严重出生缺陷推动撤市及药品监管改革。凯尔西坚持要求有效安全资料。",
+      "risk": "美国未批准正式上市，也存在试验分发伤害；不向患者提供用药建议。",
+      "question": "上市前证据不足时，谁有权让商业计划停下来？",
+      "datum": "1962 药品安全和有效性制度改革",
+      "scene": "药物档案与独立安全审评",
+      "figure": "history/civilization/deep/classic-illustrations/thalidomide.svg",
+      "illustration": "history/civilization/deep/classic-illustrations/thalidomide.jpg",
+      "path": "history/civilization/deep/responsibility.md#thalidomide",
+      "source": [
+        "https://www.bfarm.de/EN/BfArM/Organisation/History/_artikel.html",
+        "https://www.fda.gov/about-fda/fda-history-exhibits/brief-history-center-drug-evaluation-and-research"
+      ]
+    },
+    {
+      "slug": "tylenol",
+      "name": "强生 Johnson & Johnson",
+      "year": "1982–1983",
+      "title": "泰诺召回：安全优先于短期销售",
+      "story": "产品遭恶意投毒后实施大量召回；同期报道援引公司称召回和销毁约3100万瓶，FDA推动防拆封要求。",
+      "risk": "防拆封有助发现异常、降低风险，不能保证恶意破坏永不发生。",
+      "question": "企业怎样在风险出现时停销、报告、召回，验证后再交付？",
+      "datum": "约3100万瓶（同期企业口径）",
+      "scene": "产品召回与消费者安全设计",
+      "figure": "history/civilization/deep/classic-illustrations/tylenol.svg",
+      "illustration": "history/civilization/deep/classic-illustrations/tylenol.jpg",
+      "path": "history/civilization/deep/responsibility.md#tylenol",
+      "source": [
+        "https://www.fda.gov/about-fda/fda-history/milestones-us-food-and-drug-law",
+        "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/cpg-sec-450500-tamper-resistant-packaging-requirements-certain-over-counter-human-drug-products"
+      ]
+    }
+  ]
+}
