@@ -606,10 +606,10 @@ ranking=curated["ranking"]
 ranks=ranking["rows"]
 assert len(ranks)==len({r["slug"] for r in ranks})==ranking["count"]==91
 assert {r["slug"] for r in ranks}=={r["slug"] for r in selected+extensions}
-assert sum(r["core"] for r in ranks)==ranking["coreCount"]==41
-assert sum(r["stable"] for r in ranks)==ranking["stableCount"]==35
+assert sum(r["core"] for r in ranks)==ranking["coreCount"]==62
+assert sum(r["stable"] for r in ranks)==ranking["stableCount"]==57
 assert [r["score"] for r in ranks]==sorted((r["score"] for r in ranks),reverse=True)
-assert sum(r["score"]>=88 for r in ranks)==ranking["coreCount"]
+assert sum(r["score"]>=82 for r in ranks)==ranking["coreCount"]
 for i,r in enumerate(ranks):
     assert r["score"]==sum(r["contributions"].values())==sum(r["ratings"][m["id"]]*m["weight"]//5 for m in ranking["weights"])
     assert r["rank"]==(i+1 if not i or ranks[i-1]["score"]!=r["score"] else ranks[i-1]["rank"])
@@ -617,7 +617,26 @@ for i,r in enumerate(ranks):
     f,anchor=r["detailPath"].split("#")
     assert f'<a name="{anchor}"></a>' in (root/f).read_text()
     if r["core"]: assert f"]({r['path']})" in front
-assert "41个核心研究对象" in front and "README-RESEARCH-ARCHIVE.md" in front
+assert "62个精选研究对象" in front and "README-RESEARCH-ARCHIVE.md" in front
 assert (root/ranking["csv"]).is_file() and (root/ranking["data"]).is_file()
 ElementTree.parse(root/ranking["diagram"])
-print("PASS: 91 ranked evidence profiles; 41 core and 35 robust across weights; legacy research preserved")
+print("PASS: 91 ranked evidence profiles; 62 selected and 57 robust across weights; legacy research preserved")
+
+# V4.5: classified exactly 62 (all ties) with 29 list-only recommendations, new scene stories only where absent.
+edition=curated["selection"]
+assert edition["count"]==62 and edition["recommendedCount"]==29
+assert len(edition["groups"])==10 and all(g["count"]==len(g["slugs"])>0 for g in edition["groups"])
+grouped=[slug for g in edition["groups"] for slug in g["slugs"]]
+assert len(grouped)==len(set(grouped))==62 and set(grouped)=={r["slug"] for r in ranks if r["core"]}
+assert {r["slug"] for r in ranks if r["rank"]<=60}==set(grouped)
+assert len(edition["newStories"])==20 and {s["slug"] for s in edition["newStories"]}==set(grouped)&{e["slug"] for e in extensions}
+storytext=(root/edition["storyPath"]).read_text()
+for row in edition["newStories"]:
+    assert all(row[key] for key in ("title","actors","place","story","steps","products","impact","risk","sceneCaption"))
+    assert row["source"][0].startswith("https://")
+    assert (root/row["sceneImage"]).is_file()
+    assert f'<a name="featured-{row["slug"]}"></a>' in storytext
+    assert row["sceneImage"] in front
+assert front.index("## 一、按十种能力") < front.index("## 二、继续推荐阅读") < front.index("## 四、商业文明影响力排名")
+assert len([l for l in front.splitlines() if l.startswith("- [") and " · " in l and "详情与反例" in l])==29
+print("PASS: ten categories cover 62 selected cases; 20 added illustrated histories; 29 recommendations; all 91 ranked")

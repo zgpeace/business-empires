@@ -888,3 +888,31 @@
 ## V4.4 文明影响力排名（2027-01-01）
 
 - [六维评分图](history/civilization/portfolio/impact-ranking.svg)：原创图表，取自[91项定性评分及可复算数据](history/civilization/impact-ranking.md)，非实测GDP、生命价值或市值。
+
+
+<a name="v45"></a>
+
+## V4.5 精选新增20家场景图（2027-01-01）
+
+本卷图像为生成式原创艺术场景，按对应公开历史资料表现人物、地点、设备与商业事件，非历史照片或精确肖像；不声称获得任何档案照片权利。
+
+- [丰田 Toyota｜从超市货架到汽车工厂：只生产下一道工序需要的东西](history/civilization/selection-scenes/67-toyota.jpg)：1950年代，日本爱知县，丰田工厂。 [事件依据](https://global.toyota/pages/global_toyota/ir/library/sec/20-F_202103_final.pdf#page=36)。
+- [沃尔玛 Walmart｜在小镇开一家便宜的商店，再把方法复制到全国](history/civilization/selection-scenes/32-walmart.jpg)：1962—1972，美国阿肯色州罗杰斯／本顿维尔。 [事件依据](https://corporate.walmart.com/about/history)。
+- [杜邦 DuPont｜一根能拉长的丝：从分子实验到大众材料](history/civilization/selection-scenes/61-dupont.jpg)：1935—1940，美国特拉华州威尔明顿，杜邦实验室。 [事件依据](https://www.acs.org/education/whatischemistry/landmarks/carotherspolymers.html)。
+- [奥的斯 Otis｜如果绳子断了，电梯还能安全吗？](history/civilization/selection-scenes/224-otis.jpg)：1854，美国纽约，水晶宫博览会。 [事件依据](https://reach.ieee.org/wp-content/uploads/2019/02/IEEE-REACH-The-Electric-Elevator-Secondary-Source.pdf)。
+- [美国铝业 Alcoa｜昂贵的金属如何变成工厂的日常原料？](history/civilization/selection-scenes/176-alcoa.jpg)：1886—1888，美国俄亥俄州奥伯林／宾夕法尼亚州匹兹堡。 [事件依据](https://www.acs.org/education/whatischemistry/landmarks/aluminumprocess.html)。
+- [美国无线电公司 RCA｜从听到世界到看到世界](history/civilization/selection-scenes/161-rca.jpg)：1939，美国纽约世界博览会。 [事件依据](https://www.si.edu/object/david-sarnoff-1891-1971-seen-tv-viewers-1939-worlds-fair%3Asiris_arc_367593)。
+- [NCR 国民收银机公司｜把现金交易变成可以核对的记录](history/civilization/selection-scenes/162-ncr.jpg)：1884起，美国俄亥俄州代顿。 [事件依据](https://www.ncr.org.uk/media/other/1077/JHPBinder4.pdf#page=16)。
+- [伊士曼柯达 Kodak｜让拍照从专家技能变成普通家庭的日常](history/civilization/selection-scenes/72-kodak.jpg)：1888，美国纽约州罗切斯特。 [事件依据](https://collections.eastman.org/objects/560428/1888-kodak-camera)。
+- [雀巢 Nestlé｜让食品在保质、营养与规模之间找到平衡](history/civilization/selection-scenes/74-nestle.jpg)：1866—1905，瑞士沃韦，日内瓦湖畔。 [事件依据](https://www.nestle.com/about/history/nestle-company-history)。
+- [高通 Qualcomm｜让许多人的手机共享同一片无线频谱](history/civilization/selection-scenes/103-qualcomm.jpg)：1989，美国加州圣迭戈。 [事件依据](https://www.qualcomm.com/content/dam/qcomm-martech/dm-assets/documents/presentation_-_enabling_the_rise_of_the_smartphone_-_web.pdf81.pdf#page=9)。
+- [思爱普 SAP｜如果采购、仓库和财务共用一本实时账本？](history/civilization/selection-scenes/117-sap.jpg)：1972起，德国韦因海姆，早期企业软件团队。 [事件依据](https://www.sap.com/about/company/history.html)。
+- [发那科 FANUC｜让机器自己执行精确而重复的动作](history/civilization/selection-scenes/201-fanuc.jpg)：1956—1980年代，日本数控制造研发现场及后续机器人车间。 [事件依据](https://www.fanuc.co.jp/en/ir/annualreport/pdf/integratedreport2025_e.pdf#page=5)。
+- [甲骨文 Oracle｜不用每次重新编程序，也能问出业务数据](history/civilization/selection-scenes/116-oracle.jpg)：1977—1979，美国加州，早期软件创业办公室。 [事件依据](https://docs.oracle.com/en/database/oracle/oracle-database/18/cncpt/introduction-to-oracle-database.html)。
+- [宾夕法尼亚铁路 Pennsylvania Railroad｜铁路连成网络之后，城市与全国市场怎样改变？](history/civilization/selection-scenes/63-pennsylvania-railroad.jpg)：1910，美国纽约，原宾夕法尼亚车站。 [事件依据](https://railroads.dot.gov/sites/fra.dot.gov/files/2026-07/2026.07.13_Penn%20Station%20SOS_Phase%20I%20Report_FINAL.pdf#page=17)。
+- [施乐 Xerox｜一台能让人直接操作屏幕的电脑，却未成为大众市场赢家](history/civilization/selection-scenes/98-xerox.jpg)：1973，美国加州帕洛阿尔托，Xerox PARC。 [事件依据](https://computerhistory.org/press-releases/xerox-alto/)。
+- [迪士尼 Disney｜让动画故事从短片走进电影院](history/civilization/selection-scenes/16-disney.jpg)：1937，美国好莱坞，Carthay Circle Theatre。 [事件依据](https://d23.com/a-to-z/snow-white-and-the-seven-dwarfs-film/)。
+- [宝洁 Procter & Gamble｜把繁重洗衣变成更简单的家务](history/civilization/selection-scenes/34-pg.jpg)：1946，美国俄亥俄州辛辛那提，洗涤剂研发与家庭场景。 [事件依据](https://www.acs.org/education/whatischemistry/landmarks/tidedetergent.html)。
+- [任天堂 Nintendo｜电视不只是观看，也可以参与故事](history/civilization/selection-scenes/37-nintendo.jpg)：1983，日本，家庭客厅与电视游戏机。 [事件依据](https://www.nintendo.co.jp/corporate/en/history/index.html)。
+- [麦当劳 McDonald’s｜把一家小餐厅的方法复制到许多城市](history/civilization/selection-scenes/12-mcdonalds.jpg)：1948—1955，美国加州圣贝纳迪诺及伊利诺伊州。 [事件依据](https://corporate.mcdonalds.com/corpmcd/our-company/who-we-are/our-history.html)。
+- [奥多比 Adobe｜屏幕上的设计，怎样准确地印到纸上？](history/civilization/selection-scenes/118-adobe.jpg)：1985，美国加州，个人电脑与激光打印的早期办公场景。 [事件依据](https://collections.museumsvictoria.com.au/articles/1666)。

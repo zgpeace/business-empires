@@ -1,9 +1,9 @@
 {
   "checked": "2027-01-01",
   "count": 91,
-  "coreCount": 41,
-  "threshold": 88,
-  "stableCount": 35,
+  "coreCount": 62,
+  "threshold": 82,
+  "stableCount": 57,
   "weights": [
     {
       "id": "depth",
@@ -43,9 +43,8 @@
     }
   ],
   "tiers": {
-    "核心": 41,
-    "重要对照": 28,
-    "专题/长期观察": 22
+    "精选": 62,
+    "推荐阅读": 29
   },
   "scenarios": [
     {
@@ -59,8 +58,8 @@
         10,
         5
       ],
-      "coreCount": 41,
-      "overlap": 41,
+      "coreCount": 62,
+      "overlap": 62,
       "new": [],
       "out": []
     },
@@ -75,20 +74,11 @@
         10,
         5
       ],
-      "coreCount": 44,
-      "overlap": 38,
-      "new": [
-        "103-qualcomm",
-        "113-huawei",
-        "115-cisco",
-        "116-oracle",
-        "117-sap",
-        "94-samsung"
-      ],
+      "coreCount": 61,
+      "overlap": 61,
+      "new": [],
       "out": [
-        "176-alcoa",
-        "73-boeing",
-        "medtronic"
+        "12-mcdonalds"
       ]
     },
     {
@@ -102,18 +92,21 @@
         10,
         5
       ],
-      "coreCount": 42,
-      "overlap": 38,
+      "coreCount": 64,
+      "overlap": 58,
       "new": [
-        "161-rca",
-        "162-ncr",
-        "72-kodak",
-        "74-nestle"
+        "185-aig",
+        "188-caterpillar",
+        "210-parker-hannifin",
+        "221-atlas-copco",
+        "222-skf",
+        "231-alfa-laval"
       ],
       "out": [
-        "102-arm",
-        "51-nvidia",
-        "roche"
+        "118-adobe",
+        "illumina",
+        "novartis",
+        "trumpf"
       ]
     }
   ],
@@ -154,7 +147,7 @@
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 1,
       "rank": 1,
-      "tier": "核心",
+      "tier": "精选",
       "detailPath": "history/civilization/impact-ranking.md#impact-57-bell-system",
       "scenarioScores": {
         "baseline": 99,
@@ -203,7 +196,7 @@
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 2,
       "rank": 2,
-      "tier": "核心",
+      "tier": "精选",
       "detailPath": "history/civilization/impact-ranking.md#impact-59-ford",
       "scenarioScores": {
         "baseline": 98,
@@ -252,7 +245,7 @@
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 3,
       "rank": 2,
-      "tier": "核心",
+      "tier": "精选",
       "detailPath": "history/civilization/impact-ranking.md#impact-60-boulton-watt",
       "scenarioScores": {
         "baseline": 98,
@@ -301,7 +294,7 @@
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 4,
       "rank": 2,
-      "tier": "核心",
+      "tier": "精选",
       "detailPath": "history/civilization/impact-ranking.md#impact-70-basf",
       "scenarioScores": {
         "baseline": 98,
@@ -350,7 +343,7 @@
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 5,
       "rank": 5,
-      "tier": "核心",
+      "tier": "精选",
       "detailPath": "history/civilization/impact-ranking.md#impact-08-intel",
       "scenarioScores": {
         "baseline": 97,
@@ -399,7 +392,7 @@
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 6,
       "rank": 5,
-      "tier": "核心",
+      "tier": "精选",
       "detailPath": "history/civilization/impact-ranking.md#impact-66-ibm",
       "scenarioScores": {
         "baseline": 97,
@@ -448,7 +441,7 @@
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 7,
       "rank": 5,
-      "tier": "核心",
+      "tier": "精选",
       "detailPath": "history/civilization/impact-ranking.md#impact-pfizer",
       "scenarioScores": {
         "baseline": 97,
@@ -497,7 +490,7 @@
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 8,
       "rank": 8,
-      "tier": "核心",
+      "tier": "精选",
       "detailPath": "history/civilization/impact-ranking.md#impact-58-general-electric",
       "scenarioScores": {
         "baseline": 96,
@@ -546,7 +539,7 @@
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 9,
       "rank": 8,
-      "tier": "核心",
+      "tier": "精选",
       "detailPath": "history/civilization/impact-ranking.md#impact-69-westinghouse",
       "scenarioScores": {
         "baseline": 96,
@@ -600,7 +593,7 @@
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 10,
       "rank": 8,
-      "tier": "核心",
+      "tier": "精选",
       "detailPath": "history/civilization/impact-ranking.md#impact-96-fairchild",
       "scenarioScores": {
         "baseline": 96,
@@ -649,7 +642,7 @@
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 11,
       "rank": 11,
-      "tier": "核心",
+      "tier": "精选",
       "detailPath": "history/civilization/impact-ranking.md#impact-56-standard-oil",
       "scenarioScores": {
         "baseline": 95,
@@ -698,7 +691,7 @@
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 12,
       "rank": 11,
-      "tier": "核心",
+      "tier": "精选",
       "detailPath": "history/civilization/impact-ranking.md#impact-veolia",
       "scenarioScores": {
         "baseline": 95,
@@ -747,7 +740,7 @@
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 13,
       "rank": 13,
-      "tier": "核心",
+      "tier": "精选",
       "detailPath": "history/civilization/impact-ranking.md#impact-64-us-steel",
       "scenarioScores": {
         "baseline": 94,
@@ -796,7 +789,7 @@
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 14,
       "rank": 13,
-      "tier": "核心",
+      "tier": "精选",
       "detailPath": "history/civilization/impact-ranking.md#impact-95-texas-instruments",
       "scenarioScores": {
         "baseline": 94,
@@ -845,7 +838,7 @@
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 15,
       "rank": 13,
-      "tier": "核心",
+      "tier": "精选",
       "detailPath": "history/civilization/impact-ranking.md#impact-corning",
       "scenarioScores": {
         "baseline": 94,
@@ -894,7 +887,7 @@
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 16,
       "rank": 13,
-      "tier": "核心",
+      "tier": "精选",
       "detailPath": "history/civilization/impact-ranking.md#impact-92-asml",
       "scenarioScores": {
         "baseline": 94,
@@ -943,7 +936,7 @@
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 17,
       "rank": 13,
-      "tier": "核心",
+      "tier": "精选",
       "detailPath": "history/civilization/impact-ranking.md#impact-93-tsmc",
       "scenarioScores": {
         "baseline": 94,
@@ -992,7 +985,7 @@
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 18,
       "rank": 18,
-      "tier": "核心",
+      "tier": "精选",
       "detailPath": "history/civilization/impact-ranking.md#impact-195-hughes",
       "scenarioScores": {
         "baseline": 93,
@@ -1041,7 +1034,7 @@
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 19,
       "rank": 18,
-      "tier": "核心",
+      "tier": "精选",
       "detailPath": "history/civilization/impact-ranking.md#impact-lilly",
       "scenarioScores": {
         "baseline": 93,
@@ -1095,7 +1088,7 @@
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 20,
       "rank": 18,
-      "tier": "核心",
+      "tier": "精选",
       "detailPath": "history/civilization/impact-ranking.md#impact-merck",
       "scenarioScores": {
         "baseline": 93,
@@ -1144,7 +1137,7 @@
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 21,
       "rank": 18,
-      "tier": "核心",
+      "tier": "精选",
       "detailPath": "history/civilization/impact-ranking.md#impact-67-toyota",
       "scenarioScores": {
         "baseline": 93,
@@ -1198,7 +1191,7 @@
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 22,
       "rank": 18,
-      "tier": "核心",
+      "tier": "精选",
       "detailPath": "history/civilization/impact-ranking.md#impact-01-amazon",
       "scenarioScores": {
         "baseline": 93,
@@ -1247,7 +1240,7 @@
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 23,
       "rank": 18,
-      "tier": "核心",
+      "tier": "精选",
       "detailPath": "history/civilization/impact-ranking.md#impact-10-microsoft",
       "scenarioScores": {
         "baseline": 93,
@@ -1296,7 +1289,7 @@
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 24,
       "rank": 24,
-      "tier": "核心",
+      "tier": "精选",
       "detailPath": "history/civilization/impact-ranking.md#impact-80-arkwright",
       "scenarioScores": {
         "baseline": 92,
@@ -1345,7 +1338,7 @@
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 25,
       "rank": 24,
-      "tier": "核心",
+      "tier": "精选",
       "detailPath": "history/civilization/impact-ranking.md#impact-137-visa",
       "scenarioScores": {
         "baseline": 92,
@@ -1394,7 +1387,7 @@
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 26,
       "rank": 24,
-      "tier": "核心",
+      "tier": "精选",
       "detailPath": "history/civilization/impact-ranking.md#impact-62-siemens",
       "scenarioScores": {
         "baseline": 92,
@@ -1443,7 +1436,7 @@
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 27,
       "rank": 24,
-      "tier": "核心",
+      "tier": "精选",
       "detailPath": "history/civilization/impact-ranking.md#impact-82-john-deere",
       "scenarioScores": {
         "baseline": 92,
@@ -1492,7 +1485,7 @@
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 28,
       "rank": 24,
-      "tier": "核心",
+      "tier": "精选",
       "detailPath": "history/civilization/impact-ranking.md#impact-carrier",
       "scenarioScores": {
         "baseline": 92,
@@ -1541,7 +1534,7 @@
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 29,
       "rank": 29,
-      "tier": "核心",
+      "tier": "精选",
       "detailPath": "history/civilization/impact-ranking.md#impact-32-walmart",
       "scenarioScores": {
         "baseline": 91,
@@ -1590,7 +1583,7 @@
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 30,
       "rank": 29,
-      "tier": "核心",
+      "tier": "精选",
       "detailPath": "history/civilization/impact-ranking.md#impact-61-dupont",
       "scenarioScores": {
         "baseline": 91,
@@ -1639,7 +1632,7 @@
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 31,
       "rank": 29,
-      "tier": "核心",
+      "tier": "精选",
       "detailPath": "history/civilization/impact-ranking.md#impact-02-google",
       "scenarioScores": {
         "baseline": 91,
@@ -1693,7 +1686,7 @@
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 32,
       "rank": 29,
-      "tier": "核心",
+      "tier": "精选",
       "detailPath": "history/civilization/impact-ranking.md#impact-03-apple",
       "scenarioScores": {
         "baseline": 91,
@@ -1742,7 +1735,7 @@
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 33,
       "rank": 33,
-      "tier": "核心",
+      "tier": "精选",
       "detailPath": "history/civilization/impact-ranking.md#impact-84-maersk",
       "scenarioScores": {
         "baseline": 90,
@@ -1791,7 +1784,7 @@
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 34,
       "rank": 33,
-      "tier": "核心",
+      "tier": "精选",
       "detailPath": "history/civilization/impact-ranking.md#impact-224-otis",
       "scenarioScores": {
         "baseline": 90,
@@ -1840,14 +1833,14 @@
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 35,
       "rank": 35,
-      "tier": "核心",
+      "tier": "精选",
       "detailPath": "history/civilization/impact-ranking.md#impact-102-arm",
       "scenarioScores": {
         "baseline": 89,
         "reach": 91,
         "time": 87
       },
-      "stable": false,
+      "stable": true,
       "range": [
         87,
         91
@@ -1889,14 +1882,14 @@
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 36,
       "rank": 35,
-      "tier": "核心",
+      "tier": "精选",
       "detailPath": "history/civilization/impact-ranking.md#impact-51-nvidia",
       "scenarioScores": {
         "baseline": 89,
         "reach": 93,
         "time": 85
       },
-      "stable": false,
+      "stable": true,
       "range": [
         85,
         93
@@ -1938,7 +1931,7 @@
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 37,
       "rank": 37,
-      "tier": "核心",
+      "tier": "精选",
       "detailPath": "history/civilization/impact-ranking.md#impact-78-jpmorgan",
       "scenarioScores": {
         "baseline": 88,
@@ -1987,14 +1980,14 @@
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 38,
       "rank": 37,
-      "tier": "核心",
+      "tier": "精选",
       "detailPath": "history/civilization/impact-ranking.md#impact-176-alcoa",
       "scenarioScores": {
         "baseline": 88,
         "reach": 87,
         "time": 89
       },
-      "stable": false,
+      "stable": true,
       "range": [
         87,
         89
@@ -2036,14 +2029,14 @@
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 39,
       "rank": 37,
-      "tier": "核心",
+      "tier": "精选",
       "detailPath": "history/civilization/impact-ranking.md#impact-73-boeing",
       "scenarioScores": {
         "baseline": 88,
         "reach": 87,
         "time": 89
       },
-      "stable": false,
+      "stable": true,
       "range": [
         87,
         89
@@ -2085,14 +2078,14 @@
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 40,
       "rank": 37,
-      "tier": "核心",
+      "tier": "精选",
       "detailPath": "history/civilization/impact-ranking.md#impact-medtronic",
       "scenarioScores": {
         "baseline": 88,
         "reach": 87,
         "time": 89
       },
-      "stable": false,
+      "stable": true,
       "range": [
         87,
         89
@@ -2134,14 +2127,14 @@
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 41,
       "rank": 37,
-      "tier": "核心",
+      "tier": "精选",
       "detailPath": "history/civilization/impact-ranking.md#impact-roche",
       "scenarioScores": {
         "baseline": 88,
         "reach": 89,
         "time": 87
       },
-      "stable": false,
+      "stable": true,
       "range": [
         87,
         89
@@ -2178,19 +2171,19 @@
       "path": "cases/161-rca.md",
       "diagram": "visuals/161-rca.svg",
       "currentPath": "history/civilization/current-business.md#current-161-rca",
-      "core": false,
+      "core": true,
       "previousLayer": "原41补充",
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 42,
       "rank": 42,
-      "tier": "重要对照",
+      "tier": "精选",
       "detailPath": "history/civilization/impact-ranking.md#impact-161-rca",
       "scenarioScores": {
         "baseline": 87,
         "reach": 86,
         "time": 88
       },
-      "stable": false,
+      "stable": true,
       "range": [
         86,
         88
@@ -2227,19 +2220,19 @@
       "path": "cases/162-ncr.md",
       "diagram": "visuals/162-ncr.svg",
       "currentPath": "history/civilization/current-business.md#current-162-ncr",
-      "core": false,
+      "core": true,
       "previousLayer": "原41补充",
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 43,
       "rank": 42,
-      "tier": "重要对照",
+      "tier": "精选",
       "detailPath": "history/civilization/impact-ranking.md#impact-162-ncr",
       "scenarioScores": {
         "baseline": 87,
         "reach": 86,
         "time": 88
       },
-      "stable": false,
+      "stable": true,
       "range": [
         86,
         88
@@ -2276,19 +2269,19 @@
       "path": "cases/72-kodak.md",
       "diagram": "visuals/72-kodak.svg",
       "currentPath": "history/civilization/current-business.md#current-72-kodak",
-      "core": false,
+      "core": true,
       "previousLayer": "原41补充",
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 44,
       "rank": 42,
-      "tier": "重要对照",
+      "tier": "精选",
       "detailPath": "history/civilization/impact-ranking.md#impact-72-kodak",
       "scenarioScores": {
         "baseline": 87,
         "reach": 86,
         "time": 88
       },
-      "stable": false,
+      "stable": true,
       "range": [
         86,
         88
@@ -2325,19 +2318,19 @@
       "path": "cases/74-nestle.md",
       "diagram": "visuals/74-nestle.svg",
       "currentPath": "history/civilization/current-business.md#current-74-nestle",
-      "core": false,
+      "core": true,
       "previousLayer": "原41补充",
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 45,
       "rank": 42,
-      "tier": "重要对照",
+      "tier": "精选",
       "detailPath": "history/civilization/impact-ranking.md#impact-74-nestle",
       "scenarioScores": {
         "baseline": 87,
         "reach": 86,
         "time": 88
       },
-      "stable": false,
+      "stable": true,
       "range": [
         86,
         88
@@ -2374,19 +2367,19 @@
       "path": "cases/103-qualcomm.md",
       "diagram": "visuals/103-qualcomm.svg",
       "currentPath": "history/civilization/current-business.md#current-103-qualcomm",
-      "core": false,
+      "core": true,
       "previousLayer": "原41补充",
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 46,
       "rank": 42,
-      "tier": "重要对照",
+      "tier": "精选",
       "detailPath": "history/civilization/impact-ranking.md#impact-103-qualcomm",
       "scenarioScores": {
         "baseline": 87,
         "reach": 89,
         "time": 85
       },
-      "stable": false,
+      "stable": true,
       "range": [
         85,
         89
@@ -2423,19 +2416,19 @@
       "path": "cases/115-cisco.md",
       "diagram": "visuals/115-cisco.svg",
       "currentPath": "history/civilization/current-business.md#current-115-cisco",
-      "core": false,
+      "core": true,
       "previousLayer": "原50深研",
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 47,
       "rank": 42,
-      "tier": "重要对照",
+      "tier": "精选",
       "detailPath": "history/civilization/impact-ranking.md#impact-115-cisco",
       "scenarioScores": {
         "baseline": 87,
         "reach": 89,
         "time": 85
       },
-      "stable": false,
+      "stable": true,
       "range": [
         85,
         89
@@ -2472,19 +2465,19 @@
       "path": "cases/117-sap.md",
       "diagram": "visuals/117-sap.svg",
       "currentPath": "history/civilization/current-business.md#current-117-sap",
-      "core": false,
+      "core": true,
       "previousLayer": "原41补充",
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 48,
       "rank": 42,
-      "tier": "重要对照",
+      "tier": "精选",
       "detailPath": "history/civilization/impact-ranking.md#impact-117-sap",
       "scenarioScores": {
         "baseline": 87,
         "reach": 89,
         "time": 85
       },
-      "stable": false,
+      "stable": true,
       "range": [
         85,
         89
@@ -2521,19 +2514,19 @@
       "path": "cases/201-fanuc.md",
       "diagram": "visuals/201-fanuc.svg",
       "currentPath": "history/civilization/current-business.md#current-201-fanuc",
-      "core": false,
+      "core": true,
       "previousLayer": "原41补充",
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 49,
       "rank": 49,
-      "tier": "重要对照",
+      "tier": "精选",
       "detailPath": "history/civilization/impact-ranking.md#impact-201-fanuc",
       "scenarioScores": {
         "baseline": 86,
         "reach": 85,
         "time": 87
       },
-      "stable": false,
+      "stable": true,
       "range": [
         85,
         87
@@ -2570,19 +2563,19 @@
       "path": "cases/113-huawei.md",
       "diagram": "visuals/113-huawei.svg",
       "currentPath": "history/civilization/current-business.md#current-113-huawei",
-      "core": false,
+      "core": true,
       "previousLayer": "原50深研",
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 50,
       "rank": 49,
-      "tier": "重要对照",
+      "tier": "精选",
       "detailPath": "history/civilization/impact-ranking.md#impact-113-huawei",
       "scenarioScores": {
         "baseline": 86,
         "reach": 88,
         "time": 84
       },
-      "stable": false,
+      "stable": true,
       "range": [
         84,
         88
@@ -2619,19 +2612,19 @@
       "path": "cases/116-oracle.md",
       "diagram": "visuals/116-oracle.svg",
       "currentPath": "history/civilization/current-business.md#current-116-oracle",
-      "core": false,
+      "core": true,
       "previousLayer": "原41补充",
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 51,
       "rank": 49,
-      "tier": "重要对照",
+      "tier": "精选",
       "detailPath": "history/civilization/impact-ranking.md#impact-116-oracle",
       "scenarioScores": {
         "baseline": 86,
         "reach": 88,
         "time": 84
       },
-      "stable": false,
+      "stable": true,
       "range": [
         84,
         88
@@ -2668,19 +2661,19 @@
       "path": "cases/94-samsung.md",
       "diagram": "visuals/94-samsung.svg",
       "currentPath": "history/civilization/current-business.md#current-94-samsung",
-      "core": false,
+      "core": true,
       "previousLayer": "原50深研",
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 52,
       "rank": 49,
-      "tier": "重要对照",
+      "tier": "精选",
       "detailPath": "history/civilization/impact-ranking.md#impact-94-samsung",
       "scenarioScores": {
         "baseline": 86,
         "reach": 88,
         "time": 84
       },
-      "stable": false,
+      "stable": true,
       "range": [
         84,
         88
@@ -2717,19 +2710,19 @@
       "path": "cases/63-pennsylvania-railroad.md",
       "diagram": "visuals/63-pennsylvania-railroad.svg",
       "currentPath": "history/civilization/current-business.md#current-63-pennsylvania-railroad",
-      "core": false,
+      "core": true,
       "previousLayer": "原41补充",
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 53,
       "rank": 53,
-      "tier": "重要对照",
+      "tier": "精选",
       "detailPath": "history/civilization/impact-ranking.md#impact-63-pennsylvania-railroad",
       "scenarioScores": {
         "baseline": 84,
         "reach": 82,
         "time": 86
       },
-      "stable": false,
+      "stable": true,
       "range": [
         82,
         86
@@ -2771,19 +2764,19 @@
       "path": "cases/98-xerox.md",
       "diagram": "visuals/98-xerox.svg",
       "currentPath": "history/civilization/current-business.md#current-98-xerox",
-      "core": false,
+      "core": true,
       "previousLayer": "原41补充",
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 54,
       "rank": 53,
-      "tier": "重要对照",
+      "tier": "精选",
       "detailPath": "history/civilization/impact-ranking.md#impact-98-xerox",
       "scenarioScores": {
         "baseline": 84,
         "reach": 82,
         "time": 86
       },
-      "stable": false,
+      "stable": true,
       "range": [
         82,
         86
@@ -2820,19 +2813,19 @@
       "path": "cases/16-disney.md",
       "diagram": "visuals/16-disney.svg",
       "currentPath": "history/civilization/current-business.md#current-16-disney",
-      "core": false,
+      "core": true,
       "previousLayer": "原41补充",
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 55,
       "rank": 55,
-      "tier": "重要对照",
+      "tier": "精选",
       "detailPath": "history/civilization/impact-ranking.md#impact-16-disney",
       "scenarioScores": {
         "baseline": 83,
         "reach": 82,
         "time": 84
       },
-      "stable": false,
+      "stable": true,
       "range": [
         82,
         84
@@ -2869,19 +2862,19 @@
       "path": "cases/34-pg.md",
       "diagram": "visuals/34-pg.svg",
       "currentPath": "history/civilization/current-business.md#current-34-pg",
-      "core": false,
+      "core": true,
       "previousLayer": "原41补充",
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 56,
       "rank": 55,
-      "tier": "重要对照",
+      "tier": "精选",
       "detailPath": "history/civilization/impact-ranking.md#impact-34-pg",
       "scenarioScores": {
         "baseline": 83,
         "reach": 82,
         "time": 84
       },
-      "stable": false,
+      "stable": true,
       "range": [
         82,
         84
@@ -2918,19 +2911,19 @@
       "path": "cases/37-nintendo.md",
       "diagram": "visuals/37-nintendo.svg",
       "currentPath": "history/civilization/current-business.md#current-37-nintendo",
-      "core": false,
+      "core": true,
       "previousLayer": "原41补充",
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 57,
       "rank": 55,
-      "tier": "重要对照",
+      "tier": "精选",
       "detailPath": "history/civilization/impact-ranking.md#impact-37-nintendo",
       "scenarioScores": {
         "baseline": 83,
         "reach": 82,
         "time": 84
       },
-      "stable": false,
+      "stable": true,
       "range": [
         82,
         84
@@ -2967,12 +2960,12 @@
       "path": "history/civilization/companies/illumina.md",
       "diagram": "history/civilization/companies/illumina.svg",
       "currentPath": "history/civilization/current-business.md#current-illumina",
-      "core": false,
+      "core": true,
       "previousLayer": "原50深研",
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 58,
       "rank": 55,
-      "tier": "重要对照",
+      "tier": "精选",
       "detailPath": "history/civilization/impact-ranking.md#impact-illumina",
       "scenarioScores": {
         "baseline": 83,
@@ -3016,12 +3009,12 @@
       "path": "history/civilization/companies/novartis.md",
       "diagram": "history/civilization/companies/novartis.svg",
       "currentPath": "history/civilization/current-business.md#current-novartis",
-      "core": false,
+      "core": true,
       "previousLayer": "原50深研",
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 59,
       "rank": 55,
-      "tier": "重要对照",
+      "tier": "精选",
       "detailPath": "history/civilization/impact-ranking.md#impact-novartis",
       "scenarioScores": {
         "baseline": 83,
@@ -3065,12 +3058,12 @@
       "path": "cases/12-mcdonalds.md",
       "diagram": "visuals/12-mcdonalds.svg",
       "currentPath": "history/civilization/current-business.md#current-12-mcdonalds",
-      "core": false,
+      "core": true,
       "previousLayer": "原41补充",
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 60,
       "rank": 60,
-      "tier": "重要对照",
+      "tier": "精选",
       "detailPath": "history/civilization/impact-ranking.md#impact-12-mcdonalds",
       "scenarioScores": {
         "baseline": 82,
@@ -3114,12 +3107,12 @@
       "path": "cases/118-adobe.md",
       "diagram": "visuals/118-adobe.svg",
       "currentPath": "history/civilization/current-business.md#current-118-adobe",
-      "core": false,
+      "core": true,
       "previousLayer": "原41补充",
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 61,
       "rank": 60,
-      "tier": "重要对照",
+      "tier": "精选",
       "detailPath": "history/civilization/impact-ranking.md#impact-118-adobe",
       "scenarioScores": {
         "baseline": 82,
@@ -3163,12 +3156,12 @@
       "path": "history/civilization/trumpf.md",
       "diagram": "history/civilization/trumpf.svg",
       "currentPath": "history/civilization/current-business.md#current-trumpf",
-      "core": false,
+      "core": true,
       "previousLayer": "原50深研",
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 62,
       "rank": 60,
-      "tier": "重要对照",
+      "tier": "精选",
       "detailPath": "history/civilization/impact-ranking.md#impact-trumpf",
       "scenarioScores": {
         "baseline": 82,
@@ -3222,7 +3215,7 @@
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 63,
       "rank": 63,
-      "tier": "重要对照",
+      "tier": "推荐阅读",
       "detailPath": "history/civilization/impact-ranking.md#impact-185-aig",
       "scenarioScores": {
         "baseline": 81,
@@ -3271,7 +3264,7 @@
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 64,
       "rank": 63,
-      "tier": "重要对照",
+      "tier": "推荐阅读",
       "detailPath": "history/civilization/impact-ranking.md#impact-188-caterpillar",
       "scenarioScores": {
         "baseline": 81,
@@ -3320,7 +3313,7 @@
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 65,
       "rank": 63,
-      "tier": "重要对照",
+      "tier": "推荐阅读",
       "detailPath": "history/civilization/impact-ranking.md#impact-210-parker-hannifin",
       "scenarioScores": {
         "baseline": 81,
@@ -3369,7 +3362,7 @@
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 66,
       "rank": 63,
-      "tier": "重要对照",
+      "tier": "推荐阅读",
       "detailPath": "history/civilization/impact-ranking.md#impact-221-atlas-copco",
       "scenarioScores": {
         "baseline": 81,
@@ -3418,7 +3411,7 @@
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 67,
       "rank": 63,
-      "tier": "重要对照",
+      "tier": "推荐阅读",
       "detailPath": "history/civilization/impact-ranking.md#impact-222-skf",
       "scenarioScores": {
         "baseline": 81,
@@ -3467,7 +3460,7 @@
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 68,
       "rank": 63,
-      "tier": "重要对照",
+      "tier": "推荐阅读",
       "detailPath": "history/civilization/impact-ranking.md#impact-231-alfa-laval",
       "scenarioScores": {
         "baseline": 81,
@@ -3516,7 +3509,7 @@
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 69,
       "rank": 69,
-      "tier": "重要对照",
+      "tier": "推荐阅读",
       "detailPath": "history/civilization/impact-ranking.md#impact-thermofisher",
       "scenarioScores": {
         "baseline": 80,
@@ -3565,7 +3558,7 @@
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 70,
       "rank": 70,
-      "tier": "专题/长期观察",
+      "tier": "推荐阅读",
       "detailPath": "history/civilization/impact-ranking.md#impact-168-hd-hyundai-heavy-industries",
       "scenarioScores": {
         "baseline": 79,
@@ -3614,7 +3607,7 @@
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 71,
       "rank": 70,
-      "tier": "专题/长期观察",
+      "tier": "推荐阅读",
       "detailPath": "history/civilization/impact-ranking.md#impact-27-southwest",
       "scenarioScores": {
         "baseline": 79,
@@ -3663,7 +3656,7 @@
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 72,
       "rank": 70,
-      "tier": "专题/长期观察",
+      "tier": "推荐阅读",
       "detailPath": "history/civilization/impact-ranking.md#impact-39-berkshire",
       "scenarioScores": {
         "baseline": 79,
@@ -3712,7 +3705,7 @@
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 73,
       "rank": 73,
-      "tier": "专题/长期观察",
+      "tier": "推荐阅读",
       "detailPath": "history/civilization/impact-ranking.md#impact-209-smc",
       "scenarioScores": {
         "baseline": 78,
@@ -3761,7 +3754,7 @@
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 74,
       "rank": 74,
-      "tier": "专题/长期观察",
+      "tier": "推荐阅读",
       "detailPath": "history/civilization/impact-ranking.md#impact-04-facebook",
       "scenarioScores": {
         "baseline": 77,
@@ -3810,7 +3803,7 @@
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 75,
       "rank": 74,
-      "tier": "专题/长期观察",
+      "tier": "推荐阅读",
       "detailPath": "history/civilization/impact-ranking.md#impact-24-fedex",
       "scenarioScores": {
         "baseline": 77,
@@ -3859,7 +3852,7 @@
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 76,
       "rank": 74,
-      "tier": "专题/长期观察",
+      "tier": "推荐阅读",
       "detailPath": "history/civilization/impact-ranking.md#impact-yahoo",
       "scenarioScores": {
         "baseline": 77,
@@ -3908,7 +3901,7 @@
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 77,
       "rank": 74,
-      "tier": "专题/长期观察",
+      "tier": "推荐阅读",
       "detailPath": "history/civilization/impact-ranking.md#impact-126-catl",
       "scenarioScores": {
         "baseline": 77,
@@ -3957,7 +3950,7 @@
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 78,
       "rank": 74,
-      "tier": "专题/长期观察",
+      "tier": "推荐阅读",
       "detailPath": "history/civilization/impact-ranking.md#impact-42-tesla",
       "scenarioScores": {
         "baseline": 77,
@@ -4006,7 +3999,7 @@
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 79,
       "rank": 74,
-      "tier": "专题/长期观察",
+      "tier": "推荐阅读",
       "detailPath": "history/civilization/impact-ranking.md#impact-longi",
       "scenarioScores": {
         "baseline": 77,
@@ -4055,7 +4048,7 @@
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 80,
       "rank": 80,
-      "tier": "专题/长期观察",
+      "tier": "推荐阅读",
       "detailPath": "history/civilization/impact-ranking.md#impact-207-keyence",
       "scenarioScores": {
         "baseline": 76,
@@ -4104,7 +4097,7 @@
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 81,
       "rank": 81,
-      "tier": "专题/长期观察",
+      "tier": "推荐阅读",
       "detailPath": "history/civilization/impact-ranking.md#impact-19-yc",
       "scenarioScores": {
         "baseline": 74,
@@ -4153,7 +4146,7 @@
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 82,
       "rank": 81,
-      "tier": "专题/长期观察",
+      "tier": "推荐阅读",
       "detailPath": "history/civilization/impact-ranking.md#impact-43-spacex",
       "scenarioScores": {
         "baseline": 74,
@@ -4202,7 +4195,7 @@
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 83,
       "rank": 83,
-      "tier": "专题/长期观察",
+      "tier": "推荐阅读",
       "detailPath": "history/civilization/impact-ranking.md#impact-52-openai",
       "scenarioScores": {
         "baseline": 73,
@@ -4251,7 +4244,7 @@
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 84,
       "rank": 83,
-      "tier": "专题/长期观察",
+      "tier": "推荐阅读",
       "detailPath": "history/civilization/impact-ranking.md#impact-biontech",
       "scenarioScores": {
         "baseline": 73,
@@ -4300,7 +4293,7 @@
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 85,
       "rank": 85,
-      "tier": "专题/长期观察",
+      "tier": "推荐阅读",
       "detailPath": "history/civilization/impact-ranking.md#impact-05-tencent",
       "scenarioScores": {
         "baseline": 72,
@@ -4349,7 +4342,7 @@
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 86,
       "rank": 85,
-      "tier": "专题/长期观察",
+      "tier": "推荐阅读",
       "detailPath": "history/civilization/impact-ranking.md#impact-18-netflix",
       "scenarioScores": {
         "baseline": 72,
@@ -4398,7 +4391,7 @@
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 87,
       "rank": 87,
-      "tier": "专题/长期观察",
+      "tier": "推荐阅读",
       "detailPath": "history/civilization/impact-ranking.md#impact-131-stripe",
       "scenarioScores": {
         "baseline": 69,
@@ -4447,7 +4440,7 @@
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 88,
       "rank": 88,
-      "tier": "专题/长期观察",
+      "tier": "推荐阅读",
       "detailPath": "history/civilization/impact-ranking.md#impact-20-uber",
       "scenarioScores": {
         "baseline": 68,
@@ -4496,7 +4489,7 @@
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 89,
       "rank": 88,
-      "tier": "专题/长期观察",
+      "tier": "推荐阅读",
       "detailPath": "history/civilization/impact-ranking.md#impact-22-airbnb",
       "scenarioScores": {
         "baseline": 68,
@@ -4545,7 +4538,7 @@
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 90,
       "rank": 90,
-      "tier": "专题/长期观察",
+      "tier": "推荐阅读",
       "detailPath": "history/civilization/impact-ranking.md#impact-128-bytedance",
       "scenarioScores": {
         "baseline": 64,
@@ -4594,7 +4587,7 @@
       "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
       "order": 91,
       "rank": 91,
-      "tier": "专题/长期观察",
+      "tier": "推荐阅读",
       "detailPath": "history/civilization/impact-ranking.md#impact-crispr",
       "scenarioScores": {
         "baseline": 54,

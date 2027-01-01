@@ -233,7 +233,7 @@ for old,r in data["visualUpgrades"].items():
 print("PASS: V3.8 and V3.9 images, animations, original figures and visual atlas output")
 
 ranking=data["civilization"]["ranking"]
-assert ranking["count"]==91 and ranking["coreCount"]==41 and len(ranking["rows"])==91
+assert ranking["count"]==91 and ranking["coreCount"]==62 and len(ranking["rows"])==91
 for k in ("diagram","data","csv"): check_path(ranking[k])
 check_path("README-RESEARCH-ARCHIVE.html")
 for r in ranking["rows"]:
@@ -241,3 +241,17 @@ for r in ranking["rows"]:
     check_path(r["path"].replace(".md",".html"))
     check_path(r["currentPath"].replace(".md",".html"))
 print("PASS: ranked 91 evidence profiles, downloadable scores and core reading routes")
+
+edition=data["civilization"]["selection"]
+assert edition["count"]==62 and edition["recommendedCount"]==29
+assert len(edition["groups"])==10 and all(g["count"]>0 for g in edition["groups"])
+chosen=[slug for g in edition["groups"] for slug in g["slugs"]]
+assert len(chosen)==len(set(chosen))==62 and set(chosen)=={r["slug"] for r in ranking["rows"] if r["core"]}
+assert len(edition["newStories"])==20
+for r in edition["newStories"]:
+    check_path(r["sceneImage"])
+    check_path(r["path"].replace(".md",".html"))
+    check_path(r["figure"])
+    assert r["sceneKind"]=="原创历史场景复原"
+    assert any(g["src"]==r["sceneImage"] for g in data["galleries"])
+print("PASS: new classic stories, images, ten category groups, ranked and recommended counts")

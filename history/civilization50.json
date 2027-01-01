@@ -5126,9 +5126,9 @@
   "ranking": {
     "checked": "2027-01-01",
     "count": 91,
-    "coreCount": 41,
-    "threshold": 88,
-    "stableCount": 35,
+    "coreCount": 62,
+    "threshold": 82,
+    "stableCount": 57,
     "weights": [
       {
         "id": "depth",
@@ -5168,9 +5168,8 @@
       }
     ],
     "tiers": {
-      "核心": 41,
-      "重要对照": 28,
-      "专题/长期观察": 22
+      "精选": 62,
+      "推荐阅读": 29
     },
     "scenarios": [
       {
@@ -5184,8 +5183,8 @@
           10,
           5
         ],
-        "coreCount": 41,
-        "overlap": 41,
+        "coreCount": 62,
+        "overlap": 62,
         "new": [],
         "out": []
       },
@@ -5200,20 +5199,11 @@
           10,
           5
         ],
-        "coreCount": 44,
-        "overlap": 38,
-        "new": [
-          "103-qualcomm",
-          "113-huawei",
-          "115-cisco",
-          "116-oracle",
-          "117-sap",
-          "94-samsung"
-        ],
+        "coreCount": 61,
+        "overlap": 61,
+        "new": [],
         "out": [
-          "176-alcoa",
-          "73-boeing",
-          "medtronic"
+          "12-mcdonalds"
         ]
       },
       {
@@ -5227,18 +5217,21 @@
           10,
           5
         ],
-        "coreCount": 42,
-        "overlap": 38,
+        "coreCount": 64,
+        "overlap": 58,
         "new": [
-          "161-rca",
-          "162-ncr",
-          "72-kodak",
-          "74-nestle"
+          "185-aig",
+          "188-caterpillar",
+          "210-parker-hannifin",
+          "221-atlas-copco",
+          "222-skf",
+          "231-alfa-laval"
         ],
         "out": [
-          "102-arm",
-          "51-nvidia",
-          "roche"
+          "118-adobe",
+          "illumina",
+          "novartis",
+          "trumpf"
         ]
       }
     ],
@@ -5279,7 +5272,7 @@
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 1,
         "rank": 1,
-        "tier": "核心",
+        "tier": "精选",
         "detailPath": "history/civilization/impact-ranking.md#impact-57-bell-system",
         "scenarioScores": {
           "baseline": 99,
@@ -5328,7 +5321,7 @@
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 2,
         "rank": 2,
-        "tier": "核心",
+        "tier": "精选",
         "detailPath": "history/civilization/impact-ranking.md#impact-59-ford",
         "scenarioScores": {
           "baseline": 98,
@@ -5377,7 +5370,7 @@
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 3,
         "rank": 2,
-        "tier": "核心",
+        "tier": "精选",
         "detailPath": "history/civilization/impact-ranking.md#impact-60-boulton-watt",
         "scenarioScores": {
           "baseline": 98,
@@ -5426,7 +5419,7 @@
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 4,
         "rank": 2,
-        "tier": "核心",
+        "tier": "精选",
         "detailPath": "history/civilization/impact-ranking.md#impact-70-basf",
         "scenarioScores": {
           "baseline": 98,
@@ -5475,7 +5468,7 @@
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 5,
         "rank": 5,
-        "tier": "核心",
+        "tier": "精选",
         "detailPath": "history/civilization/impact-ranking.md#impact-08-intel",
         "scenarioScores": {
           "baseline": 97,
@@ -5524,7 +5517,7 @@
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 6,
         "rank": 5,
-        "tier": "核心",
+        "tier": "精选",
         "detailPath": "history/civilization/impact-ranking.md#impact-66-ibm",
         "scenarioScores": {
           "baseline": 97,
@@ -5573,7 +5566,7 @@
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 7,
         "rank": 5,
-        "tier": "核心",
+        "tier": "精选",
         "detailPath": "history/civilization/impact-ranking.md#impact-pfizer",
         "scenarioScores": {
           "baseline": 97,
@@ -5622,7 +5615,7 @@
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 8,
         "rank": 8,
-        "tier": "核心",
+        "tier": "精选",
         "detailPath": "history/civilization/impact-ranking.md#impact-58-general-electric",
         "scenarioScores": {
           "baseline": 96,
@@ -5671,7 +5664,7 @@
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 9,
         "rank": 8,
-        "tier": "核心",
+        "tier": "精选",
         "detailPath": "history/civilization/impact-ranking.md#impact-69-westinghouse",
         "scenarioScores": {
           "baseline": 96,
@@ -5725,7 +5718,7 @@
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 10,
         "rank": 8,
-        "tier": "核心",
+        "tier": "精选",
         "detailPath": "history/civilization/impact-ranking.md#impact-96-fairchild",
         "scenarioScores": {
           "baseline": 96,
@@ -5774,7 +5767,7 @@
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 11,
         "rank": 11,
-        "tier": "核心",
+        "tier": "精选",
         "detailPath": "history/civilization/impact-ranking.md#impact-56-standard-oil",
         "scenarioScores": {
           "baseline": 95,
@@ -5823,7 +5816,7 @@
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 12,
         "rank": 11,
-        "tier": "核心",
+        "tier": "精选",
         "detailPath": "history/civilization/impact-ranking.md#impact-veolia",
         "scenarioScores": {
           "baseline": 95,
@@ -5872,7 +5865,7 @@
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 13,
         "rank": 13,
-        "tier": "核心",
+        "tier": "精选",
         "detailPath": "history/civilization/impact-ranking.md#impact-64-us-steel",
         "scenarioScores": {
           "baseline": 94,
@@ -5921,7 +5914,7 @@
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 14,
         "rank": 13,
-        "tier": "核心",
+        "tier": "精选",
         "detailPath": "history/civilization/impact-ranking.md#impact-95-texas-instruments",
         "scenarioScores": {
           "baseline": 94,
@@ -5970,7 +5963,7 @@
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 15,
         "rank": 13,
-        "tier": "核心",
+        "tier": "精选",
         "detailPath": "history/civilization/impact-ranking.md#impact-corning",
         "scenarioScores": {
           "baseline": 94,
@@ -6019,7 +6012,7 @@
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 16,
         "rank": 13,
-        "tier": "核心",
+        "tier": "精选",
         "detailPath": "history/civilization/impact-ranking.md#impact-92-asml",
         "scenarioScores": {
           "baseline": 94,
@@ -6068,7 +6061,7 @@
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 17,
         "rank": 13,
-        "tier": "核心",
+        "tier": "精选",
         "detailPath": "history/civilization/impact-ranking.md#impact-93-tsmc",
         "scenarioScores": {
           "baseline": 94,
@@ -6117,7 +6110,7 @@
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 18,
         "rank": 18,
-        "tier": "核心",
+        "tier": "精选",
         "detailPath": "history/civilization/impact-ranking.md#impact-195-hughes",
         "scenarioScores": {
           "baseline": 93,
@@ -6166,7 +6159,7 @@
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 19,
         "rank": 18,
-        "tier": "核心",
+        "tier": "精选",
         "detailPath": "history/civilization/impact-ranking.md#impact-lilly",
         "scenarioScores": {
           "baseline": 93,
@@ -6220,7 +6213,7 @@
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 20,
         "rank": 18,
-        "tier": "核心",
+        "tier": "精选",
         "detailPath": "history/civilization/impact-ranking.md#impact-merck",
         "scenarioScores": {
           "baseline": 93,
@@ -6269,7 +6262,7 @@
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 21,
         "rank": 18,
-        "tier": "核心",
+        "tier": "精选",
         "detailPath": "history/civilization/impact-ranking.md#impact-67-toyota",
         "scenarioScores": {
           "baseline": 93,
@@ -6323,7 +6316,7 @@
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 22,
         "rank": 18,
-        "tier": "核心",
+        "tier": "精选",
         "detailPath": "history/civilization/impact-ranking.md#impact-01-amazon",
         "scenarioScores": {
           "baseline": 93,
@@ -6372,7 +6365,7 @@
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 23,
         "rank": 18,
-        "tier": "核心",
+        "tier": "精选",
         "detailPath": "history/civilization/impact-ranking.md#impact-10-microsoft",
         "scenarioScores": {
           "baseline": 93,
@@ -6421,7 +6414,7 @@
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 24,
         "rank": 24,
-        "tier": "核心",
+        "tier": "精选",
         "detailPath": "history/civilization/impact-ranking.md#impact-80-arkwright",
         "scenarioScores": {
           "baseline": 92,
@@ -6470,7 +6463,7 @@
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 25,
         "rank": 24,
-        "tier": "核心",
+        "tier": "精选",
         "detailPath": "history/civilization/impact-ranking.md#impact-137-visa",
         "scenarioScores": {
           "baseline": 92,
@@ -6519,7 +6512,7 @@
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 26,
         "rank": 24,
-        "tier": "核心",
+        "tier": "精选",
         "detailPath": "history/civilization/impact-ranking.md#impact-62-siemens",
         "scenarioScores": {
           "baseline": 92,
@@ -6568,7 +6561,7 @@
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 27,
         "rank": 24,
-        "tier": "核心",
+        "tier": "精选",
         "detailPath": "history/civilization/impact-ranking.md#impact-82-john-deere",
         "scenarioScores": {
           "baseline": 92,
@@ -6617,7 +6610,7 @@
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 28,
         "rank": 24,
-        "tier": "核心",
+        "tier": "精选",
         "detailPath": "history/civilization/impact-ranking.md#impact-carrier",
         "scenarioScores": {
           "baseline": 92,
@@ -6666,7 +6659,7 @@
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 29,
         "rank": 29,
-        "tier": "核心",
+        "tier": "精选",
         "detailPath": "history/civilization/impact-ranking.md#impact-32-walmart",
         "scenarioScores": {
           "baseline": 91,
@@ -6715,7 +6708,7 @@
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 30,
         "rank": 29,
-        "tier": "核心",
+        "tier": "精选",
         "detailPath": "history/civilization/impact-ranking.md#impact-61-dupont",
         "scenarioScores": {
           "baseline": 91,
@@ -6764,7 +6757,7 @@
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 31,
         "rank": 29,
-        "tier": "核心",
+        "tier": "精选",
         "detailPath": "history/civilization/impact-ranking.md#impact-02-google",
         "scenarioScores": {
           "baseline": 91,
@@ -6818,7 +6811,7 @@
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 32,
         "rank": 29,
-        "tier": "核心",
+        "tier": "精选",
         "detailPath": "history/civilization/impact-ranking.md#impact-03-apple",
         "scenarioScores": {
           "baseline": 91,
@@ -6867,7 +6860,7 @@
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 33,
         "rank": 33,
-        "tier": "核心",
+        "tier": "精选",
         "detailPath": "history/civilization/impact-ranking.md#impact-84-maersk",
         "scenarioScores": {
           "baseline": 90,
@@ -6916,7 +6909,7 @@
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 34,
         "rank": 33,
-        "tier": "核心",
+        "tier": "精选",
         "detailPath": "history/civilization/impact-ranking.md#impact-224-otis",
         "scenarioScores": {
           "baseline": 90,
@@ -6965,14 +6958,14 @@
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 35,
         "rank": 35,
-        "tier": "核心",
+        "tier": "精选",
         "detailPath": "history/civilization/impact-ranking.md#impact-102-arm",
         "scenarioScores": {
           "baseline": 89,
           "reach": 91,
           "time": 87
         },
-        "stable": false,
+        "stable": true,
         "range": [
           87,
           91
@@ -7014,14 +7007,14 @@
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 36,
         "rank": 35,
-        "tier": "核心",
+        "tier": "精选",
         "detailPath": "history/civilization/impact-ranking.md#impact-51-nvidia",
         "scenarioScores": {
           "baseline": 89,
           "reach": 93,
           "time": 85
         },
-        "stable": false,
+        "stable": true,
         "range": [
           85,
           93
@@ -7063,7 +7056,7 @@
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 37,
         "rank": 37,
-        "tier": "核心",
+        "tier": "精选",
         "detailPath": "history/civilization/impact-ranking.md#impact-78-jpmorgan",
         "scenarioScores": {
           "baseline": 88,
@@ -7112,14 +7105,14 @@
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 38,
         "rank": 37,
-        "tier": "核心",
+        "tier": "精选",
         "detailPath": "history/civilization/impact-ranking.md#impact-176-alcoa",
         "scenarioScores": {
           "baseline": 88,
           "reach": 87,
           "time": 89
         },
-        "stable": false,
+        "stable": true,
         "range": [
           87,
           89
@@ -7161,14 +7154,14 @@
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 39,
         "rank": 37,
-        "tier": "核心",
+        "tier": "精选",
         "detailPath": "history/civilization/impact-ranking.md#impact-73-boeing",
         "scenarioScores": {
           "baseline": 88,
           "reach": 87,
           "time": 89
         },
-        "stable": false,
+        "stable": true,
         "range": [
           87,
           89
@@ -7210,14 +7203,14 @@
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 40,
         "rank": 37,
-        "tier": "核心",
+        "tier": "精选",
         "detailPath": "history/civilization/impact-ranking.md#impact-medtronic",
         "scenarioScores": {
           "baseline": 88,
           "reach": 87,
           "time": 89
         },
-        "stable": false,
+        "stable": true,
         "range": [
           87,
           89
@@ -7259,14 +7252,14 @@
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 41,
         "rank": 37,
-        "tier": "核心",
+        "tier": "精选",
         "detailPath": "history/civilization/impact-ranking.md#impact-roche",
         "scenarioScores": {
           "baseline": 88,
           "reach": 89,
           "time": 87
         },
-        "stable": false,
+        "stable": true,
         "range": [
           87,
           89
@@ -7303,19 +7296,19 @@
         "path": "cases/161-rca.md",
         "diagram": "visuals/161-rca.svg",
         "currentPath": "history/civilization/current-business.md#current-161-rca",
-        "core": false,
+        "core": true,
         "previousLayer": "原41补充",
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 42,
         "rank": 42,
-        "tier": "重要对照",
+        "tier": "精选",
         "detailPath": "history/civilization/impact-ranking.md#impact-161-rca",
         "scenarioScores": {
           "baseline": 87,
           "reach": 86,
           "time": 88
         },
-        "stable": false,
+        "stable": true,
         "range": [
           86,
           88
@@ -7352,19 +7345,19 @@
         "path": "cases/162-ncr.md",
         "diagram": "visuals/162-ncr.svg",
         "currentPath": "history/civilization/current-business.md#current-162-ncr",
-        "core": false,
+        "core": true,
         "previousLayer": "原41补充",
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 43,
         "rank": 42,
-        "tier": "重要对照",
+        "tier": "精选",
         "detailPath": "history/civilization/impact-ranking.md#impact-162-ncr",
         "scenarioScores": {
           "baseline": 87,
           "reach": 86,
           "time": 88
         },
-        "stable": false,
+        "stable": true,
         "range": [
           86,
           88
@@ -7401,19 +7394,19 @@
         "path": "cases/72-kodak.md",
         "diagram": "visuals/72-kodak.svg",
         "currentPath": "history/civilization/current-business.md#current-72-kodak",
-        "core": false,
+        "core": true,
         "previousLayer": "原41补充",
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 44,
         "rank": 42,
-        "tier": "重要对照",
+        "tier": "精选",
         "detailPath": "history/civilization/impact-ranking.md#impact-72-kodak",
         "scenarioScores": {
           "baseline": 87,
           "reach": 86,
           "time": 88
         },
-        "stable": false,
+        "stable": true,
         "range": [
           86,
           88
@@ -7450,19 +7443,19 @@
         "path": "cases/74-nestle.md",
         "diagram": "visuals/74-nestle.svg",
         "currentPath": "history/civilization/current-business.md#current-74-nestle",
-        "core": false,
+        "core": true,
         "previousLayer": "原41补充",
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 45,
         "rank": 42,
-        "tier": "重要对照",
+        "tier": "精选",
         "detailPath": "history/civilization/impact-ranking.md#impact-74-nestle",
         "scenarioScores": {
           "baseline": 87,
           "reach": 86,
           "time": 88
         },
-        "stable": false,
+        "stable": true,
         "range": [
           86,
           88
@@ -7499,19 +7492,19 @@
         "path": "cases/103-qualcomm.md",
         "diagram": "visuals/103-qualcomm.svg",
         "currentPath": "history/civilization/current-business.md#current-103-qualcomm",
-        "core": false,
+        "core": true,
         "previousLayer": "原41补充",
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 46,
         "rank": 42,
-        "tier": "重要对照",
+        "tier": "精选",
         "detailPath": "history/civilization/impact-ranking.md#impact-103-qualcomm",
         "scenarioScores": {
           "baseline": 87,
           "reach": 89,
           "time": 85
         },
-        "stable": false,
+        "stable": true,
         "range": [
           85,
           89
@@ -7548,19 +7541,19 @@
         "path": "cases/115-cisco.md",
         "diagram": "visuals/115-cisco.svg",
         "currentPath": "history/civilization/current-business.md#current-115-cisco",
-        "core": false,
+        "core": true,
         "previousLayer": "原50深研",
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 47,
         "rank": 42,
-        "tier": "重要对照",
+        "tier": "精选",
         "detailPath": "history/civilization/impact-ranking.md#impact-115-cisco",
         "scenarioScores": {
           "baseline": 87,
           "reach": 89,
           "time": 85
         },
-        "stable": false,
+        "stable": true,
         "range": [
           85,
           89
@@ -7597,19 +7590,19 @@
         "path": "cases/117-sap.md",
         "diagram": "visuals/117-sap.svg",
         "currentPath": "history/civilization/current-business.md#current-117-sap",
-        "core": false,
+        "core": true,
         "previousLayer": "原41补充",
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 48,
         "rank": 42,
-        "tier": "重要对照",
+        "tier": "精选",
         "detailPath": "history/civilization/impact-ranking.md#impact-117-sap",
         "scenarioScores": {
           "baseline": 87,
           "reach": 89,
           "time": 85
         },
-        "stable": false,
+        "stable": true,
         "range": [
           85,
           89
@@ -7646,19 +7639,19 @@
         "path": "cases/201-fanuc.md",
         "diagram": "visuals/201-fanuc.svg",
         "currentPath": "history/civilization/current-business.md#current-201-fanuc",
-        "core": false,
+        "core": true,
         "previousLayer": "原41补充",
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 49,
         "rank": 49,
-        "tier": "重要对照",
+        "tier": "精选",
         "detailPath": "history/civilization/impact-ranking.md#impact-201-fanuc",
         "scenarioScores": {
           "baseline": 86,
           "reach": 85,
           "time": 87
         },
-        "stable": false,
+        "stable": true,
         "range": [
           85,
           87
@@ -7695,19 +7688,19 @@
         "path": "cases/113-huawei.md",
         "diagram": "visuals/113-huawei.svg",
         "currentPath": "history/civilization/current-business.md#current-113-huawei",
-        "core": false,
+        "core": true,
         "previousLayer": "原50深研",
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 50,
         "rank": 49,
-        "tier": "重要对照",
+        "tier": "精选",
         "detailPath": "history/civilization/impact-ranking.md#impact-113-huawei",
         "scenarioScores": {
           "baseline": 86,
           "reach": 88,
           "time": 84
         },
-        "stable": false,
+        "stable": true,
         "range": [
           84,
           88
@@ -7744,19 +7737,19 @@
         "path": "cases/116-oracle.md",
         "diagram": "visuals/116-oracle.svg",
         "currentPath": "history/civilization/current-business.md#current-116-oracle",
-        "core": false,
+        "core": true,
         "previousLayer": "原41补充",
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 51,
         "rank": 49,
-        "tier": "重要对照",
+        "tier": "精选",
         "detailPath": "history/civilization/impact-ranking.md#impact-116-oracle",
         "scenarioScores": {
           "baseline": 86,
           "reach": 88,
           "time": 84
         },
-        "stable": false,
+        "stable": true,
         "range": [
           84,
           88
@@ -7793,19 +7786,19 @@
         "path": "cases/94-samsung.md",
         "diagram": "visuals/94-samsung.svg",
         "currentPath": "history/civilization/current-business.md#current-94-samsung",
-        "core": false,
+        "core": true,
         "previousLayer": "原50深研",
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 52,
         "rank": 49,
-        "tier": "重要对照",
+        "tier": "精选",
         "detailPath": "history/civilization/impact-ranking.md#impact-94-samsung",
         "scenarioScores": {
           "baseline": 86,
           "reach": 88,
           "time": 84
         },
-        "stable": false,
+        "stable": true,
         "range": [
           84,
           88
@@ -7842,19 +7835,19 @@
         "path": "cases/63-pennsylvania-railroad.md",
         "diagram": "visuals/63-pennsylvania-railroad.svg",
         "currentPath": "history/civilization/current-business.md#current-63-pennsylvania-railroad",
-        "core": false,
+        "core": true,
         "previousLayer": "原41补充",
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 53,
         "rank": 53,
-        "tier": "重要对照",
+        "tier": "精选",
         "detailPath": "history/civilization/impact-ranking.md#impact-63-pennsylvania-railroad",
         "scenarioScores": {
           "baseline": 84,
           "reach": 82,
           "time": 86
         },
-        "stable": false,
+        "stable": true,
         "range": [
           82,
           86
@@ -7896,19 +7889,19 @@
         "path": "cases/98-xerox.md",
         "diagram": "visuals/98-xerox.svg",
         "currentPath": "history/civilization/current-business.md#current-98-xerox",
-        "core": false,
+        "core": true,
         "previousLayer": "原41补充",
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 54,
         "rank": 53,
-        "tier": "重要对照",
+        "tier": "精选",
         "detailPath": "history/civilization/impact-ranking.md#impact-98-xerox",
         "scenarioScores": {
           "baseline": 84,
           "reach": 82,
           "time": 86
         },
-        "stable": false,
+        "stable": true,
         "range": [
           82,
           86
@@ -7945,19 +7938,19 @@
         "path": "cases/16-disney.md",
         "diagram": "visuals/16-disney.svg",
         "currentPath": "history/civilization/current-business.md#current-16-disney",
-        "core": false,
+        "core": true,
         "previousLayer": "原41补充",
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 55,
         "rank": 55,
-        "tier": "重要对照",
+        "tier": "精选",
         "detailPath": "history/civilization/impact-ranking.md#impact-16-disney",
         "scenarioScores": {
           "baseline": 83,
           "reach": 82,
           "time": 84
         },
-        "stable": false,
+        "stable": true,
         "range": [
           82,
           84
@@ -7994,19 +7987,19 @@
         "path": "cases/34-pg.md",
         "diagram": "visuals/34-pg.svg",
         "currentPath": "history/civilization/current-business.md#current-34-pg",
-        "core": false,
+        "core": true,
         "previousLayer": "原41补充",
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 56,
         "rank": 55,
-        "tier": "重要对照",
+        "tier": "精选",
         "detailPath": "history/civilization/impact-ranking.md#impact-34-pg",
         "scenarioScores": {
           "baseline": 83,
           "reach": 82,
           "time": 84
         },
-        "stable": false,
+        "stable": true,
         "range": [
           82,
           84
@@ -8043,19 +8036,19 @@
         "path": "cases/37-nintendo.md",
         "diagram": "visuals/37-nintendo.svg",
         "currentPath": "history/civilization/current-business.md#current-37-nintendo",
-        "core": false,
+        "core": true,
         "previousLayer": "原41补充",
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 57,
         "rank": 55,
-        "tier": "重要对照",
+        "tier": "精选",
         "detailPath": "history/civilization/impact-ranking.md#impact-37-nintendo",
         "scenarioScores": {
           "baseline": 83,
           "reach": 82,
           "time": 84
         },
-        "stable": false,
+        "stable": true,
         "range": [
           82,
           84
@@ -8092,12 +8085,12 @@
         "path": "history/civilization/companies/illumina.md",
         "diagram": "history/civilization/companies/illumina.svg",
         "currentPath": "history/civilization/current-business.md#current-illumina",
-        "core": false,
+        "core": true,
         "previousLayer": "原50深研",
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 58,
         "rank": 55,
-        "tier": "重要对照",
+        "tier": "精选",
         "detailPath": "history/civilization/impact-ranking.md#impact-illumina",
         "scenarioScores": {
           "baseline": 83,
@@ -8141,12 +8134,12 @@
         "path": "history/civilization/companies/novartis.md",
         "diagram": "history/civilization/companies/novartis.svg",
         "currentPath": "history/civilization/current-business.md#current-novartis",
-        "core": false,
+        "core": true,
         "previousLayer": "原50深研",
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 59,
         "rank": 55,
-        "tier": "重要对照",
+        "tier": "精选",
         "detailPath": "history/civilization/impact-ranking.md#impact-novartis",
         "scenarioScores": {
           "baseline": 83,
@@ -8190,12 +8183,12 @@
         "path": "cases/12-mcdonalds.md",
         "diagram": "visuals/12-mcdonalds.svg",
         "currentPath": "history/civilization/current-business.md#current-12-mcdonalds",
-        "core": false,
+        "core": true,
         "previousLayer": "原41补充",
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 60,
         "rank": 60,
-        "tier": "重要对照",
+        "tier": "精选",
         "detailPath": "history/civilization/impact-ranking.md#impact-12-mcdonalds",
         "scenarioScores": {
           "baseline": 82,
@@ -8239,12 +8232,12 @@
         "path": "cases/118-adobe.md",
         "diagram": "visuals/118-adobe.svg",
         "currentPath": "history/civilization/current-business.md#current-118-adobe",
-        "core": false,
+        "core": true,
         "previousLayer": "原41补充",
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 61,
         "rank": 60,
-        "tier": "重要对照",
+        "tier": "精选",
         "detailPath": "history/civilization/impact-ranking.md#impact-118-adobe",
         "scenarioScores": {
           "baseline": 82,
@@ -8288,12 +8281,12 @@
         "path": "history/civilization/trumpf.md",
         "diagram": "history/civilization/trumpf.svg",
         "currentPath": "history/civilization/current-business.md#current-trumpf",
-        "core": false,
+        "core": true,
         "previousLayer": "原50深研",
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 62,
         "rank": 60,
-        "tier": "重要对照",
+        "tier": "精选",
         "detailPath": "history/civilization/impact-ranking.md#impact-trumpf",
         "scenarioScores": {
           "baseline": 82,
@@ -8347,7 +8340,7 @@
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 63,
         "rank": 63,
-        "tier": "重要对照",
+        "tier": "推荐阅读",
         "detailPath": "history/civilization/impact-ranking.md#impact-185-aig",
         "scenarioScores": {
           "baseline": 81,
@@ -8396,7 +8389,7 @@
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 64,
         "rank": 63,
-        "tier": "重要对照",
+        "tier": "推荐阅读",
         "detailPath": "history/civilization/impact-ranking.md#impact-188-caterpillar",
         "scenarioScores": {
           "baseline": 81,
@@ -8445,7 +8438,7 @@
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 65,
         "rank": 63,
-        "tier": "重要对照",
+        "tier": "推荐阅读",
         "detailPath": "history/civilization/impact-ranking.md#impact-210-parker-hannifin",
         "scenarioScores": {
           "baseline": 81,
@@ -8494,7 +8487,7 @@
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 66,
         "rank": 63,
-        "tier": "重要对照",
+        "tier": "推荐阅读",
         "detailPath": "history/civilization/impact-ranking.md#impact-221-atlas-copco",
         "scenarioScores": {
           "baseline": 81,
@@ -8543,7 +8536,7 @@
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 67,
         "rank": 63,
-        "tier": "重要对照",
+        "tier": "推荐阅读",
         "detailPath": "history/civilization/impact-ranking.md#impact-222-skf",
         "scenarioScores": {
           "baseline": 81,
@@ -8592,7 +8585,7 @@
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 68,
         "rank": 63,
-        "tier": "重要对照",
+        "tier": "推荐阅读",
         "detailPath": "history/civilization/impact-ranking.md#impact-231-alfa-laval",
         "scenarioScores": {
           "baseline": 81,
@@ -8641,7 +8634,7 @@
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 69,
         "rank": 69,
-        "tier": "重要对照",
+        "tier": "推荐阅读",
         "detailPath": "history/civilization/impact-ranking.md#impact-thermofisher",
         "scenarioScores": {
           "baseline": 80,
@@ -8690,7 +8683,7 @@
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 70,
         "rank": 70,
-        "tier": "专题/长期观察",
+        "tier": "推荐阅读",
         "detailPath": "history/civilization/impact-ranking.md#impact-168-hd-hyundai-heavy-industries",
         "scenarioScores": {
           "baseline": 79,
@@ -8739,7 +8732,7 @@
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 71,
         "rank": 70,
-        "tier": "专题/长期观察",
+        "tier": "推荐阅读",
         "detailPath": "history/civilization/impact-ranking.md#impact-27-southwest",
         "scenarioScores": {
           "baseline": 79,
@@ -8788,7 +8781,7 @@
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 72,
         "rank": 70,
-        "tier": "专题/长期观察",
+        "tier": "推荐阅读",
         "detailPath": "history/civilization/impact-ranking.md#impact-39-berkshire",
         "scenarioScores": {
           "baseline": 79,
@@ -8837,7 +8830,7 @@
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 73,
         "rank": 73,
-        "tier": "专题/长期观察",
+        "tier": "推荐阅读",
         "detailPath": "history/civilization/impact-ranking.md#impact-209-smc",
         "scenarioScores": {
           "baseline": 78,
@@ -8886,7 +8879,7 @@
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 74,
         "rank": 74,
-        "tier": "专题/长期观察",
+        "tier": "推荐阅读",
         "detailPath": "history/civilization/impact-ranking.md#impact-04-facebook",
         "scenarioScores": {
           "baseline": 77,
@@ -8935,7 +8928,7 @@
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 75,
         "rank": 74,
-        "tier": "专题/长期观察",
+        "tier": "推荐阅读",
         "detailPath": "history/civilization/impact-ranking.md#impact-24-fedex",
         "scenarioScores": {
           "baseline": 77,
@@ -8984,7 +8977,7 @@
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 76,
         "rank": 74,
-        "tier": "专题/长期观察",
+        "tier": "推荐阅读",
         "detailPath": "history/civilization/impact-ranking.md#impact-yahoo",
         "scenarioScores": {
           "baseline": 77,
@@ -9033,7 +9026,7 @@
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 77,
         "rank": 74,
-        "tier": "专题/长期观察",
+        "tier": "推荐阅读",
         "detailPath": "history/civilization/impact-ranking.md#impact-126-catl",
         "scenarioScores": {
           "baseline": 77,
@@ -9082,7 +9075,7 @@
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 78,
         "rank": 74,
-        "tier": "专题/长期观察",
+        "tier": "推荐阅读",
         "detailPath": "history/civilization/impact-ranking.md#impact-42-tesla",
         "scenarioScores": {
           "baseline": 77,
@@ -9131,7 +9124,7 @@
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 79,
         "rank": 74,
-        "tier": "专题/长期观察",
+        "tier": "推荐阅读",
         "detailPath": "history/civilization/impact-ranking.md#impact-longi",
         "scenarioScores": {
           "baseline": 77,
@@ -9180,7 +9173,7 @@
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 80,
         "rank": 80,
-        "tier": "专题/长期观察",
+        "tier": "推荐阅读",
         "detailPath": "history/civilization/impact-ranking.md#impact-207-keyence",
         "scenarioScores": {
           "baseline": 76,
@@ -9229,7 +9222,7 @@
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 81,
         "rank": 81,
-        "tier": "专题/长期观察",
+        "tier": "推荐阅读",
         "detailPath": "history/civilization/impact-ranking.md#impact-19-yc",
         "scenarioScores": {
           "baseline": 74,
@@ -9278,7 +9271,7 @@
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 82,
         "rank": 81,
-        "tier": "专题/长期观察",
+        "tier": "推荐阅读",
         "detailPath": "history/civilization/impact-ranking.md#impact-43-spacex",
         "scenarioScores": {
           "baseline": 74,
@@ -9327,7 +9320,7 @@
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 83,
         "rank": 83,
-        "tier": "专题/长期观察",
+        "tier": "推荐阅读",
         "detailPath": "history/civilization/impact-ranking.md#impact-52-openai",
         "scenarioScores": {
           "baseline": 73,
@@ -9376,7 +9369,7 @@
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 84,
         "rank": 83,
-        "tier": "专题/长期观察",
+        "tier": "推荐阅读",
         "detailPath": "history/civilization/impact-ranking.md#impact-biontech",
         "scenarioScores": {
           "baseline": 73,
@@ -9425,7 +9418,7 @@
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 85,
         "rank": 85,
-        "tier": "专题/长期观察",
+        "tier": "推荐阅读",
         "detailPath": "history/civilization/impact-ranking.md#impact-05-tencent",
         "scenarioScores": {
           "baseline": 72,
@@ -9474,7 +9467,7 @@
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 86,
         "rank": 85,
-        "tier": "专题/长期观察",
+        "tier": "推荐阅读",
         "detailPath": "history/civilization/impact-ranking.md#impact-18-netflix",
         "scenarioScores": {
           "baseline": 72,
@@ -9523,7 +9516,7 @@
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 87,
         "rank": 87,
-        "tier": "专题/长期观察",
+        "tier": "推荐阅读",
         "detailPath": "history/civilization/impact-ranking.md#impact-131-stripe",
         "scenarioScores": {
           "baseline": 69,
@@ -9572,7 +9565,7 @@
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 88,
         "rank": 88,
-        "tier": "专题/长期观察",
+        "tier": "推荐阅读",
         "detailPath": "history/civilization/impact-ranking.md#impact-20-uber",
         "scenarioScores": {
           "baseline": 68,
@@ -9621,7 +9614,7 @@
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 89,
         "rank": 88,
-        "tier": "专题/长期观察",
+        "tier": "推荐阅读",
         "detailPath": "history/civilization/impact-ranking.md#impact-22-airbnb",
         "scenarioScores": {
           "baseline": 68,
@@ -9670,7 +9663,7 @@
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 90,
         "rank": 90,
-        "tier": "专题/长期观察",
+        "tier": "推荐阅读",
         "detailPath": "history/civilization/impact-ranking.md#impact-128-bytedance",
         "scenarioScores": {
           "baseline": 64,
@@ -9719,7 +9712,7 @@
         "historicalEvidence": "本次补充/原档案历史来源；证据与反例并读",
         "order": 91,
         "rank": 91,
-        "tier": "专题/长期观察",
+        "tier": "推荐阅读",
         "detailPath": "history/civilization/impact-ranking.md#impact-crispr",
         "scenarioScores": {
           "baseline": 54,
@@ -9737,5 +9730,637 @@
     "data": "history/civilization/impact-ranking.json",
     "csv": "history/civilization/impact-ranking.csv",
     "diagram": "history/civilization/portfolio/impact-ranking.svg"
+  },
+  "selection": {
+    "count": 62,
+    "recommendedCount": 29,
+    "groups": [
+      {
+        "id": "energy",
+        "title": "能源与动力",
+        "impact": "让机器开工、家庭有电",
+        "count": 4,
+        "slugs": [
+          "60-boulton-watt",
+          "58-general-electric",
+          "69-westinghouse",
+          "56-standard-oil"
+        ]
+      },
+      {
+        "id": "foundation",
+        "title": "材料、工程与制造",
+        "impact": "建城市、造车、把货运得更远",
+        "count": 16,
+        "slugs": [
+          "59-ford",
+          "70-basf",
+          "veolia",
+          "64-us-steel",
+          "67-toyota",
+          "80-arkwright",
+          "62-siemens",
+          "82-john-deere",
+          "carrier",
+          "61-dupont",
+          "84-maersk",
+          "224-otis",
+          "176-alcoa",
+          "73-boeing",
+          "201-fanuc",
+          "63-pennsylvania-railroad"
+        ]
+      },
+      {
+        "id": "light",
+        "title": "光学与精密技术",
+        "impact": "看见、测量并加工微观世界",
+        "count": 5,
+        "slugs": [
+          "corning",
+          "92-asml",
+          "195-hughes",
+          "72-kodak",
+          "trumpf"
+        ]
+      },
+      {
+        "id": "compute",
+        "title": "芯片、电脑与企业软件",
+        "impact": "让计算、账本和创意可以复制",
+        "count": 15,
+        "slugs": [
+          "57-bell-system",
+          "08-intel",
+          "66-ibm",
+          "96-fairchild",
+          "95-texas-instruments",
+          "93-tsmc",
+          "10-microsoft",
+          "03-apple",
+          "102-arm",
+          "103-qualcomm",
+          "117-sap",
+          "116-oracle",
+          "94-samsung",
+          "98-xerox",
+          "118-adobe"
+        ]
+      },
+      {
+        "id": "network",
+        "title": "互联与数字平台",
+        "impact": "跨距离发现、交流与协作",
+        "count": 4,
+        "slugs": [
+          "01-amazon",
+          "02-google",
+          "115-cisco",
+          "113-huawei"
+        ]
+      },
+      {
+        "id": "ai",
+        "title": "AI与前沿工程",
+        "impact": "用计算与工程打开新的能力",
+        "count": 1,
+        "slugs": [
+          "51-nvidia"
+        ]
+      },
+      {
+        "id": "health",
+        "title": "医疗与生命科学",
+        "impact": "减少疾病与失能",
+        "count": 7,
+        "slugs": [
+          "pfizer",
+          "lilly",
+          "merck",
+          "medtronic",
+          "roche",
+          "illumina",
+          "novartis"
+        ]
+      },
+      {
+        "id": "commerce",
+        "title": "消费与流通",
+        "impact": "把商品和服务送到普通家庭",
+        "count": 4,
+        "slugs": [
+          "32-walmart",
+          "74-nestle",
+          "34-pg",
+          "12-mcdonalds"
+        ]
+      },
+      {
+        "id": "finance",
+        "title": "金融、风险与资本",
+        "impact": "陌生人能结算、融资并共同担风险",
+        "count": 3,
+        "slugs": [
+          "137-visa",
+          "78-jpmorgan",
+          "162-ncr"
+        ]
+      },
+      {
+        "id": "media",
+        "title": "媒体与文化娱乐",
+        "impact": "将创作传播为共享的文化体验",
+        "count": 3,
+        "slugs": [
+          "161-rca",
+          "16-disney",
+          "37-nintendo"
+        ]
+      }
+    ],
+    "newStories": [
+      {
+        "slug": "67-toyota",
+        "name": "丰田 Toyota",
+        "year": "1950年代",
+        "place": "日本爱知县，丰田工厂",
+        "title": "从超市货架到汽车工厂：只生产下一道工序需要的东西",
+        "actors": "大野耐一、丰田喜一郎及生产团队",
+        "story": "战后日本市场规模不足以照搬美国的大批量生产，库存还占用稀缺的资金。丰田选择让后一道工序按实际需求取货，用看板传递补货信息，遇到质量问题就停止并解决，而非让缺陷不断流向下游。",
+        "steps": "1950年代逐渐完善看板与准时制；后续以自働化、持续改善构建TPS；1997年在日本推出Prius，显示整车制造与新动力技术可以结合。",
+        "products": "Toyota Production System（消除浪费、拉动生产）；Prius（混合动力量产）。",
+        "impact": "工厂里的工件不必等待大量库存，质量更容易被追踪，精益方法后来超越汽车业。",
+        "risk": "不能把所有精益思想归给丰田，也不能假定低库存永远优越：供应中断、劳动节奏与质量失误需要另外管理。",
+        "source": [
+          "https://global.toyota/pages/global_toyota/ir/library/sec/20-F_202103_final.pdf#page=36"
+        ],
+        "sceneImage": "history/civilization/selection-scenes/67-toyota.jpg",
+        "sceneKind": "原创历史场景复原",
+        "sceneCaption": "1950年代｜日本爱知县，丰田工厂｜大野耐一、丰田喜一郎及生产团队。按史料事件绘制的艺术示意，人物细节及具体构图非实拍。",
+        "sceneSource": "https://global.toyota/pages/global_toyota/ir/library/sec/20-F_202103_final.pdf#page=36",
+        "sceneCredit": "本书生成式原创编辑插画",
+        "sceneLicense": "非历史照片",
+        "path": "history/civilization/featured-stories.md#featured-67-toyota",
+        "figure": "visuals/67-toyota.svg"
+      },
+      {
+        "slug": "32-walmart",
+        "name": "沃尔玛 Walmart",
+        "year": "1962—1972",
+        "place": "美国阿肯色州罗杰斯／本顿维尔",
+        "title": "在小镇开一家便宜的商店，再把方法复制到全国",
+        "actors": "山姆·沃尔顿 Sam Walton",
+        "story": "在大城市以外，许多家庭缺少稳定的低价商品。沃尔顿不是靠一次促销，而是尝试降低每个商品背后的采购、运输和门店成本，让低价成为长期承诺。1962年第一家沃尔玛在罗杰斯开业。",
+        "steps": "1967年达到24家门店与1270万美元销售额；1971年设首个配送中心；1972年51家门店、7800万美元销售额（公司史）。",
+        "products": "折扣商店、超级中心以及集中配送和库存系统；电商与门店履约的后续组合。",
+        "impact": "商品从供应商到普通家庭的路径变短、成本更可控，零售的竞争从单店转向供应链。",
+        "risk": "低价可能将压力传递给员工、供应商和小商户；商店越多不自动等于社会净福利提高。",
+        "source": [
+          "https://corporate.walmart.com/about/history"
+        ],
+        "sceneImage": "history/civilization/selection-scenes/32-walmart.jpg",
+        "sceneKind": "原创历史场景复原",
+        "sceneCaption": "1962—1972｜美国阿肯色州罗杰斯／本顿维尔｜山姆·沃尔顿 Sam Walton。按史料事件绘制的艺术示意，人物细节及具体构图非实拍。",
+        "sceneSource": "https://corporate.walmart.com/about/history",
+        "sceneCredit": "本书生成式原创编辑插画",
+        "sceneLicense": "非历史照片",
+        "path": "history/civilization/featured-stories.md#featured-32-walmart",
+        "figure": "visuals/32-walmart.svg"
+      },
+      {
+        "slug": "61-dupont",
+        "name": "杜邦 DuPont",
+        "year": "1935—1940",
+        "place": "美国特拉华州威尔明顿，杜邦实验室",
+        "title": "一根能拉长的丝：从分子实验到大众材料",
+        "actors": "华莱士·卡罗瑟斯 Wallace Carothers及聚合物团队",
+        "story": "当时天然丝、棉等材料受到原料与性能限制。杜邦给基础科学研究较长的探索时间，卡罗瑟斯团队研究长链分子，寻找能够纺成坚韧纤维的聚合物。1935年团队制成尼龙6,6相关聚合物，随后解决纺丝和工业制造。",
+        "steps": "1930年代实验室研究聚酰胺；1938年尼龙牙刷刷毛商品化；1940年尼龙丝袜大规模进入市场。",
+        "products": "尼龙纤维、后续工程塑料与功能材料；从实验室分子性质到稳定、可加工的工业材料。",
+        "impact": "消费者不再只能依赖天然纤维；材料设计、汽车零部件、工业织物成为新产业。",
+        "risk": "不是单人突然发明所有合成材料；部分化学品的长期健康、环境风险与相关责任必须独立审查。",
+        "source": [
+          "https://www.acs.org/education/whatischemistry/landmarks/carotherspolymers.html"
+        ],
+        "sceneImage": "history/civilization/selection-scenes/61-dupont.jpg",
+        "sceneKind": "原创历史场景复原",
+        "sceneCaption": "1935—1940｜美国特拉华州威尔明顿，杜邦实验室｜华莱士·卡罗瑟斯 Wallace Carothers及聚合物团队。按史料事件绘制的艺术示意，人物细节及具体构图非实拍。",
+        "sceneSource": "https://www.acs.org/education/whatischemistry/landmarks/carotherspolymers.html",
+        "sceneCredit": "本书生成式原创编辑插画",
+        "sceneLicense": "非历史照片",
+        "path": "history/civilization/featured-stories.md#featured-61-dupont",
+        "figure": "visuals/61-dupont.svg"
+      },
+      {
+        "slug": "224-otis",
+        "name": "奥的斯 Otis",
+        "year": "1854",
+        "place": "美国纽约，水晶宫博览会",
+        "title": "如果绳子断了，电梯还能安全吗？",
+        "actors": "伊莱沙·奥的斯 Elisha Graves Otis",
+        "story": "19世纪的货物升降平台有坠落危险，使用者对悬空平台缺乏信任。奥的斯把能在吊绳失效时阻止平台坠落的安全装置变成可演示的商品，1854年纽约展览的公开示范成为重要历史节点。",
+        "steps": "从安全装置、货梯进入载人电梯；配合动力、控制系统及长期维保，使越来越高的建筑能够运营。",
+        "products": "安全升降装置、载客电梯、自动扶梯及维护服务。",
+        "impact": "电梯不只是把人搬上楼，还改变了地价利用、办公楼和住宅的高度、行动受限人群的出行。",
+        "risk": "并非奥的斯独立发明所有升降装置；高楼依赖钢结构、消防、建筑法规和维护，演示细节须以史料为准。",
+        "source": [
+          "https://reach.ieee.org/wp-content/uploads/2019/02/IEEE-REACH-The-Electric-Elevator-Secondary-Source.pdf"
+        ],
+        "sceneImage": "history/civilization/selection-scenes/224-otis.jpg",
+        "sceneKind": "原创历史场景复原",
+        "sceneCaption": "1854｜美国纽约，水晶宫博览会｜伊莱沙·奥的斯 Elisha Graves Otis。按史料事件绘制的艺术示意，人物细节及具体构图非实拍。",
+        "sceneSource": "https://reach.ieee.org/wp-content/uploads/2019/02/IEEE-REACH-The-Electric-Elevator-Secondary-Source.pdf",
+        "sceneCredit": "本书生成式原创编辑插画",
+        "sceneLicense": "非历史照片",
+        "path": "history/civilization/featured-stories.md#featured-224-otis",
+        "figure": "visuals/224-otis.svg"
+      },
+      {
+        "slug": "176-alcoa",
+        "name": "美国铝业 Alcoa",
+        "year": "1886—1888",
+        "place": "美国俄亥俄州奥伯林／宾夕法尼亚州匹兹堡",
+        "title": "昂贵的金属如何变成工厂的日常原料？",
+        "actors": "查尔斯·马丁·霍尔 Charles Martin Hall",
+        "story": "铝虽然在自然界丰富，却很难从矿物中分离出来。1886年霍尔在奥伯林家中简陋实验室用电解方法制得铝；法国的埃鲁也独立发展了类似方法。真正的商业难题是将高耗电实验转成稳定、廉价的生产。",
+        "steps": "1888年匹兹堡还原公司成立，后发展为美国铝业；电力、氧化铝供应、冶炼工艺与制造能力逐步形成产业。",
+        "products": "原铝、铝板及下游铝材；轻量、导电、防腐性能服务交通、包装和建筑。",
+        "impact": "铝从珍贵金属变为大规模材料，飞机、电力线路与日常包装有了另一类材料选择。",
+        "risk": "不能将霍尔—埃鲁法只归给一个企业；电解耗电、铝土矿开发、废渣处理有显著环境代价。",
+        "source": [
+          "https://www.acs.org/education/whatischemistry/landmarks/aluminumprocess.html"
+        ],
+        "sceneImage": "history/civilization/selection-scenes/176-alcoa.jpg",
+        "sceneKind": "原创历史场景复原",
+        "sceneCaption": "1886—1888｜美国俄亥俄州奥伯林／宾夕法尼亚州匹兹堡｜查尔斯·马丁·霍尔 Charles Martin Hall。按史料事件绘制的艺术示意，人物细节及具体构图非实拍。",
+        "sceneSource": "https://www.acs.org/education/whatischemistry/landmarks/aluminumprocess.html",
+        "sceneCredit": "本书生成式原创编辑插画",
+        "sceneLicense": "非历史照片",
+        "path": "history/civilization/featured-stories.md#featured-176-alcoa",
+        "figure": "visuals/176-alcoa.svg"
+      },
+      {
+        "slug": "161-rca",
+        "name": "美国无线电公司 RCA",
+        "year": "1939",
+        "place": "美国纽约世界博览会",
+        "title": "从听到世界到看到世界",
+        "actors": "戴维·萨诺夫 David Sarnoff、RCA技术与广播团队",
+        "story": "无线电广播已使听众无需购买每一段内容；下一步是让画面进入家庭。RCA投入电视设备、演示和播出体系，1939年世界博览会公开电视演示让更多观众看到这一产品形态。",
+        "steps": "从无线电接收机与广播网络，到电视设备、节目播出、消费电子规模化；广告和赞助资助内容。",
+        "products": "收音机、电视机及广播网络，具有免费大众媒介的商业模式先例。",
+        "impact": "跨地域新闻和娱乐进入普通家庭，传播速度提高；后来的网络广告可与这一模式比较。",
+        "risk": "电视、广播及彩色技术是多机构共同发展；不是RCA独自发明，也不能混算后来的品牌经营。",
+        "source": [
+          "https://www.si.edu/object/david-sarnoff-1891-1971-seen-tv-viewers-1939-worlds-fair%3Asiris_arc_367593"
+        ],
+        "sceneImage": "history/civilization/selection-scenes/161-rca.jpg",
+        "sceneKind": "原创历史场景复原",
+        "sceneCaption": "1939｜美国纽约世界博览会｜戴维·萨诺夫 David Sarnoff、RCA技术与广播团队。按史料事件绘制的艺术示意，人物细节及具体构图非实拍。",
+        "sceneSource": "https://www.si.edu/object/david-sarnoff-1891-1971-seen-tv-viewers-1939-worlds-fair%3Asiris_arc_367593",
+        "sceneCredit": "本书生成式原创编辑插画",
+        "sceneLicense": "非历史照片",
+        "path": "history/civilization/featured-stories.md#featured-161-rca",
+        "figure": "visuals/161-rca.svg"
+      },
+      {
+        "slug": "162-ncr",
+        "name": "NCR 国民收银机公司",
+        "year": "1884起",
+        "place": "美国俄亥俄州代顿",
+        "title": "把现金交易变成可以核对的记录",
+        "actors": "约翰·亨利·帕特森 John H. Patterson",
+        "story": "19世纪零售店的现金收款、手工记账容易出错且难核对。帕特森购入早期收银机业务并发展销售、演示与维修体系；机器能把交易操作与记录联系起来，商户可以查看而非只靠口头汇报。",
+        "steps": "1884年NCR公司名称形成，机械收银机走进商店；再向电子数据处理、POS、银行ATM等自助系统发展。",
+        "products": "机械收银机、POS与ATM；从收钱到记录、清算和服务自动化。",
+        "impact": "商业活动的可计量性与可审计性提高，现代连锁零售和银行自助服务更容易规模化。",
+        "risk": "原始收银机及ATM有多方发明与商业贡献；电子支付和现代软件POS改变了传统设备价值；后续主体分拆不能混算。",
+        "source": [
+          "https://www.ncr.org.uk/media/other/1077/JHPBinder4.pdf#page=16"
+        ],
+        "sceneImage": "history/civilization/selection-scenes/162-ncr.jpg",
+        "sceneKind": "原创历史场景复原",
+        "sceneCaption": "1884起｜美国俄亥俄州代顿｜约翰·亨利·帕特森 John H. Patterson。按史料事件绘制的艺术示意，人物细节及具体构图非实拍。",
+        "sceneSource": "https://www.ncr.org.uk/media/other/1077/JHPBinder4.pdf#page=16",
+        "sceneCredit": "本书生成式原创编辑插画",
+        "sceneLicense": "非历史照片",
+        "path": "history/civilization/featured-stories.md#featured-162-ncr",
+        "figure": "visuals/162-ncr.svg"
+      },
+      {
+        "slug": "72-kodak",
+        "name": "伊士曼柯达 Kodak",
+        "year": "1888",
+        "place": "美国纽约州罗切斯特",
+        "title": "让拍照从专家技能变成普通家庭的日常",
+        "actors": "乔治·伊士曼 George Eastman",
+        "story": "早期摄影需要繁重设备与复杂暗房操作，大多数家庭难以亲自记录生活。伊士曼将便携相机、胶卷和集中冲印服务组合，1888年柯达相机进入市场，消费者不必自己掌握全过程。",
+        "steps": "便携相机与卷片降低学习门槛；冲印网络与胶片形成反复购买；后来数字影像改变行业收入来源。",
+        "products": "1888 Kodak相机、胶卷、冲印服务；数字相机原型与专业影像业务作为后续对照。",
+        "impact": "家庭、新闻、旅行、科学有了大众化的图像记录能力，知识和记忆更容易传递。",
+        "risk": "柯达不是摄影或数字影像唯一发明者，也不能因为曾有数字相机原型就说它完全没有转型；旧耗材业务与新模式冲突是关键。",
+        "source": [
+          "https://collections.eastman.org/objects/560428/1888-kodak-camera"
+        ],
+        "sceneImage": "history/civilization/selection-scenes/72-kodak.jpg",
+        "sceneKind": "原创历史场景复原",
+        "sceneCaption": "1888｜美国纽约州罗切斯特｜乔治·伊士曼 George Eastman。按史料事件绘制的艺术示意，人物细节及具体构图非实拍。",
+        "sceneSource": "https://collections.eastman.org/objects/560428/1888-kodak-camera",
+        "sceneCredit": "本书生成式原创编辑插画",
+        "sceneLicense": "非历史照片",
+        "path": "history/civilization/featured-stories.md#featured-72-kodak",
+        "figure": "visuals/72-kodak.svg"
+      },
+      {
+        "slug": "74-nestle",
+        "name": "雀巢 Nestlé",
+        "year": "1866—1905",
+        "place": "瑞士沃韦，日内瓦湖畔",
+        "title": "让食品在保质、营养与规模之间找到平衡",
+        "actors": "亨利·雀巢 Henri Nestlé、Charles与George Page",
+        "story": "在冷藏与现代公共卫生尚不完善的年代，鲜奶易腐，部分婴儿缺乏母乳时尤其困难。1867年药剂师雀巢开发奶与谷物配方；另一家英瑞炼乳公司1866年成立。工业加工让原料供应、保藏与分销成为系统问题。",
+        "steps": "早期配方与炼乳；1905年两家公司合并；食品加工、咖啡、速冻和多品类分销持续扩展。",
+        "products": "奶粉与炼乳、Nescafé等加工食品、营养产品。",
+        "impact": "家庭更容易获得可储存、可远距离供应的食品，农业与消费市场联系更加紧密。",
+        "risk": "历史奶谷物配方不是现代喂养建议；母乳代用品营销、食品营养、供应链和水资源争议必须与商业成果一同讨论。",
+        "source": [
+          "https://www.nestle.com/about/history/nestle-company-history"
+        ],
+        "sceneImage": "history/civilization/selection-scenes/74-nestle.jpg",
+        "sceneKind": "原创历史场景复原",
+        "sceneCaption": "1866—1905｜瑞士沃韦，日内瓦湖畔｜亨利·雀巢 Henri Nestlé、Charles与George Page。按史料事件绘制的艺术示意，人物细节及具体构图非实拍。",
+        "sceneSource": "https://www.nestle.com/about/history/nestle-company-history",
+        "sceneCredit": "本书生成式原创编辑插画",
+        "sceneLicense": "非历史照片",
+        "path": "history/civilization/featured-stories.md#featured-74-nestle",
+        "figure": "visuals/74-nestle.svg"
+      },
+      {
+        "slug": "103-qualcomm",
+        "name": "高通 Qualcomm",
+        "year": "1989",
+        "place": "美国加州圣迭戈",
+        "title": "让许多人的手机共享同一片无线频谱",
+        "actors": "欧文·雅各布斯 Irwin Jacobs、Andrew Viterbi及团队",
+        "story": "移动通话的可用频谱有限，不同用户必须同时通信。高通投资码分多址CDMA，并在1989年圣迭戈进行演示，从理论走向可试验的移动通信技术。",
+        "steps": "从数字通信研究和演示，到标准与商用网络；基带芯片、专利授权、后续智能手机处理平台形成生态。",
+        "products": "CDMA及基带芯片、Snapdragon处理平台、通信专利授权。",
+        "impact": "移动终端能够采购成熟通信部件，通讯、导航、移动支付及信息服务更加普及。",
+        "risk": "CDMA只是多代、多制式移动标准之一；标准研发与网络建设来自众多公司，专利许可的竞争和条件需独立评价。",
+        "source": [
+          "https://www.qualcomm.com/content/dam/qcomm-martech/dm-assets/documents/presentation_-_enabling_the_rise_of_the_smartphone_-_web.pdf81.pdf#page=9"
+        ],
+        "sceneImage": "history/civilization/selection-scenes/103-qualcomm.jpg",
+        "sceneKind": "原创历史场景复原",
+        "sceneCaption": "1989｜美国加州圣迭戈｜欧文·雅各布斯 Irwin Jacobs、Andrew Viterbi及团队。按史料事件绘制的艺术示意，人物细节及具体构图非实拍。",
+        "sceneSource": "https://www.qualcomm.com/content/dam/qcomm-martech/dm-assets/documents/presentation_-_enabling_the_rise_of_the_smartphone_-_web.pdf81.pdf#page=9",
+        "sceneCredit": "本书生成式原创编辑插画",
+        "sceneLicense": "非历史照片",
+        "path": "history/civilization/featured-stories.md#featured-103-qualcomm",
+        "figure": "visuals/103-qualcomm.svg"
+      },
+      {
+        "slug": "117-sap",
+        "name": "思爱普 SAP",
+        "year": "1972起",
+        "place": "德国韦因海姆，早期企业软件团队",
+        "title": "如果采购、仓库和财务共用一本实时账本？",
+        "actors": "五位前IBM员工Hasso Plattner、Dietmar Hopp、Claus Wellenreuther、Klaus Tschira、Hans-Werner Hector",
+        "story": "企业内部各部门此前常有各自的计算程序和重复录入；库存变化必须传给采购、生产与财务。五位创办者选择做可持续复用的实时业务软件，而非只为单一客户写程序。",
+        "steps": "1972年成立；财务及材料管理逐步集成；R/2、R/3、后来的S/4HANA及云服务把企业业务流程连接起来。",
+        "products": "ERP（企业资源计划）、S/4HANA、采购与人力资源等应用。",
+        "impact": "大型企业可以协调订单、生产、资金和人员，让复杂组织的同一业务事件更容易被追踪。",
+        "risk": "ERP不是管理方式的唯一来源，实施失败、流程改造成本、厂商锁定必须权衡；Oracle、Microsoft等也提供方案。",
+        "source": [
+          "https://www.sap.com/about/company/history.html"
+        ],
+        "sceneImage": "history/civilization/selection-scenes/117-sap.jpg",
+        "sceneKind": "原创历史场景复原",
+        "sceneCaption": "1972起｜德国韦因海姆，早期企业软件团队｜五位前IBM员工Hasso Plattner、Dietmar Hopp、Claus Wellenreuther、Klaus Tschira、Hans-Werner Hector。按史料事件绘制的艺术示意，人物细节及具体构图非实拍。",
+        "sceneSource": "https://www.sap.com/about/company/history.html",
+        "sceneCredit": "本书生成式原创编辑插画",
+        "sceneLicense": "非历史照片",
+        "path": "history/civilization/featured-stories.md#featured-117-sap",
+        "figure": "visuals/117-sap.svg"
+      },
+      {
+        "slug": "201-fanuc",
+        "name": "发那科 FANUC",
+        "year": "1956—1980年代",
+        "place": "日本数控制造研发现场及后续机器人车间",
+        "title": "让机器自己执行精确而重复的动作",
+        "actors": "稻叶清右卫门 Seiuemon Inaba及数控工程团队",
+        "story": "精密切削以前依赖工人重复手工调节，误差和速度影响零件一致性。发那科技术起源于1956年的数控研究，随后开发伺服驱动、控制器及机器人，使生产动作可编程。",
+        "steps": "从数控与伺服技术，发展为机床控制器、工业机器人和自动化工厂，为复杂制造提供可维护的系统。",
+        "products": "数控CNC、伺服电机与黄色工业机器人、ROBODRILL等设备。",
+        "impact": "汽车与电子等零部件能更稳定、大规模生产；危险与重复工序有机会交给机器。",
+        "risk": "工业机器人与数控制造是多国多家共同成果；自动化可能改变岗位结构，需要再培训、安全标准和维护能力。",
+        "source": [
+          "https://www.fanuc.co.jp/en/ir/annualreport/pdf/integratedreport2025_e.pdf#page=5"
+        ],
+        "sceneImage": "history/civilization/selection-scenes/201-fanuc.jpg",
+        "sceneKind": "原创历史场景复原",
+        "sceneCaption": "1956—1980年代｜日本数控制造研发现场及后续机器人车间｜稻叶清右卫门 Seiuemon Inaba及数控工程团队。按史料事件绘制的艺术示意，人物细节及具体构图非实拍。",
+        "sceneSource": "https://www.fanuc.co.jp/en/ir/annualreport/pdf/integratedreport2025_e.pdf#page=5",
+        "sceneCredit": "本书生成式原创编辑插画",
+        "sceneLicense": "非历史照片",
+        "path": "history/civilization/featured-stories.md#featured-201-fanuc",
+        "figure": "visuals/201-fanuc.svg"
+      },
+      {
+        "slug": "116-oracle",
+        "name": "甲骨文 Oracle",
+        "year": "1977—1979",
+        "place": "美国加州，早期软件创业办公室",
+        "title": "不用每次重新编程序，也能问出业务数据",
+        "actors": "拉里·埃里森 Larry Ellison、Bob Miner、Ed Oates",
+        "story": "过去企业数据往往跟着特定程序存储，查询和修改需要复杂的专用处理。关系模型用表格和关系组织数据，创业团队选择将SQL商业化为可部署的关系数据库。1979年推出Oracle V2。",
+        "steps": "早期SQL数据库进入企业；数据库的事务、权限、备份和规模能力逐渐成熟；随后扩展企业应用和云基础设施。",
+        "products": "Oracle Database、企业应用及Oracle Cloud Infrastructure。",
+        "impact": "银行交易、库存、订单与公共记录可以系统管理，数据管理成为可独立提供的商业基础能力。",
+        "risk": "关系模型与SQL来自IBM等科研成果；Oracle贡献主要是工程和商业普及，开源及云数据库可替代。",
+        "source": [
+          "https://docs.oracle.com/en/database/oracle/oracle-database/18/cncpt/introduction-to-oracle-database.html"
+        ],
+        "sceneImage": "history/civilization/selection-scenes/116-oracle.jpg",
+        "sceneKind": "原创历史场景复原",
+        "sceneCaption": "1977—1979｜美国加州，早期软件创业办公室｜拉里·埃里森 Larry Ellison、Bob Miner、Ed Oates。按史料事件绘制的艺术示意，人物细节及具体构图非实拍。",
+        "sceneSource": "https://docs.oracle.com/en/database/oracle/oracle-database/18/cncpt/introduction-to-oracle-database.html",
+        "sceneCredit": "本书生成式原创编辑插画",
+        "sceneLicense": "非历史照片",
+        "path": "history/civilization/featured-stories.md#featured-116-oracle",
+        "figure": "visuals/116-oracle.svg"
+      },
+      {
+        "slug": "63-pennsylvania-railroad",
+        "name": "宾夕法尼亚铁路 Pennsylvania Railroad",
+        "year": "1910",
+        "place": "美国纽约，原宾夕法尼亚车站",
+        "title": "铁路连成网络之后，城市与全国市场怎样改变？",
+        "actors": "宾夕法尼亚铁路的管理、工程和运营团队",
+        "story": "单条铁路只能连接有限地点；商业需要可靠的客运、货运和跨区域接驳。宾夕法尼亚铁路进行线路网络、隧道、时刻与运营组织建设，1910年建成的纽约宾州车站让更多跨区铁路旅客进入曼哈顿。",
+        "steps": "从干线网络和货运组织，到大规模跨河隧道与城市车站、列车运营；后期衰落与重组说明旧组织会失去优势。",
+        "products": "跨州铁路客货运、车站及运输组织系统。",
+        "impact": "缩短区域间运输距离与时间成本，企业能够服务更大市场，城市工作和居住关系发生变化。",
+        "risk": "铁路由众多地区和公司发展，固定成本、竞争与垄断治理重要；原铁路公司不是今天的铁路运营主体。",
+        "source": [
+          "https://railroads.dot.gov/sites/fra.dot.gov/files/2026-07/2026.07.13_Penn%20Station%20SOS_Phase%20I%20Report_FINAL.pdf#page=17"
+        ],
+        "sceneImage": "history/civilization/selection-scenes/63-pennsylvania-railroad.jpg",
+        "sceneKind": "原创历史场景复原",
+        "sceneCaption": "1910｜美国纽约，原宾夕法尼亚车站｜宾夕法尼亚铁路的管理、工程和运营团队。按史料事件绘制的艺术示意，人物细节及具体构图非实拍。",
+        "sceneSource": "https://railroads.dot.gov/sites/fra.dot.gov/files/2026-07/2026.07.13_Penn%20Station%20SOS_Phase%20I%20Report_FINAL.pdf#page=17",
+        "sceneCredit": "本书生成式原创编辑插画",
+        "sceneLicense": "非历史照片",
+        "path": "history/civilization/featured-stories.md#featured-63-pennsylvania-railroad",
+        "figure": "visuals/63-pennsylvania-railroad.svg"
+      },
+      {
+        "slug": "98-xerox",
+        "name": "施乐 Xerox",
+        "year": "1973",
+        "place": "美国加州帕洛阿尔托，Xerox PARC",
+        "title": "一台能让人直接操作屏幕的电脑，却未成为大众市场赢家",
+        "actors": "PARC多学科研究团队",
+        "story": "传统企业电脑主要面向计算专业人员，办公者要处理文字和信息。施乐研究中心探索个人分布式计算；1973年设计Alto原型，把图形显示、鼠标、网络化工作等思想组合起来。",
+        "steps": "普通纸复印成为施乐经营支柱；Alto与后续Star系统探索数字办公；苹果等厂商把相关思想及自身创新推向更大消费市场。",
+        "products": "普通纸复印机、Alto研究原型、Star办公系统及文档管理。",
+        "impact": "办公文档复制成本降低；个人计算研究帮助形成今天人用图形界面操作电脑的方式。",
+        "risk": "PARC不是图形界面或鼠标唯一来源，不能把苹果后来成功全部归给施乐；研究原型和消费量产是两种不同能力。",
+        "source": [
+          "https://computerhistory.org/press-releases/xerox-alto/"
+        ],
+        "sceneImage": "history/civilization/selection-scenes/98-xerox.jpg",
+        "sceneKind": "原创历史场景复原",
+        "sceneCaption": "1973｜美国加州帕洛阿尔托，Xerox PARC｜PARC多学科研究团队。按史料事件绘制的艺术示意，人物细节及具体构图非实拍。",
+        "sceneSource": "https://computerhistory.org/press-releases/xerox-alto/",
+        "sceneCredit": "本书生成式原创编辑插画",
+        "sceneLicense": "非历史照片",
+        "path": "history/civilization/featured-stories.md#featured-98-xerox",
+        "figure": "visuals/98-xerox.svg"
+      },
+      {
+        "slug": "16-disney",
+        "name": "迪士尼 Disney",
+        "year": "1937",
+        "place": "美国好莱坞，Carthay Circle Theatre",
+        "title": "让动画故事从短片走进电影院",
+        "actors": "沃尔特·迪士尼 Walt Disney、Roy Disney及动画制作团队",
+        "story": "动画短片已能吸引观众，但制作长片需要更多成本、专门工种和发行安排。迪士尼冒险发展长篇动画，《白雪公主和七个小矮人》于1937年首映，把动画电影作为完整文化产品验证给大众。",
+        "steps": "长篇动画与电影发行；电视与授权扩大传播；主题乐园及后续跨媒体IP让故事在多种场景中延续。",
+        "products": "动画电影、角色及内容授权、主题乐园和流媒体。",
+        "impact": "故事可以成为长时间、跨媒介的文化资产；内容产业形成更多创作者及体验型服务。",
+        "risk": "不能把动画电影或主题乐园的全部发展归迪士尼，也应考虑版权期限、市场集中与文化多样性。",
+        "source": [
+          "https://d23.com/a-to-z/snow-white-and-the-seven-dwarfs-film/"
+        ],
+        "sceneImage": "history/civilization/selection-scenes/16-disney.jpg",
+        "sceneKind": "原创历史场景复原",
+        "sceneCaption": "1937｜美国好莱坞，Carthay Circle Theatre｜沃尔特·迪士尼 Walt Disney、Roy Disney及动画制作团队。按史料事件绘制的艺术示意，人物细节及具体构图非实拍。",
+        "sceneSource": "https://d23.com/a-to-z/snow-white-and-the-seven-dwarfs-film/",
+        "sceneCredit": "本书生成式原创编辑插画",
+        "sceneLicense": "非历史照片",
+        "path": "history/civilization/featured-stories.md#featured-16-disney",
+        "figure": "visuals/16-disney.svg"
+      },
+      {
+        "slug": "34-pg",
+        "name": "宝洁 Procter & Gamble",
+        "year": "1946",
+        "place": "美国俄亥俄州辛辛那提，洗涤剂研发与家庭场景",
+        "title": "把繁重洗衣变成更简单的家务",
+        "actors": "宝洁研发团队及消费品工程人员",
+        "story": "普通肥皂在某些水质与洗涤条件下清洁性能有限，家庭洗衣耗费大量时间。宝洁研究重垢合成洗涤剂，1946年Tide进入市场，把配方、测试、品牌和大规模供应结合。",
+        "steps": "从肥皂与清洁用品到合成洗涤剂；持续扩展到个人护理、卫生和品牌组合，依靠研究与渠道稳定交付。",
+        "products": "Tide洗涤剂、家庭护理与个人护理产品；品牌管理及消费研究。",
+        "impact": "稳定、易用的日化产品有机会减少家务负担，提升清洁便利，形成现代快消品经营方法。",
+        "risk": "家庭劳动减轻也依赖水电和洗衣机；广告、包装、成分环境影响及卫生收益不能一概而论。",
+        "source": [
+          "https://www.acs.org/education/whatischemistry/landmarks/tidedetergent.html"
+        ],
+        "sceneImage": "history/civilization/selection-scenes/34-pg.jpg",
+        "sceneKind": "原创历史场景复原",
+        "sceneCaption": "1946｜美国俄亥俄州辛辛那提，洗涤剂研发与家庭场景｜宝洁研发团队及消费品工程人员。按史料事件绘制的艺术示意，人物细节及具体构图非实拍。",
+        "sceneSource": "https://www.acs.org/education/whatischemistry/landmarks/tidedetergent.html",
+        "sceneCredit": "本书生成式原创编辑插画",
+        "sceneLicense": "非历史照片",
+        "path": "history/civilization/featured-stories.md#featured-34-pg",
+        "figure": "visuals/34-pg.svg"
+      },
+      {
+        "slug": "37-nintendo",
+        "name": "任天堂 Nintendo",
+        "year": "1983",
+        "place": "日本，家庭客厅与电视游戏机",
+        "title": "电视不只是观看，也可以参与故事",
+        "actors": "任天堂山内溥时代的硬件、游戏与发行团队",
+        "story": "家用电子游戏需要足够便宜的机器、丰富可靠的软件与便于学习的操作，单一种游戏或设备难持续吸引消费者。1983年任天堂推出Family Computer，形成主机、卡带、游戏设计和渠道相互促进的系统。",
+        "steps": "由早期游戏机转向Famicom；主机和软件生态互相拉动；便携机、后续混合形态扩大互动娱乐体验。",
+        "products": "Family Computer、Game Boy、Nintendo Switch及自有和第三方游戏生态。",
+        "impact": "文化娱乐从单向观看延伸到人与系统互动；开发、设计、音乐与发行形成新的职业及产业。",
+        "risk": "并非任天堂发明所有家用游戏；娱乐价值与过度使用、儿童保护、平台规则的代价需要分开。",
+        "source": [
+          "https://www.nintendo.co.jp/corporate/en/history/index.html"
+        ],
+        "sceneImage": "history/civilization/selection-scenes/37-nintendo.jpg",
+        "sceneKind": "原创历史场景复原",
+        "sceneCaption": "1983｜日本，家庭客厅与电视游戏机｜任天堂山内溥时代的硬件、游戏与发行团队。按史料事件绘制的艺术示意，人物细节及具体构图非实拍。",
+        "sceneSource": "https://www.nintendo.co.jp/corporate/en/history/index.html",
+        "sceneCredit": "本书生成式原创编辑插画",
+        "sceneLicense": "非历史照片",
+        "path": "history/civilization/featured-stories.md#featured-37-nintendo",
+        "figure": "visuals/37-nintendo.svg"
+      },
+      {
+        "slug": "12-mcdonalds",
+        "name": "麦当劳 McDonald’s",
+        "year": "1948—1955",
+        "place": "美国加州圣贝纳迪诺及伊利诺伊州",
+        "title": "把一家小餐厅的方法复制到许多城市",
+        "actors": "麦克与迪克·麦当劳 Mac、Dick McDonald；Ray Kroc",
+        "story": "传统汽车餐厅菜单复杂，消费者等待较长，员工训练也难。两兄弟1948年精简菜单并以Speedee Service System组织厨房，让每个岗位专门完成明确步骤；之后Kroc推动标准与特许扩大。",
+        "steps": "1948年推出精简菜单与15美分汉堡（企业史）；1950年代加速特许加盟；门店、供应链、培训和质控形成可复制的服务系统。",
+        "products": "标准菜单、厨房操作流程、特许经营体系及全球食品供应链。",
+        "impact": "餐饮供应变得更可预测，连锁服务的标准化方法被大量采用。",
+        "risk": "快速、廉价不等于营养质量或员工福利；应考察健康、薪资、加盟商风险与本地供应。",
+        "source": [
+          "https://corporate.mcdonalds.com/corpmcd/our-company/who-we-are/our-history.html"
+        ],
+        "sceneImage": "history/civilization/selection-scenes/12-mcdonalds.jpg",
+        "sceneKind": "原创历史场景复原",
+        "sceneCaption": "1948—1955｜美国加州圣贝纳迪诺及伊利诺伊州｜麦克与迪克·麦当劳 Mac、Dick McDonald；Ray Kroc。按史料事件绘制的艺术示意，人物细节及具体构图非实拍。",
+        "sceneSource": "https://corporate.mcdonalds.com/corpmcd/our-company/who-we-are/our-history.html",
+        "sceneCredit": "本书生成式原创编辑插画",
+        "sceneLicense": "非历史照片",
+        "path": "history/civilization/featured-stories.md#featured-12-mcdonalds",
+        "figure": "visuals/12-mcdonalds.svg"
+      },
+      {
+        "slug": "118-adobe",
+        "name": "奥多比 Adobe",
+        "year": "1985",
+        "place": "美国加州，个人电脑与激光打印的早期办公场景",
+        "title": "屏幕上的设计，怎样准确地印到纸上？",
+        "actors": "约翰·沃诺克 John Warnock、查尔斯·格施克 Charles Geschke及合作团队",
+        "story": "电脑屏幕、打印设备与专业排版原本互不兼容，小机构难以自行完成出版。Adobe的页面描述语言PostScript使文字和图形能用规则表示，在1985年Apple LaserWriter等硬件中应用。",
+        "steps": "PostScript推动桌面出版；PDF进一步便利跨设备交换文件；数字创作、图像编辑及出版工具形成持续软件生态。",
+        "products": "PostScript、PDF、Photoshop及数字创作软件。",
+        "impact": "学校、小企业和个人都更容易制作并交流专业文档和图像，出版门槛下降。",
+        "risk": "桌面出版由硬件、软件、字体等共同发展，PDF已成开放国际标准，替代软件与订阅、版权问题仍存在。",
+        "source": [
+          "https://collections.museumsvictoria.com.au/articles/1666"
+        ],
+        "sceneImage": "history/civilization/selection-scenes/118-adobe.jpg",
+        "sceneKind": "原创历史场景复原",
+        "sceneCaption": "1985｜美国加州，个人电脑与激光打印的早期办公场景｜约翰·沃诺克 John Warnock、查尔斯·格施克 Charles Geschke及合作团队。按史料事件绘制的艺术示意，人物细节及具体构图非实拍。",
+        "sceneSource": "https://collections.museumsvictoria.com.au/articles/1666",
+        "sceneCredit": "本书生成式原创编辑插画",
+        "sceneLicense": "非历史照片",
+        "path": "history/civilization/featured-stories.md#featured-118-adobe",
+        "figure": "visuals/118-adobe.svg"
+      }
+    ],
+    "storyPath": "history/civilization/featured-stories.md",
+    "checked": "2027-01-01"
   }
 }
