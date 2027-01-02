@@ -98,7 +98,11 @@ def validate_story_reader(browser, base, out):
     assert page.locator("#ecosystem figcaption a[href^='#impact-']").count()==10
     assert page.evaluate("new Set([...document.querySelectorAll('[id]')].map(x=>x.id)).size === document.querySelectorAll('[id]').length")
     for i in range(1,21):
-        assert page.locator(f"#chapter-{i} figure#impact-{i} img").count()==1
+        chapter=page.locator(f"#chapter-{i}")
+        assert chapter.locator(f"figure#impact-{i} img").count()==1
+        assert chapter.locator("h2 + .company-intro + .story-lead + h3").count()==1
+        assert chapter.locator(".company-intro dt").all_text_contents()[1:]==["企业文化","影响"]
+        assert chapter.locator(".company-intro dd:has(sup a)").count()==3
     assert page.locator(".story[id^=chapter-]").evaluate_all(
         "(els)=>els.every(e=>e.querySelector('figure.scene') && e.querySelectorAll('figure.plate').length===2)")
     assert page.locator(".story:not(#conclusion):not(:has(figure))").count()==0

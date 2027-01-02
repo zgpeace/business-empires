@@ -9,26 +9,26 @@ CHAPTERS='history/civilization/book/book.json'
 TITLES=['把机器运出去','头一辆车，第一家店','隔着一堵墙说话','谁在屏幕的另一边','病床边的选择']
 # Short jacket copy, kept outside the narrative.
 HOOKS=[
-'能让矿井少烧煤的人，先得把自家的账结清。十三只箱子上了船，他还留在苏格兰。',
-'父亲劝她别碰洛克菲勒。她却在马克·吐温的引荐下，坐进了标准石油高管的客厅。',
-'水电已经送到了城里。电车公司还留着烧煤的机器，等着最后一次试验。',
-'新手福特追在冠军身后，车上还挂着一个人。九个月以前，他的汽车厂倒闭了。',
-'一颗螺栓拧歪了。美国工人弗格森学了半辈子怎样让生产线别停。现在，丰田交给他一根绳子。',
-'在自己的杂货店找不到老板？过马路去对手店里找找看。',
-'为了让对手的信用卡放不进自己的机器，有家银行装上了一根钢钉。',
-'电影的钱花光了。沃尔特不得不把连画面都没填满的片子，放给决定借不借钱的银行家看。',
-'隔着墙，贝尔听见了五个数。他在笔记本上解释了为什么这一次不能算数。',
-'实验室外，走廊上空无一人。凯克急着找个人，告诉他刚才光从哪里回来了。',
-'同一家公司的三位推销员，能给同一位顾客添多大的麻烦？',
-'新竹收到一封告状信。张忠谋照着号码打过去，接电话的人叫黄仁勋。',
-'当年被客户追着问交货日期的工程师，如今手里有了一部可以举给他们看的手机。',
-'车还停在楼下。董事长照常来上班，桌上的公司报告却不再送来了。',
-'两百五十台电脑，一家照片网站。老板给闯祸的程序换了个名字。',
-'谷歌买下一支研究队伍，参加一场把正确答案藏起来的考试。',
-'两位律师得给一位法官寄信。附件是他本人从没写过的判决。',
-'在街角药房买到它以前，病人的家人得先去求波士顿的一位医生。',
-'她想去墨西哥度假。那位加州医生却又打来电话，请她再考虑一次。',
-'四个人在酒馆里开会。许多年后，人们还在看其中一个人当年的日程簿。']
+'博尔顿和瓦特靠替矿主省煤分成。可在合伙之前，瓦特已经把机器装船，连对方肯不肯收货也没把握。',
+'洛克菲勒的公司连油桶的塞子都要查。一个油商的女儿决心查查这家公司，给她牵线的却是马克·吐温。',
+'装上乔治·西屋的发电机，瀑布的力量就能送到城里。等着试车的电车公司，为什么还留着烧煤的机器？',
+'福特把一副底盘的装配时间缩到九十三分钟。可要筹钱开车厂，他先得在跑马场上追上一位冠军。',
+'丰田喜一郎办的汽车厂，后来给工人留了一根能叫停生产线的绳子。一位美国老师傅不敢拉。',
+'山姆·沃尔顿靠研究同行，把折扣店开遍了美国小镇。他最早学做买卖的地方，就在自己店铺的马路对面。',
+'迪伊·霍克想让不同银行的卡在同一家店里都能用。偏有银行在机器上装了根钢钉，专门挡住对手的卡。',
+'迪士尼兄弟让银幕上的角色替玩具厂招揽了顾客。轮到自己缺钱，哥哥请弟弟放一场只有一位客人的电影。',
+'贝尔和沃森想让人隔着墙就能说话。贝尔明明听清了五个数，怎么偏说这一次不能算数？',
+'霍顿家的玻璃厂后来接到六万英里的光纤订单。可最初让研究员凯克冲出实验室的玻璃丝，只有二十九米长。',
+'弗林特将几家企业合并，办起了IBM的前身。半个世纪后，IBM还得想办法让三拨卖电脑的同事别在顾客门口打架。',
+'张忠谋让没工厂的小公司也有机会造芯片。有个等不到回音的人写信来告状，他拨了回去。接电话的是黄仁勋。',
+'飞利浦和ASM合办的光刻机厂，后来请买家一起出钱做研究。等了十几年，工程师拿着一部手机上了台。',
+'乔布斯和伙伴们做的电脑，让小出版社在桌前就能排书。可他自己桌上的公司报告，却渐渐不再送来了。',
+'安迪·贾西带队把网上存储和计算做成了按用量收费的生意。一家照片网站的程序突然替老板租来两百五十台电脑。',
+'哈萨比斯和同伴创办的DeepMind加入谷歌后，参加了一场没人能上网查到答案的考试。',
+'约翰·舒尔曼和同事请人试用ChatGPT，先收到满屏的对话截图。几个月后，一位律师也把截图交给了法官。',
+'辉瑞的两位表兄弟靠卖驱虫药起家。近百年后，厂里一位老员工提议用一座制冰厂帮忙解决青霉素短缺的难题。',
+'基因泰克和罗氏把一种新药送到各地。可当初，一位医生想请芭芭拉来试一试，她却只想去墨西哥度假。',
+'因美纳接下了替英国公共医疗项目读出遗传信息的生意。顺着机器的来历往回找，会找到剑桥的一家酒馆。']
 def dimensions(path):
     # Supply the actual size before download so that links deep into the book
     # stay in place even with a slow connection. This build uses the stdlib only.
@@ -53,6 +53,21 @@ def dimensions(path):
 def inline(s):
     return re.sub(r'\[([^\]]+)\]\((https?://[^)\s]+|credits.md|README.md|#[a-z0-9-]+)\)',
         lambda m:'<a href="'+(m[2].replace('.md','.html') if m[2].endswith('.md') else m[2])+'">'+m[1]+'</a>',esc(s))
+def company_intro(body, number):
+    """Read the opening blockquote, leaving figure captions in the story alone."""
+    intro, lead, story = body.split('\n\n', 2)
+    fields = []
+    for paragraph in intro.split('\n>\n'):
+        pair = re.fullmatch(r'> \*\*([^*]+)\*\*　(.+)', paragraph)
+        if not pair:
+            raise ValueError(f'Chapter {number}: malformed company introduction')
+        fields.append(pair.groups())
+    assert len(fields)==4 and fields[1][0] in ('创办人','创办者','创办经过'),number
+    assert [key for key,_ in fields[2:]]==['企业文化','影响'],number
+    assert all(re.search(r'〔\d+〕',value) for _,value in fields[1:]),number
+    assert lead and not lead.startswith(('#','!','>')) and story.startswith('### '),number
+    return fields,lead,story
+
 def read():
     ms=(ROOT/'BOOK.md').read_text()
     chapter_text,rest=ms.split('<a name="conclusion"></a>')
@@ -70,6 +85,7 @@ def read():
         name,body=chapters[k+1].strip().split('\n\n',1)
         note,refs=ref_chunks[k+1].strip().split('\n\n',1)
         assert name==note and '备选路线' not in body and '读者思考' not in body
+        company_intro(body,n)
         sources=re.findall(r'^〔(\d+)〕',refs,re.M)
         assert list(map(int,sources))==list(range(1,len(sources)+1)),(n,sources)
         assert set(sources)==set(re.findall(r'〔(\d+)〕',body)) and len(sources)>=3,n
@@ -118,11 +134,13 @@ def build(out):
     pathways=''.join(f'<a href="#impact-{i}"><span>{i:02}　{esc(d["company"])}</span><b>{esc(d["act"])}</b></a>' for i,d in enumerate(industry,1))
     network_index='<section id="networks"><h2>企业改变了谁的生意？</h2><div>'+pathways+'</div></section>'
     order_links=''.join(f'<a href="#impact-{i}">{esc(industry[i-1]["company"])}</a>' for i in (6,4,7,9,10,11,15,13,12,3))
+    book=json.loads((ROOT/CHAPTERS).read_text())
+    parts={c['number']:title for part,title in zip(book['parts'],TITLES,strict=True) for c in part['chapters']}
     for r in [opening(),*rows]:
         n=r['n']; name=esc(r['title']); co=esc(r['company']); count={}
         target=f'chapter-{n}' if n else 'opening'
         badge=f'{n:02}' if n else '序'
-        overline=f'第 {n:02} 章　/　{co}' if n else '序章　/　商业与生活'
+        overline=f'第 {n:02} 章　/　{esc(parts[n])}' if n else '序章　/　商业与生活'
         toc.append(f'<li><a href="#{target}"><span>{badge}</span><b>{name}</b><small>{co}</small></a></li>')
         if n:tiles.append(f'<li><a href="#plate-{n}"><img class="diagram" loading="lazy" src="{r["plate"]}" alt=""><img class="print-scene" loading="lazy" src="{r["cover"]}" alt=""><span>{n:02}　{co}　·　{LENSES[n-1]}</span><b>{esc(r["topic"])}</b></a></li>')
         seq=0
@@ -131,7 +149,17 @@ def build(out):
             x=m[1]; count[x]=count.get(x,0)+1
             return f'<sup id="back-{n}-{x}-{count[x]}"><a href="#note-{n}-{x}" aria-label="第{n}章注{x}">{x}</a></sup>'
         # Keep the last few paragraphs of a scene together when printing.
-        lines=r['body'].split('\n\n')
+        story=r['body']
+        if n:
+            fields,lead,story=company_intro(story,n)
+            company,subtitle=map(esc,fields[0])
+            chap.append(f'<div class="company-intro" role="group" aria-labelledby="company-{n}">'
+                        f'<div id="company-{n}" class="company-title"><strong>{company}</strong> <span>{subtitle}</span></div><dl>')
+            for label,value in fields[1:]:
+                copy=re.sub(r'〔(\d+)〕',ref,esc(value))
+                chap.append(f'<div><dt>{esc(label)}</dt><dd>{copy}</dd></div>')
+            chap.append('</dl></div><p class="story-lead">'+esc(lead)+'</p>')
+        lines=story.split('\n\n')
         start=max(len(lines)-4,1+max((i for i,line in enumerate(lines) if line.startswith(('### ','> '))),default=-1))
         for i,line in enumerate(lines):
             if i==start: chap.append('<div class="ending">')

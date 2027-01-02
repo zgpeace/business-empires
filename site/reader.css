@@ -167,3 +167,40 @@ footer{margin:4em 0;padding-top:2em;border-top:1px solid var(--line)}
   .contents-maps a::after{content:' ' attr(data-page);color:#51514d}
   .story figcaption sup{font-size:6pt}
 }
+
+/* The opening notes use the same ink and accent as the running text. */
+.story:has(.company-intro) h2{margin-bottom:.7em}
+.company-intro{border-block:1px solid var(--line);padding:1.05em 0 1.1em;margin-bottom:1.55em}
+.company-title{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 12px;line-height:1.5}
+.company-title strong{font:700 22px/1.5 var(--serif)}
+.company-title span{font-size:15px;color:var(--sub)}
+.company-intro dl{margin:.7em 0 0;display:grid;gap:.6em}
+.company-intro dl div{display:grid;grid-template-columns:4.5em 1fr;gap:.6em}
+.company-intro dt{font:600 15px/1.95 var(--sans);color:var(--accent)}
+.company-intro dd{margin:0;font:16px/1.85 var(--sans);text-wrap:pretty}
+.company-intro sup+sup{margin-left:.34em}
+.story .story-lead{font-size:1.28rem;text-wrap:pretty;text-align:left}
+.story .story-lead+h3{margin-top:1.4em}
+@media screen and (max-width:550px) {
+ .story:has(.company-intro){padding-top:24px}
+ .company-title strong{font-size:20px}
+ .company-title span{font-size:14px}
+ .company-intro{padding:14px 0 16px;margin-bottom:20px}
+ .company-intro dl div{grid-template-columns:3.8em 1fr;gap:.45em}
+ .company-intro dt{font-size:14px;line-height:1.94}
+ .company-intro dd{font-size:16px;line-height:1.72}
+ .story .story-lead{font-size:18px}
+}
+@media print{
+ .story:has(.company-intro) h2{margin-bottom:4mm}
+ .company-intro{break-inside:avoid;break-after:avoid-page;padding:3mm 0 3.4mm;margin-bottom:4mm}
+ .company-title strong{font:700 12pt/1.4 var(--serif)}
+ .company-title span{font-size:9pt}
+ .company-intro dl{margin-top:1.7mm;gap:1.4mm}
+ .company-intro dl div{grid-template-columns:15mm 1fr;gap:1mm}
+ .company-intro dt{font-size:9pt;line-height:1.7}
+ .company-intro dd{font:9.8pt/1.56 var(--sans)}
+ .company-intro sup{font-size:6.3pt}
+ .story .story-lead{font:11.7pt/1.74 var(--serif);margin-bottom:0}
+ .story .story-lead+h3{margin-top:4mm}
+}

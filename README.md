@@ -24,6 +24,8 @@
 
 ## 经典阅读版｜二十个故事
 
+一家公司的脾气，常在小事里露出来。看看它怎么算煤钱、谁能叫停流水线、谁肯给小客户回电话。每章先认识这家公司和创办它的人，再走进故事。
+
 [从第一章读起 · 瓦特把蒸汽机拆了](https://zgpeace.github.io/business-empires/BOOK.html#chapter-1)
 
 [![冷水喷在哪儿，烧掉的煤大不一样。点图回到瓦特手里的蒸汽机。](history/civilization/book/narratives/plates/01.svg)](https://zgpeace.github.io/business-empires/BOOK.html#plate-1)
@@ -32,9 +34,9 @@
 
 
 
-- [瓦特把蒸汽机拆了](BOOK.md#chapter-1)　箱子上只写着收件人的姓名缩写。他跟瓦特谈的第一笔生意，其实没谈拢。
-- [亨利·福特追上了前面那辆车](BOOK.md#chapter-4)　福特赢了温顿。两年后，他在一家把他挡在门外的协会里，又看见了温顿公司的名字。
-- [乔布斯回来了，谁得离开苹果？](BOOK.md#chapter-14)　十三年前，苹果同事在停车场找他的车。十三年后，一群人带着苹果刚放弃的电脑，在停车场找工作。
+- **博尔顿与瓦特**　[瓦特把蒸汽机拆了](BOOK.md#chapter-1)　博尔顿和瓦特靠替矿主省煤分成。可在合伙之前，瓦特已经把机器装船，连对方肯不肯收货也没把握。
+- **福特汽车**　[亨利·福特追上了前面那辆车](BOOK.md#chapter-4)　福特把一副底盘的装配时间缩到九十三分钟。可要筹钱开车厂，他先得在跑马场上追上一位冠军。
+- **苹果公司**　[乔布斯回来了，谁得离开苹果？](BOOK.md#chapter-14)　乔布斯和伙伴们做的电脑，让小出版社在桌前就能排书。可他自己桌上的公司报告，却渐渐不再送来了。
 
 [翻阅全部二十章](https://zgpeace.github.io/business-empires/BOOK.html#contents)　[尾声 · 回到鸭塘边](BOOK.md#conclusion)　[史料与图像](BOOK.md#sources)
 
