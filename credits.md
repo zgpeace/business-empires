@@ -1,5 +1,126 @@
 # 图片来源与许可
 
+## 人物故事版 · 图像与出处
+
+[封面 · 两个时代的工作台](history/civilization/book/narratives/art/cover.jpg)把蒸汽时代与芯片时代的人画在了一起。人物的相遇、年代交错的器物与光线均为艺术想象。
+
+各章有三种图。**历史档案**列出作者和收藏来源。**情境插画**由人工智能辅助创作，人物、动作与场所包含想象，章末史料可以核对事件经过。**图解**据各章材料用[绘图脚本](https://github.com/zgpeace/business-empires/blob/main/scripts/draw_story_plates.py)绘制。示意图省略了部分结构，数据的单位和适用范围见图注与正文。点击章名查阅对应史料。
+
+### [01　瓦特把蒸汽机拆了](BOOK.md#notes-1)
+
+- 情境插画　[瓦特拆下试验机](history/civilization/book/narratives/art/watt.jpg)　见本章注1。
+- 图解　[煤究竟花在哪儿了？](history/civilization/book/narratives/plates/01.svg)　见本章注3。
+- 情境插画　[月光社的晚餐](history/civilization/deep/scene-images/60-boulton-watt-scene.jpg)　见本章注8。
+- 情境插画　[1782年冬，索霍](history/civilization/book/narratives/art/pond.jpg)　见本章注5、11。
+
+### [02　收货人旁边，多了一个名字](BOOK.md#notes-2)
+
+- 历史档案　[标准石油讽刺画《Next!》](history/civilization/deep/scene-images/56-standard-oil-archive.jpg)　Udo Keppler，《Puck》1904年9月7日。[公版原图与权利说明](https://commons.wikimedia.org/wiki/File:Standard_oil_octopus_loc_color.jpg)。
+- 图解　[谁运的油，谁收的退款？](history/civilization/book/narratives/plates/02.svg)　见本章注3。
+- 情境插画　[1903年，艾达核对货运记录](history/civilization/book/narratives/art/tarbell.jpg)　见本章注3。
+
+### [03　午夜过了一分钟，瀑布接了班](BOOK.md#notes-3)
+
+- 历史档案　[尼亚加拉电站的发电机](history/civilization/deep/scene-images/69-westinghouse-archive.jpg)　Works of the Westinghouse Electric & Manufacturing Company，1904年。[公版原图与权利说明](https://commons.wikimedia.org/wiki/File:Westinghouse_Generators_at_Niagara_Falls.jpg)。
+- 图解　[瀑布的电，怎么开动电车？](history/civilization/book/narratives/plates/03.svg)　见本章注1、4、5。
+- 情境插画　[1896年11月，布法罗](history/civilization/book/narratives/art/night.jpg)　见本章注1、5。
+
+### [04　亨利·福特追上了前面那辆车](BOOK.md#notes-4)
+
+- 情境插画　[拐弯时，哈夫探出车外](history/civilization/book/narratives/art/ford.jpg)　见本章注1、2。
+- 情境插画　[1913年，高地公园](history/civilization/book/narratives/art/chassis.jpg)　见本章注7。
+- 情境插画　[五美元工作日的消息传开](history/civilization/deep/scene-images/59-ford-scene.jpg)　见本章注10、11。
+- 图解　[T 型车，降价途中也涨价](history/civilization/book/narratives/plates/04.svg)　见本章注7、12。
+
+### [05　那颗拧歪的螺栓](BOOK.md#notes-5)
+
+- 情境插画　[拧歪的螺栓和一根绳子](history/civilization/selection-scenes/67-toyota.jpg)　见本章注1。
+- 图解　[要修这颗螺栓，先得拆掉什么？](history/civilization/book/narratives/plates/05.svg)　见本章注1。
+- 情境插画　[加州弗里蒙特](history/civilization/book/narratives/art/toyota.jpg)　见本章注1。
+
+### [06　把生意做得太好以后，山姆丢了店](BOOK.md#notes-6)
+
+- 情境插画　[小镇杂货店的价签](history/civilization/selection-scenes/32-walmart.jpg)　见本章注1、2。
+- 图解　[山姆把价签改了，少赚了多少？](history/civilization/book/narratives/plates/06.svg)　见本章注2。
+
+### [07　药店那笔四美元五十八美分的账](BOOK.md#notes-7)
+
+- 情境插画　[柜台留下一张签购单](history/civilization/deep/scene-images/137-visa-scene.jpg)　见本章注1。
+- 图解　[为什么药店肯让出六美分？](history/civilization/book/narratives/plates/07.svg)　见本章注1。
+
+### [08　银行家看完《白雪公主》，打了个哈欠](BOOK.md#notes-8)
+
+- 图解　[银行家看到的，究竟是哪一版？](history/civilization/book/narratives/plates/08.svg)　见本章注1、3。
+- 情境插画　[洛杉矶首映之夜](history/civilization/selection-scenes/16-disney.jpg)　见本章注4。
+
+### [09　沃森先生，这回请你再走一趟](BOOK.md#notes-9)
+
+- 情境插画　[贝尔与沃森隔屋传声](history/civilization/deep/scene-images/57-bell-system-scene.jpg)　见本章注1。
+- 图解　[六户人家，得拉几条线？](history/civilization/book/narratives/plates/09.svg)　见本章注2、7。
+
+### [10　星期五，五点过后的那束光](BOOK.md#notes-10)
+
+- 情境插画　[凯克等一束光回来](history/civilization/deep/scene-images/corning-scene.jpg)　见本章注1、2。
+- 图解　[灯明明亮着，怎么读错了？](history/civilization/book/narratives/plates/10.svg)　见本章注6。
+
+### [11　IBM新电脑里的那个旧开关](BOOK.md#notes-11)
+
+- 情境插画　[换机房的难题](history/civilization/book/scenes/11-ibm-system360.jpg)　见本章注1。
+- 情境插画　[1964年，恩迪科特](history/civilization/book/narratives/art/coffee.jpg)　见本章注5。
+- 图解　[周五发工资，周四敢换电脑吗？](history/civilization/book/narratives/plates/11.svg)　见本章注1、5。
+
+### [12　张忠谋等了十年的客户，差点没人回电话](BOOK.md#notes-12)
+
+- 情境插画　[一封投诉信，让一家小公司的电话打通了](history/civilization/book/narratives/art/chip.jpg)　见本章注1、2。
+- 图解　[公司小，能不能有自己的芯片？](history/civilization/book/narratives/plates/12.svg)　见本章注3。
+- 情境插画　[在新竹替客户造芯片](history/civilization/deep/scene-images/93-tsmc-scene.jpg)　见本章注3。
+
+### [13　举起手机，承认自己迟到了十三年](BOOK.md#notes-13)
+
+- 情境插画　[阿斯麦的极紫外光刻机](history/civilization/deep/scene-images/92-asml-scene.jpg)　见本章注1、6。
+- 图解　[这盏灯，一秒要点亮多少次？](history/civilization/book/narratives/plates/13.svg)　见本章注6。
+
+### [14　乔布斯回来了，谁得离开苹果？](BOOK.md#notes-14)
+
+- 情境插画　[父亲的工作台](history/civilization/book/narratives/art/jobs.jpg)　见本章注3、4。
+- 情境插画　[运动员抡起大锤，广告意象重绘](history/civilization/deep/scene-images/03-apple-scene.jpg)　见本章注10。
+- 图解　[如果只问顾客两个问题](history/civilization/book/narratives/plates/14.svg)　见本章注1。
+- 情境插画　[1998年3月，苹果总部门外](history/civilization/book/narratives/art/applecoffee.jpg)　见本章注1、20。
+
+### [15　谁替唐保管那六千四百万张照片？](BOOK.md#notes-15)
+
+- 情境插画　[照片从一台电脑搬到另一间机房](history/civilization/deep/scene-images/01-amazon-scene.jpg)　见本章注2。
+- 图解　[顾客存了 500 GB，唐得买多少硬盘？](history/civilization/book/narratives/plates/15.svg)　见本章注2。
+
+### [16　谷歌碰上了一道搜不到答案的题](BOOK.md#notes-16)
+
+- 情境插画　[佩奇与布林研究网页上的链接](history/civilization/deep/scene-images/02-google-scene.jpg)　见本章注2、3。
+- 图解　[两张网页，都收到两条链接](history/civilization/book/narratives/plates/16.svg)　见本章注3。
+
+### [17　那位法官，从没写过这份判决](BOOK.md#notes-17)
+
+- 情境插画　[第二次提问](history/civilization/deep/scene-images/52-openai-scene.jpg)　见本章注1。
+- 图解　[判决读到一半，原告换人了](history/civilization/book/narratives/plates/17.svg)　见本章注4。
+- 情境插画　[2023年6月，纽约](history/civilization/book/narratives/art/court.jpg)　见本章注4。
+
+### [18　等一瓶药的人](BOOK.md#notes-18)
+
+- 情境插画　[1943年，曼哈顿](history/civilization/book/narratives/art/telephone.jpg)　见本章注4、5。
+- 情境插画　[布鲁克林的旧制冰厂](history/civilization/deep/scene-images/pfizer-scene.jpg)　见本章注3。
+- 图解　[一瓶药，先得走过多少扇门？](history/civilization/book/narratives/plates/18.svg)　见本章注1、4、5。
+
+### [19　芭芭拉接到的第二通电话](BOOK.md#notes-19)
+
+- 情境插画　[病人与医生读检查报告](history/civilization/deep/scene-images/roche-scene.jpg)　见本章注1、2、3。
+- 情境插画　[1994年12月，南旧金山](history/civilization/book/narratives/art/mustang.jpg)　见本章注7。
+- 图解　[两个数字，能讲完她的一生吗？](history/civilization/book/narratives/plates/19.svg)　见本章注5。
+
+### [20　一辈子的免费啤酒](BOOK.md#notes-20)
+
+- 情境插画　[1997年8月26日，剑桥](history/civilization/book/narratives/art/garden.jpg)　见本章注1、3。
+- 情境插画　[从图像到字母](history/civilization/book/scenes/20-illumina-solexa.jpg)　见本章注2、4。
+- 图解　[同一笔收购，钱进了谁的口袋？](history/civilization/book/narratives/plates/20.svg)　见本章注7。
+
 <a id="v42"></a>
 
 ## V4.2 · 货币五千年｜原创历史场景与机制图
@@ -933,45 +1054,3 @@
 - [IBM 1964 System/360](history/civilization/book/scenes/11-ibm-system360.jpg)：AI辅助原创艺术复原，非会议实拍或确切演员肖像。场景依据：[IBM历史](https://www.ibm.com/history/system-360)。
 - [因美纳与Solexa 2007](history/civilization/book/scenes/20-illumina-solexa.jpg)：AI辅助原创艺术复原，圣迭戈及剑桥的合成场景、仪器为通用示意、荧光点非实验测量数据。场景依据：[Solexa企业文件](https://investor.illumina.com/static-files/b4d6ea1d-2e57-4edf-a506-0d6ec28a74a1)。
 - 五张篇末大图由本项目编写的 `scripts/generate_book_spreads.py` 直接绘制原生SVG，各章证据与数据口径见[阅读版目录](BOOK.md)。不将历史场景复原视为原始文献。V4.8的深蓝和2024因美纳场景仍保留在原研究资料中，但已不再充当这两篇故事的开场。
-
-## 人物故事版 · 二十幅图解
-
-图解使用本项目的 [绘图脚本](https://github.com/zgpeace/business-empires/blob/main/scripts/draw_story_plates.py) 绘制。以下注号指向[书末史料](BOOK.md#sources)，按章重新编号。金额和画面中的假设例子均以本章文字为准。示意画不作原始档案使用。
-
-- 第1章　[煤究竟花在哪儿了？](history/civilization/book/narratives/plates/01.svg)　见本章注3。
-- 第2章　[谁运的油，谁收的退款？](history/civilization/book/narratives/plates/02.svg)　见本章注3。
-- 第3章　[瀑布的电，怎么开动电车？](history/civilization/book/narratives/plates/03.svg)　见本章注1、4、5。
-- 第4章　[T 型车，降价途中也涨价](history/civilization/book/narratives/plates/04.svg)　见本章注7、12。
-- 第5章　[要修这颗螺栓，先得拆掉什么？](history/civilization/book/narratives/plates/05.svg)　见本章注1。
-- 第6章　[山姆把价签改了，少赚了多少？](history/civilization/book/narratives/plates/06.svg)　见本章注2。
-- 第7章　[为什么药店肯让出六美分？](history/civilization/book/narratives/plates/07.svg)　见本章注1。
-- 第8章　[银行家看到的，究竟是哪一版？](history/civilization/book/narratives/plates/08.svg)　见本章注1、3。
-- 第9章　[六户人家，得拉几条线？](history/civilization/book/narratives/plates/09.svg)　见本章注2、7。
-- 第10章　[灯明明亮着，怎么读错了？](history/civilization/book/narratives/plates/10.svg)　见本章注6。
-- 第11章　[周五发工资，周四敢换电脑吗？](history/civilization/book/narratives/plates/11.svg)　见本章注1、5。
-- 第12章　[公司小，能不能有自己的芯片？](history/civilization/book/narratives/plates/12.svg)　见本章注3。
-- 第13章　[这盏灯，一秒要点亮多少次？](history/civilization/book/narratives/plates/13.svg)　见本章注6。
-- 第14章　[如果只问顾客两个问题](history/civilization/book/narratives/plates/14.svg)　见本章注1。
-- 第15章　[顾客存了 500 GB，唐得买多少硬盘？](history/civilization/book/narratives/plates/15.svg)　见本章注2。
-- 第16章　[两张网页，都收到两条链接](history/civilization/book/narratives/plates/16.svg)　见本章注3。
-- 第17章　[判决读到一半，原告换人了](history/civilization/book/narratives/plates/17.svg)　见本章注4。
-- 第18章　[一瓶药，先得走过多少扇门？](history/civilization/book/narratives/plates/18.svg)　见本章注1、4、5。
-- 第19章　[两个数字，能讲完她的一生吗？](history/civilization/book/narratives/plates/19.svg)　见本章注5。
-- 第20章　[同一笔收购，钱进了谁的口袋？](history/civilization/book/narratives/plates/20.svg)　见本章注7。
-
-### 人物故事版 · 新增场景
-
-[封面 · 两个时代的工作台](history/civilization/book/narratives/art/cover.jpg)是跨时空的艺术想象。以下场景均由人工智能辅助创作，人物、动作、陈设与取景为艺术复原，不能据此确认相貌或历史现场的真实布局。
-
-- 第1章　[1782年冬，索霍](history/civilization/book/narratives/art/pond.jpg)　见本章注5、11。
-- 第2章　[1903年，艾达核对货运记录](history/civilization/book/narratives/art/tarbell.jpg)　见本章注3。
-- 第3章　[1896年11月，布法罗](history/civilization/book/narratives/art/night.jpg)　见本章注1、5。
-- 第4章　[1913年，高地公园](history/civilization/book/narratives/art/chassis.jpg)　见本章注7。
-- 第5章　[加州弗里蒙特](history/civilization/book/narratives/art/toyota.jpg)　见本章注1。
-- 第11章　[1964年，恩迪科特](history/civilization/book/narratives/art/coffee.jpg)　见本章注5。
-- 第12章　[一封投诉信，让一家小公司的电话打通了](history/civilization/book/narratives/art/chip.jpg)　见本章注1、2。
-- 第14章　[1998年3月，苹果总部门外](history/civilization/book/narratives/art/applecoffee.jpg)　见本章注1、20。
-- 第17章　[2023年6月，纽约](history/civilization/book/narratives/art/court.jpg)　见本章注4。
-- 第18章　[1943年，曼哈顿](history/civilization/book/narratives/art/telephone.jpg)　见本章注4、5。
-- 第19章　[1994年12月，南旧金山](history/civilization/book/narratives/art/mustang.jpg)　见本章注7。
-- 第20章　[1997年8月26日，剑桥](history/civilization/book/narratives/art/garden.jpg)　见本章注1、3。
