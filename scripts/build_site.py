@@ -120,6 +120,8 @@ def build_data():
     edition=civilization["bookEdition"]
     galleries.append(dict(title="经典阅读版：五篇20个故事",src=edition["diagram"],path="BOOK.html",kind="经典阅读版",slug=""))
     for part in edition["parts"]:
+        spread=part["spread"]
+        galleries.append(dict(title=spread["title"],src=spread["diagram"],path=spread["path"].replace(".md",".html"),kind="经典阅读版",slug=""))
         for chapter in part["chapters"]:
             galleries.append(dict(title=chapter["title"],src=chapter["diagram"],path=chapter["path"].replace(".md",".html"),kind="经典阅读版",slug=chapter["slug"]))
 

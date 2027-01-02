@@ -22,7 +22,7 @@
 | 软件与AI走向普通人 | 苹果、AWS、Google DeepMind、OpenAI |
 | 科学成果走进生命健康（平行路线） | 辉瑞、罗氏、因美纳 |
 
-20篇覆盖全部十类，有历史场景和独立机制图、证据及可迁移规律。其余43家精选仍按原分类展开，后文保留28家推荐与全部91家综合排序；编辑选择不是影响力评分变更。[阅读版目录](BOOK.md) · [编写与验收标准](history/civilization/book/editorial-standard.md)。
+20篇覆盖全部十类，有历史场景、独立机制图、20个历史决策复盘和5张篇末综合大图（含计算与光学、AI产业链、生命科学技术演进）。[读者试读工作坊](history/civilization/book/reader-lab.md) · [中学生术语手册](history/civilization/book/glossary.md)。其余43家精选仍按原分类展开，后文保留28家推荐与全部91家综合排序；编辑选择不是影响力评分变更。[阅读版目录](BOOK.md) · [编写与验收标准](history/civilization/book/editorial-standard.md)。
 
 ## 一、按十种能力读63家精选企业
 

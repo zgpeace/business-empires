@@ -60,3 +60,7 @@ python scripts/generate_visuals_v39.py --jobs 3
 ## 经典阅读版图解
 
 [五篇20个故事的路线图](history/civilization/book/figures/overview.svg) 与各章独立机制图采用同一色彩系统，按具体设备、材料、信息或交易结构绘制，辅以来源明确的历史档案或标注的艺术复原。箭头只表达本图机制，不代表公司间精确财务流、时间或独立贡献归属。阅读版用 `python scripts/generate_book_edition.py` 生成，不改变原有63家精选排序。详见[经典阅读版](BOOK.md)。
+
+### 第二轮精修（V4.9）
+
+五张篇末大图可见[经典阅读版](BOOK.md)，分别使用能源流程对照、可比的生产时间条形图、历史里程碑并行时间线、依赖层级、健康能力里程碑与对数坐标。只比较有同一口径的量；明确历史值、计划、实验结果与不同技术含义。IBM与因美纳新插画明确为AI辅助艺术复原。生成器 `python scripts/generate_book_edition.py` 调用 `scripts/generate_book_spreads.py`，所有矢量图与篇末文章可离线重建。

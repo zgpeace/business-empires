@@ -38,6 +38,10 @@ try:
         expect(page.locator(".hero")).to_contain_text("商业是最好的善良")
         expect(page.locator("#book-edition .reading-chapter")).to_have_count(20)
         expect(page.locator("#book-edition .reading-part")).to_have_count(5)
+        expect(page.locator("#book-edition .reading-spread")).to_have_count(5)
+        expect(page.locator("#book-edition .reading-spread .visual-open")).to_have_count(5)
+        expect(page.locator("#book-edition a[href='history/civilization/book/reader-lab.html']").first).to_be_visible()
+
         expect(page.locator("#book-edition .reading-chapter img")).to_have_count(20)
         page.goto(base+"#book-edition")
         expect(page.locator("#book-edition")).to_be_visible()
@@ -48,6 +52,13 @@ try:
         page.locator(".reading-chapter[data-chapter='01-amazon'] h4 a").click()
         expect(page.locator("article.prose")).to_contain_text("Lambda")
         expect(page.locator("article.prose")).to_contain_text("反面案例与边界")
+        expect(page.locator("article.prose")).to_contain_text("历史决策复盘")
+        page.goto(base+"history/civilization/book/spread-05-health.html")
+        expect(page.locator("article.prose")).to_contain_text("怎样读图")
+        expect(page.locator("article.prose img")).to_have_count(1)
+        page.goto(base+"history/civilization/book/reader-lab.html")
+        expect(page.locator("article.prose")).to_contain_text("真实独立读者盲测尚未开展")
+
         page.goto(base)
 
         expect(page.locator("#origins .origin-card")).to_have_count(23)

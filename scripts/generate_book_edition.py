@@ -6,6 +6,7 @@ from pathlib import Path
 import json, os, re
 from html import escape
 from apple_diagrams import VERSION, FONT
+from generate_book_spreads import generate as generate_spreads
 ROOT=Path(__file__).resolve().parents[1]
 DIR=ROOT/'history/civilization/book'
 REL='history/civilization/book/'
@@ -235,6 +236,20 @@ def overview():
  s+=txt(56,992,'路线按能力与阅读顺序组织，不是严格年代序列，也不是企业间的供应合同。',22,MUTED)
  return svg(w,h,'商业文明的五条阅读路线','；'.join(p[0] for p in P),s)
 chapters=[]
+# The second editorial pass separates documented decisions from reader-facing alternatives.
+LABS={}
+for block in (DIR/'decision-labs.txt').read_text().strip().split('\n@@\n'):
+ parts=[line for line in block.splitlines() if line and not line.startswith('# ')]
+ n,q=parts[0].split('|',1)
+ assert len(parts)>=7
+ LABS[int(n)]=dict(question=q,optionA=parts[1],actual=parts[2],conditions=parts[3],evidence=parts[4],counterfactual=parts[5],
+  sources=[dict(label=x.split('|',1)[0],url=x.split('|',1)[1]) for x in parts[6:]])
+assert set(LABS)==set(range(1,21))
+SCENE_OVERRIDES={
+ 11:dict(sceneImage=REL+'scenes/11-ibm-system360.jpg',sceneKind='原创历史场景复原',sceneCaption='1964年System/360时期的企业计算机房与工程团队：不同规模的大型机柜、磁带、穿孔卡和兼容设计草图。艺术复原设想，非真实会议、人物肖像或产品档案照片，机柜为时代风格示意。',sceneSource='https://www.ibm.com/history/system-360',sceneLicense='本项目新增AI辅助原创插画，非历史照片'),
+ 20:dict(sceneImage=REL+'scenes/20-illumina-solexa.jpg',sceneKind='原创历史场景复原',sceneCaption='2007年Illumina与Solexa技术结合的实验室情景，圣迭戈与英国剑桥为合成背景。仪器、科研人员和并行荧光读数为原创科学插画，非同一地点、特定机型或真实实验数据。',sceneSource='https://investor.illumina.com/static-files/b4d6ea1d-2e57-4edf-a506-0d6ec28a74a1',sceneLicense='本项目新增AI辅助原创插画，非历史照片')
+}
+spreads=generate_spreads()
 raw=(DIR/'stories.txt').read_text()
 raw='\n'.join(l for l in raw.splitlines() if not l.startswith('# '))
 shorts='博尔顿与瓦特|标准石油|西屋电气|福特|丰田|沃尔玛|Visa|迪士尼|贝尔系统|康宁|IBM|台积电|ASML|苹果|亚马逊 AWS|Google / DeepMind|OpenAI|辉瑞|罗氏 / 基因泰克|因美纳'.split('|')
@@ -250,32 +265,38 @@ for block in raw.strip().split('\n@@\n'):
  c['archive']=rank['currentPath'];c['products']=F.get(slug,{}).get('products','');c['culture']=F.get(slug,{}).get('culture','');c['pay']=F.get(slug,{}).get('pay',''); c['rankDetail']=rank['detailPath']
  if not c['products']:
   ext=next((q for q in D['portfolio']['extensions'] if q['slug']==slug),{});c['products']=ext.get('productPath',''); c['culture']=ext.get('culture','');c['pay']=ext.get('pay','')
+ c.update(SCENE_OVERRIDES.get(n,{})); c['lab']=LABS[n]
  chapters.append(c)
 assert len(chapters)==20
 assert len({c['family'] for c in chapters})==10
 for i,c in enumerate(chapters):
  p=ROOT/c['path']; n=c['number']; s=f"# {n:02d}｜{c['title']}\n\n**{c['company']} · {c['year']}**\n\n[返回全书阅读版](../../../BOOK.md) · "+mdlink(p,'完整企业档案',c['profile'])+"\n\n"
- if n==11 or n==20:
-  s+="> 以下是同一企业的后续相关历史场景，而非本章起点的现场；本章机制图专门解释核心技术。\n\n"
  s+=f"![{c['sceneKind']}：{c['short']}]({link(p,c['sceneImage'])})\n\n> {c['sceneKind']}：{c['sceneCaption']} [场景依据]({c['sceneSource']}) · {c['sceneLicense']} · [全书图片许可](../../../credits.md)。\n\n"
  s+=c['opening']+'\n\n## 当时有什么难题？\n\n'+c['constraint']+'\n\n## 为什么选择这条路？怎样一步一步做成产品？\n\n'+c['choice']+'\n\n'
  s+=f"![{c['short']}商业机制：{'；'.join(c['nodes'])}]({link(p,c['diagram'])})\n\n**读图：** "+' → '.join(c['nodes'])+'。\n\n**可核验证据：** '+c['evidence']+'\n\n'
  if n==16:
   spot=next(q for q in D['selection']['spotlights'] if q['slug']=='02-google')
   s+=f"![AlphaFold 3研究场景复原]({link(p,spot['sceneImage'])})\n\n> {spot['sceneCaption']} [依据]({spot['sceneSource']})。\n\n"
+ lab=c['lab']
+ s+='## 历史决策复盘｜'+lab['question']+'\n\n> 备选路径是基于当时条件构造的教学反事实，不冒充董事会记录、创始人心理或真实对话。\n\n'
+ s+='**备选路线 A：** '+lab['optionA']+'\n\n**实际路线 B：** '+lab['actual']+'\n\n**成立条件：** '+lab['conditions']+'\n\n**可核验的历史结果：** '+lab['evidence']+'\n\n**如果换一条路，如何检验？** '+lab['counterfactual']+'\n\n'
+ s+='**决策复盘依据：** '+' · '.join(f"[{ref['label']}]({ref['url']})" for ref in lab['sources'])+'。\n\n'
  s+='## 它改变了谁的生活？\n\n'+c['impact']+'\n\n## 反面案例与边界\n\n'+c['risk']+'\n\n## 可迁移的商业规律\n\n**'+c['principle']+'**\n\n## 读者思考\n\n'+c['question']+'\n\n'
  s+='## 证据与延伸阅读\n\n'
  for ref in c['sourceLinks']:s+=f"- [{ref['label']}]({ref['url']})。\n"
  s+=f"- [原企业研究依据]({R[c['slug']]['source']})，用于历史交叉核对。\n"
  s+='\n'+ ' · '.join(mdlink(p,label,c[k]) for label,k in [('企业与创始人','profile'),('产品成长史','products'),('员工文化','culture'),('薪酬晋升','pay'),('动态经营档','archive'),('影响力排名与反例','rankDetail')] if c[k])+'。\n\n'
  s+='> 阅读版将已发生的历史事实、机制解释与未来可能性分开。原始财务、市场和薪酬资料作为可更新研究档案，不因为本章的叙事改写而自动变更。\n\n'
+ if n in {3,8,13,17,20}:
+  spread=next(x for x in spreads if n==x['chapterNumbers'][-1])
+  s+='**读完本篇：** '+mdlink(p,spread['title'],spread['path'])+' · '+mdlink(p,'匿名自测',REL+'reader-lab.md')+'。\n\n'
  s+=' | '.join(([mdlink(p,'← 上一章',chapters[i-1]['path'])] if i else ['[← 全书目录](../../../BOOK.md)'])+([mdlink(p,'下一章 →',chapters[i+1]['path'])] if i<19 else ['[→ 全书规律与结语](../../../BOOK.md#conclusion)']))+'\n'
  p.write_text(s)
  fig=ROOT/c['diagram'];fig.parent.mkdir(exist_ok=True,parents=True);fig.write_text(mechanism(c))
 (DIR/'figures/overview.svg').write_text(overview())
-edition={'title':'经典阅读版｜20个改变生活的故事','path':'BOOK.md','diagram':REL+'figures/overview.svg','parts':[], 'count':20,'featuredCount':63}
-for title,sub,description,start,end,color in P:
- edition['parts'].append({'title':title,'theme':sub,'description':description,'chapters':[{k:c[k] for k in ('number','slug','short','title','year','principle','sceneImage','sceneKind','sceneCaption','path','diagram','family')} for c in chapters[start-1:end]]})
+edition={'title':'经典阅读版｜20个改变生活的故事','path':'BOOK.md','diagram':REL+'figures/overview.svg','parts':[], 'count':20,'featuredCount':63,'decisionLabCount':20,'spreads':spreads,'readerLab':REL+'reader-lab.md','glossary':REL+'glossary.md'}
+for j,(title,sub,description,start,end,color) in enumerate(P):
+ edition['parts'].append({'title':title,'theme':sub,'description':description,'spread':spreads[j],'chapters':[{k:c[k] for k in ('number','slug','short','title','year','principle','sceneImage','sceneKind','sceneCaption','path','diagram','family')} for c in chapters[start-1:end]]})
 (DIR/'book.json').write_text(json.dumps(edition,ensure_ascii=False,indent=2)+'\n')
 book=ROOT/'BOOK.md'
 s="""# 图解商业帝国｜现代商业文明的20个经典故事
@@ -284,7 +305,7 @@ s="""# 图解商业帝国｜现代商业文明的20个经典故事
 
 商业有潜力把分散的优势组织成共同价值，却不是天然的善良。发明、资本、劳动、规则、竞争与公共研究共同推动进步；谁获益、谁承担代价，也是真实商业故事的一部分。
 
-[在线阅读](https://zgpeace.github.io/business-empires/#book-edition) · [全部63家精选](README.md) · [91家排序及理由](history/civilization/impact-ranking.md) · [编写与验收标准](history/civilization/book/editorial-standard.md)
+[在线阅读](https://zgpeace.github.io/business-empires/#book-edition) · [全部63家精选](README.md) · [91家排序及理由](history/civilization/impact-ranking.md) · [编写与验收标准](history/civilization/book/editorial-standard.md) · [读者试读与练习](history/civilization/book/reader-lab.md) · [术语手册](history/civilization/book/glossary.md)
 
 ## 序章｜陌生人怎样学会合作
 
@@ -303,7 +324,8 @@ for j,(title,sub,description,start,end,color) in enumerate(P,1):
  lead=chapters[start-1];s+=f"![{lead['short']}：{lead['sceneKind']}]({lead['sceneImage']})\n\n> {lead['sceneCaption']} [场景依据]({lead['sceneSource']})。\n\n"
  for c in chapters[start-1:end]:
   s+=f"- **[{c['number']:02d}｜{c['title']}]({c['path']})** — {c['short']} · {c['year']}。{c['principle']}\n"
- s+='\n'
+ sp=spreads[j-1]
+ s+='\n**篇末大图：** ['+sp['title']+']('+sp['path']+')\n\n!['+sp['theme']+']('+sp['diagram']+')\n\n'
  if j<5:s+='**接下来：** '+P[j][2]+'\n\n'
 s+="""
 ## 六条可迁移的商业规律
@@ -331,7 +353,7 @@ s+="""
 
 问同一个简单问题：如果这家公司或产品不存在，生活会怎样？哪些变化可以归功于它，哪些也可能由竞争者、公共研究、政府或社会制度完成？利润既可能奖励价值创造，也可能来自稀缺控制、风险外推或信息不对称。检验人类福祉不能仅靠利润、规模、市值或奢侈品拥有率。
 
-从[63家精选档案](README.md)找到更多独立样本，从[技术演进和产业链图谱](VISUAL-ATLAS.md)理解互相依赖的能力。纸书讲长期规律，网站维护动态经营证据。**没有预测十年销量的确定公式**；下一版根据真实读者能否复述故事、解释机制、指出反例来打磨，而不是继续无限增加企业。
+从[63家精选档案](README.md)找到更多独立样本，从[技术演进和产业链图谱](VISUAL-ATLAS.md)理解互相依赖的能力。纸书讲长期规律，网站维护动态经营证据。**没有预测十年销量的确定公式**；现在可以用[读者试读工作坊](history/civilization/book/reader-lab.md)独立测试理解，按匿名结果迭代。20个决策复盘明确区分真实选择与教学备选路径；五个篇末大图连接证据、不把不同单位的数字混为一谈。尚未开展真实读者盲测，不以自己的评分预测销量。
 """
 book.write_text(s)
-print(f'Generated {len(chapters)} chapters, 21 figures, BOOK.md and chapter index; unchanged {D["selection"]["count"]} featured objects')
+print(f'Generated {len(chapters)} chapters, 26 diagrams, 20 decision labs, BOOK.md and chapter index; unchanged {D["selection"]["count"]} featured objects')

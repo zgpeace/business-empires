@@ -687,4 +687,25 @@ for c in core_chapters:
     assert len(article)>800 and article.count("https://")>=3 and article.count("![")>=2,c
     assert c["sceneKind"] in article and (root/c["sceneImage"]).is_file()
     ElementTree.parse(root/c["diagram"])
-print("PASS: 20 unique reading chapters in five parts, ten categories, 21 original mechanism figures, all 63 featured and 91 rankings retained")
+print("PASS: 20 unique reading chapters in five parts, ten categories, 21 individual and overview figures, all 63 featured and 91 rankings retained")
+
+# V4.9: twenty evidence-based counterfactual labs, five distinct synthesis spreads and reader materials.
+assert book_edition["decisionLabCount"]==20 and len(book_edition["spreads"])==5
+assert [x["part"] for x in book_edition["spreads"]]==[1,2,3,4,5]
+assert [n for x in book_edition["spreads"] for n in x["chapterNumbers"]]==list(range(1,21))
+for c in core_chapters:
+    article=(root/c["path"]).read_text()
+    for heading in ("历史决策复盘","备选路线 A","实际路线 B","成立条件","可核验的历史结果","如果换一条路，如何检验","决策复盘依据"):
+        assert heading in article,(c["slug"],heading)
+    assert "教学反事实" in article
+for s in book_edition["spreads"]:
+    assert (root/s["path"]).is_file() and (root/s["diagram"]).is_file() and s["path"] in reading and s["diagram"] in reading
+    ElementTree.parse(root/s["diagram"])
+    assert "证据与口径" in (root/s["path"]).read_text()
+for key in ("readerLab","glossary"):
+    assert (root/book_edition[key]).is_file() and book_edition[key] in reading
+assert "真实独立读者盲测尚未开展" in (root/book_edition["readerLab"]).read_text()
+for slug in ("66-ibm","illumina"):
+    c=next(c for c in core_chapters if c["slug"]==slug)
+    assert c["sceneImage"].startswith("history/civilization/book/scenes/") and "原创历史场景复原"==c["sceneKind"]
+print("PASS: 20 decision labs, five synthesis spreads, two new attributed scene illustrations and reader materials")

@@ -7,6 +7,18 @@
       "title": "机器取得力量",
       "theme": "能源、动力和基础设施",
       "description": "没有稳定的动力，工业无法扩大。01—03章节追踪热、油、电如何转变为可靠供给。",
+      "spread": {
+        "part": 1,
+        "title": "动力如何从矿井、电站走入我们的生活？",
+        "theme": "能源系统的全景",
+        "path": "history/civilization/book/spread-01-energy.md",
+        "diagram": "history/civilization/book/figures/spread-01-energy.svg",
+        "chapterNumbers": [
+          1,
+          2,
+          3
+        ]
+      },
       "chapters": [
         {
           "number": 1,
@@ -56,6 +68,20 @@
       "title": "生产与交易变成系统",
       "theme": "制造、流通、金融、文化",
       "description": "机器要与人、工厂、门店、规则及故事连接，规模才能真正走进生活。",
+      "spread": {
+        "part": 2,
+        "title": "降本不是越快越好，而是全系统更好",
+        "theme": "规模、反馈与信任",
+        "path": "history/civilization/book/spread-02-scale.md",
+        "diagram": "history/civilization/book/figures/spread-02-scale.svg",
+        "chapterNumbers": [
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      },
       "chapters": [
         {
           "number": 4,
@@ -133,6 +159,20 @@
       "title": "把信息做成基础设施",
       "theme": "通信、光、计算、精密制造",
       "description": "信号、晶体管、兼容性与工艺分别解决信息的传送、处理和复制。",
+      "spread": {
+        "part": 3,
+        "title": "从晶体管到现代计算：两条技术接力",
+        "theme": "计算与光的技术进化",
+        "path": "history/civilization/book/spread-03-compute.md",
+        "diagram": "history/civilization/book/figures/spread-03-compute.svg",
+        "chapterNumbers": [
+          9,
+          10,
+          11,
+          12,
+          13
+        ]
+      },
       "chapters": [
         {
           "number": 9,
@@ -169,9 +209,9 @@
           "title": "为什么电脑换代时不应重写所有程序？",
           "year": "1964—1981年｜美国",
           "principle": "平台的长远价值来自保护用户与开发者投资；开放可扩张市场，但不保证原发起者一直赚钱。",
-          "sceneImage": "history/civilization/deep/scene-images/66-ibm-scene.jpg",
+          "sceneImage": "history/civilization/book/scenes/11-ibm-system360.jpg",
           "sceneKind": "原创历史场景复原",
-          "sceneCaption": "1997年，美国纽约：卡斯帕罗夫、国际象棋棋盘和深蓝计算机，以艺术复原表现人类棋手与计算系统的较量。",
+          "sceneCaption": "1964年System/360时期的企业计算机房与工程团队：不同规模的大型机柜、磁带、穿孔卡和兼容设计草图。艺术复原设想，非真实会议、人物肖像或产品档案照片，机柜为时代风格示意。",
           "path": "history/civilization/book/11-66-ibm.md",
           "diagram": "history/civilization/book/figures/11-66-ibm.svg",
           "family": "芯片、电脑与企业软件"
@@ -210,6 +250,19 @@
       "title": "软件与AI走向普通人",
       "theme": "移动互联网、云、人工智能",
       "description": "当计算像工具一样随取随用，信息入口和软件组织改变；可靠性和验证成本仍然重要。",
+      "spread": {
+        "part": 4,
+        "title": "你在手机上的一次AI提问，背后有多少层？",
+        "theme": "数字与AI产业生态",
+        "path": "history/civilization/book/spread-04-ai.md",
+        "diagram": "history/civilization/book/figures/spread-04-ai.svg",
+        "chapterNumbers": [
+          14,
+          15,
+          16,
+          17
+        ]
+      },
       "chapters": [
         {
           "number": 14,
@@ -273,6 +326,18 @@
       "title": "科学成果走进生命健康",
       "theme": "抗生素、精准治疗、基因测序",
       "description": "与数字产业并行的历史线索：科学发现如何通过验证、生产和医疗制度惠及患者。",
+      "spread": {
+        "part": 5,
+        "title": "从抗生素到基因编辑：六种不同的健康能力",
+        "theme": "生命科学的技术演进",
+        "path": "history/civilization/book/spread-05-health.md",
+        "diagram": "history/civilization/book/figures/spread-05-health.svg",
+        "chapterNumbers": [
+          18,
+          19,
+          20
+        ]
+      },
       "chapters": [
         {
           "number": 18,
@@ -309,9 +374,9 @@
           "title": "如果读基因越来越便宜，我们就能改写生命吗？",
           "year": "2000年代起｜美国、英国",
           "principle": "降低信息测量成本会打开新产业；从读出信息到作出可靠决策，中间仍有证据、伦理与制度。",
-          "sceneImage": "history/civilization/deep/scene-images/illumina-scene.jpg",
+          "sceneImage": "history/civilization/book/scenes/20-illumina-solexa.jpg",
           "sceneKind": "原创历史场景复原",
-          "sceneCaption": "2024年，美国加州：DNA测序仪、测序研发人员与下游癌症检测团队的分隔构图，表现因美纳与GRAIL的业务分拆；非某次会议。",
+          "sceneCaption": "2007年Illumina与Solexa技术结合的实验室情景，圣迭戈与英国剑桥为合成背景。仪器、科研人员和并行荧光读数为原创科学插画，非同一地点、特定机型或真实实验数据。",
           "path": "history/civilization/book/20-illumina.md",
           "diagram": "history/civilization/book/figures/20-illumina.svg",
           "family": "医疗与生命科学"
@@ -320,5 +385,75 @@
     }
   ],
   "count": 20,
-  "featuredCount": 63
+  "featuredCount": 63,
+  "decisionLabCount": 20,
+  "spreads": [
+    {
+      "part": 1,
+      "title": "动力如何从矿井、电站走入我们的生活？",
+      "theme": "能源系统的全景",
+      "path": "history/civilization/book/spread-01-energy.md",
+      "diagram": "history/civilization/book/figures/spread-01-energy.svg",
+      "chapterNumbers": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "part": 2,
+      "title": "降本不是越快越好，而是全系统更好",
+      "theme": "规模、反馈与信任",
+      "path": "history/civilization/book/spread-02-scale.md",
+      "diagram": "history/civilization/book/figures/spread-02-scale.svg",
+      "chapterNumbers": [
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "part": 3,
+      "title": "从晶体管到现代计算：两条技术接力",
+      "theme": "计算与光的技术进化",
+      "path": "history/civilization/book/spread-03-compute.md",
+      "diagram": "history/civilization/book/figures/spread-03-compute.svg",
+      "chapterNumbers": [
+        9,
+        10,
+        11,
+        12,
+        13
+      ]
+    },
+    {
+      "part": 4,
+      "title": "你在手机上的一次AI提问，背后有多少层？",
+      "theme": "数字与AI产业生态",
+      "path": "history/civilization/book/spread-04-ai.md",
+      "diagram": "history/civilization/book/figures/spread-04-ai.svg",
+      "chapterNumbers": [
+        14,
+        15,
+        16,
+        17
+      ]
+    },
+    {
+      "part": 5,
+      "title": "从抗生素到基因编辑：六种不同的健康能力",
+      "theme": "生命科学的技术演进",
+      "path": "history/civilization/book/spread-05-health.md",
+      "diagram": "history/civilization/book/figures/spread-05-health.svg",
+      "chapterNumbers": [
+        18,
+        19,
+        20
+      ]
+    }
+  ],
+  "readerLab": "history/civilization/book/reader-lab.md",
+  "glossary": "history/civilization/book/glossary.md"
 }

@@ -927,3 +927,9 @@
 ## 经典阅读版（V4.8）
 
 `history/civilization/book/figures/` 的21张矢量机制图为本项目原创教学图，由 `scripts/generate_book_edition.py` 生成，源数据为 `history/civilization/book/stories.txt`。不包含第三方图片，不是历史照片或产品外观复刻。正文复用原有历史档案及明确标注的艺术复原；原始来源、署名与许可仍见上文及每篇场景图注。IBM深蓝及因美纳2024场景明确作为后续相关事件而非核心事件现场。
+
+## V4.9：篇末大图与新增历史复原
+
+- [IBM 1964 System/360](history/civilization/book/scenes/11-ibm-system360.jpg)：AI辅助原创艺术复原，非会议实拍或确切演员肖像。场景依据：[IBM历史](https://www.ibm.com/history/system-360)。
+- [因美纳与Solexa 2007](history/civilization/book/scenes/20-illumina-solexa.jpg)：AI辅助原创艺术复原，圣迭戈及剑桥的合成场景、仪器为通用示意、荧光点非实验测量数据。场景依据：[Solexa企业文件](https://investor.illumina.com/static-files/b4d6ea1d-2e57-4edf-a506-0d6ec28a74a1)。
+- 五张篇末大图由本项目编写的 `scripts/generate_book_spreads.py` 直接绘制原生SVG，各章证据与数据口径见[阅读版目录](BOOK.md)。不将历史场景复原视为原始文献。V4.8的深蓝和2024因美纳场景仍保留在原研究资料中，但已不再充当这两篇故事的开场。

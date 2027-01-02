@@ -292,3 +292,12 @@ for c in chapters:
     check_path(c["diagram"])
     assert any(g["src"]==c["diagram"] for g in data["galleries"])
 print("PASS: complete classic reading edition, chapter paths, images and gallery integration")
+
+assert book_edition["decisionLabCount"]==20 and len(book_edition["spreads"])==5
+for s in book_edition["spreads"]:
+    check_path(s["path"].replace(".md",".html"))
+    check_path(s["diagram"])
+    assert any(g["src"]==s["diagram"] for g in data["galleries"])
+check_path(book_edition["readerLab"].replace(".md",".html"))
+check_path(book_edition["glossary"].replace(".md",".html"))
+print("PASS: synthesis spread figure gallery and reader workbook paths")

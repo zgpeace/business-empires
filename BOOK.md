@@ -4,7 +4,7 @@
 
 商业有潜力把分散的优势组织成共同价值，却不是天然的善良。发明、资本、劳动、规则、竞争与公共研究共同推动进步；谁获益、谁承担代价，也是真实商业故事的一部分。
 
-[在线阅读](https://zgpeace.github.io/business-empires/#book-edition) · [全部63家精选](README.md) · [91家排序及理由](history/civilization/impact-ranking.md) · [编写与验收标准](history/civilization/book/editorial-standard.md)
+[在线阅读](https://zgpeace.github.io/business-empires/#book-edition) · [全部63家精选](README.md) · [91家排序及理由](history/civilization/impact-ranking.md) · [编写与验收标准](history/civilization/book/editorial-standard.md) · [读者试读与练习](history/civilization/book/reader-lab.md) · [术语手册](history/civilization/book/glossary.md)
 
 ## 序章｜陌生人怎样学会合作
 
@@ -28,6 +28,10 @@
 - **[02｜一桶油怎样变便宜，又怎样成为垄断？](history/civilization/book/02-56-standard-oil.md)** — 标准石油 · 1870—1911年｜美国克利夫兰及全国铁路网。降低中间成本可以创造价值，但利用入口权力堵住对手，不等于创新。
 - **[03｜怎样把瀑布的力量送进一座城市？](history/civilization/book/03-69-westinghouse.md)** — 西屋电气 · 1880年代—1896年｜尼亚加拉瀑布。降低远距离传递成本，比单独改进终端设备更可能创造新产业。
 
+**篇末大图：** [动力如何从矿井、电站走入我们的生活？](history/civilization/book/spread-01-energy.md)
+
+![能源系统的全景](history/civilization/book/figures/spread-01-energy.svg)
+
 **接下来：** 机器要与人、工厂、门店、规则及故事连接，规模才能真正走进生活。
 
 ## 第2篇｜生产与交易变成系统
@@ -43,6 +47,10 @@
 - **[06｜小镇超市怎样把低价变成一张全国供应网？](history/civilization/book/06-32-walmart.md)** — 沃尔玛 · 1962年起｜美国阿肯色州。把节约的总供应链成本分给消费者，才能使低价长期成立；价格背后的人也要计量。
 - **[07｜一张银行卡为什么能在陌生商店付款？](history/civilization/book/07-137-visa.md)** — Visa · 1958年起｜美国及跨境支付网络。先创造让陌生人共同遵守的规则，再扩大网络；必须制衡收费、排他与风险。
 - **[08｜为什么一部动画片能变成整个乐园？](history/civilization/book/08-16-disney.md)** — 迪士尼 · 1937—1955年｜美国好莱坞、阿纳海姆。让一个有价值的故事跨媒介成长，而不是把同一内容重复收费；品牌依赖创作质量和可信体验。
+
+**篇末大图：** [降本不是越快越好，而是全系统更好](history/civilization/book/spread-02-scale.md)
+
+![规模、反馈与信任](history/civilization/book/figures/spread-02-scale.svg)
 
 **接下来：** 信号、晶体管、兼容性与工艺分别解决信息的传送、处理和复制。
 
@@ -60,6 +68,10 @@
 - **[12｜一家芯片公司为什么决定不设计自家芯片？](history/civilization/book/12-93-tsmc.md)** — 台积电 · 1987年起｜中国台湾新竹。把不可负担的固定成本变为可共同使用的能力，让客户专注优势；但不要把共享产能当成无限供应。
 - **[13｜一台机器如何汇集半个世界的精密工业？](history/civilization/book/13-92-asml.md)** — ASML · 1984年起｜荷兰费尔德霍芬及全球供应网。系统集成与长期合作本身是创新；关键瓶颈不能只按零件采购价格来管理。
 
+**篇末大图：** [从晶体管到现代计算：两条技术接力](history/civilization/book/spread-03-compute.md)
+
+![计算与光的技术进化](history/civilization/book/figures/spread-03-compute.svg)
+
 **接下来：** 当计算像工具一样随取随用，信息入口和软件组织改变；可靠性和验证成本仍然重要。
 
 ## 第4篇｜软件与AI走向普通人
@@ -75,6 +87,10 @@
 - **[16｜从寻找网页到寻找蛋白质结构，为什么仍要做实验？](history/civilization/book/16-02-google.md)** — Google / DeepMind · 1998—2024年｜斯坦福、伦敦。当信息太多，降低搜索成本有价值；从预测到真实结果必须另设验证关卡。
 - **[17｜为什么一句普通的话会成为电脑的新入口？](history/civilization/book/17-52-openai.md)** — OpenAI · 2022年起｜美国、网络。让复杂能力有低门槛入口，再把可信验收变成产品的一部分；输出不是交付。
 
+**篇末大图：** [你在手机上的一次AI提问，背后有多少层？](history/civilization/book/spread-04-ai.md)
+
+![数字与AI产业生态](history/civilization/book/figures/spread-04-ai.svg)
+
 **接下来：** 与数字产业并行的历史线索：科学发现如何通过验证、生产和医疗制度惠及患者。
 
 ## 第5篇｜科学成果走进生命健康
@@ -88,6 +104,10 @@
 - **[18｜实验室里的一点青霉素，怎样变成大量救命药？](history/civilization/book/18-pfizer.md)** — 辉瑞 · 1928—1940年代及以后｜英国、美国。科学发现、验证、规模生产、可及性是四个不同关口；不能把其中一步的成功代替其余三步。
 - **[19｜癌症为什么不能只看长在哪里，还要看细胞有什么靶点？](history/civilization/book/19-roche.md)** — 罗氏 / 基因泰克 · 1970年代—1998年及以后｜美国、瑞士。研究产生的细分机会要用可重复检测、临床证据和公平可及性来验证。
 - **[20｜如果读基因越来越便宜，我们就能改写生命吗？](history/civilization/book/20-illumina.md)** — 因美纳 · 2000年代起｜美国、英国。降低信息测量成本会打开新产业；从读出信息到作出可靠决策，中间仍有证据、伦理与制度。
+
+**篇末大图：** [从抗生素到基因编辑：六种不同的健康能力](history/civilization/book/spread-05-health.md)
+
+![生命科学的技术演进](history/civilization/book/figures/spread-05-health.svg)
 
 
 ## 六条可迁移的商业规律
@@ -115,4 +135,4 @@
 
 问同一个简单问题：如果这家公司或产品不存在，生活会怎样？哪些变化可以归功于它，哪些也可能由竞争者、公共研究、政府或社会制度完成？利润既可能奖励价值创造，也可能来自稀缺控制、风险外推或信息不对称。检验人类福祉不能仅靠利润、规模、市值或奢侈品拥有率。
 
-从[63家精选档案](README.md)找到更多独立样本，从[技术演进和产业链图谱](VISUAL-ATLAS.md)理解互相依赖的能力。纸书讲长期规律，网站维护动态经营证据。**没有预测十年销量的确定公式**；下一版根据真实读者能否复述故事、解释机制、指出反例来打磨，而不是继续无限增加企业。
+从[63家精选档案](README.md)找到更多独立样本，从[技术演进和产业链图谱](VISUAL-ATLAS.md)理解互相依赖的能力。纸书讲长期规律，网站维护动态经营证据。**没有预测十年销量的确定公式**；现在可以用[读者试读工作坊](history/civilization/book/reader-lab.md)独立测试理解，按匿名结果迭代。20个决策复盘明确区分真实选择与教学备选路径；五个篇末大图连接证据、不把不同单位的数字混为一谈。尚未开展真实读者盲测，不以自己的评分预测销量。
