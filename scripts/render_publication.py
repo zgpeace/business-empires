@@ -4,6 +4,7 @@ import re
 
 def validate_and_render(browser, base, out):
     page=browser.new_page(viewport={'width':1100,'height':1100})
+    page.set_default_timeout(180000)
     page.route('**/*',lambda r:r.continue_() if r.request.url.startswith(base) else r.abort())
     page.goto(base+'PRINT.html',wait_until='load')
     page.emulate_media(media='print')
@@ -11,9 +12,11 @@ def validate_and_render(browser, base, out):
     images=page.evaluate("Promise.all([...document.images].map(i=>i.decode().then(()=>null).catch(()=>i.getAttribute('src'))))")
     assert not any(images), images
     count=page.locator('.sheet').count()
-    assert count==92,count
+    assert count==300,count
     for klass in ('chapter-opening','mechanism','decision'):
         assert page.locator('.sheet.'+klass).count()==20,klass
+    for klass,expected in {'exp-origin':23,'exp-people':20,'exp-growth':20,'exp-product':60,'exp-market':20,'exp-employee':20,'exp-profile':43,'exp-profiles-toc':2}.items():
+        assert page.locator('.sheet.'+klass).count()==expected,klass
     assert page.locator('.sheet[id^=notes-]').count()==10
     broken=page.evaluate("""[...document.querySelectorAll('a[href^="#"]')].filter(a=>!document.getElementById(a.hash.slice(1))).map(a=>a.hash)""")
     assert not broken,broken
@@ -34,6 +37,7 @@ def validate_and_render(browser, base, out):
     assert pdf.stat().st_size>100000, pdf.stat().st_size
     page.close()
     mobile=browser.new_page(viewport={'width':390,'height':844},is_mobile=True,has_touch=True)
+    mobile.set_default_timeout(180000)
     mobile.route('**/*',lambda r:r.continue_() if r.request.url.startswith(base) else r.abort())
     mobile.goto(base+'PRINT.html#toc',wait_until='load')
     assert mobile.evaluate('document.documentElement.scrollWidth <= innerWidth+1')

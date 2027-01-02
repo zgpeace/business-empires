@@ -4,7 +4,9 @@
 
 商业有潜力把分散的优势组织成共同价值，却不是天然的善良。发明、资本、劳动、规则、竞争与公共研究共同推动进步；谁获益、谁承担代价，也是真实商业故事的一部分。
 
-[出版试读版（连续阅读与打印）](https://zgpeace.github.io/business-empires/PRINT.html) · [在线阅读](https://zgpeace.github.io/business-empires/#book-edition) · [全部63家精选](README.md) · [91家排序及理由](history/civilization/impact-ranking.md) · [编写与验收标准](history/civilization/book/editorial-standard.md) · [读者试读与练习](history/civilization/book/reader-lab.md) · [术语手册](history/civilization/book/glossary.md)
+[300页完整扩充版（连续阅读与打印）](https://zgpeace.github.io/business-empires/PRINT.html) · [下载B5排版PDF](https://zgpeace.github.io/business-empires/business-empires-print.pdf) · [300页编辑说明](history/civilization/book/expanded-edition.md) · [在线阅读](https://zgpeace.github.io/business-empires/#book-edition) · [全部63家精选](README.md) · [91家排序及理由](history/civilization/impact-ranking.md) · [编写与验收标准](history/civilization/book/editorial-standard.md) · [读者试读与练习](history/civilization/book/reader-lab.md) · [术语手册](history/civilization/book/glossary.md)
+
+**完整读本（V6.0）：** 23个商业史转折、20章深读、60项独立产品故事、另外43家企业图文档案，并串联产业生态、反例与生活影响。经典20篇仍提供快速阅读入口；财务与薪酬采用原研究的日期与口径。
 
 ## 序章｜陌生人怎样学会合作
 

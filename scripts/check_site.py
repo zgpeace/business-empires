@@ -305,11 +305,16 @@ print("PASS: synthesis spread figure gallery and reader workbook paths")
 assert book_edition["narrativeThreadCount"]==20 and book_edition["publication"]=="PRINT.html"
 check_path("PRINT.html")
 print_html=(OUT/"PRINT.html").read_text(encoding="utf-8")
-assert print_html.count('<section class="sheet ')==92
+assert print_html.count('<section class="sheet ')==300
 assert print_html.count('class="sheet chapter-opening"')==20
 assert print_html.count('class="sheet mechanism"')==20
 assert print_html.count('class="sheet decision"')==20
+for cls,n in {'exp-origin':23,'exp-people':20,'exp-growth':20,'exp-product':60,'exp-market':20,'exp-employee':20,'exp-profile':43,'exp-profiles-toc':2}.items():
+    assert print_html.count('class="sheet '+cls+'"')==n,cls
+for link in set(re.findall(r'(?:src|href)="([^"]+)"',print_html)):
+    if link.startswith('#'):check_path('PRINT.html'+link)
+    elif not link.startswith(('http:','https:')) and link!='business-empires-print.pdf':check_path(link)
 for c in chapters:
     check_path("PRINT.html#chapter-"+str(c["number"]))
     assert c["sceneImage"] in print_html and c["diagram"] in print_html
-print("PASS: continuous publication HTML, 20 chapters, 92 designed B5 pages and linked visual evidence")
+print("PASS: continuous publication HTML, 20 chapters, 300 designed B5 pages and linked visual evidence")

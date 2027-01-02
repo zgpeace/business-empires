@@ -7,6 +7,7 @@ and source entries. No remotely hosted assets are required to read or print.
 from pathlib import Path
 from html import escape
 import json, re
+import publication_expanded as expanded
 
 ROOT=Path(__file__).resolve().parents[1]
 BOOK=ROOT/"history/civilization/book"
@@ -92,12 +93,13 @@ def build(out):
         return figure(c['sceneImage'],c['sceneKind']+"｜"+c['sceneCaption'],cls,c['short']+"，"+c['sceneKind'])
     def note_link(n): return a("本章证据与图片来源 →",f"#notes-{(n-1)//2+1}")
     cover_c=[bynum[i] for i in (1,3,11,20)]
-    page("cover","出版试读稿",'<div class="kicker">从工业革命到人工智能 · 商业文明史</div><h1>图解商业帝国</h1><div class="subtitle">20个改变现代生活的经典故事</div>'+p('一场关于发明、分工、信任与责任的历史旅行。','tagline')+'<div class="grid cover-grid">'+''.join(f'<img src="{esc(c["sceneImage"])}" alt="{esc(c["short"]+"："+c["sceneKind"])}">' for c in cover_c)+'</div>'+p('封面从左至右、从上至下：瓦特与博尔顿（艺术复原）、尼亚加拉电站（历史档案）、IBM大型计算机房（艺术复原）、并行测序实验室（艺术复原）。图源见正文。','note')+p('V5.0 · 2027年1月2日 · 开源出版试读稿\n63家精选研究对象｜91家研究与排名档案','edition'),"cover")
+    page("cover","出版试读稿",'<div class="kicker">从工业革命到人工智能 · 商业文明史</div><h1>图解商业帝国</h1><div class="subtitle">20个经典故事与63家企业的文明史</div>'+p('一场关于发明、分工、信任与责任的历史旅行。','tagline')+'<div class="grid cover-grid">'+''.join(f'<img src="{esc(c["sceneImage"])}" alt="{esc(c["short"]+"："+c["sceneKind"])}">' for c in cover_c)+'</div>'+p('封面从左至右、从上至下：瓦特与博尔顿（艺术复原）、尼亚加拉电站（历史档案）、IBM大型计算机房（艺术复原）、并行测序实验室（艺术复原）。图源见正文。','note')+p('V6.0 · 2027年1月2日 · 300页扩充版\n63家精选研究对象｜91家研究与排名档案','edition'),"cover")
     page("preface","写在前面",'<h1>商业的价值，在人的生活里</h1>'+p('假如你醒来，电灯不亮，自来水和通信中断，商店不能补货，药物也无法可靠送到患者手中，今天习以为常的生活还剩下多少？这些便利不是一个人发明的，而是不同世代的普通劳动者、研究者、工程师、企业家与制度建设者一起积累的。')+figure('history/civilization/visuals-v39/cooperation.jpg','原创场景图解：一块面包背后的分工与自愿交换。','diagram')+p('我想写这本书，是因为商业可以让每个人发挥所长，并把解决别人的问题变成能够反复发生的事。用真实生产成本换得更有价值的商品，双方可以受益；但欺诈、污染、垄断和伤害也可能使社会净收益变成负数。')+p('我们不以财富多少评价一个人的善良，也不以企业大小证明人类进步。每个故事都追问：谁解决了什么问题，怎样走到规模化，谁受益，谁承担代价，证据是否足够？这些判断比追逐当年的市值更有希望经得起十年时间。')+p('史料、图像许可、历史数据口径及判断限制均在本书末尾和在线档案中说明。出版试读并不代表第三方出版审校或真实读者测试已完成。','note')+p('完整写作初心：','note')+a('PREFACE.html','PREFACE.html'))
     page("toc","阅读目录","TOC")
     page("toc-2","阅读目录 · 续","TOC-2")
     page("origins-money","序章 · 交换与货币",h('陌生人怎样学会合作？')+p('在工业革命以前，人类就必须解决三个难题：怎样记录与履行承诺，怎样跨越距离交换，怎样让许多人共同承担大项目。在美索不达米亚的账簿和商人泥板、古埃及跨地区贸易、宋代纸币中，都可以看到不同制度对这些难题的回答。')+figure('history/civilization/origins-images/money-evolution.jpg','原创历史场景图解。账簿、铸币、交子、银行券、法币与数字支付不是所有文明都依次经历的单一路径。','diagram wide')+p('货币有计价、交换和储藏购买力的功能。钱并不等于财富；信用也不保证贷款会创造价值。真正重要的是，让一些人今天的储蓄可以支持另一些人的生产计划，并使双方的权利义务可被核实。')+p('完整23个历史转折（图像出处及原始文献）：','note')+a('商业文明序章','BUSINESS-CIVILIZATION.html#money-evolution'))
     page("origins-war","序章 · 合作与断裂",'<h1>文明会成长，也会倒退</h1>'+p('盈利的伦理、宗教观念、会计、股市和风险投资不是沿着一条直线产生。欧洲宗教改革前已有发达贸易；1602年荷兰东印度公司及早期股票交易先于富兰克林的《穷理查年鉴》。公司制度扩大融资能力，也可用于殖民、强制劳动和掠夺。')+figure('history/civilization/origins-images/civilization-resilience.jpg','原创场景图解：市场网络可以被暴力与战争破坏，还需要通过制度、交通和信任重建。','diagram wide')+p('青铜时代晚期的贸易网络断裂、罗马之后若干地区的生产组织变化，两次世界大战及其经济后果都提醒我们：专业分工需要安全和可信的合作条件。战争、贸易壁垒和信用破坏可能令已建立的产业倒退；重建也要靠公共制度和企业合作。不能把族群标签当成文明兴衰的原因。')+p('相关资料、具体证据与历史局限见：','note')+a('完整序章','BUSINESS-CIVILIZATION.html'))
+    assert expanded.origin_pages(page)==23
     for partno,part in enumerate(meta['parts'],1):
         title,intro,theme=PARTS[partno-1]; cs=[bynum[c['number']] for c in part['chapters']]
         body=f'<div class="kicker">第{partno}篇 · {esc(part["title"])}</div><h1>{esc(title)}</h1>'+p(intro)+art(cs[0])+f'<div class="theme">{esc(theme)}</div><ul class="part-list">'+''.join(f'<li>{a(str(c["number"]).zfill(2)+"　"+c["short"]+"｜"+c["title"],"#chapter-"+str(c["number"]))}</li>' for c in cs)+'</ul>'
@@ -112,6 +114,7 @@ def build(out):
                 body+=f'<h3>{lablabel}</h3>'+p(lab[key])
             body+='</div><div class="closing"><h3>可迁移的商业规律</h3>'+p(c['principle'],'lead')+'<h3>读者思考</h3>'+p(c['question'])+'<h3>故事的下一站</h3>'+p(c['bridge'])+'</div>'
             page(f"decision-{n}",label+' · 决策与反例',body,"decision")
+            assert expanded.expand_chapter(page,c)==7
             if n==16:
                 spot=next(x for x in data["selection"]["spotlights"] if x["slug"]=="02-google")
                 page("alphafold","第16章 · 科学AI",'<h1>从找到网页，到预测生命的形状</h1>'+figure(spot["sceneImage"],spot["sceneCaption"],"scene extra")+p('让一个程序找到相关网页，和让一个模型预测分子的结构与相互作用，都是降低寻找成本。但后者提出的候选结构需要实验和领域知识验证。AlphaFold 3的新能力不能被直接写成发现药物的成功率。')+p('比较三种成本：寻找候选答案需要多久；确认它正确需要多久；答案错误时的后果有哪些？')+a('场景与研究依据',spot['sceneSource'])+p('相关证据见第16章尾注。','note'))
@@ -139,6 +142,7 @@ def build(out):
            ('让品牌延伸好的体验','迪士尼、苹果','品牌不应成为限制选择或重复收费的理由。'),
            ('让创新跨过验证关口','贝尔、ASML、Illumina、AlphaFold','研发成就、测量、临床和社会福祉是不同问题。')]
     page("conclusion","结语 · 六条长期规律",'<h1>从20个故事带走什么？</h1><ul class="rules">'+''.join(f'<li><strong>{esc(t)}｜{esc(ex)}</strong>{p(limit)}</li>' for t,ex,limit in rules)+'</ul>'+p('回到最初的问题：如果没有这家公司，人们会失去什么？其他创造者能否提供类似能力？谁得到收益、谁承担代价？利润可以是价值创造的回报，也可能来自权力和成本外移。以证据而不是崇拜来判断商业。','lead')+p('继续研究：'+SITE,'note')+a('63家精选档案','README.html')+' · '+a('91家排名','history/civilization/impact-ranking.html')+' · '+a('匿名试读与练习','history/civilization/book/reader-lab.html'))
+    byfamily=expanded.profiles(page,chapters)
     for i in range(1,11):
         lst=[]
         for n in (2*i-1,2*i):
@@ -150,7 +154,22 @@ def build(out):
             refs.append(('本章完整原文与图像许可',SITE+c['path'].replace('.md','.html')))
             lst.append(f'<section class="sourcegroup" id="source-{n}"><h2>第{n:02d}章｜{esc(c["short"])}</h2>'+ref_list(refs)+p('开场图：'+c['sceneKind']+'。'+c['sceneLicense']+'。详细权利声明见本章链接；纸质出版仍须重新核实。','note')+'</section>')
         page(f"notes-{i}","尾注 · 历史资料与图像",'<h1>本书证据与出处</h1>'+''.join(lst)+p('链接可以点击；纸书读者可通过首页的经典20篇，按章节访问完整原文与来源。','note')+p(SITE,'note'))
-    toc='<h1>阅读目录</h1>'+f'<div class="toc-row"><span>序章</span>{a("写作初心、交换与货币、战争与重建","#preface")}<span>{pageidx["preface"]}</span></div>'
+    profile_entries=[(g,slug) for g,slugs in byfamily for slug in slugs]
+    for i,entries in enumerate((profile_entries[:22],profile_entries[22:]),1):
+        body='<h1>其他43家精选企业（'+('上' if i==1 else '下')+'）</h1>'+p('按文明能力分类，阅读独立故事。完整档案仍保留产品、经营、文化、薪酬和证据链接。','lead')+'<div class="profile-directory">'
+        last=None
+        for g,slug in entries:
+            if g['id']!=last:
+                if last is not None:body+='</section>'
+                body+='<section><h2>'+esc(g['title'])+'</h2>'
+                last=g['id']
+            body+='<div class="dir-row">'+a(expanded.R[slug]['name'],'#profile-'+slug)+'<span>'+str(pageidx['profile-'+slug])+'</span></div>'
+        body+='</section></div>'
+        idx=pageidx['profiles-'+str(i)]-1
+        ident,label,_,cls=pages[idx]
+        pages[idx]=(ident,label,body,cls)
+    toc='<h1>阅读目录</h1>' +f'<div class="toc-row"><span>序章</span>{a("写作初心、交换与货币、战争与重建","#preface")}<span>{pageidx["preface"]}</span></div>'
+    toc+=f'<div class="toc-row"><span></span>{a("商业文明23个转折故事","#origins-case-1")}<span>{pageidx["origins-case-1"]}</span></div>'
     toc2='<h1>阅读目录（续）</h1>'
     for partno,part in enumerate(meta['parts'],1):
         section=f'<div class="toc-part">{a("第"+str(partno)+"篇　"+part["title"],"#part-"+str(partno))}</div>'
@@ -158,13 +177,13 @@ def build(out):
             n=c['number'];section+=f'<div class="toc-row"><span>{n:02d}</span>{a(c["short"]+"｜"+c["title"],"#chapter-"+str(n))}<span>{pageidx["chapter-"+str(n)]}</span></div>'
         if partno<=3:toc+=section
         else:toc2+=section
-    toc+=p('目录续见下一页。每章由历史场景、产品机制与影响、决策复盘三页组成；篇末综合图连接不同企业。','lead')
-    for x,label in [("safety-1","反面证据：沙利度胺与泰诺"),("wellbeing","结语：生活与长期商业规律"),("notes-1","尾注：历史资料及图片出处")]:
+    toc+=p('目录续见下一页。经典章含历史场景、产品机制、决策复盘、人物、成长、三项产品、经营和员工。篇末图连接企业。','lead')
+    for x,label in [("safety-1","反面证据：沙利度胺与泰诺"),("wellbeing","结语：生活与长期商业规律"),("profiles-1","43家精选企业图文档案"),("notes-1","尾注：历史资料及图片出处")]:
         toc2+=f'<div class="toc-row"><span></span>{a(label,"#"+x)}<span>{pageidx[x]}</span></div>'
     toc2+=h('读书的方法')+p('先看图与历史难题，再提出自己的解法，最后读企业真实选择与反例。读完一章，试着向朋友解释哪项成本降低、何种能力扩大、哪些证据仍然缺失。')
     pages[2]=("toc","阅读目录",toc,"toc")
     pages[3]=("toc-2","阅读目录 · 续",toc2,"toc")
-    html='<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>图解商业帝国 · 出版试读版</title><style>'+CSS+'</style></head><body><header class="toolbar"><a href="index.html">← 项目首页</a><a href="BOOK.html">经典图文目录</a><a href="#toc">目录</a><button onclick="window.print()">打印 / 另存 PDF</button><a href="business-empires-print.pdf" download>下载排版 PDF</a></header><main class="book">'
+    html='<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>图解商业帝国 · 300页扩充版</title><style>'+CSS+expanded.EXTRA_CSS+'</style></head><body><header class="toolbar"><a href="index.html">← 项目首页</a><a href="BOOK.html">经典图文目录</a><a href="#toc">目录</a><button onclick="window.print()">打印 / 另存 PDF</button><a href="business-empires-print.pdf" download>下载排版 PDF</a></header><main class="book">'
     for i,(id,label,body,cls) in enumerate(pages,1):
         html+=f'<section class="sheet {esc(cls)}" id="{esc(id)}"><div class="sheet-content"><div class="running"><span>图解商业帝国</span><span>{esc(label)}</span></div>{body}</div><div class="footer"><span>{esc(label)} · 出版试读</span><span>{i:02d} / {len(pages)}</span></div></section>'
     html+='</main></body></html>'

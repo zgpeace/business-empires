@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 680" width="1440" height="680" role="img" font-family="Noto Sans CJK SC, PingFang SC, sans-serif" data-visual-system="apple-editorial-v47">
+<title>盖板玻璃：化学强化形成表面压应力</title><desc>从薄玻璃到化学强化，显示较大离子取代较小离子引入表面压应力的简化概念，产品仍可能破碎。</desc>
+<rect width="1440" height="680" rx="28" fill="#fff"/>
+<text x="56" y="70" font-size="42" font-weight="700" fill="#1d1d1f">把硬而脆的玻璃做成更耐损伤的盖板</text>
+<text x="56" y="117" font-size="25" fill="#6e6e73">化学强化示意 · Gorilla Glass 于 2007 年进入数字终端时代</text>
+<rect x="56" y="162" width="530" height="395" rx="20" fill="#f5f5f7"/>
+<rect x="102" y="279" width="438" height="146" rx="7" fill="#dce8f7" stroke="#1264b1" stroke-width="3"/>
+<g fill="#fff" stroke="#1264b1" stroke-width="3">
+<circle cx="145" cy="310" r="13"/><circle cx="198" cy="310" r="13"/><circle cx="251" cy="310" r="13"/><circle cx="304" cy="310" r="13"/><circle cx="357" cy="310" r="13"/><circle cx="410" cy="310" r="13"/><circle cx="463" cy="310" r="13"/><circle cx="516" cy="310" r="13"/>
+<circle cx="170" cy="382" r="13"/><circle cx="223" cy="382" r="13"/><circle cx="276" cy="382" r="13"/><circle cx="329" cy="382" r="13"/><circle cx="382" cy="382" r="13"/><circle cx="435" cy="382" r="13"/><circle cx="488" cy="382" r="13"/>
+</g>
+<text x="103" y="230" font-size="28" font-weight="700" fill="#323b48">薄玻璃：原有离子</text><text x="103" y="493" font-size="24" fill="#6e6e73">玻璃内部结构简化表示</text>
+<path d="M608 353 L793 353" stroke="#1264b1" stroke-width="7" stroke-linecap="round"/><path d="M768 326 L802 353 L768 379" stroke="#1264b1" stroke-width="7" fill="none"/>
+<text x="615" y="313" font-size="24" fill="#1264b1">离子交换</text>
+<rect x="836" y="162" width="548" height="395" rx="20" fill="#eef4fa"/>
+<rect x="880" y="279" width="460" height="146" rx="7" fill="#dce8f7" stroke="#1264b1" stroke-width="3"/><rect x="880" y="279" width="460" height="43" fill="#b9d9b5"/>
+<g fill="#eaf5ef" stroke="#43824e" stroke-width="3">
+<circle cx="918" cy="299" r="22"/><circle cx="976" cy="299" r="22"/><circle cx="1034" cy="299" r="22"/><circle cx="1092" cy="299" r="22"/><circle cx="1150" cy="299" r="22"/><circle cx="1208" cy="299" r="22"/><circle cx="1266" cy="299" r="22"/><circle cx="1324" cy="299" r="18"/>
+</g><text x="880" y="230" font-size="28" font-weight="700" fill="#323b48">较大离子进入表面</text>
+<path d="M888 353 L938 353 M1328 353 L1278 353" stroke="#43824e" stroke-width="6"/><path d="M921 338 L938 353 L921 368 M1295 338 L1278 353 L1295 368" stroke="#43824e" stroke-width="5" fill="none"/>
+<text x="880" y="492" font-size="24" fill="#43824e">表面压应力有助于抵抗损伤</text>
+<text x="56" y="641" font-size="22" fill="#6e6e73">原创概念图。未按实际离子尺寸、深度或比例绘制；强化玻璃仍可能破裂。来源：Corning Gorilla Glass FAQ。</text>
+</svg>

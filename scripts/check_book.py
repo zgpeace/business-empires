@@ -716,3 +716,10 @@ for c in core_chapters:
     assert "从今天的生活想起" in article and "## 故事的下一站" in article
 assert len([line for line in (root/"history/civilization/book/narrative-threads.txt").read_text().splitlines() if line and not line.startswith("#")])==20
 print("PASS: twenty narrative threads, chapter transitions and publication manifest")
+
+# V6: exactly 20 chapters * 3 products, without changing the canonical selection.
+from publication_expanded import ED, CUSTOM
+assert set(ED)=={c["slug"] for c in core_chapters}
+assert all(len(v["products"])==len(set(v["products"]))==3 for v in ED.values())
+assert (root/"history/civilization/book/expanded-edition.md").is_file()
+print("PASS: 20 × 3 expanded product stories selected; 63/91 canonical scope retained")
