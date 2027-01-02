@@ -102,6 +102,14 @@ def origin_pages(page):
         assert story and choice and value and risk and source,(i,d.keys())
         meta=m[2].split('：',1)[0]
         place=norm(get_field(d,'地点'))
+        if i==6:
+            story='罗马帝国的道路、港口、税收和市场支持远距离贸易，普通家户也能买到外地工匠批量生产的陶器。五世纪西部政权瓦解，部分地区远途贸易和专业制造萎缩。学者Bryan Ward-Perkins通过陶器等考古材料说明日用品供应变差。476年是政治标志，不是经济变化的单一时点。'
+        if i==19:
+            story='战后工厂即使修好机器，也需要电力、铁路、港口、原料、劳动力和消费者。1944年44国代表在布雷顿森林商议国际货币合作。1947年世界银行向法国提供首笔2.5亿美元重建贷款；23个缔约方参与首轮GATT安排，1948年生效；同年美国启动马歇尔计划。'
+        if i==21:
+            story='金属兑换曾使银行券与黄金联系。英国1931年退出金本位。1944年布雷顿森林体系设计固定但可调整的汇率关系，美元对外国官方持有者按每盎司35美元兑换黄金。1971年美国暂停兑换，固定汇率体系逐步瓦解。现代法定货币并不承诺固定比例兑金，但仍用于支付、缴税和偿债。'
+        if i==22:
+            risk='电子化不保证人人可用，有网络故障、账户冻结、诈骗和隐私成本。加密资产波动、稳定币储备与脱锚也带来风险。BIS 2024年调查中，93家受访央行有85家探索零售或批发CBDC，占91%；探索不等于发行或普及。'
         body=f'<div class="kicker">商业文明史 · {i:02d}/23</div><h1>{esc(titles[i-1])}</h1><div class="meta">{esc(meta)}｜{esc(place)}</div>'+fig(first[2],abridge(first[1],110),'origin-photo')+p(story)+block('问题与选择',choice)+block('为什么改变商业',value)+block('反例与不确定性',risk)+evidence(source,'完整历史、图源与全部证据','BUSINESS-CIVILIZATION.md',1)
         page('origins-case-'+str(i),'序章 · '+titles[i-1],body,'exp-origin')
     return len(entries)
@@ -110,7 +118,7 @@ def origin_pages(page):
 # documentary sources, selected and paraphrased for this edition.
 NEW_PEOPLE={
 '67-toyota':dict(english='Toyota Motor Corporation',origin='1937年，日本；早期汽车事业源于丰田自动织机',founders='丰田喜一郎 Kiichiro Toyoda；丰田佐吉 Sakichi Toyoda（前身织机事业）；大野耐一 Taiichi Ohno（后续生产系统）',bio='丰田喜一郎在父亲创办的织机制造事业基础上开展本土汽车研发。1933年建立汽车部门，1937年汽车公司独立成立，1941年出任总裁。',source='https://global.toyota/en/newsroom/corporate/23493360.html',source2='https://global.toyota/pages/global_toyota/ir/library/annual/2021_001_integrated_en.pdf#page=6'),
-'32-walmart':dict(english='Walmart Inc.',origin='1962年首家折扣店，美国阿肯色州罗杰斯；1969年公司注册',founders='山姆·沃尔顿 Sam M. Walton；詹姆斯·沃尔顿 James L. Walton 等经营团队',bio='沃尔顿1945年在阿肯色州纽波特经营Ben Franklin加盟杂货店，随后发展小镇零售事业，1962年44岁时开设首家沃尔玛。1970年上市融资支持扩张。',source='https://corporate.walmart.com/about/sam-walton',source2='https://corporate.walmart.com/content/dam/corporate/documents/press-center/walmart-releases-2019-annual-report-and-proxy-statement/walmart-2019-ar.pdf#page=13'),
+'32-walmart':dict(english='Walmart Inc.',origin='1962年首家折扣店，美国阿肯色州罗杰斯；1969年公司注册',founders='山姆·沃尔顿 Sam M. Walton（创办者）；早期零售及门店运营团队',bio='沃尔顿1945年在阿肯色州纽波特经营Ben Franklin加盟杂货店，随后发展小镇零售事业，1962年44岁时开设首家沃尔玛。1970年上市融资支持扩张。',source='https://corporate.walmart.com/about/sam-walton',source2='https://corporate.walmart.com/content/dam/corporate/documents/press-center/walmart-releases-2019-annual-report-and-proxy-statement/walmart-2019-ar.pdf#page=13'),
 '16-disney':dict(english='The Walt Disney Company',origin='1923年10月16日；美国洛杉矶',founders='沃尔特·迪士尼 Walt Disney；罗伊·迪士尼 Roy O. Disney',bio='1923年沃尔特签订早期动画发行合同，与罗伊建立合作经营的工作室，制作Alice Comedies等默片动画。创作与经营分工使创意能形成可持续的制作事业。',source='https://thewaltdisneycompany.com/news/disney100-anniversary-disney-contract/')
 }
 def people(s):return F.get(s,{}).get('people') or NEW_PEOPLE.get(s,{})
@@ -135,7 +143,7 @@ CUSTOM={
 ('corning','fiber'):dict(title='低损耗光纤｜玻璃成为远程通信通道',image='history/civilization/corning.svg',background='20世纪60年代，光通信仍受玻璃吸收与散射限制。玻璃中的信号损耗过大，长距离后接收端难以解读。',growth='高锟等提出低损耗通信光纤的可行方向。1970年康宁团队通过材料与制造控制达到当时关键损耗目标；后来光源、放大、连接、运营商建设与协议共同推动光纤网络普及。',data='1970年样本约16—17 dB/km，低于当时约20 dB/km目标；为实验历史口径，不是现代光网指标。',competition='比较同距离、速率、可靠性和安装维护总成本；其他光纤与线缆制造商、铜缆和无线均解决部分传输场景。形成网络需许多企业与标准。',refs=[('康宁低损耗光纤历史','https://www.corning.com/optical-communications/worldwide/en/home/products/fiber/optical-fiber-innovation.html')],path='history/civilization/corning.md'),
 ('corning','display'):dict(title='融合拉制显示玻璃｜把薄片做平',image='history/civilization/book/figures/corning-display-glass.svg',background='显示电路需要平整、热稳定且高质量的基板。玻璃过厚或表面瑕疵会损害显示器制造与良率。早期平板显示产业需要不同于普通玻璃的材料。',growth='1964年康宁开发融合溢流工艺，让两股熔融玻璃从槽的两侧流下并接合成薄片。起初用于其他平板用途；1980年代为LCD研发团队提供特种玻璃基板，逐步形成大规模制造平台。',data='1964年工艺研发、1980年代LCD应用为公司历史记录；不将显示事业总销售额算作某一玻璃产品收入。',competition='其他玻璃生产路线（包括浮法等）及替代基板的适用性各异。按尺寸、厚度偏差、热稳定、光学瑕疵、良率与客户工艺共同核验。',refs=[('康宁LCD玻璃历史','https://www.corning.com/worldwide/en/innovation/the-glass-age/science-of-glass/enabling-the-lcd-industry.html'),('融合拉制工艺历史','https://www.corning.com/au/en/products/display-glass/our-legacy--archive/formed-in-air.html')],path='history/civilization/corning.md'),
 ('corning','cover'):dict(title='Gorilla Glass｜玻璃盖板怎样更耐损伤',image='history/civilization/book/figures/corning-cover-glass.svg',background='手持设备需要轻薄、透明、能承受日常接触的盖板。普通玻璃易受缺陷和冲击影响。',growth='康宁早在1961年研究Chemcor强化玻璃，后来重新调整配方与成形兼容性。2007年Gorilla Glass进入手机等电子设备应用；离子交换产生表面压应力，工艺、尺寸、成本与结构设计共同决定耐损伤能力。',data='1961年Chemcor、2007年商品化节点见官方历史。没有可比独立测试时不使用宣传中的性能倍数；强化不代表不会碎。',competition='与其他强化玻璃、盖板材料或保护方案比较同厚度、跌落条件、耐磨、透明度、整机设计、成品率与维修成本，而不是只看一种实验。',refs=[('康宁强化玻璃FAQ','https://www.corning.com/gorillaglass/worldwide/en/faqs.html'),('强化玻璃历史','https://www.corning.com/worldwide/en/innovation/materials-science/glass/history-strengthening-glass.html')],path='history/civilization/corning.md'),
-('02-google','alphafold'):dict(title='AlphaFold 3｜不只预测蛋白质',image='history/civilization/ai-frontier/google-alphafold3.jpg',background='实验结构生物学是可靠证据的关键，但逐个目标进行实验需要时间、设备与专业技能。预测结构可以帮助科研团队形成需要验证的假设。',growth='2018年AlphaFold在CASP13中领先，2020年AlphaFold 2在CASP14展现突破。2024年5月Google DeepMind与Isomorphic Labs共同发布AlphaFold 3，并在Nature发表研究；模型扩展到蛋白质与DNA、RNA、小分子等的联合结构预测。',data='2024年论文和同年诺贝尔化学奖（Hassabis、Jumper与David Baker分享相关成就）；诺奖不是单独授予AlphaFold 3，更不是药物获批或营收数据。',competition='实验测定、Rosetta等计算方法和其他研究团队各有用途。用独立结构、适用域、误差和实验确认评价模型，不把预测等同临床疗效。',refs=[('Nature 原论文','https://doi.org/10.1038/s41586-024-07487-w'),('2024年官方发布','https://blog.google/innovation-and-ai/products/google-deepmind-isomorphic-alphafold-3-ai-model/'),('诺贝尔奖公告','https://www.nobelprize.org/prizes/chemistry/2024/press-release/')],path='history/civilization/ai-frontier.md#google-deepmind')
+('02-google','alphafold'):dict(title='AlphaFold 3｜不只预测蛋白质',image='history/civilization/book/figures/google-alphafold-mechanism.svg',background='实验结构生物学是可靠证据的关键，但逐个目标进行实验需要时间、设备与专业技能。预测结构可以帮助科研团队形成需要验证的假设。',growth='2018年AlphaFold在CASP13中领先，2020年AlphaFold 2在CASP14展现突破。2024年5月Google DeepMind与Isomorphic Labs共同发布AlphaFold 3，并在Nature发表研究；模型扩展到蛋白质与DNA、RNA、小分子等的联合结构预测。',data='2024年论文和同年诺贝尔化学奖（Hassabis、Jumper与David Baker分享相关成就）；诺奖不是单独授予AlphaFold 3，更不是药物获批或营收数据。',competition='实验测定、Rosetta等计算方法和其他研究团队各有用途。用独立结构、适用域、误差和实验确认评价模型，不把预测等同临床疗效。',refs=[('Nature 原论文','https://doi.org/10.1038/s41586-024-07487-w'),('2024年官方发布','https://blog.google/innovation-and-ai/products/google-deepmind-isomorphic-alphafold-3-ai-model/'),('诺贝尔奖公告','https://www.nobelprize.org/prizes/chemistry/2024/press-release/')],path='history/civilization/ai-frontier.md#google-deepmind')
 }
 def product_path(slug):
     v=company(slug)
@@ -175,6 +183,14 @@ def product(page,c,num,order):
         sources=refs(get_field(d,'参阅资料') or t)
         full=path+'#p'+str(int(num)).zfill(2)
         assert background and growth and data and competition,(slug,num,list(d))
+    if slug=='01-amazon':
+        if num=='5':
+            growth='2006年3月14日首发，HTTP/API按容量和流量计费。此后增加版本、生命周期、加密与复制；2012年Glacier用于归档，2018年Intelligent-Tiering按访问分层，2020年强一致读取，2023年Express One Zone降低延迟。2026年元数据等工具支持数据湖及AI管道。统一接口降低开发成本，但迁出与权限误配仍有风险。'
+            competition='早期替代是自购NAS、SAN、FTP；现在有Azure Blob、Google Cloud Storage、Cloudflare R2、MinIO。对象存储不等于块盘或POSIX。按相同耐久目标比较90天存储、读取、迁出总成本、权限和P95延迟。'
+        if num=='6':
+            growth='2006年8月25日首发，Linux小实例beta按小时租。2008年EBS补足持久存储，2009年自动伸缩、负载均衡及VPC补齐生产系统。Spot、预留和Savings Plans改变支付；2017年Nitro卸载部分虚拟化功能，2018年Graviton后自研芯片覆盖工作负载。2026年扩展至训练、推理、裸金属及Outposts。'
+        if num=='8':
+            growth='2014年11月re:Invent预览，2015年正式可用；增加语言、API Gateway、队列。2018年常规最大运行时长升至15分钟，随后Provisioned Concurrency缓解部分冷启动，2020年支持容器镜像，2022年SnapStart改善启动，2025年Durable Functions探索长流程。持续高负荷或长任务可能更适合容器/实例。'
     # Preserve the product's date and scope; long details are linked, not silently
     # turned into claim fragments without qualification.
     body=f'<div class="kicker">核心产品 · {order}/3</div><h1>{esc(title)}</h1>'+fig(image,abridge(caption,110),'product-figure')
@@ -345,8 +361,9 @@ EXTRA_CSS="""
 .exp-origin .kicker,.exp-profile .kicker,.exp-product .kicker,.exp-people .kicker,.exp-growth .kicker,.exp-market .kicker,.exp-employee .kicker{font-size:10pt;margin-bottom:2mm}
 .exp-origin figure,.exp-profile figure,.exp-product figure{margin:2mm 0}
 .origin-photo img,.profile-photo img,.product-figure img{display:block;width:100%;object-fit:contain;background:#f5f5f7;border-radius:2mm}
-.origin-photo img{height:55mm}.profile-photo img{height:60mm}.product-figure img{height:auto;max-height:61mm;object-fit:contain;border:.2mm solid #d8dce1;background:#fff}
+.origin-photo img{height:55mm}#origins-case-6 .origin-photo img,#origins-case-19 .origin-photo img,#origins-case-21 .origin-photo img,#origins-case-22 .origin-photo img{height:52mm}.profile-photo img{height:60mm}.product-figure img{height:auto;max-height:61mm;object-fit:contain;border:.2mm solid #d8dce1;background:#fff}
 .origin-photo figcaption,.profile-photo figcaption,.product-figure figcaption{font-size:7.8pt;line-height:1.4}
+#product-15-1 .product-figure img,#product-15-2 .product-figure img,#product-15-3 .product-figure img{max-height:56mm}
 .source-strip,.exp-origin p.source-strip,.exp-product p.source-strip,.exp-profile p.source-strip,.exp-market p.source-strip,.exp-employee p.source-strip{font-family:"Noto Sans CJK SC","PingFang SC",sans-serif;font-size:8.3pt;line-height:1.45;padding-top:1.5mm;margin-top:2mm;border-top:.25mm solid #d8dce1;color:#5c6268}
 .timeline-book{list-style:none;padding:0 0 0 5mm;margin:2mm 0 4mm;border-left:.65mm solid #c6d9ec}
 .timeline-book li{position:relative;padding:1.6mm 0 1.6mm 2mm;font-size:10.6pt;line-height:1.55}
@@ -358,5 +375,5 @@ EXTRA_CSS="""
 .exp-profiles-toc .profile-directory h2{font-size:11pt;border-bottom:1px solid #dde0e3;padding-bottom:1mm;color:#1264b1}
 .exp-profiles-toc .dir-row{font-size:10pt;line-height:1.5;padding:1mm 0;border-bottom:1px solid #edf0f1;display:flex;gap:2mm;justify-content:space-between}
 .exp-profiles-toc .dir-row span{color:#666;flex-shrink:0}
-@media screen and (max-width:730px){.origin-photo img,.profile-photo img,.product-figure img{height:auto;max-height:none}.exp-profiles-toc .profile-directory{grid-template-columns:1fr}}
+@media screen and (max-width:730px){.sheet[id^="origins-case-"] .origin-photo img{height:auto}#product-15-1 .product-figure img,#product-15-2 .product-figure img,#product-15-3 .product-figure img{max-height:none}.origin-photo img,.profile-photo img,.product-figure img{height:auto;max-height:none}.exp-profiles-toc .profile-directory{grid-template-columns:1fr}}
 """
