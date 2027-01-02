@@ -245,6 +245,12 @@ for block in (DIR/'decision-labs.txt').read_text().strip().split('\n@@\n'):
  LABS[int(n)]=dict(question=q,optionA=parts[1],actual=parts[2],conditions=parts[3],evidence=parts[4],counterfactual=parts[5],
   sources=[dict(label=x.split('|',1)[0],url=x.split('|',1)[1]) for x in parts[6:]])
 assert set(LABS)==set(range(1,21))
+THREADS={}
+for thread_line in (DIR/'narrative-threads.txt').read_text().splitlines():
+ if not thread_line or thread_line.startswith('#'): continue
+ num,lens,bridge=thread_line.split('|',2)
+ THREADS[int(num)]=dict(lens=lens,bridge=bridge)
+assert sorted(THREADS)==list(range(1,21))
 SCENE_OVERRIDES={
  11:dict(sceneImage=REL+'scenes/11-ibm-system360.jpg',sceneKind='原创历史场景复原',sceneCaption='1964年System/360时期的企业计算机房与工程团队：不同规模的大型机柜、磁带、穿孔卡和兼容设计草图。艺术复原设想，非真实会议、人物肖像或产品档案照片，机柜为时代风格示意。',sceneSource='https://www.ibm.com/history/system-360',sceneLicense='本项目新增AI辅助原创插画，非历史照片'),
  20:dict(sceneImage=REL+'scenes/20-illumina-solexa.jpg',sceneKind='原创历史场景复原',sceneCaption='2007年Illumina与Solexa技术结合的实验室情景，圣迭戈与英国剑桥为合成背景。仪器、科研人员和并行荧光读数为原创科学插画，非同一地点、特定机型或真实实验数据。',sceneSource='https://investor.illumina.com/static-files/b4d6ea1d-2e57-4edf-a506-0d6ec28a74a1',sceneLicense='本项目新增AI辅助原创插画，非历史照片')
@@ -265,14 +271,14 @@ for block in raw.strip().split('\n@@\n'):
  c['archive']=rank['currentPath'];c['products']=F.get(slug,{}).get('products','');c['culture']=F.get(slug,{}).get('culture','');c['pay']=F.get(slug,{}).get('pay',''); c['rankDetail']=rank['detailPath']
  if not c['products']:
   ext=next((q for q in D['portfolio']['extensions'] if q['slug']==slug),{});c['products']=ext.get('productPath',''); c['culture']=ext.get('culture','');c['pay']=ext.get('pay','')
- c.update(SCENE_OVERRIDES.get(n,{})); c['lab']=LABS[n]
+ c.update(SCENE_OVERRIDES.get(n,{})); c['lab']=LABS[n]; c.update(THREADS[n])
  chapters.append(c)
 assert len(chapters)==20
 assert len({c['family'] for c in chapters})==10
 for i,c in enumerate(chapters):
  p=ROOT/c['path']; n=c['number']; s=f"# {n:02d}｜{c['title']}\n\n**{c['company']} · {c['year']}**\n\n[返回全书阅读版](../../../BOOK.md) · "+mdlink(p,'完整企业档案',c['profile'])+"\n\n"
  s+=f"![{c['sceneKind']}：{c['short']}]({link(p,c['sceneImage'])})\n\n> {c['sceneKind']}：{c['sceneCaption']} [场景依据]({c['sceneSource']}) · {c['sceneLicense']} · [全书图片许可](../../../credits.md)。\n\n"
- s+=c['opening']+'\n\n## 当时有什么难题？\n\n'+c['constraint']+'\n\n## 为什么选择这条路？怎样一步一步做成产品？\n\n'+c['choice']+'\n\n'
+ s+='**从今天的生活想起：** '+c['lens']+'\n\n'+c['opening']+'\n\n## 当时有什么难题？\n\n'+c['constraint']+'\n\n## 为什么选择这条路？怎样一步一步做成产品？\n\n'+c['choice']+'\n\n'
  s+=f"![{c['short']}商业机制：{'；'.join(c['nodes'])}]({link(p,c['diagram'])})\n\n**读图：** "+' → '.join(c['nodes'])+'。\n\n**可核验证据：** '+c['evidence']+'\n\n'
  if n==16:
   spot=next(q for q in D['selection']['spotlights'] if q['slug']=='02-google')
@@ -290,13 +296,14 @@ for i,c in enumerate(chapters):
  if n in {3,8,13,17,20}:
   spread=next(x for x in spreads if n==x['chapterNumbers'][-1])
   s+='**读完本篇：** '+mdlink(p,spread['title'],spread['path'])+' · '+mdlink(p,'匿名自测',REL+'reader-lab.md')+'。\n\n'
+ s+='## 故事的下一站\n\n'+c['bridge']+'\n\n'
  s+=' | '.join(([mdlink(p,'← 上一章',chapters[i-1]['path'])] if i else ['[← 全书目录](../../../BOOK.md)'])+([mdlink(p,'下一章 →',chapters[i+1]['path'])] if i<19 else ['[→ 全书规律与结语](../../../BOOK.md#conclusion)']))+'\n'
  p.write_text(s)
  fig=ROOT/c['diagram'];fig.parent.mkdir(exist_ok=True,parents=True);fig.write_text(mechanism(c))
 (DIR/'figures/overview.svg').write_text(overview())
-edition={'title':'经典阅读版｜20个改变生活的故事','path':'BOOK.md','diagram':REL+'figures/overview.svg','parts':[], 'count':20,'featuredCount':63,'decisionLabCount':20,'spreads':spreads,'readerLab':REL+'reader-lab.md','glossary':REL+'glossary.md'}
+edition={'title':'经典阅读版｜20个改变生活的故事','path':'BOOK.md','diagram':REL+'figures/overview.svg','parts':[], 'count':20,'featuredCount':63,'decisionLabCount':20,'spreads':spreads,'readerLab':REL+'reader-lab.md','glossary':REL+'glossary.md','publication':'PRINT.html','publicationPdf':'business-empires-print.pdf','narrativeThreadCount':20}
 for j,(title,sub,description,start,end,color) in enumerate(P):
- edition['parts'].append({'title':title,'theme':sub,'description':description,'spread':spreads[j],'chapters':[{k:c[k] for k in ('number','slug','short','title','year','principle','sceneImage','sceneKind','sceneCaption','path','diagram','family')} for c in chapters[start-1:end]]})
+ edition['parts'].append({'title':title,'theme':sub,'description':description,'spread':spreads[j],'chapters':[{k:c[k] for k in ('number','slug','short','title','year','principle','sceneImage','sceneKind','sceneCaption','sceneSource','sceneLicense','path','diagram','family')} for c in chapters[start-1:end]]})
 (DIR/'book.json').write_text(json.dumps(edition,ensure_ascii=False,indent=2)+'\n')
 book=ROOT/'BOOK.md'
 s="""# 图解商业帝国｜现代商业文明的20个经典故事
@@ -305,7 +312,7 @@ s="""# 图解商业帝国｜现代商业文明的20个经典故事
 
 商业有潜力把分散的优势组织成共同价值，却不是天然的善良。发明、资本、劳动、规则、竞争与公共研究共同推动进步；谁获益、谁承担代价，也是真实商业故事的一部分。
 
-[在线阅读](https://zgpeace.github.io/business-empires/#book-edition) · [全部63家精选](README.md) · [91家排序及理由](history/civilization/impact-ranking.md) · [编写与验收标准](history/civilization/book/editorial-standard.md) · [读者试读与练习](history/civilization/book/reader-lab.md) · [术语手册](history/civilization/book/glossary.md)
+[出版试读版（连续阅读与打印）](https://zgpeace.github.io/business-empires/PRINT.html) · [在线阅读](https://zgpeace.github.io/business-empires/#book-edition) · [全部63家精选](README.md) · [91家排序及理由](history/civilization/impact-ranking.md) · [编写与验收标准](history/civilization/book/editorial-standard.md) · [读者试读与练习](history/civilization/book/reader-lab.md) · [术语手册](history/civilization/book/glossary.md)
 
 ## 序章｜陌生人怎样学会合作
 
@@ -314,6 +321,8 @@ s="""# 图解商业帝国｜现代商业文明的20个经典故事
 货币使交换不必恰好找到互有所需的两个人，金融使大项目能够集资；战争与制度破坏又会让已经建立的网络失效。现代企业不是凭空诞生的，先有可积累的知识、规则、信任、道路、劳动分工与资本。
 
 ![商业文明的五条能力演进路线](history/civilization/book/figures/overview.svg)
+
+**贯穿全书的一日生活线索：** 清晨的早餐与电灯、出门坐车和支付、用手机学习和工作、生病时获得可靠的医疗。每章从一种熟悉的体验切入，结尾接到下一个历史难题。跨章接力是理解机制的线索，不是声称所有企业之间存在供应合同。
 
 **如何读这本书：** 只读20个故事，就能了解工业化、消费与支付、计算通信、AI以及生命科学的关键机制。若想继续研究，则从每章进入原有企业、创始人、产品、文化、薪酬和财务资料。20篇是编辑选择，不是新排名；覆盖十个入选类别、时间和问题的多样性，其余43家精选与28家推荐不删。医学路线与数字技术并行，篇章顺序不代表严格年表或单一因果。
 

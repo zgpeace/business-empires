@@ -10,6 +10,7 @@ import argparse, csv, hashlib, html, json, os, re, shutil, subprocess
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from urllib.parse import urlsplit, unquote
+from generate_publication import build as build_publication
 from apple_diagrams import eligible as styled_diagram, normalize_svg, VERSION as VISUAL_SYSTEM
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -323,6 +324,7 @@ def main():
         else:shutil.copyfile(p,dest)
     print(f"{VISUAL_SYSTEM}: {styled} vector diagrams; photo and logo files copied unchanged")
     with ThreadPoolExecutor(max_workers=4) as pool: list(pool.map(lambda p:article(p,out,mdset,assetset),files))
+    print(f"Publication proof: {build_publication(out)} designed pages")
     if not args.partial:
         assert len(data["companies"])>=55 and len(data["products"])>=335
         for c in data["companies"]:

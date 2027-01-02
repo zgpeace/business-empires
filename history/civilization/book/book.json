@@ -30,6 +30,8 @@
           "sceneImage": "history/civilization/deep/scene-images/60-boulton-watt-scene.jpg",
           "sceneKind": "原创历史场景复原",
           "sceneCaption": "1770年代，英国伯明翰Soho House：瓦特与博尔顿等月光社成员，在满月附近的聚会中讨论改良蒸汽机；桌面模型与工艺器物象征科学与制造的结合。无会议纪要，画面为合成艺术想象。",
+          "sceneSource": "https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article-abstract/579331392",
+          "sceneLicense": "非史料；参见图片来源与许可",
           "path": "history/civilization/book/01-60-boulton-watt.md",
           "diagram": "history/civilization/book/figures/01-60-boulton-watt.svg",
           "family": "能源与动力"
@@ -44,6 +46,8 @@
           "sceneImage": "history/civilization/deep/scene-images/56-standard-oil-archive.jpg",
           "sceneKind": "历史档案",
           "sceneCaption": "1904年9月7日乌多·凯普勒发表于《Puck》的历史讽刺画《Next!》，以章鱼象征标准石油市场力量；是当时观点而非客观现场，早于1911年判决。",
+          "sceneSource": "https://commons.wikimedia.org/wiki/File:Standard_oil_octopus_loc_color.jpg",
+          "sceneLicense": "Public domain",
           "path": "history/civilization/book/02-56-standard-oil.md",
           "diagram": "history/civilization/book/figures/02-56-standard-oil.svg",
           "family": "能源与动力"
@@ -58,6 +62,8 @@
           "sceneImage": "history/civilization/deep/scene-images/69-westinghouse-archive.jpg",
           "sceneKind": "历史档案",
           "sceneCaption": "1904年尼亚加拉爱德华·迪恩·亚当斯电厂的西屋交流发电机档案照片，电厂始建于1895年；非1895年首台投运瞬间。",
+          "sceneSource": "https://commons.wikimedia.org/wiki/File:Westinghouse_Generators_at_Niagara_Falls.jpg",
+          "sceneLicense": "Public domain",
           "path": "history/civilization/book/03-69-westinghouse.md",
           "diagram": "history/civilization/book/figures/03-69-westinghouse.svg",
           "family": "能源与动力"
@@ -93,6 +99,8 @@
           "sceneImage": "history/civilization/deep/scene-images/59-ford-scene.jpg",
           "sceneKind": "原创历史场景复原",
           "sceneCaption": "1914年，美国密歇根州高地公园：工人到福特工厂寻求工作，工厂与早期汽车表现五美元日薪背后的留工与生产问题。",
+          "sceneSource": "https://www.thehenryford.org/collections/explore/sets/detail/henry-ford-sociological-department",
+          "sceneLicense": "非史料；参见图片来源与许可",
           "path": "history/civilization/book/04-59-ford.md",
           "diagram": "history/civilization/book/figures/04-59-ford.svg",
           "family": "材料、工程与制造"
@@ -107,6 +115,8 @@
           "sceneImage": "history/civilization/selection-scenes/67-toyota.jpg",
           "sceneKind": "原创历史场景复原",
           "sceneCaption": "1950年代｜日本爱知县，丰田工厂｜大野耐一、丰田喜一郎及生产团队。按史料事件绘制的艺术示意，人物细节及具体构图非实拍。",
+          "sceneSource": "https://global.toyota/pages/global_toyota/ir/library/sec/20-F_202103_final.pdf#page=36",
+          "sceneLicense": "非历史照片",
           "path": "history/civilization/book/05-67-toyota.md",
           "diagram": "history/civilization/book/figures/05-67-toyota.svg",
           "family": "材料、工程与制造"
@@ -121,6 +131,8 @@
           "sceneImage": "history/civilization/selection-scenes/32-walmart.jpg",
           "sceneKind": "原创历史场景复原",
           "sceneCaption": "1962—1972｜美国阿肯色州罗杰斯／本顿维尔｜山姆·沃尔顿 Sam Walton。按史料事件绘制的艺术示意，人物细节及具体构图非实拍。",
+          "sceneSource": "https://corporate.walmart.com/about/history",
+          "sceneLicense": "非历史照片",
           "path": "history/civilization/book/06-32-walmart.md",
           "diagram": "history/civilization/book/figures/06-32-walmart.svg",
           "family": "消费与流通"
@@ -135,6 +147,8 @@
           "sceneImage": "history/civilization/deep/scene-images/137-visa-scene.jpg",
           "sceneKind": "原创历史场景复原",
           "sceneCaption": "1970年代，美国零售店：顾客、商户、早期银行卡与纸质签购单，表现同一张卡在不同商户使用的支付网络。",
+          "sceneSource": "https://www.federalreservehistory.org/essays/electronic-point-of-sale-payments",
+          "sceneLicense": "非史料；参见图片来源与许可",
           "path": "history/civilization/book/07-137-visa.md",
           "diagram": "history/civilization/book/figures/07-137-visa.svg",
           "family": "金融、风险与资本"
@@ -149,6 +163,8 @@
           "sceneImage": "history/civilization/selection-scenes/16-disney.jpg",
           "sceneKind": "原创历史场景复原",
           "sceneCaption": "1937｜美国好莱坞，Carthay Circle Theatre｜沃尔特·迪士尼 Walt Disney、Roy Disney及动画制作团队。按史料事件绘制的艺术示意，人物细节及具体构图非实拍。",
+          "sceneSource": "https://d23.com/a-to-z/snow-white-and-the-seven-dwarfs-film/",
+          "sceneLicense": "非历史照片",
           "path": "history/civilization/book/08-16-disney.md",
           "diagram": "history/civilization/book/figures/08-16-disney.svg",
           "family": "媒体与文化娱乐"
@@ -184,6 +200,8 @@
           "sceneImage": "history/civilization/deep/scene-images/57-bell-system-scene.jpg",
           "sceneKind": "原创历史场景复原",
           "sceneCaption": "1876年，美国波士顿：贝尔与沃森在相邻工作空间测试早期电传声装置，电线、实验台与记录本表现声音穿过电路。",
+          "sceneSource": "https://www.loc.gov/item/today-in-history/march-10/",
+          "sceneLicense": "非史料；参见图片来源与许可",
           "path": "history/civilization/book/09-57-bell-system.md",
           "diagram": "history/civilization/book/figures/09-57-bell-system.svg",
           "family": "芯片、电脑与企业软件"
@@ -198,6 +216,8 @@
           "sceneImage": "history/civilization/deep/scene-images/corning-scene.jpg",
           "sceneKind": "原创历史场景复原",
           "sceneCaption": "1970年，美国纽约州康宁：毛雷尔、凯克和舒尔茨等研究者，光纤与测试仪器表现光信号在玻璃中低损耗传播的突破。",
+          "sceneSource": "https://www.corning.com/optical-communications/worldwide/en/home/products/fiber/optical-fiber-innovation.html",
+          "sceneLicense": "非史料；参见图片来源与许可",
           "path": "history/civilization/book/10-corning.md",
           "diagram": "history/civilization/book/figures/10-corning.svg",
           "family": "光学与精密技术"
@@ -212,6 +232,8 @@
           "sceneImage": "history/civilization/book/scenes/11-ibm-system360.jpg",
           "sceneKind": "原创历史场景复原",
           "sceneCaption": "1964年System/360时期的企业计算机房与工程团队：不同规模的大型机柜、磁带、穿孔卡和兼容设计草图。艺术复原设想，非真实会议、人物肖像或产品档案照片，机柜为时代风格示意。",
+          "sceneSource": "https://www.ibm.com/history/system-360",
+          "sceneLicense": "本项目新增AI辅助原创插画，非历史照片",
           "path": "history/civilization/book/11-66-ibm.md",
           "diagram": "history/civilization/book/figures/11-66-ibm.svg",
           "family": "芯片、电脑与企业软件"
@@ -226,6 +248,8 @@
           "sceneImage": "history/civilization/deep/scene-images/93-tsmc-scene.jpg",
           "sceneKind": "原创历史场景复原",
           "sceneCaption": "1987年，中国台湾新竹：张忠谋与工程人员、晶圆及客户设计图，表现建立独立晶圆代工业务。",
+          "sceneSource": "https://www.tsmc.com/english/aboutTSMC",
+          "sceneLicense": "非史料；参见图片来源与许可",
           "path": "history/civilization/book/12-93-tsmc.md",
           "diagram": "history/civilization/book/figures/12-93-tsmc.svg",
           "family": "芯片、电脑与企业软件"
@@ -240,6 +264,8 @@
           "sceneImage": "history/civilization/deep/scene-images/92-asml-scene.jpg",
           "sceneKind": "原创历史场景复原",
           "sceneCaption": "2010年代初中期，荷兰费尔德霍芬：洁净室内的工程师、EUV光刻设备与晶圆，表现原型走向芯片制造产线的漫长过程。",
+          "sceneSource": "https://www.asml.com/en/company/about-asml/history",
+          "sceneLicense": "非史料；参见图片来源与许可",
           "path": "history/civilization/book/13-92-asml.md",
           "diagram": "history/civilization/book/figures/13-92-asml.svg",
           "family": "光学与精密技术"
@@ -274,6 +300,8 @@
           "sceneImage": "history/civilization/deep/scene-images/03-apple-scene.jpg",
           "sceneKind": "原创历史场景复原",
           "sceneCaption": "1984年，美国：以手持大锤的女性运动员、代表集中控制的巨大屏幕与1984年Macintosh为独立的原创视觉隐喻，解释广告与个人电脑的象征意义；非原广告截图、非演员肖像、非原镜头构图。",
+          "sceneSource": "https://www.computerhistory.org/timeline/1984/",
+          "sceneLicense": "非史料；参见图片来源与许可",
           "path": "history/civilization/book/14-03-apple.md",
           "diagram": "history/civilization/book/figures/14-03-apple.svg",
           "family": "芯片、电脑与企业软件"
@@ -288,6 +316,8 @@
           "sceneImage": "history/civilization/deep/scene-images/01-amazon-scene.jpg",
           "sceneKind": "原创历史场景复原",
           "sceneCaption": "2006年，美国西雅图及云计算早期：初创开发者、数据中心服务器与工程人员，合成表现按需租用存储和计算如何改变创业门槛。",
+          "sceneSource": "https://press.aboutamazon.com/news-releases/news-release-details/amazon-web-services-launches-amazon-s3-simple-storage-service/",
+          "sceneLicense": "非史料；参见图片来源与许可",
           "path": "history/civilization/book/15-01-amazon.md",
           "diagram": "history/civilization/book/figures/15-01-amazon.svg",
           "family": "互联与数字平台"
@@ -302,6 +332,8 @@
           "sceneImage": "history/civilization/deep/scene-images/02-google-scene.jpg",
           "sceneKind": "原创历史场景复原",
           "sceneCaption": "1998年，美国加州斯坦福及硅谷创业时期：拉里·佩奇与谢尔盖·布林、早期电脑及简陋服务器，表现搜索技术走向创业。",
+          "sceneSource": "https://about.google/company-info/our-story/",
+          "sceneLicense": "非史料；参见图片来源与许可",
           "path": "history/civilization/book/16-02-google.md",
           "diagram": "history/civilization/book/figures/16-02-google.svg",
           "family": "AI与前沿工程"
@@ -316,6 +348,8 @@
           "sceneImage": "history/civilization/deep/scene-images/52-openai-scene.jpg",
           "sceneKind": "原创历史场景复原",
           "sceneCaption": "2022年，美国旧金山及公众使用场景：研究人员、数据中心与一位在家询问重力知识的学生，合成表现ChatGPT以自然语言交互向公众开放；屏幕是原创通用聊天界面而非当年的产品截图。",
+          "sceneSource": "https://openai.com/index/chatgpt/",
+          "sceneLicense": "非史料；参见图片来源与许可",
           "path": "history/civilization/book/17-52-openai.md",
           "diagram": "history/civilization/book/figures/17-52-openai.svg",
           "family": "AI与前沿工程"
@@ -349,6 +383,8 @@
           "sceneImage": "history/civilization/deep/scene-images/pfizer-scene.jpg",
           "sceneKind": "原创历史场景复原",
           "sceneCaption": "1944年，美国纽约布鲁克林：辉瑞工厂员工、工业发酵罐与青霉素研究团队，表现把实验室发现变成大规模供应。",
+          "sceneSource": "https://www.americanhistory.si.edu/collections/object/nmah_1912347",
+          "sceneLicense": "非史料；参见图片来源与许可",
           "path": "history/civilization/book/18-pfizer.md",
           "diagram": "history/civilization/book/figures/18-pfizer.svg",
           "family": "医疗与生命科学"
@@ -363,6 +399,8 @@
           "sceneImage": "history/civilization/deep/scene-images/roche-scene.jpg",
           "sceneKind": "原创历史场景复原",
           "sceneCaption": "1998年，美国基因泰克及临床环境：病理学家观察样本、研究团队与患者咨询，合成表现HER2靶向治疗与伴随检测。",
+          "sceneSource": "https://www.accessdata.fda.gov/drugsatfda_docs/appletter/1998/trasgen092598L.pdf",
+          "sceneLicense": "非史料；参见图片来源与许可",
           "path": "history/civilization/book/19-roche.md",
           "diagram": "history/civilization/book/figures/19-roche.svg",
           "family": "医疗与生命科学"
@@ -377,6 +415,8 @@
           "sceneImage": "history/civilization/book/scenes/20-illumina-solexa.jpg",
           "sceneKind": "原创历史场景复原",
           "sceneCaption": "2007年Illumina与Solexa技术结合的实验室情景，圣迭戈与英国剑桥为合成背景。仪器、科研人员和并行荧光读数为原创科学插画，非同一地点、特定机型或真实实验数据。",
+          "sceneSource": "https://investor.illumina.com/static-files/b4d6ea1d-2e57-4edf-a506-0d6ec28a74a1",
+          "sceneLicense": "本项目新增AI辅助原创插画，非历史照片",
           "path": "history/civilization/book/20-illumina.md",
           "diagram": "history/civilization/book/figures/20-illumina.svg",
           "family": "医疗与生命科学"
@@ -455,5 +495,8 @@
     }
   ],
   "readerLab": "history/civilization/book/reader-lab.md",
-  "glossary": "history/civilization/book/glossary.md"
+  "glossary": "history/civilization/book/glossary.md",
+  "publication": "PRINT.html",
+  "publicationPdf": "business-empires-print.pdf",
+  "narrativeThreadCount": 20
 }

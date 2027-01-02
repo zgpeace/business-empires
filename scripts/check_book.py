@@ -709,3 +709,10 @@ for slug in ("66-ibm","illumina"):
     c=next(c for c in core_chapters if c["slug"]==slug)
     assert c["sceneImage"].startswith("history/civilization/book/scenes/") and "原创历史场景复原"==c["sceneKind"]
 print("PASS: 20 decision labs, five synthesis spreads, two new attributed scene illustrations and reader materials")
+
+assert book_edition["narrativeThreadCount"]==20 and book_edition["publication"]=="PRINT.html"
+for c in core_chapters:
+    article=(root/c["path"]).read_text()
+    assert "从今天的生活想起" in article and "## 故事的下一站" in article
+assert len([line for line in (root/"history/civilization/book/narrative-threads.txt").read_text().splitlines() if line and not line.startswith("#")])==20
+print("PASS: twenty narrative threads, chapter transitions and publication manifest")

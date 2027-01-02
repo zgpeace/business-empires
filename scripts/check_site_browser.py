@@ -9,6 +9,7 @@ from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
 from playwright.sync_api import sync_playwright, expect
+from render_publication import validate_and_render
 
 ROOT = Path(__file__).resolve().parents[1]
 class QuietHandler(SimpleHTTPRequestHandler):
@@ -373,6 +374,7 @@ try:
         assert figure.evaluate("(e)=> e.closest('.civil-map').scrollWidth <= e.closest('.civil-map').clientWidth + 1")
         assert mobile.evaluate("document.documentElement.scrollWidth <= innerWidth + 1")
         assert not errors, errors
+        validate_and_render(browser, base, ROOT / "_site")
         browser.close()
     print("PASS: desktop and mobile browser interactions, 11 mobile views, theme sharing and catalogue reset, local SMART export and persistence.")
 finally:

@@ -4,7 +4,7 @@
 
 商业有潜力把分散的优势组织成共同价值，却不是天然的善良。发明、资本、劳动、规则、竞争与公共研究共同推动进步；谁获益、谁承担代价，也是真实商业故事的一部分。
 
-[在线阅读](https://zgpeace.github.io/business-empires/#book-edition) · [全部63家精选](README.md) · [91家排序及理由](history/civilization/impact-ranking.md) · [编写与验收标准](history/civilization/book/editorial-standard.md) · [读者试读与练习](history/civilization/book/reader-lab.md) · [术语手册](history/civilization/book/glossary.md)
+[出版试读版（连续阅读与打印）](https://zgpeace.github.io/business-empires/PRINT.html) · [在线阅读](https://zgpeace.github.io/business-empires/#book-edition) · [全部63家精选](README.md) · [91家排序及理由](history/civilization/impact-ranking.md) · [编写与验收标准](history/civilization/book/editorial-standard.md) · [读者试读与练习](history/civilization/book/reader-lab.md) · [术语手册](history/civilization/book/glossary.md)
 
 ## 序章｜陌生人怎样学会合作
 
@@ -13,6 +13,8 @@
 货币使交换不必恰好找到互有所需的两个人，金融使大项目能够集资；战争与制度破坏又会让已经建立的网络失效。现代企业不是凭空诞生的，先有可积累的知识、规则、信任、道路、劳动分工与资本。
 
 ![商业文明的五条能力演进路线](history/civilization/book/figures/overview.svg)
+
+**贯穿全书的一日生活线索：** 清晨的早餐与电灯、出门坐车和支付、用手机学习和工作、生病时获得可靠的医疗。每章从一种熟悉的体验切入，结尾接到下一个历史难题。跨章接力是理解机制的线索，不是声称所有企业之间存在供应合同。
 
 **如何读这本书：** 只读20个故事，就能了解工业化、消费与支付、计算通信、AI以及生命科学的关键机制。若想继续研究，则从每章进入原有企业、创始人、产品、文化、薪酬和财务资料。20篇是编辑选择，不是新排名；覆盖十个入选类别、时间和问题的多样性，其余43家精选与28家推荐不删。医学路线与数字技术并行，篇章顺序不代表严格年表或单一因果。
 

@@ -70,4 +70,4 @@ JETRO的法语零售研究转述2002年东京20岁女性调查：约94%拥有Lou
 
 **我希望读者最终学到的，不只是建立一家大公司的方法，而是如何寻找自己能为别人解决的问题，并以真实、长期、可验证的方式创造价值。**
 
-先读：[瓦特与月光社](history/civilization/deep/strategy-stories.md#strategy-60-boulton-watt) · [苹果的1984年广告与Mac](history/civilization/deep/spotlight-mac-1984.md#story-apple-1984) · [50家核心企业目录](README.md)
+先读：[瓦特与月光社](history/civilization/deep/strategy-stories.md#strategy-60-boulton-watt) · [苹果的1984年广告与Mac](history/civilization/deep/spotlight-mac-1984.md#story-apple-1984) · [63家精选企业目录](README.md)

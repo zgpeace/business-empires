@@ -301,3 +301,15 @@ for s in book_edition["spreads"]:
 check_path(book_edition["readerLab"].replace(".md",".html"))
 check_path(book_edition["glossary"].replace(".md",".html"))
 print("PASS: synthesis spread figure gallery and reader workbook paths")
+
+assert book_edition["narrativeThreadCount"]==20 and book_edition["publication"]=="PRINT.html"
+check_path("PRINT.html")
+print_html=(OUT/"PRINT.html").read_text(encoding="utf-8")
+assert print_html.count('<section class="sheet ')==90
+assert print_html.count('class="sheet chapter-opening"')==20
+assert print_html.count('class="sheet mechanism"')==20
+assert print_html.count('class="sheet decision"')==20
+for c in chapters:
+    check_path("PRINT.html#chapter-"+str(c["number"]))
+    assert c["sceneImage"] in print_html and c["diagram"] in print_html
+print("PASS: continuous publication HTML, 20 chapters, 90 designed B5 pages and linked visual evidence")
