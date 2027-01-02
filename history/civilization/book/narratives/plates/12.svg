@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="640" viewBox="0 0 900 640" data-visual-system="apple-editorial-v47" role="img" font-family="-apple-system, BlinkMacSystemFont, Helvetica Neue, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif">
+<title>公司小，能不能有自己的芯片？</title><desc>几家设计公司分别交付设计，向同一家工厂订购制造服务。不同订单由同一座工厂承接。</desc>
+<rect x="0" y="0" width="900" height="640" rx="0" fill="#f9f8f4" stroke="none" stroke-width="2"/>
+<text x="39" y="68" font-size="40" font-weight="700" fill="#162d39" text-anchor="start">公司小，能不能有自己的芯片？</text>
+<text x="855" y="66" font-size="29" font-weight="700" fill="#a56a26" text-anchor="end">12</text>
+<path d="M40,99 L860,99" stroke="#c7d2d0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M40,99 L107,99" stroke="#a0401d" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<rect x="50" y="125" width="118" height="109" rx="7" fill="#f9f8f4" stroke="#162d39" stroke-width="3"/>
+<path d="M68 139 v20 h18 v58" stroke="#a0401d" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M92 139 v20 h18 v58" stroke="#a0401d" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M116 139 v20 h18 v58" stroke="#a0401d" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<text x="194" y="189" font-size="29" font-weight="600" fill="#162d39" text-anchor="start">设计甲</text>
+<path d="M310 179 H342 L404 330" stroke="#425a68" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<rect x="50" y="275" width="118" height="109" rx="7" fill="#f9f8f4" stroke="#162d39" stroke-width="3"/>
+<path d="M68 289 v28 h13 v50" stroke="#006e77" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M92 289 v28 h13 v50" stroke="#006e77" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M116 289 v28 h13 v50" stroke="#006e77" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<text x="194" y="339" font-size="29" font-weight="600" fill="#162d39" text-anchor="start">设计乙</text>
+<path d="M310 329 H342 L404 330" stroke="#425a68" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<rect x="50" y="425" width="118" height="109" rx="7" fill="#f9f8f4" stroke="#162d39" stroke-width="3"/>
+<path d="M68 439 v36 h8 v42" stroke="#a56a26" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M92 439 v36 h8 v42" stroke="#a56a26" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M116 439 v36 h8 v42" stroke="#a56a26" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<text x="194" y="489" font-size="29" font-weight="600" fill="#162d39" text-anchor="start">设计丙</text>
+<path d="M310 479 H342 L404 330" stroke="#425a68" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M398 413 V285 L456 246 V285 L522 246 V285 H552 V180 H590 V413 Z" stroke="#162d39" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="#d8eeeb" />
+<rect x="417" y="318" width="25" height="39" rx="0" fill="#006e77" stroke="none" stroke-width="2"/>
+<rect x="456" y="318" width="25" height="39" rx="0" fill="#006e77" stroke="none" stroke-width="2"/>
+<rect x="495" y="318" width="25" height="39" rx="0" fill="#006e77" stroke="none" stroke-width="2"/>
+<rect x="534" y="318" width="25" height="39" rx="0" fill="#006e77" stroke="none" stroke-width="2"/>
+<text x="496" y="464" font-size="29" font-weight="700" fill="#006e77" text-anchor="middle">同一家代工厂</text>
+<path d="M608,330 L672,330" stroke="#162d39" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path transform="translate(672 330) rotate(0.0)" d="M-16 -9 L2 0 L-16 9 Z" fill="#162d39"/>
+<circle cx="762" cy="330" r="83" fill="#162d39" stroke="none" stroke-width="2"/>
+<rect x="694" y="302" width="16" height="16" rx="2" fill="#f7e1cf" stroke="none" stroke-width="2"/>
+<rect x="694" y="322" width="16" height="16" rx="2" fill="#d8eeeb" stroke="none" stroke-width="2"/>
+<rect x="694" y="342" width="16" height="16" rx="2" fill="#ffffff" stroke="none" stroke-width="2"/>
+<rect x="714" y="282" width="16" height="16" rx="2" fill="#d8eeeb" stroke="none" stroke-width="2"/>
+<rect x="714" y="302" width="16" height="16" rx="2" fill="#ffffff" stroke="none" stroke-width="2"/>
+<rect x="714" y="322" width="16" height="16" rx="2" fill="#f7e1cf" stroke="none" stroke-width="2"/>
+<rect x="714" y="342" width="16" height="16" rx="2" fill="#d8eeeb" stroke="none" stroke-width="2"/>
+<rect x="714" y="362" width="16" height="16" rx="2" fill="#ffffff" stroke="none" stroke-width="2"/>
+<rect x="734" y="262" width="16" height="16" rx="2" fill="#ffffff" stroke="none" stroke-width="2"/>
+<rect x="734" y="282" width="16" height="16" rx="2" fill="#f7e1cf" stroke="none" stroke-width="2"/>
+<rect x="734" y="302" width="16" height="16" rx="2" fill="#d8eeeb" stroke="none" stroke-width="2"/>
+<rect x="734" y="322" width="16" height="16" rx="2" fill="#ffffff" stroke="none" stroke-width="2"/>
+<rect x="734" y="342" width="16" height="16" rx="2" fill="#f7e1cf" stroke="none" stroke-width="2"/>
+<rect x="734" y="362" width="16" height="16" rx="2" fill="#d8eeeb" stroke="none" stroke-width="2"/>
+<rect x="734" y="382" width="16" height="16" rx="2" fill="#ffffff" stroke="none" stroke-width="2"/>
+<rect x="754" y="262" width="16" height="16" rx="2" fill="#d8eeeb" stroke="none" stroke-width="2"/>
+<rect x="754" y="282" width="16" height="16" rx="2" fill="#ffffff" stroke="none" stroke-width="2"/>
+<rect x="754" y="302" width="16" height="16" rx="2" fill="#f7e1cf" stroke="none" stroke-width="2"/>
+<rect x="754" y="322" width="16" height="16" rx="2" fill="#d8eeeb" stroke="none" stroke-width="2"/>
+<rect x="754" y="342" width="16" height="16" rx="2" fill="#ffffff" stroke="none" stroke-width="2"/>
+<rect x="754" y="362" width="16" height="16" rx="2" fill="#f7e1cf" stroke="none" stroke-width="2"/>
+<rect x="754" y="382" width="16" height="16" rx="2" fill="#d8eeeb" stroke="none" stroke-width="2"/>
+<rect x="774" y="262" width="16" height="16" rx="2" fill="#f7e1cf" stroke="none" stroke-width="2"/>
+<rect x="774" y="282" width="16" height="16" rx="2" fill="#d8eeeb" stroke="none" stroke-width="2"/>
+<rect x="774" y="302" width="16" height="16" rx="2" fill="#ffffff" stroke="none" stroke-width="2"/>
+<rect x="774" y="322" width="16" height="16" rx="2" fill="#f7e1cf" stroke="none" stroke-width="2"/>
+<rect x="774" y="342" width="16" height="16" rx="2" fill="#d8eeeb" stroke="none" stroke-width="2"/>
+<rect x="774" y="362" width="16" height="16" rx="2" fill="#ffffff" stroke="none" stroke-width="2"/>
+<rect x="774" y="382" width="16" height="16" rx="2" fill="#f7e1cf" stroke="none" stroke-width="2"/>
+<rect x="794" y="282" width="16" height="16" rx="2" fill="#f7e1cf" stroke="none" stroke-width="2"/>
+<rect x="794" y="302" width="16" height="16" rx="2" fill="#d8eeeb" stroke="none" stroke-width="2"/>
+<rect x="794" y="322" width="16" height="16" rx="2" fill="#ffffff" stroke="none" stroke-width="2"/>
+<rect x="794" y="342" width="16" height="16" rx="2" fill="#f7e1cf" stroke="none" stroke-width="2"/>
+<rect x="794" y="362" width="16" height="16" rx="2" fill="#d8eeeb" stroke="none" stroke-width="2"/>
+<rect x="814" y="302" width="16" height="16" rx="2" fill="#f7e1cf" stroke="none" stroke-width="2"/>
+<rect x="814" y="322" width="16" height="16" rx="2" fill="#d8eeeb" stroke="none" stroke-width="2"/>
+<rect x="814" y="342" width="16" height="16" rx="2" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="755" y="464" font-size="27" font-weight="700" fill="#162d39" text-anchor="middle">按订单交货</text>
+<path d="M40,553 L860,553" stroke="#c7d2d0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<text x="450" y="608" font-size="29" font-weight="600" fill="#162d39" text-anchor="middle">设计公司把钱花在设计上，工厂汇集订单来养昂贵的设备。</text>
+</svg>

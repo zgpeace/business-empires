@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="640" viewBox="0 0 900 640" data-visual-system="apple-editorial-v47" role="img" font-family="-apple-system, BlinkMacSystemFont, Helvetica Neue, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif">
+<title>如果只问顾客两个问题</title><desc>买电脑给谁用，摆在桌上还是随身带走。用四种轮廓表示产品方向，不是四款同步上市的机器。</desc>
+<rect x="0" y="0" width="900" height="640" rx="0" fill="#f9f8f4" stroke="none" stroke-width="2"/>
+<text x="39" y="68" font-size="40" font-weight="700" fill="#162d39" text-anchor="start">如果只问顾客两个问题</text>
+<text x="855" y="66" font-size="29" font-weight="700" fill="#a56a26" text-anchor="end">14</text>
+<path d="M40,99 L860,99" stroke="#c7d2d0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M40,99 L107,99" stroke="#a0401d" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M520,129 L520,518" stroke="#c7d2d0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M43,349 L853,349" stroke="#c7d2d0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<text x="341" y="151" font-size="30" font-weight="700" fill="#425a68" text-anchor="middle">摆在桌上</text>
+<text x="699" y="151" font-size="30" font-weight="700" fill="#425a68" text-anchor="middle">带着走</text>
+<text x="113" y="249" font-size="34" font-weight="700" fill="#006e77" text-anchor="middle">家用</text>
+<path d="M272 280 Q231 190 325 185 H367 Q437 208 404 280 Z" stroke="#162d39" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="#006e77" />
+<rect x="277" y="188" width="117" height="94" rx="18" fill="#f9f8f4" stroke="#162d39" stroke-width="2"/>
+<rect x="288" y="196" width="96" height="71" rx="10" fill="#162d39" stroke="none" stroke-width="2"/>
+<text x="341" y="334" font-size="26" font-weight="600" fill="#162d39" text-anchor="middle">iMac</text>
+<rect x="635" y="190" width="128" height="90" rx="8" fill="#006e77" stroke="#162d39" stroke-width="3"/>
+<rect x="646" y="202" width="106" height="65" rx="4" fill="#ffffff" stroke="none" stroke-width="2"/>
+<path d="M635 280 h128 l22 18 H613 Z" stroke="#162d39" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="#006e77" />
+<text x="699" y="334" font-size="26" font-weight="600" fill="#162d39" text-anchor="middle">家用笔记本</text>
+<text x="113" y="436" font-size="34" font-weight="700" fill="#a0401d" text-anchor="middle">专业</text>
+<rect x="260" y="375" width="127" height="100" rx="7" fill="#162d39" stroke="none" stroke-width="2"/>
+<rect x="269" y="384" width="109" height="77" rx="4" fill="#f7e1cf" stroke="none" stroke-width="2"/>
+<rect x="395" y="370" width="42" height="122" rx="6" fill="#a0401d" stroke="none" stroke-width="2"/>
+<rect x="405" y="385" width="23" height="6" rx="0" fill="#ffffff" stroke="none" stroke-width="2"/>
+<path d="M326,475 L326,485" stroke="#162d39" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M290,485 L359,485" stroke="#162d39" stroke-width="7" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<text x="341" y="521" font-size="26" font-weight="600" fill="#162d39" text-anchor="middle">专业台式机</text>
+<rect x="635" y="377" width="128" height="90" rx="8" fill="#a0401d" stroke="#162d39" stroke-width="3"/>
+<rect x="646" y="389" width="106" height="65" rx="4" fill="#ffffff" stroke="none" stroke-width="2"/>
+<path d="M635 467 h128 l22 18 H613 Z" stroke="#162d39" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="#a0401d" />
+<text x="699" y="521" font-size="26" font-weight="600" fill="#162d39" text-anchor="middle">专业笔记本</text>
+<path d="M40,553 L860,553" stroke="#c7d2d0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<text x="450" y="608" font-size="29" font-weight="600" fill="#162d39" text-anchor="middle">这张表留出了家用台式机的位置，却容不下牛顿掌上电脑。</text>
+</svg>

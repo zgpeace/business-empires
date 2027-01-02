@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="640" viewBox="0 0 900 640" data-visual-system="apple-editorial-v47" role="img" font-family="-apple-system, BlinkMacSystemFont, Helvetica Neue, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif">
+<title>两张网页，都收到两条链接</title><desc>上游网页的重要性不同，链接数量相同并不意味着权重相同。这里只演示一个信号，不模拟谷歌完整排名。</desc>
+<rect x="0" y="0" width="900" height="640" rx="0" fill="#f9f8f4" stroke="none" stroke-width="2"/>
+<text x="39" y="68" font-size="40" font-weight="700" fill="#162d39" text-anchor="start">两张网页，都收到两条链接</text>
+<text x="855" y="66" font-size="29" font-weight="700" fill="#a56a26" text-anchor="end">16</text>
+<path d="M40,99 L860,99" stroke="#c7d2d0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M40,99 L107,99" stroke="#a0401d" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M170,298 L226,386" stroke="#006e77" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path transform="translate(226 386) rotate(57.52880770915151)" d="M-16 -9 L2 0 L-16 9 Z" fill="#006e77"/>
+<path d="M342,298 L286,386" stroke="#006e77" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path transform="translate(286 386) rotate(122.47119229084849)" d="M-16 -9 L2 0 L-16 9 Z" fill="#006e77"/>
+<g transform="translate(170 253) rotate(0) scale(0.58)">
+<path d="M-52 -65 H23 L52 -36 V65 H-52 Z" stroke="#006e77" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="#ffffff" />
+<path d="M23 -65 V-36 H52" stroke="#006e77" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M-33,-16 L34,-16" stroke="#006e77" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M-33,2 L34,2" stroke="#006e77" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M-33,20 L34,20" stroke="#006e77" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M-33,38 L11,38" stroke="#006e77" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+</g>
+<g transform="translate(342 253) rotate(0) scale(0.58)">
+<path d="M-52 -65 H23 L52 -36 V65 H-52 Z" stroke="#006e77" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="#ffffff" />
+<path d="M23 -65 V-36 H52" stroke="#006e77" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M-33,-16 L34,-16" stroke="#006e77" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M-33,2 L34,2" stroke="#006e77" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M-33,20 L34,20" stroke="#006e77" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M-33,38 L11,38" stroke="#006e77" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+</g>
+<g transform="translate(256 430) rotate(0) scale(0.69)">
+<path d="M-52 -65 H23 L52 -36 V65 H-52 Z" stroke="#006e77" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="#ffffff" />
+<path d="M23 -65 V-36 H52" stroke="#006e77" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M-33,-16 L34,-16" stroke="#006e77" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M-33,2 L34,2" stroke="#006e77" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M-33,20 L34,20" stroke="#006e77" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M-33,38 L11,38" stroke="#006e77" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+</g>
+<text x="256" y="521" font-size="28" font-weight="700" fill="#006e77" text-anchor="middle">网页甲</text>
+<path d="M567,298 L623,386" stroke="#425a68" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path transform="translate(623 386) rotate(57.52880770915151)" d="M-16 -9 L2 0 L-16 9 Z" fill="#425a68"/>
+<path d="M739,298 L683,386" stroke="#425a68" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path transform="translate(683 386) rotate(122.47119229084849)" d="M-16 -9 L2 0 L-16 9 Z" fill="#425a68"/>
+<g transform="translate(567 253) rotate(0) scale(0.58)">
+<path d="M-52 -65 H23 L52 -36 V65 H-52 Z" stroke="#425a68" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="#ffffff" />
+<path d="M23 -65 V-36 H52" stroke="#425a68" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M-33,-16 L34,-16" stroke="#425a68" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M-33,2 L34,2" stroke="#425a68" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M-33,20 L34,20" stroke="#425a68" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M-33,38 L11,38" stroke="#425a68" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+</g>
+<g transform="translate(739 253) rotate(0) scale(0.58)">
+<path d="M-52 -65 H23 L52 -36 V65 H-52 Z" stroke="#425a68" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="#ffffff" />
+<path d="M23 -65 V-36 H52" stroke="#425a68" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M-33,-16 L34,-16" stroke="#425a68" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M-33,2 L34,2" stroke="#425a68" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M-33,20 L34,20" stroke="#425a68" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M-33,38 L11,38" stroke="#425a68" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+</g>
+<g transform="translate(653 430) rotate(0) scale(0.69)">
+<path d="M-52 -65 H23 L52 -36 V65 H-52 Z" stroke="#425a68" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="#ffffff" />
+<path d="M23 -65 V-36 H52" stroke="#425a68" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M-33,-16 L34,-16" stroke="#425a68" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M-33,2 L34,2" stroke="#425a68" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M-33,20 L34,20" stroke="#425a68" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M-33,38 L11,38" stroke="#425a68" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+</g>
+<text x="653" y="521" font-size="28" font-weight="700" fill="#425a68" text-anchor="middle">网页乙</text>
+<circle cx="58" cy="147" r="11" fill="#a56a26" stroke="none" stroke-width="2"/>
+<path d="M58,165 L153,209" stroke="#a56a26" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path transform="translate(153 209) rotate(24.851585859712173)" d="M-16 -9 L2 0 L-16 9 Z" fill="#a56a26"/>
+<circle cx="128" cy="147" r="11" fill="#a56a26" stroke="none" stroke-width="2"/>
+<path d="M128,165 L164,209" stroke="#a56a26" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path transform="translate(164 209) rotate(50.71059313749964)" d="M-16 -9 L2 0 L-16 9 Z" fill="#a56a26"/>
+<circle cx="198" cy="147" r="11" fill="#a56a26" stroke="none" stroke-width="2"/>
+<path d="M198,165 L175,209" stroke="#a56a26" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path transform="translate(175 209) rotate(117.59729586864374)" d="M-16 -9 L2 0 L-16 9 Z" fill="#a56a26"/>
+<circle cx="268" cy="147" r="11" fill="#a56a26" stroke="none" stroke-width="2"/>
+<path d="M268,165 L186,209" stroke="#a56a26" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path transform="translate(186 209) rotate(151.78264414527072)" d="M-16 -9 L2 0 L-16 9 Z" fill="#a56a26"/>
+<text x="360" y="164" font-size="27" font-weight="700" fill="#a56a26" text-anchor="start">还有其他网页给它指路</text>
+<path d="M324,155 L289,155" stroke="#a56a26" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M449,226 L449,499" stroke="#c7d2d0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M40,553 L860,553" stroke="#c7d2d0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<text x="450" y="608" font-size="29" font-weight="600" fill="#162d39" text-anchor="middle">光数有几条链接还不够。是谁把读者领来的？</text>
+</svg>

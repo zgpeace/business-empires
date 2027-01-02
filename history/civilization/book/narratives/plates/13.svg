@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="640" viewBox="0 0 900 640" data-visual-system="apple-editorial-v47" role="img" font-family="-apple-system, BlinkMacSystemFont, Helvetica Neue, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif">
+<title>这盏灯，一秒要点亮多少次？</title><desc>锡滴被两束先后到达的激光击中。图为光源原理示意，微观过程不按比例绘制。</desc>
+<rect x="0" y="0" width="900" height="640" rx="0" fill="#f9f8f4" stroke="none" stroke-width="2"/>
+<text x="39" y="68" font-size="40" font-weight="700" fill="#162d39" text-anchor="start">这盏灯，一秒要点亮多少次？</text>
+<text x="855" y="66" font-size="29" font-weight="700" fill="#a56a26" text-anchor="end">13</text>
+<path d="M40,99 L860,99" stroke="#c7d2d0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M40,99 L107,99" stroke="#a0401d" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M240,310 L342,310" stroke="#c7d2d0" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path transform="translate(342 310) rotate(0.0)" d="M-16 -9 L2 0 L-16 9 Z" fill="#c7d2d0"/>
+<circle cx="155" cy="310" r="39" fill="#425a68" stroke="none" stroke-width="2"/>
+<circle cx="143" cy="297" r="10" fill="#ffffff" stroke="none" stroke-width="2"/>
+<circle cx="155" cy="202" r="13" fill="#c7d2d0" stroke="none" stroke-width="2"/>
+<circle cx="155" cy="155" r="7" fill="#c7d2d0" stroke="none" stroke-width="2"/>
+<text x="155" y="472" font-size="30" font-weight="700" fill="#162d39" text-anchor="middle">一滴熔化的锡</text>
+<path d="M534,310 L636,310" stroke="#c7d2d0" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path transform="translate(636 310) rotate(0.0)" d="M-16 -9 L2 0 L-16 9 Z" fill="#c7d2d0"/>
+<path d="M352 145 L453 302 L375 145 Z" stroke="#a0401d" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="#f7e1cf" />
+<text x="464" y="157" font-size="25" font-weight="700" fill="#a0401d" text-anchor="middle">第一束</text>
+<ellipse cx="449" cy="310" rx="76" ry="19" fill="#162d39"/>
+<text x="449" y="472" font-size="30" font-weight="700" fill="#162d39" text-anchor="middle">先打扁</text>
+<path d="M644 145 L745 302 L667 145 Z" stroke="#a0401d" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="#f7e1cf" />
+<text x="756" y="157" font-size="25" font-weight="700" fill="#a0401d" text-anchor="middle">第二束</text>
+<path d="M791.0,310.0 L841.0,310.0" stroke="#a56a26" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M789.6522435289912,321.530793537122 L838.3044870579824,333.061587074244" stroke="#006e77" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M785.6816320161706,332.43995901002313 L830.3632640323412,354.8799180200462" stroke="#a56a26" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M779.3022221559489,342.139380484327 L817.6044443118979,374.27876096865396" stroke="#006e77" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M770.8579295851393,350.10615963775217 L800.7158591702786,390.21231927550434" stroke="#a56a26" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M760.8039883019578,355.9108053440137 L780.6079766039156,401.8216106880274" stroke="#006e77" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M749.6824088833465,359.2403876506104 L758.364817766693,408.4807753012208" stroke="#a56a26" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M738.0927585544762,359.9154079135634 L735.1855171089525,409.8308158271268" stroke="#006e77" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M726.6598383644455,357.89947561577446 L712.319676728891,405.79895123154887" stroke="#a56a26" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M716.0,353.30127018922195 L691.0,396.6025403784439" stroke="#006e77" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M706.6879181065633,346.36868207865245 L672.3758362131266,382.7373641573049" stroke="#a56a26" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M699.2256094293532,337.4754489035403 L657.4512188587064,364.95089780708065" stroke="#006e77" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M694.0153689607046,327.10100716628347 L647.0307379214091,344.2020143325669" stroke="#a56a26" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M691.3380821129028,315.8046457062615 L641.6761642258057,321.609291412523" stroke="#006e77" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M691.3380821129028,304.1953542937385 L641.6761642258057,298.390708587477" stroke="#a56a26" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M694.0153689607046,292.8989928337166 L647.0307379214091,275.7979856674332" stroke="#006e77" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M699.2256094293532,282.5245510964597 L657.4512188587064,255.0491021929194" stroke="#a56a26" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M706.6879181065633,273.63131792134755 L672.3758362131266,237.26263584269515" stroke="#006e77" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M716.0,266.6987298107781 L691.0,223.39745962155615" stroke="#a56a26" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M726.6598383644455,262.10052438422554 L712.319676728891,214.20104876845113" stroke="#006e77" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M738.0927585544762,260.0845920864366 L735.1855171089524,210.1691841728732" stroke="#a56a26" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M749.6824088833465,260.7596123493896 L758.3648177666931,211.5192246987792" stroke="#006e77" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M760.8039883019578,264.0891946559863 L780.6079766039156,218.17838931197258" stroke="#a56a26" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M770.8579295851393,269.89384036224783 L800.7158591702786,229.7876807244956" stroke="#006e77" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M779.3022221559489,277.860619515673 L817.6044443118977,245.72123903134604" stroke="#a56a26" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M785.6816320161706,287.56004098997687 L830.3632640323412,265.12008197995374" stroke="#006e77" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M789.6522435289912,298.469206462878 L838.3044870579824,286.93841292575604" stroke="#a56a26" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<circle cx="741" cy="310" r="55" fill="#f7e1cf" stroke="none" stroke-width="2"/>
+<circle cx="741" cy="310" r="36" fill="#a0401d" stroke="none" stroke-width="2"/>
+<circle cx="741" cy="310" r="22" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="741" y="472" font-size="30" font-weight="700" fill="#162d39" text-anchor="middle">再打到发光</text>
+<text x="450" y="527" font-size="29" font-weight="700" fill="#a0401d" text-anchor="middle">每秒约 50,000 滴，每滴两次</text>
+<path d="M40,553 L860,553" stroke="#c7d2d0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<text x="450" y="608" font-size="29" font-weight="600" fill="#162d39" text-anchor="middle">发出的极紫外光还得经过镜子，才能到达晶圆。</text>
+</svg>

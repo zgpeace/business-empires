@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="640" viewBox="0 0 900 640" data-visual-system="apple-editorial-v47" role="img" font-family="-apple-system, BlinkMacSystemFont, Helvetica Neue, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif">
+<title>一瓶药，先得走过多少扇门？</title><desc>1943年一次求药经过与1945年春普通供应的对照。每个圆点表示这两个故事中接手求助的人或单位。</desc>
+<rect x="0" y="0" width="900" height="640" rx="0" fill="#f9f8f4" stroke="none" stroke-width="2"/>
+<text x="39" y="68" font-size="40" font-weight="700" fill="#162d39" text-anchor="start">一瓶药，先得走过多少扇门？</text>
+<text x="855" y="66" font-size="29" font-weight="700" fill="#a56a26" text-anchor="end">18</text>
+<path d="M40,99 L860,99" stroke="#c7d2d0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M40,99 L107,99" stroke="#a0401d" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<text x="45" y="161" font-size="33" font-weight="700" fill="#a0401d" text-anchor="start">1943 年</text>
+<text x="237" y="160" font-size="31" font-weight="600" fill="#162d39" text-anchor="start">马隆一家找青霉素</text>
+<path d="M125,230 L268,230" stroke="#a0401d" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path transform="translate(268 230) rotate(0.0)" d="M-16 -9 L2 0 L-16 9 Z" fill="#a0401d"/>
+<path d="M328,230 L520,230" stroke="#a0401d" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path transform="translate(520 230) rotate(0.0)" d="M-16 -9 L2 0 L-16 9 Z" fill="#a0401d"/>
+<path d="M580,230 L759,230" stroke="#a0401d" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path transform="translate(759 230) rotate(0.0)" d="M-16 -9 L2 0 L-16 9 Z" fill="#a0401d"/>
+<circle cx="95" cy="230" r="23" fill="#a0401d" stroke="none" stroke-width="2"/>
+<circle cx="95" cy="230" r="9" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="95" y="300" font-size="28" font-weight="600" fill="#162d39" text-anchor="middle">父亲</text>
+<circle cx="298" cy="230" r="23" fill="#a0401d" stroke="none" stroke-width="2"/>
+<circle cx="298" cy="230" r="9" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="298" y="300" font-size="28" font-weight="600" fill="#162d39" text-anchor="middle">报社</text>
+<circle cx="550" cy="230" r="23" fill="#a0401d" stroke="none" stroke-width="2"/>
+<circle cx="550" cy="230" r="9" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="550" y="300" font-size="28" font-weight="600" fill="#162d39" text-anchor="middle">战时生产委员会</text>
+<circle cx="789" cy="230" r="23" fill="#a0401d" stroke="none" stroke-width="2"/>
+<circle cx="789" cy="230" r="9" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="789" y="300" font-size="28" font-weight="600" fill="#162d39" text-anchor="middle">医院</text>
+<path d="M40,336 L860,336" stroke="#c7d2d0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<text x="45" y="397" font-size="33" font-weight="700" fill="#006e77" text-anchor="start">1945 年</text>
+<text x="237" y="396" font-size="31" font-weight="600" fill="#162d39" text-anchor="start">美国开放普通药品供应渠道</text>
+<path d="M125,462 L343,462" stroke="#006e77" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path transform="translate(343 462) rotate(0.0)" d="M-16 -9 L2 0 L-16 9 Z" fill="#006e77"/>
+<path d="M403,462 L759,462" stroke="#006e77" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path transform="translate(759 462) rotate(0.0)" d="M-16 -9 L2 0 L-16 9 Z" fill="#006e77"/>
+<circle cx="95" cy="462" r="23" fill="#006e77" stroke="none" stroke-width="2"/>
+<circle cx="95" cy="462" r="9" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="95" y="532" font-size="28" font-weight="600" fill="#162d39" text-anchor="middle">病人</text>
+<circle cx="373" cy="462" r="23" fill="#006e77" stroke="none" stroke-width="2"/>
+<circle cx="373" cy="462" r="9" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="373" y="532" font-size="28" font-weight="600" fill="#162d39" text-anchor="middle">医生开处方</text>
+<circle cx="789" cy="462" r="23" fill="#006e77" stroke="none" stroke-width="2"/>
+<circle cx="789" cy="462" r="9" fill="#ffffff" stroke="none" stroke-width="2"/>
+<text x="789" y="532" font-size="28" font-weight="600" fill="#162d39" text-anchor="middle">药房</text>
+<path d="M40,553 L860,553" stroke="#c7d2d0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<text x="450" y="608" font-size="29" font-weight="600" fill="#162d39" text-anchor="middle">药走进普通人的生活，还得等普通药房也能拿到货。</text>
+</svg>

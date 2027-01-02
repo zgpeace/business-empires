@@ -6,9 +6,15 @@
 
 ![瓦特拆下机器准备装箱，依据1773年的信件绘制的情境插画](history/civilization/book/narratives/art/watt.jpg)
 
-**[从第一章读起](https://zgpeace.github.io/business-empires/BOOK.html#chapter-1)** · [故事版 PDF](https://zgpeace.github.io/business-empires/business-empires-stories.pdf) · [在 GitHub 读全书](BOOK.md) · [在线目录](https://zgpeace.github.io/business-empires/#book-edition)
+**[从第一章读起](https://zgpeace.github.io/business-empires/BOOK.html#chapter-1)** · [故事版 PDF](https://zgpeace.github.io/business-empires/business-empires-stories.pdf) · [在 GitHub 读全书](BOOK.md) · [从一张图读起](https://zgpeace.github.io/business-empires/BOOK.html#plates)
 
 ## 经典阅读版｜二十个故事
+
+[![水泵不变，冷却的位置变了。点图回到瓦特手里的蒸汽机。](history/civilization/book/narratives/plates/01.svg)](https://zgpeace.github.io/business-empires/BOOK.html#plate-1)
+
+[瓦特省下的煤钱，后来怎么分？](https://zgpeace.github.io/business-empires/BOOK.html#plate-1) · [T 型车为什么又涨价了？](https://zgpeace.github.io/business-empires/BOOK.html#plate-4) · [六户人家，得拉几条电话线？](https://zgpeace.github.io/business-empires/BOOK.html#plate-9)
+
+
 
 - [瓦特把蒸汽机拆了](BOOK.md#chapter-1)　箱子上只写着收件人的姓名缩写。他跟瓦特谈的第一笔生意，其实没谈拢。
 - [亨利·福特追上了前面那辆车](BOOK.md#chapter-4)　福特赢了温顿。两年后，他在一家把他挡在门外的协会里，又看见了温顿公司的名字。

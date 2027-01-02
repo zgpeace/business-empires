@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="640" viewBox="0 0 900 640" data-visual-system="apple-editorial-v47" role="img" font-family="-apple-system, BlinkMacSystemFont, Helvetica Neue, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif">
+<title>周五发工资，周四敢换电脑吗？</title><desc>用旧工资程序说明过渡。某些新机型可以模拟旧机，让旧程序先照常工作，再安排改写。</desc>
+<rect x="0" y="0" width="900" height="640" rx="0" fill="#f9f8f4" stroke="none" stroke-width="2"/>
+<text x="39" y="68" font-size="40" font-weight="700" fill="#162d39" text-anchor="start">周五发工资，周四敢换电脑吗？</text>
+<text x="855" y="66" font-size="29" font-weight="700" fill="#a56a26" text-anchor="end">11</text>
+<path d="M40,99 L860,99" stroke="#c7d2d0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M40,99 L107,99" stroke="#a0401d" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<g transform="translate(95 317) rotate(0) scale(0.81)">
+<path d="M-52 -65 H23 L52 -36 V65 H-52 Z" stroke="#425a68" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="#ffffff" />
+<path d="M23 -65 V-36 H52" stroke="#425a68" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M-33,-16 L34,-16" stroke="#425a68" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M-33,2 L34,2" stroke="#425a68" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M-33,20 L34,20" stroke="#425a68" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M-33,38 L11,38" stroke="#425a68" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+</g>
+<text x="106" y="444" font-size="26" font-weight="700" fill="#162d39" text-anchor="middle">旧工资程序</text>
+<path d="M156,321 L268,321" stroke="#425a68" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path transform="translate(268 321) rotate(0.0)" d="M-16 -9 L2 0 L-16 9 Z" fill="#425a68"/>
+<g transform="translate(384 317) rotate(0) scale(1.1)">
+<rect x="-82" y="-99" width="164" height="191" rx="4" fill="#ffffff" stroke="#162d39" stroke-width="4"/>
+<rect x="-79" y="-95" width="158" height="54" rx="0" fill="#006e77" stroke="none" stroke-width="2"/>
+<circle cx="-61" cy="-71" r="4" fill="#ffffff" stroke="none" stroke-width="2"/>
+<circle cx="-46" cy="-71" r="4" fill="#ffffff" stroke="none" stroke-width="2"/>
+<circle cx="-31" cy="-71" r="4" fill="#ffffff" stroke="none" stroke-width="2"/>
+<circle cx="-16" cy="-71" r="4" fill="#ffffff" stroke="none" stroke-width="2"/>
+<circle cx="-1" cy="-71" r="4" fill="#ffffff" stroke="none" stroke-width="2"/>
+<circle cx="14" cy="-71" r="4" fill="#ffffff" stroke="none" stroke-width="2"/>
+<circle cx="29" cy="-71" r="4" fill="#ffffff" stroke="none" stroke-width="2"/>
+<circle cx="44" cy="-71" r="4" fill="#ffffff" stroke="none" stroke-width="2"/>
+<circle cx="59" cy="-71" r="4" fill="#ffffff" stroke="none" stroke-width="2"/>
+<circle cx="-37" cy="5" r="31" fill="#425a68" stroke="none" stroke-width="2"/>
+<circle cx="-37" cy="5" r="13" fill="#f9f8f4" stroke="none" stroke-width="2"/>
+<circle cx="-37" cy="5" r="5" fill="#162d39" stroke="none" stroke-width="2"/>
+<circle cx="37" cy="5" r="31" fill="#425a68" stroke="none" stroke-width="2"/>
+<circle cx="37" cy="5" r="13" fill="#f9f8f4" stroke="none" stroke-width="2"/>
+<circle cx="37" cy="5" r="5" fill="#162d39" stroke="none" stroke-width="2"/>
+<rect x="-71" y="49" width="142" height="28" rx="4" fill="#006e77" stroke="none" stroke-width="2"/>
+<rect x="-72" y="92" width="20" height="10" rx="0" fill="#162d39" stroke="none" stroke-width="2"/>
+<rect x="52" y="92" width="20" height="10" rx="0" fill="#162d39" stroke="none" stroke-width="2"/>
+</g>
+<text x="385" y="162" font-size="32" font-weight="700" fill="#162d39" text-anchor="middle">新机 360/30</text>
+<text x="380" y="478" font-size="29" font-weight="700" fill="#006e77" text-anchor="middle">选配模拟功能</text>
+<path d="M474 311 H568 V201 H652 M568 310 V450 H652" stroke="#162d39" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<circle cx="568" cy="311" r="9" fill="#162d39" stroke="none" stroke-width="2"/>
+<g transform="translate(757 209) rotate(0) scale(0.69)">
+<path d="M-52 -65 H23 L52 -36 V65 H-52 Z" stroke="#006e77" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="#ffffff" />
+<path d="M23 -65 V-36 H52" stroke="#006e77" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M-33,-16 L34,-16" stroke="#006e77" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M-33,2 L34,2" stroke="#006e77" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M-33,20 L34,20" stroke="#006e77" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M-33,38 L11,38" stroke="#006e77" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+</g>
+<g transform="translate(757 445) rotate(0) scale(0.69)">
+<path d="M-52 -65 H23 L52 -36 V65 H-52 Z" stroke="#a0401d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="#ffffff" />
+<path d="M23 -65 V-36 H52" stroke="#a0401d" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M-33,-16 L34,-16" stroke="#a0401d" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M-33,2 L34,2" stroke="#a0401d" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M-33,20 L34,20" stroke="#a0401d" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M-33,38 L11,38" stroke="#a0401d" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+</g>
+<text x="748" y="308" font-size="27" font-weight="700" fill="#006e77" text-anchor="middle">先照旧发薪</text>
+<text x="748" y="535" font-size="27" font-weight="700" fill="#a0401d" text-anchor="middle">再换新程序</text>
+<path d="M40,553 L860,553" stroke="#c7d2d0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<text x="450" y="608" font-size="29" font-weight="600" fill="#162d39" text-anchor="middle">工程师替客户争取的，是两次改动之间的一段时间。</text>
+</svg>

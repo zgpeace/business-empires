@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="640" viewBox="0 0 900 640" data-visual-system="apple-editorial-v47" role="img" font-family="-apple-system, BlinkMacSystemFont, Helvetica Neue, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif">
+<title>谁运的油，谁收的退款？</title><desc>南方改进公司合同中的两种托运人。铁路向圈外油商收取全价，退款却归南方改进公司。</desc>
+<rect x="0" y="0" width="900" height="640" rx="0" fill="#f9f8f4" stroke="none" stroke-width="2"/>
+<text x="39" y="68" font-size="40" font-weight="700" fill="#162d39" text-anchor="start">谁运的油，谁收的退款？</text>
+<text x="855" y="66" font-size="29" font-weight="700" fill="#a56a26" text-anchor="end">02</text>
+<path d="M40,99 L860,99" stroke="#c7d2d0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M40,99 L107,99" stroke="#a0401d" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<g transform="translate(110 221) rotate(0) scale(1)">
+<rect x="-38" y="-55" width="76" height="100" rx="12" fill="#162d39" stroke="none" stroke-width="2"/>
+<rect x="-33" y="-50" width="66" height="90" rx="9" fill="#006e77" stroke="none" stroke-width="2"/>
+<rect x="-45" y="-30" width="90" height="8" rx="3" fill="#a56a26" stroke="none" stroke-width="2"/>
+<rect x="-45" y="16" width="90" height="8" rx="3" fill="#a56a26" stroke="none" stroke-width="2"/>
+</g>
+<text x="110" y="304" font-size="27" font-weight="700" fill="#162d39" text-anchor="middle">圈内油商</text>
+<path d="M182,221 L383,221" stroke="#006e77" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path transform="translate(383 221) rotate(0.0)" d="M-16 -9 L2 0 L-16 9 Z" fill="#006e77"/>
+<text x="284" y="198" font-size="38" font-weight="700" fill="#006e77" text-anchor="middle">$2.56</text>
+<g transform="translate(110 435) rotate(0) scale(1)">
+<rect x="-38" y="-55" width="76" height="100" rx="12" fill="#162d39" stroke="none" stroke-width="2"/>
+<rect x="-33" y="-50" width="66" height="90" rx="9" fill="#a0401d" stroke="none" stroke-width="2"/>
+<rect x="-45" y="-30" width="90" height="8" rx="3" fill="#a56a26" stroke="none" stroke-width="2"/>
+<rect x="-45" y="16" width="90" height="8" rx="3" fill="#a56a26" stroke="none" stroke-width="2"/>
+</g>
+<text x="110" y="518" font-size="27" font-weight="700" fill="#162d39" text-anchor="middle">圈外油商</text>
+<path d="M182,435 L383,435" stroke="#a0401d" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path transform="translate(383 435) rotate(0.0)" d="M-16 -9 L2 0 L-16 9 Z" fill="#a0401d"/>
+<text x="284" y="412" font-size="38" font-weight="700" fill="#a0401d" text-anchor="middle">$2.56</text>
+<path d="M525,221 L690,221" stroke="#006e77" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path transform="translate(690 221) rotate(0.0)" d="M-16 -9 L2 0 L-16 9 Z" fill="#006e77"/>
+<text x="605" y="198" font-size="38" font-weight="700" fill="#006e77" text-anchor="middle">$1.06</text>
+<text x="604" y="265" font-size="26" font-weight="500" fill="#425a68" text-anchor="middle">返给</text>
+<path d="M525,435 L690,435" stroke="#006e77" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path transform="translate(690 435) rotate(0.0)" d="M-16 -9 L2 0 L-16 9 Z" fill="#006e77"/>
+<text x="605" y="412" font-size="38" font-weight="700" fill="#006e77" text-anchor="middle">$1.06</text>
+<text x="604" y="479" font-size="26" font-weight="500" fill="#425a68" text-anchor="middle">返给</text>
+<rect x="396" y="153" width="116" height="335" rx="9" fill="#e5e9e7" stroke="none" stroke-width="2"/>
+<path d="M419,170 L489,170" stroke="#c3ccc9" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M419,195 L489,195" stroke="#c3ccc9" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M419,220 L489,220" stroke="#c3ccc9" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M419,245 L489,245" stroke="#c3ccc9" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M419,270 L489,270" stroke="#c3ccc9" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M419,295 L489,295" stroke="#c3ccc9" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M419,320 L489,320" stroke="#c3ccc9" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M419,345 L489,345" stroke="#c3ccc9" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M419,370 L489,370" stroke="#c3ccc9" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M419,395 L489,395" stroke="#c3ccc9" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M419,420 L489,420" stroke="#c3ccc9" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M419,445 L489,445" stroke="#c3ccc9" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M419,470 L489,470" stroke="#c3ccc9" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M431,155 L431,486" stroke="#162d39" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M478,155 L478,486" stroke="#162d39" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<text x="455" y="531" font-size="26" font-weight="500" fill="#162d39" text-anchor="middle">铁路</text>
+<rect x="704" y="151" width="153" height="341" rx="6" fill="#d8eeeb" stroke="none" stroke-width="2"/>
+<path d="M716,172 L846,172" stroke="#006e77" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M716,466 L846,466" stroke="#006e77" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<text x="780" y="300" font-size="29" font-weight="700" fill="#006e77" text-anchor="middle">南方改进</text>
+<text x="780" y="343" font-size="29" font-weight="700" fill="#006e77" text-anchor="middle">公司</text>
+<text x="280" y="264" font-size="26" font-weight="500" fill="#425a68" text-anchor="middle">每桶运费</text>
+<text x="280" y="478" font-size="26" font-weight="500" fill="#425a68" text-anchor="middle">每桶运费</text>
+<path d="M40,553 L860,553" stroke="#c7d2d0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<text x="450" y="608" font-size="29" font-weight="600" fill="#162d39" text-anchor="middle">圈外人发一桶，圈内也能拿钱。这份合同遭抗议后未实行。</text>
+</svg>

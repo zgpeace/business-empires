@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="640" viewBox="0 0 900 640" data-visual-system="apple-editorial-v47" role="img" font-family="-apple-system, BlinkMacSystemFont, Helvetica Neue, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif">
+<title>两个数字，能讲完她的一生吗？</title><desc>四百六十九人试验的两组至疾病进展中位时间。不能拿两组的中位数之差预测个人寿命。</desc>
+<rect x="0" y="0" width="900" height="640" rx="0" fill="#f9f8f4" stroke="none" stroke-width="2"/>
+<text x="39" y="68" font-size="40" font-weight="700" fill="#162d39" text-anchor="start">两个数字，能讲完她的一生吗？</text>
+<text x="855" y="66" font-size="29" font-weight="700" fill="#a56a26" text-anchor="end">19</text>
+<path d="M40,99 L860,99" stroke="#c7d2d0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M40,99 L107,99" stroke="#a0401d" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<text x="44" y="162" font-size="32" font-weight="600" fill="#425a68" text-anchor="start">469 人随机试验 · 至疾病进展的中位时间</text>
+<path d="M232,210 L232,442" stroke="#c7d2d0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke-dasharray="4 7"/>
+<text x="232" y="485" font-size="25" font-weight="500" fill="#425a68" text-anchor="middle">0</text>
+<path d="M307,210 L307,442" stroke="#c7d2d0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke-dasharray="4 7"/>
+<text x="307" y="485" font-size="25" font-weight="500" fill="#425a68" text-anchor="middle">1</text>
+<path d="M382,210 L382,442" stroke="#c7d2d0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke-dasharray="4 7"/>
+<text x="382" y="485" font-size="25" font-weight="500" fill="#425a68" text-anchor="middle">2</text>
+<path d="M457,210 L457,442" stroke="#c7d2d0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke-dasharray="4 7"/>
+<text x="457" y="485" font-size="25" font-weight="500" fill="#425a68" text-anchor="middle">3</text>
+<path d="M532,210 L532,442" stroke="#c7d2d0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke-dasharray="4 7"/>
+<text x="532" y="485" font-size="25" font-weight="500" fill="#425a68" text-anchor="middle">4</text>
+<path d="M607,210 L607,442" stroke="#c7d2d0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke-dasharray="4 7"/>
+<text x="607" y="485" font-size="25" font-weight="500" fill="#425a68" text-anchor="middle">5</text>
+<path d="M682,210 L682,442" stroke="#c7d2d0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke-dasharray="4 7"/>
+<text x="682" y="485" font-size="25" font-weight="500" fill="#425a68" text-anchor="middle">6</text>
+<path d="M757,210 L757,442" stroke="#c7d2d0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke-dasharray="4 7"/>
+<text x="757" y="485" font-size="25" font-weight="500" fill="#425a68" text-anchor="middle">7</text>
+<path d="M832,210 L832,442" stroke="#c7d2d0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke-dasharray="4 7"/>
+<text x="832" y="485" font-size="25" font-weight="500" fill="#425a68" text-anchor="middle">8</text>
+<text x="45" y="265" font-size="30" font-weight="600" fill="#162d39" text-anchor="start">单用化疗</text>
+<path d="M232,255 L577.0,255" stroke="#425a68" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<circle cx="577.0" cy="255" r="14" fill="#425a68" stroke="none" stroke-width="2"/>
+<text x="577.0" y="226" font-size="29" font-weight="700" fill="#425a68" text-anchor="middle">4.6 个月</text>
+<text x="45" y="383" font-size="30" font-weight="600" fill="#162d39" text-anchor="start">加用新药</text>
+<path d="M232,373 L787.0,373" stroke="#006e77" stroke-width="9" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<circle cx="787.0" cy="373" r="14" fill="#006e77" stroke="none" stroke-width="2"/>
+<text x="787.0" y="344" font-size="29" font-weight="700" fill="#006e77" text-anchor="middle">7.4 个月</text>
+<path d="M232,443 L832,443" stroke="#162d39" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<text x="535" y="528" font-size="25" font-weight="500" fill="#425a68" text-anchor="middle">从入组算起（月）</text>
+<path d="M40,553 L860,553" stroke="#c7d2d0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<text x="450" y="608" font-size="29" font-weight="600" fill="#162d39" text-anchor="middle">这两个中位数之差，不能用来推算某一个人能多活多久。</text>
+</svg>

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="640" viewBox="0 0 900 640" data-visual-system="apple-editorial-v47" role="img" font-family="-apple-system, BlinkMacSystemFont, Helvetica Neue, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif">
+<title>煤究竟花在哪儿了？</title><desc>左边在汽缸里喷水，汽缸也跟着变冷。右边蒸汽另走一条管，在缸外变回水。</desc>
+<rect x="0" y="0" width="900" height="640" rx="0" fill="#f9f8f4" stroke="none" stroke-width="2"/>
+<text x="39" y="68" font-size="40" font-weight="700" fill="#162d39" text-anchor="start">煤究竟花在哪儿了？</text>
+<text x="855" y="66" font-size="29" font-weight="700" fill="#a56a26" text-anchor="end">01</text>
+<path d="M40,99 L860,99" stroke="#c7d2d0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M40,99 L107,99" stroke="#a0401d" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<g transform="translate(217 0) rotate(0) scale(1)">
+<rect x="-82" y="235" width="164" height="205" rx="0" fill="#d8eeeb" stroke="#006e77" stroke-width="7"/>
+<path d="M-62,449 L-62,465" stroke="#006e77" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M-31,449 L-31,465" stroke="#006e77" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M0,449 L0,465" stroke="#006e77" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M31,449 L31,465" stroke="#006e77" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M62,449 L62,465" stroke="#006e77" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<rect x="-9" y="180" width="18" height="101" rx="0" fill="#425a68" stroke="none" stroke-width="2"/>
+<rect x="-79" y="273" width="158" height="19" rx="4" fill="#162d39" stroke="none" stroke-width="2"/>
+<path d="M34,196 L34,256" stroke="#425a68" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path transform="translate(34 256) rotate(90.0)" d="M-16 -9 L2 0 L-16 9 Z" fill="#425a68"/>
+<path d="M-145 367 H-98 L-61 343" stroke="#006e77" stroke-width="10" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M-60 342 Q-10 293 50 313" stroke="#006e77" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke-dasharray="5 9"/>
+<path d="M-60 342 Q-10 313 50 346" stroke="#006e77" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke-dasharray="5 9"/>
+<path d="M-60 342 Q-10 333 50 379" stroke="#006e77" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke-dasharray="5 9"/>
+<path d="M-60 342 Q-10 353 50 412" stroke="#006e77" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke-dasharray="5 9"/>
+</g>
+<g transform="translate(605 0) rotate(0) scale(1)">
+<rect x="-82" y="235" width="164" height="205" rx="0" fill="#f7e1cf" stroke="#a0401d" stroke-width="7"/>
+<path d="M-62,449 L-62,465" stroke="#a0401d" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M-31,449 L-31,465" stroke="#a0401d" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M0,449 L0,465" stroke="#a0401d" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M31,449 L31,465" stroke="#a0401d" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M62,449 L62,465" stroke="#a0401d" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<rect x="-9" y="180" width="18" height="101" rx="0" fill="#425a68" stroke="none" stroke-width="2"/>
+<rect x="-79" y="273" width="158" height="19" rx="4" fill="#162d39" stroke="none" stroke-width="2"/>
+<path d="M34,196 L34,256" stroke="#425a68" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path transform="translate(34 256) rotate(90.0)" d="M-16 -9 L2 0 L-16 9 Z" fill="#425a68"/>
+<path d="M-34 408 q-22 -24 0 -44 t0 -42" stroke="#a0401d" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M0 408 q-22 -24 0 -44 t0 -42" stroke="#a0401d" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M34 408 q-22 -24 0 -44 t0 -42" stroke="#a0401d" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+</g>
+<text x="217" y="157" font-size="33" font-weight="700" fill="#162d39" text-anchor="middle">旧机器</text>
+<text x="644" y="157" font-size="33" font-weight="700" fill="#162d39" text-anchor="middle">瓦特的改动</text>
+<path d="M415,162 L415,509" stroke="#c7d2d0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M682 401 H731 V286 H797 V343" stroke="#425a68" stroke-width="17" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M682 401 H731 V286 H797 V343" stroke="#f9f8f4" stroke-width="10" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M747,286 L790,286" stroke="#a0401d" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path transform="translate(790 286) rotate(0.0)" d="M-16 -9 L2 0 L-16 9 Z" fill="#a0401d"/>
+<rect x="751" y="342" width="95" height="103" rx="9" fill="#d8eeeb" stroke="#006e77" stroke-width="5"/>
+<path d="M760 395 q9 -7 19 0 t19 0 t19 0 t19 0" stroke="#006e77" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M760 409 q9 -7 19 0 t19 0 t19 0 t19 0" stroke="#006e77" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M760 423 q9 -7 19 0 t19 0 t19 0 t19 0" stroke="#006e77" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<text x="795" y="249" font-size="26" font-weight="700" fill="#006e77" text-anchor="middle">冷凝器</text>
+<text x="217" y="511" font-size="30" font-weight="600" fill="#006e77" text-anchor="middle">喷水后，缸也凉了</text>
+<text x="602" y="511" font-size="29" font-weight="700" fill="#a0401d" text-anchor="middle">缸壁热</text>
+<text x="794" y="511" font-size="28" font-weight="700" fill="#006e77" text-anchor="middle">蒸汽冷却</text>
+<path d="M40,553 L860,553" stroke="#c7d2d0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<text x="450" y="608" font-size="29" font-weight="600" fill="#162d39" text-anchor="middle">把冷却挪到旁边，下次进汽，就少烧一份暖缸的煤。</text>
+</svg>

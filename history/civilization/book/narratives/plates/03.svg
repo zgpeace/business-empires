@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="640" viewBox="0 0 900 640" data-visual-system="apple-editorial-v47" role="img" font-family="-apple-system, BlinkMacSystemFont, Helvetica Neue, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif">
+<title>瀑布的电，怎么开动电车？</title><desc>1896年，交流电在尼亚加拉升压，送到布法罗降压，再变成电车能用的直流电。</desc>
+<rect x="0" y="0" width="900" height="640" rx="0" fill="#f9f8f4" stroke="none" stroke-width="2"/>
+<text x="39" y="68" font-size="40" font-weight="700" fill="#162d39" text-anchor="start">瀑布的电，怎么开动电车？</text>
+<text x="855" y="66" font-size="29" font-weight="700" fill="#a56a26" text-anchor="end">03</text>
+<path d="M40,99 L860,99" stroke="#c7d2d0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M40,99 L107,99" stroke="#a0401d" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M40 235 H107 Q186 228 186 396 V460" stroke="#006e77" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M40 244 H101 Q180 237 180 396 V460" stroke="#006e77" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M40 253 H95 Q174 246 174 396 V460" stroke="#006e77" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M40 262 H89 Q168 255 168 396 V460" stroke="#006e77" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M40 271 H83 Q162 264 162 396 V460" stroke="#006e77" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M40 280 H77 Q156 273 156 396 V460" stroke="#006e77" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M40 289 H71 Q150 282 150 396 V460" stroke="#006e77" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M40 298 H65 Q144 291 144 396 V460" stroke="#006e77" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M40 307 H59 Q138 300 138 396 V460" stroke="#006e77" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M40 316 H53 Q132 309 132 396 V460" stroke="#006e77" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<circle cx="65" cy="456.0" r="17" fill="#d8eeeb" stroke="none" stroke-width="2"/>
+<circle cx="85" cy="462.7317678784632" r="17" fill="#d8eeeb" stroke="none" stroke-width="2"/>
+<circle cx="105" cy="463.27437941460545" r="17" fill="#d8eeeb" stroke="none" stroke-width="2"/>
+<circle cx="125" cy="457.1289600644789" r="17" fill="#d8eeeb" stroke="none" stroke-width="2"/>
+<circle cx="145" cy="449.94558003753656" r="17" fill="#d8eeeb" stroke="none" stroke-width="2"/>
+<circle cx="165" cy="448.3286058026949" r="17" fill="#d8eeeb" stroke="none" stroke-width="2"/>
+<circle cx="185" cy="453.76467601440856" r="17" fill="#d8eeeb" stroke="none" stroke-width="2"/>
+<circle cx="205" cy="461.2558927897503" r="17" fill="#d8eeeb" stroke="none" stroke-width="2"/>
+<path d="M44 476 H846" stroke="#162d39" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M231 458 L261 223 L291 458 M233 433 L279 371 L249 318 L269 277 M222 252 H300" stroke="#425a68" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M437 458 L467 223 L497 458 M439 433 L485 371 L455 318 L475 277 M428 252 H506" stroke="#425a68" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M592 458 L622 223 L652 458 M594 433 L640 371 L610 318 L630 277 M583 252 H661" stroke="#425a68" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M145 375 Q183 301 261 252 Q361 317 467 252 Q534 311 622 252 L700 338" stroke="#a0401d" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<text x="364" y="153" font-size="40" font-weight="700" fill="#a0401d" text-anchor="middle">11,000 伏</text>
+<text x="364" y="197" font-size="26" font-weight="500" fill="#425a68" text-anchor="middle">沿途高压输送</text>
+<text x="123" y="157" font-size="34" font-weight="700" fill="#006e77" text-anchor="middle">2,200 伏</text>
+<text x="121" y="199" font-size="26" font-weight="500" fill="#425a68" text-anchor="middle">发电</text>
+<text x="636" y="161" font-size="34" font-weight="700" fill="#162d39" text-anchor="middle">370 伏</text>
+<text x="636" y="201" font-size="26" font-weight="500" fill="#425a68" text-anchor="middle">降压</text>
+<rect x="690" y="340" width="153" height="98" rx="10" fill="#a0401d" stroke="#162d39" stroke-width="3"/>
+<rect x="681" y="333" width="173" height="12" rx="4" fill="#162d39" stroke="none" stroke-width="2"/>
+<rect x="703" y="353" width="26" height="42" rx="2" fill="#f9f8f4" stroke="none" stroke-width="2"/>
+<rect x="737" y="353" width="26" height="42" rx="2" fill="#f9f8f4" stroke="none" stroke-width="2"/>
+<rect x="771" y="353" width="26" height="42" rx="2" fill="#f9f8f4" stroke="none" stroke-width="2"/>
+<rect x="805" y="353" width="26" height="42" rx="2" fill="#f9f8f4" stroke="none" stroke-width="2"/>
+<circle cx="716" cy="457" r="17" fill="#162d39" stroke="none" stroke-width="2"/>
+<circle cx="716" cy="457" r="11.729999999999999" fill="#f9f8f4" stroke="none" stroke-width="2"/>
+<path d="M716,457 L728.24,457.0" stroke="#a56a26" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M716,457 L725.9023680111494,464.1944914880599" stroke="#a56a26" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M716,457 L719.7823680111494,468.64093175945266" stroke="#a56a26" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M716,457 L712.2176319888506,468.64093175945266" stroke="#a56a26" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M716,457 L706.0976319888506,464.1944914880599" stroke="#a56a26" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M716,457 L703.76,457.0" stroke="#a56a26" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M716,457 L706.0976319888506,449.8055085119401" stroke="#a56a26" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M716,457 L712.2176319888506,445.35906824054734" stroke="#a56a26" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M716,457 L719.7823680111494,445.35906824054734" stroke="#a56a26" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M716,457 L725.9023680111494,449.8055085119401" stroke="#a56a26" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<circle cx="716" cy="457" r="3.4000000000000004" fill="#162d39" stroke="none" stroke-width="2"/>
+<circle cx="814" cy="457" r="17" fill="#162d39" stroke="none" stroke-width="2"/>
+<circle cx="814" cy="457" r="11.729999999999999" fill="#f9f8f4" stroke="none" stroke-width="2"/>
+<path d="M814,457 L826.24,457.0" stroke="#a56a26" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M814,457 L823.9023680111494,464.1944914880599" stroke="#a56a26" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M814,457 L817.7823680111494,468.64093175945266" stroke="#a56a26" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M814,457 L810.2176319888506,468.64093175945266" stroke="#a56a26" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M814,457 L804.0976319888506,464.1944914880599" stroke="#a56a26" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M814,457 L801.76,457.0" stroke="#a56a26" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M814,457 L804.0976319888506,449.8055085119401" stroke="#a56a26" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M814,457 L810.2176319888506,445.35906824054734" stroke="#a56a26" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M814,457 L817.7823680111494,445.35906824054734" stroke="#a56a26" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M814,457 L823.9023680111494,449.8055085119401" stroke="#a56a26" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<circle cx="814" cy="457" r="3.4000000000000004" fill="#162d39" stroke="none" stroke-width="2"/>
+<path d="M726,331 L801,271" stroke="#162d39" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M730,271 L856,271" stroke="#162d39" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<text x="783" y="231" font-size="33" font-weight="700" fill="#a0401d" text-anchor="middle">550 伏</text>
+<text x="132" y="520" font-size="28" font-weight="700" fill="#006e77" text-anchor="middle">尼亚加拉</text>
+<text x="657" y="520" font-size="27" font-weight="700" fill="#162d39" text-anchor="middle">布法罗 · 变流后接上电车线</text>
+<path d="M40,553 L860,553" stroke="#c7d2d0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<text x="450" y="608" font-size="29" font-weight="600" fill="#162d39" text-anchor="middle">一路送的是交流电，最后接上车顶的，仍是直流电。</text>
+</svg>

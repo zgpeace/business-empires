@@ -2,6 +2,7 @@
 from pathlib import Path
 from html import escape as esc
 import re, json
+from xml.etree import ElementTree as ET
 ROOT=Path(__file__).resolve().parents[1]
 PDF='business-empires-stories.pdf'
 CHAPTERS='history/civilization/book/book.json'
@@ -52,7 +53,11 @@ def read():
         assert set(sources)==set(re.findall(r'〔(\d+)〕',body)) and len(sources)>=3,n
         pics=re.findall(r'!\[.*?\]\(([^)]+)\)',body)
         assert pics and all((ROOT/image).is_file() for image in pics),n
-        records.append(dict(n=n,title=name,body=body,refs=refs,cover=pics[0],slug=c['slug'],company=c['short'],teaser=HOOKS[n-1]))
+        plate=f'history/civilization/book/narratives/plates/{n:02}.svg'
+        assert pics.count(plate)==1,n
+        cover=next(path for path in pics if path.endswith('.jpg'))
+        topic=ET.parse(ROOT/plate).getroot()[0].text
+        records.append(dict(n=n,title=name,body=body,refs=refs,plate=plate,topic=topic,cover=cover,slug=c['slug'],company=c['short'],teaser=HOOKS[n-1]))
     return records,close.strip().split('\n\n'),about
 def manifest(edition):
     rows,_,_=read()
@@ -64,10 +69,12 @@ def manifest(edition):
             assert chapter['slug']==r['slug']
 def build(out):
     rows,closing,about=read()
-    chapters=[];notes=[];toc=[]
+    chapters=[];notes=[];toc=[];tiles=[]
     for r in rows:
         n=r['n']; name=esc(r['title']); co=esc(r['company']); count={}
         toc.append(f'<li><a href="#chapter-{n}"><span>{n:02}</span><b>{name}</b><small>{co}</small></a></li>')
+        tiles.append(f'<li><a href="#plate-{n}"><img loading="lazy" src="{r["plate"]}" alt=""><span>{n:02}　{co}</span><b>{esc(r["topic"])}</b></a></li>')
+        seq=0
         chap=[f'<section class="story" id="chapter-{n}"><div class="overline">第 {n:02} 章　/　{co}</div><h2>{name}</h2>']
         def ref(m):
             x=m[1]; count[x]=count.get(x,0)+1
@@ -80,7 +87,11 @@ def build(out):
             if line.startswith('### '):chap.append('<h3>'+esc(line[4:])+'</h3>')
             elif line.startswith('!['):
                 alt,path=re.fullmatch(r'!\[(.*)\]\(([^)]+)\)',line).groups()
-                chap.append(f'<figure><img src="{esc(path)}" alt="{esc(alt)}">')
+                plate=path==r['plate']
+                if not plate: seq+=1
+                ident=f'plate-{n}' if plate else f'scene-{n}-{seq}'
+                kind='plate' if plate else 'scene'
+                chap.append(f'<figure id="{ident}" class="{kind}"><a class="art" href="{esc(path)}" aria-label="放大图像 · {esc(alt)}"><img src="{esc(path)}" alt="{esc(alt)}"></a>')
             elif line.startswith('> '):chap.append('<figcaption>'+esc(line[2:])+'</figcaption></figure>')
             else:chap.append('<p>'+re.sub(r'〔(\d+)〕',ref,esc(line))+'</p>')
         if start<len(lines): chap.append('</div>')
@@ -98,17 +109,20 @@ def build(out):
     after='<section id="conclusion" class="story"><h2>'+esc(closing[0][3:])+'</h2>'+''.join(f'<p>{esc(p)}</p>' for p in closing[1:])+'</section>'
     credit='<div id="sources"><h2>史料与图像</h2>'+''.join(f'<p>{inline(p)}</p>' for p in about[1:])+'</div>'
     css=(ROOT/'site/reader.css').read_text()
+    viewer=(ROOT/'site/reader.js').read_text()
     top=f'''<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>图解商业帝国 · 二十个故事</title><style>{css}</style></head>
-<body><nav aria-label="阅读"><div><a href="index.html">图解商业帝国</a><a href="#contents">目录</a><a href="#sources">史料</a><a href="{PDF}" download>故事版 PDF ↓</a></div></nav>
+<title>图解商业帝国 · 从蒸汽机到人工智能</title><style>{css}</style></head>
+<body><nav aria-label="阅读"><div><a href="index.html">图解商业帝国</a><a href="#contents">目录</a><a href="#plates">看图</a><a href="#sources">史料</a><a href="{PDF}" download>PDF ↓</a></div></nav>
 <main><article class="prose">
-<header class="cover"><div class="overline">人物故事版</div><h1>图解商业帝国</h1>
-<p>瓦特、福特、乔布斯和改变日常生活的人们</p>
-<img src="{rows[0]['cover']}" alt="瓦特与装箱的机器零件，情境插画">
-<div class="opening">一台蒸汽机拆成了十三箱。箱子先上了船。发明它的人还得留下，靠替人测量运河养家。</div>
-<a class="begin" href="#chapter-1">翻开第一章　→</a></header>
+<header class="cover"><h1>图解商业帝国</h1>
+<p>从蒸汽机到人工智能，改变日常生活的二十个故事</p>
+<img src="history/civilization/book/narratives/art/cover.jpg" width="1122" height="1402" alt="两个时代的手艺人隔桌相望，背后是飞轮，桌上是晶圆。跨时代想象画。">
+<div class="begin"><a href="#chapter-1">翻开第一章　→</a><a href="#plates">从一张图读起　→</a></div></header>
 <section id="contents"><h2>目录</h2><ol>{''.join(toc)}<li><a href="#conclusion"><span>终</span><b>回到鸭塘边</b></a></li></ol></section>'''
+    atlas='<section id="plates"><h2>从一张图读起</h2><p>选一个想弄明白的问题，回到故事发生的那一刻。点正文里的图片可以放大。</p><ul>'+''.join(tiles)+'</ul><a href="#contents">回到目录 ↑</a></section>'
+    lightbox=f'''<dialog id="viewer" aria-label="看图"><div class="viewerbar"><button type="button" class="close">关闭</button><output aria-live="polite"></output><button type="button" class="zoom">放大</button></div>
+<div class="frame"><img src="{rows[0]['cover']}" alt=""></div><div class="caption"></div><div class="viewerbar"><button type="button" class="prev">上一幅</button><a class="return" href="#contents">到这段故事</a><button type="button" class="next">下一幅</button></div></dialog><script>{viewer}</script>'''
     back='<footer><a href="#contents">回到目录</a><a href="PRINT.html">300页资料册</a><a href="index.html#featured">63家企业档案</a></footer>'
-    (out/'BOOK.html').write_text(top+''.join(chapters)+after+credit+''.join(notes)+back+'</article></main></body></html>')
+    (out/'BOOK.html').write_text(top+''.join(chapters)+after+credit+''.join(notes)+atlas+back+'</article></main>'+lightbox+'</body></html>')
     print('Story edition:',len(rows),'chapters,',sum(len(re.findall(r"^〔",r["refs"],re.M)) for r in rows),'notes')
 if __name__=='__main__':build(ROOT)

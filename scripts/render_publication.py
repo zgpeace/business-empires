@@ -45,7 +45,7 @@ def validate_and_render(browser, base, out):
         clipped=plate_page.evaluate("""[...document.querySelectorAll('text')].flatMap(t=>{const b=t.getBBox();return b.x<0||b.y<0||b.x+b.width>1200||b.y+b.height>430?[{text:t.textContent,x:b.x,y:b.y,w:b.width,h:b.height}]:[]})""")
         assert not clipped,(k,clipped)
     plate_page.close()
-    pdf=Path(out)/'business-empires-print.pdf' 
+    pdf=Path(out)/'business-empires-print.pdf'
     path_bytes=page.pdf(path=str(pdf),prefer_css_page_size=True,print_background=True,display_header_footer=False)
     pdf_count=len(re.findall(rb'/Type\s*/Page\b',path_bytes))
     assert pdf_count==count,(pdf_count,count)
@@ -63,6 +63,25 @@ def validate_and_render(browser, base, out):
     print(f'PASS: print proof, {count} pages; all {len(images)} image instances loaded; no content overlaps footer, no broken anchors; PDF {pdf.stat().st_size} bytes, mobile reading verified.')
 
 
+def narrative_pages(pdf):
+    # Chromium prints named link destinations. Follow its page tree, never hard-code
+    # a chapter number or infer positions from CSS scrolling distances.
+    kids={n:re.findall(rb'(\d+) 0 R',k) for n,k in
+          re.findall(rb'(\d+) 0 obj\s*<<\s*/Type /Pages\b[^<>]*?/Kids\s*\[([^]]+)\]',pdf)}
+    root=re.search(rb'/Type /Catalog\s*/Pages (\d+) 0 R',pdf)
+    assert root and root[1] in kids, 'Unexpected Chromium page tree'
+    def leaves(ref):
+        if ref not in kids:
+            yield ref
+        else:
+            for item in kids[ref]:yield from leaves(item)
+    pages={ref:index for index,ref in enumerate(leaves(root[1]),1)}
+    assert len(pages)==len(re.findall(rb'/Type\s*/Page\b',pdf))
+    dest={name.decode():pages[ref] for name,ref in re.findall(
+        rb'/(chapter-\d+|conclusion)\s*\[\s*(\d+) 0 R /XYZ',pdf)}
+    assert len(dest)==21,dest
+    return dest
+
 def validate_story_reader(browser, base, out):
     from story_edition import PDF
     page=browser.new_page(viewport={'width':1024,'height':780})
@@ -70,9 +89,13 @@ def validate_story_reader(browser, base, out):
     page.route('**/*',lambda r:r.continue_() if r.request.url.startswith(base) else r.abort())
     page.goto(base+'BOOK.html',wait_until='load')
     page.evaluate('document.fonts.ready')
-    page.evaluate("Promise.all([...document.images].map(i=>i.decode()))")
+    page.evaluate("Promise.all([...document.images].map(i=>{i.loading='eager';return i.decode()}))")
     assert page.locator("section.story[id^=chapter-]").count()==20
-    assert page.locator("section.story figure img").count()>=23
+    assert page.locator("section.story figure img").count()>=55
+    assert page.locator("section.story figure.plate").count()==20
+    assert page.locator("#plates li").count()==20
+    assert page.locator(".story[id^=chapter-]").evaluate_all(
+        "(els)=>els.every(e=>e.querySelector('figure.scene') && e.querySelectorAll('figure.plate').length===1)")
     assert page.locator(".story:not(#conclusion):not(:has(figure))").count()==0
     assert page.locator(".notes").count()==20
     assert page.locator(".notes p[id]").count()>=100
@@ -82,6 +105,20 @@ def validate_story_reader(browser, base, out):
     for width in (360,390,900):
         page.set_viewport_size({'width':width,'height':844})
         assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1'),width
+    page.set_viewport_size({'width':375,'height':812})
+    page.locator('nav a[href="#plates"]').click()
+    page.locator('#plates a[href="#plate-4"]').click()
+    assert page.url.endswith('#plate-4')
+    page.locator('#plate-4 .art').click()
+    assert page.locator('#viewer').is_visible()
+    page.locator('#viewer .zoom').click()
+    assert page.locator('.frame.enlarged').evaluate('(el)=>el.scrollWidth>el.clientWidth')
+    page.locator('#viewer .next').click()
+    page.keyboard.press('ArrowLeft')
+    assert page.locator('#viewer .return').get_attribute('href')=='#plate-4'
+    page.keyboard.press('Escape')
+    assert not page.locator('#viewer').is_visible()
+    page.set_viewport_size({'width':900,'height':844})
     page.locator('#contents a[href="#chapter-14"]').click()
     assert page.url.endswith('#chapter-14')
     page.locator('#chapter-14 sup a').first.click()
@@ -93,7 +130,14 @@ def validate_story_reader(browser, base, out):
       if (a.origin===location.origin) a.href='https://zgpeace.github.io/business-empires/'+a.pathname.split('/').pop()+a.hash;
     })""")
     target=Path(out)/PDF
+    # Render once to paginate, then set page numbers in the reserved TOC column.
+    proof=page.pdf(prefer_css_page_size=True,print_background=True,outline=True,tagged=True)
+    folios=narrative_pages(proof)
+    page.evaluate("""(folios)=>document.querySelectorAll('#contents li a').forEach(a=>{
+        a.dataset.page=String(folios[a.hash.substring(1)])
+    })""",folios)
     raw=page.pdf(path=str(target),prefer_css_page_size=True,print_background=True,outline=True,tagged=True)
+    assert narrative_pages(raw)==folios,'The contents page changed after folios were added'
     pages=len(re.findall(rb'/Type\s*/Page\b',raw))
     assert pages>20 and target.stat().st_size>100000,(pages,len(raw))
     print(f'PASS: narrative PDF {pages} pages, {target.stat().st_size} bytes; 20 stories, {page.locator(".story figure").count()} illustrations, {page.locator(".notes p[id]").count()} notes. Inline references and mobile reader checked.')

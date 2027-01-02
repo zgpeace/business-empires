@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="640" viewBox="0 0 900 640" data-visual-system="apple-editorial-v47" role="img" font-family="-apple-system, BlinkMacSystemFont, Helvetica Neue, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif">
+<title>六户人家，得拉几条线？</title><desc>每两户单独拉线需要十五条。若每户都接到同一交换台，只需六条用户线。</desc>
+<rect x="0" y="0" width="900" height="640" rx="0" fill="#f9f8f4" stroke="none" stroke-width="2"/>
+<text x="39" y="68" font-size="40" font-weight="700" fill="#162d39" text-anchor="start">六户人家，得拉几条线？</text>
+<text x="855" y="66" font-size="29" font-weight="700" fill="#a56a26" text-anchor="end">09</text>
+<path d="M40,99 L860,99" stroke="#c7d2d0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M40,99 L107,99" stroke="#a0401d" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M381.0,313.0 L307.0,438.5736835487436" stroke="#425a68" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M381.0,313.0 L159.00000000000003,438.5736835487436" stroke="#425a68" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M381.0,313.0 L85.0,313.0" stroke="#425a68" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M381.0,313.0 L158.99999999999994,187.42631645125644" stroke="#425a68" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M381.0,313.0 L307.0,187.4263164512564" stroke="#425a68" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M307.0,438.5736835487436 L159.00000000000003,438.5736835487436" stroke="#425a68" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M307.0,438.5736835487436 L85.0,313.0" stroke="#425a68" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M307.0,438.5736835487436 L158.99999999999994,187.42631645125644" stroke="#425a68" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M307.0,438.5736835487436 L307.0,187.4263164512564" stroke="#425a68" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M159.00000000000003,438.5736835487436 L85.0,313.0" stroke="#425a68" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M159.00000000000003,438.5736835487436 L158.99999999999994,187.42631645125644" stroke="#425a68" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M159.00000000000003,438.5736835487436 L307.0,187.4263164512564" stroke="#425a68" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M85.0,313.0 L158.99999999999994,187.42631645125644" stroke="#425a68" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M85.0,313.0 L307.0,187.4263164512564" stroke="#425a68" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M158.99999999999994,187.42631645125644 L307.0,187.4263164512564" stroke="#425a68" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<g transform="translate(381.0 313.0) rotate(0) scale(0.9)">
+<path d="M-30 -3 L0 -31 L30 -3 V29 H-30 Z" stroke="#162d39" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="#f9f8f4" />
+<rect x="-8" y="0" width="16" height="28" rx="0" fill="#a0401d" stroke="none" stroke-width="2"/>
+</g>
+<g transform="translate(307.0 438.5736835487436) rotate(0) scale(0.9)">
+<path d="M-30 -3 L0 -31 L30 -3 V29 H-30 Z" stroke="#162d39" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="#f9f8f4" />
+<rect x="-8" y="0" width="16" height="28" rx="0" fill="#a0401d" stroke="none" stroke-width="2"/>
+</g>
+<g transform="translate(159.00000000000003 438.5736835487436) rotate(0) scale(0.9)">
+<path d="M-30 -3 L0 -31 L30 -3 V29 H-30 Z" stroke="#162d39" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="#f9f8f4" />
+<rect x="-8" y="0" width="16" height="28" rx="0" fill="#a0401d" stroke="none" stroke-width="2"/>
+</g>
+<g transform="translate(85.0 313.0) rotate(0) scale(0.9)">
+<path d="M-30 -3 L0 -31 L30 -3 V29 H-30 Z" stroke="#162d39" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="#f9f8f4" />
+<rect x="-8" y="0" width="16" height="28" rx="0" fill="#a0401d" stroke="none" stroke-width="2"/>
+</g>
+<g transform="translate(158.99999999999994 187.42631645125644) rotate(0) scale(0.9)">
+<path d="M-30 -3 L0 -31 L30 -3 V29 H-30 Z" stroke="#162d39" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="#f9f8f4" />
+<rect x="-8" y="0" width="16" height="28" rx="0" fill="#a0401d" stroke="none" stroke-width="2"/>
+</g>
+<g transform="translate(307.0 187.4263164512564) rotate(0) scale(0.9)">
+<path d="M-30 -3 L0 -31 L30 -3 V29 H-30 Z" stroke="#162d39" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="#f9f8f4" />
+<rect x="-8" y="0" width="16" height="28" rx="0" fill="#a0401d" stroke="none" stroke-width="2"/>
+</g>
+<path d="M813.0,313.0 L665,313" stroke="#006e77" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M739.0,438.5736835487436 L665,313" stroke="#006e77" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M591.0,438.5736835487436 L665,313" stroke="#006e77" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M517.0,313.0 L665,313" stroke="#006e77" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M590.9999999999999,187.42631645125644 L665,313" stroke="#006e77" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M739.0,187.4263164512564 L665,313" stroke="#006e77" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<g transform="translate(813.0 313.0) rotate(0) scale(0.9)">
+<path d="M-30 -3 L0 -31 L30 -3 V29 H-30 Z" stroke="#162d39" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="#f9f8f4" />
+<rect x="-8" y="0" width="16" height="28" rx="0" fill="#a0401d" stroke="none" stroke-width="2"/>
+</g>
+<g transform="translate(739.0 438.5736835487436) rotate(0) scale(0.9)">
+<path d="M-30 -3 L0 -31 L30 -3 V29 H-30 Z" stroke="#162d39" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="#f9f8f4" />
+<rect x="-8" y="0" width="16" height="28" rx="0" fill="#a0401d" stroke="none" stroke-width="2"/>
+</g>
+<g transform="translate(591.0 438.5736835487436) rotate(0) scale(0.9)">
+<path d="M-30 -3 L0 -31 L30 -3 V29 H-30 Z" stroke="#162d39" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="#f9f8f4" />
+<rect x="-8" y="0" width="16" height="28" rx="0" fill="#a0401d" stroke="none" stroke-width="2"/>
+</g>
+<g transform="translate(517.0 313.0) rotate(0) scale(0.9)">
+<path d="M-30 -3 L0 -31 L30 -3 V29 H-30 Z" stroke="#162d39" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="#f9f8f4" />
+<rect x="-8" y="0" width="16" height="28" rx="0" fill="#a0401d" stroke="none" stroke-width="2"/>
+</g>
+<g transform="translate(590.9999999999999 187.42631645125644) rotate(0) scale(0.9)">
+<path d="M-30 -3 L0 -31 L30 -3 V29 H-30 Z" stroke="#162d39" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="#f9f8f4" />
+<rect x="-8" y="0" width="16" height="28" rx="0" fill="#a0401d" stroke="none" stroke-width="2"/>
+</g>
+<g transform="translate(739.0 187.4263164512564) rotate(0) scale(0.9)">
+<path d="M-30 -3 L0 -31 L30 -3 V29 H-30 Z" stroke="#162d39" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="#f9f8f4" />
+<rect x="-8" y="0" width="16" height="28" rx="0" fill="#a0401d" stroke="none" stroke-width="2"/>
+</g>
+<circle cx="665" cy="313" r="58" fill="#006e77" stroke="none" stroke-width="2"/>
+<text x="665" y="322" font-size="28" font-weight="700" fill="#ffffff" text-anchor="middle">交换台</text>
+<path d="M449,145 L449,504" stroke="#c7d2d0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<text x="232" y="514" font-size="31" font-weight="700" fill="#162d39" text-anchor="middle">户户直连 · 15 条</text>
+<text x="666" y="514" font-size="30" font-weight="700" fill="#006e77" text-anchor="middle">接入交换台 · 6 条</text>
+<path d="M40,553 L860,553" stroke="#c7d2d0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<text x="450" y="608" font-size="29" font-weight="600" fill="#162d39" text-anchor="middle">要找谁，接线员临时替你接通。图中只算用户线路。</text>
+</svg>

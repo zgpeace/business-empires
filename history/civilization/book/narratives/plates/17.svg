@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="640" viewBox="0 0 900 640" data-visual-system="apple-editorial-v47" role="img" font-family="-apple-system, BlinkMacSystemFont, Helvetica Neue, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif">
+<title>判决读到一半，原告换人了</title><desc>马塔案中提交的虚假判决，原告身份前后不同，没有写完结论，案号却来自另一场真实诉讼。</desc>
+<rect x="0" y="0" width="900" height="640" rx="0" fill="#f9f8f4" stroke="none" stroke-width="2"/>
+<text x="39" y="68" font-size="40" font-weight="700" fill="#162d39" text-anchor="start">判决读到一半，原告换人了</text>
+<text x="855" y="66" font-size="29" font-weight="700" fill="#a56a26" text-anchor="end">17</text>
+<path d="M40,99 L860,99" stroke="#c7d2d0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M40,99 L107,99" stroke="#a0401d" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M74 148 H397 L446 198 V488 L413 480 L383 505 L343 482 L298 499 L256 480 L213 497 L166 483 L123 501 L74 491 Z" stroke="#425a68" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="#ffffff" />
+<path d="M397 149 V198 H445" stroke="#425a68" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M105,186 L338,186" stroke="#c7d2d0" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M105,212 L403,212" stroke="#c7d2d0" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M105,240 L403,240" stroke="#c7d2d0" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M105,270 L403,270" stroke="#c7d2d0" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M105,295 L403,295" stroke="#c7d2d0" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M105,345 L403,345" stroke="#c7d2d0" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M105,376 L338,376" stroke="#c7d2d0" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M105,409 L403,409" stroke="#c7d2d0" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M105,441 L338,441" stroke="#c7d2d0" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M105,470 L403,470" stroke="#c7d2d0" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<path d="M285,239 L426,239" stroke="#a0401d" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<circle cx="285" cy="239" r="7" fill="#a0401d" stroke="none" stroke-width="2"/>
+<path d="M436 239 H470 L500 224" stroke="#a0401d" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<text x="511" y="231" font-size="28" font-weight="600" fill="#162d39" text-anchor="start">开头 · 亲人身故索赔</text>
+<path d="M196,345 L426,345" stroke="#006e77" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<circle cx="196" cy="345" r="7" fill="#006e77" stroke="none" stroke-width="2"/>
+<path d="M436 345 H470 L500 330" stroke="#006e77" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<text x="511" y="337" font-size="28" font-weight="600" fill="#162d39" text-anchor="start">中段 · 另一旅客遭拒载</text>
+<path d="M336,480 L426,480" stroke="#a0401d" stroke-width="5" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<circle cx="336" cy="480" r="7" fill="#a0401d" stroke="none" stroke-width="2"/>
+<path d="M436 480 H470 L500 465" stroke="#a0401d" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<text x="511" y="472" font-size="28" font-weight="600" fill="#162d39" text-anchor="start">结尾 · 没有判决结论</text>
+<text x="642" y="157" font-size="30" font-weight="700" fill="#425a68" text-anchor="middle">疑点藏在纸上</text>
+<path d="M40,553 L860,553" stroke="#c7d2d0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" fill="none" />
+<text x="450" y="608" font-size="29" font-weight="600" fill="#162d39" text-anchor="middle">案号确有其号，却属于别的案子。图为疑点示意。</text>
+</svg>
