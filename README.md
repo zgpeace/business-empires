@@ -1,14 +1,26 @@
 # 图解商业帝国
 
-1773年，詹姆斯·瓦特把蒸汽机拆了。
+**谁替你做了早饭？**
 
-汽缸，装箱。水泵，装箱。木头呢？他算了笔账，运费比木头还贵。十三只箱子上了船，瓦特留下来接测量的活儿。收件人曾经说，想给全世界造蒸汽机。现在连这堆零件他肯不肯收，瓦特都拿不准。
+一家商店，三英镑九十四便士就能买到一台烤面包机。伦敦的设计学生托马斯决定自己从头做一台。为了那一点钢，他拖回四十公斤铁矿石，先弄坏了行李箱的轮子。
 
-![瓦特拆下机器准备装箱，依据1773年的信件绘制的情境插画](history/civilization/book/narratives/art/watt.jpg)
+![托马斯把烤面包机拆开的情景想象](history/civilization/book/narratives/art/toaster.jpg)
 
-**[从第一章读起](https://zgpeace.github.io/business-empires/BOOK.html#chapter-1)** · [故事版 PDF](https://zgpeace.github.io/business-empires/business-empires-stories.pdf) · [在 GitHub 读全书](BOOK.md) · [从一张图读起](https://zgpeace.github.io/business-empires/BOOK.html#plates)
+我想写这本书，是因为我相信，商业能让一群从未谋面的人，年复一年地帮上彼此的忙。孩子在厨房里伸出一根手指，就能用上好几代人的手艺。
+
+**[读序章](https://zgpeace.github.io/business-empires/BOOK.html#opening)** · [从一张图读起](https://zgpeace.github.io/business-empires/BOOK.html#plates) · [故事版 PDF](https://zgpeace.github.io/business-empires/business-empires-stories.pdf) · [在 GitHub 读全书](BOOK.md)
+
+## 全球商业地图
+
+澳大利亚的小麦运到印度尼西亚，有些成了面条又卖回去。为什么去程和回程都有生意做？
+
+[![六大洲的贸易实例与2024年全球货物和服务贸易](history/civilization/book/narratives/plates/world.svg)](https://zgpeace.github.io/business-empires/BOOK.html#world)
+
+[看地图与出处](BOOK.md#world) · [为什么订单太多反而缺钱？](BOOK.md#bakery) · [光刻机的买主为什么还要出钱做研发？](BOOK.md#partners)
 
 ## 经典阅读版｜二十个故事
+
+[从第一章读起 · 瓦特把蒸汽机拆了](https://zgpeace.github.io/business-empires/BOOK.html#chapter-1)
 
 [![冷水喷在哪儿，烧掉的煤大不一样。点图回到瓦特手里的蒸汽机。](history/civilization/book/narratives/plates/01.svg)](https://zgpeace.github.io/business-empires/BOOK.html#plate-1)
 

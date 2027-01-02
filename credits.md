@@ -6,6 +6,14 @@
 
 各章有三种图。**历史档案**列出作者和收藏来源。**情境插画**由人工智能辅助创作，人物、动作与场所包含想象，章末史料可以核对事件经过。**图解**据各章材料用[绘图脚本](https://github.com/zgpeace/business-empires/blob/main/scripts/draw_story_plates.py)绘制。示意图省略了部分结构，数据的单位和适用范围见图注与正文。点击章名查阅对应史料。
 
+### [序章　谁替你做了早饭？](BOOK.md#notes-0)
+
+- 情境插画　[工作台上的烤面包机](history/civilization/book/narratives/art/toaster.jpg)　见序章注1、2。零件外观与人物手势为艺术想象。
+- 情境插画　[靠岸以前的电话](history/civilization/book/narratives/art/fish.jpg)　见序章注4。渔民是虚构的合成人物。
+- 图解　[全球商业地图](history/civilization/book/narratives/plates/world.svg)　见序章注2、5、6、7。陆地轮廓取自 [Natural Earth 1:110m 公版数据](https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_110m_land.geojson)，投影、线条和标记为示意，不画国界。
+- 图解　[面包店的三种流动](history/civilization/book/narratives/plates/bakery.svg)　教学订单，见序章注7。
+- 图解　[芯片生意的伙伴](history/civilization/book/narratives/plates/partners.svg)　见序章注8。三幅图均由[序章绘图脚本](https://github.com/zgpeace/business-empires/blob/main/scripts/draw_story_world.py)绘制。
+
 ### [01　瓦特把蒸汽机拆了](BOOK.md#notes-1)
 
 - 情境插画　[瓦特拆下试验机](history/civilization/book/narratives/art/watt.jpg)　见本章注1。

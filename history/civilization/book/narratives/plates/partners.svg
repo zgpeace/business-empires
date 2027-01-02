@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="715" viewBox="0 0 960 715" role="img" font-family="-apple-system, BlinkMacSystemFont, Helvetica Neue, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" data-visual-system="apple-editorial-v47">
+<title>要买的机器还没造好，谁肯先付钱？</title><desc>蔡司提供光学系统，阿斯麦制造光刻机，台积电承接英伟达的芯片设计。台积电也为阿斯麦的研发出资。</desc>
+<rect x="0" y="0" width="960" height="715" rx="0" fill="#fcfaf6"/>
+<text x="32" y="61" font-size="38" font-weight="700" fill="#142e3b" text-anchor="start" >要买的机器还没造好，谁肯先付钱？</text>
+<text x="33" y="112" font-size="27" font-weight="500" fill="#385460" text-anchor="start" >顺着蓝线看分工，再沿橙线往回走。</text>
+<text x="112" y="253" font-size="25" font-weight="500" fill="#385460" text-anchor="middle" >德国</text>
+<text x="112" y="299" font-size="35" font-weight="700" fill="#142e3b" text-anchor="middle" >蔡司</text>
+<text x="112" y="342" font-size="25" font-weight="600" fill="#006570" text-anchor="middle" >做光学系统</text>
+<text x="354" y="253" font-size="25" font-weight="500" fill="#385460" text-anchor="middle" >荷兰</text>
+<text x="354" y="299" font-size="35" font-weight="700" fill="#142e3b" text-anchor="middle" >阿斯麦</text>
+<text x="354" y="342" font-size="25" font-weight="600" fill="#006570" text-anchor="middle" >造光刻机</text>
+<text x="602" y="253" font-size="25" font-weight="500" fill="#385460" text-anchor="middle" >新竹</text>
+<text x="602" y="299" font-size="35" font-weight="700" fill="#142e3b" text-anchor="middle" >台积电</text>
+<text x="602" y="342" font-size="25" font-weight="600" fill="#006570" text-anchor="middle" >制造芯片</text>
+<text x="840" y="253" font-size="25" font-weight="500" fill="#385460" text-anchor="middle" >美国</text>
+<text x="840" y="299" font-size="35" font-weight="700" fill="#142e3b" text-anchor="middle" >英伟达</text>
+<text x="840" y="342" font-size="25" font-weight="600" fill="#006570" text-anchor="middle" >设计芯片</text>
+<path d="M61 168 Q110 214 162 168" stroke="#006570" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M83 147 L110 188 L143 139" stroke="#aa421b" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="301" y="153" width="106" height="53" rx="4" fill="#006570"/>
+<rect x="318" y="138" width="70" height="28" rx="2" fill="#385460"/>
+<rect x="322" y="177" width="37" height="14" rx="0" fill="#fcfaf6"/>
+<circle cx="387" cy="184" r="8" fill="#fcfaf6" stroke="none" stroke-width="0"/>
+<circle cx="602" cy="176" r="41" fill="#006570" stroke="none" stroke-width="0"/>
+<path d="M570 156 H634" stroke="#fcfaf6" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M582 145 V207" stroke="#fcfaf6" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M562 176 H642" stroke="#fcfaf6" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M602 136 V216" stroke="#fcfaf6" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M570 196 H634" stroke="#fcfaf6" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M622 145 V207" stroke="#fcfaf6" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="802" y="142" width="76" height="68" rx="5" fill="#006570"/>
+<rect x="818" y="155" width="43" height="42" rx="0" fill="#fcfaf6"/>
+<path d="M791 154 h98" stroke="#006570" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M791 168 h98" stroke="#006570" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M791 182 h98" stroke="#006570" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M791 196 h98" stroke="#006570" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M183 175 H275" stroke="#006570" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M275.0,175.0 l-14.9,8.2 L260.1,166.8Z" fill="#006570"/>
+<path d="M427 175 H525" stroke="#006570" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M525.0,175.0 l-14.9,8.2 L510.1,166.8Z" fill="#006570"/>
+<path d="M780 157 H660" stroke="#006570" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M660.0,157.0 l14.9,-8.2 L674.9,165.2Z" fill="#006570"/>
+<path d="M660 201 H780" stroke="#006570" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M780.0,201.0 l-14.9,8.2 L765.1,192.8Z" fill="#006570"/>
+<text x="717" y="186" font-size="20" font-weight="600" fill="#006570" text-anchor="middle" >图纸与芯片</text>
+<path d="M602 370 V423 H354 V373" stroke="#aa421b" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M354.0,366.0 l8.2,14.9 L345.8,380.9Z" fill="#aa421b"/>
+<text x="478" y="472" font-size="30" font-weight="700" fill="#aa421b" text-anchor="middle" >2012 年，台积电答应拿出两笔钱</text>
+<path d="M50 506 H910" stroke="#bdcecd" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="250" y="565" font-size="36" font-weight="700" fill="#142e3b" text-anchor="middle" >8.38 亿欧元</text>
+<text x="250" y="611" font-size="26" font-weight="500" fill="#385460" text-anchor="middle" >购买阿斯麦股份</text>
+<text x="700" y="565" font-size="36" font-weight="700" fill="#142e3b" text-anchor="middle" >2.76 亿欧元</text>
+<text x="700" y="611" font-size="26" font-weight="500" fill="#385460" text-anchor="middle" >分五年支持多项研发</text>
+<text x="480" y="680" font-size="27" font-weight="600" fill="#142e3b" text-anchor="middle" >机器早一天做好，买家也能早一天把新本领卖给客户。</text>
+</svg>

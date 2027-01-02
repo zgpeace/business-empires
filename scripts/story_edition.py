@@ -58,6 +58,7 @@ def read():
     chapter_text,rest=ms.split('<a name="conclusion"></a>')
     close,notes=rest.split('<a name="sources"></a>')
     chapters=re.split(r'<a name="chapter-(\d+)"></a>\s+## \d+　',chapter_text)[1:]
+    notes=notes.split('<a name="notes-0"></a>')[0]+'<a name="notes-1"></a>'+notes.split('<a name="notes-1"></a>')[1]
     ref_chunks=re.split(r'<a name="notes-(\d+)"></a>\s+### \d+　',notes)
     about=ref_chunks.pop(0).strip().split('\n\n')
     assert len(chapters)==len(ref_chunks)==40
@@ -88,15 +89,36 @@ def manifest(edition):
             r=rows[chapter['number']-1]
             chapter['narrative']={k:r[k] for k in ('title','cover','teaser')}
             assert chapter['slug']==r['slug']
+# Each item pairs an industry role with a choice that outlasts the individual.
+LENSES=[
+'鼓风的机器，换来更好的汽缸','炼油厂把生意做到了运输线上','电线先架好，再等下一批顾客','车卖到哪儿，备件跟到哪儿',
+'让一个工人的难题传回供应商','每天低价，顾客就不必挤在周末','银行要联手，商户也得点头','一部电影，养活银幕外的生意',
+'电话多一户，谁能接上这张网','拉出第一根光纤，还得交出几万英里','客户换机器，程序跟着走','替别人造芯片，也替客户扛风险',
+'买家与供应商一起出钱做研究','集中人手，也会让伙伴丢掉饭碗','出租电脑之后，谁负责通报故障','给工程师时间，试试自己的主意',
+'软件能借来本领，使用者仍要查证','对手之间也能分享进展','药品要走得远，检查也得跟得上','卖出仪器，还得常年供应耗材']
+def opening():
+    text=(ROOT/'BOOK.md').read_text()
+    front=text.split('<a name="opening"></a>')[1].split('<a name="chapter-1"></a>')[0].strip()
+    title,body=front.split('\n\n',1)
+    title=title.split('　',1)[1]
+    body=re.sub(r'<a name="(?:world|bakery|partners)"></a>\s+','',body)
+    refs=text.split('<a name="notes-0"></a>')[1].split('<a name="notes-1"></a>')[0].strip().split('\n\n',1)[1]
+    sources=re.findall(r'^〔(\d+)〕',refs,re.M)
+    assert list(map(int,sources))==list(range(1,9))
+    assert set(sources)==set(re.findall(r'〔(\d+)〕',body))
+    return dict(n=0,title=title,body=body,company='写在前面',refs=refs)
 def build(out):
     rows,closing,about=read()
     chapters=[];notes=[];toc=[];tiles=[]
-    for r in rows:
+    for r in [opening(),*rows]:
         n=r['n']; name=esc(r['title']); co=esc(r['company']); count={}
-        toc.append(f'<li><a href="#chapter-{n}"><span>{n:02}</span><b>{name}</b><small>{co}</small></a></li>')
-        tiles.append(f'<li><a href="#plate-{n}"><img class="diagram" loading="lazy" src="{r["plate"]}" alt=""><img class="print-scene" loading="lazy" src="{r["cover"]}" alt=""><span>{n:02}　{co}</span><b>{esc(r["topic"])}</b></a></li>')
+        target=f'chapter-{n}' if n else 'opening'
+        badge=f'{n:02}' if n else '序'
+        overline=f'第 {n:02} 章　/　{co}' if n else '序章　/　商业与生活'
+        toc.append(f'<li><a href="#{target}"><span>{badge}</span><b>{name}</b><small>{co}</small></a></li>')
+        if n:tiles.append(f'<li><a href="#plate-{n}"><img class="diagram" loading="lazy" src="{r["plate"]}" alt=""><img class="print-scene" loading="lazy" src="{r["cover"]}" alt=""><span>{n:02}　{co}　·　{LENSES[n-1]}</span><b>{esc(r["topic"])}</b></a></li>')
         seq=0
-        chap=[f'<section class="story" id="chapter-{n}"><div class="overline">第 {n:02} 章　/　{co}</div><h2>{name}</h2>']
+        chap=[f'<section class="story" id="{target}"><div class="overline">{overline}</div><h2>{name}</h2>']
         def ref(m):
             x=m[1]; count[x]=count.get(x,0)+1
             return f'<sup id="back-{n}-{x}-{count[x]}"><a href="#note-{n}-{x}" aria-label="第{n}章注{x}">{x}</a></sup>'
@@ -108,9 +130,9 @@ def build(out):
             if line.startswith('### '):chap.append('<h3>'+esc(line[4:])+'</h3>')
             elif line.startswith('!['):
                 alt,path=re.fullmatch(r'!\[(.*)\]\(([^)]+)\)',line).groups()
-                plate=path==r['plate']
+                plate=path.endswith('.svg')
                 if not plate: seq+=1
-                ident=f'plate-{n}' if plate else f'scene-{n}-{seq}'
+                ident=(f'plate-{n}' if n else Path(path).stem) if plate else f'scene-{n}-{seq}'
                 kind='plate' if plate else 'scene'
                 w,h=dimensions(path)
                 chap.append(f'<figure id="{ident}" class="{kind}"><a class="art" href="{esc(path)}" aria-label="放大图像 · {esc(alt)}"><img width="{w}" height="{h}" loading="lazy" src="{esc(path)}" alt="{esc(alt)}"></a>')
@@ -118,9 +140,9 @@ def build(out):
             else:chap.append('<p>'+re.sub(r'〔(\d+)〕',ref,esc(line))+'</p>')
         if start<len(lines): chap.append('</div>')
         chapters.append(''.join(chap)+f'<div class="tail"><a href="#notes-{n}">本章史料</a><a href="#contents">目录 ↑</a></div></section>')
-        block=[f'<section class="notes" id="notes-{n}"><h3><a href="#chapter-{n}">{n:02}　{name}</a></h3>']
+        block=[f'<section class="notes" id="notes-{n}"><h3><a href="#{target}">{badge}　{name}</a></h3>']
         for line in r['refs'].strip().split('\n\n'):
-            if line.startswith('[回到第'):continue
+            if line.startswith('[回到'):continue
             m=re.match(r'〔(\d+)〕(.*)',line,re.S)
             if m:
                 x=m[1]
@@ -139,10 +161,10 @@ def build(out):
 <header class="cover"><h1>图解商业帝国</h1>
 <p>从蒸汽机到人工智能，改变日常生活的二十个故事</p>
 <img src="history/civilization/book/narratives/art/cover.jpg" width="1122" height="1402" alt="两个时代的手艺人隔桌相望，背后是飞轮，桌上是晶圆。跨时代想象画。">
-<div class="begin"><a href="#chapter-1">翻开第一章　→</a><a href="#plates">从一张图读起　→</a></div></header>
+<div class="begin"><a href="#opening">从序章读起　→</a><a href="#world">全球商业地图　→</a></div></header>
 <section id="contents"><h2><a href="#plates" class="index-link">图解索引</a>目录</h2><ol>{''.join(toc)}<li><a href="#conclusion"><span>终</span><b>回到鸭塘边</b></a></li></ol></section>'''
     atlas=('<section id="plates"><h2>从一张图读起</h2>'
-           '<p>选一个想弄明白的问题，回到故事发生的那一刻。点正文里的图片可以放大。</p>'
+           '<p><a href="#world">全球商业地图</a>　<a href="#bakery">面包店的账期</a>　<a href="#partners">芯片伙伴</a></p><p>每幅图都能放大。点标题回到事情发生的那一刻。</p>'
            '<ul>'+''.join(tiles[:10])+'</ul>'
            '<h2 class="continuation">从一张图读起</h2><ul>'+''.join(tiles[10:])+'</ul>'
            '<a href="#contents">回到目录 ↑</a></section>')
@@ -150,5 +172,5 @@ def build(out):
 <div class="frame"><img src="{rows[0]['cover']}" alt=""></div><div class="caption"></div><div class="viewerbar"><button type="button" class="prev">上一幅</button><a class="return" href="#contents">到这段故事</a><button type="button" class="next">下一幅</button></div></dialog><script>{viewer}</script>'''
     back='<footer><a href="#contents">回到目录</a><a href="PRINT.html">300页资料册</a><a href="index.html#featured">63家企业档案</a></footer>'
     (out/'BOOK.html').write_text(top+''.join(chapters)+after+credit+''.join(notes)+atlas+back+'</article></main>'+lightbox+'</body></html>')
-    print('Story edition:',len(rows),'chapters,',sum(len(re.findall(r"^〔",r["refs"],re.M)) for r in rows),'notes')
+    print('Story edition:',len(rows),'chapters,',sum(len(re.findall(r"^〔",r["refs"],re.M)) for r in [opening(),*rows]),'notes')
 if __name__=='__main__':build(ROOT)
