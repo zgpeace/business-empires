@@ -6,25 +6,35 @@
 
 各章有三种图。**历史档案**列出作者和收藏来源。**情境插画**由人工智能辅助创作，人物、动作与场所包含想象，章末史料可以核对事件经过。**图解**据各章材料用[绘图脚本](https://github.com/zgpeace/business-empires/blob/main/scripts/draw_story_plates.py)绘制。示意图省略了部分结构，数据的单位和适用范围见图注与正文。点击章名查阅对应史料。
 
-### [序章　谁能养活一座城？](BOOK.md#notes-0)
+### [第一部　哪些技术改变了普通人的一生？](BOOK.md#notes-tech)
+
+- [芝加哥运河](history/civilization/book/narratives/art/chicago.jpg)为本书AI辅助创作的工程情境插画，人物和场景经过想象，参看第一部注1。另用本项目的[疫苗生产场景](history/civilization/visuals-v38/scenes/vaccine.jpg)和[计算器团队场景](history/civilization/deep/scene-images/08-intel-scene.jpg)，均为情境插画。
+- [小麦增产](history/civilization/book/narratives/plates/wheat.svg)、[电到农场](history/civilization/book/narratives/plates/electric-farm.svg)、[三人分红](history/civilization/book/narratives/plates/ledger-lesson.svg)、[发送照片](history/civilization/book/narratives/plates/photo-journey.svg)均为项目原创矢量图解。数据与假设见第一部注3、8、13、17、18。
+- [货轮档案照](history/civilization/deep/scene-images/84-maersk-archive.jpg)与[计算器电路板](history/civilization/deep/scene-images/08-intel-archive.jpg)沿用本页马士基、英特尔条目的署名、缩放说明及许可。见第一部注11、15。
+- [商业文明史](BUSINESS-CIVILIZATION.md)的38幅配图及许可沿用原稿，随文列出，详见本页V3.7、V4.1与V4.2等记录。
+
+### [延伸阅读　谁能养活一座城？](CITY.md)
 
 下列情境插画为历史想象，泥板文字、人物外貌和现场细节均不可作史料。全球地图采用下列 Natural Earth 陆地轮廓，按[世界与企业图解脚本](https://github.com/zgpeace/business-empires/blob/main/scripts/draw_commerce.py)及[分章图解数据](history/civilization/book/narratives/ecosystems.json)绘制。箭头不代表具体航迹。
 
-- 情境插画　[罗马广场上的面包](history/civilization/book/narratives/art/forum.jpg)　见序章注1。
-- 情境插画　[阿淑尔的家书与驴队](history/civilization/book/narratives/art/cloth.jpg)　见序章注2、3。
-- 情境插画　[底比斯西岸的停工](history/civilization/book/narratives/art/strike.jpg)　见序章注4。
-- 情境插画　[宋元泉州的码头](history/civilization/book/narratives/art/quanzhou.jpg)　见序章注6。
-- 图解　[认股人的名字和种香料的人](history/civilization/book/narratives/plates/shares.svg)　见序章注8、9。
-- 图解　[世界各地，做的是谁的生意？](history/civilization/book/narratives/plates/panorama.svg)　见序章注15、16、17。
-- 图解　[货物贸易流向](history/civilization/book/narratives/plates/corridors.svg)　见序章注15。
-- 图解　[书、货款和消息](history/civilization/book/narratives/plates/system.svg)　见序章注17。
-- 情境插画　[苏伊士运河的集装箱船](history/civilization/book/narratives/art/freight.jpg)　见序章注18。
-- 图解　[两条运河与替代航路](history/civilization/book/narratives/plates/seaways.svg)　见序章注18。
-- 情境插画　[工作台上的烤面包机](history/civilization/book/narratives/art/toaster.jpg)　见序章注11、12。零件外观与人物手势为艺术想象。
-- 情境插画　[靠岸以前的电话](history/civilization/book/narratives/art/fish.jpg)　见序章注14。渔民是虚构的合成人物。
-- 图解　[一张早餐桌的四条路线](history/civilization/book/narratives/plates/world.svg)　见序章注12、19、20、21。陆地轮廓取自 [Natural Earth 1:110m 公版数据](https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_110m_land.geojson)，投影、线条和标记为示意，不画国界。
-- 图解　[面包店的三种流动](history/civilization/book/narratives/plates/bakery.svg)　教学订单，见序章注21。
-- 图解　[芯片生意的伙伴](history/civilization/book/narratives/plates/partners.svg)　见序章注22。三幅图均由[序章绘图脚本](https://github.com/zgpeace/business-empires/blob/main/scripts/draw_story_world.py)绘制。
+- 情境插画　[罗马广场上的面包](history/civilization/book/narratives/art/forum.jpg)　见延伸阅读注1。
+- 情境插画　[阿淑尔的家书与驴队](history/civilization/book/narratives/art/cloth.jpg)　见延伸阅读注2、3。
+- 情境插画　[底比斯西岸的停工](history/civilization/book/narratives/art/strike.jpg)　见延伸阅读注4。
+- 情境插画　[宋元泉州的码头](history/civilization/book/narratives/art/quanzhou.jpg)　见延伸阅读注6。
+- 图解　[认股人的名字和种香料的人](history/civilization/book/narratives/plates/shares.svg)　见延伸阅读注8、9。
+
+### [企业篇导读　企业和它改变的生活](BOOK.md#notes-0)
+
+- 图解　[世界各地，做的是谁的生意？](history/civilization/book/narratives/plates/panorama.svg)　见导读注5、6、7。
+- 图解　[货物贸易流向](history/civilization/book/narratives/plates/corridors.svg)　见导读注5。
+- 图解　[书、货款和消息](history/civilization/book/narratives/plates/system.svg)　见导读注7。
+- 情境插画　[苏伊士运河的集装箱船](history/civilization/book/narratives/art/freight.jpg)　见导读注8。
+- 图解　[两条运河与替代航路](history/civilization/book/narratives/plates/seaways.svg)　见导读注8。
+- 情境插画　[工作台上的烤面包机](history/civilization/book/narratives/art/toaster.jpg)　见导读注1、2。零件外观与人物手势为艺术想象。
+- 情境插画　[靠岸以前的电话](history/civilization/book/narratives/art/fish.jpg)　见导读注4。渔民是虚构的合成人物。
+- 图解　[一张早餐桌的四条路线](history/civilization/book/narratives/plates/world.svg)　见导读注2、9、10、11。陆地轮廓取自 [Natural Earth 1:110m 公版数据](https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_110m_land.geojson)，投影、线条和标记为示意，不画国界。
+- 图解　[面包店的三种流动](history/civilization/book/narratives/plates/bakery.svg)　教学订单，见导读注11。
+- 图解　[芯片生意的伙伴](history/civilization/book/narratives/plates/partners.svg)　见导读注12。三幅图均由[全景绘图脚本](https://github.com/zgpeace/business-empires/blob/main/scripts/draw_story_world.py)绘制。
 
 ### [01　瓦特把蒸汽机拆了](BOOK.md#notes-1)
 

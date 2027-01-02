@@ -1,14 +1,43 @@
 # 图解商业帝国
 
-**罗马人缺粮的时候，有人把手里的面包扔了出去。他要砸的是皇帝。**
+**芝加哥人为了一杯水，改了一条河的流向。**
 
-皇帝逃回了宫。可明天靠什么让船主冒着风浪，给全城人运来下一船粮食？
+厨房里有两根管子。一根把水送来，一根把脏水带走。十九世纪的芝加哥，两根管子偏偏在城外的同一个湖里碰了头。要是把河水引到别处，住在新下游的人怎么办？
 
-[![罗马广场上，克劳狄乌斯躲避扔来的面包。情境插画。](history/civilization/book/narratives/art/forum.jpg)](https://zgpeace.github.io/business-empires/BOOK.html#opening)
+[![芝加哥运河工地，测量员与工人观察水流。依据工程背景创作的情境插画。](history/civilization/book/narratives/art/chicago.jpg)](https://zgpeace.github.io/business-empires/BOOK.html#technology)
 
-我相信，做生意可以是人与人之间一种了不起的善意。一个人能把明天的饭放心交给陌生人，才有机会用一辈子学会造桥、治病或教孩子识字。为了挣到这份放心，美索不达米亚的商人用过泥板，古埃及的工匠放下过工具，罗马的皇帝得想办法替船主分担风险。
+[从第一页读起](https://zgpeace.github.io/business-empires/BOOK.html#technology) · [全书目录](https://zgpeace.github.io/business-empires/BOOK.html#contents) · [下载故事版 PDF](https://zgpeace.github.io/business-empires/business-empires-stories.pdf) · [在 GitHub 读书稿](BOOK.md)
 
-**[从序章《谁能养活一座城？》读起](https://zgpeace.github.io/business-empires/BOOK.html#opening)** · [看图读故事](https://zgpeace.github.io/business-empires/BOOK.html#plates) · [故事版 PDF](https://zgpeace.github.io/business-empires/business-empires-stories.pdf) · [在 GitHub 读全书](BOOK.md)
+## 第一部　哪些技术改变了普通人的一生？
+
+要是明天只能先修好三样东西，我会选供水、食物供应和供电。要问过去几代人怎么把更多孩子平安养大，疫苗和抗生素就得坐到前排。衡量一项技术的分量，要看它解开了什么难题，多少人能用上，哪些行业靠它工作，影响能延续多久。
+
+| 从一件小事读起 | 它改变了什么 |
+| --- | --- |
+| [净水与排污](https://zgpeace.github.io/business-empires/BOOK.html#tech-01) | 干净的水送进来，污水安全地排出去，孩子少一次染病的机会。 |
+| [农业与灌溉](https://zgpeace.github.io/business-empires/BOOK.html#tech-02) | 同一亩地能养活更多人，一座城才留得住教师和工匠。 |
+| [疫苗与抗生素](https://zgpeace.github.io/business-empires/BOOK.html#tech-03) | 疫苗让人提前获得保护，抗生素使许多细菌感染有药可治。 |
+| [蒸汽与电力](https://zgpeace.github.io/business-empires/BOOK.html#tech-04) | 农场接上电，水泵接过了每天挑水的活。 |
+| [铁路、集装箱与冷链](https://zgpeace.github.io/business-empires/BOOK.html#tech-05) | 货物在码头少等，食物在路上少坏，生意能做到更远的地方。 |
+| [文字与印刷](https://zgpeace.github.io/business-empires/BOOK.html#tech-06) | 一位老师教人算合伙账，他的学生可以远在千里之外。 |
+| [芯片与计算机](https://zgpeace.github.io/business-empires/BOOK.html#tech-07) | 换一套指令，同一颗芯片就能接下另一份工作。 |
+| [激光、光纤与互联网](https://zgpeace.github.io/business-empires/BOOK.html#tech-08) | 手机里的一张照片，能借海底的玻璃丝去另一个大洲。 |
+
+[人工智能坐在哪一排？](https://zgpeace.github.io/business-empires/BOOK.html#tech-ai) 先看五千多名客服人员的工作记录，再问省下的时间最终归了谁。
+
+## 第二部　商业文明史
+
+### 序章｜商业文明如何演化：从泥板、货币到战争、重建与数字经济
+
+水管、铁路和光缆都得先花钱，很多年后才收得回本。几千年前，连硬币都还没有，陌生人靠什么让对方认账？
+
+[![古乌鲁克的书吏在粮仓前记账，历史场景想象图。](history/civilization/origins-images/money-account-scene.jpg)](https://zgpeace.github.io/business-empires/BUSINESS-CIVILIZATION.html#origin-money-account)
+
+[阅读完整序章和23个历史故事](https://zgpeace.github.io/business-empires/BUSINESS-CIVILIZATION.html) · [在书中连续阅读](https://zgpeace.github.io/business-empires/BOOK.html#opening) · [延伸阅读《谁能养活一座城？》](CITY.md)
+
+## 第三部　企业和它改变的生活
+
+[从一台烤面包机进入第三部](https://zgpeace.github.io/business-empires/BOOK.html#enterprise)　商店里几英镑就能买到的东西，一个人从挖矿做起，要花多少钱、走多远的路？
 
 ## 全球商业全景
 

@@ -78,8 +78,8 @@ def narrative_pages(pdf):
     pages={ref:index for index,ref in enumerate(leaves(root[1]),1)}
     assert len(pages)==len(re.findall(rb'/Type\s*/Page\b',pdf))
     dest={name.decode():pages[ref] for name,ref in re.findall(
-        rb'/(chapter-\d+|conclusion|plate-\d+|plates|opening|world|corridors|ecosystem|seaways)\s*\[\s*(\d+) 0 R /XYZ',pdf)}
-    assert len(dest)==47,dest
+        rb'/(chapter-\d+|conclusion|plate-\d+|plates|technology|tech-[a-z0-9]+|opening|origin-[a-z0-9-]+|money-evolution|enterprise|world|corridors|ecosystem|seaways)\s*\[\s*(\d+) 0 R /XYZ',pdf)}
+    assert len(dest)==82,dest
     return dest
 
 def validate_story_reader(browser, base, out):
@@ -91,8 +91,11 @@ def validate_story_reader(browser, base, out):
     page.evaluate('document.fonts.ready')
     page.evaluate("Promise.all([...document.images].map(i=>{i.loading='eager';return i.decode()}))")
     assert page.locator("section.story[id^=chapter-]").count()==20
-    assert page.locator("section.story figure img").count()>=90
-    assert page.locator("section.story figure.plate").count()==48
+    assert page.locator("section.story figure img").count()>=132
+    assert page.locator("section.story figure.plate").count()==51
+    assert page.locator("#opening .epoch").count()==24
+    assert page.locator("#opening figure .art img").count()==38
+    assert page.locator("#technology figure").count()==9
     assert page.locator("#plates li").count()==20
     assert page.locator("#networks a").count()==20
     assert page.locator("#ecosystem figcaption a[href^='#impact-']").count()==10
@@ -106,7 +109,7 @@ def validate_story_reader(browser, base, out):
     assert page.locator(".story[id^=chapter-]").evaluate_all(
         "(els)=>els.every(e=>e.querySelector('figure.scene') && e.querySelectorAll('figure.plate').length===2)")
     assert page.locator(".story:not(#conclusion):not(:has(figure))").count()==0
-    assert page.locator(".notes").count()==21
+    assert page.locator(".notes").count()==22
     assert page.locator(".notes p[id]").count()>=100
     links=page.evaluate("""[...document.querySelectorAll('a[href^="#"]')].filter(a=>!document.getElementById(a.hash.slice(1))).map(a=>a.hash)""")
     assert not links,links
@@ -140,7 +143,7 @@ def validate_story_reader(browser, base, out):
     page.locator('.notes p:target .jumps a').first.click()
     assert '#back-14-' in page.url
     page.emulate_media(media="print")
-    page.evaluate("""document.querySelectorAll('#sources a,.story figure .art').forEach(a=>{
+    page.evaluate("""document.querySelectorAll('#sources a,.story a:not([href^="#"])' ).forEach(a=>{
       if (a.origin===location.origin) a.href='https://zgpeace.github.io/business-empires'+a.pathname+a.hash;
     })""")
     target=Path(out)/PDF
@@ -148,12 +151,14 @@ def validate_story_reader(browser, base, out):
     proof=page.pdf(prefer_css_page_size=True,print_background=True,outline=True,tagged=True)
     folios=narrative_pages(proof)
     page.evaluate("""(folios)=>document.querySelectorAll('#contents a,#plates li a').forEach(a=>{
+        if (!folios[a.hash.slice(1)]) throw new Error('Missing folio '+a.hash)
         a.dataset.page=String(folios[a.hash.substring(1)])
     })""",folios)
     raw=page.pdf(path=str(target),prefer_css_page_size=True,print_background=True,outline=True,tagged=True)
     assert narrative_pages(raw)==folios,'The contents page changed after folios were added'
     pages=len(re.findall(rb'/Type\s*/Page\b',raw))
-    assert folios['opening']<folios['world']<=folios['corridors']<=folios['ecosystem']<=folios['seaways']<folios['chapter-1']
+    assert folios['technology']<=folios['tech-01']<folios['tech-ai']<folios['opening']
+    assert folios['opening']<folios['money-evolution']<folios['origin-modern']<folios['enterprise']<folios['world']<=folios['corridors']<=folios['ecosystem']<=folios['seaways']<folios['chapter-1']
     assert pages==folios['plates']+1,'Each half of the illustrated index must fit on one page'
     for i in range(1,21):
         assert folios[f'chapter-{i}']<=folios[f'plate-{i}']<folios[f'chapter-{i+1}' if i<20 else 'conclusion']

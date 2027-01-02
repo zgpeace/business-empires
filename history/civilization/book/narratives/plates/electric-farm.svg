@@ -1,0 +1,166 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="950" viewBox="0 0 1000 950" role="img" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" data-visual-system="apple-editorial-v47">
+<title>电到农场以后</title>
+<desc>美国由集中电站供电的农场占全部农场的比例，1935年前后约11%，1956年6月底为94.2%。上图示意供电后水泵、挤奶机、牛奶冷却器和饲料磨机的用途，并非各设备的普及率。</desc>
+<defs>
+<clipPath id="farm-frame"><rect x="36" y="132" width="928" height="259" rx="17"/></clipPath>
+<g id="stalk" fill="none" stroke="#587b59" stroke-width="3.6" stroke-linecap="round">
+ <path d="M0 0v-25M0 -2Q-4 -19 -13 -16M0 -4Q6 -18 13 -15M0 -12Q3 -24 9 -24M0 -13Q-2 -24 -8 -24"/>
+</g>
+<g id="fir" fill="#386963">
+ <path d="M-3 0V-29H3V0Z" fill="#314e4e"/>
+ <path d="M0 -69L-12 -39H-7L-18 -18H-11L-21 -8H21L12 -18H17L7 -39H12Z"/>
+</g>
+<g id="pole">
+ <path d="M-5 0H5L8 180H-8Z" fill="#705142"/><path d="M-5 0H-1L-2 180H-8Z" fill="#ad7855"/>
+ <path d="M-23 8L0 34L23 8" stroke="#704434" stroke-width="4" fill="none"/>
+ <rect x="-40" y="4" width="80" height="7" rx="1" fill="#775140"/>
+ <path d="M-32 4v-12M32 4v-12" stroke="#142e3b" stroke-width="6"/>
+ <path d="M-36 -4h8M28 -4h8" stroke="#195860" stroke-width="4" stroke-linecap="round"/>
+</g>
+<g id="post"><path d="M-3 0v-30l4-3 4 3v30Z" fill="#78543d"/></g>
+<g id="wire-dot"><circle r="6.5" fill="#f9f8f4" stroke="#006570" stroke-width="4"/></g>
+<g id="vial" stroke="#15303b" stroke-width="3.5">
+ <rect x="-6" y="0" width="12" height="42" rx="5" fill="#d3e6e4"/>
+ <rect x="-8" y="0" width="16" height="10" rx="3" fill="#006570"/>
+ <path d="M0 41v10" stroke-linecap="round"/>
+</g>
+<g id="flake" stroke="#006570" fill="none" stroke-width="4" stroke-linecap="round">
+ <path d="M0 -20V20M-17 -10L17 10M-17 10L17 -10M-5 -16L0 -11L5 -16M-5 16L0 11L5 16M-16 -4L-10 -6L-11 -13M16 4L10 6L11 13M-16 4L-10 6L-11 13M16 -4L10 -6L11 -13"/>
+</g>
+</defs>
+<rect width="1000" height="950" fill="#f9f8f4"/>
+<text x="36" y="66" font-size="45" font-weight="700" fill="#142e3b">电到农场以后</text>
+<text x="38" y="108" font-size="27" font-weight="500" fill="#385460">一条电线通到牛棚，除了点亮灯泡，还能替人干哪些活？</text>
+<g clip-path="url(#farm-frame)">
+ <rect x="36" y="132" width="928" height="259" fill="#dfedee"/>
+ <circle cx="853" cy="208" r="45" fill="#edbe71"/>
+ <g fill="#fff" opacity=".85">
+  <path d="M69 216Q81 198 104 205Q123 172 158 199Q174 192 193 216Z"/>
+  <path d="M479 192Q492 180 508 183Q529 156 554 181Q570 176 588 192Z"/>
+  <path d="M725 223Q739 207 756 211Q779 179 810 210Q827 203 839 223Z"/>
+ </g>
+ <path d="M36 278Q132 210 259 274Q349 201 529 277Q726 188 824 263Q941 217 981 240V389H36Z" fill="#a6c7be"/>
+ <path d="M36 290Q271 272 462 306Q681 265 826 289Q907 236 973 266V415H36Z" fill="#7daba0"/>
+ <path d="M36 301Q323 281 524 326L965 288V410H36Z" fill="#d6d79d"/>
+ <path d="M36 345Q242 276 475 314T970 299V410H36Z" fill="#8fac71"/>
+ <path d="M36 333Q220 314 470 347Q713 377 970 320V407H36Z" fill="#e6c887"/>
+ <path d="M52 403Q92 346 377 338M141 406Q184 351 393 339M241 406Q271 353 414 341M339 413Q356 358 435 344M480 409Q431 356 467 346M625 416Q477 361 488 349M809 409Q565 366 518 350M970 395Q738 375 546 352" fill="none" stroke="#c28a52" stroke-width="6"/>
+ <g>
+  <use href="#fir" transform="translate(922 317) scale(1.27)"/><use href="#fir" transform="translate(886 313) scale(.85)"/>
+  <use href="#fir" transform="translate(538 326) scale(.83)"/><use href="#fir" transform="translate(515 326) scale(1.1)"/>
+  <use href="#fir" transform="translate(41 318) scale(.8)"/><use href="#fir" transform="translate(73 314) scale(.53)"/>
+ </g>
+ <g transform="translate(559 212)">
+  <path d="M0 16H59V122H0Z" fill="#f7efdb"/>
+  <path d="M30 16H59V122H30Z" fill="#c2d1ca"/>
+  <path d="M0 16Q0 -13 30 -13T59 16Z" fill="#335360"/>
+  <path d="M0 16H59M0 39H59M0 61H59M0 82H59M0 103H59" stroke="#7a999c" stroke-width="3"/>
+  <path d="M10 20V119M21 20V119M10 29H21M10 42H21M10 55H21M10 68H21M10 81H21M10 94H21M10 107H21" fill="none" stroke="#345061" stroke-width="3"/>
+ </g>
+ <g>
+  <path d="M606 269H866V347H606Z" fill="#913b27"/>
+  <path d="M703 203L813 204L849 231L874 275L755 278Z" fill="#254957"/>
+  <path d="M703 203L813 204L849 231H718Z" fill="#41636c"/>
+  <path d="M738 200V177H761V204M731 178L750 163L768 178" fill="#f9f4e3" stroke="#29414b" stroke-width="4"/>
+  <path d="M749 184V195M773 238H845M779 252H856M786 264H860" stroke="#648086" stroke-width="3.5"/>
+  <path d="M607 347V271L637 227L687 202L740 229L768 273V347Z" fill="#c85d3f"/>
+  <path d="M597 275L634 226L687 198L742 226L777 276" fill="none" stroke="#153440" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M602 277L638 231L687 205L738 231L773 277M608 270V345M765 268V345M610 277H765" fill="none" stroke="#fef6dc" stroke-width="5"/>
+  <path d="M622 280V341M634 280V341M739 280V341M751 280V341" stroke="#a8442d" stroke-width="2"/>
+  <path d="M648 347V283H725V347Z" fill="#7d3726" stroke="#fdf4df" stroke-width="5"/>
+  <path d="M686 282V347M649 285L684 345M684 285L650 345M690 285L723 345M723 285L690 345" stroke="#fdf4df" stroke-width="4"/>
+  <path d="M675 238H700V260H675ZM787 291H810V310H787ZM827 291H850V310H827Z" fill="#193c48" stroke="#f7e8c9" stroke-width="4"/>
+  <path d="M687 239V259M798 291V310M838 291V310" stroke="#f7e8c9" stroke-width="3"/>
+ </g>
+ <path d="M630 397L670 350H710L798 397Z" fill="#f7e0ae"/>
+ <path d="M785 409Q884 320 976 313V411Z" fill="#91ad72"/>
+ <g stroke="#755440" stroke-width="4">
+  <path d="M740 339L968 313M740 347L969 323M36 311L378 336M36 318L378 345" />
+ </g>
+ <g>
+  <use href="#post" x="747" y="357"/><use href="#post" x="799" y="351"/><use href="#post" x="854" y="345"/><use href="#post" x="910" y="339"/>
+  <use href="#post" x="57" y="334"/><use href="#post" x="135" y="339"/><use href="#post" x="215" y="344"/><use href="#post" x="307" y="351"/>
+  <use href="#stalk" x="829" y="391"/><use href="#stalk" x="866" y="382"/><use href="#stalk" x="902" y="373"/><use href="#stalk" x="938" y="364"/>
+  <use href="#stalk" x="915" y="397"/><use href="#stalk" x="958" y="388"/>
+ </g>
+ <g stroke="#234753" fill="none" stroke-width="2.6">
+  <path d="M34 273Q69 281 94 245Q145 270 204 210Q286 235 389 159Q516 218 647 215"/>
+  <path d="M36 279Q78 285 113 245Q185 276 241 210Q346 245 453 159Q542 180 647 215"/>
+ </g>
+ <use href="#pole" transform="translate(104 247) scale(.32)"/>
+ <use href="#pole" transform="translate(222 215) scale(.62)"/>
+ <use href="#pole" transform="translate(421 167) scale(1.08)"/>
+ <g stroke="#1b424f" stroke-width="3.3" fill="none">
+  <path d="M456 159Q476 180 456 202V219M420 219H474M420 253H471"/>
+  <rect x="437" y="207" width="35" height="54" rx="8" fill="#f5f1df"/>
+  <path d="M432 212H477M443 227H466M443 235H466M443 243H466"/>
+  <path d="M472 247Q561 276 609 270" stroke-width="3"/>
+ </g>
+</g>
+<path d="M454 262V417M150 445V417H850V445M382 417V445M618 417V445" fill="none" stroke="#006570" stroke-width="4" stroke-linejoin="round"/>
+<use href="#wire-dot" x="150" y="417"/><use href="#wire-dot" x="382" y="417"/><use href="#wire-dot" x="618" y="417"/><use href="#wire-dot" x="850" y="417"/>
+<!-- Pump and trough -->
+<g transform="translate(150 449)" stroke="#142e3b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M-70 113H82" stroke="#9fb6b8"/>
+ <path d="M-35 100V61H-9V17H41Q60 17 60 34V40" fill="none" stroke-width="15"/>
+ <path d="M-35 100V61H-9V17H41Q60 17 60 34V40" fill="none" stroke="#c9dfde" stroke-width="7"/>
+ <rect x="-76" y="38" width="61" height="42" rx="12" fill="#006570"/>
+ <path d="M-62 46V71M-50 46V71M-38 46V71" stroke="#b8e0d9" stroke-width="3"/>
+ <circle cx="-8" cy="60" r="24" fill="#deede6"/>
+ <circle cx="-8" cy="60" r="11" fill="#006570"/>
+ <path d="M-73 81H-17V90H-73ZM-52 90V112M-18 90V112"/>
+ <path d="M15 78H83L76 112H22Z" fill="#a2cfce"/>
+ <path d="M60 51V67M49 57V64M70 60V69M28 91Q37 85 45 91T64 91" stroke="#007789" fill="none" stroke-width="4.5"/>
+</g>
+<!-- Milking machine -->
+<g transform="translate(382 449)" stroke="#142e3b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M-79 113H75" stroke="#9fb6b8"/>
+ <path d="M-68 54L-58 40H-18L-7 55V103Q-7 112 -18 112H-58Q-68 112 -68 103Z" fill="#dfe9e4"/>
+ <path d="M-65 39H-11M-69 57H-8M-68 101H-9M-49 29H-27V39H-49Z" fill="#6c9ea0"/>
+ <path d="M-65 62V43Q-65 14 -38 14Q-12 14 -12 42V62" fill="none"/>
+ <path d="M-38 64Q-56 89 -38 89Q-20 89 -38 64Z" stroke="none" fill="#006570"/>
+ <path d="M-27 34C-2 24 -9 106 29 105Q51 105 51 81M23 63Q24 81 49 81Q72 81 73 63M40 58Q42 69 52 76M57 58L51 79" fill="none" stroke-width="5"/>
+ <use href="#vial" x="21" y="15"/><use href="#vial" x="39" y="6"/><use href="#vial" x="57" y="6"/><use href="#vial" x="75" y="15"/>
+</g>
+<!-- Milk cooler -->
+<g transform="translate(618 449)" fill="#d3e6e3" stroke="#142e3b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M-81 113H82" stroke="#9fb6b8"/>
+ <path d="M-53 85V111H-40V85M43 85V111H56V85" fill="#526f74"/>
+ <rect x="-72" y="19" width="146" height="76" rx="28"/>
+ <path d="M-23 19V8H24V19M-30 7H31M-51 27V86M53 27V86"/>
+ <path d="M70 79H86V93M80 91H92" fill="none"/>
+ <use href="#flake" x="1" y="57"/>
+</g>
+<!-- Feed mill -->
+<g transform="translate(850 449)" stroke="#142e3b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+ <path d="M-82 113H86" stroke="#9fb6b8"/>
+ <path d="M-72 11H13L-13 51H-47Z" fill="#d5e6df"/>
+ <path d="M-77 11H18" stroke-width="7"/>
+ <rect x="-67" y="51" width="74" height="41" rx="8" fill="#08757b"/>
+ <path d="M-58 94L-65 111M-4 94L2 111M7 57H29L47 74L37 82L17 70H7Z" fill="#bcd8d4"/>
+ <circle cx="-31" cy="70" r="15" fill="#f9f8f4"/>
+ <circle cx="-31" cy="70" r="5" fill="#142e3b"/>
+ <path d="M19 106Q30 95 40 97L51 88L60 91L72 102L84 110H16Z" fill="#ebbe74" stroke="#a3562b"/>
+ <path d="M-46 24L-42 28M-32 35L-28 31M-17 23L-21 26M46 84L50 86M57 103L59 103M40 105L41 105" stroke="#a3562b"/>
+</g>
+<g text-anchor="middle" fill="#142e3b" font-size="31" font-weight="700">
+ <text x="150" y="609">抽水</text><text x="382" y="609">挤奶</text><text x="618" y="609">冷藏</text><text x="850" y="609">磨饲料</text>
+</g>
+<g text-anchor="middle" fill="#385460" font-size="24">
+ <text x="150" y="648">少提几趟水</text><text x="382" y="648">双手不用反复挤</text><text x="618" y="648">鲜奶及时降温</text><text x="850" y="648">谷粒打碎喂牛</text>
+</g>
+<path d="M36 682H964" stroke="#b9cac8" stroke-width="2"/>
+<text x="36" y="733" fill="#142e3b" font-size="32" font-weight="700">美国有多少农场用上了电站送来的电？</text>
+<g fill="#142e3b" font-size="27" font-weight="500">
+ <text x="36" y="796">1935 年前后</text><text x="36" y="862">1956 年 6 月底</text>
+</g>
+<g fill="#dce7e5">
+ <rect x="250" y="774" width="540" height="22"/><rect x="250" y="840" width="540" height="22"/>
+</g>
+<rect x="250" y="774" width="59.4" height="22" fill="#af512c"/>
+<rect x="250" y="840" width="508.68" height="22" fill="#006570"/>
+<g font-size="34" font-weight="700" text-anchor="end">
+ <text x="960" y="798" fill="#9b4021">约 11%</text><text x="960" y="864" fill="#006570">94.2%</text>
+</g>
+<text x="36" y="918" font-size="22" fill="#455963">据美国农业普查汇编。整条代表全美农场，深色只表示供电，未统计设备普及率。</text>
+</svg>

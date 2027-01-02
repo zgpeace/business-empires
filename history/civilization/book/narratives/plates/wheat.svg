@@ -1,0 +1,172 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="980" viewBox="0 0 1000 980" role="img" aria-labelledby="ttl desc" font-family="Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif" fill="#142e3b" data-visual-system="apple-editorial-v47">
+<title id="ttl">小麦多收了六成，田里发生了什么？</title>
+<desc id="desc">印度1964至1965和1969至1970两个农业年度。两幅插画的宽度按种植面积、高度按平均单产绘制，面积近似代表总产量。种植面积从1342万增至1663万公顷，每公顷产量从913增至1208公斤，年总产量从1226万增至2009万吨，灌溉面积占比从36.76%增至51.14%。不能据此分离各项技术的效果。</desc>
+<defs>
+  <linearGradient id="sky" x1="0" x2="0" y1="0" y2="1">
+    <stop stop-color="#f0c77f"/><stop offset="1" stop-color="#ffe9b8"/>
+  </linearGradient>
+  <linearGradient id="crop" x1="0" x2="0" y1="0" y2="1">
+    <stop stop-color="#f1bc55"/><stop offset="1" stop-color="#bc6227"/>
+  </linearGradient>
+  <g id="ear" stroke-linecap="round">
+    <path d="M0 0Q-1 -28 0 -57M0 -24q-4 -8 -13 -12M0 -17q6 -11 13 -15" fill="none" stroke="currentColor" stroke-width="2"/>
+    <path fill="currentColor" d="M0 -47q-5 -7 0 -15q5 10 0 15M0 -40Q-8 -42 -8 -52Q0 -49 0 -40M0 -40Q8 -42 8 -52Q0 -49 0 -40M0 -32Q-8 -34 -8 -44Q0 -41 0 -32M0 -32Q8 -34 8 -44Q0 -41 0 -32M0 -24Q-8 -26 -8 -36Q0 -33 0 -24M0 -24Q8 -26 8 -36Q0 -33 0 -24"/>
+  </g>
+  <g id="row">
+    <use xlink:href="#ear" transform="translate(3 18) rotate(-11) scale(.79)"/>
+    <use xlink:href="#ear" transform="translate(12 20) rotate(6) scale(.95)"/>
+    <use xlink:href="#ear" transform="translate(20 13) rotate(8) scale(.73)"/>
+    <use xlink:href="#ear" transform="translate(36 22) rotate(-6)"/>
+    <use xlink:href="#ear" transform="translate(48 19) rotate(12) scale(.78)"/>
+    <use xlink:href="#ear" transform="translate(67 21) rotate(-4) scale(.96)"/>
+    <use xlink:href="#ear" transform="translate(75 20) rotate(9) scale(.67)"/>
+    <use xlink:href="#ear" transform="translate(90 25) rotate(-8) scale(1.07)"/>
+  </g>
+  <g id="wheat" color="#fada83">
+    <use xlink:href="#row"/>
+    <use xlink:href="#row" x="99"/>
+    <use xlink:href="#row" x="198"/>
+    <use xlink:href="#row" x="297"/>
+    <use xlink:href="#row" x="396"/>
+  </g>
+  <g id="tree" fill="#57746a">
+    <path d="M-3 0L-1 -43H2L3 0ZM0 -13L-13 -28L1 -18L16 -30L2 -14Z"/>
+    <path d="M-15 -21Q-29 -22 -26 -33Q-28 -41 -17 -43Q-15 -54 -5 -49Q4 -64 13 -49Q28 -48 25 -34Q39 -18 12 -21L0 -24Z"/>
+  </g>
+  <g id="farm">
+    <path d="M0 0V-20H31V0Z" fill="#fce5ad"/>
+    <path d="M31 0V-20L41 -30L52 -20V0Z" fill="#cc8445"/>
+    <path d="M-4 -19L6 -31H43L31 -19Z" fill="#85522b"/>
+    <path d="M36 0V-15H45V0ZM5 -13H11V-7H5ZM18 -13H24V-7H18Z" fill="#21454a"/>
+  </g>
+  <g id="flight" fill="none" stroke="#805544" stroke-linecap="round" stroke-width="2.6">
+    <path d="M0 0q7 -3 12 4q3 -7 11 -8M36 -11q5 -3 10 3q3 -6 9 -7M45 6q3 -1 7 3q3 -6 9 -6"/>
+  </g>
+  <g id="harvest">
+    <rect x="0" y="0" width="410" height="139" fill="url(#crop)"/>
+    <path d="M0 3Q102 12 211 1Q333 -6 410 4V10H0Z" fill="#c48a39"/>
+    <path d="M0 21L179 8L0 34ZM0 65L196 8L0 80ZM0 105L205 9L78 103ZM140 108L211 8L190 108ZM259 117L218 8L310 115ZM410 110L225 9L410 86ZM410 60L248 8L410 42ZM410 30L247 6L410 21Z" fill="#ffcf61" />
+    <path d="M0 84Q125 54 211 62Q305 69 410 54V132H0Z" fill="#bd6329"/>
+    <use xlink:href="#wheat" transform="translate(0 76) scale(.87 .52)"/>
+  </g>
+  <g id="foreground">
+    <path d="M0 11Q130 -18 251 7Q348 11 410 -13V44H0Z" fill="#8d4927"/>
+    <g color="#ffe193">
+      <use xlink:href="#row" transform="translate(0 25)"/>
+      <use xlink:href="#row" transform="translate(99 22)"/>
+      <use xlink:href="#row" transform="translate(198 23)"/>
+      <use xlink:href="#row" transform="translate(297 22)"/>
+      <use xlink:href="#row" transform="translate(396 20)"/>
+    </g>
+  </g>
+  <g id="bundle">
+    <path d="M-32 -78Q-14 -86 0 -79Q12 -86 32 -77L9 -35L26 0H-24L-8 -35Z" fill="#e7a334" stroke="#975125" stroke-width="2"/>
+    <path d="M-22 -77L-6 -36L-17 0M-14 -81L-3 -34L-6 -3M0 -80V0M13 -79L4 -36L11 -2M23 -74L6 -36L17 -1" fill="none" stroke="#ffdd7b" stroke-width="3"/>
+    <path d="M-10 -40Q0 -35 11 -40L10 -33Q0 -28 -11 -34Z" fill="#6b4526"/>
+    <g color="#a85625">
+      <use xlink:href="#ear" transform="translate(-15 -54) rotate(-35) scale(.62)"/>
+      <use xlink:href="#ear" transform="translate(-9 -57) rotate(-20) scale(.64)"/>
+      <use xlink:href="#ear" transform="translate(0 -58) rotate(4) scale(.63)"/>
+      <use xlink:href="#ear" transform="translate(10 -53) rotate(21) scale(.65)"/>
+      <use xlink:href="#ear" transform="translate(15 -51) rotate(33) scale(.63)"/>
+    </g>
+  </g>
+  <g id="reaper">
+    <path d="M-20 -47L-26 -17L-48 5L-36 10L-11 -9L-3 -37L11 -17L13 7L28 7L22 -23L11 -51Z" fill="#183e48"/>
+    <path d="M-23 -47Q-22 -89 17 -105L33 -90Q8 -79 13 -44Z" fill="#076571"/>
+    <path d="M-23 -48Q-14 -71 12 -74L12 -41L-29 -36Z" fill="#fbebc3"/>
+    <path d="M19 -105L25 -114L44 -110L42 -100L46 -96L43 -94L41 -85L31 -86L25 -93Z" fill="#784027"/>
+    <path d="M16 -106Q12 -120 29 -123Q46 -125 48 -111L33 -109L23 -102L19 -93L13 -97Z" fill="#d75e28"/>
+    <path d="M15 -108Q33 -118 47 -115M21 -104L35 -110" fill="none" stroke="#ffd28d" stroke-width="2.7"/>
+    <path d="M15 -91Q45 -81 65 -62L68 -52L61 -51L56 -58L9 -77Z" fill="#8b4d2f"/>
+    <path d="M9 -98L34 -89L29 -73L1 -79Z" fill="#124756"/>
+    <path d="M5 -84L19 -43L51 -20L53 -13L46 -10L41 -15L10 -32L-6 -74Z" fill="#704029"/>
+    <path d="M-9 -85Q-8 -99 4 -94L15 -68L-3 -62Z" fill="#208883"/>
+    <path d="M40 -23L63 -6" fill="none" stroke="#513b2a" stroke-width="6" stroke-linecap="round"/>
+    <path d="M57 -15Q91 -15 88 -48Q104 -15 61 -7Z" fill="#fff2cd" stroke="#634327" stroke-width="1.6"/>
+    <g color="#94572b">
+      <use xlink:href="#ear" transform="translate(62 2) rotate(-5) scale(1.16)"/>
+      <use xlink:href="#ear" transform="translate(65 2) rotate(2) scale(1.29)"/>
+      <use xlink:href="#ear" transform="translate(58 2) rotate(15) scale(1.25)"/>
+    </g>
+  </g>
+  <clipPath id="left"><rect x="0" y="0" width="322.08" height="200.86"/></clipPath>
+  <clipPath id="right"><rect x="0" y="0" width="399.12" height="265.76"/></clipPath>
+</defs>
+<rect width="1000" height="980" fill="#f9f8f4"/>
+<text x="34" y="61" font-size="43" font-weight="700">小麦多收了六成，田里发生了什么？</text>
+<text x="36" y="108" font-size="26" fill="#385460">印度两个农业年度。画面越宽，麦田越多。画面越高，每公顷收得越多。</text>
+<path d="M36 133H964" fill="none" stroke="#b5cbc8" stroke-width="2"/>
+<!-- Identical plot scales across both years: x=0.24 units per 10,000 hectares, y=0.22 units per kg/ha. Both share y=500. -->
+<g transform="translate(102 299.14)" clip-path="url(#left)">
+  <rect width="322.08" height="200.86" fill="url(#sky)"/>
+  <circle cx="218" cy="53" r="37" fill="#fff5cf"/>
+  <use xlink:href="#flight" transform="translate(105 30) scale(.8)"/>
+  <path d="M-2 65Q43 28 114 57Q171 74 220 60Q284 44 325 54V95H-2Z" fill="#b59b66"/>
+  <path d="M-5 71Q58 53 123 73T324 69V88H-5Z" fill="#7a855d"/>
+  <use xlink:href="#tree" transform="translate(28 81) scale(1.04)"/>
+  <use xlink:href="#tree" transform="translate(303 83) scale(.72)"/>
+  <use xlink:href="#farm" transform="translate(252 82) scale(.78)"/>
+  <use xlink:href="#harvest" y="77"/>
+  <use xlink:href="#bundle" transform="translate(237 164) scale(.67)"/>
+  <use xlink:href="#bundle" transform="translate(267 176) rotate(9) scale(.62)"/>
+  <use xlink:href="#reaper" transform="translate(101 178) scale(.98)"/>
+  <use xlink:href="#foreground" y="174"/>
+</g>
+<g transform="translate(566 234.24)" clip-path="url(#right)">
+  <rect width="399.12" height="265.76" fill="url(#sky)"/>
+  <circle cx="292" cy="78" r="48" fill="#fff5cf"/>
+  <use xlink:href="#flight" transform="translate(135 51)"/>
+  <path d="M-2 98Q50 92 105 116T257 106Q312 79 402 94V149H-2Z" fill="#b8a470"/>
+  <path d="M-2 117Q91 103 168 122Q233 141 283 117T402 109V152H-2Z" fill="#7b8a66"/>
+  <use xlink:href="#tree" transform="translate(32 147) scale(1.32)"/>
+  <use xlink:href="#tree" transform="translate(84 149) scale(.85)"/>
+  <use xlink:href="#tree" transform="translate(378 146)"/>
+  <use xlink:href="#farm" transform="translate(104 145)"/>
+  <use xlink:href="#farm" transform="translate(324 148) scale(.77)"/>
+  <use xlink:href="#harvest" y="142"/>
+  <use xlink:href="#reaper" transform="translate(75 214) scale(.6)"/>
+  <use xlink:href="#bundle" transform="translate(303 221) rotate(9) scale(.91)"/>
+  <use xlink:href="#bundle" transform="translate(345 235) rotate(-9) scale(.76)"/>
+  <use xlink:href="#bundle" transform="translate(285 238) rotate(-16) scale(.74)"/>
+  <use xlink:href="#reaper" transform="translate(172 238) scale(1.24)"/>
+  <use xlink:href="#foreground" y="239"/>
+</g>
+<g text-anchor="middle" font-weight="700">
+  <text x="263" y="217" font-size="30">1964–65</text>
+  <text x="263" y="271" font-size="40" fill="#a74219">1226 万吨</text>
+  <text x="766" y="169" font-size="30">1969–70</text>
+  <text x="766" y="217" font-size="40" fill="#a74219">2009 万吨</text>
+</g>
+<g fill="none" stroke="#006570" stroke-width="2.5">
+  <path d="M81 299.14H95M88 299.14V500M81 500H95M545 234.24H559M552 234.24V500M545 500H559"/>
+  <path d="M102 511V525M102 518H424.08M424.08 511V525M566 511V525M566 518H965.12M965.12 511V525"/>
+</g>
+<g fill="#006570" text-anchor="middle" font-size="21">
+  <text x="46" y="371">每公顷</text><text x="46" y="412" font-size="30" font-weight="700">913</text><text x="46" y="444">公斤</text>
+  <text x="499" y="336">每公顷</text><text x="499" y="377" font-size="30" font-weight="700">1208</text><text x="499" y="409">公斤</text>
+  <text x="263" y="559" font-size="29" font-weight="700">1342 万公顷</text><text x="766" y="559" font-size="29" font-weight="700">1663 万公顷</text>
+</g>
+<g font-weight="700" text-anchor="middle">
+  <text x="162" y="631" font-size="29">麦田面积</text>
+  <text x="162" y="688" font-size="42" fill="#006570">1.24 倍</text>
+  <text x="332" y="663" font-size="41">×</text>
+  <text x="500" y="631" font-size="29">每公顷收成</text>
+  <text x="500" y="688" font-size="42" fill="#006570">1.32 倍</text>
+  <text x="668" y="663" font-size="41">≈</text>
+  <text x="838" y="631" font-size="29">小麦总产量</text>
+  <text x="838" y="688" font-size="42" fill="#a74219">1.64 倍</text>
+</g>
+<path d="M36 725H964" stroke="#b5cbc8" stroke-width="2"/>
+<path d="M58 753Q47 771 41 782A20 20 0 1 0 76 782Z" fill="#006570"/>
+<path d="M47 790Q48 799 57 801" fill="none" stroke="white" stroke-width="3" stroke-linecap="round"/>
+<text x="98" y="786" font-size="27" font-weight="700">灌溉面积占比</text>
+<g font-size="24" fill="#385460">
+  <text x="318" y="768">1964–65</text><text x="318" y="818">1969–70</text>
+  <path d="M442 760H829M442 810H829" stroke="#e0e7e1" stroke-width="17"/>
+  <path d="M442 760H584.2612M442 810H639.9118" stroke="#006570" stroke-width="17"/>
+  <text x="958" y="768" font-weight="700" text-anchor="end">36.76%</text><text x="958" y="818" font-weight="700" text-anchor="end">51.14%</text>
+</g>
+<text x="36" y="886" font-size="26" font-weight="700">灌溉也扩大了。光看这两年，算不出多收的小麦有多少该归功于化肥。</text>
+<text x="36" y="941" font-size="22" fill="#385460">印度农业部《农业统计一览》2021年版，表2.5(a)。倍数以1964–65年度为基准。</text>
+</svg>
