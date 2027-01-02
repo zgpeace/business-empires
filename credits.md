@@ -923,3 +923,7 @@
 ## V4.6 AI科学与生成式AI
 
 - [AlphaFold 3科学场景](history/civilization/ai-frontier/google-alphafold3.jpg)：原创科学示意，非实拍、非真实结构或模型预测；[Nature论文](https://doi.org/10.1038/s41586-024-07487-w)。OpenAI经典场景沿用V3.6原创图。
+
+## 经典阅读版（V4.8）
+
+`history/civilization/book/figures/` 的21张矢量机制图为本项目原创教学图，由 `scripts/generate_book_edition.py` 生成，源数据为 `history/civilization/book/stories.txt`。不包含第三方图片，不是历史照片或产品外观复刻。正文复用原有历史档案及明确标注的艺术复原；原始来源、署名与许可仍见上文及每篇场景图注。IBM深蓝及因美纳2024场景明确作为后续相关事件而非核心事件现场。

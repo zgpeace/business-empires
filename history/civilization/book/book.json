@@ -1,0 +1,324 @@
+{
+  "title": "经典阅读版｜20个改变生活的故事",
+  "path": "BOOK.md",
+  "diagram": "history/civilization/book/figures/overview.svg",
+  "parts": [
+    {
+      "title": "机器取得力量",
+      "theme": "能源、动力和基础设施",
+      "description": "没有稳定的动力，工业无法扩大。01—03章节追踪热、油、电如何转变为可靠供给。",
+      "chapters": [
+        {
+          "number": 1,
+          "slug": "60-boulton-watt",
+          "short": "博尔顿与瓦特",
+          "title": "满月之夜，蒸汽为什么能走出矿井？",
+          "year": "1765—1800年｜格拉斯哥、伯明翰",
+          "principle": "把发明转成可交付、可计价、可维护的系统；合作弥合个人能力的缺口。",
+          "sceneImage": "history/civilization/deep/scene-images/60-boulton-watt-scene.jpg",
+          "sceneKind": "原创历史场景复原",
+          "sceneCaption": "1770年代，英国伯明翰Soho House：瓦特与博尔顿等月光社成员，在满月附近的聚会中讨论改良蒸汽机；桌面模型与工艺器物象征科学与制造的结合。无会议纪要，画面为合成艺术想象。",
+          "path": "history/civilization/book/01-60-boulton-watt.md",
+          "diagram": "history/civilization/book/figures/01-60-boulton-watt.svg",
+          "family": "能源与动力"
+        },
+        {
+          "number": 2,
+          "slug": "56-standard-oil",
+          "short": "标准石油",
+          "title": "一桶油怎样变便宜，又怎样成为垄断？",
+          "year": "1870—1911年｜美国克利夫兰及全国铁路网",
+          "principle": "降低中间成本可以创造价值，但利用入口权力堵住对手，不等于创新。",
+          "sceneImage": "history/civilization/deep/scene-images/56-standard-oil-archive.jpg",
+          "sceneKind": "历史档案",
+          "sceneCaption": "1904年9月7日乌多·凯普勒发表于《Puck》的历史讽刺画《Next!》，以章鱼象征标准石油市场力量；是当时观点而非客观现场，早于1911年判决。",
+          "path": "history/civilization/book/02-56-standard-oil.md",
+          "diagram": "history/civilization/book/figures/02-56-standard-oil.svg",
+          "family": "能源与动力"
+        },
+        {
+          "number": 3,
+          "slug": "69-westinghouse",
+          "short": "西屋电气",
+          "title": "怎样把瀑布的力量送进一座城市？",
+          "year": "1880年代—1896年｜尼亚加拉瀑布",
+          "principle": "降低远距离传递成本，比单独改进终端设备更可能创造新产业。",
+          "sceneImage": "history/civilization/deep/scene-images/69-westinghouse-archive.jpg",
+          "sceneKind": "历史档案",
+          "sceneCaption": "1904年尼亚加拉爱德华·迪恩·亚当斯电厂的西屋交流发电机档案照片，电厂始建于1895年；非1895年首台投运瞬间。",
+          "path": "history/civilization/book/03-69-westinghouse.md",
+          "diagram": "history/civilization/book/figures/03-69-westinghouse.svg",
+          "family": "能源与动力"
+        }
+      ]
+    },
+    {
+      "title": "生产与交易变成系统",
+      "theme": "制造、流通、金融、文化",
+      "description": "机器要与人、工厂、门店、规则及故事连接，规模才能真正走进生活。",
+      "chapters": [
+        {
+          "number": 4,
+          "slug": "59-ford",
+          "short": "福特",
+          "title": "汽车走向普通家庭，为什么还要给工人加薪？",
+          "year": "1908—1914年｜密歇根高地公园",
+          "principle": "工序瓶颈与人的留任是同一条生产线上的成本；效率进步要同时衡量劳动质量。",
+          "sceneImage": "history/civilization/deep/scene-images/59-ford-scene.jpg",
+          "sceneKind": "原创历史场景复原",
+          "sceneCaption": "1914年，美国密歇根州高地公园：工人到福特工厂寻求工作，工厂与早期汽车表现五美元日薪背后的留工与生产问题。",
+          "path": "history/civilization/book/04-59-ford.md",
+          "diagram": "history/civilization/book/figures/04-59-ford.svg",
+          "family": "材料、工程与制造"
+        },
+        {
+          "number": 5,
+          "slug": "67-toyota",
+          "short": "丰田",
+          "title": "没有福特那么大的市场，丰田为什么反而敢少生产？",
+          "year": "1930年代—战后数十年｜日本爱知",
+          "principle": "由真实需求拉动生产，把质量问题暴露在发生之处；对不可替代供应留出韧性。",
+          "sceneImage": "history/civilization/selection-scenes/67-toyota.jpg",
+          "sceneKind": "原创历史场景复原",
+          "sceneCaption": "1950年代｜日本爱知县，丰田工厂｜大野耐一、丰田喜一郎及生产团队。按史料事件绘制的艺术示意，人物细节及具体构图非实拍。",
+          "path": "history/civilization/book/05-67-toyota.md",
+          "diagram": "history/civilization/book/figures/05-67-toyota.svg",
+          "family": "材料、工程与制造"
+        },
+        {
+          "number": 6,
+          "slug": "32-walmart",
+          "short": "沃尔玛",
+          "title": "小镇超市怎样把低价变成一张全国供应网？",
+          "year": "1962年起｜美国阿肯色州",
+          "principle": "把节约的总供应链成本分给消费者，才能使低价长期成立；价格背后的人也要计量。",
+          "sceneImage": "history/civilization/selection-scenes/32-walmart.jpg",
+          "sceneKind": "原创历史场景复原",
+          "sceneCaption": "1962—1972｜美国阿肯色州罗杰斯／本顿维尔｜山姆·沃尔顿 Sam Walton。按史料事件绘制的艺术示意，人物细节及具体构图非实拍。",
+          "path": "history/civilization/book/06-32-walmart.md",
+          "diagram": "history/civilization/book/figures/06-32-walmart.svg",
+          "family": "消费与流通"
+        },
+        {
+          "number": 7,
+          "slug": "137-visa",
+          "short": "Visa",
+          "title": "一张银行卡为什么能在陌生商店付款？",
+          "year": "1958年起｜美国及跨境支付网络",
+          "principle": "先创造让陌生人共同遵守的规则，再扩大网络；必须制衡收费、排他与风险。",
+          "sceneImage": "history/civilization/deep/scene-images/137-visa-scene.jpg",
+          "sceneKind": "原创历史场景复原",
+          "sceneCaption": "1970年代，美国零售店：顾客、商户、早期银行卡与纸质签购单，表现同一张卡在不同商户使用的支付网络。",
+          "path": "history/civilization/book/07-137-visa.md",
+          "diagram": "history/civilization/book/figures/07-137-visa.svg",
+          "family": "金融、风险与资本"
+        },
+        {
+          "number": 8,
+          "slug": "16-disney",
+          "short": "迪士尼",
+          "title": "为什么一部动画片能变成整个乐园？",
+          "year": "1937—1955年｜美国好莱坞、阿纳海姆",
+          "principle": "让一个有价值的故事跨媒介成长，而不是把同一内容重复收费；品牌依赖创作质量和可信体验。",
+          "sceneImage": "history/civilization/selection-scenes/16-disney.jpg",
+          "sceneKind": "原创历史场景复原",
+          "sceneCaption": "1937｜美国好莱坞，Carthay Circle Theatre｜沃尔特·迪士尼 Walt Disney、Roy Disney及动画制作团队。按史料事件绘制的艺术示意，人物细节及具体构图非实拍。",
+          "path": "history/civilization/book/08-16-disney.md",
+          "diagram": "history/civilization/book/figures/08-16-disney.svg",
+          "family": "媒体与文化娱乐"
+        }
+      ]
+    },
+    {
+      "title": "把信息做成基础设施",
+      "theme": "通信、光、计算、精密制造",
+      "description": "信号、晶体管、兼容性与工艺分别解决信息的传送、处理和复制。",
+      "chapters": [
+        {
+          "number": 9,
+          "slug": "57-bell-system",
+          "short": "贝尔系统",
+          "title": "为什么电话公司会发明电脑的心脏？",
+          "year": "1876—1947年及以后｜美国",
+          "principle": "稳定业务可以承担长期的未知研究；公共规则和知识扩散使成果远远超出原始用途。",
+          "sceneImage": "history/civilization/deep/scene-images/57-bell-system-scene.jpg",
+          "sceneKind": "原创历史场景复原",
+          "sceneCaption": "1876年，美国波士顿：贝尔与沃森在相邻工作空间测试早期电传声装置，电线、实验台与记录本表现声音穿过电路。",
+          "path": "history/civilization/book/09-57-bell-system.md",
+          "diagram": "history/civilization/book/figures/09-57-bell-system.svg",
+          "family": "芯片、电脑与企业软件"
+        },
+        {
+          "number": 10,
+          "slug": "corning",
+          "short": "康宁",
+          "title": "如何让一根玻璃纤维把世界连接起来？",
+          "year": "1960—1970年及以后｜美国、英国",
+          "principle": "识别整个系统的关键瓶颈；少量材料改进可以为庞大下游创造条件。",
+          "sceneImage": "history/civilization/deep/scene-images/corning-scene.jpg",
+          "sceneKind": "原创历史场景复原",
+          "sceneCaption": "1970年，美国纽约州康宁：毛雷尔、凯克和舒尔茨等研究者，光纤与测试仪器表现光信号在玻璃中低损耗传播的突破。",
+          "path": "history/civilization/book/10-corning.md",
+          "diagram": "history/civilization/book/figures/10-corning.svg",
+          "family": "光学与精密技术"
+        },
+        {
+          "number": 11,
+          "slug": "66-ibm",
+          "short": "IBM",
+          "title": "为什么电脑换代时不应重写所有程序？",
+          "year": "1964—1981年｜美国",
+          "principle": "平台的长远价值来自保护用户与开发者投资；开放可扩张市场，但不保证原发起者一直赚钱。",
+          "sceneImage": "history/civilization/deep/scene-images/66-ibm-scene.jpg",
+          "sceneKind": "原创历史场景复原",
+          "sceneCaption": "1997年，美国纽约：卡斯帕罗夫、国际象棋棋盘和深蓝计算机，以艺术复原表现人类棋手与计算系统的较量。",
+          "path": "history/civilization/book/11-66-ibm.md",
+          "diagram": "history/civilization/book/figures/11-66-ibm.svg",
+          "family": "芯片、电脑与企业软件"
+        },
+        {
+          "number": 12,
+          "slug": "93-tsmc",
+          "short": "台积电",
+          "title": "一家芯片公司为什么决定不设计自家芯片？",
+          "year": "1987年起｜中国台湾新竹",
+          "principle": "把不可负担的固定成本变为可共同使用的能力，让客户专注优势；但不要把共享产能当成无限供应。",
+          "sceneImage": "history/civilization/deep/scene-images/93-tsmc-scene.jpg",
+          "sceneKind": "原创历史场景复原",
+          "sceneCaption": "1987年，中国台湾新竹：张忠谋与工程人员、晶圆及客户设计图，表现建立独立晶圆代工业务。",
+          "path": "history/civilization/book/12-93-tsmc.md",
+          "diagram": "history/civilization/book/figures/12-93-tsmc.svg",
+          "family": "芯片、电脑与企业软件"
+        },
+        {
+          "number": 13,
+          "slug": "92-asml",
+          "short": "ASML",
+          "title": "一台机器如何汇集半个世界的精密工业？",
+          "year": "1984年起｜荷兰费尔德霍芬及全球供应网",
+          "principle": "系统集成与长期合作本身是创新；关键瓶颈不能只按零件采购价格来管理。",
+          "sceneImage": "history/civilization/deep/scene-images/92-asml-scene.jpg",
+          "sceneKind": "原创历史场景复原",
+          "sceneCaption": "2010年代初中期，荷兰费尔德霍芬：洁净室内的工程师、EUV光刻设备与晶圆，表现原型走向芯片制造产线的漫长过程。",
+          "path": "history/civilization/book/13-92-asml.md",
+          "diagram": "history/civilization/book/figures/13-92-asml.svg",
+          "family": "光学与精密技术"
+        }
+      ]
+    },
+    {
+      "title": "软件与AI走向普通人",
+      "theme": "移动互联网、云、人工智能",
+      "description": "当计算像工具一样随取随用，信息入口和软件组织改变；可靠性和验证成本仍然重要。",
+      "chapters": [
+        {
+          "number": 14,
+          "slug": "03-apple",
+          "short": "苹果",
+          "title": "1984年的大锤，为什么砸不开一个完整生态？",
+          "year": "1984—2008年及以后｜美国",
+          "principle": "整合复杂技术降低人的使用成本；生态控制越强，越需要可检验的用户选择权。",
+          "sceneImage": "history/civilization/deep/scene-images/03-apple-scene.jpg",
+          "sceneKind": "原创历史场景复原",
+          "sceneCaption": "1984年，美国：以手持大锤的女性运动员、代表集中控制的巨大屏幕与1984年Macintosh为独立的原创视觉隐喻，解释广告与个人电脑的象征意义；非原广告截图、非演员肖像、非原镜头构图。",
+          "path": "history/civilization/book/14-03-apple.md",
+          "diagram": "history/civilization/book/figures/14-03-apple.svg",
+          "family": "芯片、电脑与企业软件"
+        },
+        {
+          "number": 15,
+          "slug": "01-amazon",
+          "short": "亚马逊 AWS",
+          "title": "亚马逊为什么把机房变成一门新生意？",
+          "year": "2006—2014年及以后｜美国、全球数据中心",
+          "principle": "把重复的固定工作抽象成可计量、可靠的公共能力；共享也需要成本与退出方案。",
+          "sceneImage": "history/civilization/deep/scene-images/01-amazon-scene.jpg",
+          "sceneKind": "原创历史场景复原",
+          "sceneCaption": "2006年，美国西雅图及云计算早期：初创开发者、数据中心服务器与工程人员，合成表现按需租用存储和计算如何改变创业门槛。",
+          "path": "history/civilization/book/15-01-amazon.md",
+          "diagram": "history/civilization/book/figures/15-01-amazon.svg",
+          "family": "互联与数字平台"
+        },
+        {
+          "number": 16,
+          "slug": "02-google",
+          "short": "Google / DeepMind",
+          "title": "从寻找网页到寻找蛋白质结构，为什么仍要做实验？",
+          "year": "1998—2024年｜斯坦福、伦敦",
+          "principle": "当信息太多，降低搜索成本有价值；从预测到真实结果必须另设验证关卡。",
+          "sceneImage": "history/civilization/deep/scene-images/02-google-scene.jpg",
+          "sceneKind": "原创历史场景复原",
+          "sceneCaption": "1998年，美国加州斯坦福及硅谷创业时期：拉里·佩奇与谢尔盖·布林、早期电脑及简陋服务器，表现搜索技术走向创业。",
+          "path": "history/civilization/book/16-02-google.md",
+          "diagram": "history/civilization/book/figures/16-02-google.svg",
+          "family": "AI与前沿工程"
+        },
+        {
+          "number": 17,
+          "slug": "52-openai",
+          "short": "OpenAI",
+          "title": "为什么一句普通的话会成为电脑的新入口？",
+          "year": "2022年起｜美国、网络",
+          "principle": "让复杂能力有低门槛入口，再把可信验收变成产品的一部分；输出不是交付。",
+          "sceneImage": "history/civilization/deep/scene-images/52-openai-scene.jpg",
+          "sceneKind": "原创历史场景复原",
+          "sceneCaption": "2022年，美国旧金山及公众使用场景：研究人员、数据中心与一位在家询问重力知识的学生，合成表现ChatGPT以自然语言交互向公众开放；屏幕是原创通用聊天界面而非当年的产品截图。",
+          "path": "history/civilization/book/17-52-openai.md",
+          "diagram": "history/civilization/book/figures/17-52-openai.svg",
+          "family": "AI与前沿工程"
+        }
+      ]
+    },
+    {
+      "title": "科学成果走进生命健康",
+      "theme": "抗生素、精准治疗、基因测序",
+      "description": "与数字产业并行的历史线索：科学发现如何通过验证、生产和医疗制度惠及患者。",
+      "chapters": [
+        {
+          "number": 18,
+          "slug": "pfizer",
+          "short": "辉瑞",
+          "title": "实验室里的一点青霉素，怎样变成大量救命药？",
+          "year": "1928—1940年代及以后｜英国、美国",
+          "principle": "科学发现、验证、规模生产、可及性是四个不同关口；不能把其中一步的成功代替其余三步。",
+          "sceneImage": "history/civilization/deep/scene-images/pfizer-scene.jpg",
+          "sceneKind": "原创历史场景复原",
+          "sceneCaption": "1944年，美国纽约布鲁克林：辉瑞工厂员工、工业发酵罐与青霉素研究团队，表现把实验室发现变成大规模供应。",
+          "path": "history/civilization/book/18-pfizer.md",
+          "diagram": "history/civilization/book/figures/18-pfizer.svg",
+          "family": "医疗与生命科学"
+        },
+        {
+          "number": 19,
+          "slug": "roche",
+          "short": "罗氏 / 基因泰克",
+          "title": "癌症为什么不能只看长在哪里，还要看细胞有什么靶点？",
+          "year": "1970年代—1998年及以后｜美国、瑞士",
+          "principle": "研究产生的细分机会要用可重复检测、临床证据和公平可及性来验证。",
+          "sceneImage": "history/civilization/deep/scene-images/roche-scene.jpg",
+          "sceneKind": "原创历史场景复原",
+          "sceneCaption": "1998年，美国基因泰克及临床环境：病理学家观察样本、研究团队与患者咨询，合成表现HER2靶向治疗与伴随检测。",
+          "path": "history/civilization/book/19-roche.md",
+          "diagram": "history/civilization/book/figures/19-roche.svg",
+          "family": "医疗与生命科学"
+        },
+        {
+          "number": 20,
+          "slug": "illumina",
+          "short": "因美纳",
+          "title": "如果读基因越来越便宜，我们就能改写生命吗？",
+          "year": "2000年代起｜美国、英国",
+          "principle": "降低信息测量成本会打开新产业；从读出信息到作出可靠决策，中间仍有证据、伦理与制度。",
+          "sceneImage": "history/civilization/deep/scene-images/illumina-scene.jpg",
+          "sceneKind": "原创历史场景复原",
+          "sceneCaption": "2024年，美国加州：DNA测序仪、测序研发人员与下游癌症检测团队的分隔构图，表现因美纳与GRAIL的业务分拆；非某次会议。",
+          "path": "history/civilization/book/20-illumina.md",
+          "diagram": "history/civilization/book/figures/20-illumina.svg",
+          "family": "医疗与生命科学"
+        }
+      ]
+    }
+  ],
+  "count": 20,
+  "featuredCount": 63
+}

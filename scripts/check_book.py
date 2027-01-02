@@ -667,3 +667,24 @@ for p in vectors:
 assert "VISUAL-STYLE.md" in front
 assert (root/"VISUAL-STYLE.md").is_file()
 print(f"PASS: {len(vectors)} repository vector diagrams in the shared visual system")
+
+# V4.8: a durable reading route, distinct from unchanged selection and rank.
+book_edition=json.loads((root/"history/civilization/book/book.json").read_text())
+core_chapters=[c for p in book_edition["parts"] for c in p["chapters"]]
+assert book_edition["count"]==20 and book_edition["featuredCount"]==63 and len(book_edition["parts"])==5
+assert [c["number"] for c in core_chapters]==list(range(1,21))
+assert len({c["slug"] for c in core_chapters})==20
+assert {c["slug"] for c in core_chapters}<=set(grouped)
+assert {c["family"] for c in core_chapters}=={g["title"] for g in edition["groups"]}
+reading=(root/"BOOK.md").read_text()
+assert "BOOK.md" in front and front.index("## 经典阅读版") < front.index("## 一、按十种能力")
+assert "沙利度胺" in reading and "泰诺" in reading and "六条可迁移的商业规律" in reading
+ElementTree.parse(root/book_edition["diagram"])
+for c in core_chapters:
+    article=(root/c["path"]).read_text()
+    assert f"]({c['path']})" in reading
+    assert all(h in article for h in ("## 当时有什么难题？","## 为什么选择这条路？","## 它改变了谁的生活？","## 反面案例与边界","## 可迁移的商业规律","## 读者思考","## 证据与延伸阅读","**可核验证据：**")),c
+    assert len(article)>800 and article.count("https://")>=3 and article.count("![")>=2,c
+    assert c["sceneKind"] in article and (root/c["sceneImage"]).is_file()
+    ElementTree.parse(root/c["diagram"])
+print("PASS: 20 unique reading chapters in five parts, ten categories, 21 original mechanism figures, all 63 featured and 91 rankings retained")

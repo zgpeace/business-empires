@@ -277,3 +277,18 @@ for f in ("money-inclusion","war-trade-evidence","money-mechanism","money-evolut
     check_path(f"history/civilization/origins-images/{f}.svg")
 check_path("VISUAL-STYLE.html")
 print(f"PASS: Apple-inspired editorial visual system: {len(vector)} vector diagrams, {len(generated)} generated flowcharts; five new source masters")
+
+book_edition=data["civilization"]["bookEdition"]
+chapters=[c for part in book_edition["parts"] for c in part["chapters"]]
+assert len(chapters)==len({c["slug"] for c in chapters})==20
+assert len(book_edition["parts"])==5 and book_edition["featuredCount"]==63
+assert {c["slug"] for c in chapters}<={r["slug"] for r in ranking["rows"] if r["featured"]}
+check_path("BOOK.html#conclusion")
+check_path("history/civilization/book/editorial-standard.html")
+check_path(book_edition["diagram"])
+for c in chapters:
+    check_path(c["path"].replace(".md",".html"))
+    check_path(c["sceneImage"])
+    check_path(c["diagram"])
+    assert any(g["src"]==c["diagram"] for g in data["galleries"])
+print("PASS: complete classic reading edition, chapter paths, images and gallery integration")

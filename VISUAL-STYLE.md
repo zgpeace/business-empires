@@ -56,3 +56,7 @@ python scripts/generate_visuals_v39.py --jobs 3
 [金融账户母版](history/civilization/origins-images/money-inclusion.svg) · [贸易证据母版](history/civilization/origins-images/war-trade-evidence.svg) · [货币机制母版](history/civilization/origins-images/money-mechanism.svg) · [货币演化母版](history/civilization/origins-images/money-evolution.svg) · [文明重建母版](history/civilization/origins-images/civilization-resilience.svg)
 
 带历史场景的母版依赖同目录原始图像，使用脚本本地导出；阅读时建议使用已生成的 JPEG。更多图解见 [视觉图谱](VISUAL-ATLAS.md) · [全书精选](README.md)。
+
+## 经典阅读版图解
+
+[五篇20个故事的路线图](history/civilization/book/figures/overview.svg) 与各章独立机制图采用同一色彩系统，按具体设备、材料、信息或交易结构绘制，辅以来源明确的历史档案或标注的艺术复原。箭头只表达本图机制，不代表公司间精确财务流、时间或独立贡献归属。阅读版用 `python scripts/generate_book_edition.py` 生成，不改变原有63家精选排序。详见[经典阅读版](BOOK.md)。

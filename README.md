@@ -2,11 +2,27 @@
 
 **写作初心：让每个人发挥所长，让更多人的生活变得更好。** 商业的分工、交换和创新可能创造共同价值，也必须检验污染、健康安全、劳动与公平竞争等代价。不是市值榜，而是人类如何拥有更好的生活。
 
-[交互式网页](https://zgpeace.github.io/business-empires/) · [完整序章：五千年商业文明](BUSINESS-CIVILIZATION.md) · [写作序言与反例](PREFACE.md) · [货币演化](BUSINESS-CIVILIZATION.md#money-evolution) · [全书图解与统一视觉规范](VISUAL-STYLE.md)
+[经典阅读版：20个故事](BOOK.md) · [交互式网页](https://zgpeace.github.io/business-empires/) · [完整序章：五千年商业文明](BUSINESS-CIVILIZATION.md) · [写作序言与反例](PREFACE.md) · [货币演化](BUSINESS-CIVILIZATION.md#money-evolution) · [全书图解与统一视觉规范](VISUAL-STYLE.md)
 
 ![商业文明的历史脉络](history/civilization/visuals-v38/origins.jpg)
 
 从美索不达米亚、古埃及、货币与信用，到股市、风险投资、工业革命和战争重建，理解为什么陌生人能够合作。
+
+## 经典阅读版｜20个改变生活的故事
+
+如果想像读书一样从头读到尾，而不是浏览公司目录，建议先读[**《图解商业帝国》经典阅读版**](BOOK.md)。全书以“具体难题 → 决策 → 产品机制 → 生活改变 → 反面证据”为主线，读完20篇后再深入63家企业研究档案；这两层不是两份排名。
+
+![五篇20个核心故事：现代商业文明的能力地图](history/civilization/book/figures/overview.svg)
+
+| 阅读篇章 | 经典故事 |
+|---|---|
+| 机器取得力量 | 博尔顿与瓦特、标准石油、西屋 |
+| 生产与交易变成系统 | 福特、丰田、沃尔玛、Visa、迪士尼 |
+| 把信息做成基础设施 | 贝尔系统、康宁、IBM、台积电、ASML |
+| 软件与AI走向普通人 | 苹果、AWS、Google DeepMind、OpenAI |
+| 科学成果走进生命健康（平行路线） | 辉瑞、罗氏、因美纳 |
+
+20篇覆盖全部十类，有历史场景和独立机制图、证据及可迁移规律。其余43家精选仍按原分类展开，后文保留28家推荐与全部91家综合排序；编辑选择不是影响力评分变更。[阅读版目录](BOOK.md) · [编写与验收标准](history/civilization/book/editorial-standard.md)。
 
 ## 一、按十种能力读63家精选企业
 

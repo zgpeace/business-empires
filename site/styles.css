@@ -470,3 +470,27 @@ body:has(dialog[open]){overflow:hidden}
 .prose figure.rendered-flowchart details{color:#515154}
 .prose img[src$=".svg"]:not([src*="/logos/"]),.prose img[src*="/origins-images/money-inclusion"],.prose img[src*="/origins-images/war-trade-evidence"]{border-radius:12px}
 @media(max-width:560px){.prose figure.rendered-flowchart{padding:8px}.origin-map .visual-open{padding:0}.origin-map .visual-open img{display:block;max-width:100%;height:auto;object-fit:contain}}
+
+/* Publication reading route – restrained, scene-led cards with the shared editorial palette. */
+.reading-edition{scroll-margin-top:88px}
+.reading-overview{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);align-items:center;gap:clamp(18px,3vw,42px);padding:clamp(16px,2.4vw,32px)}
+.reading-overview .visual-open{width:100%;border:0;padding:0;background:none;display:block}
+.reading-overview img{width:100%;height:auto;display:block;border-radius:14px}
+.reading-intro h3{font-size:clamp(1.5rem,2.8vw,2.4rem);line-height:1.25;margin:0 0 12px}
+.reading-intro p,.reading-part-title p{line-height:1.65;color:var(--sub)}
+.reading-part{margin:clamp(24px,4vw,54px) 0}
+.reading-part-title h3{font-size:clamp(1.35rem,2.5vw,2rem);margin-bottom:.3em}
+.reading-part-title p{margin:0 0 18px}
+.reading-chapters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:stretch}
+.reading-chapter{overflow:hidden;min-width:0;display:flex;flex-direction:column}
+.reading-chapter-image{display:block;width:100%}
+.reading-chapter-image img{display:block;aspect-ratio:16/10;object-fit:cover;width:100%}
+.reading-chapter-content{padding:18px 20px;flex:1;display:flex;flex-direction:column;gap:8px}
+.reading-chapter-content h4{font-size:1.16rem;line-height:1.4;margin:0}
+.reading-chapter-content h4 a{color:var(--ink)}
+.reading-chapter-content p{margin:0;line-height:1.62;color:var(--sub)}
+.reading-provenance{font-size:12px;color:var(--sub);margin-top:auto;padding-top:4px}
+.reading-end{display:flex;flex-wrap:wrap;gap:14px 26px;margin-top:24px}
+@media(max-width:1100px){.reading-chapters{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1101px){.navwrap nav{justify-content:flex-start;overflow-x:auto;scrollbar-width:thin}}
+@media(max-width:650px){.reading-overview{grid-template-columns:1fr}.reading-chapters{grid-template-columns:1fr}.reading-part-title p{font-size:.95rem}.reading-edition{scroll-margin-top:100px}}

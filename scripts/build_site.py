@@ -116,6 +116,13 @@ def build_data():
     civilization["journey"]=json.loads(read("history/civilization/deep/journey.json"))
     civilization["strategy"]=json.loads(read("history/civilization/deep/strategy-atlas.json"))
     civilization["classics"]=json.loads(read("history/civilization/deep/classic-stories.json"))
+    civilization["bookEdition"]=json.loads(read("history/civilization/book/book.json"))
+    edition=civilization["bookEdition"]
+    galleries.append(dict(title="经典阅读版：五篇20个故事",src=edition["diagram"],path="BOOK.html",kind="经典阅读版",slug=""))
+    for part in edition["parts"]:
+        for chapter in part["chapters"]:
+            galleries.append(dict(title=chapter["title"],src=chapter["diagram"],path=chapter["path"].replace(".md",".html"),kind="经典阅读版",slug=chapter["slug"]))
+
     civilization["origins"]=json.loads(read("history/civilization/origins.json"))
     origins=civilization["origins"]
     galleries.append(dict(title="四千年商业文明：三条演进路线",src=origins["map"],path="BUSINESS-CIVILIZATION.html",kind="商业文明序章",slug=""))
@@ -199,7 +206,7 @@ def build_data():
                     models=len(datasets["models"]),career=len(datasets["career"])))
 
 def nav(base):
-    return f'<header class="topbar"><div class="navwrap"><a class="brand" href="{base}index.html"><span class="brandmark">图</span> 图解商业帝国</a><nav aria-label="主导航"><a href="{base}index.html#origins">商业文明序章</a><a href="{base}index.html#featured">精选63</a><a href="{base}index.html#companies">企业档案</a><a href="{base}index.html#products">产品</a><a href="{base}index.html#gallery">图解</a><a href="{base}index.html#timeline">时间轴</a><a href="{base}index.html#topics">专题</a><a href="{base}index.html#journey">历史旅程</a><a href="{base}index.html#decisions">决策故事</a><a href="{base}index.html#data">数据</a><a href="{base}index.html#practice">练习</a></nav><div class="header-tools"><a class="home-link" href="https://zgpeace.github.io/" aria-label="返回 zgpeace 首页">总站</a><a class="github" href="https://github.com/zgpeace/business-empires">GitHub ↗</a><button class="theme-toggle" id="theme" type="button" aria-label="切换深色模式">☾</button></div></div></header>'
+    return f'<header class="topbar"><div class="navwrap"><a class="brand" href="{base}index.html"><span class="brandmark">图</span> 图解商业帝国</a><nav aria-label="主导航"><a href="{base}index.html#origins">商业文明序章</a><a href="{base}index.html#book-edition">经典20篇</a><a href="{base}index.html#featured">精选63</a><a href="{base}index.html#companies">企业档案</a><a href="{base}index.html#products">产品</a><a href="{base}index.html#gallery">图解</a><a href="{base}index.html#timeline">时间轴</a><a href="{base}index.html#topics">专题</a><a href="{base}index.html#journey">历史旅程</a><a href="{base}index.html#decisions">决策故事</a><a href="{base}index.html#data">数据</a><a href="{base}index.html#practice">练习</a></nav><div class="header-tools"><a class="home-link" href="https://zgpeace.github.io/" aria-label="返回 zgpeace 首页">总站</a><a class="github" href="https://github.com/zgpeace/business-empires">GitHub ↗</a><button class="theme-toggle" id="theme" type="button" aria-label="切换深色模式">☾</button></div></div></header>'
 
 def rewrite_link(href,rel,mdset,assetset):
     split=urlsplit(html.unescape(href))
