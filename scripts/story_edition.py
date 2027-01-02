@@ -72,13 +72,18 @@ def build(out):
         def ref(m):
             x=m[1]; count[x]=count.get(x,0)+1
             return f'<sup id="back-{n}-{x}-{count[x]}"><a href="#note-{n}-{x}" aria-label="第{n}章注{x}">{x}</a></sup>'
-        for line in r['body'].split('\n\n'):
+        # Keep the last few paragraphs of a scene together when printing.
+        lines=r['body'].split('\n\n')
+        start=max(len(lines)-4,1+max((i for i,line in enumerate(lines) if line.startswith(('### ','> '))),default=-1))
+        for i,line in enumerate(lines):
+            if i==start: chap.append('<div class="ending">')
             if line.startswith('### '):chap.append('<h3>'+esc(line[4:])+'</h3>')
             elif line.startswith('!['):
                 alt,path=re.fullmatch(r'!\[(.*)\]\(([^)]+)\)',line).groups()
                 chap.append(f'<figure><img src="{esc(path)}" alt="{esc(alt)}">')
             elif line.startswith('> '):chap.append('<figcaption>'+esc(line[2:])+'</figcaption></figure>')
             else:chap.append('<p>'+re.sub(r'〔(\d+)〕',ref,esc(line))+'</p>')
+        if start<len(lines): chap.append('</div>')
         chapters.append(''.join(chap)+f'<div class="tail"><a href="#notes-{n}">本章史料</a><a href="#contents">目录 ↑</a></div></section>')
         block=[f'<section class="notes" id="notes-{n}"><h3><a href="#chapter-{n}">{n:02}　{name}</a></h3>']
         for line in r['refs'].strip().split('\n\n'):
