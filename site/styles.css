@@ -513,3 +513,12 @@ body:has(dialog[open]){overflow:hidden}
 .archive-nav{border-top:1px solid var(--line);padding-top:20px}
 .reading-part-title{margin-bottom:1.25em}
 .story-hero .actions .btn{white-space:normal}
+
+.panorama-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 30px}
+.panorama-grid .visual-open{width:100%;height:auto;display:block;border-radius:18px;overflow:hidden;background:#fcfaf6}
+.panorama-grid .visual-open img{display:block;width:100%;height:auto;aspect-ratio:auto;max-height:none;object-fit:contain}
+.panorama-grid h3{font-size:clamp(20px,2.1vw,29px);margin:18px 0 8px}
+.panorama-grid p{line-height:1.75;margin:0}
+.selected-role{padding:16px 0 2px}
+.reading-chapter .role-link{display:inline-block;font-size:15px;margin-top:10px}
+@media(max-width:760px){.panorama-grid{grid-template-columns:minmax(0,1fr)}}

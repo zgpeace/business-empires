@@ -101,15 +101,23 @@ def opening():
     front=text.split('<a name="opening"></a>')[1].split('<a name="chapter-1"></a>')[0].strip()
     title,body=front.split('\n\n',1)
     title=title.split('　',1)[1]
-    body=re.sub(r'<a name="(?:world|bakery|partners)"></a>\s+','',body)
+    body=re.sub(r'<a name="(?:world|corridors|seaways|ecosystem|breakfast|bakery|partners)"></a>\s+','',body)
     refs=text.split('<a name="notes-0"></a>')[1].split('<a name="notes-1"></a>')[0].strip().split('\n\n',1)[1]
     sources=re.findall(r'^〔(\d+)〕',refs,re.M)
-    assert list(map(int,sources))==list(range(1,9))
+    assert list(map(int,sources))==list(range(1,len(sources)+1)) and len(sources)>=22
     assert set(sources)==set(re.findall(r'〔(\d+)〕',body))
     return dict(n=0,title=title,body=body,company='写在前面',refs=refs)
 def build(out):
     rows,closing,about=read()
     chapters=[];notes=[];toc=[];tiles=[]
+    trade_anchors={'panorama':'world','system':'ecosystem','world':'breakfast'}
+    trade_nav=('<div class="trade-nav"><a href="#world">地区与总量</a><a href="#corridors">买卖双方</a>'
+               '<a href="#ecosystem">行业分工</a><a href="#seaways">海上通道</a><a href="#networks">企业关系</a></div>')
+    industry=json.loads((ROOT/'history/civilization/book/narratives/ecosystems.json').read_text())
+    assert len(industry)==len(rows)
+    pathways=''.join(f'<a href="#impact-{i}"><span>{i:02}　{esc(d["company"])}</span><b>{esc(d["act"])}</b></a>' for i,d in enumerate(industry,1))
+    network_index='<section id="networks"><h2>企业改变了谁的生意？</h2><div>'+pathways+'</div></section>'
+    order_links=''.join(f'<a href="#impact-{i}">{esc(industry[i-1]["company"])}</a>' for i in (6,4,7,9,10,11,15,13,12,3))
     for r in [opening(),*rows]:
         n=r['n']; name=esc(r['title']); co=esc(r['company']); count={}
         target=f'chapter-{n}' if n else 'opening'
@@ -132,11 +140,22 @@ def build(out):
                 alt,path=re.fullmatch(r'!\[(.*)\]\(([^)]+)\)',line).groups()
                 plate=path.endswith('.svg')
                 if not plate: seq+=1
-                ident=(f'plate-{n}' if n else Path(path).stem) if plate else f'scene-{n}-{seq}'
+                stem=Path(path).stem
+                ident=f'scene-{n}-{seq}'
+                if plate:
+                    if not n: ident=trade_anchors.get(stem,stem)
+                    else: ident=f'plate-{n}' if stem==f'{n:02}' else stem
+                    if ident.startswith('impact-'):assert ident==f'impact-{n}'
+                elif not n:
+                    ident={'toaster':'scene-0-1','fish':'scene-0-2'}.get(stem,stem)
+                if ident=='world':chap.append(trade_nav)
                 kind='plate' if plate else 'scene'
                 w,h=dimensions(path)
                 chap.append(f'<figure id="{ident}" class="{kind}"><a class="art" href="{esc(path)}" aria-label="放大图像 · {esc(alt)}"><img width="{w}" height="{h}" loading="lazy" src="{esc(path)}" alt="{esc(alt)}"></a>')
-            elif line.startswith('> '):chap.append('<figcaption>'+esc(line[2:])+'</figcaption></figure>')
+            elif line.startswith('> '):
+                cap=re.sub(r'〔(\d+)〕',ref,esc(line[2:]))
+                if ident=='ecosystem':cap+='<div class="trade-nav">'+order_links+'</div>'
+                chap.append('<figcaption>'+cap+'</figcaption></figure>')
             else:chap.append('<p>'+re.sub(r'〔(\d+)〕',ref,esc(line))+'</p>')
         if start<len(lines): chap.append('</div>')
         chapters.append(''.join(chap)+f'<div class="tail"><a href="#notes-{n}">本章史料</a><a href="#contents">目录 ↑</a></div></section>')
@@ -159,18 +178,18 @@ def build(out):
 <body><nav aria-label="阅读"><div><a href="index.html">图解商业帝国</a><a href="#contents">目录</a><a href="#plates">看图</a><a href="#sources">史料</a><a href="{PDF}" download>PDF ↓</a></div></nav>
 <main><article class="prose">
 <header class="cover"><h1>图解商业帝国</h1>
-<p>从蒸汽机到人工智能，改变日常生活的二十个故事</p>
+<p>从一块面包到一枚芯片，谁让陌生人愿意合作？</p>
 <img src="history/civilization/book/narratives/art/cover.jpg" width="1122" height="1402" alt="两个时代的手艺人隔桌相望，背后是飞轮，桌上是晶圆。跨时代想象画。">
-<div class="begin"><a href="#opening">从序章读起　→</a><a href="#world">全球商业地图　→</a></div></header>
-<section id="contents"><h2><a href="#plates" class="index-link">图解索引</a>目录</h2><ol>{''.join(toc)}<li><a href="#conclusion"><span>终</span><b>回到鸭塘边</b></a></li></ol></section>'''
+<div class="begin"><a href="#opening">从序章读起　→</a><a href="#world">全球商业全景　→</a><a href="#networks">产业关系图　→</a></div></header>
+<section id="contents"><h2><a href="#plates" class="index-link">图解索引</a>目录</h2><div class="contents-maps"><a href="#world">全球全景</a>　<a href="#corridors">贸易流向</a>　<a href="#ecosystem">行业分工</a>　<a href="#seaways">海运</a></div><ol>{''.join(toc)}<li><a href="#conclusion"><span>终</span><b>回到鸭塘边</b></a></li></ol></section>'''
     atlas=('<section id="plates"><h2>从一张图读起</h2>'
-           '<p><a href="#world">全球商业地图</a>　<a href="#bakery">面包店的账期</a>　<a href="#partners">芯片伙伴</a></p><p>每幅图都能放大。点标题回到事情发生的那一刻。</p>'
+           '<p><a href="#world">全球商业全景</a>　<a href="#networks">企业产业关系图</a>　<a href="#bakery">面包店的账期</a>　<a href="#partners">芯片伙伴</a></p><p>每幅图都能放大。点标题回到事情发生的那一刻。</p>'
            '<ul>'+''.join(tiles[:10])+'</ul>'
            '<h2 class="continuation">从一张图读起</h2><ul>'+''.join(tiles[10:])+'</ul>'
            '<a href="#contents">回到目录 ↑</a></section>')
     lightbox=f'''<dialog id="viewer" aria-label="看图"><div class="viewerbar"><button type="button" class="close">关闭</button><output aria-live="polite"></output><button type="button" class="zoom">放大</button></div>
 <div class="frame"><img src="{rows[0]['cover']}" alt=""></div><div class="caption"></div><div class="viewerbar"><button type="button" class="prev">上一幅</button><a class="return" href="#contents">到这段故事</a><button type="button" class="next">下一幅</button></div></dialog><script>{viewer}</script>'''
     back='<footer><a href="#contents">回到目录</a><a href="PRINT.html">300页资料册</a><a href="index.html#featured">63家企业档案</a></footer>'
-    (out/'BOOK.html').write_text(top+''.join(chapters)+after+credit+''.join(notes)+atlas+back+'</article></main>'+lightbox+'</body></html>')
+    (out/'BOOK.html').write_text(top+''.join(chapters)+after+credit+''.join(notes)+network_index+atlas+back+'</article></main>'+lightbox+'</body></html>')
     print('Story edition:',len(rows),'chapters,',sum(len(re.findall(r"^〔",r["refs"],re.M)) for r in [opening(),*rows]),'notes')
 if __name__=='__main__':build(ROOT)

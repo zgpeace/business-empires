@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="645" viewBox="0 0 960 645" role="img" font-family="-apple-system, BlinkMacSystemFont, Helvetica Neue, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" data-visual-system="apple-editorial-v47">
+<title>OpenAI改变了谁的生意？</title><desc>自建一套对话系统费工夫。开放对话接口和测评工具。云服务商，替对话提供计算能力。学习软件，把对话变成复习陪练。支付公司，用自己的考题查错。答得越快，收件人可能越要花时间查证。</desc>
+<rect x="0" y="0" width="960" height="645" rx="0" fill="#fcfaf6"/>
+<text x="32" y="61" font-size="38" font-weight="700" fill="#142e3b" text-anchor="start" >OpenAI改变了谁的生意？</text>
+<text x="919" y="58" font-size="24" font-weight="600" fill="#0d6653" text-anchor="end" >产业关系   /   17</text>
+<path d="M36 94 H924" stroke="#bed2d0" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<circle cx="139" cy="233" r="88" fill="#0d6653" stroke="none" stroke-width="0"/>
+<g transform="translate(76 170) scale(1.26)">
+<path d="M14 19H86V69H45L26 84V69H14Z M33 44H34M49 44H50M65 44H66" stroke="#ffffff" stroke-width="4.5" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+</g>
+<text x="269" y="160" font-size="26" font-weight="600" fill="#385460" text-anchor="start" >难题</text>
+<text x="363" y="161" font-size="31" font-weight="600" fill="#142e3b" text-anchor="start" >自建一套对话系统费工夫</text>
+<text x="269" y="228" font-size="36" font-weight="700" fill="#0d6653" text-anchor="start" >OpenAI</text>
+<text x="269" y="284" font-size="35" font-weight="700" fill="#142e3b" text-anchor="start" >开放对话接口和测评工具</text>
+<path d="M264 196V278" stroke="#0d6653" stroke-width="0" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M481 313 V345 M166 383 V345 H794 V383 M481 345V383" stroke="#0d6653" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M166.0,391.0 l-7.7,-14.0 L173.7,377.0Z" fill="#0d6653"/>
+<text x="166" y="445" font-size="33" font-weight="700" fill="#0d6653" text-anchor="middle" >云服务商</text>
+<text x="166" y="497" font-size="28" font-weight="550" fill="#142e3b" text-anchor="middle" >替对话提供计算能力</text>
+<path d="M481.0,391.0 l-7.7,-14.0 L488.7,377.0Z" fill="#0d6653"/>
+<text x="481" y="445" font-size="33" font-weight="700" fill="#0d6653" text-anchor="middle" >学习软件</text>
+<text x="481" y="497" font-size="28" font-weight="550" fill="#142e3b" text-anchor="middle" >把对话变成复习陪练</text>
+<path d="M794.0,391.0 l-7.7,-14.0 L801.7,377.0Z" fill="#0d6653"/>
+<text x="794" y="445" font-size="33" font-weight="700" fill="#0d6653" text-anchor="middle" >支付公司</text>
+<text x="794" y="497" font-size="28" font-weight="550" fill="#142e3b" text-anchor="middle" >用自己的考题查错</text>
+<path d="M36 551 H924" stroke="#bed2d0" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="38" y="611" font-size="28" font-weight="700" fill="#aa421b" text-anchor="start" >另一面</text>
+<text x="166" y="611" font-size="32" font-weight="600" fill="#142e3b" text-anchor="start" >答得越快，收件人可能越要花时间查证</text>
+</svg>

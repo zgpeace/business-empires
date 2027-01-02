@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="940" viewBox="0 0 960 940" role="img" font-family="-apple-system, BlinkMacSystemFont, Helvetica Neue, PingFang SC, Noto Sans CJK SC, Microsoft YaHei, Arial, sans-serif" data-visual-system="apple-editorial-v47">
+<title>你买的这本书，谁来交货？</title><desc>书和货款走相反的方向，支付、仓储、信息、电力在不同时间接力。公司为分工举例。</desc>
+<rect x="0" y="0" width="960" height="940" rx="0" fill="#fcfaf6"/>
+<text x="32" y="61" font-size="38" font-weight="700" fill="#142e3b" text-anchor="start" >你买的这本书，谁来交货？</text>
+<text x="34" y="102" font-size="25" font-weight="500" fill="#385460" text-anchor="start" >一次网上订书的假想行程   /   公司表示分工，数字是章号</text>
+<rect x="79" y="192" width="120" height="52" rx="7" fill="#142e3b"/>
+<rect x="99" y="154" width="80" height="47" rx="0" fill="#006570"/>
+<rect x="102" y="223" width="74" height="39" rx="0" fill="#ffffff"/>
+<path d="M112 239h54m-54 12h42" stroke="#142e3b" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="139" y="317" font-size="31" font-weight="700" fill="#142e3b" text-anchor="middle" >印刷厂</text>
+<path d="M410 193l70 -43 70 43 M420 190v64h120v-64" stroke="#142e3b" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="443" y="224" width="33" height="27" rx="3" fill="#006570"/>
+<rect x="482" y="224" width="33" height="27" rx="3" fill="#006570"/>
+<rect x="462" y="191" width="33" height="27" rx="3" fill="#006570"/>
+<text x="480" y="317" font-size="31" font-weight="700" fill="#142e3b" text-anchor="middle" >商店与仓库</text>
+<circle cx="820" cy="173" r="22" fill="#142e3b" stroke="none" stroke-width="0"/>
+<path d="M755 210 Q820 201 820 222 Q820 201 885 210 v54 Q841 254 820 270 Q799 254 755 264 Z" stroke="#006570" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M820 220V266" stroke="#006570" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="820" y="317" font-size="31" font-weight="700" fill="#142e3b" text-anchor="middle" >读者</text>
+<path d="M237 182 h138" stroke="#006570" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M377.0,182.0 l-13.2,7.2 L363.8,174.8Z" fill="#006570"/>
+<path d="M375 256 h-138" stroke="#aa421b" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M237.0,256.0 l13.2,-7.2 L250.2,263.2Z" fill="#aa421b"/>
+<text x="306" y="162" font-size="25" font-weight="600" fill="#006570" text-anchor="middle" >书本</text>
+<text x="306" y="237" font-size="25" font-weight="600" fill="#aa421b" text-anchor="middle" >货款</text>
+<path d="M576 182 h138" stroke="#006570" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M716.0,182.0 l-13.2,7.2 L702.8,174.8Z" fill="#006570"/>
+<path d="M714 256 h-138" stroke="#aa421b" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M576.0,256.0 l13.2,-7.2 L589.2,263.2Z" fill="#aa421b"/>
+<text x="645" y="162" font-size="25" font-weight="600" fill="#006570" text-anchor="middle" >书本</text>
+<text x="645" y="237" font-size="25" font-weight="600" fill="#aa421b" text-anchor="middle" >货款</text>
+<path d="M36 359 H924" stroke="#bed2d0" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="34" y="425" font-size="29" font-weight="700" fill="#142e3b" text-anchor="start" >货在哪里</text>
+<text x="233" y="425" font-size="26" font-weight="600" fill="#006570" text-anchor="start" >备货与运输</text>
+<text x="399" y="425" font-size="25" font-weight="500" fill="#142e3b" text-anchor="start" >06 沃尔玛管库存，04 福特让车更普及</text>
+<path d="M35 455H925" stroke="#bed2d0" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="34" y="513" font-size="29" font-weight="700" fill="#142e3b" text-anchor="start" >谁来收钱</text>
+<text x="233" y="513" font-size="26" font-weight="600" fill="#aa421b" text-anchor="start" >跨行支付</text>
+<text x="399" y="513" font-size="25" font-weight="500" fill="#142e3b" text-anchor="start" >07 Visa 让商户和买家各用自己的银行</text>
+<path d="M35 543H925" stroke="#bed2d0" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="34" y="601" font-size="29" font-weight="700" fill="#142e3b" text-anchor="start" >谁送消息</text>
+<text x="233" y="601" font-size="26" font-weight="600" fill="#006570" text-anchor="start" >通信网络</text>
+<text x="399" y="601" font-size="25" font-weight="500" fill="#142e3b" text-anchor="start" >09 贝尔接通用户，10 康宁供应光纤</text>
+<path d="M35 631H925" stroke="#bed2d0" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="34" y="689" font-size="29" font-weight="700" fill="#142e3b" text-anchor="start" >谁记订单</text>
+<text x="233" y="689" font-size="26" font-weight="600" fill="#006570" text-anchor="start" >计算服务</text>
+<text x="399" y="689" font-size="25" font-weight="500" fill="#142e3b" text-anchor="start" >11 IBM 的电脑，15 亚马逊出租的算力</text>
+<path d="M35 719H925" stroke="#bed2d0" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="34" y="777" font-size="29" font-weight="700" fill="#142e3b" text-anchor="start" >谁造芯片</text>
+<text x="233" y="777" font-size="26" font-weight="600" fill="#006570" text-anchor="start" >设备与制造</text>
+<text x="399" y="777" font-size="25" font-weight="500" fill="#142e3b" text-anchor="start" >13 阿斯麦造光刻机，12 台积电造芯片</text>
+<path d="M35 807H925" stroke="#bed2d0" stroke-width="1.7" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="34" y="865" font-size="29" font-weight="700" fill="#142e3b" text-anchor="start" >谁让机器转</text>
+<text x="233" y="865" font-size="26" font-weight="600" fill="#006570" text-anchor="start" >电力系统</text>
+<text x="399" y="865" font-size="25" font-weight="500" fill="#142e3b" text-anchor="start" >03 西屋把电送到工厂和千家万户</text>
+</svg>

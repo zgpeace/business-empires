@@ -121,6 +121,9 @@ def build_data():
     civilization["bookEdition"]=json.loads(read("history/civilization/book/book.json"))
     edition=civilization["bookEdition"]
     story_edition.manifest(edition)
+    roles=json.loads(read("history/civilization/book/narratives/roles.json"))
+    assert len(roles)==63 and set(roles)=={s for g in civilization['selection']['groups'] for s in g['slugs']}
+    civilization['selection']['roles']=roles
     galleries.append(dict(title="经典阅读版：五篇20个故事",src=edition["diagram"],path="BOOK.html",kind="经典阅读版",slug=""))
     for part in edition["parts"]:
         spread=part["spread"]
@@ -322,6 +325,7 @@ def main():
         files.extend(p for p in directory.rglob("*.md") if p.is_file())
         assets.extend(p for p in directory.rglob("*") if p.is_file() and p.suffix.lower() in ASSETS)
     assets.append(ROOT/"history/civilization/portfolio-audit.json")
+    assets.append(ROOT/"history/civilization/book/narratives/ecosystems.json")
     assets.append(ROOT/"history/civilization/impact-ranking.json")
     mdset={p.relative_to(ROOT).as_posix() for p in files}
     assetset={p.relative_to(ROOT).as_posix() for p in assets}

@@ -6,16 +6,29 @@
 
 各章有三种图。**历史档案**列出作者和收藏来源。**情境插画**由人工智能辅助创作，人物、动作与场所包含想象，章末史料可以核对事件经过。**图解**据各章材料用[绘图脚本](https://github.com/zgpeace/business-empires/blob/main/scripts/draw_story_plates.py)绘制。示意图省略了部分结构，数据的单位和适用范围见图注与正文。点击章名查阅对应史料。
 
-### [序章　谁替你做了早饭？](BOOK.md#notes-0)
+### [序章　谁能养活一座城？](BOOK.md#notes-0)
 
-- 情境插画　[工作台上的烤面包机](history/civilization/book/narratives/art/toaster.jpg)　见序章注1、2。零件外观与人物手势为艺术想象。
-- 情境插画　[靠岸以前的电话](history/civilization/book/narratives/art/fish.jpg)　见序章注4。渔民是虚构的合成人物。
-- 图解　[全球商业地图](history/civilization/book/narratives/plates/world.svg)　见序章注2、5、6、7。陆地轮廓取自 [Natural Earth 1:110m 公版数据](https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_110m_land.geojson)，投影、线条和标记为示意，不画国界。
-- 图解　[面包店的三种流动](history/civilization/book/narratives/plates/bakery.svg)　教学订单，见序章注7。
-- 图解　[芯片生意的伙伴](history/civilization/book/narratives/plates/partners.svg)　见序章注8。三幅图均由[序章绘图脚本](https://github.com/zgpeace/business-empires/blob/main/scripts/draw_story_world.py)绘制。
+下列情境插画为历史想象，泥板文字、人物外貌和现场细节均不可作史料。全球地图采用下列 Natural Earth 陆地轮廓，按[世界与企业图解脚本](https://github.com/zgpeace/business-empires/blob/main/scripts/draw_commerce.py)及[分章图解数据](history/civilization/book/narratives/ecosystems.json)绘制。箭头不代表具体航迹。
+
+- 情境插画　[罗马广场上的面包](history/civilization/book/narratives/art/forum.jpg)　见序章注1。
+- 情境插画　[阿淑尔的家书与驴队](history/civilization/book/narratives/art/cloth.jpg)　见序章注2、3。
+- 情境插画　[底比斯西岸的停工](history/civilization/book/narratives/art/strike.jpg)　见序章注4。
+- 情境插画　[宋元泉州的码头](history/civilization/book/narratives/art/quanzhou.jpg)　见序章注6。
+- 图解　[认股人的名字和种香料的人](history/civilization/book/narratives/plates/shares.svg)　见序章注8、9。
+- 图解　[世界各地，做的是谁的生意？](history/civilization/book/narratives/plates/panorama.svg)　见序章注15、16、17。
+- 图解　[货物贸易流向](history/civilization/book/narratives/plates/corridors.svg)　见序章注15。
+- 图解　[书、货款和消息](history/civilization/book/narratives/plates/system.svg)　见序章注17。
+- 情境插画　[苏伊士运河的集装箱船](history/civilization/book/narratives/art/freight.jpg)　见序章注18。
+- 图解　[两条运河与替代航路](history/civilization/book/narratives/plates/seaways.svg)　见序章注18。
+- 情境插画　[工作台上的烤面包机](history/civilization/book/narratives/art/toaster.jpg)　见序章注11、12。零件外观与人物手势为艺术想象。
+- 情境插画　[靠岸以前的电话](history/civilization/book/narratives/art/fish.jpg)　见序章注14。渔民是虚构的合成人物。
+- 图解　[一张早餐桌的四条路线](history/civilization/book/narratives/plates/world.svg)　见序章注12、19、20、21。陆地轮廓取自 [Natural Earth 1:110m 公版数据](https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_110m_land.geojson)，投影、线条和标记为示意，不画国界。
+- 图解　[面包店的三种流动](history/civilization/book/narratives/plates/bakery.svg)　教学订单，见序章注21。
+- 图解　[芯片生意的伙伴](history/civilization/book/narratives/plates/partners.svg)　见序章注22。三幅图均由[序章绘图脚本](https://github.com/zgpeace/business-empires/blob/main/scripts/draw_story_world.py)绘制。
 
 ### [01　瓦特把蒸汽机拆了](BOOK.md#notes-1)
 
+- 产业关系　[博尔顿与瓦特改变了谁的生意？](history/civilization/book/narratives/plates/impact-1.svg)　见本章注12、2及全章叙述。对代价的判断为作者分析。
 - 情境插画　[瓦特拆下试验机](history/civilization/book/narratives/art/watt.jpg)　见本章注1。
 - 图解　[煤究竟花在哪儿了？](history/civilization/book/narratives/plates/01.svg)　见本章注3。
 - 情境插画　[月光社的晚餐](history/civilization/deep/scene-images/60-boulton-watt-scene.jpg)　见本章注8。
@@ -23,18 +36,21 @@
 
 ### [02　收货人旁边，多了一个名字](BOOK.md#notes-2)
 
+- 产业关系　[标准石油改变了谁的生意？](history/civilization/book/narratives/plates/impact-2.svg)　见本章注3及全章叙述。对代价的判断为作者分析。
 - 历史档案　[标准石油讽刺画《Next!》](history/civilization/deep/scene-images/56-standard-oil-archive.jpg)　Udo Keppler，《Puck》1904年9月7日。[公版原图与权利说明](https://commons.wikimedia.org/wiki/File:Standard_oil_octopus_loc_color.jpg)。
 - 图解　[谁运的油，谁收的退款？](history/civilization/book/narratives/plates/02.svg)　见本章注3。
 - 情境插画　[1903年，艾达核对货运记录](history/civilization/book/narratives/art/tarbell.jpg)　见本章注3。
 
 ### [03　午夜过了一分钟，瀑布接了班](BOOK.md#notes-3)
 
+- 产业关系　[西屋电气改变了谁的生意？](history/civilization/book/narratives/plates/impact-3.svg)　见本章注6、4、7及全章叙述。对代价的判断为作者分析。
 - 历史档案　[尼亚加拉电站的发电机](history/civilization/deep/scene-images/69-westinghouse-archive.jpg)　Works of the Westinghouse Electric & Manufacturing Company，1904年。[公版原图与权利说明](https://commons.wikimedia.org/wiki/File:Westinghouse_Generators_at_Niagara_Falls.jpg)。
 - 图解　[瀑布的电，怎么开动电车？](history/civilization/book/narratives/plates/03.svg)　见本章注1、4、5。
 - 情境插画　[1896年11月，布法罗](history/civilization/book/narratives/art/night.jpg)　见本章注1、5。
 
 ### [04　亨利·福特追上了前面那辆车](BOOK.md#notes-4)
 
+- 产业关系　[福特汽车改变了谁的生意？](history/civilization/book/narratives/plates/impact-4.svg)　见本章注15及全章叙述。对代价的判断为作者分析。
 - 情境插画　[拐弯时，哈夫探出车外](history/civilization/book/narratives/art/ford.jpg)　见本章注1、2。
 - 情境插画　[1913年，高地公园](history/civilization/book/narratives/art/chassis.jpg)　见本章注7。
 - 情境插画　[五美元工作日的消息传开](history/civilization/deep/scene-images/59-ford-scene.jpg)　见本章注10、11。
@@ -42,54 +58,64 @@
 
 ### [05　那颗拧歪的螺栓](BOOK.md#notes-5)
 
+- 产业关系　[丰田汽车改变了谁的生意？](history/civilization/book/narratives/plates/impact-5.svg)　见本章注7、8及全章叙述。对代价的判断为作者分析。
 - 情境插画　[拧歪的螺栓和一根绳子](history/civilization/selection-scenes/67-toyota.jpg)　见本章注1。
 - 图解　[要修这颗螺栓，先得拆掉什么？](history/civilization/book/narratives/plates/05.svg)　见本章注1。
 - 情境插画　[加州弗里蒙特](history/civilization/book/narratives/art/toyota.jpg)　见本章注1。
 
 ### [06　把生意做得太好以后，山姆丢了店](BOOK.md#notes-6)
 
+- 产业关系　[沃尔玛改变了谁的生意？](history/civilization/book/narratives/plates/impact-6.svg)　见本章注7及全章叙述。对代价的判断为作者分析。
 - 情境插画　[小镇杂货店的价签](history/civilization/selection-scenes/32-walmart.jpg)　见本章注1、2。
 - 图解　[山姆把价签改了，少赚了多少？](history/civilization/book/narratives/plates/06.svg)　见本章注2。
 
 ### [07　药店那笔四美元五十八美分的账](BOOK.md#notes-7)
 
+- 产业关系　[Visa改变了谁的生意？](history/civilization/book/narratives/plates/impact-7.svg)　见本章注7、2及全章叙述。对代价的判断为作者分析。
 - 情境插画　[柜台留下一张签购单](history/civilization/deep/scene-images/137-visa-scene.jpg)　见本章注1。
 - 图解　[为什么药店肯让出六美分？](history/civilization/book/narratives/plates/07.svg)　见本章注1。
 
 ### [08　银行家看完《白雪公主》，打了个哈欠](BOOK.md#notes-8)
 
+- 产业关系　[迪士尼改变了谁的生意？](history/civilization/book/narratives/plates/impact-8.svg)　见本章注9、8及全章叙述。对代价的判断为作者分析。
 - 图解　[银行家看到的，究竟是哪一版？](history/civilization/book/narratives/plates/08.svg)　见本章注1、3。
 - 情境插画　[洛杉矶首映之夜](history/civilization/selection-scenes/16-disney.jpg)　见本章注4。
 
 ### [09　沃森先生，这回请你再走一趟](BOOK.md#notes-9)
 
+- 产业关系　[贝尔系统改变了谁的生意？](history/civilization/book/narratives/plates/impact-9.svg)　见本章注9及全章叙述。对代价的判断为作者分析。
 - 情境插画　[贝尔与沃森隔屋传声](history/civilization/deep/scene-images/57-bell-system-scene.jpg)　见本章注1。
 - 图解　[六户人家，得拉几条线？](history/civilization/book/narratives/plates/09.svg)　见本章注2、7。
 
 ### [10　星期五，五点过后的那束光](BOOK.md#notes-10)
 
+- 产业关系　[康宁改变了谁的生意？](history/civilization/book/narratives/plates/impact-10.svg)　见本章注5、8及全章叙述。对代价的判断为作者分析。
 - 情境插画　[凯克等一束光回来](history/civilization/deep/scene-images/corning-scene.jpg)　见本章注1、2。
 - 图解　[灯明明亮着，怎么读错了？](history/civilization/book/narratives/plates/10.svg)　见本章注6。
 
 ### [11　IBM新电脑里的那个旧开关](BOOK.md#notes-11)
 
+- 产业关系　[IBM改变了谁的生意？](history/civilization/book/narratives/plates/impact-11.svg)　见本章注7、8及全章叙述。对代价的判断为作者分析。
 - 情境插画　[换机房的难题](history/civilization/book/scenes/11-ibm-system360.jpg)　见本章注1。
 - 情境插画　[1964年，恩迪科特](history/civilization/book/narratives/art/coffee.jpg)　见本章注5。
 - 图解　[周五发工资，周四敢换电脑吗？](history/civilization/book/narratives/plates/11.svg)　见本章注1、5。
 
 ### [12　张忠谋等了十年的客户，差点没人回电话](BOOK.md#notes-12)
 
+- 产业关系　[台积电改变了谁的生意？](history/civilization/book/narratives/plates/impact-12.svg)　见本章注6、7及全章叙述。对代价的判断为作者分析。
 - 情境插画　[一封投诉信，让一家小公司的电话打通了](history/civilization/book/narratives/art/chip.jpg)　见本章注1、2。
 - 图解　[公司小，能不能有自己的芯片？](history/civilization/book/narratives/plates/12.svg)　见本章注3。
 - 情境插画　[在新竹替客户造芯片](history/civilization/deep/scene-images/93-tsmc-scene.jpg)　见本章注3。
 
 ### [13　举起手机，承认自己迟到了十三年](BOOK.md#notes-13)
 
+- 产业关系　[阿斯麦改变了谁的生意？](history/civilization/book/narratives/plates/impact-13.svg)　见本章注10、4及全章叙述。对代价的判断为作者分析。
 - 情境插画　[阿斯麦的极紫外光刻机](history/civilization/deep/scene-images/92-asml-scene.jpg)　见本章注1、6。
 - 图解　[这盏灯，一秒要点亮多少次？](history/civilization/book/narratives/plates/13.svg)　见本章注6。
 
 ### [14　乔布斯回来了，谁得离开苹果？](BOOK.md#notes-14)
 
+- 产业关系　[苹果改变了谁的生意？](history/civilization/book/narratives/plates/impact-14.svg)　见本章注23及全章叙述。对代价的判断为作者分析。
 - 情境插画　[父亲的工作台](history/civilization/book/narratives/art/jobs.jpg)　见本章注3、4。
 - 情境插画　[运动员抡起大锤，广告意象重绘](history/civilization/deep/scene-images/03-apple-scene.jpg)　见本章注10。
 - 图解　[如果只问顾客两个问题](history/civilization/book/narratives/plates/14.svg)　见本章注1。
@@ -97,34 +123,40 @@
 
 ### [15　谁替唐保管那六千四百万张照片？](BOOK.md#notes-15)
 
+- 产业关系　[亚马逊云改变了谁的生意？](history/civilization/book/narratives/plates/impact-15.svg)　见本章注11、12及全章叙述。对代价的判断为作者分析。
 - 情境插画　[照片从一台电脑搬到另一间机房](history/civilization/deep/scene-images/01-amazon-scene.jpg)　见本章注2。
 - 图解　[顾客存了 500 GB，唐得买多少硬盘？](history/civilization/book/narratives/plates/15.svg)　见本章注2。
 
 ### [16　谷歌碰上了一道搜不到答案的题](BOOK.md#notes-16)
 
+- 产业关系　[谷歌深度思维改变了谁的生意？](history/civilization/book/narratives/plates/impact-16.svg)　见本章注12及全章叙述。对代价的判断为作者分析。
 - 情境插画　[佩奇与布林研究网页上的链接](history/civilization/deep/scene-images/02-google-scene.jpg)　见本章注2、3。
 - 图解　[两张网页，都收到两条链接](history/civilization/book/narratives/plates/16.svg)　见本章注3。
 
 ### [17　那位法官，从没写过这份判决](BOOK.md#notes-17)
 
+- 产业关系　[OpenAI改变了谁的生意？](history/civilization/book/narratives/plates/impact-17.svg)　见本章注8及全章叙述。对代价的判断为作者分析。
 - 情境插画　[第二次提问](history/civilization/deep/scene-images/52-openai-scene.jpg)　见本章注1。
 - 图解　[判决读到一半，原告换人了](history/civilization/book/narratives/plates/17.svg)　见本章注4。
 - 情境插画　[2023年6月，纽约](history/civilization/book/narratives/art/court.jpg)　见本章注4。
 
 ### [18　等一瓶药的人](BOOK.md#notes-18)
 
+- 产业关系　[辉瑞改变了谁的生意？](history/civilization/book/narratives/plates/impact-18.svg)　见本章注1、3及全章叙述。对代价的判断为作者分析。
 - 情境插画　[1943年，曼哈顿](history/civilization/book/narratives/art/telephone.jpg)　见本章注4、5。
 - 情境插画　[布鲁克林的旧制冰厂](history/civilization/deep/scene-images/pfizer-scene.jpg)　见本章注3。
 - 图解　[一瓶药，先得走过多少扇门？](history/civilization/book/narratives/plates/18.svg)　见本章注1、4、5。
 
 ### [19　芭芭拉接到的第二通电话](BOOK.md#notes-19)
 
+- 产业关系　[基因泰克改变了谁的生意？](history/civilization/book/narratives/plates/impact-19.svg)　见本章注7及全章叙述。对代价的判断为作者分析。
 - 情境插画　[病人与医生读检查报告](history/civilization/deep/scene-images/roche-scene.jpg)　见本章注1、2、3。
 - 情境插画　[1994年12月，南旧金山](history/civilization/book/narratives/art/mustang.jpg)　见本章注7。
 - 图解　[两个数字，能讲完她的一生吗？](history/civilization/book/narratives/plates/19.svg)　见本章注5。
 
 ### [20　一辈子的免费啤酒](BOOK.md#notes-20)
 
+- 产业关系　[因美纳改变了谁的生意？](history/civilization/book/narratives/plates/impact-20.svg)　见本章注10、11及全章叙述。对代价的判断为作者分析。
 - 情境插画　[1997年8月26日，剑桥](history/civilization/book/narratives/art/garden.jpg)　见本章注1、3。
 - 情境插画　[从图像到字母](history/civilization/book/scenes/20-illumina-solexa.jpg)　见本章注2、4。
 - 图解　[同一笔收购，钱进了谁的口袋？](history/civilization/book/narratives/plates/20.svg)　见本章注7。

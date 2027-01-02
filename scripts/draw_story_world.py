@@ -98,8 +98,6 @@ def bakery():
     text(36,583,'周一买粉　→　周二送货　→　月底学校才结账',30,ink,700)
     text(36,633,'中间的日子，店主得有积蓄，或找到肯赊账、肯贷款的人。',26,sub,500)
     finish('bakery.svg')
-world()
-bakery()
 def chip():
     start('要买的机器还没造好，谁肯先付钱？','蔡司提供光学系统，阿斯麦制造光刻机，台积电承接英伟达的芯片设计。台积电也为阿斯麦的研发出资。',715)
     text(33,112,'顺着蓝线看分工，再沿橙线往回走。',27,sub,500)
@@ -134,4 +132,7 @@ def chip():
         text(x,565,v,36,ink,700,'middle');text(x,611,txt,26,sub,500,'middle')
     text(480,680,'机器早一天做好，买家也能早一天把新本领卖给客户。',27,ink,600,'middle')
     finish('partners.svg')
-chip()
+if __name__=="__main__":
+    world()
+    bakery()
+    chip()

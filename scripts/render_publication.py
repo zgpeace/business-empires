@@ -78,8 +78,8 @@ def narrative_pages(pdf):
     pages={ref:index for index,ref in enumerate(leaves(root[1]),1)}
     assert len(pages)==len(re.findall(rb'/Type\s*/Page\b',pdf))
     dest={name.decode():pages[ref] for name,ref in re.findall(
-        rb'/(chapter-\d+|conclusion|plate-\d+|plates|opening)\s*\[\s*(\d+) 0 R /XYZ',pdf)}
-    assert len(dest)==43,dest
+        rb'/(chapter-\d+|conclusion|plate-\d+|plates|opening|world|corridors|ecosystem|seaways)\s*\[\s*(\d+) 0 R /XYZ',pdf)}
+    assert len(dest)==47,dest
     return dest
 
 def validate_story_reader(browser, base, out):
@@ -91,11 +91,16 @@ def validate_story_reader(browser, base, out):
     page.evaluate('document.fonts.ready')
     page.evaluate("Promise.all([...document.images].map(i=>{i.loading='eager';return i.decode()}))")
     assert page.locator("section.story[id^=chapter-]").count()==20
-    assert page.locator("section.story figure img").count()>=60
-    assert page.locator("section.story figure.plate").count()==23
+    assert page.locator("section.story figure img").count()>=90
+    assert page.locator("section.story figure.plate").count()==48
     assert page.locator("#plates li").count()==20
+    assert page.locator("#networks a").count()==20
+    assert page.locator("#ecosystem figcaption a[href^='#impact-']").count()==10
+    assert page.evaluate("new Set([...document.querySelectorAll('[id]')].map(x=>x.id)).size === document.querySelectorAll('[id]').length")
+    for i in range(1,21):
+        assert page.locator(f"#chapter-{i} figure#impact-{i} img").count()==1
     assert page.locator(".story[id^=chapter-]").evaluate_all(
-        "(els)=>els.every(e=>e.querySelector('figure.scene') && e.querySelectorAll('figure.plate').length===1)")
+        "(els)=>els.every(e=>e.querySelector('figure.scene') && e.querySelectorAll('figure.plate').length===2)")
     assert page.locator(".story:not(#conclusion):not(:has(figure))").count()==0
     assert page.locator(".notes").count()==21
     assert page.locator(".notes p[id]").count()>=100
@@ -144,7 +149,7 @@ def validate_story_reader(browser, base, out):
     raw=page.pdf(path=str(target),prefer_css_page_size=True,print_background=True,outline=True,tagged=True)
     assert narrative_pages(raw)==folios,'The contents page changed after folios were added'
     pages=len(re.findall(rb'/Type\s*/Page\b',raw))
-    assert folios['opening']<folios['chapter-1']
+    assert folios['opening']<folios['world']<=folios['corridors']<=folios['ecosystem']<=folios['seaways']<folios['chapter-1']
     assert pages==folios['plates']+1,'Each half of the illustrated index must fit on one page'
     for i in range(1,21):
         assert folios[f'chapter-{i}']<=folios[f'plate-{i}']<folios[f'chapter-{i+1}' if i<20 else 'conclusion']
