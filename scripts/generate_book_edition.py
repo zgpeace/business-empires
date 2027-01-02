@@ -305,14 +305,16 @@ edition={'title':'经典阅读版｜20个改变生活的故事','path':'BOOK.md'
 for j,(title,sub,description,start,end,color) in enumerate(P):
  edition['parts'].append({'title':title,'theme':sub,'description':description,'spread':spreads[j],'chapters':[{k:c[k] for k in ('number','slug','short','title','year','principle','sceneImage','sceneKind','sceneCaption','sceneSource','sceneLicense','path','diagram','family')} for c in chapters[start-1:end]]})
 (DIR/'book.json').write_text(json.dumps(edition,ensure_ascii=False,indent=2)+'\n')
-book=ROOT/'BOOK.md'
-s="""# 图解商业帝国｜现代商业文明的20个经典故事
+book=ROOT/'RESEARCH.md'  # BOOK.md is the hand-edited narrative.
+s="""# 图解商业帝国｜研究资料册
+
+[返回人物故事版](BOOK.md) · [读故事版 PDF](https://zgpeace.github.io/business-empires/business-empires-stories.pdf)
 
 **从一个普通人的生活出发，看看谁让他第一次买得起、用得上、信得过原本没有的东西。**
 
 商业有潜力把分散的优势组织成共同价值，却不是天然的善良。发明、资本、劳动、规则、竞争与公共研究共同推动进步；谁获益、谁承担代价，也是真实商业故事的一部分。
 
-[300页精修版（连续阅读与打印）](https://zgpeace.github.io/business-empires/PRINT.html) · [下载B5排版PDF](https://zgpeace.github.io/business-empires/business-empires-print.pdf) · [300页编辑说明](history/civilization/book/expanded-edition.md) · [在线阅读](https://zgpeace.github.io/business-empires/#book-edition) · [全部63家精选](README.md) · [91家排序及理由](history/civilization/impact-ranking.md) · [编写与验收标准](history/civilization/book/editorial-standard.md) · [读者试读与练习](history/civilization/book/reader-lab.md) · [术语手册](history/civilization/book/glossary.md)
+[300页资料册（连续阅读与打印）](https://zgpeace.github.io/business-empires/PRINT.html) · [下载B5排版PDF](https://zgpeace.github.io/business-empires/business-empires-print.pdf) · [300页编辑说明](history/civilization/book/expanded-edition.md) · [在线阅读](https://zgpeace.github.io/business-empires/#book-edition) · [全部63家精选](README.md) · [91家排序及理由](history/civilization/impact-ranking.md) · [编写与验收标准](history/civilization/book/editorial-standard.md) · [读者试读与练习](history/civilization/book/reader-lab.md) · [术语手册](history/civilization/book/glossary.md)
 
 **V6.1 精修读本：** [20个历史分水岭](history/civilization/book/turning-points.md) · [18张宽幅产品图解](history/civilization/book/wide-product-atlas.md) · [八条可验证的商业规律](history/civilization/book/business-laws.md) · [编辑验收](history/civilization/book/edition-61.md)。300页与63家范围不变。
 
@@ -369,4 +371,4 @@ s+="""
 从[63家精选档案](README.md)找到更多独立样本，从[技术演进和产业链图谱](VISUAL-ATLAS.md)理解互相依赖的能力。纸书讲长期规律，网站维护动态经营证据。**没有预测十年销量的确定公式**；现在可以用[读者试读工作坊](history/civilization/book/reader-lab.md)独立测试理解，按匿名结果迭代。20个决策复盘明确区分真实选择与教学备选路径；五个篇末大图连接证据、不把不同单位的数字混为一谈。尚未开展真实读者盲测，不以自己的评分预测销量。
 """
 book.write_text(s)
-print(f'Generated {len(chapters)} chapters, 26 diagrams, 20 decision labs, BOOK.md and chapter index; unchanged {D["selection"]["count"]} featured objects')
+print(f'Generated {len(chapters)} chapters, 26 diagrams, 20 decision labs, RESEARCH.md and chapter index; unchanged {D["selection"]["count"]} featured objects')

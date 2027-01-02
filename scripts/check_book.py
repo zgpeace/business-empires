@@ -676,7 +676,12 @@ assert [c["number"] for c in core_chapters]==list(range(1,21))
 assert len({c["slug"] for c in core_chapters})==20
 assert {c["slug"] for c in core_chapters}<=set(grouped)
 assert {c["family"] for c in core_chapters}=={g["title"] for g in edition["groups"]}
-reading=(root/"BOOK.md").read_text()
+from story_edition import read as read_manuscript
+narratives,closing,about=read_manuscript()
+assert len(narratives)==20 and len(closing)>1 and len(about)>1
+for index,tokens in {1:("罗巴克","十三只箱子","月光社","鸭塘"),4:("温顿","塞尔登","福特","旅行版"),14:("保罗","书法","NeXT","皮克斯","停车场","牛顿")}.items():
+    assert all(t in narratives[index-1]["body"] for t in tokens)
+reading=(root/"RESEARCH.md").read_text()
 assert "BOOK.md" in front and front.index("## 经典阅读版") < front.index("## 一、按十种能力")
 assert "沙利度胺" in reading and "泰诺" in reading and "六条可迁移的商业规律" in reading
 ElementTree.parse(root/book_edition["diagram"])

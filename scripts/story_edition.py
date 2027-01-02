@@ -1,0 +1,109 @@
+"""Publish the narrative manuscript. BOOK.md is edited by hand, never regenerated."""
+from pathlib import Path
+from html import escape as esc
+import re, json
+ROOT=Path(__file__).resolve().parents[1]
+PDF='business-empires-stories.pdf'
+CHAPTERS='history/civilization/book/book.json'
+TITLES=['把机器运出去','头一辆车，第一家店','隔着一堵墙说话','谁在屏幕的另一边','病床边的选择']
+# Short jacket copy, kept outside the narrative.
+HOOKS=[
+'能让矿井少烧煤的人，先得把自家的账结清。十三只箱子上了船，他还留在苏格兰。',
+'父亲劝她别碰洛克菲勒。她却在马克·吐温的引荐下，坐进了标准石油高管的客厅。',
+'水电已经送到了城里。电车公司还留着烧煤的机器，等着最后一次试验。',
+'新手福特追在冠军身后，车上还挂着一个人。九个月以前，他的汽车厂倒闭了。',
+'一颗螺栓拧歪了。美国工人弗格森学了半辈子怎样让生产线别停。现在，丰田交给他一根绳子。',
+'在自己的杂货店找不到老板？过马路去对手店里找找看。',
+'为了让对手的信用卡放不进自己的机器，有家银行装上了一根钢钉。',
+'电影的钱花光了。沃尔特不得不把连画面都没填满的片子，放给决定借不借钱的银行家看。',
+'隔着墙，贝尔听见了五个数。他在笔记本上解释了为什么这一次不能算数。',
+'实验室外，走廊上空无一人。凯克急着找个人，告诉他刚才光从哪里回来了。',
+'同一家公司的三位推销员，能给同一位顾客添多大的麻烦？',
+'新竹收到一封告状信。张忠谋照着号码打过去，接电话的人叫黄仁勋。',
+'当年被客户追着问交货日期的工程师，如今手里有了一部可以举给他们看的手机。',
+'车还停在楼下。董事长照常来上班，桌上的公司报告却不再送来了。',
+'两百五十台电脑，一家照片网站。老板给闯祸的程序换了个名字。',
+'谷歌买下一支研究队伍，参加一场把正确答案藏起来的考试。',
+'两位律师得给一位法官寄信。附件是他本人从没写过的判决。',
+'在街角药房买到它以前，病人的家人得先去求波士顿的一位医生。',
+'她想去墨西哥度假。那位加州医生却又打来电话，请她再考虑一次。',
+'四个人在酒馆里开会。许多年后，人们还在看其中一个人当年的日程簿。']
+def inline(s):
+    return re.sub(r'\[([^\]]+)\]\((https?://[^)\s]+|credits.md|README.md|#[a-z0-9-]+)\)',
+        lambda m:'<a href="'+(m[2].replace('.md','.html') if m[2].endswith('.md') else m[2])+'">'+m[1]+'</a>',esc(s))
+def read():
+    ms=(ROOT/'BOOK.md').read_text()
+    chapter_text,rest=ms.split('<a name="conclusion"></a>')
+    close,notes=rest.split('<a name="sources"></a>')
+    chapters=re.split(r'<a name="chapter-(\d+)"></a>\s+## \d+　',chapter_text)[1:]
+    ref_chunks=re.split(r'<a name="notes-(\d+)"></a>\s+### \d+　',notes)
+    about=ref_chunks.pop(0).strip().split('\n\n')
+    assert len(chapters)==len(ref_chunks)==40
+    base=[c for p in json.loads((ROOT/CHAPTERS).read_text())['parts'] for c in p['chapters']]
+    records=[]
+    for n,c in enumerate(base,1):
+        k=(n-1)*2
+        assert n==c['number']==int(chapters[k])==int(ref_chunks[k])
+        name,body=chapters[k+1].strip().split('\n\n',1)
+        note,refs=ref_chunks[k+1].strip().split('\n\n',1)
+        assert name==note and '备选路线' not in body and '读者思考' not in body
+        sources=re.findall(r'^〔(\d+)〕',refs,re.M)
+        assert list(map(int,sources))==list(range(1,len(sources)+1)),(n,sources)
+        assert set(sources)==set(re.findall(r'〔(\d+)〕',body)) and len(sources)>=3,n
+        pics=re.findall(r'!\[.*?\]\(([^)]+)\)',body)
+        assert pics and all((ROOT/image).is_file() for image in pics),n
+        records.append(dict(n=n,title=name,body=body,refs=refs,cover=pics[0],slug=c['slug'],company=c['short'],teaser=HOOKS[n-1]))
+    return records,close.strip().split('\n\n'),about
+def manifest(edition):
+    rows,_,_=read()
+    for group,title in zip(edition['parts'],TITLES,strict=True):
+        group['storyTitle']=title
+        for chapter in group['chapters']:
+            r=rows[chapter['number']-1]
+            chapter['narrative']={k:r[k] for k in ('title','cover','teaser')}
+            assert chapter['slug']==r['slug']
+def build(out):
+    rows,closing,about=read()
+    chapters=[];notes=[];toc=[]
+    for r in rows:
+        n=r['n']; name=esc(r['title']); co=esc(r['company']); count={}
+        toc.append(f'<li><a href="#chapter-{n}"><span>{n:02}</span><b>{name}</b><small>{co}</small></a></li>')
+        chap=[f'<section class="story" id="chapter-{n}"><div class="overline">第 {n:02} 章　/　{co}</div><h2>{name}</h2>']
+        def ref(m):
+            x=m[1]; count[x]=count.get(x,0)+1
+            return f'<sup id="back-{n}-{x}-{count[x]}"><a href="#note-{n}-{x}" aria-label="第{n}章注{x}">{x}</a></sup>'
+        for line in r['body'].split('\n\n'):
+            if line.startswith('### '):chap.append('<h3>'+esc(line[4:])+'</h3>')
+            elif line.startswith('!['):
+                alt,path=re.fullmatch(r'!\[(.*)\]\(([^)]+)\)',line).groups()
+                chap.append(f'<figure><img src="{esc(path)}" alt="{esc(alt)}">')
+            elif line.startswith('> '):chap.append('<figcaption>'+esc(line[2:])+'</figcaption></figure>')
+            else:chap.append('<p>'+re.sub(r'〔(\d+)〕',ref,esc(line))+'</p>')
+        chapters.append(''.join(chap)+f'<div class="tail"><a href="#notes-{n}">本章史料</a><a href="#contents">目录 ↑</a></div></section>')
+        block=[f'<section class="notes" id="notes-{n}"><h3><a href="#chapter-{n}">{n:02}　{name}</a></h3>']
+        for line in r['refs'].strip().split('\n\n'):
+            if line.startswith('[回到第'):continue
+            m=re.match(r'〔(\d+)〕(.*)',line,re.S)
+            if m:
+                x=m[1]
+                jumps=' '.join(f'<a aria-label="回到第{n}章引用{x}第{j}处" href="#back-{n}-{x}-{j}">↩{j if count[x]>1 else ""}</a>' for j in range(1,count[x]+1))
+                block.append(f'<p id="note-{n}-{x}"><b>〔{x}〕</b>{inline(m[2])} <span class="jumps">{jumps}</span></p>')
+            else:block.append('<p>'+inline(line)+'</p>')
+        notes.append(''.join(block)+'</section>')
+    after='<section id="conclusion" class="story"><h2>'+esc(closing[0][3:])+'</h2>'+''.join(f'<p>{esc(p)}</p>' for p in closing[1:])+'</section>'
+    credit='<div id="sources"><h2>史料与图像</h2>'+''.join(f'<p>{inline(p)}</p>' for p in about[1:])+'</div>'
+    css=(ROOT/'site/reader.css').read_text()
+    top=f'''<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>图解商业帝国 · 二十个故事</title><style>{css}</style></head>
+<body><nav aria-label="阅读"><div><a href="index.html">图解商业帝国</a><a href="#contents">目录</a><a href="#sources">史料</a><a href="{PDF}" download>故事版 PDF ↓</a></div></nav>
+<main><article class="prose">
+<header class="cover"><div class="overline">人物故事版</div><h1>图解商业帝国</h1>
+<p>瓦特、福特、乔布斯和改变日常生活的人们</p>
+<img src="{rows[0]['cover']}" alt="瓦特与装箱的机器零件，情境插画">
+<div class="opening">一台蒸汽机拆成了十三箱。箱子先上了船。发明它的人还得留下，靠替人测量运河养家。</div>
+<a class="begin" href="#chapter-1">翻开第一章　→</a></header>
+<section id="contents"><h2>目录</h2><ol>{''.join(toc)}<li><a href="#conclusion"><span>终</span><b>回到鸭塘边</b></a></li></ol></section>'''
+    back='<footer><a href="#contents">回到目录</a><a href="PRINT.html">300页资料册</a><a href="index.html#featured">63家企业档案</a></footer>'
+    (out/'BOOK.html').write_text(top+''.join(chapters)+after+credit+''.join(notes)+back+'</article></main></body></html>')
+    print('Story edition:',len(rows),'chapters,',sum(len(re.findall(r"^〔",r["refs"],re.M)) for r in rows),'notes')
+if __name__=='__main__':build(ROOT)

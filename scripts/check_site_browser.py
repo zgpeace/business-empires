@@ -9,7 +9,7 @@ from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
 from playwright.sync_api import sync_playwright, expect
-from render_publication import validate_and_render
+from render_publication import validate_and_render, validate_story_reader
 
 ROOT = Path(__file__).resolve().parents[1]
 class QuietHandler(SimpleHTTPRequestHandler):
@@ -36,7 +36,13 @@ try:
         page.emulate_media(color_scheme="light")
         page.goto(base)
         expect(page.locator(".hero")).to_be_visible()
-        expect(page.locator(".hero")).to_contain_text("商业是最好的善良")
+        expect(page.locator(".hero")).to_contain_text("十三只箱子")
+        expect(page.locator(".hero a[href='BOOK.html#chapter-1']")).to_be_visible()
+        expect(page.locator(".hero a[href='business-empires-stories.pdf']")).to_be_visible()
+        expect(page.locator(".reading-shelf")).not_to_have_attribute("open","")
+        page.goto(base+"#book-edition")
+        expect(page.locator("#book-edition")).to_be_visible()
+        page.locator(".reading-shelf summary").click()
         expect(page.locator("#book-edition .reading-chapter")).to_have_count(20)
         expect(page.locator("#book-edition .reading-part")).to_have_count(5)
         expect(page.locator("#book-edition .reading-spread")).to_have_count(5)
@@ -44,14 +50,17 @@ try:
         expect(page.locator("#book-edition a[href='history/civilization/book/reader-lab.html']").first).to_be_visible()
 
         expect(page.locator("#book-edition .reading-chapter img")).to_have_count(20)
-        page.goto(base+"#book-edition")
-        expect(page.locator("#book-edition")).to_be_visible()
+
         page.locator("#book-edition .reading-overview .visual-open").click()
         expect(page.locator("#image-dialog")).to_be_visible()
-        expect(page.locator("#image-source")).to_have_attribute("href","BOOK.html")
+        expect(page.locator("#image-source")).to_have_attribute("href","RESEARCH.html")
         page.locator("#close-image").click()
         page.locator(".reading-chapter[data-chapter='01-amazon'] h4 a").click()
-        expect(page.locator("article.prose")).to_contain_text("Lambda")
+        expect(page.locator("#chapter-15")).to_contain_text("Lambda")
+        expect(page.locator("#chapter-15")).to_contain_text("橡皮筋")
+        assert page.url.endswith("BOOK.html#chapter-15")
+        assert not page.locator(".story").filter(has_text="备选路线 A").count()
+        page.goto(base+"history/civilization/book/15-01-amazon.html")
         expect(page.locator("article.prose")).to_contain_text("反面案例与边界")
         expect(page.locator("article.prose")).to_contain_text("历史决策复盘")
         page.goto(base+"history/civilization/book/spread-05-health.html")
@@ -77,7 +86,7 @@ try:
         expect(page.locator("article.prose")).to_contain_text("1024")
         page.goto(base)
         assert page.locator("#origins").evaluate("(e) => !!(e.compareDocumentPosition(document.getElementById('book-preface')) & Node.DOCUMENT_POSITION_FOLLOWING)")
-        expect(page.locator(".hero a[href='BUSINESS-CIVILIZATION.html']")).to_be_visible()
+        expect(page.locator(".archive-nav a[href='BUSINESS-CIVILIZATION.html']")).to_be_visible()
         page.goto(base+"BUSINESS-CIVILIZATION.html#origin-voc")
         expect(page.locator("article.prose")).to_contain_text("1602年")
         expect(page.locator("#origin-voc")).to_have_count(1)
@@ -98,7 +107,7 @@ try:
         m.click()
         expect(page.locator("#book-preface [data-visual-id='cooperation'] img")).to_have_attribute("src","history/civilization/visuals-v39/cooperation.jpg")
         page.goto(base)
-        expect(page.locator(".hero a[href='PREFACE.html']")).to_be_visible()
+        expect(page.locator(".archive-nav a[href='PREFACE.html']")).to_be_visible()
         expect(page.locator(".selected-card")).to_have_count(63)
         expect(page.locator("#portfolio-count")).to_contain_text("63")
         expect(page.locator(".selected-family")).to_have_count(10)
@@ -349,7 +358,7 @@ try:
         expect(mobile.locator("#book-edition .reading-chapter").first).to_be_visible()
         assert mobile.evaluate("document.documentElement.scrollWidth <= innerWidth + 1")
         mobile.locator(".reading-chapter[data-chapter='60-boulton-watt'] h4 a").click()
-        expect(mobile.locator("article.prose")).to_contain_text("月光社")
+        expect(mobile.locator("#chapter-1")).to_contain_text("月光社")
         assert mobile.evaluate("document.documentElement.scrollWidth <= innerWidth + 1")
         mobile.goto(base+"#book-preface")
         japan=mobile.locator("#book-preface [data-visual-id='japan-life'] img")
@@ -374,6 +383,7 @@ try:
         assert figure.evaluate("(e)=> e.closest('.civil-map').scrollWidth <= e.closest('.civil-map').clientWidth + 1")
         assert mobile.evaluate("document.documentElement.scrollWidth <= innerWidth + 1")
         assert not errors, errors
+        validate_story_reader(browser, base, ROOT / "_site")
         validate_and_render(browser, base, ROOT / "_site")
         browser.close()
     print("PASS: desktop and mobile browser interactions, 11 mobile views, theme sharing and catalogue reset, local SMART export and persistence.")

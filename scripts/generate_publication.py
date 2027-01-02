@@ -93,7 +93,7 @@ def build(out):
         return figure(c['sceneImage'],c['sceneKind']+"｜"+c['sceneCaption'],cls,c['short']+"，"+c['sceneKind'])
     def note_link(n): return a("本章证据与图片来源 →",f"#notes-{(n-1)//2+1}")
     cover_c=[bynum[i] for i in (1,3,11,20)]
-    page("cover","出版试读稿",'<div class="kicker">从工业革命到人工智能 · 商业文明史</div><h1>图解商业帝国</h1><div class="subtitle">20个经典故事与63家企业的文明史</div>'+p('一场关于发明、分工、信任与责任的历史旅行。','tagline')+'<div class="grid cover-grid">'+''.join(f'<img src="{esc(c["sceneImage"])}" alt="{esc(c["short"]+"："+c["sceneKind"])}">' for c in cover_c)+'</div>'+p('封面从左至右、从上至下：瓦特与博尔顿（艺术复原）、尼亚加拉电站（历史档案）、IBM大型计算机房（艺术复原）、并行测序实验室（艺术复原）。图源见正文。','note')+p('V6.1 · 2027年1月2日 · 300页精修版\n63家精选研究对象｜91家研究与排名档案','edition'),"cover")
+    page("cover","研究资料册",'<div class="kicker">从工业革命到人工智能 · 商业文明史</div><h1>图解商业帝国</h1><div class="subtitle">研究资料册 · 63家企业</div>'+'<p class="tagline">'+a('打开人物故事版，读瓦特、福特和乔布斯 →',SITE+'BOOK.html')+'</p>'+'<div class="grid cover-grid">'+''.join(f'<img src="{esc(c["sceneImage"])}" alt="{esc(c["short"]+"："+c["sceneKind"])}">' for c in cover_c)+'</div>'+p('封面从左至右、从上至下：瓦特与博尔顿（艺术复原）、尼亚加拉电站（历史档案）、IBM大型计算机房（艺术复原）、并行测序实验室（艺术复原）。图源见正文。','note')+p('V6.1 · 2027年1月2日 · 300页研究资料册\n63家精选研究对象｜91家研究与排名档案','edition'),"cover")
     page("preface","写在前面",'<h1>商业的价值，在人的生活里</h1>'+p('假如你醒来，电灯不亮，自来水和通信中断，商店不能补货，药物也无法可靠送到患者手中，今天习以为常的生活还剩下多少？这些便利不是一个人发明的，而是不同世代的普通劳动者、研究者、工程师、企业家与制度建设者一起积累的。')+figure('history/civilization/visuals-v39/cooperation.jpg','原创场景图解：一块面包背后的分工与自愿交换。','diagram')+p('我想写这本书，是因为商业可以让每个人发挥所长，并把解决别人的问题变成能够反复发生的事。用真实生产成本换得更有价值的商品，双方可以受益；但欺诈、污染、垄断和伤害也可能使社会净收益变成负数。')+p('我们不以财富多少评价一个人的善良，也不以企业大小证明人类进步。每个故事都追问：谁解决了什么问题，怎样走到规模化，谁受益，谁承担代价，证据是否足够？这些判断比追逐当年的市值更有希望经得起十年时间。')+p('史料、图像许可、历史数据口径及判断限制均在本书末尾和在线档案中说明。出版试读并不代表第三方出版审校或真实读者测试已完成。','note')+p('完整写作初心：','note')+a('PREFACE.html','PREFACE.html'))
     page("toc","阅读目录","TOC")
     page("toc-2","阅读目录 · 续","TOC-2")
@@ -183,7 +183,7 @@ def build(out):
     toc2+=h('读书的方法')+p('先看图与历史难题，再提出自己的解法，最后读企业真实选择与反例。读完一章，试着向朋友解释哪项成本降低、何种能力扩大、哪些证据仍然缺失。')
     pages[2]=("toc","阅读目录",toc,"toc")
     pages[3]=("toc-2","阅读目录 · 续",toc2,"toc")
-    html='<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>图解商业帝国 · 300页精修版</title><style>'+CSS+expanded.EXTRA_CSS+'</style></head><body><header class="toolbar"><a href="index.html">← 项目首页</a><a href="BOOK.html">经典图文目录</a><a href="#toc">目录</a><button onclick="window.print()">打印 / 另存 PDF</button><a href="business-empires-print.pdf" download>下载排版 PDF</a></header><main class="book">'
+    html='<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>图解商业帝国 · 300页研究资料册</title><style>'+CSS+expanded.EXTRA_CSS+'</style></head><body><header class="toolbar"><a href="index.html">← 项目首页</a><a href="BOOK.html">读人物故事版</a><a href="#toc">目录</a><button onclick="window.print()">打印 / 另存 PDF</button><a href="business-empires-print.pdf" download>下载排版 PDF</a></header><main class="book">'
     for i,(id,label,body,cls) in enumerate(pages,1):
         html+=f'<section class="sheet {esc(cls)}" id="{esc(id)}"><div class="sheet-content"><div class="running"><span>图解商业帝国</span><span>{esc(label)}</span></div>{body}</div><div class="footer"><span>{esc(label)} · 出版试读</span><span>{i:02d} / {len(pages)}</span></div></section>'
     html+='</main></body></html>'

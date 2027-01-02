@@ -284,6 +284,13 @@ assert len(chapters)==len({c["slug"] for c in chapters})==20
 assert len(book_edition["parts"])==5 and book_edition["featuredCount"]==63
 assert {c["slug"] for c in chapters}<={r["slug"] for r in ranking["rows"] if r["featured"]}
 check_path("BOOK.html#conclusion")
+check_path("RESEARCH.html#conclusion")
+for c in chapters:
+    check_path("BOOK.html#chapter-"+str(c["number"]))
+    check_path("BOOK.html#notes-"+str(c["number"]))
+    check_path(c["narrative"]["cover"])
+    assert c["narrative"]["title"] and c["narrative"]["teaser"]
+print("PASS: story reader and separate archive")
 check_path("history/civilization/book/editorial-standard.html")
 check_path(book_edition["diagram"])
 for c in chapters:

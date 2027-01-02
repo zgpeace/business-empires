@@ -11,6 +11,7 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from urllib.parse import urlsplit, unquote
 from generate_publication import build as build_publication
+import story_edition
 from apple_diagrams import eligible as styled_diagram, normalize_svg, VERSION as VISUAL_SYSTEM
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -119,6 +120,7 @@ def build_data():
     civilization["classics"]=json.loads(read("history/civilization/deep/classic-stories.json"))
     civilization["bookEdition"]=json.loads(read("history/civilization/book/book.json"))
     edition=civilization["bookEdition"]
+    story_edition.manifest(edition)
     galleries.append(dict(title="经典阅读版：五篇20个故事",src=edition["diagram"],path="BOOK.html",kind="经典阅读版",slug=""))
     for part in edition["parts"]:
         spread=part["spread"]
@@ -270,10 +272,18 @@ def render_mermaid(text,rel,out):
 
 def article(p,out,mdset,assetset):
     rel=p.relative_to(ROOT).as_posix()
+    if rel=="BOOK.md":
+        story_edition.build(out)
+        return rel
     text=p.read_text(encoding="utf-8-sig")
     title=text.splitlines()[0].lstrip("# ").strip() if text.strip() else p.stem
     for tag in re.findall(r"<\s*([a-zA-Z][\w-]*)\b",text):
         if tag.lower() in {"script","iframe","object","embed"}: raise ValueError(f"Unsafe raw tag in {rel}")
+    # Readers with old bookmarks can enter the matching narrative directly.
+    chapter=re.fullmatch(r"history/civilization/book/(\d{2})-[^/]+\.md",rel)
+    if chapter:
+        jump=f'[读这一章的人物故事 →](https://zgpeace.github.io/business-empires/BOOK.html#chapter-{int(chapter[1])})'
+        text=jump+'\n\n'+text
     text=render_mermaid(text,rel,out)
     body=subprocess.run(["pandoc","--from=gfm+raw_html","--to=html5","--wrap=none"],input=text,text=True,capture_output=True,check=True).stdout
     body=re.sub(r'href="([^"]+)"',lambda m:'href="'+rewrite_link(m.group(1),rel,mdset,assetset)+'"',body)

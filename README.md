@@ -1,30 +1,24 @@
-# 图解商业帝国｜改变现代商业文明的63个精选研究对象
+# 图解商业帝国
 
-**写作初心：让每个人发挥所长，让更多人的生活变得更好。** 商业的分工、交换和创新可能创造共同价值，也必须检验污染、健康安全、劳动与公平竞争等代价。不是市值榜，而是人类如何拥有更好的生活。
+1773年，詹姆斯·瓦特把蒸汽机拆了。
 
-[经典阅读版：20个故事](BOOK.md) · [300页精修版（连续阅读）](https://zgpeace.github.io/business-empires/PRINT.html) · [下载B5排版PDF](https://zgpeace.github.io/business-empires/business-empires-print.pdf) · [交互式网页](https://zgpeace.github.io/business-empires/) · [完整序章：五千年商业文明](BUSINESS-CIVILIZATION.md) · [写作序言与反例](PREFACE.md) · [货币演化](BUSINESS-CIVILIZATION.md#money-evolution) · [全书图解与统一视觉规范](VISUAL-STYLE.md)
+汽缸，装箱。水泵，装箱。木头呢？他算了笔账，运费比木头还贵。十三只箱子上了船，瓦特留下来接测量的活儿。收件人曾经说，想给全世界造蒸汽机。现在连这堆零件他肯不肯收，瓦特都拿不准。
 
-![商业文明的历史脉络](history/civilization/visuals-v38/origins.jpg)
+![瓦特拆下机器准备装箱，依据1773年的信件绘制的情境插画](history/civilization/book/narratives/art/watt.jpg)
 
-从美索不达米亚、古埃及、货币与信用，到股市、风险投资、工业革命和战争重建，理解为什么陌生人能够合作。
+**[从第一章读起](https://zgpeace.github.io/business-empires/BOOK.html#chapter-1)** · [故事版 PDF](https://zgpeace.github.io/business-empires/business-empires-stories.pdf) · [在 GitHub 读全书](BOOK.md) · [在线目录](https://zgpeace.github.io/business-empires/#book-edition)
 
-## 经典阅读版｜20个改变生活的故事
+## 经典阅读版｜二十个故事
 
-如果想像读书一样从头读到尾，而不是浏览公司目录，建议先读[**《图解商业帝国》经典阅读版**](BOOK.md)。全书以“具体难题 → 决策 → 产品机制 → 生活改变 → 反面证据”为主线，读完20篇后再深入63家企业研究档案；这两层不是两份排名。
+- [瓦特把蒸汽机拆了](BOOK.md#chapter-1)　箱子上只写着收件人的姓名缩写。他跟瓦特谈的第一笔生意，其实没谈拢。
+- [亨利·福特追上了前面那辆车](BOOK.md#chapter-4)　福特赢了温顿。两年后，他在一家把他挡在门外的协会里，又看见了温顿公司的名字。
+- [乔布斯回来了，谁得离开苹果？](BOOK.md#chapter-14)　十三年前，苹果同事在停车场找他的车。十三年后，一群人带着苹果刚放弃的电脑，在停车场找工作。
 
-![五篇20个核心故事：现代商业文明的能力地图](history/civilization/book/figures/overview.svg)
+想查一项发明的原理、某家公司的财报，或对照排名，可以翻到书后。文献与图像说明集中在[书末](BOOK.md#sources)。
 
-| 阅读篇章 | 经典故事 |
-|---|---|
-| 机器取得力量 | 博尔顿与瓦特、标准石油、西屋 |
-| 生产与交易变成系统 | 福特、丰田、沃尔玛、Visa、迪士尼 |
-| 把信息做成基础设施 | 贝尔系统、康宁、IBM、台积电、ASML |
-| 软件与AI走向普通人 | 苹果、AWS、Google DeepMind、OpenAI |
-| 科学成果走进生命健康（平行路线） | 辉瑞、罗氏、因美纳 |
+## 资料室｜63个精选研究对象
 
-V6.1：在300页不加页的基础上，重编20个历史分水岭、升级18张横幅产品机制图、提炼八条可验证商业规律，并准备独立读者测试和出版审校记录。 [历史决策](history/civilization/book/turning-points.md) · [宽幅产品图解](history/civilization/book/wide-product-atlas.md) · [商业规律](history/civilization/book/business-laws.md) · [本版验收](history/civilization/book/edition-61.md)。
-
-V6.0：从92页试读稿扩为300页B5图解读本，新增23个历史转折故事，20章分别增加人物与成长、三项核心产品、经营竞争与员工专题，共60个独立产品故事；其余43家精选企业各有图文档案。保留逐章决策复盘、篇末大图、药品安全反例、生活改善证据及尾注。 [300页扩充版编辑说明](history/civilization/book/expanded-edition.md)。20篇覆盖全部十类，有历史场景、独立机制图、20个历史决策复盘和5张篇末综合大图（含计算与光学、AI产业链、生命科学技术演进）。[读者试读工作坊](history/civilization/book/reader-lab.md) · [中学生术语手册](history/civilization/book/glossary.md)。其余43家精选仍按原分类展开，后文保留28家推荐与全部91家综合排序；编辑选择不是影响力评分变更。[阅读版目录](BOOK.md) · [编写与验收标准](history/civilization/book/editorial-standard.md)。
+[300页研究资料册](https://zgpeace.github.io/business-empires/PRINT.html) · [资料册 PDF](https://zgpeace.github.io/business-empires/business-empires-print.pdf) · [研究索引](RESEARCH.md) · [五千年商业文明](BUSINESS-CIVILIZATION.md) · [写作序言](PREFACE.md) · [图解规范](VISUAL-STYLE.md) · [产品图解](history/civilization/book/wide-product-atlas.md) · [商业规律与反例](history/civilization/book/business-laws.md)
 
 ## 一、按十种能力读63家精选企业
 

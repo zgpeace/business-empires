@@ -62,3 +62,39 @@ def validate_and_render(browser, base, out):
     mobile.close()
     print(f'PASS: print proof, {count} pages; all {len(images)} image instances loaded; no content overlaps footer, no broken anchors; PDF {pdf.stat().st_size} bytes, mobile reading verified.')
 
+
+def validate_story_reader(browser, base, out):
+    from story_edition import PDF
+    page=browser.new_page(viewport={'width':1024,'height':780})
+    page.set_default_timeout(120000)
+    page.route('**/*',lambda r:r.continue_() if r.request.url.startswith(base) else r.abort())
+    page.goto(base+'BOOK.html',wait_until='load')
+    page.evaluate('document.fonts.ready')
+    page.evaluate("Promise.all([...document.images].map(i=>i.decode()))")
+    assert page.locator("section.story[id^=chapter-]").count()==20
+    assert page.locator("section.story figure img").count()>=23
+    assert page.locator(".story:not(#conclusion):not(:has(figure))").count()==0
+    assert page.locator(".notes").count()==20
+    assert page.locator(".notes p[id]").count()>=100
+    links=page.evaluate("""[...document.querySelectorAll('a[href^="#"]')].filter(a=>!document.getElementById(a.hash.slice(1))).map(a=>a.hash)""")
+    assert not links,links
+    assert '](http' not in page.locator("article").inner_text()
+    for width in (360,390,900):
+        page.set_viewport_size({'width':width,'height':844})
+        assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1'),width
+    page.locator('#contents a[href="#chapter-14"]').click()
+    assert page.url.endswith('#chapter-14')
+    page.locator('#chapter-14 sup a').first.click()
+    assert '#note-14-' in page.url
+    page.locator('.notes p:target .jumps a').first.click()
+    assert '#back-14-' in page.url
+    page.emulate_media(media="print")
+    page.evaluate("""document.querySelectorAll('#sources a').forEach(a=>{
+      if (a.origin===location.origin) a.href='https://zgpeace.github.io/business-empires/'+a.pathname.split('/').pop()+a.hash;
+    })""")
+    target=Path(out)/PDF
+    raw=page.pdf(path=str(target),prefer_css_page_size=True,print_background=True,outline=True,tagged=True)
+    pages=len(re.findall(rb'/Type\s*/Page\b',raw))
+    assert pages>20 and target.stat().st_size>100000,(pages,len(raw))
+    print(f'PASS: narrative PDF {pages} pages, {target.stat().st_size} bytes; 20 stories, {page.locator(".story figure").count()} illustrations, {page.locator(".notes p[id]").count()} notes. Inline references and mobile reader checked.')
+    page.close()

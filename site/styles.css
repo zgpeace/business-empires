@@ -502,3 +502,14 @@ body:has(dialog[open]){overflow:hidden}
 .reading-spread h4{font-size:clamp(1.2rem,2.1vw,1.65rem);line-height:1.4;color:var(--ink);margin:.4em 0}
 .reading-spread h4 a{color:var(--ink)}.reading-spread p{line-height:1.7;color:var(--sub);margin:0 0 1em}
 @media(max-width:650px){.reading-spread{grid-template-columns:1fr}}
+/* The story reader and the reference material have separate entry points. */
+.story-hero h1{font-family:"Songti SC","Noto Serif CJK SC",serif;letter-spacing:-.025em}
+.story-hero .hero-figure{box-shadow:none;background:none;padding:0;border:0}
+.story-hero .figure-caption{color:var(--sub);text-align:left}
+.story-shortcuts{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:22px;font-size:15px}
+.reading-shelf{margin-top:28px;padding:1.2em;border-radius:18px;background:var(--surface)}
+.reading-shelf summary{cursor:pointer;font-weight:600}
+.reading-shelf .actions{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0}
+.archive-nav{border-top:1px solid var(--line);padding-top:20px}
+.reading-part-title{margin-bottom:1.25em}
+.story-hero .actions .btn{white-space:normal}
