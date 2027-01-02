@@ -119,7 +119,8 @@ def build(out):
         txt=(ROOT/sp['path']).read_text()
         how=txt.split('## 怎样读图\n\n',1)[1].split('\n\n',1)[0]
         apply=txt.split('## 把规律带回生活\n\n',1)[1].split('\n\n',1)[0]
-        fig=f'<h1>{esc(sp["title"])}</h1>'+figure(sp['diagram'],'综合教学图；不同单位的指标不可直接比较，箭头不代表所有企业存在供应合同。','diagram wide')
+        print_titles=["动力走入现代生活","生产与交易的规模化","计算与光的技术进化","一次AI提问的产业生态","从抗生素到基因编辑"]
+        fig=f'<h1>{esc(print_titles[partno-1])}</h1>'+figure(sp['diagram'],'综合教学图；不同单位的指标不可直接比较，箭头不代表所有企业存在供应合同。','diagram wide')
         source_link=a('完整证据与数据口径',sp['path'].replace('.md','.html'))
         if partno==5:
             page("spread-5",part["title"]+' · 篇末图解',fig+h('六种能力不是同一种治疗')+p('青霉素、重组药物、分子靶向、基因测序、疫苗和基因编辑并非一条必然的因果链。图中测序成本两个端点说明测量能力的变化，不等于疾病治愈率。')+p('请翻到下一页，分辨不同能力及其验证关口。','lead')+source_link)
