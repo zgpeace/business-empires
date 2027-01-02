@@ -11,7 +11,7 @@ def validate_and_render(browser, base, out):
     images=page.evaluate("Promise.all([...document.images].map(i=>i.decode().then(()=>null).catch(()=>i.getAttribute('src'))))")
     assert not any(images), images
     count=page.locator('.sheet').count()
-    assert count==90,count
+    assert count==92,count
     for klass in ('chapter-opening','mechanism','decision'):
         assert page.locator('.sheet.'+klass).count()==20,klass
     assert page.locator('.sheet[id^=notes-]').count()==10
@@ -37,7 +37,7 @@ def validate_and_render(browser, base, out):
     mobile.route('**/*',lambda r:r.continue_() if r.request.url.startswith(base) else r.abort())
     mobile.goto(base+'PRINT.html#toc',wait_until='load')
     assert mobile.evaluate('document.documentElement.scrollWidth <= innerWidth+1')
-    mobile.locator('#toc a[href="#chapter-15"]').click()
+    mobile.locator('#toc-2 a[href="#chapter-15"]').click()
     assert mobile.locator('#chapter-15').is_visible()
     assert mobile.evaluate('document.documentElement.scrollWidth <= innerWidth+1')
     mobile.close()

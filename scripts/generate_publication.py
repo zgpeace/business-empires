@@ -95,6 +95,7 @@ def build(out):
     page("cover","出版试读稿",'<div class="kicker">从工业革命到人工智能 · 商业文明史</div><h1>图解商业帝国</h1><div class="subtitle">20个改变现代生活的经典故事</div>'+p('一场关于发明、分工、信任与责任的历史旅行。','tagline')+'<div class="grid cover-grid">'+''.join(f'<img src="{esc(c["sceneImage"])}" alt="{esc(c["short"]+"："+c["sceneKind"])}">' for c in cover_c)+'</div>'+p('封面从左至右、从上至下：瓦特与博尔顿（艺术复原）、尼亚加拉电站（历史档案）、IBM大型计算机房（艺术复原）、并行测序实验室（艺术复原）。图源见正文。','note')+p('V5.0 · 2027年1月2日 · 开源出版试读稿\n63家精选研究对象｜91家研究与排名档案','edition'),"cover")
     page("preface","写在前面",'<h1>商业的价值，在人的生活里</h1>'+p('假如你醒来，电灯不亮，自来水和通信中断，商店不能补货，药物也无法可靠送到患者手中，今天习以为常的生活还剩下多少？这些便利不是一个人发明的，而是不同世代的普通劳动者、研究者、工程师、企业家与制度建设者一起积累的。')+figure('history/civilization/visuals-v39/cooperation.jpg','原创场景图解：一块面包背后的分工与自愿交换。','diagram')+p('我想写这本书，是因为商业可以让每个人发挥所长，并把解决别人的问题变成能够反复发生的事。用真实生产成本换得更有价值的商品，双方可以受益；但欺诈、污染、垄断和伤害也可能使社会净收益变成负数。')+p('我们不以财富多少评价一个人的善良，也不以企业大小证明人类进步。每个故事都追问：谁解决了什么问题，怎样走到规模化，谁受益，谁承担代价，证据是否足够？这些判断比追逐当年的市值更有希望经得起十年时间。')+p('史料、图像许可、历史数据口径及判断限制均在本书末尾和在线档案中说明。出版试读并不代表第三方出版审校或真实读者测试已完成。','note')+p('完整写作初心：','note')+a('PREFACE.html','PREFACE.html'))
     page("toc","阅读目录","TOC")
+    page("toc-2","阅读目录 · 续","TOC-2")
     page("origins-money","序章 · 交换与货币",h('陌生人怎样学会合作？')+p('在工业革命以前，人类就必须解决三个难题：怎样记录与履行承诺，怎样跨越距离交换，怎样让许多人共同承担大项目。在美索不达米亚的账簿和商人泥板、古埃及跨地区贸易、宋代纸币中，都可以看到不同制度对这些难题的回答。')+figure('history/civilization/origins-images/money-evolution.jpg','原创历史场景图解。账簿、铸币、交子、银行券、法币与数字支付不是所有文明都依次经历的单一路径。','diagram wide')+p('货币有计价、交换和储藏购买力的功能。钱并不等于财富；信用也不保证贷款会创造价值。真正重要的是，让一些人今天的储蓄可以支持另一些人的生产计划，并使双方的权利义务可被核实。')+p('完整23个历史转折（图像出处及原始文献）：','note')+a('商业文明序章','BUSINESS-CIVILIZATION.html#money-evolution'))
     page("origins-war","序章 · 合作与断裂",'<h1>文明会成长，也会倒退</h1>'+p('盈利的伦理、宗教观念、会计、股市和风险投资不是沿着一条直线产生。欧洲宗教改革前已有发达贸易；1602年荷兰东印度公司及早期股票交易先于富兰克林的《穷理查年鉴》。公司制度扩大融资能力，也可用于殖民、强制劳动和掠夺。')+figure('history/civilization/origins-images/civilization-resilience.jpg','原创场景图解：市场网络可以被暴力与战争破坏，还需要通过制度、交通和信任重建。','diagram wide')+p('青铜时代晚期的贸易网络断裂、罗马之后若干地区的生产组织变化，两次世界大战及其经济后果都提醒我们：专业分工需要安全和可信的合作条件。战争、贸易壁垒和信用破坏可能令已建立的产业倒退；重建也要靠公共制度和企业合作。不能把族群标签当成文明兴衰的原因。')+p('相关资料、具体证据与历史局限见：','note')+a('完整序章','BUSINESS-CIVILIZATION.html'))
     for partno,part in enumerate(meta['parts'],1):
@@ -118,7 +119,15 @@ def build(out):
         txt=(ROOT/sp['path']).read_text()
         how=txt.split('## 怎样读图\n\n',1)[1].split('\n\n',1)[0]
         apply=txt.split('## 把规律带回生活\n\n',1)[1].split('\n\n',1)[0]
-        page(f"spread-{partno}",part["title"]+' · 篇末图解',f'<h1>{esc(sp["title"])}</h1>'+figure(sp['diagram'],'综合教学图；不同单位的指标不可直接比较，箭头不代表所有企业存在供应合同。','diagram wide')+h('怎样读图')+p(how)+h('把规律带回生活')+p(apply)+p('完整证据与口径：','note')+a('综合图原资料',sp['path'].replace('.md','.html')))
+        fig=f'<h1>{esc(sp["title"])}</h1>'+figure(sp['diagram'],'综合教学图；不同单位的指标不可直接比较，箭头不代表所有企业存在供应合同。','diagram wide')
+        source_link=a('完整证据与数据口径',sp['path'].replace('.md','.html'))
+        if partno==5:
+            page("spread-5",part["title"]+' · 篇末图解',fig+h('六种能力不是同一种治疗')+p('青霉素、重组药物、分子靶向、基因测序、疫苗和基因编辑并非一条必然的因果链。图中测序成本两个端点说明测量能力的变化，不等于疾病治愈率。')+p('请翻到下一页，分辨不同能力及其验证关口。','lead')+source_link)
+            rawrefs=txt.split('## 证据与口径\n\n',1)[1]
+            refs=re.findall(r'\[([^\]]+)\]\((https?://[^)]+)\)',rawrefs)
+            page("spread-5-guide","生命健康 · 读图证据",'<h1>从测量到治疗，还有哪些关口？</h1>'+h('怎样读图')+p(how)+h('把规律带回生活')+p(apply)+h('逐项核验')+ref_list(refs)+p('此图不是医疗指南，不根据技术里程碑推断个人疗效。','note')+source_link)
+        else:
+            page(f"spread-{partno}",part["title"]+' · 篇末图解',fig+h('怎样读图')+p(how)+h('把规律带回生活')+p(apply)+source_link)
     page("safety-1","反面证据 · 独立审查",'<h1>当一位审评员选择不签字</h1><div class="meta">1957—1962年 · 沙利度胺安全悲剧</div>'+figure('history/civilization/deep/scene-images/thalidomide-archive.jpg','历史档案：1962年8月，凯尔西在白宫接受杰出联邦公务员服务奖。美国FDA档案，公共领域（美国联邦政府作品）。','scene')+p('1957年德国企业格兰泰推出沙利度胺。许多国家使用，部分用于缓解孕吐；安全宣传未充分揭示严重出生缺陷风险。1960年美国FDA医学审评员弗朗西丝·凯尔西要求更多安全资料，没有让上市申请生效。1961年相关研究揭示风险，各国陆续撤回药物。未获美国正式批准仍有试验性分发导致伤害。')+p('1962年美国加强药品上市安全与有效性证据要求。对受影响的人及其家庭，应有尊重、医疗支持与救济；不能把他们的遭遇仅当作一家机构的胜利故事。','lead')+p('第一性原理：需求存在，不等于产品已经通过安全验证。销售目标不可以替代独立审查；少数群体可能承受不可逆伤害。')+a('FDA：凯尔西历史档案','https://www.fda.gov/about-fda/fda-history-exhibits/frances-oldham-kelsey-medical-reviewer-famous-averting-public-health-tragedy')+' · '+a('原始照片及权利','https://commons.wikimedia.org/wiki/File:FDA_History_-_Dr._Kelsey_and_John_F._Kennedy.jpg'))
     page("safety-2","反面证据 · 召回与制度",'<h1>当信任崩塌，先恢复安全</h1><div class="meta">1982年 · 泰诺公共安全事件</div>'+figure('history/civilization/deep/scene-images/tylenol-archive.jpg','历史档案：1982年，强生董事长詹姆斯·伯克手持药品包装，非召回现场。Suzanne Vlamis；Commons来源页注明美国公共领域。','scene')+p('泰诺遭第三方恶意破坏，消费者受到严重伤害。强生旗下麦克尼尔产品进入大规模召回，并改进防拆封包装。同期报道援引企业估计约3,100万瓶被召回和销毁，召回、处置与替换预计成本超过1亿美元（当年币值，非最终审计损失）。')+p('1982年美国FDA推出相关防拆封包装要求。企业改进与公共监管共同降低风险，使消费者有机会察觉包装异常。不能承诺所有风险永远消失。')+p('两例都不应为某一家公司的全部行为背书：第一例显示上市前证据不足的代价；第二例显示风险发生后，召回与可检验的安全设计同样重要。','lead')+a('FDA：监管里程碑','https://www.fda.gov/about-fda/fda-history/milestones-us-food-and-drug-law')+' · '+a('原始照片及权利','https://commons.wikimedia.org/wiki/File:James_E._Burke_holding_Tylenol_bottle_in_1982_(cropped).jpg')+' · '+a('同期报道','https://www.washingtonpost.com/archive/politics/1982/11/12/tylenol-is-reintroduced-in-triple-sealed-package/1831aa9c-be08-4c93-a4de-b54e8c0428ed/'))
     page("wellbeing","结语 · 生活而非规模",'<h1>怎样知道生活真的变好了？</h1>'+figure('history/civilization/deep/story-illustrations/japan-wellbeing.svg','日本历史统计：家庭耐用品普及、实际人均GDP与婴儿死亡变化，指标口径独立。','diagram wide')+p('日本家庭的便利进入日常，不必用奢侈品拥有率证明。冰箱、洗衣机的普及说明更多人获得少数人过去才拥有的条件；实际产出与健康指标提供另一类证据。生产率、收入、基础设施和公共服务共同作用，不能由这几条趋势推断某个单独因果。')+p('本书判断企业影响力时，关心能力是否更便宜、覆盖是否扩大、劳动与生活质量是否改善、安全是否可验证、是否保留公平选择。不同指标各有单位，也可能相互冲突。')+p('证据见：','note')+a('完整序言、统计出处及局限','PREFACE.html'))
@@ -141,13 +150,19 @@ def build(out):
             lst.append(f'<section class="sourcegroup" id="source-{n}"><h2>第{n:02d}章｜{esc(c["short"])}</h2>'+ref_list(refs)+p('开场图：'+c['sceneKind']+'。'+c['sceneLicense']+'。详细权利声明见本章链接；纸质出版仍须重新核实。','note')+'</section>')
         page(f"notes-{i}","尾注 · 历史资料与图像",'<h1>本书证据与出处</h1>'+''.join(lst)+p('链接可以点击；纸书读者可通过首页的经典20篇，按章节访问完整原文与来源。','note')+p(SITE,'note'))
     toc='<h1>阅读目录</h1>'+f'<div class="toc-row"><span>序章</span>{a("写作初心、交换与货币、战争与重建","#preface")}<span>{pageidx["preface"]}</span></div>'
+    toc2='<h1>阅读目录（续）</h1>'
     for partno,part in enumerate(meta['parts'],1):
-        toc+=f'<div class="toc-part">{a("第"+str(partno)+"篇　"+part["title"],"#part-"+str(partno))}</div>'
+        section=f'<div class="toc-part">{a("第"+str(partno)+"篇　"+part["title"],"#part-"+str(partno))}</div>'
         for c in part['chapters']:
-            n=c['number'];toc+=f'<div class="toc-row"><span>{n:02d}</span>{a(c["short"]+"｜"+c["title"],"#chapter-"+str(n))}<span>{pageidx["chapter-"+str(n)]}</span></div>'
+            n=c['number'];section+=f'<div class="toc-row"><span>{n:02d}</span>{a(c["short"]+"｜"+c["title"],"#chapter-"+str(n))}<span>{pageidx["chapter-"+str(n)]}</span></div>'
+        if partno<=3:toc+=section
+        else:toc2+=section
+    toc+=p('目录续见下一页。每章由历史场景、产品机制与影响、决策复盘三页组成；篇末综合图连接不同企业。','lead')
     for x,label in [("safety-1","反面证据：沙利度胺与泰诺"),("wellbeing","结语：生活与长期商业规律"),("notes-1","尾注：历史资料及图片出处")]:
-        toc+=f'<div class="toc-row"><span></span>{a(label,"#"+x)}<span>{pageidx[x]}</span></div>'
+        toc2+=f'<div class="toc-row"><span></span>{a(label,"#"+x)}<span>{pageidx[x]}</span></div>'
+    toc2+=h('读书的方法')+p('先看图与历史难题，再提出自己的解法，最后读企业真实选择与反例。读完一章，试着向朋友解释哪项成本降低、何种能力扩大、哪些证据仍然缺失。')
     pages[2]=("toc","阅读目录",toc,"toc")
+    pages[3]=("toc-2","阅读目录 · 续",toc2,"toc")
     html='<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>图解商业帝国 · 出版试读版</title><style>'+CSS+'</style></head><body><header class="toolbar"><a href="index.html">← 项目首页</a><a href="BOOK.html">经典图文目录</a><a href="#toc">目录</a><button onclick="window.print()">打印 / 另存 PDF</button><a href="business-empires-print.pdf" download>下载排版 PDF</a></header><main class="book">'
     for i,(id,label,body,cls) in enumerate(pages,1):
         html+=f'<section class="sheet {esc(cls)}" id="{esc(id)}"><div class="sheet-content"><div class="running"><span>图解商业帝国</span><span>{esc(label)}</span></div>{body}</div><div class="footer"><span>{esc(label)} · 出版试读</span><span>{i:02d} / {len(pages)}</span></div></section>'
