@@ -78,8 +78,8 @@ def narrative_pages(pdf):
     pages={ref:index for index,ref in enumerate(leaves(root[1]),1)}
     assert len(pages)==len(re.findall(rb'/Type\s*/Page\b',pdf))
     dest={name.decode():pages[ref] for name,ref in re.findall(
-        rb'/(chapter-\d+|conclusion)\s*\[\s*(\d+) 0 R /XYZ',pdf)}
-    assert len(dest)==21,dest
+        rb'/(chapter-\d+|conclusion|plate-\d+|plates)\s*\[\s*(\d+) 0 R /XYZ',pdf)}
+    assert len(dest)==42,dest
     return dest
 
 def validate_story_reader(browser, base, out):
@@ -133,12 +133,15 @@ def validate_story_reader(browser, base, out):
     # Render once to paginate, then set page numbers in the reserved TOC column.
     proof=page.pdf(prefer_css_page_size=True,print_background=True,outline=True,tagged=True)
     folios=narrative_pages(proof)
-    page.evaluate("""(folios)=>document.querySelectorAll('#contents li a').forEach(a=>{
+    page.evaluate("""(folios)=>document.querySelectorAll('#contents a,#plates li a').forEach(a=>{
         a.dataset.page=String(folios[a.hash.substring(1)])
     })""",folios)
     raw=page.pdf(path=str(target),prefer_css_page_size=True,print_background=True,outline=True,tagged=True)
     assert narrative_pages(raw)==folios,'The contents page changed after folios were added'
     pages=len(re.findall(rb'/Type\s*/Page\b',raw))
+    assert pages==folios['plates']+1,'Each half of the illustrated index must fit on one page'
+    for i in range(1,21):
+        assert folios[f'chapter-{i}']<=folios[f'plate-{i}']<folios[f'chapter-{i+1}' if i<20 else 'conclusion']
     assert pages>20 and target.stat().st_size>100000,(pages,len(raw))
     print(f'PASS: narrative PDF {pages} pages, {target.stat().st_size} bytes; 20 stories, {page.locator(".story figure").count()} illustrations, {page.locator(".notes p[id]").count()} notes. Inline references and mobile reader checked.')
     page.close()

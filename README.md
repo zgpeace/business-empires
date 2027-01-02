@@ -10,9 +10,9 @@
 
 ## 经典阅读版｜二十个故事
 
-[![水泵不变，冷却的位置变了。点图回到瓦特手里的蒸汽机。](history/civilization/book/narratives/plates/01.svg)](https://zgpeace.github.io/business-empires/BOOK.html#plate-1)
+[![冷水喷在哪儿，烧掉的煤大不一样。点图回到瓦特手里的蒸汽机。](history/civilization/book/narratives/plates/01.svg)](https://zgpeace.github.io/business-empires/BOOK.html#plate-1)
 
-[瓦特省下的煤钱，后来怎么分？](https://zgpeace.github.io/business-empires/BOOK.html#plate-1) · [T 型车为什么又涨价了？](https://zgpeace.github.io/business-empires/BOOK.html#plate-4) · [六户人家，得拉几条电话线？](https://zgpeace.github.io/business-empires/BOOK.html#plate-9)
+[瓦特究竟把哪一步挪到了汽缸外？](https://zgpeace.github.io/business-empires/BOOK.html#plate-1) · [T 型车为什么又涨价了？](https://zgpeace.github.io/business-empires/BOOK.html#plate-4) · [六户人家，得拉几条电话线？](https://zgpeace.github.io/business-empires/BOOK.html#plate-9)
 
 
 

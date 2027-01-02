@@ -29,6 +29,27 @@ HOOKS=[
 '在街角药房买到它以前，病人的家人得先去求波士顿的一位医生。',
 '她想去墨西哥度假。那位加州医生却又打来电话，请她再考虑一次。',
 '四个人在酒馆里开会。许多年后，人们还在看其中一个人当年的日程簿。']
+def dimensions(path):
+    # Supply the actual size before download so that links deep into the book
+    # stay in place even with a slow connection. This build uses the stdlib only.
+    if path.endswith('.svg'):
+        canvas=ET.parse(ROOT/path).getroot()
+        return int(canvas.attrib['width']),int(canvas.attrib['height'])
+    with (ROOT/path).open('rb') as f:
+        if f.read(2)!=b'\xff\xd8': raise ValueError(path)
+        while f.read(1)==b'\xff':
+            code=f.read(1)
+            while code==b'\xff':code=f.read(1)
+            size=int.from_bytes(f.read(2),'big')
+            if code in (b'\xc0',b'\xc1',b'\xc2'):
+                f.read(1)
+                h=int.from_bytes(f.read(2),'big')
+                w=int.from_bytes(f.read(2),'big')
+                if h and w:return w,h
+                break
+            if size<2 or code==b'\xda':break
+            f.seek(size-2,1)
+    raise ValueError('No frame header in '+path)
 def inline(s):
     return re.sub(r'\[([^\]]+)\]\((https?://[^)\s]+|credits.md|README.md|#[a-z0-9-]+)\)',
         lambda m:'<a href="'+(m[2].replace('.md','.html') if m[2].endswith('.md') else m[2])+'">'+m[1]+'</a>',esc(s))
@@ -73,7 +94,7 @@ def build(out):
     for r in rows:
         n=r['n']; name=esc(r['title']); co=esc(r['company']); count={}
         toc.append(f'<li><a href="#chapter-{n}"><span>{n:02}</span><b>{name}</b><small>{co}</small></a></li>')
-        tiles.append(f'<li><a href="#plate-{n}"><img loading="lazy" src="{r["plate"]}" alt=""><span>{n:02}　{co}</span><b>{esc(r["topic"])}</b></a></li>')
+        tiles.append(f'<li><a href="#plate-{n}"><img class="diagram" loading="lazy" src="{r["plate"]}" alt=""><img class="print-scene" loading="lazy" src="{r["cover"]}" alt=""><span>{n:02}　{co}</span><b>{esc(r["topic"])}</b></a></li>')
         seq=0
         chap=[f'<section class="story" id="chapter-{n}"><div class="overline">第 {n:02} 章　/　{co}</div><h2>{name}</h2>']
         def ref(m):
@@ -91,7 +112,8 @@ def build(out):
                 if not plate: seq+=1
                 ident=f'plate-{n}' if plate else f'scene-{n}-{seq}'
                 kind='plate' if plate else 'scene'
-                chap.append(f'<figure id="{ident}" class="{kind}"><a class="art" href="{esc(path)}" aria-label="放大图像 · {esc(alt)}"><img src="{esc(path)}" alt="{esc(alt)}"></a>')
+                w,h=dimensions(path)
+                chap.append(f'<figure id="{ident}" class="{kind}"><a class="art" href="{esc(path)}" aria-label="放大图像 · {esc(alt)}"><img width="{w}" height="{h}" loading="lazy" src="{esc(path)}" alt="{esc(alt)}"></a>')
             elif line.startswith('> '):chap.append('<figcaption>'+esc(line[2:])+'</figcaption></figure>')
             else:chap.append('<p>'+re.sub(r'〔(\d+)〕',ref,esc(line))+'</p>')
         if start<len(lines): chap.append('</div>')
@@ -118,8 +140,12 @@ def build(out):
 <p>从蒸汽机到人工智能，改变日常生活的二十个故事</p>
 <img src="history/civilization/book/narratives/art/cover.jpg" width="1122" height="1402" alt="两个时代的手艺人隔桌相望，背后是飞轮，桌上是晶圆。跨时代想象画。">
 <div class="begin"><a href="#chapter-1">翻开第一章　→</a><a href="#plates">从一张图读起　→</a></div></header>
-<section id="contents"><h2>目录</h2><ol>{''.join(toc)}<li><a href="#conclusion"><span>终</span><b>回到鸭塘边</b></a></li></ol></section>'''
-    atlas='<section id="plates"><h2>从一张图读起</h2><p>选一个想弄明白的问题，回到故事发生的那一刻。点正文里的图片可以放大。</p><ul>'+''.join(tiles)+'</ul><a href="#contents">回到目录 ↑</a></section>'
+<section id="contents"><h2><a href="#plates" class="index-link">图解索引</a>目录</h2><ol>{''.join(toc)}<li><a href="#conclusion"><span>终</span><b>回到鸭塘边</b></a></li></ol></section>'''
+    atlas=('<section id="plates"><h2>从一张图读起</h2>'
+           '<p>选一个想弄明白的问题，回到故事发生的那一刻。点正文里的图片可以放大。</p>'
+           '<ul>'+''.join(tiles[:10])+'</ul>'
+           '<h2 class="continuation">从一张图读起</h2><ul>'+''.join(tiles[10:])+'</ul>'
+           '<a href="#contents">回到目录 ↑</a></section>')
     lightbox=f'''<dialog id="viewer" aria-label="看图"><div class="viewerbar"><button type="button" class="close">关闭</button><output aria-live="polite"></output><button type="button" class="zoom">放大</button></div>
 <div class="frame"><img src="{rows[0]['cover']}" alt=""></div><div class="caption"></div><div class="viewerbar"><button type="button" class="prev">上一幅</button><a class="return" href="#contents">到这段故事</a><button type="button" class="next">下一幅</button></div></dialog><script>{viewer}</script>'''
     back='<footer><a href="#contents">回到目录</a><a href="PRINT.html">300页资料册</a><a href="index.html#featured">63家企业档案</a></footer>'

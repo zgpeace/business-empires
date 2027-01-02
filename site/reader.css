@@ -127,3 +127,24 @@ footer{margin:4em 0;padding-top:2em;border-top:1px solid var(--line)}
  .story figcaption{font-size:8.7pt;line-height:1.5}
 }
 
+
+#plates .continuation,#plates .print-scene{display:none}
+.index-link{float:right;font:500 16px/2.4 var(--sans)}
+@media print {
+ .index-link{font-size:10pt}
+ .story figure.scene:has(+.ending){break-after:avoid-page}
+ .index-link::after{content:"　" attr(data-page) "　→"}
+ #plates,#plates .continuation{display:block;break-before:page}
+ #plates h2{margin:0 0 4mm;font-size:17pt}
+ #plates h2::after{content:"01 — 10";float:right;font:10pt/2 var(--sans);color:var(--sub)}
+ #plates h2.continuation::after{content:"11 — 20"}
+ #plates p,#plates>a,#plates img.diagram{display:none}
+ #plates ul{padding:0;margin:0;list-style:none}
+ #plates li{break-inside:avoid-page}
+ #plates li a{height:17.7mm;display:grid;align-items:center;column-gap:4mm;
+  grid-template-columns:25mm 1fr 10mm;grid-template-rows:7.9mm 9.8mm;padding:0}
+ #plates .print-scene{display:block;grid-row:1/3;width:25mm;height:14mm;object-fit:cover;border-radius:1mm}
+ #plates li a span{grid-row:1;grid-column:2;font:8pt var(--sans);align-self:end}
+ #plates li a b{grid-row:2;grid-column:2;font:600 10.6pt/1.75 var(--serif);align-self:start}
+ #plates li a::after{content:attr(data-page);grid-row:1/3;grid-column:3;text-align:right;font:10pt var(--sans)}
+}
