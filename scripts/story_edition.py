@@ -51,7 +51,7 @@ def dimensions(path):
             f.seek(size-2,1)
     raise ValueError('No frame header in '+path)
 def inline(s):
-    return re.sub(r'\[([^\]]+)\]\((https?://[^)\s]+|credits.md|README.md|CITY.md|BUSINESS-CIVILIZATION.md|#[a-z0-9-]+)\)',
+    return re.sub(r'\[([^\]]+)\]\((https?://(?:[^()\s]|\([^()\s]*\))+|credits\.md|README\.md|CITY\.md|BUSINESS-CIVILIZATION\.md|#[a-z0-9-]+)\)',
         lambda m:'<a href="'+(m[2].replace('.md','.html') if m[2].endswith('.md') else m[2])+'">'+m[1]+'</a>',esc(s))
 def company_intro(body, number):
     """Read the opening blockquote, leaving figure captions in the story alone."""
@@ -144,11 +144,16 @@ def civilization():
         alt=re.search(r'alt="([^"]+)"',attrs)[1]
         w,h=dimensions(path)
         pics.append(path)
-        return (f'<figure class="historic" id="history-img-{len(pics):02}">'
+        overview=Path(path).stem in {'origins','civilization-resilience','money-evolution',
+                                    'money-mechanism','war-trade-evidence','money-inclusion'}
+        kind='historic overview' if overview else 'historic'
+        return (f'<figure class="{kind}" id="history-img-{len(pics):02}">'
                 f'<a class="art" href="{path}" aria-label="放大图像 · {alt}">'
                 f'<img src="{path}" width="{w}" height="{h}" loading="lazy" alt="{alt}"></a>'
                 f'<figcaption>{caption or alt}</figcaption></figure>')
     html=re.sub(r'<p>\s*<img\b([^>]*)>\s*</p>(?:\s*<p>(<em>.*?</em>.*?)</p>)?',figure,html)
+    html=re.sub(r'</figcaption></figure>\s*<p>(<a [^>]*>原始详图</a>)</p>',
+                r'　\1</figcaption></figure>',html)
     assert len(pics)==md.count('![') and pics
     anchors=re.findall(r'<h2 id="([^"]+)" class="epoch">',html)
     return ('<section id="opening" class="story history"><div class="overline">第二部　/　商业文明史'

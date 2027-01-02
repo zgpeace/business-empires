@@ -37,6 +37,11 @@ try:
         page.goto(base)
         expect(page.locator(".hero")).to_be_visible()
         expect(page.locator(".hero")).to_contain_text("十三只箱子")
+        for href in ("BOOK.html#technology","BUSINESS-CIVILIZATION.html","BOOK.html#enterprise"):
+            expect(page.locator(f'.hero a[href="{href}"]')).to_be_visible()
+        expect(page.locator("#tech-index .tech-topics a")).to_have_count(8)
+        assert page.locator("#tech-index,#origins,#trade-overview,#book-edition").evaluate_all(
+            "nodes=>nodes.map(n=>n.id).join(',')")=="tech-index,origins,trade-overview,book-edition"
         expect(page.locator(".hero a[href='BOOK.html#chapter-1']")).to_be_visible()
         expect(page.locator(".hero a[href='business-empires-stories.pdf']")).to_be_visible()
         expect(page.locator(".reading-shelf")).not_to_have_attribute("open","")

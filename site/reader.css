@@ -231,13 +231,24 @@ footer{margin:4em 0;padding-top:2em;border-top:1px solid var(--line)}
  .pair-list a{font:10pt/1.4 var(--serif);padding:1.33mm 0}
  .history h2:first-of-type{font-size:17pt;margin:3mm 0 5mm}
  .history h2:not(:first-of-type){font-size:14pt;margin:6mm 0 3mm;padding-top:3.5mm}
- .history h2.epoch{break-before:page;margin:0;padding-top:0;border:0}
- .history h2.epoch:not(:first-of-type){margin-top:0;padding-top:0;border:0}
+ .history h2.epoch{break-after:avoid-page}
+ .history h2.epoch+p{break-inside:avoid;break-after:avoid-page}
+ .history h2:last-of-type~p{font:9.3pt/1.56 var(--sans);break-inside:avoid}
+ .history h2:last-of-type~p:not(:last-of-type){break-after:avoid-page}
+ .history h2:last-of-type~p:last-of-type{color:var(--sub)}
+ .history h2#money-evolution{break-before:page;border:0;padding-top:0;margin-top:0}
  .history p,.history li{font:10.7pt/1.66 var(--serif);margin-bottom:2mm}
  .history .evidence{font:8.4pt/1.55 var(--sans);break-inside:avoid}
  .history table{font-size:9pt;margin:3mm auto}.history tr{break-inside:avoid}
  .history td,.history th{padding:1.25mm}
  .history figure{margin:3.2mm 0}
- .history figure img{max-height:65mm}
+ .history figure img{max-height:73mm}
+ .history figure.overview img{max-height:none}
+ .history figure.overview{break-inside:avoid}
+ .history h3+table,.history h2+table{break-inside:avoid}
+ .history p:has(>a:only-child){font-size:9pt;line-height:1.6}
+ #technology figure.plate img{max-height:101mm}
+ #technology p{font-size:11.5pt;line-height:1.7}
+ #technology figure.plate{margin:3.5mm 0}
  .history figcaption{font-size:8.2pt}
 }

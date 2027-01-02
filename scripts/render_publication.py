@@ -96,6 +96,12 @@ def validate_story_reader(browser, base, out):
     assert page.locator("#opening .epoch").count()==24
     assert page.locator("#opening figure .art img").count()==38
     assert page.locator("#technology figure").count()==9
+    assert page.locator("#opening table").count()==5
+    assert page.locator("#opening .overview").count()==6
+    assert page.locator("#opening .evidence").count()>=23
+    assert page.locator("#notes-tech a[href$='.jpg']").count()>=1
+    assert page.locator("#notes-tech a").evaluate_all(
+        "(links)=>links.every(a=>a.href.split('(').length===a.href.split(')').length)")
     assert page.locator("#plates li").count()==20
     assert page.locator("#networks a").count()==20
     assert page.locator("#ecosystem figcaption a[href^='#impact-']").count()==10
@@ -118,6 +124,11 @@ def validate_story_reader(browser, base, out):
         page.set_viewport_size({'width':width,'height':844})
         assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1'),width
     page.set_viewport_size({'width':375,'height':812})
+    page.locator('.begin a[href="#opening"]').click()
+    assert page.url.endswith('#opening')
+    page.locator('#opening .art').first.click()
+    assert page.locator('#viewer .return').get_attribute('href')=='#history-img-01'
+    page.keyboard.press('Escape')
     page.locator('.begin a[href="#world"]').click()
     assert page.url.endswith('#world')
     page.locator('#world .art').click()
@@ -143,7 +154,7 @@ def validate_story_reader(browser, base, out):
     page.locator('.notes p:target .jumps a').first.click()
     assert '#back-14-' in page.url
     page.emulate_media(media="print")
-    page.evaluate("""document.querySelectorAll('#sources a,.story a:not([href^="#"])' ).forEach(a=>{
+    page.evaluate("""document.querySelectorAll('#sources a,.story a:not([href^="#"])').forEach(a=>{
       if (a.origin===location.origin) a.href='https://zgpeace.github.io/business-empires'+a.pathname+a.hash;
     })""")
     target=Path(out)/PDF
