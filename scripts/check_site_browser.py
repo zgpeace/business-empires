@@ -358,6 +358,13 @@ try:
             mobile.goto(base + "#" + route)
             expect(mobile.locator(selector).first).to_be_visible()
             assert mobile.evaluate("document.documentElement.scrollWidth <= innerWidth + 1"), route
+        mobile.goto(base+"#trade-overview")
+        expect(mobile.locator("#trade-overview h2")).to_be_in_viewport()
+        expect(mobile.locator('#main-nav a[href="#trade-overview"]')).to_have_attribute('aria-current','page')
+        assert mobile.evaluate("document.documentElement.scrollWidth <= innerWidth + 1")
+        mobile.locator('#trade-overview .visual-open').first.click()
+        expect(mobile.locator('#enlarged-image')).to_have_attribute('src','history/civilization/book/narratives/plates/panorama.svg')
+        mobile.locator('#close-image').click()
         mobile.goto(base+"#book-edition")
         expect(mobile.locator("#book-edition .reading-chapter").first).to_be_visible()
         assert mobile.evaluate("document.documentElement.scrollWidth <= innerWidth + 1")

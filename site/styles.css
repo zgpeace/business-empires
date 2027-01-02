@@ -522,3 +522,10 @@ body:has(dialog[open]){overflow:hidden}
 .selected-role{padding:16px 0 2px}
 .reading-chapter .role-link{display:inline-block;font-size:15px;margin-top:10px}
 @media(max-width:760px){.panorama-grid{grid-template-columns:minmax(0,1fr)}}
+#trade-overview{scroll-margin-top:98px}
+.story-hero .hero-figure .visual-open img{display:block;width:100%;height:auto;aspect-ratio:1672/941;object-fit:contain}
+.panorama-grid article:nth-child(1) img{aspect-ratio:960/964}
+.panorama-grid article:nth-child(2) img{aspect-ratio:960/968}
+.panorama-grid article:nth-child(3) img{aspect-ratio:960/940}
+.panorama-grid article:nth-child(4) img{aspect-ratio:960/812}
+@media(max-width:650px){#trade-overview{scroll-margin-top:128px}}
