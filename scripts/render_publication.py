@@ -126,8 +126,8 @@ def validate_story_reader(browser, base, out):
     page.locator('.notes p:target .jumps a').first.click()
     assert '#back-14-' in page.url
     page.emulate_media(media="print")
-    page.evaluate("""document.querySelectorAll('#sources a').forEach(a=>{
-      if (a.origin===location.origin) a.href='https://zgpeace.github.io/business-empires/'+a.pathname.split('/').pop()+a.hash;
+    page.evaluate("""document.querySelectorAll('#sources a,.story figure .art').forEach(a=>{
+      if (a.origin===location.origin) a.href='https://zgpeace.github.io/business-empires'+a.pathname+a.hash;
     })""")
     target=Path(out)/PDF
     # Render once to paginate, then set page numbers in the reserved TOC column.
