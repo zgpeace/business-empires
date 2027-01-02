@@ -318,3 +318,17 @@ for c in chapters:
     check_path("PRINT.html#chapter-"+str(c["number"]))
     assert c["sceneImage"] in print_html and c["diagram"] in print_html
 print("PASS: continuous publication HTML, 20 chapters, 300 designed B5 pages and linked visual evidence")
+
+# V6.1: every new print plate and every decision has a navigable reading route.
+from generate_book_refinement import get_turns,get_plates
+assert print_html.count('product-figure wide-plate')==18
+for n in get_turns():
+    check_path(f"PRINT.html#growth-{n}")
+    check_path(f"history/civilization/book/turning-points.html#turning-{n:02d}")
+for k,x in get_plates().items():
+    check_path(x['image'])
+    check_path(f"PRINT.html#product-{k}")
+    check_path(f"history/civilization/book/wide-product-atlas.html#plate-{k}")
+for name in ('business-laws','edition-61'):
+    check_path(f"history/civilization/book/{name}.html")
+print('PASS: V6.1 historical narratives, wide product plates and review links')

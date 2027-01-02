@@ -7,6 +7,7 @@ not a replacement for the underlying source or its date / scope.
 from pathlib import Path
 import json,re,os
 from html import escape
+from generate_book_refinement import get_turns, get_plates
 
 ROOT=Path(__file__).resolve().parents[1]
 DIR=ROOT/'history/civilization/book'
@@ -21,6 +22,8 @@ for l in (DIR/'expanded-editorial.txt').read_text().splitlines():
     if l and not l.startswith('#'):
         slug,comment,growth,products=l.split('|');ED[slug]={'comment':comment,'growth':growth,'products':products.split(',')}
 assert len(ED)==20
+TURNS=get_turns()
+PLATES=get_plates()
 SITE='https://zgpeace.github.io/business-empires/'
 def esc(x):return escape(str(x),quote=True)
 def p(s,cls=''):return f'<p class="{cls}">{esc(s)}</p>' if s else ''
@@ -191,9 +194,14 @@ def product(page,c,num,order):
             growth='2006年8月25日首发，Linux小实例beta按小时租。2008年EBS补足持久存储，2009年自动伸缩、负载均衡及VPC补齐生产系统。Spot、预留和Savings Plans改变支付；2017年Nitro卸载部分虚拟化功能，2018年Graviton后自研芯片覆盖工作负载。2026年扩展至训练、推理、裸金属及Outposts。'
         if num=='8':
             growth='2014年11月re:Invent预览，2015年正式可用；增加语言、API Gateway、队列。2018年常规最大运行时长升至15分钟，随后Provisioned Concurrency缓解部分冷启动，2020年支持容器镜像，2022年SnapStart改善启动，2025年Durable Functions探索长流程。持续高负荷或长任务可能更适合容器/实例。'
+    key=f'{c["number"]}-{order}'
+    plate=PLATES.get(key)
+    if plate:
+        image=plate['image'];caption=plate['desc']
+        sources=[('图解依据',plate['source'])]+[(lab,url) for lab,url in sources if url!=plate['source']]
     # Preserve the product's date and scope; long details are linked, not silently
     # turned into claim fragments without qualification.
-    body=f'<div class="kicker">核心产品 · {order}/3</div><h1>{esc(title)}</h1>'+fig(image,abridge(caption,110),'product-figure')
+    body=f'<div class="kicker">核心产品 · {order}/3</div><h1>{esc(title)}</h1>'+fig(image,abridge(caption,110),'product-figure wide-plate' if plate else 'product-figure')
     if intro:body+=p(abridge(intro,80),'lead')
     body+=block('为什么做',abridge(background,115))+block('怎样一步步做大',abridge(growth,210))+block('关键数据与口径',abridge(data,145))+block('竞争与可验证选择',abridge(competition,140))
     body+=evidence(sources,'完整产品、各节点与来源',full,2)
@@ -227,20 +235,19 @@ def founder_page(page,c):
     body+=evidence(rs,'查阅原企业人物研究',person.get('path') or R[slug]['path'],2)
     page(f'people-{c["number"]}',f'{c["number"]:02d} · {c["short"]} · 人物',body,'exp-people')
 def growth_page(page,c):
-    slug=c['slug'];path=R[slug]['path'];case=read(path);rows=timeline(case);ed=ED[slug]
-    body=f'<div class="kicker">从一件产品到一项能力</div><h1>{esc(c["short"])}的成长分水岭</h1>'
+    slug=c['slug'];path=R[slug]['path'];case=read(path);rows=timeline(case)
+    n=c['number'];r=TURNS[n]
+    body=f'<div class="kicker">历史分水岭 · {esc(c["short"])}</div><h1>{esc(r["title"])}</h1>'
+    body+=block('当时的压力',r['pressure'])+block('关键动作与证据',r['choice'])+block('结果与代价',r['outcome'])
     if rows:
-        body+='<ol class="timeline-book">'+''.join('<li>'+esc(abridge(x,73))+'</li>' for x in rows)+'</ol>'
+        # A few representative nodes retain the chronology without replacing the story.
+        chosen=[rows[i] for i in sorted(set([0,len(rows)//2,len(rows)-1]))]
+        body+=h('成长时间点')+'<ol class="timeline-book compact-timeline">'+''.join('<li>'+esc(abridge(x,78))+'</li>' for x in chosen)+'</ol>'
     else:
-        st=S[slug]
-        body+=block('历史起点与核心事件',st.get('year','')+'｜'+abridge(st['story'],185))
-        body+=block('产业演化',abridge(company(slug).get('past','')+' '+company(slug).get('present','')+' '+company(slug).get('future',''),210))
-    if rows:
-        snippet=narrative_snippet(case,slug)
-        if snippet: body+=block('规模化的真实难题',snippet)
-    body+=block('为什么这不是一次单纯的扩张',ed['growth'])
-    body+=evidence([('历史与公司资料',R[slug]['source'])],'完整时间线和案例',path)
-    page(f'growth-{c["number"]}',f'{c["number"]:02d} · {c["short"]} · 成长',body,'exp-growth')
+        body+=p('历史时段：'+c['year'],'note')
+    body+=evidence([(r['source'],r['url'])],'完整案例与成长时间线',path)
+    body+=p('另读：'+c['short']+'的三个核心产品（下一页起）。','note')
+    page(f'growth-{n}',f'{n:02d} · {c["short"]} · 成长',body,'exp-growth')
 def market_page(page,c):
     slug=c['slug'];st=S[slug];r=R[slug];cur=current(slug);f=company(slug);case=read(r['path'])
     body=f'<div class="kicker">经营模式与竞争</div><h1>{esc(c["short"])}究竟靠什么经营？</h1>'
@@ -364,6 +371,9 @@ EXTRA_CSS="""
 .origin-photo img{height:55mm}#origins-case-6 .origin-photo img,#origins-case-19 .origin-photo img,#origins-case-21 .origin-photo img,#origins-case-22 .origin-photo img{height:52mm}.profile-photo img{height:60mm}.product-figure img{height:auto;max-height:61mm;object-fit:contain;border:.2mm solid #d8dce1;background:#fff}
 .origin-photo figcaption,.profile-photo figcaption,.product-figure figcaption{font-size:7.8pt;line-height:1.4}
 #product-15-1 .product-figure img,#product-15-2 .product-figure img,#product-15-3 .product-figure img{max-height:56mm}
+.product-figure.wide-plate img{max-height:54mm;width:100%;height:auto;object-fit:contain}
+#product-15-1 .wide-plate img,#product-15-2 .wide-plate img,#product-15-3 .wide-plate img{max-height:54mm}
+.exp-growth .compact-timeline li{padding:1mm 0 1mm 1.5mm;font-size:10.1pt}
 .source-strip,.exp-origin p.source-strip,.exp-product p.source-strip,.exp-profile p.source-strip,.exp-market p.source-strip,.exp-employee p.source-strip{font-family:"Noto Sans CJK SC","PingFang SC",sans-serif;font-size:8.3pt;line-height:1.45;padding-top:1.5mm;margin-top:2mm;border-top:.25mm solid #d8dce1;color:#5c6268}
 .timeline-book{list-style:none;padding:0 0 0 5mm;margin:2mm 0 4mm;border-left:.65mm solid #c6d9ec}
 .timeline-book li{position:relative;padding:1.6mm 0 1.6mm 2mm;font-size:10.6pt;line-height:1.55}
@@ -375,5 +385,5 @@ EXTRA_CSS="""
 .exp-profiles-toc .profile-directory h2{font-size:11pt;border-bottom:1px solid #dde0e3;padding-bottom:1mm;color:#1264b1}
 .exp-profiles-toc .dir-row{font-size:10pt;line-height:1.5;padding:1mm 0;border-bottom:1px solid #edf0f1;display:flex;gap:2mm;justify-content:space-between}
 .exp-profiles-toc .dir-row span{color:#666;flex-shrink:0}
-@media screen and (max-width:730px){.sheet[id^="origins-case-"] .origin-photo img{height:auto}#product-15-1 .product-figure img,#product-15-2 .product-figure img,#product-15-3 .product-figure img{max-height:none}.origin-photo img,.profile-photo img,.product-figure img{height:auto;max-height:none}.exp-profiles-toc .profile-directory{grid-template-columns:1fr}}
+@media screen and (max-width:730px){.product-figure.wide-plate img,#product-15-1 .wide-plate img,#product-15-2 .wide-plate img,#product-15-3 .wide-plate img{max-height:none}.sheet[id^="origins-case-"] .origin-photo img{height:auto}#product-15-1 .product-figure img,#product-15-2 .product-figure img,#product-15-3 .product-figure img{max-height:none}.origin-photo img,.profile-photo img,.product-figure img{height:auto;max-height:none}.exp-profiles-toc .profile-directory{grid-template-columns:1fr}}
 """

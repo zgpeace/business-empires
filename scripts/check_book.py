@@ -723,3 +723,22 @@ assert set(ED)=={c["slug"] for c in core_chapters}
 assert all(len(v["products"])==len(set(v["products"]))==3 for v in ED.values())
 assert (root/"history/civilization/book/expanded-edition.md").is_file()
 print("PASS: 20 × 3 expanded product stories selected; 63/91 canonical scope retained")
+
+# V6.1: decision source coverage and full-width product masters.
+from generate_book_refinement import get_turns,get_plates
+from generate_product_plates import plates as expected_plates
+turns=get_turns();plates=get_plates()
+assert set(turns)==set(range(1,21))
+assert len(plates)==18 and set(plates)==set(expected_plates)
+for n,r in turns.items():
+    assert all(r[k] for k in ('title','pressure','choice','outcome','source','url'))
+    assert r['url'].startswith('https://')
+    assert f'name="turning-{n:02d}"' in (root/'history/civilization/book/turning-points.md').read_text()
+for k,x in plates.items():
+    assert x['source'].startswith('https://') and x['desc'] and x['foot']
+    assert (root/x['image']).read_text()==expected_plates[k]['svg']
+    assert f'name="plate-{k}"' in (root/'history/civilization/book/wide-product-atlas.md').read_text()
+assert len(re.findall(r'^## 0[1-8]｜', (root/'history/civilization/book/business-laws.md').read_text(),re.M))==8
+for name in ('turning-points.md','wide-product-atlas.md','business-laws.md','edition-61.md'):
+    assert (root/'history/civilization/book'/name).is_file()
+print('PASS: 20 sourced historical turning points, 18 distinct wide product plates, eight falsifiable commercial principles')

@@ -11,6 +11,10 @@ def validate_and_render(browser, base, out):
     page.evaluate('document.fonts.ready')
     images=page.evaluate("Promise.all([...document.images].map(i=>i.decode().then(()=>null).catch(()=>i.getAttribute('src'))))")
     assert not any(images), images
+    wide=page.locator('.wide-plate img')
+    assert wide.count()==18
+    ratios=wide.evaluate_all("""els=>els.map(e=>({src:e.getAttribute('src'),natural:e.naturalWidth/e.naturalHeight,shown:e.getBoundingClientRect().width/e.getBoundingClientRect().height}))""")
+    assert all(abs(x['natural']-1200/430)<.01 and abs(x['shown']-x['natural'])<.1 for x in ratios),ratios
     count=page.locator('.sheet').count()
     assert count==300,count
     for klass in ('chapter-opening','mechanism','decision'):
@@ -30,7 +34,18 @@ def validate_and_render(browser, base, out):
       return [];
     })""")
     assert not overflow,overflow
-    pdf=Path(out)/'business-empires-print.pdf'
+    # Validate actual text bounding boxes in each SVG. The print-page test above
+    # separately verifies its placement at the full width.
+    from generate_book_refinement import get_plates
+    plate_page=browser.new_page(viewport={'width':1200,'height':430})
+    plate_page.route('**/*',lambda r:r.continue_() if r.request.url.startswith(base) else r.abort())
+    for k,x in get_plates().items():
+        plate_page.goto(base+x['image'],wait_until='load')
+        plate_page.evaluate('document.fonts.ready')
+        clipped=plate_page.evaluate("""[...document.querySelectorAll('text')].flatMap(t=>{const b=t.getBBox();return b.x<0||b.y<0||b.x+b.width>1200||b.y+b.height>430?[{text:t.textContent,x:b.x,y:b.y,w:b.width,h:b.height}]:[]})""")
+        assert not clipped,(k,clipped)
+    plate_page.close()
+    pdf=Path(out)/'business-empires-print.pdf' 
     path_bytes=page.pdf(path=str(pdf),prefer_css_page_size=True,print_background=True,display_header_footer=False)
     pdf_count=len(re.findall(rb'/Type\s*/Page\b',path_bytes))
     assert pdf_count==count,(pdf_count,count)

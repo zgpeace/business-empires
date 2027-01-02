@@ -93,7 +93,7 @@ def build(out):
         return figure(c['sceneImage'],c['sceneKind']+"｜"+c['sceneCaption'],cls,c['short']+"，"+c['sceneKind'])
     def note_link(n): return a("本章证据与图片来源 →",f"#notes-{(n-1)//2+1}")
     cover_c=[bynum[i] for i in (1,3,11,20)]
-    page("cover","出版试读稿",'<div class="kicker">从工业革命到人工智能 · 商业文明史</div><h1>图解商业帝国</h1><div class="subtitle">20个经典故事与63家企业的文明史</div>'+p('一场关于发明、分工、信任与责任的历史旅行。','tagline')+'<div class="grid cover-grid">'+''.join(f'<img src="{esc(c["sceneImage"])}" alt="{esc(c["short"]+"："+c["sceneKind"])}">' for c in cover_c)+'</div>'+p('封面从左至右、从上至下：瓦特与博尔顿（艺术复原）、尼亚加拉电站（历史档案）、IBM大型计算机房（艺术复原）、并行测序实验室（艺术复原）。图源见正文。','note')+p('V6.0 · 2027年1月2日 · 300页扩充版\n63家精选研究对象｜91家研究与排名档案','edition'),"cover")
+    page("cover","出版试读稿",'<div class="kicker">从工业革命到人工智能 · 商业文明史</div><h1>图解商业帝国</h1><div class="subtitle">20个经典故事与63家企业的文明史</div>'+p('一场关于发明、分工、信任与责任的历史旅行。','tagline')+'<div class="grid cover-grid">'+''.join(f'<img src="{esc(c["sceneImage"])}" alt="{esc(c["short"]+"："+c["sceneKind"])}">' for c in cover_c)+'</div>'+p('封面从左至右、从上至下：瓦特与博尔顿（艺术复原）、尼亚加拉电站（历史档案）、IBM大型计算机房（艺术复原）、并行测序实验室（艺术复原）。图源见正文。','note')+p('V6.1 · 2027年1月2日 · 300页精修版\n63家精选研究对象｜91家研究与排名档案','edition'),"cover")
     page("preface","写在前面",'<h1>商业的价值，在人的生活里</h1>'+p('假如你醒来，电灯不亮，自来水和通信中断，商店不能补货，药物也无法可靠送到患者手中，今天习以为常的生活还剩下多少？这些便利不是一个人发明的，而是不同世代的普通劳动者、研究者、工程师、企业家与制度建设者一起积累的。')+figure('history/civilization/visuals-v39/cooperation.jpg','原创场景图解：一块面包背后的分工与自愿交换。','diagram')+p('我想写这本书，是因为商业可以让每个人发挥所长，并把解决别人的问题变成能够反复发生的事。用真实生产成本换得更有价值的商品，双方可以受益；但欺诈、污染、垄断和伤害也可能使社会净收益变成负数。')+p('我们不以财富多少评价一个人的善良，也不以企业大小证明人类进步。每个故事都追问：谁解决了什么问题，怎样走到规模化，谁受益，谁承担代价，证据是否足够？这些判断比追逐当年的市值更有希望经得起十年时间。')+p('史料、图像许可、历史数据口径及判断限制均在本书末尾和在线档案中说明。出版试读并不代表第三方出版审校或真实读者测试已完成。','note')+p('完整写作初心：','note')+a('PREFACE.html','PREFACE.html'))
     page("toc","阅读目录","TOC")
     page("toc-2","阅读目录 · 续","TOC-2")
@@ -135,13 +135,13 @@ def build(out):
     page("safety-1","反面证据 · 独立审查",'<h1>当一位审评员选择不签字</h1><div class="meta">1957—1962年 · 沙利度胺安全悲剧</div>'+figure('history/civilization/deep/scene-images/thalidomide-archive.jpg','历史档案：1962年8月，凯尔西在白宫接受杰出联邦公务员服务奖。美国FDA档案，公共领域（美国联邦政府作品）。','scene')+p('1957年德国企业格兰泰推出沙利度胺。许多国家使用，部分用于缓解孕吐；安全宣传未充分揭示严重出生缺陷风险。1960年美国FDA医学审评员弗朗西丝·凯尔西要求更多安全资料，没有让上市申请生效。1961年相关研究揭示风险，各国陆续撤回药物。未获美国正式批准仍有试验性分发导致伤害。')+p('1962年美国加强药品上市安全与有效性证据要求。对受影响的人及其家庭，应有尊重、医疗支持与救济；不能把他们的遭遇仅当作一家机构的胜利故事。','lead')+p('第一性原理：需求存在，不等于产品已经通过安全验证。销售目标不可以替代独立审查；少数群体可能承受不可逆伤害。')+a('FDA：凯尔西历史档案','https://www.fda.gov/about-fda/fda-history-exhibits/frances-oldham-kelsey-medical-reviewer-famous-averting-public-health-tragedy')+' · '+a('原始照片及权利','https://commons.wikimedia.org/wiki/File:FDA_History_-_Dr._Kelsey_and_John_F._Kennedy.jpg'))
     page("safety-2","反面证据 · 召回与制度",'<h1>当信任崩塌，先恢复安全</h1><div class="meta">1982年 · 泰诺公共安全事件</div>'+figure('history/civilization/deep/scene-images/tylenol-archive.jpg','历史档案：1982年，强生董事长詹姆斯·伯克手持药品包装，非召回现场。Suzanne Vlamis；Commons来源页注明美国公共领域。','scene')+p('泰诺遭第三方恶意破坏，消费者受到严重伤害。强生旗下麦克尼尔产品进入大规模召回，并改进防拆封包装。同期报道援引企业估计约3,100万瓶被召回和销毁，召回、处置与替换预计成本超过1亿美元（当年币值，非最终审计损失）。')+p('1982年美国FDA推出相关防拆封包装要求。企业改进与公共监管共同降低风险，使消费者有机会察觉包装异常。不能承诺所有风险永远消失。')+p('两例都不应为某一家公司的全部行为背书：第一例显示上市前证据不足的代价；第二例显示风险发生后，召回与可检验的安全设计同样重要。','lead')+a('FDA：监管里程碑','https://www.fda.gov/about-fda/fda-history/milestones-us-food-and-drug-law')+' · '+a('原始照片及权利','https://commons.wikimedia.org/wiki/File:James_E._Burke_holding_Tylenol_bottle_in_1982_(cropped).jpg')+' · '+a('同期报道','https://www.washingtonpost.com/archive/politics/1982/11/12/tylenol-is-reintroduced-in-triple-sealed-package/1831aa9c-be08-4c93-a4de-b54e8c0428ed/'))
     page("wellbeing","结语 · 生活而非规模",'<h1>怎样知道生活真的变好了？</h1>'+figure('history/civilization/deep/story-illustrations/japan-wellbeing.svg','日本历史统计：家庭耐用品普及、实际人均GDP与婴儿死亡变化，指标口径独立。','diagram wide')+p('日本家庭的便利进入日常，不必用奢侈品拥有率证明。冰箱、洗衣机的普及说明更多人获得少数人过去才拥有的条件；实际产出与健康指标提供另一类证据。生产率、收入、基础设施和公共服务共同作用，不能由这几条趋势推断某个单独因果。')+p('本书判断企业影响力时，关心能力是否更便宜、覆盖是否扩大、劳动与生活质量是否改善、安全是否可验证、是否保留公平选择。不同指标各有单位，也可能相互冲突。')+p('证据见：','note')+a('完整序言、统计出处及局限','PREFACE.html'))
-    rules=[('把发明变成可靠交付','瓦特、辉瑞','如果每次效果不同，或患者无法获得，实验室成功仍不是普遍价值。'),
-           ('让专业分工减少重复投入','福特、丰田、台积电、AWS','不能因此忽视劳动、断供、依赖和迁移成本。'),
-           ('用标准让陌生人合作','西屋、Visa、IBM、康宁','网络可扩大价值，也可能扩大故障和入口权力。'),
-           ('用反馈提高实际质量','沃尔玛、Google、OpenAI','反馈指标可被扭曲，答案和预测不等于验证。'),
-           ('让品牌延伸好的体验','迪士尼、苹果','品牌不应成为限制选择或重复收费的理由。'),
-           ('让创新跨过验证关口','贝尔、ASML、Illumina、AlphaFold','研发成就、测量、临床和社会福祉是不同问题。')]
-    page("conclusion","结语 · 六条长期规律",'<h1>从20个故事带走什么？</h1><ul class="rules">'+''.join(f'<li><strong>{esc(t)}｜{esc(ex)}</strong>{p(limit)}</li>' for t,ex,limit in rules)+'</ul>'+p('回到最初的问题：如果没有这家公司，人们会失去什么？其他创造者能否提供类似能力？谁得到收益、谁承担代价？利润可以是价值创造的回报，也可能来自权力和成本外移。以证据而不是崇拜来判断商业。','lead')+p('继续研究：'+SITE,'note')+a('63家精选档案','README.html')+' · '+a('91家排名','history/civilization/impact-ranking.html')+' · '+a('匿名试读与练习','history/civilization/book/reader-lab.html'))
+    rules=[('改善总成本，而非只有低售价','瓦特、福特、AWS','比较同质量下的采购、维护、返工与退出；不要把廉价与社会净收益等同。'),
+           ('让分工与协作降低重复投入','瓦特、台积电、ASML','同时测断供、协同等待与恢复能力；专业化不是越集中越好。'),
+           ('让标准降低合作摩擦','西屋、Visa、IBM','测试陌生参与者的接入与退出；网络越大不代表越开放。'),
+           ('让反馈与质量关口一起扩张','丰田、辉瑞、OpenAI','测一次成功率、严重错误、独立验证；反馈多不代表正确率高。'),
+           ('让旧能力服务新需求','迪士尼、苹果、Google','新产品仍需新的交付和验收；品牌或旧成果不为新结果背书。'),
+           ('让发现、测量跨过独立验证','康宁、罗氏、因美纳','实验、制造、疗效与获得条件必须分开；预测不等于治疗。')]
+    page("conclusion","结语 · 六条长期规律",'<h1>从20个故事带走什么？</h1><ul class="rules">'+''.join(f'<li><strong>{esc(t)}｜{esc(ex)}</strong>{p(limit)}</li>' for t,ex,limit in rules)+'</ul>'+p('利润只是信号。再问：谁受益？谁承担代价？谁能退出？什么反例会使解释失败？不要拿企业的名气、市值或单项指标替代社会结果。','lead')+a('八条商业规律：完整图解、证据与反例','history/civilization/book/business-laws.html')+' · '+a('20个历史分水岭','history/civilization/book/turning-points.html')+' · '+a('匿名试读与练习','history/civilization/book/reader-lab.html'))
     byfamily=expanded.profiles(page,chapters)
     for i in range(1,11):
         lst=[]
@@ -183,7 +183,7 @@ def build(out):
     toc2+=h('读书的方法')+p('先看图与历史难题，再提出自己的解法，最后读企业真实选择与反例。读完一章，试着向朋友解释哪项成本降低、何种能力扩大、哪些证据仍然缺失。')
     pages[2]=("toc","阅读目录",toc,"toc")
     pages[3]=("toc-2","阅读目录 · 续",toc2,"toc")
-    html='<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>图解商业帝国 · 300页扩充版</title><style>'+CSS+expanded.EXTRA_CSS+'</style></head><body><header class="toolbar"><a href="index.html">← 项目首页</a><a href="BOOK.html">经典图文目录</a><a href="#toc">目录</a><button onclick="window.print()">打印 / 另存 PDF</button><a href="business-empires-print.pdf" download>下载排版 PDF</a></header><main class="book">'
+    html='<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>图解商业帝国 · 300页精修版</title><style>'+CSS+expanded.EXTRA_CSS+'</style></head><body><header class="toolbar"><a href="index.html">← 项目首页</a><a href="BOOK.html">经典图文目录</a><a href="#toc">目录</a><button onclick="window.print()">打印 / 另存 PDF</button><a href="business-empires-print.pdf" download>下载排版 PDF</a></header><main class="book">'
     for i,(id,label,body,cls) in enumerate(pages,1):
         html+=f'<section class="sheet {esc(cls)}" id="{esc(id)}"><div class="sheet-content"><div class="running"><span>图解商业帝国</span><span>{esc(label)}</span></div>{body}</div><div class="footer"><span>{esc(label)} · 出版试读</span><span>{i:02d} / {len(pages)}</span></div></section>'
     html+='</main></body></html>'
