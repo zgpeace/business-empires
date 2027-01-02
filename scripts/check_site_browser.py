@@ -43,6 +43,7 @@ try:
         page.goto(base+"#book-edition")
         expect(page.locator("#book-edition")).to_be_visible()
         page.locator(".reading-shelf summary").click()
+        expect(page.locator(".reading-shelf a[href='business-empires-print.pdf']")).to_be_visible()
         expect(page.locator("#book-edition .reading-chapter")).to_have_count(20)
         expect(page.locator("#book-edition .reading-part")).to_have_count(5)
         expect(page.locator("#book-edition .reading-spread")).to_have_count(5)

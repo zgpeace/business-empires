@@ -1,7 +1,7 @@
 "use strict";
 const $ = (s,r=document)=>r.querySelector(s);
 const esc = v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const safe = v=>{const s=String(v||"");return !/[\x00-\x1f]/.test(s)&&/^(?:https?:\/\/|#|[a-zA-Z0-9_.-]+(?:\/|\.html(?:#|$)))/.test(s)?esc(s):""};
+const safe = v=>{const s=String(v||"");return !/[\x00-\x1f]/.test(s)&&/^(?:https?:\/\/|#|[a-zA-Z0-9_.-]+(?:\/|\.(?:html|pdf)(?:#|$)))/.test(s)?esc(s):""};
 const src = s=>safe(s);
 const num = n=>Number(n).toLocaleString("zh-CN",{maximumFractionDigits:3});
 const uniq = a=>[...new Set(a.filter(Boolean))];
